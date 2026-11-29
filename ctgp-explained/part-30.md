@@ -1,0 +1,315 @@
+# Cosmic-Time Generative Presentism (CTGP) — Explained
+
+Part 30 of 62 (1,783 words)
+
+Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
+
+result that each check instantiates.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q9. Continuous-Time Embedding and the Status of Generative Stages
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q9.1 The Question
+
+~~~~~~~~~~~~~~~~~
+
+
+
+CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
+
+stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
+
+selected stages of a continuous process, but it does not by itself establish compatibility with a
+
+continuous generative ontology. This section gives a continuous-time version of the model, proves
+
+that it has the properties of Part VI, and states precisely what remains a postulate.
+
+
+
+Q9.2 A Relational Jump Process
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
+
+§7.1, let Λ > 0 be a hit rate, and define jump operators
+
+
+
+        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
+
+
+
+The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
+
+the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability ‖J_k
+
+ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
+
+
+
+This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
+
+proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2) Σ_k J_k†
+
+J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
+
+a uniform decay of norm, and the hit times are independent of the state. This is precisely the
+
+structure of the original GRW model, here with relational jump operators.
+
+
+
+Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
+
+a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
+
+surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
+
+(iii) Its ensemble average ρ(t) obeys the Lindblad equation
+
+
+
+        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
+
+
+
+which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
+
+processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
+
+every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
+
+ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
+
+
+
+Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
+
+construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
+
+any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
+
+are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
+
+follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
+
+with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
+
+conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
+
+exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
+
+state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
+
+over hits gives the state relation, as in Theorem 5.12. □
+
+
+
+Q9.3 Continuous-Time Histories as Marked Point Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In continuous time a history consists of event labels together with their times, and the truth
+
+profile contains a continuum of state propositions. Both must be defined explicitly.
+
+
+
+Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
+
+sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
+
+space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
+
+measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
+
+ω, the state at time s ∈ [0, t] is the normalized vector
+
+
+
+        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
+
+
+
+        for t_j ≤ s < t_{j+1},
+
+
+
+with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
+
+
+
+Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
+
+to the reference measure,
+
+
+
+        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
+
+
+
+The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
+
+
+
+Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
+
+(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
+
+where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
+
+Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
+
+squared norm of the unnormalized vector shown. □
+
+
+
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
+
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
+
+k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
+
+
+
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
+
+
+
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
+
+state, which is right-continuous.
+
+
+
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
+
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
+
+a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
+
+admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
+
+Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
+
+Because p_t is a density, an individual record has probability zero. Admissibility means positive
+
+density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
+
+is not in general the same as membership in the topological support of the law. Throughout,
+
+“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
+
+operator is invertible, so every record has positive density. In particular, records with an event
+
+exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
+
+almost surely has no point at t. Such records are admitted so that the profile at time t is defined
+
+for every record, with right-continuous states, and so that the profiles of a single trajectory are
+
+nested at all times; no probabilistic statement depends on them. Since every result in this section
+
+is proved pointwise for all admissible records, it holds in particular almost surely. The
+
+conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
+
+record, which is a version of the conditional distribution; any other version agrees with it almost
+
+surely.
+
+
+
+Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) : ω ∈
+
+𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
+
+event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
+
+times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
+
+none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
+
+record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
+
+proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t
+
+≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then
+
+ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
+
+
+
+Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
+
+admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
+
+anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =
+
+p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t. Restriction preserves
+
+the event propositions with times up to t and the states at all times before t, so every element of
+
+L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the state proposition at
+
+time t, which is why the inclusion can be strict. □
+
+
+
+Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
+
+S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
+
+in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
+
+events and the corresponding jump operators.
+
+
+
+Proof. Definition 9.3, applied from time s rather than time 0. □
+
+
+
+Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous
+
+time: any earlier time s, together with the events since s, suffices.
+
+
+
+Proposition 9.9 (Dynamical idleness in continuous time). For t < t′, the conditional law of the
+
+record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is e^{−Λ(t′
+
+− t)} ‖J_{kᵣ} e^{−iH(tᵣ − tᵣ₋₁)} ⋯ J_{kₘ₊₁} e^{−iH(tₘ₊₁ − t)} Ψ_t‖², where (t_{m+1}, k_{m+1}), …,
+
+(t_r, k_r) are the events in (t, t′].
+
+
+
+Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0
+
+to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B Ψ_0‖² = ‖A Ψ_t‖²
+
+‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The density on [0, t′]
+
+therefore factorizes into the density on [0, t] and the stated factor, which depends on the past
+
+only through Ψ_t. □
+
+
+
+Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,

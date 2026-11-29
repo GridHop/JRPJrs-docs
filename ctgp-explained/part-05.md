@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 26 (1,785 words)
+Part 05 of 62 (1,791 words)
+
+has. Since past-tensed properties are properties of Pₙ itself, this account adds no independently
+
+existing past object or historical stage to the present ontology.
+
+
+
+This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the formal representation of
+
+the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
+
+semantics of tense can be applied. The ground is the present, and the history is its representation.
+
+CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
+
+a growing block, and it does not leave past truths ungrounded. The formal semantics (Definition
+
+17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read as tensed —
+
+φ was the case at σ′ — and carries no commitment to existing past stages.
+
+
+
+The cost should be stated. Past-tensed properties do not supervene on the present’s categorical
+
+physical configuration, since two present states could agree in every categorical respect while
+
+differing in their pasts. This is the familiar objection that Lucretian properties “cheat” (Sider
+
+2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent grounds:
+
+records are evidence rather than grounds, and truths about the past outrun what is encoded. If past
+
+truths supervened on present categorical structure, then losing a record would change what happened,
+
+and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy argument
+
+of §3.4: the economy claimed there is unification of the arrows of time under one mechanism, not
+
+parsimony of ontology, and the primitive properties posited here count against the latter. Because
+
+past-tensed properties are acquired through generation rather than consulted by it, the cost is
+
+confined to the account of past truths and does not reach the dynamics (§12.2). CTGP therefore does
+
+not eliminate past facts; it takes truths about what actually occurred to be grounded in irreducible
+
+past-tensed properties of what presently exists. The ontology is leaner than eternalism in what
+
+exists, not in what is fundamental.
+
+
+
+5.2.2 Conservation, Organization, and Recoverability
+
+
+
+CTGP distinguishes four separate concepts that are often conflated:
+
+
+
+    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
+
+    through lawful temporal and generative progression. In general relativity this continuity is
+
+    underwritten by local conservation laws, ∇μTμν = 0; global conserved quantities follow, by
+
+    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
+
+    that physical existence disappears when a state ceases to be present.
+
+
+
+    (ii) Conservation of information. Information may persist in transformed or distributed forms
+
+    even when no localized or practically recoverable record remains. Questions regarding the
+
+    ultimate conservation of information depend upon the relevant physical domain and remain
 
     distinct from questions of record formation.
 
@@ -86,11 +164,11 @@ Within the emergent geometric regime, the generative ordering is represented by 
 
 and adds no dynamics to general relativity, which is used without modification; the “σ-generation
 
-law” names whatever pre-geometric physics realizes the ordering, not a modification of GR.
+law” names whatever pre-geometric physics realizes the ordering, not a modification of GR. Higher-
 
-Higher-level effective laws — including classical spacetime dynamics, relativistic causal structure,
+level effective laws — including classical spacetime dynamics, relativistic causal structure, and
 
-and low-energy field behavior — emerge progressively as physical conditions permit their stable
+low-energy field behavior — emerge progressively as physical conditions permit their stable
 
 realization. CTGP is therefore never lawless at any generative stage of the universe; the Planck
 
@@ -275,67 +353,3 @@ Definition (Generative present). For each event p, let the cosmological time be
 
 
 where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
-
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
-
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
-
-function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
-
-A.3.1).
-
-
-
-By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
-
-continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
-
-every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
-
-Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
-
-so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
-
-time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
-
-of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
-
-differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
-
-stays globally well defined through structure formation. At such points the level sets are achronal
-
-topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
-
-differentiable almost everywhere, and statements that use the unit normal of the foliation hold
-
-wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
-
-solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
-
-description breaks down while the present defined by τ does not (§11.4).
-
-
-
-Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
-
-surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
-
-domain of dependence is D⁺(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
-
-or after a level set meets that level set, and nothing outside it can influence what comes after it.
-
-The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
-
-toward the past along every inextendible causal curve and increases strictly and continuously along
-
-it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
-
-otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
-
-causal curve passes beyond it. A worldline that ends at a black-hole singularity typically has
-
-bounded τ, so in a universe containing black holes later level sets are not met by it and are future
-
-Cauchy surfaces without being Cauchy surfaces. This is the geometric condition that generation
-
-requires, and the geometry requires nothing more: a system whose worldline has ended at a

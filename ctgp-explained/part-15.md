@@ -1,6 +1,98 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 26 (1,787 words)
+Part 15 of 62 (1,790 words)
+
+than the horizon.
+
+
+
+Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
+
+local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
+
+Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
+
+kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
+
+condition is imposed instead, the generation flow is repelled from density peaks within a light-
+
+crossing time and forms caustics. □
+
+
+
+11.3 Soft Completions
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
+
+∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
+
+constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
+
+requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
+
+constraint by a stable-sign preferred norm,
+
+
+
+        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
+
+
+
+with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
+
+sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
+
+absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
+
+opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
+
+depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
+
+term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
+
+= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an
+
+integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of the
+
+exact constraint, as in ghost condensation (Arkani-Hamed et al. 2004).
+
+
+
+Theorem 11.4 (Static rate uniformity). Let the σ-sector be shift-symmetric, S_σ = ∫√(−g) P(X, T)
+
+d⁴x, with T_{μν} depending only on metric and matter fields. Consider a static, asymptotically flat
+
+configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever it is supported. Then
+
+∇φ ≡ 0.
+
+
+
+Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
+
+make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
+
+integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
+
+integrand is non-negative, so ∇φ = 0. □
+
+
+
+Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
+
+with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
+
+excluded for the entire class.
+
+
+
+Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
+
+norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
 
 epoch with background norm X₁ is stable only if
 
@@ -128,15 +220,15 @@ and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradi
 
 by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
 
-generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for
+generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
 
-density-weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or
+weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
 
-runaway. Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by
+Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
 
-the low multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and
+multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
 
-Kamionkowski 2008).
+2008).
 
 
 
@@ -249,95 +341,3 @@ Principle (§4.5), not as experimental evidence.
 Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
 
 bearing on it must come either from constraints the ontology places on which physics is possible
-
-(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
-
-indirectly on the ontology.
-
-
-
-12.2 The Generability Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
-
-the same demands on what that content can be. If only the present exists, each new state must be
-
-producible from the current one alone: the fundamental dynamics must admit a generative initial-
-
-value formulation relative to the existing present, with no dependence on future boundary data and
-
-no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
-
-such requirement. A block universe can contain initial-value laws, but it can equally contain laws
-
-with future boundary conditions, final-state constraints, or self-consistency conditions on closed
-
-causal loops.
-
-
-
-Let G denote the proposition that the fundamental laws are generable in this sense. Because
-
-generability is part of what CTGP means by presentism, a confirmed failure of G would directly
-
-contradict the ontology, whereas eternalism merely permits generable laws. Finding that our best
-
-theories admit generative initial-value formulations is therefore evidence the ontology could have
-
-failed and did not.
-
-
-
-The criterion stated precisely. Generability requires a state S_σ on each level set and a law fixing
-
-the transition probabilities P(S_{σ′} | S_σ) for σ′ > σ — a point mass in the deterministic case —
-
-without reference to data on later level sets. Future dependence counts against generability only if
-
-no empirically equivalent formulation of this kind exists. Enlarging the state space is legitimate
-
-only if the added variables are physically instantiated on Σ_σ and have dynamics of their own, not
-
-if they are defined by reference to later data; without that restriction, any history could be made
-
-generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
-
-law with no legitimate generative formulation can. Conditioning a stochastic process on a later
-
-event of nonzero probability can, under suitable assumptions, yield a forward transition law through
-
-a Doob h-transform (Doob 1957). Consequently, the appearance of a future condition in one
-
-mathematical representation does not establish that the corresponding physical dynamics requires a
-
-future boundary condition as an independent input. Equally, the existence of a forward
-
-representation of the resulting probabilities does not, by itself, establish the physical adequacy
-
-of that representation as a fundamental generative law. In particular, equivalence of conditional
-
-trajectory probabilities need not establish equivalence under all admissible interventions or
-
-compatibility with the constraints of relativistic quantum dynamics. CTGP therefore distinguishes
-
-mathematical forward representability from physical generability. Neither, in turn, establishes
-
-ontological generation: generability is necessary for CTGP, but an eternalist model can contain
-
-generable laws. Where alternative formulations are operationally equivalent, their different
-
-ontological interpretations cannot be distinguished by those operational predictions alone. Global
-
-formulations do not count against generability when they are equivalent to a well-posed initial-
-
-value problem: general relativity can be derived from an action over spacetime, but its classical
-
-content is captured by the Cauchy problem of §7.
-
-
-
-Laws and the present. The phrase “from the current one alone” should be read ontologically. Since

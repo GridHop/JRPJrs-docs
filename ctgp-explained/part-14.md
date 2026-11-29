@@ -1,6 +1,98 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 14 of 26 (1,800 words)
+Part 14 of 62 (1,800 words)
+
+the constrained phase space of the Einstein–matter system. What exists is the physical configuration
+
+of fields and matter that this state describes. In pre-geometric contexts, the phrase should be read
+
+as “the present generation stage Σ_σ.”
+
+
+
+Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
+
+are generated” is to be interpreted as shorthand for “the present boundary advances continuously
+
+along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
+
+representation of this continuous flow, available only in the emergent geometric regime.” The
+
+fundamental process is the continuous propagation of generative flow; the hypersurface description
+
+is a representation that becomes available after geometry emerges. This reading applies globally and
+
+does not require case-by-case annotation at each occurrence.
+
+
+
+Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
+
+conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
+
+directional structure from which reality’s generative sequence is constituted. Classical causality
+
+consists of light cones and relativistic propagation: an effective representation that becomes valid
+
+only after spacetime geometry has emerged. Classical causal structure therefore emerges from deeper
+
+generative ordering encoded by σ and its induced causal relations. References to “causality” in
+
+discussions of the pre-geometric regime concern the fundamental layer; references to “causal
+
+structure” in the context of GR, FLRW cosmology, or observational predictions concern the classical
+
+layer.
+
+
+
+Effective-Regime Restriction Principle. All reconstruction theorems (HKM, Malament), temporal-
+
+function theorems (Geroch), Cauchy-foliation results (Bernal–Sánchez), and ADM formulations
+
+discussed in CTGP apply only within the emergent geometric regime where classical spacetime is a
+
+valid continuum approximation (ρ ≪ ρ_P). None of these constructions are claimed to be fundamental.
+
+Their role within CTGP is to establish that, once geometry has emerged, a well-defined foliation
+
+structure is guaranteed by causal geometry alone — not to assert that geometry is prior to
+
+causality. This restriction applies universally to §§6, 7, 8, 9, and their subsections. The pre-
+
+geometric regime is governed by the minimal generative structure (σ, C) specified by the Fundamental
+
+Ontological Hierarchy (§10.3) and the Pre-Geometric Minimal Ontology below; the geometric machinery
+
+enters only after the transition described in §9.2.
+
+
+
+Proper-Time Qualification. Proper time presupposes a metric and is therefore not available as a
+
+concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
+
+cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
+
+time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
+
+be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
+
+correspondence, not a definition.
+
+
+
+Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
+
+dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
+
+defined through any geometric or material quantity; it is the ontological ground from which causal
+
+structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
+
+regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
+
+generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
 
 remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
 
@@ -8,9 +100,9 @@ representative of σ.
 
 
 
-Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of
+Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
 
-what is fundamental in CTGP is:
+fundamental in CTGP is:
 
 
 
@@ -255,95 +347,3 @@ fine-tuned to at least one part in 10²² initially or has already driven the fo
 And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
 
 so that alignment of the generation flow with matter survives only on scales comparable to or larger
-
-than the horizon.
-
-
-
-Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
-
-local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
-
-Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
-
-kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
-
-condition is imposed instead, the generation flow is repelled from density peaks within a light-
-
-crossing time and forms caustics. □
-
-
-
-11.3 Soft Completions
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
-
-∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
-
-constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
-
-requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
-
-constraint by a stable-sign preferred norm,
-
-
-
-        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
-
-
-
-with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
-
-sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
-
-absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
-
-opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
-
-depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
-
-term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
-
-= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an
-
-integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of the
-
-exact constraint, as in ghost condensation (Arkani-Hamed et al. 2004).
-
-
-
-Theorem 11.4 (Static rate uniformity). Let the σ-sector be shift-symmetric, S_σ = ∫√(−g) P(X, T)
-
-d⁴x, with T_{μν} depending only on metric and matter fields. Consider a static, asymptotically flat
-
-configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever it is supported. Then
-
-∇φ ≡ 0.
-
-
-
-Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
-
-make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
-
-integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
-
-integrand is non-negative, so ∇φ = 0. □
-
-
-
-Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
-
-with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
-
-excluded for the entire class.
-
-
-
-Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
-
-norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an

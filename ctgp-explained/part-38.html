@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 38 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 38 of 62 · 1,791 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav><main class="source"><div>the collapse region shrinks. For a massless field and h_ℓ(x) = ℓ^{−4} χ(x/ℓ), substituting k → k/ℓ</div>
+<div>gives ΔP(h_ℓ) = ℓ^{−3} ΔP(χ) at fixed σ, while the vacuum variance of φ(h_ℓ) scales as ℓ^{−2}. At a</div>
+<div>fixed ratio ε of σ to the vacuum spread of φ(h_ℓ), the energy injected per collapse is therefore</div>
+<div>proportional to ħc/(ε² ℓ). Part (d) gives the corresponding local statement on a curved background.</div>
+<div>&nbsp;</div>
+<div>In the numerical checks (Appendix C.1, items C1 and C2), the Kraus integral and the Gaussian mixture</div>
+<div>of kicks both reproduce the multiplier exp(−(a − a′)²/(8σ²)), to 2.4 × 10⁻¹⁴ and 7.8 × 10⁻¹⁶. For a</div>
+<div>particle with an anharmonic potential, the energy increment is ħ²/(8mσ²) to twelve digits, in the</div>
+<div>ground state and in a random state alike. On a lattice field, the double-commutator and Fourier</div>
+<div>expressions agree to 5 × 10⁻¹⁶. For a massive field in 1 + 1 dimensions, under a boost of rapidity</div>
+<div>0.5, ΔP transforms as a four-vector to 1.3 × 10⁻¹⁶.</div>
+<div>&nbsp;</div>
+<div>Q13.9 Algebra Preservation: A Sufficient Condition for No-Signaling</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The proofs of Theorems 13.9(b) and 13.13(b) use the free field only to show that a certain algebra</div>
+<div>of observables is carried into itself by the operations between the one being tested and the</div>
+<div>targets. That structure can be isolated, and it does not depend on central commutators.</div>
+<div>&nbsp;</div>
+<div>Theorem 13.17 (No-signaling by algebra preservation). Let ω be a normal state on B(H), and let o_1,</div>
+<div>…, o_n be operations performed in this order, each a normal instrument I_m with a standard Borel</div>
+<div>outcome space (Ω_m, 𝔉_m). Write I_m*(Δ) for the Heisenberg dual of I_m(Δ) and N_m* = I_m*(Ω_m) for</div>
+<div>the dual of its unread channel. For a set X of target operations and Borel sets Δ_x, x ∈ X, the</div>
+<div>unconditioned joint probability of the target outcomes is</div>
+<div>&nbsp;</div>
+<div>        P(Δ_x : x ∈ X) = ω(T_1*(T_2*(⋯ T_n*(1) ⋯))),</div>
+<div>&nbsp;</div>
+<div>where T_m* = I_m*(Δ_m) if m ∈ X and T_m* = N_m* otherwise, so that the outcomes of all non-target</div>
+<div>operations are summed over rather than conditioned on. Fix a non-target operation j, and suppose</div>
+<div>there is a linear subspace 𝔐 ⊆ B(H) containing 1 such that:</div>
+<div>&nbsp;</div>
+<div>    (i) I_x*(Δ)(𝔐) ⊆ 𝔐 for every target operation x performed after j and every Δ;</div>
+<div>&nbsp;</div>
+<div>    (ii) N_k*(𝔐) ⊆ 𝔐 for every non-target operation k ≠ j performed after j;</div>
+<div>&nbsp;</div>
+<div>    (iii) N_j*(B) = B for every B ∈ 𝔐.</div>
+<div>&nbsp;</div>
+<div>Then the joint law of the target outcomes is the same whether j is performed, omitted, or replaced</div>
+<div>by any other operation satisfying (iii). Condition (iii) holds in particular whenever j has Kraus</div>
+<div>operators in the commutant 𝔐′, and operations performed before j are unrestricted.</div>
+<div>&nbsp;</div>
+<div>Proof. Let j be the m-th operation and set B = T_{m+1}*(⋯ T_n*(1) ⋯). Starting from 1 ∈ 𝔐 and</div>
+<div>applying the maps T_n*, …, T_{m+1}* in turn, conditions (i) and (ii) keep every intermediate</div>
+<div>operator in 𝔐, so B ∈ 𝔐. By (iii), T_j*(B) = N_j*(B) = B, which is the value obtained when j is</div>
+<div>omitted, and the same holds for any replacement satisfying (iii). The remaining maps T_{m−1}*, …,</div>
+<div>T_1* and the state ω are unchanged. If K_y ∈ 𝔐′ for almost every outcome y of j, then N_j*(B) = ∫</div>
+<div>K_y† B K_y dν(y) = B ∫ K_y† K_y dν(y) = B. □</div>
+<div>&nbsp;</div>
+<div>Corollary 13.18 (Random local automorphisms). Suppose that every unread non-target operation k</div>
+<div>performed after j is an average of automorphisms, N_k*(B) = ∫ U_k(t)* B U_k(t) dμ_k(t) with</div>
+<div>unitaries U_k(t) and a probability measure μ_k, and that 𝔐 is σ-weakly closed and mapped into itself</div>
+<div>by B ↦ U_k(t)* B U_k(t) for μ_k-almost every t. Then (ii) holds. For a free field, Gaussian</div>
+<div>collapses and random displacements are of this form with U_k(t) = e^{−itφ(hₖ)} or W(h), each of</div>
+<div>which multiplies every Weyl operator by a phase. They therefore preserve the von Neumann algebra 𝔐_X</div>
+<div>generated by { W(g) : g ∈ V_X }, for every target set X, and Theorem 13.17 gives Theorem 13.13(b)</div>
+<div>for these operations.</div>
+<div>&nbsp;</div>
+<div>Proof. A weak integral of a bounded measurable family in a σ-weakly closed subspace lies in that</div>
+<div>subspace, since a normal functional that vanishes on the subspace vanishes on every member of the</div>
+<div>family and hence on the integral. □</div>
+<div>&nbsp;</div>
+<div>The theorem locates the role of relativistic causality exactly. Microcausality supplies (iii): if 𝔐</div>
+<div>is generated by observables localized in the target regions and j is localized in a region causally</div>
+<div>separated from all of them, the Kraus operators of j commute with 𝔐. It does not supply (ii), which</div>
+<div>is a condition on the composed dynamics of the intervening operations. Example 13.10 is a case in</div>
+<div>which (ii) fails. The unread Lüders instrument at C maps W(s f_B) to W(s f_B) G(φ(f_C)) for a non-</div>
+<div>constant function G, which lies outside the algebra generated by W(s f_B), and Alice can then signal</div>
+<div>to Bob. Microcausality alone therefore does not exclude Sorkin-type signaling. What must be</div>
+<div>controlled is closure of a target algebra under the composed intervening operations. The theorem</div>
+<div>also concerns unconditioned statistics only: conditioning on the outcome of an intervening operation</div>
+<div>is not covered, and in general it can reveal what was done at j. Its scope is that of a sufficient</div>
+<div>condition. It shows that one particular unread operation cannot influence the unconditioned target</div>
+<div>statistics; it does not cover protocols in which later operations are chosen according to earlier</div>
+<div>outcomes, and it is not a theorem about every relativistic signaling protocol. Its operational</div>
+<div>reading depends on identifying correctly where each operation is localized and which regions are</div>
+<div>causally separated, and for interacting fields its hypotheses must be verified for physically</div>
+<div>realizable instruments before it yields any conclusion.</div>
+<div>&nbsp;</div>
+<div>Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with</div>
+<div>A an interacting local observable, does not in general map a target algebra into itself, and the</div>
+<div>problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling</div>
+<div>a probe to the field in a compact region are natural candidates, because their causal properties are</div>
+<div>controlled by the coupled dynamics (Fewster &amp; Verch 2020). An operationally causal measurement</div>
+<div>scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical</div>
+<div>mechanism.</div>
+<div>&nbsp;</div>
+<div>Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-</div>
+<div>interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest</div>
+<div>nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions</div>
+<div>(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed</div>
+<div>operations, including an intermediate operation in Sorkin’s configuration, with a deliberately</div>
+<div>inadmissible instrument as a negative control. Such a calculation establishes a result to the order</div>
+<div>computed. It is not an existence theorem for interacting quantum field theory in four dimensions.</div>
+<div>&nbsp;</div>
+<div>Q13.10 Randomly Located Collapses</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the</div>
+<div>law choose the locations, with a distribution that refers to no coordinates or foliation. This</div>
+<div>subsection carries out that step on a fixed globally hyperbolic background, proves what survives</div>
+<div>exactly, and identifies the two places where the construction meets obstructions.</div>
+<div>&nbsp;</div>
+<div>Definition 13.20 (Poisson collapse network). Fix the free field of §13.6 on a globally hyperbolic</div>
+<div>spacetime (M, g), in a quasi-free state such as the vacuum or another quasi-free Hadamard state. Fix</div>
+<div>a Borel set D ⊆ M of finite four-volume, an intensity λ &gt; 0, a width σ &gt; 0, and a smearing rule x ↦</div>
+<div>h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,</div>
+<div>continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ</div>
+<div>on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent</div>
+<div>Poisson variables whose means are λ times the four-volumes of the sets (Last &amp; Penrose 2017). A</div>
+<div>realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x₁}, …, O_{xₙ} are causally</div>
+<div>orderable in the sense of Definition 13.8. At each center of an admissible configuration a Gaussian</div>
+<div>collapse of φ(h_{xᵢ}) with width σ occurs (Proposition 13.12), in any order compatible with the</div>
+<div>causal order of the regions. The realized history is the finite marked configuration {(x_i, y_i)} of</div>
+<div>centers and outcomes.</div>
+<div>&nbsp;</div>
+<div>The location of each collapse is fixed by the law, independently of the field state; only its</div>
+<div>outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a</div>
+<div>Poisson process independently with probability p yields a Poisson process of intensity pλ.</div>
+<div>&nbsp;</div>
+<div>Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20</div>
+<div>defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define</div>
+<div>the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full</div>
+<div>Poisson configuration space. Within that scope:</div>
+<div>&nbsp;</div>
+<div>    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law</div>
+<div>    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,</div>
+<div>    and it depends measurably on ξ.</div>
+<div>&nbsp;</div>
+<div>    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of</div>
+<div>    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the</div>
+<div>    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on</div>
+<div>    𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.</div>
+<div>&nbsp;</div>
+<div>    (c) *Conditional no-signaling.* For an admissible ξ and any set Y of its collapses, the</div>
+<div>    unconditioned joint law of the outcomes in Y is unchanged by any operation j whose Kraus</div>
+<div>    operators commute with every W(g), g in the span of the h_y with y ∈ Y. This holds in particular</div>
+<div>    for every Weyl-diagonal operation localized in a region causally separated from all the regions</div>
+<div>    O_y, y ∈ Y.</div>
+<div>&nbsp;</div>
+<div>    (d) *Covariance of the law.* Let ψ be a time-orientation-preserving isometry of (M, g) with ψ(D)</div>
+<div>    = D, and suppose the smearing rule is ψ-covariant, h_{ψ(x)} = h_x ∘ ψ^{−1}. Then transforming</div>
+<div>    the field state by ψ transforms the joint law of centers and outcomes by ψ. This is covariance</div>
+<div>    of the law. A realized configuration is not ψ-invariant.</div>
+<div>&nbsp;</div>
+<div>    (e) *Incremental sampling of the locations.* For disjoint Borel sets D_1, D_2 ⊆ D, the</div>
+<div>    configurations Ξ ∩ D_1 and Ξ ∩ D_2 are independent, so the centers in each newly generated</div>
+<div>    region can be drawn from that region alone, without reference to later regions. This concerns</div>
+<div>    the locations only. It does not show that the quantum-state updates can be carried out</div>
+<div>    generatively along a succession of cosmic-time presents, particularly when collapse regions</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav></body></html>

@@ -1,309 +1,363 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 26 (1,456 words)
+Part 26 of 62 (1,797 words)
 
-point does a photon carry a preserved fragment of the source stage forward as an existing past
+recent entries of L(ω) together with the law: if Had(σ_{n−1}, [Ψ]) and Had(σ_{n−1} → σ_n, k) belong
 
-object.
+to L(ω), then S_{σₙ} = [F_k W Ψ]. At the initial stage σ_0, L is empty and S_{σ₀} is an initial
 
+condition not fixed by L.
 
 
-E.3 The Event’s Reality Did Not Depend on Being Observed
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Proof. Definitions 4.2 and 4.6. □
 
 
 
-The independence of the event from its observation is CTGP-consistent: the collapse was a generative
+Proposition 4.11 is a consistency condition, not a dependence of the dynamics on L. Both S_{σₙ} and
 
-stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
+ΔL are outputs of the same transition, and L does not select k. Reconstructing S from L uses the
 
-channels, emitted under different source conditions, arrived in the order and with the separation
+law; reconstructing earlier states uses the initial-state entry Had(σ_0, [Ψ_{σ₀}]) as well.
 
-that source physics dictates. An observation-constituted event would owe no such debt to stellar-
 
-interior physics that had, on that view, never occurred.
 
+The non-supervenience thesis (C-c) says that a present state does not fix its past. Under presentism
 
+the initial stage is a past stage like any other, so the past includes the initial state. Two senses
 
-The claim that distant events are not real until observed is not a position any serious
+of non-supervenience should therefore be distinguished. The weak sense fixes the initial state and
 
-interpretation holds, and refuting it carries little weight. The live alternatives are eternalism
+asks whether different event sequences can end in the same present. The strong sense asks whether
 
-and the growing block, neither of which this argument touches.
+the present state fixes the complete past, including the initial state.
 
 
 
-E.4 What “Cosmic Receipts” May and May Not Mean
+Proposition 4.12 (Strong non-supervenience for invertible laws). Suppose W is unitary and every F_k
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+is invertible on H_{phys}. Then for every n ≥ 1, every present ray [Φ] in H_{phys}, and every
 
+sequence ω ∈ 𝒦^n, there is exactly one initial ray [Ψ_{σ₀}], depending on ω, from which ω has
 
+nonzero probability and ends at [Φ]. Consequently, across possible initial conditions, every present
 
-The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
+ray can be reached along every finite event sequence, and the complete past, including the initial
 
-repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
+condition, is not a function of the present state. The proposition does not assert that a single
 
+fixed initial state reaches a given present ray along every event sequence.
 
 
-Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
 
-organization whose structure is a lawful transformation of an earlier organization that no longer
+Proof. Define Ψ_{σ₀} ∝ (F_{kₙ} W ⋯ F_{k₁} W)^{−1} Φ, which exists because each factor is invertible.
 
-exists. Some consequences stay organized as records; others become distributed and effectively
+Running ω forward from this state returns a vector proportional to Φ, and each transition
 
-unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
+probability is nonzero because an invertible operator annihilates no nonzero vector. Any other
 
+initial ray reaching [Φ] along ω is mapped to the same ray by the invertible product, so it
 
+coincides with this one. □
 
-Stated carefully, the metaphor says this: the present carries forward organized consequences from
 
-which earlier stages can be reconstructed, because the transformations were lawful and partially
 
-information-preserving. The universe does not keep books. The universe is the current page, written
+Proposition 4.13 (Weak non-supervenience in a special regime). In the model of Part VII with sharp
 
-by the previous page, with the previous page gone.
+flashes (s → 0) and no hopping (J = 0), there exist an initial state and two distinct histories ω ≠
 
+ω* ∈ ℋ_2 that end in the same present ray.
 
 
-E.5 Co-presence: What Is Entailed and What Is Selected
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Proof. Proposition 8.1. □
 
 
 
-The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+In the model of Part VII with finite width s > 0 and hit probability λ < 1, every Kraus operator is
 
-one of which is contested.
+invertible (§7.2), so Proposition 4.12 applies: for all such parameter values, the complete past is
 
+not fixed by the present state, in the strong sense. Weak non-supervenience is established in the
 
+special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
 
-E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
 
+(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
 
+condition is one more fact about the past.
 
-If the collapse was generated at all, the stage it belonged to was generated — and generation is not
 
-selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
 
-collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+----------------------------------------------------------------------------------------------------
 
-incoherent rather than merely unsupported.
+Q5. The Criteria
 
+----------------------------------------------------------------------------------------------------
 
 
-The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
 
-then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+Q5.1 The Determinacy Criterion (Task T1)
 
-the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
 
-hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
 
-still being carried forward — so its reality is independently attested, not inferred from the
+Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
 
-supernova.
+determinate propositions fall into three tiers.
 
 
 
-This follows from Postulate 1 together with the reality of the event. It does not require the
+    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
 
-supernova’s light, and it is not something the light could have established.
+    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴, k) ∈
 
+    L_σ. Boolean combinations of Tier 1 propositions are determinate.
 
 
-E.5.2 Which Earth-Stage It Was Requires the Foliation
 
+    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
 
+    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
 
-What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
 
-cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
 
-pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
+    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
 
-subtraction, and the subtraction requires a slicing.
+    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
 
+    otherwise has no determinate truth value.
 
 
-The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
 
-an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
 
-roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+probabilities assigned by the kernel.
 
-and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
 
-nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
 
-division drawn above.
+Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
 
+events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
 
+fact about the wave function. This avoids the tails problem of collapse models: collapse never
 
-CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
+produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position
 
-cosmological time fixes which stages are co-present, and in our universe it approximately coincides
+determinate, but Tier 1 does not depend on exact eigenstates (Proposition 4.4). Tier 3 is included
 
-with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
+because sharp-property talk is common and because, in the sharp-flash limit, events do produce sharp
 
-does not select the foliation, and it could not. Presenting it as doing so would invite a
+values (§8.2).
 
-circularity objection against something the framework already supplies independently.
 
 
+Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
 
-E.5.3 The Placement
+propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
 
+is determinate in the frame-A description, with the same truth value, for every frame A.
 
 
-The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
 
-approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
+Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
 
-peculiar velocity and the relevant gravitational potential differences are small; cosmological time
+preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
 
-is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
+iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
 
 
 
-One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
+In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
 
-a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
+same proposition. What does occur is that one proposition takes different forms in different frames:
 
-is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
+a single-coordinate statement in frame A can be a statement about a correlation between two
 
-asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
+coordinates in frame B (§6.3). A different form is not a different fact.
 
-to, and that is a claim about the foliation. The figure also carries an observational spread of a
 
-few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova (Panagia
 
-1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc (Pietrzyński et al.
+Q5.2 Cross-Frame Identification (Task T2)
 
-2019), corresponds to about 162,000 light-years. None of the argument turns on which value is
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-correct.
 
 
+Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
 
-The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
+L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
 
-relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
+forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
 
-subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
+frame-A form of the effect of event k.
 
-and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
 
-which CTGP points, not a coincidence.
 
+Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
 
+propositions:
 
-It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
 
-terrestrial history falling well within the span of anatomically modern humans in Africa. This is
 
-co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
+        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
 
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
 
-generative stage.
 
+Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
 
+translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
 
-E.6 Against Retrofitting
+E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
 
-~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
 
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+present world, with the same realized history, iff
 
-detection was constrained by conditions at the source stage, whose consequences propagated through
 
-an unbroken chain of lawful transformations, with no point at which the chain could have been
 
-inserted after the fact. The present inherited the causal consequences of the past; it did not
+    (C1) *Same stage:* σ = τ.
 
-author them.
 
 
+    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
 
-E.7 What SN1987A Bears On
 
-~~~~~~~~~~~~~~~~~~~~~~~~~
 
+    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
 
 
-Claim                        | Does SN1987A bear on it?
 
------------------------------+---------------------------------------------------------------------
+Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
 
-“Only the local now is real” | Yes. A reconstructible distant event with a determinate σ-placement
+single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
 
-                             | is incompatible with a purely local-bubble ontology.
+and L^B = τ_B(L_σ).
 
-“There was no co-present     | Yes — by entailment (§E.5.1), not by measurement.
 
-distant state”               |
 
-“Distant events do not exist | Yes, but the target is not a position seriously held; low value.
+Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and L^B =
 
-until observed”              |
+τ_B(L_σ) = τ_B τ_A^{−1} τ_A(L_σ) = τ_{A→B}(L^A), which is (C3). (⇒) Given (C1)–(C3), define Ψ_σ =
 
-“Time cannot be compared     | Partially. The comparison is reconstructible and cross-validating
+R_A^{−1} ψ^A and L_σ = τ_A^{−1}(L^A). Then R_A Ψ_σ = ψ^A by construction, R_B Ψ_σ = V_{A→B} ψ^A ≐
 
-across space”                | given a foliation; the case cannot select the foliation.
+ψ^B by (C2), τ_A(L_σ) = L^A, and τ_B(L_σ) = τ_{A→B}(L^A) = L^B by (C3). □
 
-“The block universe is       | No. Nothing here discriminates between CTGP and eternalism.
 
-false”                       |
 
+The content of Theorem 5.6 is clearest when stated in terms of orbits.
 
 
-  Table E.2. The bearing of SN1987A on claims about time and co-presence.
 
+Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state Ω_σ
 
+= (S_σ, L_σ), its description orbit is
 
-E.8 Summary
 
-~~~~~~~~~~~
 
+        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
 
 
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
 
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
+Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
 
-stage; those messengers propagated as present-state configurations through every intervening stage;
+belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
 
-and their present organization is structured enough that the source stage can be reconstructed from
+orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
 
-it, consistently across independent channels. That a co-present terrestrial stage existed follows
+equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
 
-from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
+that admissible complete state.
 
-time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
 
-supernova does not.
 
+Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
 
+description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
 
-    The past is gone. Its consequences are here, organized well enough to read — and the reading is
+that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
 
-    nearly independent of reference frame, because we are nearly comoving.
+of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
 
+definition of the orbit. □
 
 
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
 
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
+Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
 
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
+not (C3); they describe different realized histories with the same present state. More precisely:
 
-the objection that the framework reads its own ontology into evidence that does not select for it.
 
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
 
-harder to dislodge.
+    (a) For complete histories, in which the initial condition counts as part of the past, such
+
+    pairs exist for every invertible law.
+
+
+
+    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
+
+    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
+
+
+
+Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
+
+initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
+
+profiles, since their transition propositions differ. Take the frame-A description of one and the
+
+frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
+
+to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
+
+
+
+Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
+
+presentism the initial condition is a past fact like any other, so this is the comparison relevant
+
+to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
+
+condition held fixed.
+
+
+
+Three levels of identity can now be distinguished, and the point at which interpretation enters can
+
+be located exactly.
+
+
+
+    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
+
+    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
+
+    is a mathematical relation between representations.
+
+
+
+    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
+
+    (Definition 5.11), so their probability laws and event records transform consistently (Theorem
+
+    5.12). This is a mathematical relation between laws.
+
+
+
+    *Ontological identity.* The two descriptions concern one realized present and one realized
+
+    history. Within the model, this is membership in one description orbit (Proposition 5.8).
+
+
+
+The first two levels are theorems. The step from orbit membership to ontological identity is not a
+
+theorem of quantum mechanics. It is the following interpretive thesis, which is what CTGP adds.
+
+

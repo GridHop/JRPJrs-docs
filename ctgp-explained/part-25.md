@@ -1,411 +1,345 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 26 (1,789 words)
+Part 25 of 62 (1,785 words)
 
-The argument against strong functionalism does not depend on the representation/instantiation
+of that quantity. In the model of Part VII, an event (i, j, d) is a flash centered on the separation
 
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
+d between particles i and j, with finite width s. Its occurrence does not make the proposition “the
 
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
+separation of i and j is d” true.
 
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
 
-substrate of either system, and it is unaffected by any question about what a simulating machine
 
-instantiates.
+Proposition 4.4 (Finite-width events do not create sharp values). Let F_k = Σ_r c_k(r) P(r) where
 
+{P(r)} is a complete family of orthogonal invariant projectors and c_k(r) ≠ 0 for every r. If,
 
+before the event, W Ψ_σ is not an eigenvector of a given P(r), then after the event Ψ_{σ′} is not an
 
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
+eigenvector of P(r) either.
 
-structural relations between events without thereby instantiating the intrinsic physical properties
 
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
 
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
+Proof. Since F_k is diagonal in the decomposition {P(r)} with nonzero coefficients, P(r′) Ψ_{σ′} ∝
 
-quantum states).
+c_k(r′) P(r′) W Ψ_σ is nonzero exactly when P(r′) W Ψ_σ is nonzero. The set of r′ with nonzero
 
+component is therefore unchanged by the event, and a vector is an eigenvector of P(r) (with
 
+eigenvalue 1 or 0) exactly when that set is {r} or omits r. □
 
-Three further claims should be kept apart here. The first is what the criterion denies: a system
 
-that represents another system's experience does not thereby have that experience. Experience is
 
-here understood to involve subject-relative registration — there being someone for whom the content
+So in the finite-width model the event is a Tier 1 fact, while the sharp-value proposition about
 
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
+separation remains without a determinate value (Tier 3 of §5.1). The sharp limit s → 0, in which
 
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is
+c_k(r) vanishes for r ≠ d, is the special case in which an event does produce a sharp value. This
 
-also available for report, attention, or behavioral control. The denial concerns representation
+distinction answers the objection that a flash ontology merely renames a measurement outcome: the
 
-only, and carries no implication about what the representing system may undergo on its own account.
+event is not the readout of a pre-existing value, and not the acquisition of a sharp one, but a
 
-The second concerns range: a conscious existence can only be aware of what can reach it, and what
+primitive occurrence whose probability the law fixes.
 
-can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces
 
-permit. Differently constituted systems therefore differ in their participatory capacities — in what
 
-they can receive, register, and enter into — and their experiential ranges, including the scope,
+Q4.4 The Complete Ontological State and the Truth Profile
 
-integration, persistence, and contents of awareness, are correspondingly not identical. These
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-constraints are specifiable in physical terms, whereas experiential range is not; the former
 
-constrains the latter without determining or revealing it. The criterion asserts the non-identity of
 
-ranges; it does not specify the content of any range, and it does not hold that experience is
+Definition 4.5 (Complete ontological state). The complete ontological state at stage σ is
 
-available only to non-digital substrates. The third concerns realization: within a shared
 
-experiential category, each experiencer instantiates that experience in a way particular to itself —
 
-a point holding between any two experiencers and implying nothing about substrate in particular.
+        Ω_σ = (S_σ, L_σ),
 
 
 
-D.5 Substrate-Sensitivity and the Mapping Problem
+where S_σ = [Ψ_σ] is the ray of the perspective-neutral state, and L_σ, the Lucretian truth profile,
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+is a set of past-tensed propositions of two kinds:
 
 
 
-CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
+    Had(σ″, [Ψ_{σ″}]), read “at stage σ″ the state was [Ψ_{σ″}]”, for σ″ < σ;
 
-necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
 
-substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
 
-and causally continues information — shape the character of experience. This is the mapping problem,
+    Had(σ″ → σ‴, k), read “in the generation of σ‴ from σ″, transition event k occurred”, for σ‴ ≤
 
-explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
+    σ.
 
-instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
 
-quale mapping. That mapping requires additional theoretical work.
 
+The second kind extends the stage-indexed properties Had(σ′, φ) of Parts I–IV (Definition 17.20) to
 
+transitions. This adds no commitment: a transition from σ″ to σ‴ is something that occurred, and the
 
-Three bridge principle options are available:
+present world can have been such that it occurred.
 
 
 
-• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
+Definition 4.6 (Truth-profile update). When the transition σ → σ′ realizes event k,
 
-  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
 
-  CTGP's temporal ontology.
 
-• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
+        L_{σ′} = L_σ ∪ ΔL_{σ→σ′},     ΔL_{σ→σ′} = { Had(σ, [Ψ_σ]), Had(σ → σ′, k) }.
 
-  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
 
-  successor theory provides the specific mapping.
 
-• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
+The truths acquired in a transition are exactly two: the state that was present has become past, and
 
-  present-slice structure constrains — into macro-experiential properties. CTGP's physically
+the event that occurred in the transition is something that was the case. The initial condition is
 
-  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
+L_{σ₀} = ∅ and S_{σ₀} = [Ψ_{σ₀}].
 
-  roles.
 
 
+Q4.5 Admissible Histories
 
-CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
-mapping from the intrinsic properties of causally continuous, classicalized physical processes at
 
-Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
 
-question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
+The truth profile is not an arbitrary set of past-tensed propositions. It ranges over a space fixed
 
-and protopanpsychist composition — the framework constrains but does not decide between them.
+by the law.
 
 
 
-D.6 The Remaining Mapping Problem
+Histories, actuality, and futurity. Three uses of the word history must be kept apart, because the
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mathematics speaks of histories in a sense that carries no ontological commitment. The actual past
 
+history at a stage consists of the states and events that have occurred and are now past. Past
 
+stages do not continue to exist; truths about them are grounded in the present world’s Lucretian
 
-CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
+profile. The actual history through the present, where that phrase is needed, adds the presently
 
-experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
+existing state to its past; it does not mean that the present has already become past. An admissible
 
-the first but leaves the second partially open.
+history, by contrast, is a mathematical object: a possible sequence of events permitted by the law,
 
+an element of the probability space defined below. The set of admissible histories lists the
 
+alternatives the law permits. It does not represent alternative histories that exist side by side,
 
-The framework establishes that qualia occur only in ongoing, causally continuous physical processes
+and a probability measure on future trajectories describes possible continuations of the present,
 
-located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
+not an existing future.
 
-(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
 
-not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
 
-why a given neural pattern corresponds to the experience of red rather than blue).
+Within CTGP no state or event exists as future. Each state first exists as the present, and each
 
+realized transition becomes part of the actual past only after it has occurred. The actual past is
 
+therefore not a completed structure containing future events: it grows as successive presents are
 
-D.6.1 Scope of the Mapping Claim
+generated, without revision of what has occurred. What has occurred cannot later become something
 
+else (C-b), although records, memories, and evidence about it can change, which is the distinction
 
+between truth and recoverability (C-i). Only one history is ever realized. At each stage its actual
 
-CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
+past consists exclusively of events that have already occurred, and the other admissible histories
 
-problem. Its contribution is more limited.
+are possibilities represented by the law, not additional existing histories. When the text speaks of
 
+a complete history, completeness is relative to a specified finite stage, or to a trajectory used in
 
+probabilistic analysis; it never means that the future has occurred or exists tenselessly.
 
-The framework proposes:
 
 
+Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state Ψ_{σ₀}.
 
-    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
+Let
 
 
 
-    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
+        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ₀}) > 0 }
 
-    continuity, and classicalized dynamics);
 
 
+be the set of admissible histories of length n, the possible event sequences of nonzero probability.
 
-    (c) constraints on acceptable bridge theories.
+For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ₀}), and define its
 
+truth profile
 
 
-The framework does not derive a unique mapping from physical states to phenomenal states. Such a
 
-mapping would require additional psychophysical principles beyond those supplied by the current CTGP
+        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
 
-formalism.
 
 
+The admissible truth profiles and admissible complete states at stage σ_n are
 
-Consequently, CTGP should be understood as providing an ontological framework within which a
 
-consciousness theory might operate, rather than as a complete theory of consciousness itself.
 
+        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
 
 
-D.7 Empirical Implications
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
 
+to ℒ_n if and only if all of the following hold:
 
 
-CTGP's account of qualia generates several empirical implications, distinguishing it from purely
 
-abstract philosophy-of-mind positions:
+    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
 
+    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
 
+    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
 
-• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
 
-  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are
 
-  incompatible with CTGP's classicalization requirement. • Substrate signatures: if the physically
+    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
 
-  instantiated criterion is correct, there should in principle be signatures distinguishing
+    form Had(σ_{m−1} → σ_m, k).
 
-  genuinely qualia-capable processes from digital simulations, even when they are functionally
 
-  equivalent. Identifying such signatures is a research program, not a settled result. • Memory as
 
-  re-instantiation: CTGP suggests that memory recovery is best understood as re-instantiation of
+    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
 
-  patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the empirical finding
+    the form Had(σ_m, [Ψ]).
 
-  of memory reconsolidation — the fact that recalled memories are transiently labile and can be
 
-  modified by conditions at the time of recall.
 
+    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
 
 
-D.8 Pause Argument and Process Continuity
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and
 
+    Had(σ_{m−1} → σ_m, k), then F_k W Ψ ≠ 0 and the state proposition for σ_m is Had(σ_m, [F_k W
 
+    Ψ]); and, for the last event k_n, F_{kₙ} W Ψ ≠ 0 where [Ψ] is the state recorded for σ_{n−1}.
 
-A system whose physical processes are intermittently halted and resumed may report uninterrupted
 
-subjective continuity. From its internal perspective the process may appear continuous even though
 
-the underlying physical process is discontinuous. This suggests that experienced continuity does not
+    (e) *Past-stage restriction.* Every state proposition in L is indexed to a past stage σ_m with 0
 
-strictly track uninterrupted physical process continuity.
+    ≤ m ≤ n−1, and every transition proposition is indexed to a transition σ_{m−1} → σ_m with 1 ≤ m
 
+    ≤ n. Thus L contains no state proposition about the present stage σ_n and no proposition of
 
+    either kind about any later stage.
 
-Within CTGP, this distinction is taken to support the view that the physical instantiation of
 
-processes—rather than their abstract functional structure alone—plays a role in determining whether
 
-experience occurs. The framework does not claim that all paused systems lack experience; instead,
+When these hold, the history ω with L = L(ω) is unique. Moreover, admissible profiles are nested: if
 
-the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
+ω ∈ ℋ_n and ω|m is its initial segment of length m ≤ n, then L(ω|m) ⊆ L(ω).
 
-nature of a process’s physical unfolding, including its causal continuity, may be relevant to
 
-whether it is associated with experience.
 
+Proof. (⇒) Each condition holds by construction of L(ω) and the definition of ℋ_n. (⇐) By (a),
 
+reading off the event proposition for each transition gives a unique sequence ω = (k_1, …, k_n). By
 
-D.9 Process Continuity vs. Experienced Continuity
+(c) and (d), induction on m shows that the state proposition for σ_m is Had(σ_m, [Ψ_m(ω)]) and that
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+each factor of Pr(ω | Ψ_{σ₀}) is nonzero, so ω ∈ ℋ_n. By (o), every element of L is a state or
 
+transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
 
+its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
 
-This section contrasts process continuity with experienced continuity. A thought experiment in which
+exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
 
-a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
+ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
 
-guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
+defining L(ω). □
 
-arise from representational mechanisms even when physical becoming is intermittent.
 
 
+Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
 
-CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
+permitted forms only, exactly one realized event per transition, state propositions only about past
 
-present edge Σ_σ—may be required for processes to be associated with experience. This argument does
+stages and consistent with the law, no incompatible state assignments, preservation of acquired
 
-not prove that paused systems lack experience; rather, it underscores the open question of how the
+truths, and no claim that an unrealized future event has occurred. The restriction of state
 
-continuity of physical processes relates to phenomenal experience.
+propositions to past stages matters: the present state is part of S, not of the past-tensed profile
 
+L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
 
+other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
 
-----------------------------------------------------------------------------------------------------
+consistent interpretation of the model’s realized histories. It does not establish that Lucretian
 
-Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
+properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
 
-----------------------------------------------------------------------------------------------------
+coherent.
 
 
 
-SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
+Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
 
-Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
 
-block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
 
-law be generable from the present (§12.2). The role of the supernova here is narrower and still
+Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
 
-worth filling: it shows that CTGP’s account of access to the past — never retrieval, only
+= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
 
-inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.
 
 
+Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
 
-E.1 Distant Is Not the Same as Spacelike
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
 
+denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
 
-This distinction is stated first, because every confusion about the case descends from conflating
+a random variable. Then for every admissible Ω_σ,
 
-the two. The interval between two events is not classified by spatial distance alone. A signal that
 
-crosses between them disqualifies the pair from being spacelike, however far apart they are.
 
+        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
 
 
-Pair of events          | Interval                                    | Significance for CTGP
 
-------------------------+---------------------------------------------+----------------------------
+Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
 
-Collapse → photon       | Null                                        | Ordinary causal propagation
+on the preceding state (Proposition 4.9); the full trajectory measure is determined by its finite
 
-detection (1987)        |                                             |
+segments. □
 
-Collapse → neutrino     | Essentially null (ultrarelativistic;        | Ordinary causal propagation
 
-detection               | strictly timelike, since neutrinos are      |
 
-                        | massive)                                    |
+The measure in Corollary 4.10 is a probability measure over possible continuations of the present
 
-Collapse →              | Spacelike                                   | Requires a foliation to
+state. Defining it does not presuppose that any future trajectory exists: exactly one continuation
 
-contemporaneous Earth-  |                                             | define “contemporaneous”
+becomes actual, event by event, as the corresponding transitions occur.
 
-state                   |                                             |
 
-1987 detection → Earth  | Timelike                                    | Ordinary causal succession
 
-now                     |                                             |
+Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
 
+past being ontologically definite (L is determinate), the past being recoverable from present
 
+physical information (a matter of what S encodes, §5.5), and the past having further causal
 
-  Table E.1. Interval classification of the event pairs relevant to SN1987A.
+influence (it has none beyond what S carries). The first does not entail either of the others. L is
 
+part of the complete ontology but not a dynamical variable, so generability’s restriction on
 
+enlarging the state space (C-f) is not triggered: L does not enlarge the space on which the law
 
-The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
+acts.
 
-inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
 
-simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
 
-with us; §E.5 concerns that pair alone.
-
-
-
-E.2 The Event in CTGP’s Tenses
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
-
-collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
-
-hours.
-
-
-
-The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
-
-core immediately and escaped; the shock required additional hours to traverse the envelope and break
-
-out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
-
-indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
-
-description is as follows.
-
-
-
-• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
-
-• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
-
-  field configurations, in unbroken causal continuity.
-
-• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
-
-  present-state field whose organization is a lawful transformation of the organization the source
-
-  had when the source was present.
-
-• There is no retrieval across time. There is only inheritance within the present.
-
-
-
-None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
-
-state → radiation state → later radiation state → detector state relates two adjacent stages, and at
-
-every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+Proposition 4.11 (Accuracy). For n ≥ 1 and ω ∈ ℋ_n, the present state is fixed by the two most

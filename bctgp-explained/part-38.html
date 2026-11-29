@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 38 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 38 of 66 · 1,790 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav><main class="source"><div>information is 0 bits in one case and 1 bit in the other. □</div>
+<div>&nbsp;</div>
+<div>Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman</div>
+<div>&amp; Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master</div>
+<div>equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every</div>
+<div>density operator on every hypersurface and still disagree about the probabilities of the realized</div>
+<div>histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology</div>
+<div>therefore needs a consistency theorem at the level of realized histories, not only at the level of</div>
+<div>states.</div>
+<div>&nbsp;</div>
+<div>Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The following theorem is a finite-dimensional analogue of the required relativistic result. Events</div>
+<div>occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;</div>
+<div>a foliation is any way of advancing through the slots consistently with that order.</div>
+<div>&nbsp;</div>
+<div>Definition 13.3 (Causally local event structure). A causally local event structure consists of a</div>
+<div>finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with</div>
+<div>initial state Ψ_0, and for each slot x an instrument {K^x_a : a ∈ A_x} on H, such that for every</div>
+<div>pair of incomparable (spacelike) slots x and y, every K^x_a commutes with every K^y_b. A foliation</div>
+<div>is a linear extension λ = (x_1, …, x_N) of ≺; its successive initial segments {x_1, …, x_j} are the</div>
+<div>regions to the past of its successive hypersurfaces. For an outcome assignment α = (a_x)_{x∈E}, set</div>
+<div>&nbsp;</div>
+<div>        v_λ(α) = K^{xN}_{axN} ⋯ K^{x₁}_{ax₁} Ψ_0,     P_λ(α) = ‖v_λ(α)‖².</div>
+<div>&nbsp;</div>
+<div>Theorem 13.4 (Realized-history consistency). In a causally local event structure:</div>
+<div>&nbsp;</div>
+<div>    (a) *Foliation independence.* v_λ(α) does not depend on the foliation λ. Hence the probability</div>
+<div>    of every complete event history, P(α) = P_λ(α), and the corresponding final state are foliation-</div>
+<div>    independent, and Σ_α P(α) = 1.</div>
+<div>&nbsp;</div>
+<div>    (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some</div>
+<div>    hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and</div>
+<div>    the conditional state on the hypersurface bounding I are the same for every foliation of I, and</div>
+<div>    they do not depend on the instruments at slots outside I.</div>
+<div>&nbsp;</div>
+<div>    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,</div>
+<div>    the marginal law of the outcomes in X depends only on the instruments in its predecessor set</div>
+<div>    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally</div>
+<div>    relevant relativistic causal past of X requires additional physical assumptions, discussed after</div>
+<div>    Corollary 13.5.</div>
+<div>&nbsp;</div>
+<div>Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of</div>
+<div>adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position</div>
+<div>j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′</div>
+<div>in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable</div>
+<div>with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear</div>
+<div>extension that agrees with λ′ in one more position, and induction completes the argument. Each such</div>
+<div>transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows</div>
+<div>from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I</div>
+<div>extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives</div>
+<div>independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using</div>
+<div>completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply</div>
+<div>(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of</div>
+<div>α_I. □</div>
+<div>&nbsp;</div>
+<div>Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In</div>
+<div>a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.</div>
+<div>Then every event proposition about any order ideal has the same probability whether computed along</div>
+<div>λ* or along any other foliation. The realized assignment α is a single object, which different</div>
+<div>foliations merely order differently; once the truth profile indexes events by slot rather than by</div>
+<div>stage number, the complete profile after the whole region has been generated is the same set of</div>
+<div>propositions whichever foliation is taken as generative.</div>
+<div>&nbsp;</div>
+<div>Proof. Theorem 13.4(a)–(b). □</div>
+<div>&nbsp;</div>
+<div>Corollary 13.5 is established for finite event structures under the stated locality assumption, not</div>
+<div>for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s</div>
+<div>observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the</div>
+<div>commutation assumption of Definition 13.3, the choice of generative foliation has no empirical</div>
+<div>signature, and a single realized history can be represented on any family of hypersurfaces without</div>
+<div>multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense</div>
+<div>of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.</div>
+<div>&nbsp;</div>
+<div>Foliation-independent probabilities do not by themselves establish that any foliation is</div>
+<div>ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically</div>
+<div>invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s</div>
+<div>interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological</div>
+<div>reading of description orbits.</div>
+<div>&nbsp;</div>
+<div>The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork</div>
+<div>arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them</div>
+<div>assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the</div>
+<div>instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.</div>
+<div>But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to</div>
+<div>commute, the two orders assign history measures that differ by total-variation distance 0.165.</div>
+<div>&nbsp;</div>
+<div>Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a</div>
+<div>statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a</div>
+<div>designated predecessor set, not that relativistic operational no-signaling holds for arbitrary</div>
+<div>spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally</div>
+<div>relevant causal order. For idealized point-like slots it is. For extended regions, however, the</div>
+<div>transitive closure of “overlaps the causal future of” can relate two regions that are in fact</div>
+<div>spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin</div>
+<div>1993). A relativistic version of the theorem therefore needs a measurement framework in which</div>
+<div>operations localized in regions respect relativistic causality; frameworks of this kind exist in</div>
+<div>algebraic quantum field theory (Fewster &amp; Verch 2020; Bostelmann, Fewster &amp; Ruep 2021). The finite</div>
+<div>theorem is an analogue of the relativistic result, not that result itself.</div>
+<div>&nbsp;</div>
+<div>The relativistic target can now be stated precisely.</div>
+<div>&nbsp;</div>
+<div>Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-</div>
+<div>outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of</div>
+<div>completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized</div>
+<div>events between hypersurfaces, establish: (i) existence and normalization of the event-history</div>
+<div>measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in</div>
+<div>spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent</div>
+<div>restriction of event histories to overlapping regions; and (v) a well-defined single-outcome</div>
+<div>realization. Then prove that the probability of every common event-history proposition is</div>
+<div>independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth</div>
+<div>profile updates consistently from the realized history.</div>
+<div>&nbsp;</div>
+<div>Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7</div>
+<div>(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes</div>
+<div>its measurement-model version for finite networks of gapless detectors on a free relativistic field.</div>
+<div>The assumptions of the relativistic version must be made precise enough not to assume the</div>
+<div>conclusion.</div>
+<div>&nbsp;</div>
+<div>Q13.5 Toward the Relativistic Case: Countable Event Structures and the Remaining Assumptions</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>One step beyond Theorem 13.4 can be taken now: from finitely many event slots to countably many,</div>
+<div>provided every slot has only finitely many predecessors.</div>
+<div>&nbsp;</div>
+<div>Proposition 13.7 (Countable past-finite event structures). Let (E, ≺) be a countable partially</div>
+<div>ordered set in which every slot x has a finite predecessor set ↓x. Let H be a Hilbert space with</div>
+<div>initial state Ψ_0, and attach to each slot an instrument with finitely many outcomes and bounded</div>
+<div>Kraus operators, such that the Kraus operators of incomparable slots commute. Then:</div>
+<div>&nbsp;</div>
+<div>    (a) There is a unique probability measure P on the product σ-algebra of the space ∏_{x∈E} A_x of</div>
+<div>    complete outcome assignments (the σ-algebra generated by cylinder sets) whose marginal on every</div>
+<div>    finite order ideal I is the law P_I(α_I) = ‖v_I(α_I)‖² of Theorem 13.4.</div>
+<div>&nbsp;</div>
+<div>    (b) E admits generative orders, that is, enumerations x_1, x_2, … in which every initial segment</div>
+<div>    is an order ideal. Sequential generation along any generative order reproduces P, so P does not</div>
+<div>    depend on which generative order is chosen.</div>
+<div>&nbsp;</div>
+<div>    (c) For every finite set X ⊆ E, the marginal of P on X depends only on the instruments in the</div>
+<div>    finite predecessor set ↓X.</div>
+<div>&nbsp;</div>
+<div>Proof. Theorem 13.4 and its proof apply verbatim to bounded Kraus operators on an arbitrary Hilbert</div>
+<div>space, since they use only finite products of operators and the completeness relation. (a) If I ⊆ J</div>
+<div>are finite order ideals, I is an order ideal of the finite structure J, so by Theorem 13.4(b) the</div>
+<div>marginal of P_J on I is P_I. Every finite set X lies in the finite order ideal ↓X, and finite order</div>
+<div>ideals are closed under finite unions, so {P_I} is a consistent family indexed by a directed set</div>
+<div>that exhausts E. Since every A_x is finite, the Kolmogorov extension theorem yields a unique</div>
+<div>probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for k</div>
+<div>= 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order</div>
+<div>compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every</div>
+<div>initial segment is an order ideal, and every element is eventually listed. Sequential generation</div>
+<div>along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and</div>
+<div>hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of</div>
+<div>P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □</div>
+<div>&nbsp;</div>
+<div>Proposition 13.7 removes the finiteness of the event set while keeping discreteness: countably many</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav></body></html>

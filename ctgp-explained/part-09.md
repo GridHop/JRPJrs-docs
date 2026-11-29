@@ -1,6 +1,82 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 26 (1,794 words)
+Part 09 of 62 (1,794 words)
+
+is constant. Given σ, it transports λ along the generation flow from its value on an initial
+
+surface.
+
+
+
+The multiplier is physically meaningful. Variation with respect to the metric shows that, on the
+
+constraint surface, λ contributes the stress-energy T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ (Proposition 17.7): a
+
+pressureless fluid moving along the generation flow, with energy density proportional to λf. This is
+
+the structure of mimetic gravity (Chamseddine and Mukhanov 2013), in which such a component mimics
+
+cold dark matter; like any pressureless fluid, it develops caustics where its flow lines cross.
+
+
+
+CTGP sets λ = 0 on an initial surface. The propagation equation then keeps λ = 0 everywhere, the
+
+constraint sector contributes no stress-energy, and the Einstein–matter system is exactly that of
+
+general relativity. This choice reflects the division of labor in the framework: the Layer 2 present
+
+is defined by cosmological time (§6.1) and needs no dynamical support from λ. A nonzero λ would be a
+
+Layer 3 hypothesis — a dark-matter-like component carried by the generation flow — degenerate at the
+
+background level with ordinary cold dark matter and subject to the caustic problem discussed in
+
+§11.4. CTGP therefore adopts none of the phenomenology associated with mimetic gravity: no dust-like
+
+component, no modification of the expansion history, and no new propagating degree of freedom. The
+
+resemblance is structural only, and it is confined to the form of the constraint.
+
+
+
+6.10 Non-Arbitrariness of the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Theorem (Uniqueness of the Cosmological-Time Foliation). Let (M, g) be a spacetime with regular
+
+cosmological time τ. Then the foliation by the level sets of τ is uniquely determined: its leaves
+
+are the level sets of τ, which are future Cauchy surfaces (Theorem 17.4), and every admissible
+
+generation parameter has the form σ = F(τ) with F strictly increasing. No choice of coordinates,
+
+observers, or matter calibration enters, because τ is defined from the causal and metric structure
+
+alone and is preserved by isometries (Proposition 17.8).
+
+
+
+The “arbitrary scalar” objection therefore does not apply. Of the many time functions that a
+
+globally hyperbolic spacetime admits, the generative present is the unique one defined by maximal
+
+elapsed proper time, up to relabeling of its values. The logical chain is: causal geometry →
+
+cosmological time → a distinguished foliation → CTGP’s interpretation of that foliation as
+
+ontological co-presence. The first three links are results of general relativity; the last is CTGP’s
+
+interpretive thesis, not a theorem. Geometric naturalness does not by itself confer ontological
+
+privilege: the geometry makes the identification non-arbitrary, sparing the presentist a choice
+
+among admissible foliations by fiat, but the identification itself is a primitive posit of the
+
+ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
 
 formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
 
@@ -172,15 +248,15 @@ lived flow of time tracks.
 
 
 
-[FIGURE: Figure 3] Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced
+[FIGURE: Figure 3]
 
-    from data on the present edge by lawful dynamics. The lapse of the cosmological foliation is
+  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
 
-    constant on each level set, so equal steps in σ correspond to equal proper time along the
+  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
 
-    maximizing geodesics; systems moving relative to them, including clocks at rest in gravitational
+  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
 
-    wells, accumulate less.
+  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
 
 
 
@@ -261,99 +337,5 @@ h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in t
 
 
         K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-
-
-The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
-
-an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
-
-to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
-
-cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
-
-where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
-
-instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
-
-Because the field equations are covariant, the development they determine does not depend on the
-
-slicing used to compute it, so this changes nothing about which events are co-present: the level
-
-sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
-
-computing the development. The stronger claim that the data on a cornered level set by themselves
-
-determine what comes after it would require an initial-value formulation for nonsmooth
-
-hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
-
-
-
-The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
-
-consistent with the field equations. These constraints are not boundary conditions from the future
-
-but internal consistency requirements on the present slice, further supporting the generative
-
-interpretation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-9. Action Principle on Generated Domains and Cosmological Foliation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-9.1 Action Principle
-
-~~~~~~~~~~~~~~~~~~~~
-
-
-
-The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
-
-principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
-
-stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
-
-the stationary-action condition δS = 0, where the action is taken to be:
-
-
-
-        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-where L_{GR} = (R − 2Λ)/16πG + L_{matter} is the Einstein–Hilbert Lagrangian density with matter, λ
-
-is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice σ =
-
-τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
-
-future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
-
-Variation with respect to the fields yields the constraint and propagation relations below.
-
-
-
-This action and all subsequent variational results are valid within the emergent geometric regime (ρ
-
-≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
-
-pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
-
-crossover via the suppression function α(ρ) is developed in §9.2.
-
-
-
-Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
-
-
-
-        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
 
 

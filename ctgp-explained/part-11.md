@@ -1,6 +1,86 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 26 (1,785 words)
+Part 11 of 62 (1,797 words)
+
+    observer’s own portion of the ontological present, not a separate present.
+
+
+
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
+
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
+
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
+
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
+
+    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
+
+    determine the CMB frame and locate themselves within it.
+
+
+
+    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
+
+    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
+
+
+
+CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
+
+absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
+
+local Lorentz invariance while maintaining a physically motivated global generation parameter. The
+
+resulting “universal tick” is therefore not a universal clock visible identically to every observer
+
+but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
+
+Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
+
+it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
+
+local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
+
+the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
+
+generated and what has not.
+
+
+
+9.4.1 Co-presence, Cosmic Time, and Synchronization
+
+
+
+Co-presence is not a relation added to existence but a consequence of it. Since only the present
+
+exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
+
+belongs to a single generative stage. This is why CTGP requires a global foliation: existence cannot
+
+be frame-relative, so there must be one fact about which events constitute the present. Cosmological
+
+time specifies which surfaces these are (§6.1).
+
+
+
+Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
+
+presence is equality of σ: two co-present events occur at the same cosmological generation stage
+
+because they carry the same value of σ. This is not a correlation between two facts but a single
+
+fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
+
+cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
+
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
+
+time. What does not follow from equality of σ is equality of proper time, which differs between
+
+worldlines under relative motion and differing gravitational conditions; synchronization in any
+
+operational sense, since co-present events may exchange no timing signals and need not be in causal
 
 contact; or sameness of rate, since systems undergoing radically different physical processes are
 
@@ -38,25 +118,25 @@ and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ a
 
 maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
 
-proper time dτ_local = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same factor,
+proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
 
-since a clock held at rest in a gravitational well is not in free fall and moves relative to the
+factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
 
-geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts of
+the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
 
-proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the other
+of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
 
-could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ. Each
+other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
 
-such surface remains a valid way of labeling events. What exists of it is only its overlap with the
+Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
 
-current Σ_σ; its other parts pick out events that no longer exist or have not yet been generated.
+the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
 
-CTGP therefore does not claim that either observer’s own simultaneity surface is the privileged one.
+generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
 
-It claims that the generative ordering is settled by a foliation that neither observer’s rest frame
+privileged one. It claims that the generative ordering is settled by a foliation that neither
 
-defines, even though both observers lie on its current slice.
+observer’s rest frame defines, even though both observers lie on its current slice.
 
 
 
@@ -108,7 +188,7 @@ the advancing present is not conditional on possessing a changing state variable
 
 a persisting system continues through the gapless generation of its successive states. What is
 
-generated at each stage is the system's state, not the system anew: the system is not rebuilt
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
 
 (§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
 
@@ -118,29 +198,29 @@ succession.
 
 
 
-    In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 
-    from outside and flows identically everywhere, so every clock in the universe ticks at the same
+outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 
-    rate and agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when
+agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
 
-    they belong to the same generative stage of reality, the same instant in the present's
+to the same generative stage of reality, the same instant in the present's continuous unfolding. The
 
-    continuous unfolding. The dividing line isn't imposed from outside. It's fixed by the geometry
+dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
 
-    the universe's own matter produces, and on large scales it's the frame in which the cosmic
+produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
 
-    microwave background looks uniform. Co-present events don't share proper time, clock rates, or
+Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
 
-    any synchronization, and relativity's local effects like time dilation stay fully intact.
+local effects like time dilation stay fully intact. Picture two people raising their arms billions
 
-    Picture two people raising their arms billions of light years apart. They can never signal each
+of light years apart. They can never signal each other, and their clocks don't agree, but they still
 
-    other, and their clocks don't agree, but they still belong to the same stage of the present.
+belong to the same stage of the present. Think of a computer’s shared system time, with each program
 
-    Think of a computer’s shared system time, with each program showing its own timer — except that
+showing its own timer — except that no clock anywhere keeps the present; the universe’s own
 
-    no clock anywhere keeps the present; the universe’s own structure does.
+structure does.
 
 
 
@@ -203,71 +283,3 @@ whether or not any observer selects a slicing. It does not by itself establish e
 transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
 
 first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
-
-the conditions under which local generative transitions are consistent with those in neighboring
-
-regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
-
-advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
-
-admit many-fingered time: different choices of lapse and shift foliate the same spacetime
-
-differently while describing identical physics. What selects one foliation among these is
-
-cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
-
-constitutive argument therefore answers why there is a cosmic present; cosmological time answers
-
-which one it is. Presenting either as discharging both burdens would overstate the case.
-
-
-
-The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
-
-CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
-
-unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
-
-and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
-
-no time function of the required kind exists on them. The solution space of GR is a space of
-
-mathematical objects, most of which are not realized. What CTGP holds is that physically realized
-
-spacetime — the actual history that is generated — possesses such a present, and that the solutions
-
-lacking one are for that reason not candidate histories.
-
-
-
-The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
-
-ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
-
-spacetime structure rather than a feature added to a spacetime already given. A solution with closed
-
-timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
-
-sequence of generative stages could produce, since producing it would require an event to be among
-
-the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
-
-drawn around the theory to protect it; it is what the theory says about which geometries can be
-
-real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
-
-also uses the requirement that each stage suffice for its successors and the ordering by regular
-
-cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
-
-requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
-
-(§13).
-
-
-
-This also disposes of a question sometimes raised as though it bore on the matter: whether current
-
-physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
-
-next, and whether such absolute stasis has been shown impossible. Neither has been established, and

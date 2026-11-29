@@ -1,6 +1,72 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 26 (1,792 words)
+Part 02 of 62 (1,798 words)
+
+constraints, (b) articulating a global ontology in which only the present physical state exists,
+
+while causal consequences of prior states persist as transformed matter-energy configurations,
+
+inherited structure, and causal records within the present state — without implying that such
+
+records exhaust all truths about the past, and without implying that physical existence vanishes
+
+except for surviving traces, since CTGP locates non-persistence specifically at the level of the
+
+earlier state’s organization rather than at the level of physical continuity itself — and the future
+
+remains ungenerated, and (c) grounding the phenomenology of temporal experience — including
+
+conscious qualia — in the generative structure of the present hypersurface. These goals are
+
+addressed in order: the philosophical case first, the mathematics second, and the implications for
+
+mind and experience third.
+
+
+
+CTGP constrains where and when outcomes become ontologically definite — at the advancing present
+
+boundary — without requiring a further selector beyond lawful physical dynamics; conscious agency,
+
+where present, contributes as an emergent causal process within those dynamics rather than as an
+
+extra-physical source of outcome selection.
+
+
+
+CTGP introduces no modification to Einstein’s equations and is empirically equivalent to GR at the
+
+level of local dynamics. A note on CTGP’s fundamental ontological character: CTGP is a fundamentally
+
+continuous framework. Its core mathematical structures — the timelike gradient ∇_μσ, the generation
+
+flow vector n^μ, smooth scalar-field representations, continuous propagation equations, a foliation
+
+by future Cauchy surfaces that is smooth wherever cosmological time is differentiable, and the ADM
+
+dynamics — are all continuously defined. Continuity here refers to the generative ordering, not to
+
+the smoothness of every hypersurface: inside collapsed structure, the level sets of cosmological
+
+time can acquire corners while remaining future Cauchy surfaces (§6.1). Causal-set models and other
+
+discrete approaches to quantum gravity are compatible with CTGP as possible discrete realizations of
+
+its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
+
+picture is a continuously advancing generative flow, not a sequence of discrete frames.
+
+
+
+1.1 Empirical Posture
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP is a thesis about what exists: the present, not the past or the future. Two readings of the
+
+same physics that differ only in this respect make identical predictions for every measurement
 
 (§12.1), so the framework does not claim that any instrument can detect the nonexistence of the
 
@@ -260,74 +326,6 @@ formal representation of causal ancestry and generative ordering, not as a colle
 
 simultaneously existing historical states; the symbol organizes the lawful sequence of generation,
 
-it does not store the generated stages as co-present entities. The experienced sense of temporal
+it does not store the generated stages as though they existed together. The experienced sense of
 
-flow corresponds to this actual, continuously unfolding generative process — not a sequence of
-
-discrete snapshots, but a river whose front perpetually advances.
-
-
-
-Crucially, this is not a mere relabeling of the block universe in generative vocabulary. The formal
-
-structure of M(σ) differs from the block in that future hypersurfaces are not part of the domain at
-
-any stage σ — they do not exist to be described, even in principle. The open future is not a gap in
-
-our knowledge of a pre-existing structure; it is an ontological absence. This is the precise sense
-
-in which CTGP sustains an 'open future': the future is genuinely ungenerated, not merely unknown.
-
-
-
-3.3 Multiple Registers of the Argument
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The phenomenological case for CTGP can be made in at least three registers. At the intuitive level,
-
-temporal experience has a directionality — a before-and-after — that is not symmetrically available
-
-in both directions. The past is experienced as fixed and determinate; the future is experienced as
-
-open and indeterminate. This asymmetry is not accounted for by the block universe, where all
-
-directions in the manifold are equally determinate. At the analogical level, the distinction between
-
-a finished DVD (block universe) and a live production (CTGP) captures the ontological point: the DVD
-
-encodes a complete structure that is merely revealed as playback proceeds, while a live performance
-
-is actually created as it unfolds. At the formal level, CTGP’s M(σ) structure makes the asymmetry
-
-mathematically precise: the present is ontologically real, the past is historically real but no
-
-longer existent, and the future is excluded from realization.
-
-
-
-3.4 Alignment of Phenomenological and Physical Arrows
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP offers a single ontological account of three phenomena that are typically treated as
-
-independent explananda: experiential temporal flow, the thermodynamic arrow of time, and the
-
-directional structure of causal propagation. In standard physics, these are often traced to separate
-
-origins — subjective flow to neuroscience or philosophy of mind, thermodynamic asymmetry to low-
-
-entropy initial conditions, and causal directionality to the light-cone structure of relativity.
-
-CTGP provides a single underlying account: all three arise from the continuously advancing
-
-generative flow represented by M(σ), whose present boundary Σ_σ advances in one direction only along
-
-the generation flow vector n^μ.
-
-
+temporal flow corresponds to this actual, continuously unfolding generative process — not a sequence

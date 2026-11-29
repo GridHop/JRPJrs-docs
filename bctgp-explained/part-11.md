@@ -1,0 +1,353 @@
+# Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
+
+Part 11 of 66 (1,796 words)
+
+        ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
+
+
+
+where 𝔅(σ) is the set of branch domains present at σ. ℛ_σ takes the place of “the present
+
+hypersurface” wherever CTGP speaks of the whole of what exists, and Σ_{σ,b} takes its place wherever
+
+CTGP speaks of one domain.
+
+
+
+Terminology. CTGP already uses “generated domain” for M(σ), the formal representation of the
+
+present’s past. A branch domain is something else: a numerically distinct region of the branching
+
+spacetime, continuing from a shared past. The two terms are kept apart throughout: “generated
+
+domain” always means M(σ, b), and in passages about branching “domain” alone means a branch domain.
+
+Other established uses of the word, such as the domain of dependence, the domain of the action, and
+
+the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is
+
+also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
+
+quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
+
+denote whole sets of decohering coarse-grained alternatives rather than single regions (Gell-Mann
+
+and Hartle 1994).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+7. General Relativity as Initial-Value Generation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Einstein's equations can be written as a well-posed initial-value problem (under standard
+
+conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
+
+to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
+
+interprets this structure as ontological generation: the next hypersurface is not pre-existing but
+
+is computed from the present one by lawful dynamics.
+
+
+
+        G_{μν} = 8πG T_{μν}
+
+
+
+The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
+
+is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
+
+it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
+
+initial data rather than boundary data in the future — supports this reading structurally.
+
+
+
+Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
+
+Predecessor and successor are never present together, so there is no stage at which both exist and
+
+one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
+
+what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
+
+presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
+
+successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
+
+
+
+[FIGURE: Figure 4]
+
+  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
+
+  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
+
+  generation.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+8. ADM Decomposition and Hypersurface Dynamics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
+
+h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
+
+
+
+        g_{μν} → (h_{ij}, N, N^i)
+
+
+
+        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
+
+The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
+
+an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
+
+to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
+
+cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
+
+where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
+
+instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
+
+Because the field equations are covariant, the development they determine does not depend on the
+
+slicing used to compute it, so this changes nothing about which events are co-present: the level
+
+sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
+
+computing the development. The stronger claim that the data on a cornered level set by themselves
+
+determine what comes after it would require an initial-value formulation for nonsmooth
+
+hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
+
+
+
+The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
+
+consistent with the field equations. These constraints are not boundary conditions from the future
+
+but internal consistency requirements on the present slice, further supporting the generative
+
+interpretation.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+9. Action Principle on Generated Domains and Cosmological Foliation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+9.1 Action Principle
+
+~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
+
+principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
+
+stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
+
+the stationary-action condition δS = 0, where the action is taken to be:
+
+
+
+        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+where L_{GR} = (R − 2Λ)/16πG + L_{matter} is the Einstein–Hilbert Lagrangian density with matter, λ
+
+is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice σ =
+
+τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
+
+future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
+
+Variation with respect to the fields yields the constraint and propagation relations below.
+
+
+
+This action and all subsequent variational results are valid within the emergent geometric regime (ρ
+
+≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
+
+pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
+
+crossover via the suppression function α(ρ) is developed in §9.2.
+
+
+
+Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
+
+
+
+        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
+
+
+
+That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
+
+stationarity of S(σ). Varying with respect to σ yields the propagation equation ∇_μ(λ∇^μσ) =
+
+½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν} recovers
+
+G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
+
+identically for the configuration λ = 0 adopted in §6.9.
+
+
+
+The variational formulation shows how the norm condition enters a standard action principle: it is
+
+what stationarity with respect to the multiplier requires. It does not by itself explain why σ
+
+should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
+
+Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
+
+
+
+The restriction of the integration domain to M(σ) is the formal expression of the framework’s
+
+central ontological commitment — not merely a heuristic convenience. In the standard block universe
+
+interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
+
+treating all events as equally real elements of the variational principle. By explicitly limiting
+
+the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
+
+definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
+
+of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
+
+derived from this action are accordingly not constraints on a static block but rules by which each
+
+successor state is generated from the present one. The action expresses this reading; it does not
+
+establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
+
+implements the norm condition and the field equations within a domain that is already specified. It
+
+does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
+
+advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
+
+the formal representation of the history generated up to the present stage, and the field equations
+
+are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
+
+not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
+
+over which the laws are defined, not their local form. A completed block would serve as the domain
+
+for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
+
+formalized in Theorem 17.9 (§17).
+
+
+
+9.2 Domain of Validity and the Extended Action
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
+
+geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
+
+is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
+
+where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
+
+are themselves emergent structures that cannot be taken as primitive inputs to the variational
+
+principle. The two regimes and their respective formal machinery are distinguished as follows:
+
+
+
+• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
+
+  causal ordering is the operative structure.
+
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
+
+  applies.
+
+
+
+The transition between regimes is not a discontinuity but a crossover parameterized by the
+
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
+
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
+
+
+
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
+
+
+
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
+
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
+
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
+
+active across both regimes — it is never suppressed, because it is the structure from which the
+
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
+
+gives a smooth crossover centered at ρ = ρ_P.
+
+
+
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
+
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
+
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
+
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the

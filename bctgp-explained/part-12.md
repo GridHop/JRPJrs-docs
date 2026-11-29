@@ -1,0 +1,319 @@
+# Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
+
+Part 12 of 66 (1,796 words)
+
+crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
+
+natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
+
+action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
+
+formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
+
+
+
+9.3 Cosmological Foliation and the CMB Frame
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
+
+t:
+
+
+
+        ds² = −dt² + a(t)² dΩ_k²
+
+
+
+This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
+
+universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
+
+artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
+
+Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
+
+non-absolute but physically grounded global 'now.' Different observers need not synchronize their
+
+local frames; they share the cosmological foliation without needing operational access to it.
+
+
+
+[FIGURE: Figure 5]
+
+  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
+
+  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
+
+  cosmological time and provide the physical basis for CTGP’s global present.
+
+
+
+9.3.1 Emergent Cosmological Foliation
+
+
+
+A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
+
+preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
+
+identifies the cosmological foliation as an emergent physical structure: the large-scale matter
+
+distribution shapes the spacetime geometry, and the geometry fixes the foliation.
+
+
+
+The logical chain that establishes this is as follows:
+
+
+
+        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
+
+
+
+CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
+
+cosmological foliation as an emergent feature of the geometry that the large-scale matter
+
+distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
+
+physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
+
+ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
+
+physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
+
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
+
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
+
+large scales, the CMB rest frame.
+
+
+
+9.4 Cosmological Simultaneity and Relativistic Locality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
+
+framework.
+
+
+
+    Local physical present: what an observer experiences at their worldline. This is the
+
+    phenomenological present, dependent on local physical processes and subject to the usual
+
+    relativistic effects of time dilation and gravitational redshift. The local present is the
+
+    observer’s own portion of the ontological present, not a separate present.
+
+
+
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
+
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
+
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
+
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
+
+    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
+
+    determine the CMB frame and locate themselves within it.
+
+
+
+    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
+
+    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
+
+
+
+CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
+
+absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
+
+local Lorentz invariance while maintaining a physically motivated global generation parameter. The
+
+resulting “universal tick” is therefore not a universal clock visible identically to every observer
+
+but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
+
+Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
+
+it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
+
+local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
+
+the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
+
+generated and what has not.
+
+
+
+9.4.1 Co-presence, Cosmic Time, and Synchronization
+
+
+
+Co-presence is not a relation added to existence but a consequence of it. Since only the present
+
+exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
+
+belongs to a single generative stage of reality: the present stages of all branch domains at one
+
+value of cosmological time. This is why CTGP requires a global foliation: existence cannot be frame-
+
+relative, so there must be one fact about which events constitute the present. Cosmological time
+
+specifies which surfaces these are (§6.1).
+
+
+
+Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
+
+presence is equality of σ: two co-present events occur at the same cosmological generation stage
+
+because they carry the same value of σ. This is not a correlation between two facts but a single
+
+fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
+
+cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
+
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
+
+time. What does not follow from equality of σ is equality of proper time, which differs between
+
+worldlines under relative motion and differing gravitational conditions; synchronization in any
+
+operational sense, since co-present events may exchange no timing signals and need not be in causal
+
+contact; or sameness of rate, since systems undergoing radically different physical processes are
+
+generated within the same Σ_σ.
+
+
+
+The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
+
+billions of light years away, another person raising an arm. Neither event lies in the other’s past
+
+light cone; neither can influence the other, and in an expanding universe the two may never enter
+
+causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
+
+two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
+
+than by any observer’s frame. The two movements are unrelated, uncoordinated, and unsynchronized.
+
+What they share is the same cosmological generation parameter σ, and therefore the same generative
+
+stage — and that equality carries no implication of shared proper time, shared rate, or any
+
+coordination whatever between them.
+
+
+
+The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
+
+sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
+
+fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
+
+and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
+
+maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
+
+proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
+
+factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
+
+the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
+
+of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
+
+other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
+
+Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
+
+the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
+
+generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
+
+privileged one. It claims that the generative ordering is settled by a foliation that neither
+
+observer’s rest frame defines, even though both observers lie on its current slice.
+
+
+
+Both facts hold at once, and neither displaces the other. The value co-present events share is
+
+itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
+
+accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
+
+proper time of comoving observers; beyond FLRW the identification holds only approximately, under
+
+the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
+
+general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
+
+and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
+
+accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
+
+carry non-identical local times simultaneously. This introduces no second kind of time. There is one
+
+quantity, proper time, evaluated along different worldlines; what distinguishes the cosmic value is
+
+the congruence along which it is measured and the fact that its level sets foliate the spacetime,
+
+not that it is a different sort of thing.
+
+
+
+This is why the matter-frame congruence enters as a realization rather than as a criterion of
+
+membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
+
+comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
+
+Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
+
+parameter; it does not impose a shared clock on the events the parameter orders.
+
+
+
+This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
+
+change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
+
+still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Participation in
+
+the advancing present is not conditional on possessing a changing state variable: under Postulate 2,
+
+a persisting system continues through the gapless generation of its successive states. What is
+
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+
+(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+
+whose successively generated states are qualitatively identical, not one standing outside the
+
+succession.
+
+
+
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
+
+outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
+
+agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
+
+to the same generative stage of reality, the same instant in the present's continuous unfolding. The

@@ -1,6 +1,108 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 26 (1,787 words)
+Part 13 of 62 (1,787 words)
+
+Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
+
+collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
+
+with the growth of M(σ).
+
+
+
+(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
+
+ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
+
+epistemic facts about the actual generated structure, not additional ontological elements. Like
+
+decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
+
+unique factual past only by assumption; collapse models and foliation-dependent hidden-variable
+
+theories supply that uniqueness through their dynamics. Relational interpretations, which make facts
+
+relative to observers, conflict with a unique factual past and are not among CTGP’s available
+
+routes.
+
+
+
+CTGP does not require a specific quantum interpretation, but it is most naturally aligned with
+
+approaches that provide definite macroscopic outcomes at the present edge — collapse models and
+
+foliation-dependent hidden-variable theories, such as relativistic Bohmian mechanics with a
+
+covariantly fixed foliation, being the primary candidates. CTGP thus requires single-outcome
+
+realism: at each stage, each measurement has exactly one realized macroscopic outcome. The standard
+
+Everettian ontology, on which all branches are physically real, conflicts with this requirement,
+
+although not with the cosmological foliation itself: an Everettian could accept the foliation and a
+
+unique universal state on each level set while denying that each stage has a unique macroscopic
+
+outcome. The claim is specific to CTGP; it is not the claim that no-collapse quantum theories are
+
+incompatible with presentism in general.
+
+
+
+Scope of quantum-compatibility claims. CTGP’s quantum-compatibility claims are conditional rather
+
+than unconditional. Relativistic hypersurface-path independence is asserted only for admissible
+
+local update generators whose spacelike-separated densities commute on a common invariant domain and
+
+satisfy standard energy-bound and closability conditions (formalized in Proposition 17.16).
+
+Likewise, continuum completely positive dynamics are claimed only as limits of UV-regularized local
+
+semigroups under trace-norm convergence assumptions (Theorem 17.17). On the classical side, any
+
+CTGP-induced correction terms are required to be perturbatively small relative to the
+
+Einstein–matter principal part, so that ADM constraint violation remains O(ε) in Sobolev norm on
+
+local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
+
+emergent continuum representative of a more primitive causal growth ordering rather than as a
+
+globally valid classical scalar (Proposition 17.18).
+
+
+
+Corollary: CTGP entails a unique factual past. M(σ) contains exactly one realized causal history.
+
+Any quantum interpretation incompatible with this consequence — including any that treats past
+
+branches as ontologically real — falls outside CTGP’s scope regardless of its empirical status.
+
+
+
+Parts V–X develop the single-outcome route in detail. They construct an explicit QRF-covariant,
+
+single-outcome model with relational GRW-type events and a Lucretian truth profile, establish frame-
+
+independent determinacy and cross-frame identification of realized histories, and set out a
+
+compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity,
+
+including conditions under which outcome histories are foliation independent (§Q13.4) and the
+
+energy–momentum cost of Gaussian collapse (Proposition Q13.16).
+
+
+
+10.2 Pre-Classical Regime and Emergent Effective Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
 
 The earliest regime of the universe is governed by the minimal generative structure described in
 
@@ -30,33 +132,43 @@ the column “Status” specifies the ontological category per Postulate 5.
 
 
 
-Level            | Description              | Status (per       | Formal domain
+Level                  | Description             | Status (per Postulate   | Formal domain
 
-                 |                          | Postulate 5)      |
+                       |                         | 5)                      |
 
------------------+--------------------------+-------------------+---------------------------------
+-----------------------+-------------------------+-------------------------+------------------------
 
-σ-generation law | Primitive generative     | Fundamental       | All regimes (pre-geometric and
+σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
 
-                 | ordering parameter       |                   | emergent)
+                       | ordering parameter      |                         | geometric and emergent)
 
-Causal ordering  | Partial order on         | Fundamental-      | All regimes; light-cone
 
-                 | generative stages        | emergent hybrid   | representation valid only post-
 
-                 |                          |                   | emergence
+Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
 
-General          | Effective classical      | Effective (α(ρ) → | Emergent geometric regime only
+                       | generative stages       | hybrid                  | representation valid
 
-Relativity (GR)  | spacetime dynamics       | 1)                | (ρ ≪ ρ_P)
+                       |                         |                         | only post-emergence
 
-QFT              | Relativistic quantum     | Effective         | Emergent geometric regime only
 
-                 | field dynamics           |                   |
 
-Thermodynamics   | Statistical regularities | Emergent          | After sufficient decoherence and
+General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
 
-                 | from coarse-graining     |                   | coarse-graining
+(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
+
+
+
+QFT                    | Relativistic quantum    | Effective               | Emergent geometric
+
+                       | field dynamics          |                         | regime only
+
+
+
+Thermodynamics         | Statistical             | Emergent                | After sufficient
+
+                       | regularities from       |                         | decoherence and coarse-
+
+                       | coarse-graining         |                         | graining
 
 
 
@@ -247,95 +359,3 @@ cuts across every system at once, not the region occupied by any particular one.
 generation stage is a mathematical object: the Cauchy data on Σ_σ (the induced metric, the extrinsic
 
 curvature, and the matter fields with their conjugate data, subject to the constraints), a point in
-
-the constrained phase space of the Einstein–matter system. What exists is the physical configuration
-
-of fields and matter that this state describes. In pre-geometric contexts, the phrase should be read
-
-as “the present generation stage Σ_σ.”
-
-
-
-Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
-
-are generated” is to be interpreted as shorthand for “the present boundary advances continuously
-
-along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
-
-representation of this continuous flow, available only in the emergent geometric regime.” The
-
-fundamental process is the continuous propagation of generative flow; the hypersurface description
-
-is a representation that becomes available after geometry emerges. This reading applies globally and
-
-does not require case-by-case annotation at each occurrence.
-
-
-
-Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
-
-conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
-
-directional structure from which reality’s generative sequence is constituted. Classical causality
-
-consists of light cones and relativistic propagation: an effective representation that becomes valid
-
-only after spacetime geometry has emerged. Classical causal structure therefore emerges from deeper
-
-generative ordering encoded by σ and its induced causal relations. References to “causality” in
-
-discussions of the pre-geometric regime concern the fundamental layer; references to “causal
-
-structure” in the context of GR, FLRW cosmology, or observational predictions concern the classical
-
-layer.
-
-
-
-Effective-Regime Restriction Principle. All reconstruction theorems (HKM, Malament), temporal-
-
-function theorems (Geroch), Cauchy-foliation results (Bernal–Sánchez), and ADM formulations
-
-discussed in CTGP apply only within the emergent geometric regime where classical spacetime is a
-
-valid continuum approximation (ρ ≪ ρ_P). None of these constructions are claimed to be fundamental.
-
-Their role within CTGP is to establish that, once geometry has emerged, a well-defined foliation
-
-structure is guaranteed by causal geometry alone — not to assert that geometry is prior to
-
-causality. This restriction applies universally to §§6, 7, 8, 9, and their subsections. The pre-
-
-geometric regime is governed by the minimal generative structure (σ, C) specified by the Fundamental
-
-Ontological Hierarchy (§10.3) and the Pre-Geometric Minimal Ontology below; the geometric machinery
-
-enters only after the transition described in §9.2.
-
-
-
-Proper-Time Qualification. Proper time presupposes a metric and is therefore not available as a
-
-concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
-
-cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
-
-time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
-
-be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
-
-correspondence, not a definition.
-
-
-
-Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
-
-dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
-
-defined through any geometric or material quantity; it is the ontological ground from which causal
-
-structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
-
-regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
-
-generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order

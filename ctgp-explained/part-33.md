@@ -1,0 +1,385 @@
+# Cosmic-Time Generative Presentism (CTGP) — Explained
+
+Part 33 of 62 (1,782 words)
+
+    (P5) *Relational descriptive freedom (C-j):* different valid reference frames may describe the
+
+    same physical history differently.
+
+
+
+    (P6) *Emergent classical cosmic time (C-k):* in the general-relativistic regime where the
+
+    required structure exists, the objective present corresponds to the level sets of a regular
+
+    cosmological time function.
+
+
+
+Commitment (P6) is conditional on the classical spacetime admitting the required structure, and it
+
+should not be imposed unchanged on a quantum regime in which classical geometry is undefined (§15).
+
+CTGP’s negative result on density-weighted generation (C-l) constrains every realization: the
+
+extension must not make different regions become real at rates set by local matter density. Local
+
+matter, fields, clocks, and stochastic events may behave differently while belonging to one
+
+underlying generative ordering.
+
+
+
+Q12.2 The Criterion
+
+~~~~~~~~~~~~~~~~~~~
+
+
+
+Write the ontological state at a generative stage σ as Ω_σ = (S_σ, L_σ), with S_σ the complete
+
+physically instantiated state and L_σ its primitive past-tensed truth profile. A physical extension
+
+must supply a forward transition law K_{σ,σ′}(S_σ, dS′ de) for σ′ > σ, where e denotes the realized
+
+event data of the transition.
+
+
+
+Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-admissible on a
+
+specified domain if it has a formulation with the following features.
+
+
+
+    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a
+
+    generative ordering.
+
+
+
+    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition
+
+    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ < σ′ < σ″, with integration over intermediate
+
+    states and concatenation of event data.
+
+
+
+    (A3) *One realized history.* A single realized sample path of events, with the truth profile
+
+    updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).
+
+
+
+    (A4) *No indispensable future input.* No independent future boundary condition is required, in
+
+    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically
+
+    equivalent forward formulation exists (compare §11).
+
+
+
+    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).
+
+
+
+    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations
+
+    preserve the probabilities and the identities of realized physical events.
+
+
+
+    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic
+
+    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of
+
+    regular cosmological time.
+
+
+
+Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal
+
+input absent from the complete physical state.
+
+
+
+Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-
+
+gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible
+
+with quantum physics into a list of precise mathematical obligations.
+
+
+
+Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and
+
+continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
+
+§3; (A7) is vacuous on their domain, which contains no classical spacetime.
+
+
+
+Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
+
+discrete time, composition is the product of one-step kernels; in continuous time it follows from
+
+the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
+
+Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
+
+Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
+
+
+
+Q12.3 Three Levels of Compatibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
+
+in this Part.
+
+
+
+Level        | What has been established
+
+-------------+----------------------------------------------------------------------------
+
+Conceptual   | No identified logical contradiction under specified assumptions
+
+Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
+
+Physical     | The model reproduces the required observations and survives empirical tests
+
+
+
+Table Q3. Three levels of compatibility.
+
+
+
+The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
+
+does not establish physical compatibility, and a mathematically consistent model can be physically
+
+inadequate. The results below for the relativistic, temporal, and gravitational directions are of
+
+three kinds: finite-dimensional theorems that are analogues of the required results, conditional
+
+propositions, and open targets.
+
+
+
+Q12.4 Ontology Versus Implementation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
+
+theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
+
+different physical mechanisms. They are therefore candidate realizations to be investigated, not
+
+components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
+
+chosen because every claim about it can be proved.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q13. Relativistic Quantum Fields: Realized-History Consistency
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q13.1 Background Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
+
+g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
+
+p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
+
+
+
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
+
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
+
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
+
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
+
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
+
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
+
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
+
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
+
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
+
+they are.
+
+
+
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
+
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
+
+contains points at which T > a.
+
+
+
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
+
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
+
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
+
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
+
+its points, and extend it to the past to an inextendible causal curve. Because T is strictly
+
+increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
+
+it). The curve never meets S_a, so S_a is not a Cauchy surface. □
+
+
+
+In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
+
+time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
+
+singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
+
+met by it. In universes containing black holes, later level sets can therefore be future Cauchy
+
+surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
+
+accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
+
+property as the general statement.
+
+
+
+For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
+
+density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
+
+field theory there is in general no single preferred Fock representation, and the algebraic
+
+formulation, in which states are positive normalized functionals on a net of local observable
+
+algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
+
+
+
+Q13.2 Hypersurface Dynamics and Its Limits
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
+
+
+
+        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
+
+
+
+which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
+
+integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
+
+interacting fields this expression requires a treatment of operator-valued distributions and their
+
+domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue, δρ_Σ
+
+/ δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional continuum
+
+limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level results: they
+
+concern density operators. The next subsection shows why a single-outcome ontology needs more.
+
+
+
+Q13.3 Ensemble Consistency Is Not Realized-History Consistency
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
+
+channels coincide at every stage, so that they assign the same density operator to every stage for
+
+every initial state, but whose realized-history measures differ.
+
+
+
+Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2, Z/√2
+
+}, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±, {|+⟩⟨+|,
+
+|−⟩⟨−|}. Both first instruments implement the complete dephasing channel ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| +
+
+|1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial state |+⟩, I_1 yields
+
+outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which the X outcome is
+
+uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves |+⟩ or |−⟩, after
+
+which the X outcome is perfectly correlated with the first outcome. The joint laws of (first event,
+
+second event) are uniform in the first case and perfectly correlated in the second: the mutual
+
+information is 0 bits in one case and 1 bit in the other. □
+
+
+
+Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman
+
+& Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master
+
+equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every
+
+density operator on every hypersurface and still disagree about the probabilities of the realized
+
+histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology
+
+therefore needs a consistency theorem at the level of realized histories, not only at the level of
+
+states.
+
+
+
+Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following theorem is a finite-dimensional analogue of the required relativistic result. Events
+
+occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;
+
+a foliation is any way of advancing through the slots consistently with that order.
+
+
+
+Definition 13.3 (Causally local event structure). A causally local event structure consists of a
+
+finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with

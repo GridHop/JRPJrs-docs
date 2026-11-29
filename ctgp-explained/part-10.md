@@ -1,6 +1,100 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 26 (1,800 words)
+Part 10 of 62 (1,795 words)
+
+The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
+
+an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
+
+to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
+
+cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
+
+where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
+
+instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
+
+Because the field equations are covariant, the development they determine does not depend on the
+
+slicing used to compute it, so this changes nothing about which events are co-present: the level
+
+sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
+
+computing the development. The stronger claim that the data on a cornered level set by themselves
+
+determine what comes after it would require an initial-value formulation for nonsmooth
+
+hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
+
+
+
+The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
+
+consistent with the field equations. These constraints are not boundary conditions from the future
+
+but internal consistency requirements on the present slice, further supporting the generative
+
+interpretation.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+9. Action Principle on Generated Domains and Cosmological Foliation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+9.1 Action Principle
+
+~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
+
+principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
+
+stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
+
+the stationary-action condition δS = 0, where the action is taken to be:
+
+
+
+        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+where L_{GR} = (R − 2Λ)/16πG + L_{matter} is the Einstein–Hilbert Lagrangian density with matter, λ
+
+is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice σ =
+
+τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
+
+future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
+
+Variation with respect to the fields yields the constraint and propagation relations below.
+
+
+
+This action and all subsequent variational results are valid within the emergent geometric regime (ρ
+
+≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
+
+pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
+
+crossover via the suppression function α(ρ) is developed in §9.2.
+
+
+
+Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
+
+
+
+        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
+
+
 
 That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
 
@@ -253,83 +347,3 @@ framework.
     phenomenological present, dependent on local physical processes and subject to the usual
 
     relativistic effects of time dilation and gravitational redshift. The local present is the
-
-    observer’s own portion of the ontological present, not a separate present.
-
-
-
-    Cosmological present: the current level set of cosmological time τ. The foliation by these level
-
-    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
-
-    shapes that geometry through the Einstein equations, and so shapes the foliation without
-
-    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
-
-    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
-
-    determine the CMB frame and locate themselves within it.
-
-
-
-    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
-
-    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
-
-
-
-CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
-
-absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
-
-local Lorentz invariance while maintaining a physically motivated global generation parameter. The
-
-resulting “universal tick” is therefore not a universal clock visible identically to every observer
-
-but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
-
-Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
-
-it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
-
-local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
-
-the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
-
-generated and what has not.
-
-
-
-9.4.1 Co-presence, Cosmic Time, and Synchronization
-
-
-
-Co-presence is not a relation added to existence but a consequence of it. Since only the present
-
-exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
-
-belongs to a single generative stage. This is why CTGP requires a global foliation: existence cannot
-
-be frame-relative, so there must be one fact about which events constitute the present. Cosmological
-
-time specifies which surfaces these are (§6.1).
-
-
-
-Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
-
-presence is equality of σ: two co-present events occur at the same cosmological generation stage
-
-because they carry the same value of σ. This is not a correlation between two facts but a single
-
-fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
-
-cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
-
-emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
-
-time. What does not follow from equality of σ is equality of proper time, which differs between
-
-worldlines under relative motion and differing gravitational conditions; synchronization in any
-
-operational sense, since co-present events may exchange no timing signals and need not be in causal

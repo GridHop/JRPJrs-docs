@@ -1,6 +1,90 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 26 (1,800 words)
+Part 21 of 62 (1,794 words)
+
+Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
+
+isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
+
+generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
+
+the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
+
+present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
+
+
+
+Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
+
+defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
+
+
+
+Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
+
+action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
+
+hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for σ′ <
+
+σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism therefore
+
+represents reality stage-relatively, without modifying the field equations. This representation is
+
+not by itself inequivalent to a completed manifold: a block theorist may read each M(σ) as a region
+
+of a pre-existing spacetime. Whether the nested family represents a history generated stage by stage
+
+or a sequence of regions of a fixed whole is settled by an ontological assumption about the
+
+existence of future stages, not by the mathematics. CTGP adopts the first reading; the theorem shows
+
+that its formalism expresses that reading consistently, not that the field equations or observations
+
+favor it (§12.1).
+
+
+
+Proposition 17.10 (Domain Restriction and Local Dynamics). Let S_{block} = ∫_M √(−g) L_{GR} d⁴x and
+
+S_{CTGP}(σ₀) = ∫_{M(σ₀)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x. (i) At every point of M(σ₀), the
+
+Euler–Lagrange equations of S_{CTGP} with λ = 0 coincide with those of S_{block} together with the
+
+norm condition. (ii) M(σ₀) has a future boundary Σ_{σ₀} and M does not, so the two domains are not
+
+diffeomorphic as manifolds with boundary. The domain restriction is therefore not a difference in
+
+local dynamics or in any observable (Proposition 12.1). It is the formal expression of the stage-
+
+relative ontology, and whether the future boundary marks the edge of reality or only the edge of a
+
+description is an interpretive question.
+
+
+
+Proof. Part (i) holds because Euler–Lagrange equations are local and the constraint sector
+
+contributes nothing when λ = 0. Part (ii) holds because diffeomorphisms map boundary points to
+
+boundary points. □
+
+
+
+Corollary 17.11 (A Formal, Not Empirical, Distinction). The CTGP and block-universe variational
+
+principles differ in domain but not in local field equations or observable consequences. The
+
+distinction they encode is ontological: whether the domain of the laws is the formal history of a
+
+generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
+
+generability constraint (§12.2).
+
+
+
+Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
+
+cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
 
 physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
 
@@ -201,109 +285,3 @@ subjects not used in fitting; (2) it remains predictive after nuisance regressio
 arousal, task difficulty, medication status, and global signal; (3) it retains predictive power
 
 under causal perturbation (TMS, anesthesia, sleep-stage shifts, focal lesions); (4) nested model
-
-comparison suggests CTGP-style substrate-sensitive models outperform purely functional baselines;
-
-(5) a primary endpoint is pre-registered. These criteria convert the mapping problem from an
-
-unfalsifiable metaphysical claim into a testable research program. Note that identifiability in this
-
-strong sense is required for the psychophysical extension of Appendix D but is not a prerequisite
-
-for the core spacetime ontology of the main text, which stands on its own physics and philosophy-of-
-
-physics merits. □
-
-
-
-Definition 17.20 (Tense Semantics). Let W_σ denote the present world at stage σ, and for σ′ < σ let
-
-Had(σ′, φ) denote the primitive property *having been, at stage σ′, such that φ* (§5.2.1), where φ
-
-ranges over non-tensed propositions.
-
-
-
-    (a) *Truth condition.* “At σ′ it was the case that φ” is true at σ iff W_σ instantiates Had(σ′,
-
-    φ).
-
-
-
-    (b) *Accuracy condition.* For every σ′ < σ, W_σ instantiates Had(σ′, φ) iff W_σ′ ⊨ φ.
-
-
-
-    (c) *Representation.* M(σ) = ⋃_{σ′<σ} Σ_{σ′} is the formal representation of the history carried
-
-    by the present world’s past-tensed profile. For each σ′ < σ, the represented stage Σ_{σ′}
-
-    satisfies φ in M(σ) exactly when W_σ instantiates Had(σ′, φ).
-
-
-
-    (d) *Asymmetry.* W_σ instantiates no property grounded in a future stage, since no stage Σ_{σ″}
-
-    with σ″ > σ exists.
-
-
-
-Corollary 17.21 (Nesting). For σ < σ″, M(σ) ⊂ M(σ″).
-
-
-
-Proof. Every stage in ⋃_{σ′<σ} Σ_{σ′} also lies in ⋃_{σ′<σ″} Σ_{σ′}. Nesting is a property of the
-
-formal representation; it does not imply that earlier stages continue to exist. □
-
-
-
-Proposition 17.22 (No Revision of the Past). For σ < σ″ and every σ′ < σ, Σ_{σ′} satisfies φ in M(σ)
-
-iff Σ_{σ′} satisfies φ in M(σ″).
-
-
-
-Proof. By (c) and (b), Σ_{σ′} satisfies φ in M(σ) iff W_σ instantiates Had(σ′, φ) iff W_σ′ ⊨ φ. The
-
-same chain holds with σ″ in place of σ. □
-
-
-
-Proposition 17.22 is the formal counterpart of the claim in §5.2.1 that losing a record does not
-
-change what happened. Records can degrade between σ and σ″; the represented history of every earlier
-
-stage cannot.
-
-
-
-Proposition 17.23 (Surface-Relative Cosmological Time). Let (M, g) be globally hyperbolic and S a
-
-spacelike Cauchy surface, and let τ_S be the signed Lorentzian distance from S (§6.10.1). Then on
-
-each side of S, τ_S is the cosmological time of that region with S as its past (respectively future)
-
-boundary; it is finite, tends to zero on approach to S, and its level sets are future (respectively
-
-past) Cauchy surfaces. Consequently σ = F(τ_S), with F strictly increasing, is an admissible
-
-generation parameter through S. In an exact FLRW universe with a single bounce, taking S to be the
-
-surface of zero mean curvature at the bounce makes τ_S cosmic time measured from the bounce.
-
-
-
-Proof sketch. Restrict to the open region I⁺(S), itself globally hyperbolic. Every past-inextendible
-
-causal curve in it approaches S, and J⁻(p) ∩ J⁺(S) is compact for each p, so the supremum defining
-
-τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of I⁺(S) is regular.
-
-Theorem 17.4 then applies to that region, and the same argument with time reversed applies to I⁻(S).
-
-□
-
-
-
-----------------------------------------------------------------------------------------------------

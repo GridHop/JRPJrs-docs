@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 01 of 26 (1,793 words)
+Part 01 of 62 (1,787 words)
 
 COSMIC-TIME GENERATIVE PRESENTISM (CTGP)
 
@@ -126,11 +126,49 @@ nature of consciousness.
 
 
 
+Parts V–X develop the quantum side of the framework. Quantum reference frames (QRFs) permit
+
+different quantum systems to serve as reference frames, which raises the question of how frame-
+
+dependent descriptions can represent one objectively realized history. An explicit QRF-covariant,
+
+single-outcome model built from relational GRW-type events and a Lucretian truth profile establishes
+
+a frame-independent determinacy criterion, characterizes when different frame descriptions identify
+
+the same complete physical state and realized history, and proves covariance of the generative law
+
+and its history probabilities; the present quantum state need not determine the complete past. A
+
+compatibility program for relativistic quantum field theory, quantum clocks, and quantum gravity
+
+follows, including conditions for foliation-independent outcome histories and operational no-
+
+signaling for causally local instruments, the energy–momentum cost of Gaussian collapse, a
+
+comparison of formal collapse prescriptions with a local field–pointer coupling, and clock-neutral
+
+descriptions of late-record instruments. These results establish a concrete mathematical
+
+compatibility framework, not a completed relativistic theory or an empirical confirmation of CTGP.
+
+
+
 Keywords: presentism; generative presentism; philosophy of time; general relativity; cosmological
 
 time function; foliation; causality; initial-value formulation; observational equivalence; cosmic
 
-microwave background; decoherence; quantum foundations; qualia
+microwave background; decoherence; quantum foundations; qualia; Lucretianism; quantum reference
+
+frames; perspective-neutral framework; objective collapse; GRW; flash ontology; quantum instruments;
+
+quantum jump processes; single-outcome realism; determinacy; truth preservation; non-supervenience;
+
+relativistic quantum field theory; foliation independence; particle detectors; measurement models;
+
+Gaussian collapse; no-signaling; collapse energy; temporal quantum reference frames; quantum clocks;
+
+quantum gravity; preferred frames
 
 
 
@@ -138,9 +176,9 @@ READER’S GUIDE
 
 
 
-Three layers of claim run through this paper and should be kept distinct when assessing it. Layer 1
+Three layers of claim run through this preprint and should be kept distinct when assessing it. Layer
 
-is established physics that CTGP adopts without modification: the initial-value formulation of
+1 is established physics that CTGP adopts without modification: the initial-value formulation of
 
 general relativity, global hyperbolicity where applicable, cosmological proper time, relativistic
 
@@ -164,7 +202,7 @@ family of them does. Objections directed at one layer should not be taken to bea
 
 
 
-The paper is organized in four parts. Part I (Interpretive Framework, §§1–5) sets out the
+The preprint is organized in ten parts. Part I (Interpretive Framework, §§1–5) sets out the
 
 philosophical case: the motivation, the position of CTGP among presentism, eternalism, and the
 
@@ -186,19 +224,41 @@ establish about the ontology. Part IV (Evaluation, §§13–17) addresses object
 
 cosmological observables as causal records, situates CTGP relative to causal set theory and growing-
 
-block models, and collects the formal results. Appendices A–E contain ADM derivations, causal-
+block models, and collects the formal results. Parts V–X (§§Q1–Q19) develop quantum reference frames
+
+and single-outcome dynamics for the framework: the problem (Part V), the general formalism (Part
+
+VI), a concrete model (Part VII), what CTGP adds beyond QRF covariance (Part VIII), a compatibility
+
+program for relativistic quantum fields, quantum clocks, and quantum gravity (Part IX), and the
+
+scope of the results and open problems (Part X). Appendices A–E contain ADM derivations, causal-
 
 structure theorems, a vulnerability assessment, the extension of CTGP to conscious experience, and a
 
-worked example (Supernova 1987A).
+worked example (Supernova 1987A); Appendices QA–QC contain frame-relative forms and verification
+
+scripts for Parts V–X.
 
 
 
-Readers primarily interested in the physics case may proceed directly to §6, §9, §11, and §12. The
+Numbering convention. Section, result, equation, table, and appendix numbers in Parts V–X carry the
 
-discussion of conscious experience is confined to Appendix D and is not presupposed by any argument
+prefix Q in headings, captions, and references to them from elsewhere, for example §Q4.1 or
 
-in the main text.
+Proposition Q13.16. Within Parts V–X the prefix is omitted, so that an unprefixed number there
+
+refers to Parts V–X, and references from Parts V–X to Parts I–IV are marked “Parts I–IV.”
+
+
+
+Readers primarily interested in the physics case may proceed directly to §6, §9, §11, and §12, and
+
+readers interested in the quantum framework may begin with the overview of Parts V–X. The discussion
+
+of conscious experience is confined to Appendix D and is not presupposed by any argument in the main
+
+text.
 
 
 
@@ -283,69 +343,3 @@ constraints while sustaining an open-future ontology.
 
 
 The framework therefore pursues three interlocking goals: (a) preserving local relativistic
-
-constraints, (b) articulating a global ontology in which only the present physical state exists,
-
-while causal consequences of prior states persist as transformed matter-energy configurations,
-
-inherited structure, and causal records within the present state — without implying that such
-
-records exhaust all truths about the past, and without implying that physical existence vanishes
-
-except for surviving traces, since CTGP locates non-persistence specifically at the level of the
-
-earlier state’s organization rather than at the level of physical continuity itself — and the future
-
-remains ungenerated, and (c) grounding the phenomenology of temporal experience — including
-
-conscious qualia — in the generative structure of the present hypersurface. These goals are
-
-addressed in order: the philosophical case first, the mathematics second, and the implications for
-
-mind and experience third.
-
-
-
-CTGP constrains where and when outcomes become ontologically definite — at the advancing present
-
-boundary — without requiring a further selector beyond lawful physical dynamics; conscious agency,
-
-where present, contributes as an emergent causal process within those dynamics rather than as an
-
-extra-physical source of outcome selection.
-
-
-
-CTGP introduces no modification to Einstein’s equations and is empirically equivalent to GR at the
-
-level of local dynamics. A note on CTGP’s fundamental ontological character: CTGP is a fundamentally
-
-continuous framework. Its core mathematical structures — the timelike gradient ∇_μσ, the generation
-
-flow vector n^μ, smooth scalar-field representations, continuous propagation equations, a foliation
-
-by future Cauchy surfaces that is smooth wherever cosmological time is differentiable, and the ADM
-
-dynamics — are all continuously defined. Continuity here refers to the generative ordering, not to
-
-the smoothness of every hypersurface: inside collapsed structure, the level sets of cosmological
-
-time can acquire corners while remaining future Cauchy surfaces (§6.1). Causal-set models and other
-
-discrete approaches to quantum gravity are compatible with CTGP as possible discrete realizations of
-
-its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
-
-picture is a continuously advancing generative flow, not a sequence of discrete frames.
-
-
-
-1.1 Empirical Posture
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP is a thesis about what exists: the present, not the past or the future. Two readings of the
-
-same physics that differ only in this respect make identical predictions for every measurement

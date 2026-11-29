@@ -1,6 +1,80 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 26 (1,790 words)
+Part 07 of 62 (1,800 words)
+
+temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
+
+the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
+
+imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
+
+already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
+
+Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
+
+future-directed causal curve and do not define Cauchy foliations; they fail the most basic
+
+requirement of a temporal ordering parameter.
+
+
+
+From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
+
+time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ be an
+
+invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along every
+
+future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
+
+define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
+
+This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
+
+of any interpretive choice.
+
+
+
+However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
+
+formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
+
+Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
+
+function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth
+
+spacelike Cauchy hypersurfaces, with M ≅ ℝ × Σ globally (Bernal and Sánchez 2003, 2005). The
+
+existence of time functions of this kind is therefore not an additional physical postulate but a
+
+consequence of the causal geometry of globally hyperbolic spacetimes. The logical structure is:
+
+causal ordering exists (HKM, Malament) → a continuous time function exists (Geroch) → a smooth
+
+Cauchy temporal function exists (Bernal–Sánchez) → CTGP selects, within the class of time functions,
+
+the one fixed by cosmological time (§6.3), which is smooth wherever τ is differentiable (§6.1).
+
+Where it is not, the two results divide the labor: the level sets of τ fix which events are co-
+
+present, and a smooth Cauchy temporal function of the kind Bernal and Sánchez guarantee supplies
+
+hypersurfaces on which the dynamics can be computed (§8).
+
+
+
+In the pre-geometric regime, Σ_σ denotes a generation stage within the causal ordering induced by σ.
+
+Only in the emergent geometric regime does Σ_σ admit representation as a smooth spacelike
+
+hypersurface.
+
+
+
+Two further lines of motivation indicate that the cosmological-time foliation is not an arbitrary
+
+representative of this class. First, in FLRW cosmologies the level sets of cosmological time
+
+coincide with the rest frame of the matter flow, along which entropy production supplies a natural
 
 thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
 
@@ -18,9 +92,9 @@ as a motivating analogy rather than a proven result. Importantly, causal-set app
 
 one possible discrete realization of CTGP’s more general continuous generative-flow ontology; CTGP’s
 
-continuum structure is the generation flow ∇_μσ, and discrete models provide compatible but
+continuum structure is the generation flow ∇_μσ, and discrete models provide compatible but non-
 
-non-foundational instantiations. These two independent lines of motivation suggest possible deeper
+foundational instantiations. These two independent lines of motivation suggest possible deeper
 
 foundations for σ, but neither presently constitutes a derivation of the CTGP formalism.
 
@@ -249,85 +323,3 @@ imposed coordinate.
 Two consequences follow. First, spacetime generation has a locally defined forward direction: the
 
 timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
-
-corresponds to ontological growth, in a fully covariant manner consistent with the causal structure
-
-of general relativity. Second, for the canonical choice σ = τ, generation advances at unit rate in
-
-the proper time of the generation flow everywhere on each stage; any variation of the rate is a
-
-function of cosmic epoch only. The generation rate is therefore not sourced by local matter density,
-
-and §11 shows that a density-sourced rate cannot be made consistent with a timelike, matter-aligned
-
-foliation.
-
-
-
-6.6 The Generation Flow Vector
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The timelike gradient ∇_μσ is a covector. Raising its index and normalizing gives the future-
-
-directed unit vector field that we designate the generation flow vector (signature −+++):
-
-
-
-        n^μ = −∇^μσ / √f(σ)
-
-
-
-The generation flow vector n^μ represents, at each spacetime event, the local direction along which
-
-generation proceeds. It is the analog of the matter four-velocity in cosmological applications:
-
-where matter flow aligns with the generation flow (§6.3), n^μ and u^μ coincide. In more general
-
-regions, n^μ provides the independently defined generation direction, defined through vacuum regions
-
-as well, since cosmological time does not depend on the presence of matter.
-
-
-
-The generation flow vector is an effective continuum construct defined only after the emergence of
-
-Lorentzian geometry and should not be interpreted as a fundamental entity of the pre-geometric
-
-regime.
-
-
-
-The growth edge of reality propagates along this field. More precisely, the present hypersurface Σ_σ
-
-advances in the direction of n^μ: each new level set of σ is generated by the dynamics operating
-
-along the flow defined by the generation flow vector. This connects the philosophy-of-time concept
-
-of “ontological generation” to a covariant structure physicists recognize from fluid dynamics and
-
-congruence theory. The generation flow vector is not an independently postulated field; it is fully
-
-determined by the spacetime generation field σ and therefore by the causal and metric structure of
-
-the spacetime. Because ∇_μσ ∝ ∇_μτ and the normalized flow has vanishing acceleration wherever τ is
-
-differentiable, the generation flow lines are timelike geodesics there (Proposition 11.1). It
-
-introduces no new degrees of freedom beyond those already present in the CTGP variational structure.
-
-
-
-Domain of validity. Because τ is locally Lipschitz, its gradient exists almost everywhere and is
-
-locally bounded (Rademacher's theorem), so n^μ is a bounded vector field defined almost everywhere.
-
-It is smooth wherever the maximizing geodesics of cosmological time form a single-valued congruence;
-
-the set where τ fails to be differentiable has measure zero and includes the events where those
-
-geodesics cross, which is where the level sets acquire corners (§6.1; §11.4). Statements about n^μ,
-
-the unit normal, and the lapse are accordingly almost-everywhere statements. The level sets

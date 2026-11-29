@@ -1,6 +1,74 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 26 (1,786 words)
+Part 03 of 62 (1,795 words)
+
+of discrete snapshots, but a river whose front perpetually advances.
+
+
+
+Crucially, this is not a mere relabeling of the block universe in generative vocabulary. The formal
+
+structure of M(σ) differs from the block in that future hypersurfaces are not part of the domain at
+
+any stage σ — they do not exist to be described, even in principle. The open future is not a gap in
+
+our knowledge of a pre-existing structure; it is an ontological absence. This is the precise sense
+
+in which CTGP sustains an 'open future': the future is genuinely ungenerated, not merely unknown.
+
+
+
+3.3 Multiple Registers of the Argument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The phenomenological case for CTGP can be made in at least three registers. At the intuitive level,
+
+temporal experience has a directionality — a before-and-after — that is not symmetrically available
+
+in both directions. The past is experienced as fixed and determinate; the future is experienced as
+
+open and indeterminate. This asymmetry is not accounted for by the block universe, where all
+
+directions in the manifold are equally determinate. At the analogical level, the distinction between
+
+a finished DVD (block universe) and a live production (CTGP) captures the ontological point: the DVD
+
+encodes a complete structure that is merely revealed as playback proceeds, while a live performance
+
+is actually created as it unfolds. At the formal level, CTGP’s M(σ) structure makes the asymmetry
+
+mathematically precise: the present is ontologically real, the past is historically real but no
+
+longer existent, and the future is excluded from realization.
+
+
+
+3.4 Alignment of Phenomenological and Physical Arrows
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP offers a single ontological account of three phenomena that are typically treated as
+
+independent explananda: experiential temporal flow, the thermodynamic arrow of time, and the
+
+directional structure of causal propagation. In standard physics, these are often traced to separate
+
+origins — subjective flow to neuroscience or philosophy of mind, thermodynamic asymmetry to low-
+
+entropy initial conditions, and causal directionality to the light-cone structure of relativity.
+
+CTGP provides a single underlying account: all three arise from the continuously advancing
+
+generative flow represented by M(σ), whose present boundary Σ_σ advances in one direction only along
+
+the generation flow vector n^μ.
+
+
 
 The following arrows all point in the same direction within CTGP, and their alignment is not
 
@@ -228,6 +296,22 @@ generative reading over the static one.
 
 
 
+The point can be put more sharply. The field equations are local relations between geometry and
+
+matter: wherever there is spacetime, they constrain how its curvature is related to its matter
+
+content. They do not say which regions of spacetime exist, or when. A block reading supplies one
+
+answer, that every region exists tenselessly; CTGP supplies another, that only the present stage
+
+exists and that later stages come into existence as they are generated. Either answer is added to
+
+the equations rather than read off from them, which is why the choice between them is interpretive
+
+and why CTGP can adopt the equations without modification.
+
+
+
 4.5 Ontological Underdetermination and Explanatory Preference
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -247,75 +331,3 @@ Boltzmann and Gibbs readings of the Liouville equation; and GR admits both block
 spacetime readings of the Einstein equation. Empirical equivalence does not imply ontological
 
 parity. The standard philosophical move is to apply explanatory criteria: among empirically
-
-equivalent ontologies, preference should be given to the one that provides an account of an
-
-additional observed phenomenon without introducing new physical laws (see, e.g., Maudlin 2012;
-
-Rickles 2016).
-
-
-
-CTGP formalizes this as the Phenomenological Completeness Principle: among empirically equivalent
-
-ontologies, preference should be given to the one that provides an account of additional observed
-
-phenomena without introducing new physical laws. The block universe and CTGP make identical local
-
-predictions. They differ in how they treat one datum: the phenomenology of temporal experience — the
-
-felt asymmetry between past and future, the sense of genuinely unfolding succession. The block
-
-universe typically explains this datum at the level of observer cognition and information processing
-
-rather than at the level of fundamental spacetime ontology. CTGP differs by treating the asymmetry
-
-of temporal experience as reflecting an objective asymmetry in the ontological structure of reality
-
-itself. CTGP provides an account of it: temporal experience is grounded in the continuously
-
-advancing generative flow at Σ_σ — the smooth propagation of the present boundary along n^μ, not a
-
-discrete sequence of frames. CTGP therefore functions not as a competing physical model but as an
-
-interpretive completion of relativistic spacetime — an explanatory expansion that accounts at the
-
-ontological level for a datum the block universe explains through other structures, while remaining
-
-consistent with all existing physics.
-
-
-
-The Phenomenological Completeness Principle, stated more formally, runs as follows. Given two
-
-empirically equivalent formalisms, the one whose fundamental ontology provides a causal-explanatory
-
-structure for an additional, well-attested phenomenon is to be preferred, provided it does so
-
-without introducing new physical laws or contradicting existing ones. On CTGP’s assessment, it
-
-satisfies this criterion: it grounds the phenomenological arrow of time in the ontological arrow of
-
-generation, which an action formulation can represent formally by restricting its domain (§9.1). On
-
-this view, the felt direction of temporal experience is not an illusion generated by observer
-
-psychology; it is the immediate experiential correlate of the asymmetric structure of generation,
-
-which M(σ) represents formally — a profile that always includes the past and never the future. The
-
-block universe generally interprets the same phenomenology as arising from the information-
-
-processing structure of observers embedded within a static spacetime manifold. A static four-
-
-dimensional block has no interior direction; every internal relation between events is given all at
-
-once. CTGP’s succession of stages runs in one direction only, and the felt direction of experience
-
-tracks that succession. Block-universe theorists explain the arrows through distinct structures: a
-
-low-entropy boundary condition for the thermodynamic arrow, Lorentzian causal structure for the
-
-causal arrow, and the architecture of cognition for temporal experience. On CTGP’s assessment, this
-
-leaves their correlation without a single ontological source, whereas CTGP derives them from one.

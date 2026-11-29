@@ -1,6 +1,70 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 26 (1,798 words)
+Part 06 of 62 (1,799 words)
+
+along every past-inextendible causal curve. CTGP identifies the generative present with the level
+
+sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+
+function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
+
+A.3.1).
+
+
+
+By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
+
+continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
+
+every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
+
+Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
+
+so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
+
+time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
+
+of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
+
+differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
+
+stays globally well defined through structure formation. At such points the level sets are achronal
+
+topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
+
+differentiable almost everywhere, and statements that use the unit normal of the foliation hold
+
+wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
+
+solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
+
+description breaks down while the present defined by τ does not (§11.4).
+
+
+
+Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
+
+surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
+
+domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
+
+or after a level set meets that level set, and nothing outside it can influence what comes after it.
+
+The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
+
+toward the past along every inextendible causal curve and increases strictly and continuously along
+
+it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
+
+otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
+
+causal curve passes beyond it. A worldline that ends at a black-hole singularity typically has
+
+bounded τ, so in a universe containing black holes later level sets are not met by it and are future
+
+Cauchy surfaces without being Cauchy surfaces. This is the geometric condition that generation
+
+requires, and the geometry requires nothing more: a system whose worldline has ended at a
 
 singularity before a given stage is not among what exists at that stage, and every worldline that
 
@@ -10,9 +74,9 @@ generative sufficiency but does not by itself establish it. That the data on a l
 
 determine their successors, or fix the probabilities of their successors, is a further, dynamical
 
-matter. It holds for general relativity and for relativistic field theories with well-posed
+matter. It holds for general relativity and for relativistic field theories with well-posed initial-
 
-initial-value formulations, given data of suitable regularity on smooth spacelike hypersurfaces (§7;
+value formulations, given data of suitable regularity on smooth spacelike hypersurfaces (§7;
 
 Proposition 17.2), and extending it to level sets with corners would require a generalized
 
@@ -72,7 +136,7 @@ therefore seem that CTGP needs the completed block to say which surface is prese
 
 definition, τ(p) is the supremum of the lengths of past-directed causal curves from p, so its value
 
-at p depends only on the causal past J⁻(p); the regularity conditions are likewise past-directed.
+at p depends only on the causal past J^−(p); the regularity conditions are likewise past-directed.
 
 Whether an event lies on Σ_σ is therefore fixed by its past alone, and no future region enters. What
 
@@ -112,7 +176,7 @@ implying that reality consists of a sequence of discrete, ontologically fundamen
 
 Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
 
-progression, not a freestanding entity that reality simply “is.” The hypersurfaces function
+progression, not something freestanding that reality simply “is.” The hypersurfaces function
 
 analogously to the instantaneous configurations used in classical mechanics or field theory: useful
 
@@ -215,77 +279,3 @@ can be reconstructed uniquely up to an overall conformal factor. Malament (1977)
 strengthened this result by indicating that the causal ordering relation alone suffices to determine
 
 the conformal metric structure under mild conditions. The philosophical significance is direct:
-
-temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
-
-the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
-
-imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
-
-already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
-
-Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
-
-future-directed causal curve and do not define Cauchy foliations; they fail the most basic
-
-requirement of a temporal ordering parameter.
-
-
-
-From the causal ordering, a continuous global time function can be constructed via Geroch’s
-
-volume-time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ
-
-be an invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along
-
-every future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic
-
-spacetimes, define a continuous time function (Geroch 1970), yielding a continuous causal ordering
-
-parameter. This establishes that relativistic spacetime already contains the ordering CTGP needs,
-
-independently of any interpretive choice.
-
-
-
-However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
-
-formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
-
-Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
-
-function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth
-
-spacelike Cauchy hypersurfaces, with M ≅ ℝ × Σ globally (Bernal and Sánchez 2003, 2005). The
-
-existence of time functions of this kind is therefore not an additional physical postulate but a
-
-consequence of the causal geometry of globally hyperbolic spacetimes. The logical structure is:
-
-causal ordering exists (HKM, Malament) → a continuous time function exists (Geroch) → a smooth
-
-Cauchy temporal function exists (Bernal–Sánchez) → CTGP selects, within the class of time functions,
-
-the one fixed by cosmological time (§6.3), which is smooth wherever τ is differentiable (§6.1).
-
-Where it is not, the two results divide the labor: the level sets of τ fix which events are
-
-co-present, and a smooth Cauchy temporal function of the kind Bernal and Sánchez guarantee supplies
-
-hypersurfaces on which the dynamics can be computed (§8).
-
-
-
-In the pre-geometric regime, Σ_σ denotes a generation stage within the causal ordering induced by σ.
-
-Only in the emergent geometric regime does Σ_σ admit representation as a smooth spacelike
-
-hypersurface.
-
-
-
-Two further lines of motivation indicate that the cosmological-time foliation is not an arbitrary
-
-representative of this class. First, in FLRW cosmologies the level sets of cosmological time
-
-coincide with the rest frame of the matter flow, along which entropy production supplies a natural

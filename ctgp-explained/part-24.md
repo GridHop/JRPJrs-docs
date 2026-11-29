@@ -1,363 +1,403 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 24 of 26 (1,798 words)
+Part 24 of 62 (1,793 words)
 
-Assigning experiences to temporal parts establishes that each part has its experience; it is less
+    admitting that structure; §13.1 states the regularity results precisely.
 
-clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
 
-going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
 
-additional ontological fact: only the generatively active state is presently real and presently
+    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions
 
-undergoing physical realization. Earlier states were experienced when they were present and are not
+    become real at rates set by local matter density fail CTGP’s consistency analysis; the
 
-experienced now, because they no longer exist; later states are not yet experienced, because they
+    generation rate may vary with cosmic epoch but not across space.
 
-have not been generated.
 
 
+One terminological point prevents a misunderstanding. The model below uses relational quantities:
 
-CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+the transition events concern separations between particles, not positions relative to an external
 
-grained experience. Because many internal processes leave limited or non-redundant causal traces,
+origin. This is not a relational interpretation in the sense rejected by (C-d). Whether a given
 
-the detailed structure of subjective experience is often underdetermined by publicly accessible
+event occurred is an absolute, frame-independent fact; what is relational is the quantity the event
 
-data. This follows directly from the limited persistence and recoverability of causal encodings,
+concerns, in the same way that “the distance between two stones is one meter” is an absolute fact
 
-rather than from any non-physical property of consciousness.
+about a relational quantity. A second terminological point concerns the word “frame.” Throughout, a
 
+frame is a reference frame: a system, clock, or observer relative to which other systems are
 
+described. A frame is never a time slice or a stage. Changing frames redescribes one stage without
 
-D.2 Classicalization as the Bridge Mechanism
+moving between stages (Proposition 10.1), and the discrete stages of Part VI sample a gapless
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+generative progression rather than asserting jumps (§9.5).
 
 
 
-How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+====================================================================================================
 
-proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+PART VI. The Formalism
 
-as the physical bridge from microphysics to determinate experience. The mechanism works in three
+====================================================================================================
 
-stages:
 
 
+----------------------------------------------------------------------------------------------------
 
-First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+Q3. Kinematics: Perspective-Neutral States and Frame Reductions
 
-effective classicality at the scale of neural dynamics. Second, amplification through biological
+----------------------------------------------------------------------------------------------------
 
-signal cascades converts microscopic state distinctions into macroscopic, causally potent
 
-differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
 
-deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
+Q3.1 The Perspective-Neutral State Space
 
-continuous causal history, not isolated events.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-These three stages together produce the physical conditions under which determinate experiential
+Let G be a finite group with identity e. Consider M + 1 subsystems labeled 0, 1, …, M, each with
 
-states are possible. CTGP does not claim that classicalization provides an account of why there is
+Hilbert space ℓ²(G), the space of complex functions on G, with orthonormal basis {|g⟩ : g ∈ G}. The
 
-experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
+basis state |g⟩ represents the subsystem having “orientation” g, for example being at site g of a
 
-architecture necessary for the qualia-capable processes that CTGP posits.
+lattice. This setting is chosen because every statement in it can be proved exactly.
 
 
 
-D.3 Necessary Conditions for Qualia on Σ_σ
+Definition 3.1 (QRF system). The kinematical space is H_{kin} = ℓ²(G)^{⊗(M+1)}. The group acts
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+diagonally by
 
 
 
-CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
+        U_h |g_0, g_1, …, g_M⟩ = |h g_0, h g_1, …, h g_M⟩,
 
-vehicle of qualia:
 
 
+and the physical, or perspective-neutral, space is the invariant subspace
 
-• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
 
-  negligible at the relevant scale.
 
-• Organized integration: the process must integrate information across multiple degrees of freedom
+        H_{phys} = { Ψ ∈ H_{kin} : U_h Ψ = Ψ for all h ∈ G },  with projector  Π = (1/|G|) Σ_{h∈G} U_h.
 
-  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
 
-  below.)
 
-• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
+A state Ψ in H_{phys} assigns amplitudes only to relations among subsystems: its wave function
 
-  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
+satisfies Ψ(h g_0, …, h g_M) = Ψ(g_0, …, g_M) for all h.
 
-• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
 
-  not the structure that a description or simulation represents. This condition excludes represented
 
-  structure as a locus of experience; it does not by itself exclude any physical system, including
+Q3.2 Frame Reductions
 
-  the physical system carrying out a simulation. See §D.4.
+~~~~~~~~~~~~~~~~~~~~~
 
 
 
-D.4 Domain-Relative Instantiation Criterion
+Definition 3.2 (Frame reduction). Choosing subsystem A as the reference frame, the frame-relative
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+space is H_A = ℓ²(G)^{⊗M}, describing the other M subsystems relative to A. The reduction map R_A :
 
+H_{phys} → H_A conditions the frame on the identity orientation and rescales:
 
 
-D.4.1 Operational Clarification of the Physically Instantiated Criterion
 
+        (R_A Ψ)(x_1, …, x_M) = √|G| · Ψ(e, x_1, …, x_M)       (frame A taken as subsystem 0).
 
 
-The physically instantiated criterion should not be interpreted as a presently established empirical
 
-discriminator between conscious and non-conscious systems. Rather, it functions as a research
+Its inverse embeds a frame-relative state into the invariant sector:
 
-hypothesis concerning the relationship between phenomenal experience and physical realization.
 
 
+        R_A^{−1} φ = |G|^{−1/2} Σ_{a∈G} Σ_x φ(x_1, …, x_M) |a, a x_1, …, a x_M⟩.
 
-Formally, CTGP distinguishes three claims:
 
 
+The same definitions apply with any other subsystem as the frame, with the remaining subsystems
 
-    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
+listed in a fixed order.
 
-    implement isomorphic computational structures.
 
 
+Proposition 3.3 (Reductions are unitary). For every subsystem A, R_A is a unitary map from H_{phys}
 
-    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
+onto H_A, with inverse given above.
 
-    realized causal dynamics.
 
 
+Proof. Let Ψ ∈ H_{phys}. Invariance gives Ψ(g_0, g_1, …, g_M) = Ψ(e, g_0^{−1} g_1, …, g_0^{−1} g_M).
 
-    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
+Write φ(x) = Ψ(e, x_1, …, x_M). Then ‖Ψ‖² = Σ_{g₀} Σ_x |φ(x)|² = |G| ‖φ‖², so ‖R_A Ψ‖ = √|G| ‖φ‖ =
 
-    physical properties rather than solely upon abstract functional organization, then structurally
+‖Ψ‖. Conversely, for any φ ∈ H_A the vector R_A^{−1} φ defined above is invariant (left
 
-    equivalent systems may differ phenomenally despite computational equivalence.
+multiplication by h permutes the summation index a), and R_A R_A^{−1} φ = φ by direct substitution.
 
+Hence R_A is an isometry onto H_A, that is, unitary. □
 
 
-CTGP does not presently provide an experimentally validated criterion capable of determining whether
 
-a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
+Definition 3.4 (Valid frame change). For frames A and B, the frame change is
 
-framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
 
-motivates empirical investigation rather than as a demonstrated result.
 
+        V_{A→B} = R_B R_A^{−1} : H_A → H_B.
 
 
-Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
 
-that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
+Proposition 3.5 (Groupoid law). V_{A→B} is unitary; V_{A→A} = 1; V_{B→A} = V_{A→B}^{−1}; and V_{B→C}
 
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
+V_{A→B} = V_{A→C}.
 
 
 
-D.4.2 Representation and Instantiation
+Proof. Immediate from Proposition 3.3 and Definition 3.4: V_{B→C} V_{A→B} = R_C R_B^{−1} R_B
 
+R_A^{−1} = R_C R_A^{−1}. □
 
 
-One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
 
-that representing a process is not the same as instantiating it, and that this distinction matters
+Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are x_j = g_0^{−1}
 
-for qualia.
+g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1} and g_1^{−1} g_j
 
+= x_1^{−1} x_j, so
 
 
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
 
-input–output behavior, but the simulation's states are symbolic representations of a process rather
+        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
 
-than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
 
-processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
 
-of representations. This view leaves open whether some digital or other substrates might instantiate
+where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
 
-the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
+basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
 
-the requisite physical processes are present.
+frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
 
+frame-B entangled state (§6.3).
 
 
-This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
 
-may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
+Q3.3 Invariant Operators and Their Frame Forms
 
-could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Representation–Instantiation Distinction and does not modify any equation of the core framework. It
 
-emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
 
-ontology, not empirically settled facts.
+An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
 
+to itself.
 
 
-The physically instantiated criterion is a philosophical extension of CTGP’s ontology, not part of
 
-its physical foundation: the generation rate depends only on cosmic epoch (§11), and nothing in the
+Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
 
-core framework makes temporal progression depend on any further property of physical systems. The
+R_A^{−1}, an operator on H_A.
 
-physical framework of CTGP is therefore logically independent of the criterion; this appendix
 
-explores one philosophical extension consistent with the ontology but not required for its physical
 
-validity.
+Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
 
+Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
 
 
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
 
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
+Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
 
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
+The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
 
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
 
-structure itself: actual causal events are generated sequentially, each inheriting the full
 
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
+Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
 
-discreteness: a finite state machine manipulates representations of structure according to rules,
+is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
 
-without thereby instantiating the intrinsic properties of the system it represents. Whether the
+the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
 
-computing hardware has experiential properties of its own is a separate question this criterion
+the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
 
-leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
+not restrict what a single frame can say. It restricts the relation between what different frames
 
-such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
+say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
 
-so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
+the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
 
-system lacking those capacities could not have psychological pain, whatever it computes or
+laws, and §8 shows numerically that violating it produces a different world.
 
-represents. Having them would be necessary but not sufficient, and whether any artificial system has
 
-them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
 
-a genuine event with intrinsic physical properties; a bit in a register is a representation of such
+Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
 
-an event. The distinction is not between fine-grained and coarse-grained physics but between
+any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
 
-instantiation and representation. Russellian monism makes this precise: physical processes have both
+Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
 
-structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
+framework, not an independent finding. The substantive assumption is that the universe is closed, so
 
-which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
+that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
 
-follows is a claim about level of description rather than about substrate: the represented structure
+preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
 
-— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
+consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
 
-not a locus of experience. This leaves entirely open what the physical system carrying out the
 
-computation may instantiate on its own account, which is a question about that system's intrinsic
 
-properties and is not settled by the fact that the system is being used to represent something else.
+----------------------------------------------------------------------------------------------------
 
-This argument does not require physics to be continuous; it requires only that computation be
+Q4. Dynamics, Ontology, and the Complete State
 
-representational, which is constitutive of what computation is.
+----------------------------------------------------------------------------------------------------
 
 
 
-This distinction can be stated formally as the Representation–Instantiation Distinction.
+Q4.1 The Generative Law
 
-Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
+~~~~~~~~~~~~~~~~~~~~~~~
 
-symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
 
-dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
 
-is that computation manipulates representations of states, while physical dynamics generate actual
+Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
 
-states. A computation is therefore a mapping between symbolic states that represents a physical
+denoting the successor of σ. The discrete index is used in Part VI because every statement about it
 
-process; a physical process instantiates that process. The corollary is familiar at the macroscopic
+can be proved by finite induction; §9 gives the continuous-time form and states how the two are
 
-level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
+related.
 
-the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
 
-intrinsic causal dynamics of the brain it represents, because the simulation operates on
 
-representations of those dynamics rather than on the dynamics themselves. The claim is that the
+Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
 
-simulated brain is not a second locus of experience; it is not a claim about whether the simulating
+unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
 
-machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
+{F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
 
-stipulation but a direct application of the Representation–Instantiation Distinction to the case of
+countable, and its elements are called transition events.
 
-qualia—grounded in the philosophy of computation, not merely asserted.
 
 
+Definition 4.2 (Generative kernel). For a normalized Ψ_σ ∈ H_{phys}, the transition to σ′ is the
 
-Clarification of Intrinsic Physical Properties. The distinction between digital representation and
+random pair (k, Ψ_{σ′}) with
 
-ontological physical process requires clarification. CTGP’s physically instantiated criterion does
 
-not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
 
-quantum gravity). Rather, the claim concerns the difference between representation and
+        Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
 
-instantiation.
 
 
+The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
 
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
+Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
 
-property corresponding to redness, pain, or any other qualitative character. Its significance is
+e^{iθ} Ψ.
 
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
 
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
 
-properties determined by its participation in causal interactions. These properties are not merely
+A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
 
-structural relations but include the local physical character of the event itself.
+Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
 
+Ψ_{σ₀}‖².
 
 
-This position aligns with Russellian monism, which holds that physics describes relational structure
 
-while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
+Q4.2 Primitive Ontology: What Exists at a Stage
 
-following ontological claim: physical events possess intrinsic properties that ground both causal
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-powers and qualitative character. Physics describes the structural relations between these events,
 
-while the intrinsic properties provide the ontological substrate of experience.
 
+A stochastic outcome label is not by itself an ontology. The following reading states what the
 
+formalism is taken to represent.
 
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
 
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
 
-functionally — by what a system does — and is therefore settled by functional duplication.
+Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
 
-Qualitative character is not specified functionally, and no argument from task performance
 
-establishes it. A system may satisfy the first set of conditions completely while the second remains
 
-an open question.
+    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
 
+    probabilities of all future events, but it is not itself material stuff located in space; it is
 
+    a holistic state of the relational degrees of freedom;
+
+
+
+    (ii) the present world’s past-tensed profile L_σ (§4.4);
+
+
+
+    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
+
+    a primitive nomic aspect of the present world: not a further existent alongside the present, and
+
+    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
+
+    the law only because the formalism separates a state from the law applied to it; that separation
+
+    is formal, not a second ontological ingredient.
+
+
+
+The material ontology consists of transition events. A transition event is a primitive occurrence:
+
+something that happens, once, in the generation of a stage from its predecessor. When it occurs it
+
+is part of the generating present; at every later stage it is something that was the case, recorded
+
+in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
+
+pointer points, are patterns of transition events.
+
+
+
+This is the flash ontology of GRW-type theories, with the wave function read realistically as part
+
+of the present physical state. An alternative reading treats the wave function as nomological, so
+
+that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
+
+(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
+
+every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
+
+present physical state governing successor generation (C-f).
+
+
+
+Q4.3 Primitive Events Versus Sharp Relational Properties
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each transition event k has an associated effect
+
+
+
+        E_k = F_k† F_k,
+
+
+
+which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |
+
+Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect is part
+
+of the law. The event is an additional fact: that, of all the events the law made possible, this one
+
+occurred. That additional fact is what single-outcome realism (C-d) asserts and what Everettian
+
+ontology denies.
+
+
+
+In particular, an event concerning a relational quantity need not be the possession of a sharp value
