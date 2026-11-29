@@ -1,6 +1,168 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 66 (1,796 words)
+Part 17 of 67 (1,793 words)
+
+events, locality, and no-superdeterminism cannot all hold. BCTGP keeps the absoluteness of observed
+
+events within each domain. On its collapse-type law the theorem’s premise fails, since
+
+superpositions of observer-scale systems do not persist long enough to be controlled. A foliation-
+
+dependent route that preserved such control would instead have to give up the theorem’s locality
+
+assumption, which CTGP’s cosmological slicing makes available without signaling.
+
+
+
+10.6 Gravity in Branch Domains and the Quantum-Gravity Outlook
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each branch domain’s geometry is sourced by that domain’s own matter. No branch domain gravitates in
+
+another, since no causal curve connects them (Proposition 17.28). This matches the one experiment
+
+that bears directly on the question. Page and Geilker (1981) set the positions of the masses in a
+
+Cavendish torsion balance by a radioactive decay. Had gravity been sourced by the average stress-
+
+energy over the alternatives, with no collapse, the balance would have responded to the average
+
+position; it responded to the actual one. The result excludes gravity sourced across alternatives
+
+and is consistent with each domain’s gravity following its own outcome.
+
+
+
+The closest worked model of gravity sourced by realized outcomes is the Newtonian theory of Tilloy
+
+and Diósi (2016), in which the stochastic mass density of a spontaneous-localization model sources
+
+the Newtonian potential, avoiding the faster-than-light signaling of standard semiclassical gravity.
+
+A relativistic version remains open. At a branching event the stress-energy of each successor
+
+changes discontinuously, and Einstein’s equations, which require local conservation through the
+
+Bianchi identity, cannot hold across the discontinuity itself. Part IX computes the jump for
+
+Gaussian collapse (Proposition Q13.16). The difficulty is not introduced by branching: single-domain
+
+CTGP on the collapse route faces it identically, and Postulate 6 adds no further discontinuity
+
+(Proposition 17.31). One known treatment, unimodular gravity, tolerates the small non-conservation
+
+by absorbing it into an effective cosmological constant (Josset, Perez, and Sudarsky 2017). It
+
+modifies the Einstein equations slightly and is noted here without being adopted.
+
+
+
+If gravity is quantum, branching is affected in ways that depend on the theory. Each event would
+
+then select matter and geometry together, so a domain’s geometry would come with its outcome rather
+
+than being sourced afterward, and the condition on events would become compatibility with the
+
+constraint equations of quantum gravity. Between events, a domain’s geometry could be in
+
+superposition and its cosmological time undefined. BCTGP fares better here than single-domain CTGP:
+
+after a branching event the alternative geometries lie in separate domains, each with its own τ,
+
+matched across domains by their common zero.
+
+
+
+Which theory holds matters further. If quantum gravity is strictly unitary, the stochastic law
+
+becomes the addition: the offshoots would correspond to branches the theory already contains, while
+
+the marked main line would be the extra structure. If gravity induces collapse, as in Penrose–Diósi
+
+models, collapse is physical and the stochastic law gains a physical basis, while the offshoots
+
+remain the extra structure. If quantum gravity is a causal set theory, generation fits naturally
+
+(§15.2), and sequential growth already forms a tree of possible growths; but because birth order is
+
+not physical (Proposition 17.13), branching must then be defined on label-independent events rather
+
+than on individual births. In canonical approaches, a physical clock field in each domain, such as
+
+Brown–Kuchař dust (Brown and Kuchař 1995), supplies σ. Experiments to test whether gravity can
+
+entangle masses (Bose et al. 2017; Marletto and Vedral 2017) remained at the proposal stage as of
+
+November 2026 (Tobar, Aspelmeyer, and Zych 2026), and a positive result would not by itself decide
+
+between unitary quantum gravity and gravitationally induced collapse.
+
+
+
+====================================================================================================
+
+PART III. Physical Realization and Empirical Standing
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+11. Admissible Generation Laws: A Consistency Analysis
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The generative present of §6 is fixed by geometry. A natural further hypothesis is that the rate at
+
+which σ advances depends on local physical conditions — in particular, that generation proceeds
+
+faster where matter is denser. Such a law would give the generation parameter physical content
+
+beyond geometry and could in principle imprint new cosmological signatures. This section shows that
+
+the hypothesis is untenable. The exact form of the law destroys the alignment of the present with
+
+matter (§§11.1–11.2); its stable soft completions force a uniform rate inside bound structures and
+
+suppress any cosmological effect far below observability (§11.3). Within the local, stable classes
+
+analyzed, the viable generation laws reduce to functions of σ alone (§6.11), and their residual
+
+caustic problem is resolved at Layer 2 by cosmological time (§11.4). Finally, no admissible law
+
+yields an intrinsic cosmological axis (§11.5). Within those classes, the results hold for general f
+
+and apply to every increasing density dependence, not only to particular choices.
+
+
+
+11.1 The Conformal Form of the Norm Condition
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 11.1 (Conformal form). If g^{μν}∂_μσ∂_νσ = −f with f > 0, then σ has unit-norm gradient
+
+in the conformally related metric g̃ = f g. The normalized generation flow n_μ = −∂_μσ/√f has
+
+acceleration
+
+
+
+        a_μ = n^ν∇_ν n_μ = −D_μ ln √f,
+
+
+
+where D_μ = (δ_μ^ν + n_μ n^ν)∂_ν is the derivative projected orthogonally to n.
+
+
 
 Proof. Using the symmetry of ∇_μ∂_νσ and n^μ n_μ = −1, one finds n^μ∇_ν∂_μσ = ∂_ν√f, and hence
 
@@ -185,171 +347,3 @@ an earlier epoch with X₂ > X₁ gives
         P₀′(X₂) ≳ κ X⋆(ρ_{max}) (X₁/X₂)^{1/2},
 
 
-
-provided X⋆(ρ_{max}) X₁^{1/2} ≫ X₂^{3/2}. (c) The fractional modulation of the σ-sector by density
-
-perturbations δ at the earlier epoch is then bounded by
-
-
-
-        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X₂/X₁)^{1/2}.
-
-
-
-For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄₂/ρ_{max})² (ρ̄₂/ρ̄₁); the constants κ, the normalization of P₀,
-
-and ρ_* all cancel. At recombination (ρ̄₂ ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the epoch
-
-at which compact objects first exist (z ≈ 20, ρ̄₂/ρ̄₁ ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸ with
-
-ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
-
-condensed matter). □
-
-
-
-Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
-
-sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
-
-cosmological signature. □
-
-
-
-Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄₂, the bound relaxes to order δ.
-
-This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
-
-epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
-
-weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
-
-σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
-
-
-
-11.4 Caustics and the Cosmological-Time Completion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
-
-Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
-
-pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
-
-develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
-
-density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
-
-the literature (Babichev and Ramazanov 2017).
-
-
-
-CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
-
-the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
-
-τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
-
-(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
-
-therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
-
-σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
-
-the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
-
-of pressureless matter in single-stream regions, not with pressure-supported components or within
-
-multistream regions.
-
-
-
-11.5 No Intrinsic Cosmological Axis
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic (l,
-
-b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about 370
-
-km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with amplitude
-
-A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration 2020b), roughly
-
-70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of ∇_μσ on the
-
-present hypersurface, if such a projection existed.
-
-
-
-On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
-
-and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
-
-by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
-
-generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
-
-weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
-
-Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
-
-multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
-
-2008).
-
-
-
-CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
-
-large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
-
-framework rather than an omission: the generative present is a geometric structure, and geometry
-
-alone does not single out a spatial direction in a homogeneous, isotropic universe.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-12. Empirical Standing of the Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-This section states precisely what observation can and cannot establish about CTGP’s ontology. The
-
-results are general: they apply to any presentist reading of physics, not only to CTGP.
-
-
-
-12.1 Observational Equivalence
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
-
-(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
-
-g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
-
-quantity *observable* if it is a function of the physical records present to an observer at the
-
-stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
-
-Then every observable has the same probability distribution under P and under E, and no experiment
-
-can discriminate between them.
-
-
-
-Proof. An observation is a physical process, and its outcome is a function of the records present at

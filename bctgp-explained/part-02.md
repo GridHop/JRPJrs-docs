@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 66 (1,796 words)
+Part 02 of 67 (1,796 words)
 
 govern the continuous propagation of the present boundary Σ_σ along the generation flow vector n^μ,
 

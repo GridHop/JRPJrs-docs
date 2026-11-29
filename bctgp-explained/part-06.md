@@ -1,6 +1,136 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 66 (1,798 words)
+Part 06 of 67 (1,794 words)
+
+geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
+
+singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
+
+matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
+
+anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
+
+FLRW models a clock comoving with the cosmic matter tracks it without correction. Under Postulate 6,
+
+the analogy applies within each branch domain.
+
+
+
+5.2.3 Persistence Across Branching
+
+
+
+Postulate 4 says that a system persists through causal continuity, not that its states persist: a
+
+state does not persist, but what the state is a state of persists unless, by its own nature, it has
+
+undergone its end. Branching does not end anything by that criterion, because no system undergoes
+
+any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
+
+branch domain proceed exactly as in single-domain CTGP. What branching changes is how many regions a
+
+persisting system occupies.
+
+
+
+A system that exists on the shared stage at a branching therefore persists as a branching whole. Its
+
+post-branching versions are numerically distinct: the version in the continuing domain and the
+
+version in each new domain are two, and each has its own later states. Before the branching there
+
+was one system, not several coinciding ones; the past up to the branching is shared, not duplicated.
+
+After it, the versions are parts of one persisting system located in different branch domains, in
+
+the way that two channels of one river are parts of one river system. Numerical identity is not
+
+strained. Version B is not version C, and neither is claimed to be identical to the other or to the
+
+whole, so the transitivity of identity, which defeats the claim that one person could be identical
+
+to each of two successors, is never invoked.
+
+
+
+For persons the consequence is direct. A person who makes a decision at a branching stage persists
+
+in every branch domain the branching generates. Each version’s memories of the shared past are
+
+accurate, and they are memories of what that very person did, since the person the version belongs
+
+to did it; no version begins with borrowed records. Persistence across branching is causal
+
+continuity, not reconstruction: each version’s configuration is the immediate lawful successor of
+
+the person’s configuration on the shared stage, and nothing is rebuilt from records. Properties that
+
+differ between domains are had by different versions, as a poker can be hot at one end and cold at
+
+the other, so no person has incompatible properties, and no fact is relative to a domain in the
+
+sense excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
+
+
+
+The natural objection is the fission problem (Parfit 1984). If continuity sufficed for identity,
+
+each of two successors of one person would be the original, and by transitivity the two successors
+
+would be one, although they are plainly two people; a continuity view therefore needs either a
+
+condition excluding branching or a criterion that handles it. The criterion adopted here
+
+distinguishes transformation from reconstruction: personal identity consists in the uninterrupted
+
+causal inheritance of an embodied organization, not in reconstruction from a representation of it.
+
+Branching in BCTGP is transformation. No representation of the person is made and nothing is rebuilt
+
+from one, so a branching is not a duplication in which a copy is produced from stored information.
+
+Every version satisfies the criterion, and BCTGP accordingly locates identity in the persisting
+
+person as a whole, with the versions as its parts. The judgment that two successors are plainly two
+
+people concerns successors who share one world and can meet; versions occupy different branch
+
+domains and never share one. BCTGP thus takes a definite position on whether branching ends personal
+
+identity: it does not.
+
+
+
+Two clarifications fix what the branching whole is. First, each version has its own experience. The
+
+person as a whole is not a single experiencer spanning domains, and nothing unifies the experiences
+
+of different versions, so no mechanism of shared awareness across domains is implied; the locus of
+
+experience remains the present stage of each domain (Appendix D). Second, both the person and each
+
+version are entities: each is a non-abstract existence, and each version can intentionally act
+
+within its domain. A person includes their mind, the ongoing activity of their brain, without being
+
+that activity, and after a branching the person includes the minds of all their versions, each mind
+
+belonging to one version.
+
+
+
+5.2.4 Agency Across Branching
+
+
+
+On the compatibilist account of agency adopted here, agency is the capacity of an integrated control
+
+system to model possible future states, evaluate them, and select and initiate actions, so that its
+
+present representations of possible futures help determine what occurs; it requires no exemption
+
+from physics (Palin 2026b). Postulate 6 leaves this account intact within each branch domain.
 
 Deliberation is a physical process in the agent’s present stage, and the action it produces in each
 
@@ -177,157 +307,3 @@ does not persist is the earlier state itself, whose specific organization (item 
 may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
 
 the persistence of causal influence reflects lawful causal continuity governed by conserved
-
-structure, not the continued existence of earlier states.
-
-
-
-5.5 Postulate 6: Branching Generation, and the Scope Rule
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP generates one successor stage at each transition. BCTGP generates every successor the law
-
-admits. The difference lies in one clause of the generative law, stated as a sixth postulate.
-
-
-
-Postulate 6 (Branching Generation): (i) Whenever the generative law, applied to the present stage of
-
-a branch domain, admits more than one transition event with nonzero probability, generation produces
-
-a successor stage for each such event. (ii) The event sampled by the law continues the branch
-
-domain; each other event begins a new branch domain. (iii) A new branch domain begins on the entire
-
-level set of cosmological time through the branching event, immediately succeeding the shared stage
-
-with no gap, and its stages are numerically distinct from those of every other branch domain. (iv)
-
-Every branch domain is governed by the same generative law. (v) Where two branch domains agree on
-
-the causal past of a transition, the law realizes the same main-line event in both.
-
-
-
-Clause (i) adds no new randomness and no new law. The transition events and their probabilities are
-
-those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖². What changes is how
-
-many of the possible events become real. In single-domain CTGP one event is realized and the others
-
-are never generated. In BCTGP all are realized, each in its own branch domain.
-
-
-
-Clause (ii) gives every transition a continuation. The sampled event is the main line of the domain
-
-in which the transition occurs, and that domain continues as the same branch domain. A new branch
-
-domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),
-
-every new domain has a main line of its own and serves as the trunk for its own later branchings, so
-
-the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
-
-one way only.
-
-
-
-Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
-
-the level set of cosmological time through the branching event, the same level sets CTGP already
-
-identifies with the present (§6.3). Branching is therefore global on the slice even though its
-
-source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
-
-cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
-
-provides.
-
-
-
-Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
-
-influence. A new domain differs from its parent at the branching event and, by causal continuity,
-
-only within that event’s future light cone. Outside it, the two domains realize the same events,
-
-because they agree on the causal past of every transition there and the law’s probabilities for such
-
-a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
-
-branch domains are numerically distinct and exactly alike until signals from the branching event
-
-could reach them. Proposition 17.29 states this precisely.
-
-
-
-Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
-
-tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
-
-states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
-
-present is the current hypersurface of reality: the union of all branch domains’ stages at one value
-
-of cosmological time (§6.13).
-
-
-
-Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
-
-described. The identification of the present with the level sets of cosmological time, the
-
-generation parameter, the action principle, the ADM treatment, the consistency analysis of
-
-generation laws, the causal-record analysis, Lucretian truthmakers, and the quantum framework of
-
-Parts V–X all apply within each branch domain. Across domains, the generation parameter is σ = F(τ)
-
-with one relabeling F common to all domains, so that equal σ means equal cosmological time
-
-everywhere in the tree (Definition 17.25).
-
-
-
-Two features of the postulate bear on its evaluation. First, given the present stage of a branch
-
-domain and the law, the set of branch domains a transition generates is fully determined; only which
-
-of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
-
-which continuation is the main line, not in what exists. Second, the realization of the alternatives
-
-makes no difference to any record within any domain (Corollary 17.32). The postulate is an
-
-ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
-
-grounds rather than by measurement (§12.6).
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic

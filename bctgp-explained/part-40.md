@@ -1,6 +1,158 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 40 of 66 (1,797 words)
+Part 40 of 67 (1,795 words)
+
+= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
+
+
+
+        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
+
+
+
+This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
+
+each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
+
+W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
+
+
+
+Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
+
+state of the field:
+
+
+
+    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
+
+    corresponding conditional state, are the same for every foliation, that is, for every linear
+
+    extension of ≺.
+
+
+
+    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
+
+    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
+
+    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
+
+    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
+
+    or not operated at all, whatever other detectors are operated before, between, or after them.
+
+
+
+    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
+
+    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
+
+    then
+
+
+
+        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
+
+
+
+        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
+
+
+
+Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
+
+operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)
+
+and φ(f_j). The Kraus operators of incomparable detectors therefore commute. Theorem 13.4 applies,
+
+in the form for bounded Kraus operators noted in the proof of Proposition 13.7, in the GNS
+
+representation of the state.
+
+
+
+(b) Compute the joint law of X in the Heisenberg picture, along any foliation. Every detector
+
+outside X is marginalized, so it contributes its nonselective update N_k*. Every detector in X
+
+contributes a selective update K† (·) K with K = cos(λφ(f_x)) or i sin(λφ(f_x)); each of these maps
+
+a Weyl operator W(g) to a linear combination of Weyl operators W(g + c f_x) with real c. Starting
+
+from the identity W(0), the operator under evaluation is therefore at every step a finite linear
+
+combination of Weyl operators W(g) with g in the real span V_X of { f_x : x ∈ X }. Each nonselective
+
+update of a detector k ∉ X multiplies such a W(g) by cos(λ_k E(f_k, g)). For k = j, E(f_j, g) = 0
+
+for every g ∈ V_X by linearity, so the factor is 1, and the same holds for a kick. Detector j
+
+therefore drops out of the joint law of X.
+
+
+
+(c) Write sin²(λ_B φ(f_B)) = ½ − ¼ (W(2λ_B f_B) + W(−2λ_B f_B)). Each preceding detector,
+
+marginalized, multiplies W(±2λ_B f_B) by cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)), and ω(W(±2λ_B f_B)) =
+
+exp(−2 λ_B² ω(φ(f_B)²)). □
+
+
+
+Part (b) is the statement that matters for CTGP, and its scope should be stated exactly. It is
+
+state-independent; it holds for arbitrary smooth, compactly supported real smearings within finite,
+
+causally orderable networks, under the free-field and gapless-detector assumptions; and it holds in
+
+Sorkin’s configuration. There, Alice’s region A is causally separated from Bob’s region B, while an
+
+intermediate region C overlaps the causal future of A and the causal past of B. A gapless detector
+
+at C cannot carry Alice’s choice to Bob, because its nonselective update multiplies each Weyl
+
+operator by a number instead of spreading it. Part (c) makes this explicit: Bob’s statistics depend
+
+on a preceding detector only through the factor cos(2 λ_B λ_j E(f_j, f_B)), which equals 1 for every
+
+detector causally separated from B. The essential property is that the nonselective update is
+
+diagonal on Weyl operators. It holds for gapless linear couplings with any such smearing. It can
+
+fail for detectors with internal dynamics during the interaction, and de Ramón, Papageorgiou and
+
+Martín-Martínez (2021) find that spatially extended non-relativistic detector models can propagate a
+
+field’s initial conditions faster than light. The conclusion agrees with detector-based measurement
+
+theory, in which updates induced by local probe couplings avoid Sorkin-type signaling (Polo-Gómez,
+
+Garay & Martín-Martínez 2022; compare Fewster & Verch 2020).
+
+
+
+Three things should be distinguished in interpreting the theorem: the spacetime support O_j of the
+
+detector–field interaction; the location and timing of the detector’s readout; and the effective
+
+instrument on the field obtained by conditioning on that readout. Theorem 13.9 concerns the third.
+
+It proves causal properties of the effective field instruments of the network, assuming that each
+
+detector is read out after its interaction and treating the detector as an idealized probe. When a
+
+coupling region is extended, a fully spacetime-local implementation of the detector together with
+
+its readout would require further modeling of the probe itself. This qualification concerns physical
+
+realization; it does not affect the algebraic proof.
+
+
+
+Theorem 13.9 is exact within its model, and the numerical checks below only illustrate it. Exactness
+
+within a model is not physical completeness. The model assumes a fixed spacetime, a free field,
 
 externally specified couplings, and detectors with no internal Hamiltonian during the interaction,
 
@@ -145,155 +297,3 @@ Examples are the gapless detector of Definition 13.8, with c(g) = cos(λ E(f, g)
 kick, with c(g) = e^{iαE(f,g)}. The random-displacement channel ρ ↦ ∫ W(h) ρ W(h)* dμ(h), with μ a
 
 probability measure on H_O, is also Weyl-diagonal, with c(g) = ∫ e^{iE(h,g)} dμ(h). The nonselective
-
-gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.
-
-
-
-Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in
-
-O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
-
-
-
-        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
-
-
-
-is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
-
-
-
-        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
-
-
-
-Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
-
-multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
-
-of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
-
-that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
-
-p exp(−E(h, g)² / (8σ²)).
-
-
-
-Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied
-
-in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,
-
-h), so each Kraus operator satisfies K_y W(g) = W(g) K_y(φ(h) + e) with e = E(g, h). Hence
-
-
-
-        N*(W(g)) = W(g) ∫ (2πσ²)^{−1/2} exp(−[(φ(h) + e − y)² + (φ(h) − y)²] / (4σ²)) dy.
-
-
-
-Writing u = φ(h) − y, the exponent is −[2(u + e/2)² + e²/2] / (4σ²), and the integral over y equals
-
-exp(−e²/(8σ²)), independently of φ(h). Since E(g, h)² = E(h, g)², this is the stated multiplier. The
-
-version with hit probability adds (1 − p) W(g). □
-
-
-
-Theorem 13.13 (Weyl-diagonal networks). Theorem 13.9(a) and (b) hold for every finite, causally
-
-orderable network on a free field in which each operation is a Weyl-diagonal instrument localized in
-
-its region, with finitely or continuously many outcomes. For (b), j may be any operation whose space
-
-H_j satisfies E(h, f) = 0 for all h ∈ H_j and all f ∈ H_x, x ∈ X; in particular any operation in a
-
-region causally separated from every region of X.
-
-
-
-Proof. (a) Weyl operators of causally separated regions commute, and hence so do the von Neumann
-
-algebras they generate and the Kraus operators in them. The proof of Theorem 13.4 then applies, with
-
-sums over continuous outcomes replaced by integrals. (b) Let V_X be the sum of the spaces H_x for x
-
-∈ X, and M_X the von Neumann algebra generated by the W(g), g ∈ V_X. In the Heisenberg picture, the
-
-selective updates of the operations in X preserve M_X, because their Kraus operators lie in M_X. The
-
-nonselective update of any other operation multiplies each W(g) by a number; it therefore preserves
-
-the linear span of { W(g) : g ∈ V_X }, and, being normal, it preserves the σ-weak closure of that
-
-span, which is M_X. For the operation j, every W(g) with g ∈ V_X commutes with j’s Kraus operators,
-
-so N_j*(W(g)) = W(g) Σ K† K = W(g). The update of j thus acts as the identity on M_X, and j drops
-
-out of the joint law of X. □
-
-
-
-Corollary 13.14 (A regulated spontaneous-collapse network). Fix a finite, causally orderable family
-
-of bounded regions O_k, with smearings h_k supported in O_k, hit probabilities p_k, and widths σ_k.
-
-Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
-
-the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
-
-resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
-
-the law, not by an experimenter. It has foliation-independent history probabilities, its event
-
-statistics in any set of regions do not depend on operations in causally separated regions,
-
-including in Sorkin’s configuration, and it is generable from the present field state together with
-
-the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
-
-Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
-
-regions.
-
-
-
-Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
-
-
-
-In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
-
-intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
-
-0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
-
-values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector
-
-nor her kick changes them by more than 10⁻¹³ (Appendix B, item 18).
-
-
-
-Corollary 13.14 is a first construction of spontaneous relativistic events with the properties CTGP
-
-requires, but its limitations are substantial and should be stated plainly.
-
-
-
-    (L1) *Fixed regions.* The family of collapse regions is fixed in advance. This is a
-
-    regularization and is not Lorentz-invariant. Section 13.10 lets a covariant Poisson law choose
-
-    the centers, proves what then holds exactly, and identifies the obstructions to a fully
-
-    covariant version.
-
-
-
-    (L2) *Linear field observables.* The collapse localizes the value of a smeared field, which is
-
-    linear in φ. Collapse theories that localize matter act on mass density, which is quadratic in
-
-    the fields, and functions of quadratic observables are not Weyl-diagonal in general; Theorem
-
-    13.13 does not apply to them. A mathematically consistent stochastic update need not produce the

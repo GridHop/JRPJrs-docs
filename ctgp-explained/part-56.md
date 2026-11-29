@@ -2,6 +2,170 @@
 
 Part 56 of 62 (1,797 words)
 
+clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
+
+p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
+
+and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
+
+cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
+
+indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
+
+centered at separation d. Analytical results are proved in the text; the script checks them
+
+numerically to double-precision tolerance.
+
+
+
+# Numerical checks for the Z_N three-particle QRF model with
+
+# flash-type stochastic collapse (companion to Parts V–X of
+
+# "Cosmic-Time Generative Presentism").
+
+import itertools
+
+import numpy as np
+
+from scipy.linalg import expm
+
+
+
+N = 5                      # sites on the ring Z_N
+
+lam = 0.6                  # hit probability per stage
+
+s = 0.8                    # flash width (in lattice units)
+
+Jhop, g, tau = 0.7, 0.9, 0.5
+
+rng = np.random.default_rng(7)
+
+
+
+def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
+
+def ridx(x, y): return (x % N) * N + (y % N)
+
+D, d2 = N**3, N**2
+
+
+
+# global translation U_g and projector onto the invariant (physical) sector
+
+def U(gg):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
+
+    return M
+
+Pi = sum(U(gg) for gg in range(N)) / N
+
+
+
+# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
+
+def J(frame):
+
+    M = np.zeros((D, d2))
+
+    for f in range(N):
+
+        for x, y in itertools.product(range(N), repeat=2):
+
+            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
+
+            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
+
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
+
+    return M
+
+JA, JB, JC = J('A'), J('B'), J('C')
+
+for M in (JA, JB, JC):
+
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+
+perm = np.zeros((d2, d2))
+
+for x, y in itertools.product(range(N), repeat=2):
+
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
+
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
+
+
+
+# invariant generators: hopping + relational potential, and relational flashes
+
+def shift(i):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        t = [a, b, c]; t2 = list(t); t2[i] += 1
+
+        M[idx(*t2), idx(*t)] = 1
+
+    return M
+
+def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
+
+    M = np.zeros((D, D))
+
+    for t in itertools.product(range(N), repeat=3):
+
+        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
+
+    return M
+
+pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+
+H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
+
+    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+W = expm(-1j*tau*H)
+
+def wfun(r, width):
+
+    dist = np.minimum(r % N, (-r) % N)
+
+    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
+
+def kraus(width, lam_=lam):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
+
+    for (i, j) in pairs:
+
+        for dd in range(N):
+
+            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                for r in range(N))
+
+    return F
+
+F = kraus(s)
+
+comp = sum(K.conj().T @ K for K in F.values())
+
 inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
 
 print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
@@ -313,169 +477,3 @@ for hb in br1, br2:
     end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
 
 tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)
-
-                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()
-
-print(f"12a. finite width: both branches end at the same ray "
-
-      f"(|<end|Phi>| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),")
-
-print(f"     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; "
-
-      f"next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})")
-
-# (b) sharp flashes, J = 0, one fixed initial state
-
-Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}
-
-Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}
-
-w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))
-
-e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)
-
-tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()
-
-print(f"12b. sharp, fixed initial state: same present ray: "
-
-      f"{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};")
-
-print(f"     next-event total variation = {tv_b:.4f}")
-
-
-
-# ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform
-
-E, nT = (1, 2, 0), 3
-
-def h(psi, m):                                          # Pr(event E at stage nT | psi at m)
-
-    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2
-
-    tot = 0.0
-
-    for k in F:
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
-
-        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
-
-    return tot
-
-cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
-
-Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
-
-def doob(hist):
-
-    psi, p_ = phiA0.copy(), 1.0
-
-    for m, k in enumerate(hist):
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
-
-        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
-
-        p_ *= q*hn/h(psi, m); psi = nxt
-
-    return p_
-
-dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
-
-print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
-
-      f"max diff = {dmax:.1e}")
-
-
-
-# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
-
-rq = np.random.default_rng(2026)
-
-nq = 6
-
-slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
-
-def qubits(x): return {slots[x][1], slots[x][1] + 1}
-
-direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
-
-          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
-
-prec = set(direct)
-
-while True:                                             # transitive closure
-
-    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
-
-    if not new: break
-
-    prec |= new
-
-def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
-
-    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
-
-    return [Q[0:4, :], Q[4:8, :]]
-
-def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
-
-instr = {x: rand_instr(rq) for x in range(len(slots))}
-
-psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)
-
-def lin_ext(r):
-
-    left, order = set(range(len(slots))), []
-
-    while left:
-
-        ready = [x for x in left if not any((y, x) in prec for y in left)]
-
-        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
-
-    return tuple(order)
-
-def joint(order, ins, where=None):
-
-    where = where or {x: slots[x][1] for x in range(len(slots))}
-
-    out = {}
-
-    for outs in itertools.product((0, 1), repeat=len(slots)):
-
-        v = psi_c.copy()
-
-        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
-
-        out[outs] = v
-
-    return out
-
-def all_ext(left, prefix):
-
-    if not left: yield tuple(prefix); return
-
-    for x in sorted(left):
-
-        if not any((y, x) in prec for y in left):
-
-            yield from all_ext(left - {x}, prefix + [x])
-
-exts = set(all_ext(set(range(len(slots))), []))
-
-ref = joint(next(iter(exts)), instr)
-
-dp, ds = 0.0, 0.0
-
-for e in exts:
-
-    jj = joint(e, instr)
-
-    for o in ref:
-
-        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
-
-        dp = max(dp, abs(pa - pb))
-
-        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))

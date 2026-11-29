@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 66 (1,787 words)
+Part 01 of 67 (1,787 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 

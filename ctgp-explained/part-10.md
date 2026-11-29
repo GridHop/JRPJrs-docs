@@ -1,6 +1,172 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 62 (1,795 words)
+Part 10 of 62 (1,796 words)
+
+distinguished S. These cases remain outside the present continuum representative. As before, the
+
+limitation concerns the representative, not the ontology: replacing τ by τ_S where S exists is a
+
+change of representative, not of the Layer 2 claim.
+
+
+
+6.11 Admissible Generation Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The kinematic structure of CTGP — a foliation by the level sets of cosmological time, aligned with
+
+matter in cosmology — rests on established results: the causal-structure theorems of Appendix B, the
+
+cosmological time function, and the observed CMB rest frame. The generation law is the one element
+
+that could in principle carry new physics: the function f that fixes how fast σ advances.
+
+
+
+This freedom is narrower than it appears. Any generation law in which f carries spatial matter
+
+dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
+
+(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
+
+structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
+
+Within the local, stable classes analyzed in §11, the viable generation laws are those of the form f
+
+= f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
+
+epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
+
+constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
+
+aligned with matter.
+
+
+
+6.12 Succession of Hypersurfaces
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
+
+same region, which leaves the development, and therefore which events are co-present, unchanged
+
+(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
+
+lived flow of time tracks.
+
+
+
+[FIGURE: Figure 3]
+
+  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
+
+  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
+
+  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
+
+  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+7. General Relativity as Initial-Value Generation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Einstein's equations can be written as a well-posed initial-value problem (under standard
+
+conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
+
+to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
+
+interprets this structure as ontological generation: the next hypersurface is not pre-existing but
+
+is computed from the present one by lawful dynamics.
+
+
+
+        G_{μν} = 8πG T_{μν}
+
+
+
+The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
+
+is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
+
+it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
+
+initial data rather than boundary data in the future — supports this reading structurally.
+
+
+
+Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
+
+Predecessor and successor are never present together, so there is no stage at which both exist and
+
+one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
+
+what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
+
+presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
+
+successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
+
+
+
+[FIGURE: Figure 4]
+
+  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
+
+  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
+
+  generation.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+8. ADM Decomposition and Hypersurface Dynamics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
+
+h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
+
+
+
+        g_{μν} → (h_{ij}, N, N^i)
+
+
+
+        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
 
 The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
 
@@ -199,151 +365,3 @@ a density-dependent suppression factor α(ρ) on the GR Lagrangian:
         S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
 
 
-
-        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
-
-
-
-The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
-
-and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
-
-is retained at all densities, reflecting the fact that the generative ordering structure of σ is
-
-active across both regimes — it is never suppressed, because it is the structure from which the
-
-geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
-
-gives a smooth crossover centered at ρ = ρ_P.
-
-
-
-An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
-
-the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
-
-interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
-
-reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
-
-approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
-
-an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
-
-the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
-
-whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
-
-primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
-
-approximation holds. The extended action therefore serves a specific formal function: it models the
-
-crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
-
-natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
-
-action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
-
-formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
-
-
-
-9.3 Cosmological Foliation and the CMB Frame
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
-
-t:
-
-
-
-        ds² = −dt² + a(t)² dΩ_k²
-
-
-
-This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
-
-universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
-
-artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
-
-Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
-
-non-absolute but physically grounded global 'now.' Different observers need not synchronize their
-
-local frames; they share the cosmological foliation without needing operational access to it.
-
-
-
-[FIGURE: Figure 5]
-
-  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
-
-  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
-
-  cosmological time and provide the physical basis for CTGP’s global present.
-
-
-
-9.3.1 Emergent Cosmological Foliation
-
-
-
-A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
-
-preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
-
-identifies the cosmological foliation as an emergent physical structure: the large-scale matter
-
-distribution shapes the spacetime geometry, and the geometry fixes the foliation.
-
-
-
-The logical chain that establishes this is as follows:
-
-
-
-        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
-
-
-
-CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
-
-cosmological foliation as an emergent feature of the geometry that the large-scale matter
-
-distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
-
-physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
-
-ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
-
-physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
-
-analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
-
-filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
-
-large scales, the CMB rest frame.
-
-
-
-9.4 Cosmological Simultaneity and Relativistic Locality
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP distinguishes three senses of “present” that are often conflated in objections to the
-
-framework.
-
-
-
-    Local physical present: what an observer experiences at their worldline. This is the
-
-    phenomenological present, dependent on local physical processes and subject to the usual
-
-    relativistic effects of time dilation and gravitational redshift. The local present is the

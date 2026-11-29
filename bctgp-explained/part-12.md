@@ -1,6 +1,148 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 66 (1,796 words)
+Part 12 of 67 (1,800 words)
+
+That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
+
+stationarity of S(σ). Varying with respect to σ yields the propagation equation ∇_μ(λ∇^μσ) =
+
+½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν} recovers
+
+G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
+
+identically for the configuration λ = 0 adopted in §6.9.
+
+
+
+The variational formulation shows how the norm condition enters a standard action principle: it is
+
+what stationarity with respect to the multiplier requires. It does not by itself explain why σ
+
+should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
+
+Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
+
+
+
+The restriction of the integration domain to M(σ) is the formal expression of the framework’s
+
+central ontological commitment — not merely a heuristic convenience. In the standard block universe
+
+interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
+
+treating all events as equally real elements of the variational principle. By explicitly limiting
+
+the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
+
+definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
+
+of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
+
+derived from this action are accordingly not constraints on a static block but rules by which each
+
+successor state is generated from the present one. The action expresses this reading; it does not
+
+establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
+
+implements the norm condition and the field equations within a domain that is already specified. It
+
+does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
+
+advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
+
+the formal representation of the history generated up to the present stage, and the field equations
+
+are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
+
+not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
+
+over which the laws are defined, not their local form. A completed block would serve as the domain
+
+for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
+
+formalized in Theorem 17.9 (§17).
+
+
+
+9.2 Domain of Validity and the Extended Action
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
+
+geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
+
+is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
+
+where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
+
+are themselves emergent structures that cannot be taken as primitive inputs to the variational
+
+principle. The two regimes and their respective formal machinery are distinguished as follows:
+
+
+
+• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
+
+  causal ordering is the operative structure.
+
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
+
+  applies.
+
+
+
+The transition between regimes is not a discontinuity but a crossover parameterized by the
+
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
+
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
+
+
+
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
+
+
+
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
+
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
+
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
+
+active across both regimes — it is never suppressed, because it is the structure from which the
+
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
+
+gives a smooth crossover centered at ρ = ρ_P.
+
+
+
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
+
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
+
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
+
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the
 
 crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
 
@@ -191,129 +333,3 @@ emergence σ remains an ordering parameter and the equality still holds, without
 time. What does not follow from equality of σ is equality of proper time, which differs between
 
 worldlines under relative motion and differing gravitational conditions; synchronization in any
-
-operational sense, since co-present events may exchange no timing signals and need not be in causal
-
-contact; or sameness of rate, since systems undergoing radically different physical processes are
-
-generated within the same Σ_σ.
-
-
-
-The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
-
-billions of light years away, another person raising an arm. Neither event lies in the other’s past
-
-light cone; neither can influence the other, and in an expanding universe the two may never enter
-
-causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
-
-two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
-
-than by any observer’s frame. The two movements are unrelated, uncoordinated, and unsynchronized.
-
-What they share is the same cosmological generation parameter σ, and therefore the same generative
-
-stage — and that equality carries no implication of shared proper time, shared rate, or any
-
-coordination whatever between them.
-
-
-
-The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
-
-sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
-
-fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
-
-and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
-
-maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
-
-proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
-
-factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
-
-the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
-
-of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
-
-other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
-
-Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
-
-the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
-
-generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
-
-privileged one. It claims that the generative ordering is settled by a foliation that neither
-
-observer’s rest frame defines, even though both observers lie on its current slice.
-
-
-
-Both facts hold at once, and neither displaces the other. The value co-present events share is
-
-itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
-
-accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
-
-proper time of comoving observers; beyond FLRW the identification holds only approximately, under
-
-the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
-
-general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
-
-and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
-
-accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
-
-carry non-identical local times simultaneously. This introduces no second kind of time. There is one
-
-quantity, proper time, evaluated along different worldlines; what distinguishes the cosmic value is
-
-the congruence along which it is measured and the fact that its level sets foliate the spacetime,
-
-not that it is a different sort of thing.
-
-
-
-This is why the matter-frame congruence enters as a realization rather than as a criterion of
-
-membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
-
-comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
-
-Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
-
-parameter; it does not impose a shared clock on the events the parameter orders.
-
-
-
-This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
-
-change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
-
-still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Participation in
-
-the advancing present is not conditional on possessing a changing state variable: under Postulate 2,
-
-a persisting system continues through the gapless generation of its successive states. What is
-
-generated at each stage is the system’s state, not the system anew: the system is not rebuilt
-
-(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
-
-whose successively generated states are qualitatively identical, not one standing outside the
-
-succession.
-
-
-
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
-
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
-
-agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
-
-to the same generative stage of reality, the same instant in the present's continuous unfolding. The

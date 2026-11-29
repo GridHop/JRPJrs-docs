@@ -1,6 +1,116 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 39 of 62 (1,799 words)
+Part 39 of 62 (1,794 words)
+
+Q13.10 Randomly Located Collapses
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the
+
+law choose the locations, with a distribution that refers to no coordinates or foliation. This
+
+subsection carries out that step on a fixed globally hyperbolic background, proves what survives
+
+exactly, and identifies the two places where the construction meets obstructions.
+
+
+
+Definition 13.20 (Poisson collapse network). Fix the free field of §13.6 on a globally hyperbolic
+
+spacetime (M, g), in a quasi-free state such as the vacuum or another quasi-free Hadamard state. Fix
+
+a Borel set D ⊆ M of finite four-volume, an intensity λ > 0, a width σ > 0, and a smearing rule x ↦
+
+h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,
+
+continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ
+
+on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent
+
+Poisson variables whose means are λ times the four-volumes of the sets (Last & Penrose 2017). A
+
+realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x₁}, …, O_{xₙ} are causally
+
+orderable in the sense of Definition 13.8. At each center of an admissible configuration a Gaussian
+
+collapse of φ(h_{xᵢ}) with width σ occurs (Proposition 13.12), in any order compatible with the
+
+causal order of the regions. The realized history is the finite marked configuration {(x_i, y_i)} of
+
+centers and outcomes.
+
+
+
+The location of each collapse is fixed by the law, independently of the field state; only its
+
+outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a
+
+Poisson process independently with probability p yields a Poisson process of intensity pλ.
+
+
+
+Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20
+
+defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define
+
+the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full
+
+Poisson configuration space. Within that scope:
+
+
+
+    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law
+
+    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,
+
+    and it depends measurably on ξ.
+
+
+
+    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of
+
+    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the
+
+    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on
+
+    𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.
+
+
+
+    (c) *Conditional no-signaling.* For an admissible ξ and any set Y of its collapses, the
+
+    unconditioned joint law of the outcomes in Y is unchanged by any operation j whose Kraus
+
+    operators commute with every W(g), g in the span of the h_y with y ∈ Y. This holds in particular
+
+    for every Weyl-diagonal operation localized in a region causally separated from all the regions
+
+    O_y, y ∈ Y.
+
+
+
+    (d) *Covariance of the law.* Let ψ be a time-orientation-preserving isometry of (M, g) with ψ(D)
+
+    = D, and suppose the smearing rule is ψ-covariant, h_{ψ(x)} = h_x ∘ ψ^{−1}. Then transforming
+
+    the field state by ψ transforms the joint law of centers and outcomes by ψ. This is covariance
+
+    of the law. A realized configuration is not ψ-invariant.
+
+
+
+    (e) *Incremental sampling of the locations.* For disjoint Borel sets D_1, D_2 ⊆ D, the
+
+    configurations Ξ ∩ D_1 and Ξ ∩ D_2 are independent, so the centers in each newly generated
+
+    region can be drawn from that region alone, without reference to later regions. This concerns
+
+    the locations only. It does not show that the quantum-state updates can be carried out
+
+    generatively along a succession of cosmic-time presents, particularly when collapse regions
 
     straddle the level sets. That is a separate obligation, (E5) of §13.5, which §13.11 meets for
 
@@ -183,109 +293,3 @@ Remark 13.25 (Repairs and their costs).
     preferred frame for the energy injection.
 
 
-
-    (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
-
-    probability tends to zero as the domain grows, so it has no infinite-volume version without
-
-    further work. On a finite domain the conditioned law has a forward form (Proposition 11.1), but
-
-    that form depends on the extent of the domain still to be generated.
-
-
-
-    (iii) *Ordering conflicting collapses by a rule.* Ordering them by the times of their centers in
-
-    a chosen frame makes the law frame-dependent. In the numerical check, 234 of 300 sampled non-
-
-    admissible configurations receive different laws in two frames of relative rapidity 0.6
-
-    (Appendix C.1, item C3(f)). A thinning rule applied in generative order, which keeps a candidate
-
-    center only if its region does not conflict with one already kept, is generable and produces
-
-    admissible configurations by construction. But which collapses occur then depends on the
-
-    generative order.
-
-
-
-    (iv) *Structure carried by realized events.* In Tumulka’s rGRWf, the law for each flash refers
-
-    to hyperboloids centered on the same particle’s previous flash (Tumulka 2006). The local frame
-
-    is then supplied covariantly by an earlier realized event rather than by a background. For CTGP
-
-    the law would depend on the location of a past event, so causal inheritance (C-g) requires that
-
-    location to be physically instantiated in the present state; whether rGRWf admits such a
-
-    representation is the open question noted in §13.12.
-
-
-
-    (v) *Cosmological structure.* Where cosmological time T is regular, it is defined by the metric
-
-    alone, so T ∘ ψ = T for every time-orientation-preserving isometry ψ. A smearing rule built only
-
-    from T and g is then covariant under the entire isometry group. In an FLRW spacetime, for
-
-    example, h_x can be the product of a function of T(p) − T(x) and a function of the distance from
-
-    the comoving worldline through x, measured within the level set of p, with support small enough
-
-    for that function to be smooth (Candidate extension 13.27). In FLRW spacetimes with a big-bang
-
-    singularity the isometries fixing a point form a compact group, the rotations about the comoving
-
-    worldline through it, so the obstruction of Proposition 13.24 does not arise. By symmetry, the
-
-    stress–energy injected by a collapse then singles out the cosmic rest frame. Cosmological time
-
-    could also fix the order of conflicting collapses covariantly.
-
-
-
-    (vi) *A mediating field.* Bedingham (2011) obtains a Lorentz-covariant collapse dynamics free of
-
-    the divergences of point-like collapse by letting the collapse act through an additional
-
-    relativistic field. Whether a construction of this kind can be represented generably on CTGP’s
-
-    hypersurfaces is open.
-
-
-
-    (vii) State-dependent smearings would make the unread dynamics nonlinear in the state. Theorem
-
-    13.17, which concerns linear maps, would then no longer apply, and such rules are not pursued
-
-    here.
-
-
-
-The CTGP-specific conclusion should be stated carefully. Route (v) uses only structure that CTGP
-
-already posits, and §13.11 shows that it addresses both obstructions consistently: the resulting
-
-dynamics is complete and normalized on every domain of finite four-volume, it can be generated
-
-forward along cosmological time in its free-field representation, and it admits no signaling between
-
-causally separated regions for the operations it covers. But it gives cosmological time a dynamical
-
-role. The collapse law, and in principle its observable consequences, would then refer to the
-
-generative foliation, which would change from empirically invisible, as in Corollary 13.5, to a
-
-physical hypothesis subject to test, the dynamical case of §14.6. The same holds for thinning in
-
-generative order in route (iii). Whether CTGP should accept such a role is a decision about the
-
-framework, not a result. Section 13.11 therefore develops route (v) as an explicitly labeled
-
-candidate extension, so that what it would assert and predict can be assessed, and does not adopt
-
-it. Without it, the remaining covariant options are routes (iv) and (vi) and a formulation of local
-
-collapse that does not attach an extended region to a point. None of these has yet been given for

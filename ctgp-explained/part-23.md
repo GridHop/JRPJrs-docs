@@ -1,6 +1,146 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 23 of 62 (1,797 words)
+Part 23 of 62 (1,795 words)
+
+histories, the determinacy criterion, the cross-frame identification criterion, and the validity
+
+condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the
+
+Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of
+
+material, a research program, whose items are labeled by status: proved theorems and propositions,
+
+definitions offered as proposals, and conjectures or targets that remain open.
+
+
+
+Three kinds of result should likewise be kept apart. An existence result says that at least one
+
+model in a specified class satisfies a given set of commitments. A general compatibility result
+
+would say that every physically admissible QRF theory can accommodate those commitments. A physical
+
+adequacy result would say that the model reproduces the relevant features of established quantum
+
+physics and relativity. This preprint establishes an existence result. It does not establish the
+
+other two, and §17 states precisely why not.
+
+
+
+Interpretation enters at identifiable points, and those points are flagged in the text. The theorems
+
+are mathematical consequences of the definitions. The claims that the perspective-neutral state and
+
+the truth profile represent what exists, and that each orbit of frame descriptions represents one
+
+realized present with one history, are interpretive theses (Ontological Reading 4.3 and Thesis
+
+5.10). They are what CTGP adds to the mathematics, and they are argued for rather than derived. The
+
+spaces of histories and the probability measures over future trajectories used throughout are
+
+mathematical representations of possibilities; they do not assert that past or future stages exist
+
+(§4.5).
+
+
+
+Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism
+
+for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and
+
+continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP
+
+adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic
+
+quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)
+
+states the scope of the results and the open problems, and maps the results back to the original
+
+questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the
+
+verification script for the model and the finite theorems, with its output and the information
+
+needed to reproduce it, and Appendix C contains separate scripts for the results of §§13.8–13.11 and
+
+§14.5.
+
+
+
+Parts V–X add no postulates to those of Parts I–IV, and nothing here is an empirical result. The aim
+
+is to replace schematic statements about CTGP and quantum theory with definitions precise enough to
+
+be proved or refuted.
+
+
+
+====================================================================================================
+
+PART V. The Problem
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q1. Introduction
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP claims that the present stage of the universe is all that exists, that it is generated from the
+
+preceding stage by physical law, and that truths about the past are grounded Lucretian-style in the
+
+present world’s primitive past-tensed properties: the present world has the property *having been,
+
+at stage σ′, such that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique
+
+factual past, CTGP requires single-outcome realism in quantum theory, which excludes the standard
+
+Everettian ontology, and it rejects relational interpretations on which facts are relative to
+
+observers (Parts I–IV, §10.1).
+
+
+
+Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-
+
+Ruiz & Brukner 2019; Vanrietvelde, Höhn, Giacomini & Castro-Ruiz 2020; de la Hamette & Galley 2020),
+
+there is no external classical reference frame: a physical system is described relative to another
+
+quantum system. A system in a definite position relative to one frame can be in a superposition, and
+
+entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?
+
+If two frames describe the present differently, what makes them descriptions of one present and one
+
+history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has
+
+many frame-relative descriptions?
+
+
+
+A prior analysis of these questions proposed the schematic representation
+
+
+
+        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
+
+
+
+in which S_σ is the present physical state governing successor-state generation, L_σ is the present
+
+world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
+
+represents the truths newly acquired about what occurred during the transition. It drew a key
+
+distinction: CTGP’s unique factual history must be grounded in the chosen single-outcome quantum
 
 ontology, and L represents truths about the history actually generated rather than serving as an
 
@@ -193,159 +333,3 @@ itself, so a law written in absolute, non-relational terms is not well defined o
 This constraint does substantive work in §7.4.
 
 
-
-Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
-
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
-
-by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
-
-outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
-
-continuous time, the corresponding object is a piecewise-deterministic jump process: the state
-
-changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
-
-average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
-
-Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
-
-
-
-Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
-
-function by a Gaussian of fixed width centered at a random point, with the center drawn according to
-
-the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
-
-events themselves, the “flashes”, as the primitive ontology: the material world consists of the
-
-flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
-
-version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
-
-primitive-ontology theories.
-
-
-
-The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
-
-applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
-
-updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
-
-only on the current state, which is the form of law required by CTGP’s generability constraint
-
-(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
-
-on later stages.
-
-
-
-Q2.3 The CTGP Commitments Used Here
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following CTGP commitments are used below, cited to Parts I–IV.
-
-
-
-    (C-a) *Ontological primacy of the present (Postulate 1).* Only the current stage exists.
-
-
-
-    (C-b) *Lucretian truthmakers (Parts I–IV, §5.2.1; Definition 17.20).* “At σ′ it was the case
-
-    that φ” is true at σ iff the present world W_σ instantiates the primitive property Had(σ′, φ).
-
-    The accuracy condition requires that W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ, and past-tensed
-
-    properties, once acquired, are retained (Parts I–IV, Proposition 17.22, No Revision of the
-
-    Past).
-
-
-
-    (C-c) *Non-supervenience.* Past-tensed properties do not supervene on the present’s categorical
-
-    physical configuration: two present states could agree in every categorical respect while
-
-    differing in their pasts (Parts I–IV, §5.2.1).
-
-
-
-    (C-d) *Single-outcome realism (Parts I–IV, §10.1).* At each stage, each measurement has exactly
-
-    one realized macroscopic outcome. Relational interpretations that make facts relative to
-
-    observers are not available to CTGP.
-
-
-
-    (C-e) *Definite generative ordering (Parts I–IV, §6.4).* Of two causally related stages, one
-
-    precedes the other.
-
-
-
-    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
-
-    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
-
-    legitimate only if the added variables are physically instantiated on the present stage and have
-
-    dynamics of their own.
-
-
-
-    (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
-
-    still affect the future must already be physically instantiated in the present; two present
-
-    states that agree in every physically instantiated respect have futures governed identically by
-
-    the laws, whatever their histories.
-
-
-
-    (C-h) *Continuous generation (Parts I–IV, Abstract and §5.4).* Generation is a continuous
-
-    causal-temporal progression, not a succession of disconnected states.
-
-
-
-    (C-i) *Truth versus recoverability (Parts I–IV, §§5.2.1 and 14.6).* Whether something happened
-
-    is settled by the present world’s past-tensed profile; whether anyone can establish that it
-
-    happened depends on surviving records and available signals. Some truths may be structurally
-
-    unknowable.
-
-
-
-    (C-j) *Relational descriptive freedom.* Different valid reference frames, clocks, and
-
-    formulations may describe the same physical history differently; CTGP requires one history, not
-
-    one description of it. This includes the frame-relative simultaneity surfaces of relativistic
-
-    observers: each remains a valid way of labeling events, while what exists of any of them is only
-
-    its overlap with the current stage (C-a, C-k).
-
-
-
-    (C-k) *Emergent classical cosmic time (Parts I–IV, §6).* In the general-relativistic regime,
-
-    where the structure exists, the generative present is identified with the level sets of a
-
-    regular cosmological time function. This commitment is conditional on the classical spacetime

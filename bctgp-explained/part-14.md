@@ -1,6 +1,158 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 66 (1,795 words)
+Part 14 of 67 (1,793 words)
+
+next, and whether such absolute stasis has been shown impossible. Neither has been established, and
+
+neither needs to be. An absence of known examples together with an absence of a proof of
+
+impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
+
+in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
+
+not to be regenerated, and nothing that persists is exempt from generation. An unchanging
+
+configuration is one whose successively generated states are qualitatively identical, not one
+
+standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
+
+a describable condition within it.
+
+
+
+9.5 Foliation in Strong-Curvature Regimes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
+
+and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
+
+topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
+
+undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
+
+framework:
+
+
+
+Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
+
+cosmological time. This is the primary intended domain of the framework. It is not confined to
+
+regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
+
+surfaces through strong anisotropy and collapsed structure, where only their smoothness fails (§6.1;
+
+§11.4).
+
+
+
+Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
+
+breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
+
+boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
+
+must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
+
+
+
+Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
+
+or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
+
+may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
+
+generative structure applies to the exterior region, and the interior is flagged as a domain
+
+requiring separate treatment in any future extension.
+
+
+
+CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
+
+CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
+
+global structure.
+
+
+
+Each option can be substantiated by existing results in GR. For Option (1), the empirical and
+
+theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
+
+cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
+
+generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
+
+development, would make it a consequence of the dynamics rather than an assumption, although the
+
+conjecture has inequivalent formulations that differ in the regularity required of an extension, and
+
+its strongest form, which rules out even extensions with a merely continuous metric, fails for
+
+perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
+
+Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
+
+CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
+
+precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
+
+in the same sense that thermodynamics restricts its domain to systems with well-defined state
+
+variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
+
+overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
+
+can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
+
+constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
+
+spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
+
+with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
+
+black holes formed by collapse develop apparent horizons whose exterior regions remain globally
+
+hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
+
+the exterior. Worldlines that fall inside and reach the singularity end there, typically at finite
+
+cosmological time; later level sets do not meet them, which is why those level sets are future
+
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Perturbations are also expected to make the
+
+Cauchy horizon singular through mass inflation. In Christodoulou’s formulation of strong cosmic
+
+censorship, the maximal globally hyperbolic development of generic initial data is expected to admit
+
+no extension whose metric has locally square-integrable Christoffel symbols, a regularity threshold
+
+associated with weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk
+
+2025). For generic perturbations of Kerr black holes, this inextendibility remains conjectural. Mass
+
+inflation therefore gives strong reason to doubt that the idealized analytic extension of the Kerr
+
+interior beyond the inner horizon is physically realized, although it does not by itself establish
+
+that no continuation is possible. These three anchors ground the three-option framework in
+
+established GR results.
+
+
+
+9.6 Emergent but Law-Selecting Structures
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
 
 activate effective physical constraints. This framing positions CTGP within emergent-law physics
 
@@ -193,169 +345,3 @@ before a branching event, is unchanged.
 CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
 
 causal structure and (ii) the open-future ontology at the global level. The layered structure of
-
-causality that makes this possible is stated in the Layered Causality Principle (§10.4).
-
-
-
-10.1 Interpretive Routes
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
-
-observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
-
-one. Decoherence provides an account of why interference between macroscopically distinct states
-
-becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
-
-not select an outcome, however, so this route inherits the measurement problem rather than solving
-
-it, and it secures CTGP’s unique factual past within each branch domain only by assumption. CTGP
-
-treats the realized quasiclassical trajectory as generated stage by stage along n^μ.
-
-
-
-(Q2) Objective collapse models (e.g., CSL): Collapse provides a physically real stochastic
-
-actualization mechanism aligned with CTGP's ontological edge. σ can be treated as indexing collapse-
-
-updated hypersurfaces. This route has the virtue of providing an explicit physical mechanism for
-
-'selection' as generation proceeds.
-
-
-
-        dρ/dt = −(i/ħ)[H, ρ] − (λ_{CSL}/2) ∫ d³x [A(x), [A(x), ρ]]
-
-
-
-Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
-
-collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
-
-with the growth of M(σ).
-
-
-
-(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
-
-ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
-
-epistemic facts about the actual generated structure, not additional ontological elements. Like
-
-decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
-
-unique factual past within each branch domain only by assumption; collapse models and foliation-
-
-dependent hidden-variable theories supply that uniqueness through their dynamics. Relational
-
-interpretations, which make facts relative to observers, conflict with a unique factual past and are
-
-not among CTGP’s available routes.
-
-
-
-CTGP does not require a specific quantum interpretation, but it is most naturally aligned with
-
-approaches that provide definite macroscopic outcomes at the present edge — collapse models and
-
-foliation-dependent hidden-variable theories, such as relativistic Bohmian mechanics with a
-
-covariantly fixed foliation, being the primary candidates. CTGP thus requires single-outcome
-
-realism: at each stage, each measurement has exactly one realized macroscopic outcome within each
-
-branch domain. The standard Everettian ontology, on which all branches are physically real,
-
-conflicts with this requirement, although not with the cosmological foliation itself: an Everettian
-
-could accept the foliation and a unique universal state on each level set while denying that each
-
-stage has a unique macroscopic outcome. The claim is specific to CTGP; it is not the claim that no-
-
-collapse quantum theories are incompatible with presentism in general. Postulate 6 is consistent
-
-with this exclusion; §10.5 explains why branch domains are not Everettian branches.
-
-
-
-Scope of quantum-compatibility claims. CTGP’s quantum-compatibility claims are conditional rather
-
-than unconditional. Relativistic hypersurface-path independence is asserted only for admissible
-
-local update generators whose spacelike-separated densities commute on a common invariant domain and
-
-satisfy standard energy-bound and closability conditions (formalized in Proposition 17.16).
-
-Likewise, continuum completely positive dynamics are claimed only as limits of UV-regularized local
-
-semigroups under trace-norm convergence assumptions (Theorem 17.17). On the classical side, any
-
-CTGP-induced correction terms are required to be perturbatively small relative to the
-
-Einstein–matter principal part, so that ADM constraint violation remains O(ε) in Sobolev norm on
-
-local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
-
-emergent continuum representative of a more primitive causal growth ordering rather than as a
-
-globally valid classical scalar (Proposition 17.18).
-
-
-
-Corollary: CTGP entails a unique factual past within each branch domain. M(σ, b) contains exactly
-
-one realized causal history (Proposition 17.26). Any quantum interpretation incompatible with this
-
-consequence — including any on which the past of a single domain contains more than one realized
-
-outcome of the same measurement — falls outside CTGP’s scope regardless of its empirical status.
-
-
-
-10.2 Pre-Classical Regime and Emergent Effective Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
-
-The earliest regime of the universe is governed by the minimal generative structure described in
-
-Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
-
-smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
-
-may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
-
-coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
-
-generative structure, not as a law that held unmodified from the initial singularity. This alignment
-
-places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
-
-emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
-
-without committing CTGP to any one of them.
-
-
-
-The following table formalizes the domain of validity for each ontological level and its associated
-
-formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
-
-the column “Status” specifies the ontological category per Postulate 5.
-
-
-
-Level                  | Description             | Status (per Postulate   | Formal domain
-
-                       |                         | 5)                      |
-
------------------------+-------------------------+-------------------------+------------------------

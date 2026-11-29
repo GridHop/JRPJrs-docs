@@ -1,6 +1,18 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 62 (1,795 words)
+Part 04 of 62 (1,791 words)
+
+between ontologies that are empirically equivalent at the level of local predictions. Physics
+
+routinely faces this situation: quantum mechanics is compatible with Everettian, Bohmian, and
+
+collapse interpretations of the same Schrödinger equation; statistical mechanics admits both
+
+Boltzmann and Gibbs readings of the Liouville equation; and GR admits both block and growing-
+
+spacetime readings of the Einstein equation. Empirical equivalence does not imply ontological
+
+parity. The standard philosophical move is to apply explanatory criteria: among empirically
 
 equivalent ontologies, preference should be given to the one that provides an account of an
 
@@ -301,13 +313,3 @@ past-tense truth is the present world itself, which instantiates past-tensed pro
 universe has the property *having been, at stage σ′, such that p*. These properties are primitive.
 
 They are not grounded in any further fact, whether a present record or an existing past stage, since
-
-no past stage exists to ground them. Nor are they records. Records are categorical physical
-
-structures that carry evidence about the past and can be degraded or erased (§14.6). Past-tensed
-
-properties belong to the present state as a whole and, once acquired, are retained at every later
-
-stage (Definition 17.20). This is the precise sense in which the present lawfully descends from
-
-earlier stages: descent is not a relation to something that still exists but a property the present

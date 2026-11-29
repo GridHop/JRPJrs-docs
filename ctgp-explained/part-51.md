@@ -1,6 +1,180 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 51 of 62 (1,798 words)
+Part 51 of 62 (1,785 words)
+
+    systems. Physical Review D, 34(2), 470–491.
+
+
+
+Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
+
+    physical laws in quantum reference frames. Nature Communications, 10, 494.
+
+
+
+Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
+
+    Reviews of Modern Physics, 21, 447–450.
+
+
+
+Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
+
+    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
+
+
+
+Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
+
+    Energy Physics, 2004(03), 026.
+
+
+
+Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
+
+    2960–2975.
+
+
+
+Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
+
+    University Press.
+
+
+
+Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
+
+    incorporates the causal, differential, and conformal structures. Journal of Mathematical
+
+    Physics, 17(2), 174–181.
+
+
+
+Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
+
+
+
+Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
+
+    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
+
+    Astrophysical Journal, 699, 985–989.
+
+
+
+Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
+
+    Physical Review D, 104, 066001.
+
+
+
+Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
+
+
+
+Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
+
+
+
+Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
+
+    2004(02), 008.
+
+
+
+Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
+
+    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
+
+    Kluwer.
+
+
+
+Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
+
+
+
+Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
+
+    64, 024028.
+
+
+
+Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
+
+    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
+
+
+
+Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
+
+
+
+Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
+
+    Modern Physics, 83, 11–31.
+
+
+
+Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
+
+
+
+Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
+
+    symmetries and the paradox of the third particle. Quantum, 5, 530.
+
+
+
+Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
+
+    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
+
+    Relativistic Astrophysics (pp. 211–314). World Scientific.
+
+
+
+Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
+
+
+
+Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
+
+    Mathematical Physics, 48, 119–130.
+
+
+
+Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
+
+    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
+
+
+
+Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
+
+    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
+
+
+
+Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
+
+
+
+Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
+
+
+
+Merricks, T. (2007). Truth and Ontology. Oxford University Press.
+
+
+
+Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
+
+
+
+Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
+
+
 
 Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
 
@@ -349,155 +523,3 @@ relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carrie
 For reference, the chain from geometry to foliation is as follows: g_{μν} → causal structure → τ,
 
 the maximal elapsed proper time, defined without choice → Σ_τ, future Cauchy surfaces when τ is
-
-regular → σ = F(τ), a labeling convention. The matter congruence enters only as a consequence: in
-
-cosmology, the maximizing geodesics are the comoving worldlines.
-
-
-
-A.4 ADM Equations Parameterized by σ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Substituting ∂_t = F′ ∂_σ into the ADM equations, with the lapse normalized to cosmic time:
-
-
-
-        ∂_σ h_{ij} = (2N/F′) K_{ij} + (1/F′)(∇_i N_j + ∇_j N_i)
-
-
-
-        ∂_σ K_{ij} = (1/F′)(standard ADM right-hand side)
-
-
-
-A.5 Expansion Scalar and Raychaudhuri Calibration
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let u^μ be the timelike unit vector field aligned with the matter congruence. The expansion scalar θ
-
-= ∇_μu^μ satisfies θ = d(ln √h)/dτ, measuring the fractional rate of local volume change of the
-
-foliation along the congruence. Its rate of change is governed by the Raychaudhuri equation:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} + ω_{μν}ω^{μν} - R_{μν}u^μu^ν + ∇_μa^μ
-
-
-
-In the irrotational, geodesic cosmological limit (ω_{μν} = 0, a^μ = 0) this reduces to:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} - R_{μν}u^μu^ν
-
-
-
-CTGP uses this result to interpret geometric growth in terms of foliation expansion rather than as a
-
-derivative dM/dσ of the generated domain treated as a scalar quantity. The expansion scalar θ
-
-provides the GR-native local measure of how the present hypersurface is extending relative to
-
-neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
-
-Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
-
-through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix B. Causal Structure Theorems and Their Application to CTGP
-
-----------------------------------------------------------------------------------------------------
-
-
-
-B.1 Global Hyperbolicity and Causal Order
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
-
-intersected exactly once by every inextendible causal curve. This property is widely believed to
-
-hold for our universe on cosmological scales (Hawking and Ellis 1973).
-
-
-
-Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
-
-chronological relation I⁺(p) — the set of events reachable from p by future-directed timelike curves
-
-— determines the conformal structure of the spacetime metric. The topology and light-cone structure
-
-can be reconstructed uniquely up to an overall conformal factor from knowledge of the chronological
-
-order alone.
-
-
-
-Theorem B.2 (Malament, 1977). The causal ordering relation alone suffices to determine the conformal
-
-metric structure of relativistic spacetime under mild conditions. Temporal precedence is not a
-
-coordinate convention but a geometric fact encoded in causal relations.
-
-
-
-Theorem B.3 (Geroch, 1970). In a globally hyperbolic spacetime there exists a continuous time
-
-function — a function that strictly increases along every future-directed causal curve. Moreover, M
-
-≅ ℝ × Σ, where each slice is a Cauchy hypersurface. This splitting is not imposed but follows from
-
-the causal structure.
-
-
-
-Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacetime, there exists a
-
-smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
-
-spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
-
-two smooth Cauchy foliations can be smoothly deformed into each other.
-
-
-
-B.2 Application to CTGP
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
-
-present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
-
-This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
-
-reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
-
-ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
-
-progressive generation of spacetime structure: at stage σ, only the present slice exists; the
-
-hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
-
-while mathematically definable within the full spacetime manifold, are not part of the generated
-
-domain.
-
-

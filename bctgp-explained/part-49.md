@@ -1,6 +1,152 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 49 of 66 (1,799 words)
+Part 49 of 67 (1,795 words)
+
+    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
+
+    present state containing infinitely many pointers, and it does not establish the generation of
+
+    those records in an infinite volume.
+
+
+
+What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
+
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
+
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
+
+ordering rule.
+
+
+
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
+
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
+
+the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
+
+point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
+
+function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
+
+and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
+
+freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
+
+the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
+
+of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
+
+Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
+
+each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
+
+pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
+
+not adopted.
+
+
+
+Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
+
+frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
+
+collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
+
+to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
+
+the candidate is defined for a free field on a fixed background, on every domain of finite four-
+
+volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
+
+13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
+
+the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
+
+particles from given initial data. In generability, the candidate can be generated forward along
+
+cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
+
+pointer form, for finite configurations and given its reading postulate, through a local coupling
+
+(Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
+
+be physically instantiated in the present state, which is open (§13.12). In phenomenology, the
+
+candidate predicts, as theoretical consequences of the free-field model, energy injected at rest in
+
+the cosmic frame and, at the scales τ and ℓ, order effects for interfering interventions and cosmic-
+
+frame-dependent correlations among collapse outcomes. The last two arise from the ordering rule and
+
+are absent in the gapless-pointer form, whose outcome correlations depend on the cosmic frame only
+
+through the smearings. None of these effects has yet been turned into an operational prediction for
+
+an apparatus; any that become observable must respect the experimental bounds on collapse effects
+
+(Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell 2011), whereas a fully
+
+covariant model predicts no such frame dependence. In localization, both leave open how matter,
+
+rather than a field amplitude, is localized (L2, D7).
+
+
+
+Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
+
+collapse law, and the generative foliation would become empirically accessible in principle. In the
+
+gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
+
+whose consequences become testable once its predicted preferred-frame effects are turned into
+
+operational predictions. It is recorded here as a candidate, with its law, its variants, and its
+
+predicted signatures stated, and it is not adopted.
+
+
+
+Q13.12 Candidate Relativistic Realizations
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
+
+as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
+
+fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
+
+hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
+
+frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
+
+continuous generative present can contain a locally finite set of discrete flash events, so discrete
+
+flashes do not imply discrete ontological time. The open questions are whether the flash law can be
+
+represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
+
+instantiated present state on each, and whether the construction extends to interacting fields,
+
+particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
+
+quantum field theory is a much harder target than a non-interacting model.
+
+
+
+Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
+
+triggered by specified couplings. A spontaneous relativistic model would replace them by events
+
+prescribed by the law itself, with a conditional intensity λ(x | S_Σ) defined from the present
 
 state, together with the state update associated with each event. Such a law must be covariant
 
@@ -197,155 +343,5 @@ Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
     (i) The generative succession is the order of stages, or of event slots, in which the history is
 
     generated.
-
-
-
-    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
-
-    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
-
-
-
-    (iii) A clock-conditional description is a description of the rest of the world conditioned on
-
-    the readings of a chosen clock.
-
-
-
-CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
-
-instantiated information about a process, in the sense of the signal-based epistemology of Palin
-
-(2026a), not automatically the fundamental ordering of existence.
-
-
-
-Q14.3 A Worked Model With Imperfect Clocks
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
-
-Part VI whose physical state includes one or more clock subsystems.
-
-
-
-    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
-
-    events is fixed by the law and the complete initial state. Describing those events relative to
-
-    one clock rather than another changes no event label, no stage, and no probability.
-
-
-
-    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
-
-    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
-
-    repeated reading means that the clock fails to distinguish two stages, not that generation has
-
-    reversed.
-
-
-
-    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
-
-    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
-
-    value, although the event and its stage are determinate. For example, a counter prepared in an
-
-    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
-
-    each with probability 1/2, at stage n.
-
-
-
-    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
-
-    are recorded at successive events, the later event can carry an earlier reading. Consider a
-
-    drifting quantum-walk clock on a ring of 32 sites, which advances one site per stage on average
-
-    under the one-step propagator S exp(−i θ (S + S†)) with θ = 0.9. Because a ring has no intrinsic
-
-    linear order, comparing two readings requires a convention: the displacement between consecutive
-
-    readings r_1 and r_2 is the representative m of r_2 − r_1 modulo 32 in {−15, …, 16}, and the
-
-    second reading counts as lower when m < 0 and as equal when m = 0. Assume that each event
-
-    records the clock’s reading by a projective measurement of its position, so that the first
-
-    recording leaves the clock in a definite position state, and that exactly one stage transition
-
-    separates two consecutive recordings. Then, conditional on the first recorded reading, the exact
-
-    probabilities on the 32-site ring are P(m < 0) = 0.104042655 and P(m = 0) = 0.338161965, to nine
-
-    decimal places. They agree to better than 10⁻¹² with the infinite-lattice expressions (1 −
-
-    J_0(1.8)² − 2 J_1(1.8)²)/2 and J_1(1.8)², where J_n are Bessel functions. By translation
-
-    invariance these values do not depend on the first reading. Displacements of eight or more sites
-
-    have total probability below 10⁻⁸, so any comparison convention that agrees with this one on
-
-    displacements of fewer than eight sites gives the same values to that accuracy. The values do
-
-    depend on the preparation and recording procedure: a clock not recorded at the first event, an
-
-    unsharp recording, or a comparison across more than one transition gives different values.
-
-
-
-Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present
-
-state as input; the choice of a subsystem as clock for purposes of description is not an input to
-
-the law. If a clock interacts with the system, event probabilities depend on the clock’s physical
-
-state, but that is a dependence on the present physical state, not on the choice of description. (b)
-
-and (c) follow from the definitions. (d) The first recording projects the clock onto a position
-
-eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated
-
-propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on
-
-the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the
-
-ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all
-
-displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)
-
-with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice
-
-values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives
-
-Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0
-
-gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site
-
-propagator. The computation is item 16 of Appendix B. □
-
-
-
-Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
-
-model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that
-
-clock-relative localization and ordering can differ from generative order without contradiction. It
-
-does not derive a definite generative order from clock-neutral data. That is the task of
-
-§§14.4–14.6.
-
-
-
-Q14.4 A Proposed Temporal Identification Criterion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

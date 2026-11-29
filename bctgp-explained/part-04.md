@@ -1,20 +1,30 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 66 (1,799 words)
+Part 04 of 67 (1,800 words)
 
-content. They do not say which regions of spacetime exist, or when. A block reading supplies one
+content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
-answer, that every region exists tenselessly; CTGP supplies another, that only the present stage
+physical interaction is local, nothing interacts directly with an earlier or later event, and access
 
-exists and that later stages come into existence as they are generated. Either answer is added to
+to earlier events runs only through present records and signals; but the equations do not say
 
-the equations rather than read off from them, which is why the choice between them is interpretive
+whether that is because earlier and later events lie elsewhere in an existing spacetime or because
 
-and why CTGP can adopt the equations without modification. The same holds for branching: whether one
+they do not exist. A block reading answers both questions one way: every region exists tenselessly,
 
-region or several exist beyond a given level set of cosmological time is likewise not something the
+so earlier and later events exist elsewhere in time. CTGP answers them another way: only the present
 
-field equations decide, and Postulate 6 answers it in the same ontological layer (§9.7).
+stage exists, earlier stages have ceased to exist, and later stages come into existence as they are
+
+generated. Either answer is added to the equations rather than read off from them, which is why the
+
+choice between them is interpretive and why CTGP can adopt the equations without modification. The
+
+same holds for branching: whether one region or several exist beyond a given level set of
+
+cosmological time is likewise not something the field equations decide, and Postulate 6 answers it
+
+in the same ontological layer (§9.7).
 
 
 
@@ -301,23 +311,5 @@ all truths about the past.
 
 
 CTGP distinguishes between:
-
-
-
-    (i) ontological persistence, which is limited to present physical structures and their encoded
-
-    causal records, and
-
-
-
-    (ii) truth about past events, which may extend beyond what is currently encoded.
-
-
-
-On this view, past events were fully real at their corresponding present stage and remain
-
-determinately true as events that occurred, even if aspects of those events are no longer physically
-
-encoded or recoverable in the present state of the universe.
 
 

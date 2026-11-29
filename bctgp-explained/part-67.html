@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 67 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 67 of 67 · 219 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-67.md">Raw Markdown</a><a href="part-66.html">Previous part</a></nav><main class="source"><div>    a_ = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, ch)) * ds</div>
+<div>    mix += 0.5 * np.vdot(a_, a_).real</div>
+<div>print(&#x27;   P(+): clock-neutral %.12f, relative to A %.12f, relative to B %.12f&#x27;</div>
+<div>      % (np.vdot(amp_phys, amp_phys).real, np.vdot(amp_A, amp_A).real, np.vdot(amp_B, amp_B).real))</div>
+<div>print(&#x27;   (1 + Re&lt;W1 psi, W2 psi&gt;)/2 = %.12f; incoherent mixture of offsets gives %.12f&#x27;</div>
+<div>      % (pred, mix))</div>
+<div>&nbsp;</div>
+<div>Output:</div>
+<div>&nbsp;</div>
+<div>Case 1: one record written by an interaction keyed to clock A</div>
+<div>   offsets Delta in [0.06, 1.64]; interaction in A-time [0, 1]</div>
+<div>   P_phys = 0.139627690767   P_A(2.0) = 0.139627690767   P_A(4.0) = 0.139627690767</div>
+<div>   P_B(0.94) = 0.139627690767   P_B(3.0) = 0.139627690767</div>
+<div>   A-time: P_A(-0.5) = 0.000000, P_A(0.0) = 0.000000, P_A(0.5) = 0.153583, P_A(1.0) = 0.139628</div>
+<div>   B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791</div>
+<div>   O is a projector on the sector: max |O^2 - O| = 4.0e-15</div>
+<div>Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S</div>
+<div>   P_phys = 0.706791827009   P_A(4.0) = 0.706791827009   P_B(4.68) = 0.706791827009</div>
+<div>   definite orders: record first 0.868488 (weight 0.5000), rotation first 0.545095 (weight 0.5000)</div>
+<div>   weighted mixture of the two definite orders = 0.706791827009</div>
+<div>Case 3: the same interactions, an offset-coherent observable (H_S = 0)</div>
+<div>   P(+): clock-neutral 0.926776695297, relative to A 0.926776695297, relative to B 0.926776695297</div>
+<div>   (1 + Re&lt;W1 psi, W2 psi&gt;)/2 = 0.926776695297; incoherent mixture of offsets gives 0.500000000000</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-67.md">Raw Markdown</a><a href="part-66.html">Previous part</a></nav></body></html>

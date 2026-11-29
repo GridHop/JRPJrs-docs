@@ -1,6 +1,228 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 66 (1,781 words)
+Part 65 of 67 (1,794 words)
+
+    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
+
+    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
+
+    return np.trace((V_.conj().T @ rho @ V_) * M).real
+
+
+
+def binned_law(order, eigs, sg, k):
+
+    law = np.zeros((4,) * k)
+
+    for bins in np.ndindex(*law.shape):
+
+        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
+
+    return law
+
+
+
+found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
+
+while found < 4:
+
+    pts = rng.uniform(0, 1.6, size=(3, 2))
+
+    if topo(relation(pts, dl)) is None:
+
+        continue
+
+    R, E = geometry(pts, dl, scale)
+
+    orders = list({tuple(topo(R, rng)) for _ in range(30)})
+
+    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
+
+        continue
+
+    found += 1
+
+    cu, cw = realize(E)
+
+    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+
+    sg = np.array([0.8, 0.9, 1.0])
+
+    for s in rng.normal(size=(4, 3)):
+
+        def ms(m, w_, s=s):
+
+            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+
+        for o in orders:
+
+            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
+
+            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
+
+    laws = [binned_law(o, eigs, sg, 3) for o in orders]
+
+    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
+
+    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
+
+print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
+
+print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
+
+print('       64-cell binned history laws: max difference between linear extensions %.1e,'
+
+      % ord_dev)
+
+print('       normalization error %.1e' % norm_dev)
+
+pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
+
+R, E = geometry(pts, dl, scale)
+
+cu, cw = realize(E)
+
+eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
+
+sg = np.array([0.8, 0.9])
+
+rho = np.zeros((ncut, ncut), complex)
+
+rho[0, 0] = 1
+
+A2 = cu[1] * qo + cw[1] * po
+
+rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
+
+var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
+
+var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
+
+print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
+
+print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
+
+      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
+
+l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
+
+print('       binned joint laws for the two orders: total-variation distance %.4f'
+
+      % (0.5 * np.abs(l12 - l21).sum()))
+
+A1 = cu[0] * qo + cw[0] * po
+
+r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
+
+r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
+
+print('       unread channels in the two orders: max difference of the final states %.1e'
+
+      % np.abs(r12 - r21).max())
+
+eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
+
+while nbad < 300:
+
+    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = np.full(n, 0.8)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    o1 = list(np.argsort(pts[:, 0]))
+
+    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
+
+    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
+
+    nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)
+
+print('   (f) %d non-orderable configurations ordered by centre time in two frames' % nbad)
+
+print('       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f'
+
+      % (nchg, maxd))
+
+print('   (g) centre-time order is a linear extension of the causal order in %d of the %d'
+
+      % (t_ext, nconf))
+
+print('       orderable configurations of item (c)')
+
+
+
+# (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:
+
+# j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order
+
+# of t. Light-cone centres (u, v) give j < c1 < y causally, j and y causally separated.
+
+uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])
+
+pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])
+
+R, E = geometry(pts, dl, 8.0)
+
+print('   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,'
+
+      % (E[0, 1], E[1, 3]))
+
+print('       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f' % (E[1, 2], abs(E[0, 3])))
+
+gl = lambda x: (1 + np.tanh(2 * x)) / 2
+
+for nc in (36, 44):
+
+    a1, a2 = modes(nc, 2)
+
+    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+
+    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+
+    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
+
+    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
+
+            E[0, 2] * p1 - E[2, 3] * p2, q2]
+
+    for i in range(4):
+
+        for k in range(4):
+
+            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
+
+            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
+
+    ey = eigh(phis[3])
+
+    w1, V1 = eigh(phis[1])
+
+    w0, V0 = eigh(phis[0])
+
+
+
+    def target_law(at_j, luders):
+
+        rho = np.zeros((nc * nc, nc * nc), complex)
+
+        rho[0, 0] = 1
+
+        if at_j == 'kick':
+
+            U = expm(3j * phis[0])
 
             rho = U @ rho @ U.conj().T
 
@@ -237,213 +459,3 @@ for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
         C = r['C'] if chirp else r['Cfull']
 
         dev[chirp] = max(abs(chi_pointer(F, *n)
-
-                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
-
-                         for n in shifts)
-
-        if chirp:
-
-            r['seq'] = max(abs(chi_pointer(F, *n)
-
-                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
-
-                           for n in shifts)
-
-            rho_p = (F.T @ F.conj()) * dp * dp
-
-            rho0 = np.zeros((ncut, ncut), complex)
-
-            rho0[0, 0] = 1
-
-            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
-
-                            cu[1] * qo + cw[1] * po, sg[1])
-
-            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
-
-            r['trace'] = np.trace(rho_p).real
-
-    r['dev'] = dev
-
-    res[name] = r
-
-ov, ow = res['overlap'], res['one-way']
-
-print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
-
-      % (ov['split'], ow['split']))
-
-print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
-
-      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
-
-print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
-
-print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
-
-print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
-
-      % tuple(ov['disc']))
-
-print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
-
-print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
-
-print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
-
-      % (ov['dev'][True], ov['dev'][False]))
-
-print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
-
-      % ov['unread'])
-
-print('       trace %.12f' % ov['trace'])
-
-print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
-
-print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
-
-      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
-
-dC = ov['C'] - ov['Cord']
-
-print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
-
-print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
-
-print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
-
-
-
-Output:
-
-
-
-C1. Random-kick form of the unread Gaussian collapse channel
-
-   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
-
-   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
-
-C2. Energy-momentum cost
-
-   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
-
-   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
-
-   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
-
-       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
-
-C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
-
-   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
-
-   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
-
-                                              1.0   0.59905       0.79757
-
-                                              1.5   0.25833       0.60115
-
-                                              2.0   0.08060       0.40465
-
-                                              2.5   0.01510       0.24325
-
-   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
-
-       max covariance difference between linear extensions 1.8e-15
-
-   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:
-
-       characteristic function, direct vs closed form: max dev 1.8e-14
-
-       64-cell binned history laws: max difference between linear extensions 4.8e-16,
-
-       normalization error 3.1e-14
-
-   (e) overlapping pair, E(h1, h2) = 1.099141:
-
-       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385
-
-       binned joint laws for the two orders: total-variation distance 0.0570
-
-       unread channels in the two orders: max difference of the final states 6.8e-15
-
-   (f) 300 non-orderable configurations ordered by centre time in two frames
-
-       (relative rapidity 0.6): laws differ in 234, max covariance difference 0.701
-
-   (g) centre-time order is a linear extension of the causal order in 300 of the 300
-
-       orderable configurations of item (c)
-
-   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = 0.2334, E(h_c1, h_y) = 0.2334,
-
-       E(h_c1, h_c2) = 1.2221, E(h_j, h_y) = 0.0
-
-       cutoff 36: Gaussian c1: change of the target law by a kick at j 1.6e-15,
-
-       by a collapse at j 1.1e-16; target law sums to 1.000000000000
-
-       unsharp Lueders instrument at j (not Weyl-diagonal): change 2.8e-16
-
-       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
-
-       cutoff 44: Gaussian c1: change of the target law by a kick at j 8.9e-16,
-
-       by a collapse at j 1.1e-16; target law sums to 1.000000000000
-
-       unsharp Lueders instrument at j (not Weyl-diagonal): change 1.1e-16
-
-       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
-
-C4. Gapless pointer realization of the collapses (Proposition 13.31)
-
-   (a) E = Gamma - Gamma^T: max dev 2.2e-16 (overlapping pair), 0.0e+00 (one-way pair)
-
-       overlapping pair: Gamma_12 = -0.060881, Gamma_21 = -1.160022, Gamma_11 = Gamma_22 = -0.500000
-
-       phase of the time-ordered product, two foliations (relative rapidity 0.6):
-
-       max difference 0.0e+00 and 0.0e+00;
-
-       deviation from Gamma, 32 and 64 nodes per axis: 2.8e-02, 9.0e-03 (overlapping),
-
-       1.9e-03, 4.8e-04 (one-way)
-
-   (b) overlapping pair, explicit pointers, characteristic function vs closed form:
-
-       pre-chirped pointers 7.3e-14; without the pre-chirp, full Gamma, 2.0e-13
-
-   (c) unread field channel vs two Gaussian collapse channels: max dev 1.7e-14;
-
-       trace 1.000000000000
-
-   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct
-
-       characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00
-
-       overlapping pair, pointer law minus the law of collapses in centre-time order:
-
-       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
-
-       direct characteristic functions differ by up to 0.0049
-
-
-
-QC.2 Two Ideal Clocks
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
-
-# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
-
-# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with

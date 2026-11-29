@@ -1,6 +1,156 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 47 of 66 (1,799 words)
+Part 47 of 67 (1,790 words)
+
+ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact
+
+by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the
+
+smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity
+
+measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
+
+with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
+
+that, almost surely, every compact set contains finitely many centers. For a finite set S of
+
+centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
+
+of part (a), which then contains finitely many centers. □
+
+
+
+The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
+
+on compact time intervals, and the completeness of the spatial sections. It is not claimed for
+
+arbitrary globally hyperbolic spacetimes.
+
+
+
+Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
+
+hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
+
+not, with pointers as just described.
+
+
+
+    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
+
+    propagator* from before all couplings to after them is the same unitary,
+
+
+
+        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
+
+
+
+    After the coupling, the pointer positions are
+
+
+
+        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
+
+
+
+    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
+
+    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
+
+    joint law of the readings, and the field state conditional on them, therefore do not depend on
+
+    when or in what order the pointers are read, provided that each is read after its own coupling
+
+    has ended.
+
+
+
+    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic
+
+    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝⁿ, given by
+
+
+
+        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),
+
+
+
+    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the
+
+    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_lᵀ / (4σ_l²), where Σ
+
+    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without
+
+    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-
+
+    reaction on its own reading.
+
+
+
+    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any
+
+    order, of the unread Gaussian collapses of φ(h_1), …, φ(h_n) with widths σ_1, …, σ_n
+
+    (Proposition 13.15), with or without the pre-chirp and for every configuration. The
+
+    energy–momentum and the stress–energy injected are therefore those of Proposition 13.16, added
+
+    over the collapses.
+
+
+
+    (d) *Agreement with sequential collapse.* If the configuration is admissible, then for pre-
+
+    chirped pointers the joint law of the readings, together with the conditional field state, is
+
+    that of the Gaussian collapses of φ(h_k) with widths σ_k (Proposition 13.12) applied in any
+
+    linear extension of the causal order; in particular, in a quasi-free state, the law of the
+
+    readings is the law Q_ξ of Theorem 13.21. If the configuration is not admissible, Γ_{kl} and
+
+    Γ_{lk} can both be nonzero, and the law of part (b) then differs in general from the law of the
+
+    collapses applied in order of their centers.
+
+
+
+    (e) *No signaling without an ordering rule.* For a set S of pointers, let S⁻ be the set of
+
+    pointers whose regions meet the causal past of some O_k with k ∈ S. The joint law of the
+
+    readings in S depends only on the values ω(W(g)) for g in the span of the h_k with k ∈ S, and on
+
+    the smearings and states of the pointers in S and in S⁻. It is therefore unchanged by adding,
+
+    removing, re-preparing, or reading any further pointer, or by coupling the field to a classical
+
+    source, which acts as a kick, provided that its region does not meet the causal past of any O_k
+
+    with k ∈ S, in particular when that region is causally separated from all of them. This holds
+
+    for every configuration, admissible or not, including Sorkin’s. Part (e) concerns the modeled
+
+    operations, namely gapless pointers and classical sources. It is not a statement about arbitrary
+
+    interventions, such as operations involving interacting matter, probes with internal dynamics,
+
+    or measurements that such pointers do not realize.
+
+
+
+    (f) *A law of records for infinite configurations.* Let the centers form the Poisson process of
+
+    Candidate extension 13.27, with the smearings of its item (ii) and pre-chirped pointers of width
+
+    σ, on any FLRW spacetime of that class, whether its spatial sections are closed, flat, or open,
+
+    and let ω be quasi-free. Almost surely S⁻ is finite for every finite set S of centers, and there
+
+    is a unique probability law on the readings of all centers whose marginal on every finite set S
+
+    is the law of part (b) for the configuration S ∪ S⁻. Averaged over the Poisson process, it gives
 
     a law of marked centers. Neither an enumeration of the centers in order of T nor finiteness of
 
@@ -113,123 +263,3 @@ the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: 
 the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
 
 applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,
-
-h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
-
-configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
-
-Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
-
-and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
-
-therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
-
-unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
-
-law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
-
-gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
-
-p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
-
-joint law of these commuting operators is fixed by the data listed. A classical source f adds
-
-E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
-
-unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
-
-commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
-
-By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
-
-configuration, the law of the readings in S is the same for every finite configuration containing S
-
-∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
-
-regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
-
-are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
-
-with these marginals. It depends measurably on the configuration, because the characteristic
-
-functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
-
-coupled propagator may be computed slab by slab along T, and within a slab the source involves only
-
-the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
-
-(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
-
-many centers, the field together with finitely many pointers has a density operator conditioned on
-
-the realized readings, and the next increment, namely propagation through the next slab, preparation
-
-of the pointers whose regions begin there, and reading of those whose regions end there, depends
-
-only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
-
-a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
-
-13.21(e)). On a spatially closed FLRW spacetime, the centers with T(x) − τ below a given value lie
-
-in a set of finite four-volume, because the level sets are compact, so there are finitely many of
-
-them almost surely. □
-
-
-
-Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
-
-commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
-
-overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
-
-Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
-
-sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
-
-rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
-
-10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
-
-function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
-
-regions in which one meets the causal future of the other but not conversely, the pointer law equals
-
-that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
-
-the pointer law differs from the law of collapses in center-time order: the variances of the two
-
-readings are larger by 0.0011 and 0.0537.
-
-
-
-Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
-
-local coupling densities. It does not derive that the readings have definite values. The coupled
-
-propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
-
-pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
-
-collapse reading of the construction therefore needs, in addition, a primitive single-outcome
-
-postulate for the pointers.
-
-
-
-    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
-
-    y has the Born-rule probability density of q_k in the present state of the field and the
-
-    pointers, conditioned on the readings already made, and the event replaces that state by the
-
-    normalized conditional state, given y, of the field and the other pointers, together with the
-
-    record y.
-
-
-
-The state after a reading can be stated exactly. Write the present state as a density operator ρ on
-
-L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation

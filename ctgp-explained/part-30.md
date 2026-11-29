@@ -1,6 +1,124 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 62 (1,783 words)
+Part 30 of 62 (1,799 words)
+
+    The numerical check (Appendix B, item 11) takes a random present state and two different three-
+
+    stage histories, reconstructs the unique initial state for each, and confirms that both
+
+    histories end in the given present state with nonzero probability.
+
+
+
+    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
+
+    from one random initial state at the generic parameter values of §8.4, no two distinct histories
+
+    end in exactly the same present ray. This is evidence that fixed-initial-state coincidences are
+
+    non-generic, not a proof.
+
+
+
+    (iii) Near-coincidences occur. The largest overlap between the present states of two distinct
+
+    histories in that sample is 0.985, so by Proposition 5.19(iv) no measurement on the present
+
+    state distinguishes them with error probability below 0.414. Distinct histories can thus be
+
+    observationally nearly indistinguishable even when their present states are not equal.
+
+
+
+Q8.4 Numerical Verification
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claims above were checked numerically with N = 5, λ = 0.6, s = 0.8, J = 0.7, g = 0.9, and τ =
+
+0.5 (and, for the continuous-time model of §9, hit rate Λ = 1.2 and total time T = 5), using a
+
+random initial frame-A state; the checks of Theorem 13.4, Proposition 13.2, and Proposition 14.2 use
+
+the separate settings stated in Appendix B. The checks of §§13.8–13.11 and §14.5 are reported
+
+separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
+
+specific instance and guard against sign and ordering errors; they are not independent proofs.
+
+Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
+
+precision arithmetic. The script, its output, the software versions, and the random seeds are in
+
+Appendix B.
+
+
+
+Check                                          | Status      | Result
+
+-----------------------------------------------+-------------+--------------------------------------
+
+R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
+
+V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
+
+Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
+
+Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
+
+V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
+
+Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
+
+Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
+
+States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
+
+Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
+
+Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
+
+Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
+
+Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
+
+Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
+
+Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
+
+Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
+
+Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
+
+Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
+
+History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
+
+History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
+
+Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
+
+Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
+
+No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
+
+Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
+
+Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
+
+Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
+
+Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
+
+Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
+
+Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
+
+Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
+
+
 
 Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
 
@@ -211,105 +329,3 @@ Because p_t is a density, an individual record has probability zero. Admissibili
 density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
 
 is not in general the same as membership in the topological support of the law. Throughout,
-
-“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
-
-operator is invertible, so every record has positive density. In particular, records with an event
-
-exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
-
-almost surely has no point at t. Such records are admitted so that the profile at time t is defined
-
-for every record, with right-continuous states, and so that the profiles of a single trajectory are
-
-nested at all times; no probabilistic statement depends on them. Since every result in this section
-
-is proved pointwise for all admissible records, it holds in particular almost surely. The
-
-conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
-
-record, which is a version of the conditional distribution; any other version agrees with it almost
-
-surely.
-
-
-
-Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) : ω ∈
-
-𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
-
-event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
-
-times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
-
-none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
-
-record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
-
-proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t
-
-≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then
-
-ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
-
-
-
-Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
-
-admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
-
-anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =
-
-p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t. Restriction preserves
-
-the event propositions with times up to t and the states at all times before t, so every element of
-
-L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the state proposition at
-
-time t, which is why the inclusion can be strict. □
-
-
-
-Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
-
-S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
-
-in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
-
-events and the corresponding jump operators.
-
-
-
-Proof. Definition 9.3, applied from time s rather than time 0. □
-
-
-
-Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous
-
-time: any earlier time s, together with the events since s, suffices.
-
-
-
-Proposition 9.9 (Dynamical idleness in continuous time). For t < t′, the conditional law of the
-
-record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is e^{−Λ(t′
-
-− t)} ‖J_{kᵣ} e^{−iH(tᵣ − tᵣ₋₁)} ⋯ J_{kₘ₊₁} e^{−iH(tₘ₊₁ − t)} Ψ_t‖², where (t_{m+1}, k_{m+1}), …,
-
-(t_r, k_r) are the events in (t, t′].
-
-
-
-Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0
-
-to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B Ψ_0‖² = ‖A Ψ_t‖²
-
-‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The density on [0, t′]
-
-therefore factorizes into the density on [0, t] and the stated factor, which depends on the past
-
-only through Ψ_t. □
-
-
-
-Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,

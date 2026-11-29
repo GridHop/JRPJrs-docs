@@ -1,6 +1,158 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 45 of 66 (1,782 words)
+Part 45 of 67 (1,790 words)
+
+of §13.6. The candidate is stated for this class only. For other spacetimes with regular
+
+cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
+
+
+
+    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
+
+    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
+
+    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
+
+    every collapse region lies in the spacetime.
+
+
+
+    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
+
+    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
+
+    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
+
+    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
+
+    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
+
+    from the big bang and the support lies within a normal neighborhood of the worldline in every
+
+    level set it meets, that is, inside the injectivity radius of those level sets, which is
+
+    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
+
+    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
+
+    can fail to be smooth at cut points, which this choice excludes.
+
+
+
+    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
+
+    zero.
+
+
+
+    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
+
+    13.12).
+
+
+
+The parameters are λ, τ, ℓ, σ, c, and t_0.
+
+
+
+Proposition 13.28 (Properties of the candidate extension).
+
+
+
+    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
+
+    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
+
+    dynamics on the full Poisson configuration space of any domain of finite four-volume.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
+
+    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
+
+    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
+
+    admissible configuration, and the candidate extends it to the remaining configurations.
+
+
+
+    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
+
+    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus
+
+    operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations
+
+    being the law’s collapses or Weyl-diagonal operations. Then the unconditioned joint law of the
+
+    outcomes in Y does not depend on whether j is performed. This holds in particular when j is
+
+    localized in a region causally separated from every O_y.
+
+
+
+    (d) *Forward generation in the free-field representation.* The collapse at x is a function of
+
+    φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the
+
+    level set T = T(x). It can therefore be applied when the generative present reaches T(x), and
+
+    the centers in each successive slab of cosmological time are drawn from that slab alone. The
+
+    process is generated forward along cosmological time from the present field state and the
+
+    realized events, with no future input. This is forward generation of the mathematical
+
+    description; it is not a fully local dynamical implementation, because the support of h_x
+
+    extends to T(x) + τ.
+
+
+
+    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
+
+    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
+
+    about the comoving worldline through x. In the flat local model with rotation-invariant
+
+    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
+
+    vector at rest in the cosmic frame. This is a property of field expectation values and a
+
+    theoretical prediction of the free-field model, not by itself a measurable signature (see the
+
+    discussion of measurable signatures below). The order that the rule assigns to law collapses
+
+    among themselves, by contrast, affects only the joint law of their outcomes: their unread
+
+    channels commute, so reordering law collapses among themselves, without changing their positions
+
+    relative to other operations, leaves every unconditioned statistic of those other operations
+
+    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
+
+    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological
+
+    time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames
+
+    would order them differently, so the ordering rule produces cosmic-frame-dependent correlations
+
+    among collapse outcomes.
+
+
+
+    (f) *Infinite histories when past regions are finite.* Suppose that every past region D_t = { p
+
+    : t_0 < T(p) ≤ t } has finite four-volume, as in spatially closed FLRW spacetimes; every level
+
+    set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and
+
+    no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is
+
+    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique
+
+    probability measure on the corresponding histories of marked centers, finite or infinite, whose
 
     marginal on the centers and outcomes in each D_t is the law of part (a) for the domain D_t. This
 
@@ -121,145 +273,3 @@ statistics can then depend on that order, as in Proposition 13.23. In the realiz
 orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
 
 statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
-
-event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
-
-violation. By part (e), no unconditioned statistic of other operations reveals the order of law
-
-collapses among themselves, so whether these correlations induce operationally detectable signatures
-
-requires an explicit account of how collapse outcomes are recorded in accessible observables. The
-
-candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
-
-and the order effects for interfering interventions described under the second limit; neither has
-
-yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
-
-different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
-
-frame; a covariant formulation with additional background structure, here the cosmological time,
-
-which is covariant under all isometries but not Lorentz-invariant on scales where that structure
-
-matters; preferred-frame effects, which are physical consequences of such structure that single out
-
-the background frame, such as the energy–momentum injection of part (e), and which amount to
-
-measurable Lorentz violation only once an operational prediction for them is given; and superluminal
-
-signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
-
-structure and satisfies operational no-signaling for the class of interventions covered by
-
-Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
-
-arbitrary admissible interventions is open, and so is the quantitative question whether its
-
-preferred-frame effects are experimentally viable.
-
-
-
-Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
-
-Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
-
-per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
-
-the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
-
-this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
-
-momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
-
-cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
-
-the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
-
-a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
-
-for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
-
-of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
-
-needs an account of how the apparatus couples to the field, so that the injected energy–momentum
-
-appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
-
-directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
-
-which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any
-
-such effect depends on λ, σ, τ, ℓ, and c, which are not fixed. Fourth, any predicted signal must be
-
-compared with the experimental bounds on collapse-induced heating (Bassi et al. 2013) and on
-
-preferred-frame effects (Kostelecký & Russell 2011). Until these are supplied, the energy–momentum
-
-injection is a stated prediction of the candidate, not an established observable consequence, and
-
-the same holds for the other effects named in the third limit.
-
-
-
-Timing and physical realization. The first limit raises the question whether the collapses can be
-
-timed or realized differently. Three implementations can be compared. Center-time ordering, rule
-
-(iii) of Candidate extension 13.27, applies each collapse when the generative present reaches the
-
-center of its region. Completion-time ordering applies it only when the whole region lies in the
-
-generated past. A physical realization replaces each postulated instrument by the reading of a probe
-
-coupled locally to the field and derives the instrument from the coupled dynamics. Propositions
-
-13.29 and 13.31 state what holds for the second and the third.
-
-
-
-Proposition 13.29 (Completion-time ordering). In Candidate extension 13.27, replace rule (iii) by
-
-the rule that the collapse at x is applied when the generative present reaches T(x) + τ, the largest
-
-value of T on its support, collapses being applied in order of increasing T(x) + τ.
-
-
-
-    (a) *Same law.* Because every smearing has the same half-width τ, the completion-time order of
-
-    every configuration is its center-time order. The two rules therefore define the same joint law
-
-    of centers and outcomes on every domain of finite four-volume, and the same measure on infinite
-
-    histories in the setting of Proposition 13.28(f).
-
-
-
-    (b) *Surviving properties.* Parts (a), (b), (c), (e), and (f) of Proposition 13.28 hold for the
-
-    completion-time rule, with the same proofs.
-
-
-
-    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support
-
-    lies in the region T ≤ T(x) + τ, which has already been generated, and φ(h_x) is a function of
-
-    the Cauchy data of the field on the level set T = T(x) + τ within the compact set in which that
-
-    level set meets the causal future of O_x.
-
-
-
-    (d) *Varying half-widths.* If the half-width varied from center to center, the two rules would
-
-    order some configurations differently. Lemma 13.26(b), which concerns translates of a single
-
-    region, would then apply to neither rule, and part (b) of Proposition 13.28 would need a
-
-    separate proof for whichever rule was used.
-
-
-
-Proof. (a) T(x) + τ < T(x′) + τ exactly when T(x) < T(x′), so the two rules apply the same

@@ -1,6 +1,158 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 66 (1,792 words)
+Part 37 of 67 (1,794 words)
+
+y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
+
+w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is the
+
+corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over the
+
+three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
+
+variation distance is λ/6.
+
+
+
+(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
+
+Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
+
+P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
+
+basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
+
+applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
+
+multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
+
+the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
+
+projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
+
+unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
+
+3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
+
+have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
+
+y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
+
+state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
+
+by λ/6. □
+
+
+
+The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
+
+parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
+
+at the same present ray with nonzero probability, and the next-event distributions differ in total
+
+variation by 0.1000 = λ/6.
+
+
+
+Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
+
+law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
+
+admissible present physical states, whether the comparison is made across initial conditions or with
+
+the initial condition held fixed. It could be made generable only by adding a record variable, such
+
+as a bit registering whether the first event was on the pair (A, B), to the present physical state.
+
+CTGP permits such an enlargement only if the variable is physically instantiated on the present
+
+stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
+
+physical ontology, not a forward formulation of the original one. In this sense generability does
+
+independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
+
+The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
+
+history-dependent process becomes Markov on a suitably enlarged state space, for instance by
+
+adjoining a memory bit. What CTGP adds is the requirement that the enlarged state be physically
+
+instantiated in the present, rather than serve as a bookkeeping variable that records the past.
+
+
+
+Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
+
+construction. First, requiring every realized event to carry physical states to physical states
+
+makes each collapse operator act on physical states as an invariant, relational operator does
+
+(§7.4). This constrains how a collapse realization of CTGP acts on physical states within the
+
+construction; it does not single out the particular flash ontology of §7.2. Second, for invertible
+
+single-outcome laws the complete past is not a function of the present state (Proposition 4.12),
+
+which gives CTGP’s acknowledged cost (C-c) an exact form.
+
+
+
+The answer to the skeptic, then, is that CTGP picks out a proper subclass of QRF-covariant single-
+
+outcome models: those whose laws are Markov kernels on the present physical state, whose determinacy
+
+is frame-invariant, whose truth profiles are admissible and nested, whose events are definitely
+
+ordered, and, within the perspective-neutral construction, whose collapse operators act on physical
+
+states as relational operators do. The model of Part VII shows that this subclass is not empty.
+
+
+
+====================================================================================================
+
+PART IX. A Compatibility Program: Quantum Fields, Quantum Clocks, and Quantum Gravity
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q12. The CTGP Admissibility Criterion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Parts VI–VIII establish compatibility for a finite, non-relativistic model with spatial quantum
+
+reference frames. Part IX asks how the same commitments can be carried toward relativistic quantum
+
+field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign
+
+CTGP. It states the commitments to be preserved, turns them into a single admissibility criterion,
+
+proves the results that can be proved now in finite form, and identifies precisely what would have
+
+to be established, and what would count as an obstruction, in each of the three directions. Results
+
+in this Part are labeled by status: theorems and propositions are proved; definitions marked as
+
+proposals are offered for adoption rather than derived; conjectures and target results are open.
+
+
+
+Q12.1 The Central Principle and the Commitments to Preserve
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The organizing principle of the program is this:
+
+
 
     CTGP requires one objectively generated physical history. It does not require every observer,
 
@@ -233,165 +385,3 @@ CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash 
 theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
 
 different physical mechanisms. They are therefore candidate realizations to be investigated, not
-
-components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
-
-chosen because every claim about it can be proved.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q13. Relativistic Quantum Fields: Realized-History Consistency
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q13.1 Background Structure
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
-
-g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
-
-p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
-
-
-
-The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
-
-stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
-
-inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
-
-strictly increasing along future-directed causal curves; every point p lies at the future end of a
-
-maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
-
-Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
-
-closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
-
-(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
-
-two-sided sense, and the paper says so explicitly. The following proposition states exactly when
-
-they are.
-
-
-
-Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
-
-nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
-
-contains points at which T > a.
-
-
-
-Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
-
-of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
-
-along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
-
-so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
-
-its points, and extend it to the past to an inextendible causal curve. Because T is strictly
-
-increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
-
-it). The curve never meets S_a, so S_a is not a Cauchy surface. □
-
-
-
-In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
-
-time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
-
-singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
-
-met by it. In universes containing black holes, later level sets can therefore be future Cauchy
-
-surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
-
-accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
-
-property as the general statement.
-
-
-
-For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
-
-density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
-
-field theory there is in general no single preferred Fock representation, and the algebraic
-
-formulation, in which states are positive normalized functionals on a net of local observable
-
-algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
-
-
-
-Q13.2 Hypersurface Dynamics and Its Limits
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
-
-
-
-        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
-
-
-
-which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
-
-integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
-
-interacting fields this expression requires a treatment of operator-valued distributions and their
-
-domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue, δρ_Σ
-
-/ δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional continuum
-
-limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level results: they
-
-concern density operators. The next subsection shows why a single-outcome ontology needs more.
-
-
-
-Q13.3 Ensemble Consistency Is Not Realized-History Consistency
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
-
-channels coincide at every stage, so that they assign the same density operator to every stage for
-
-every initial state, but whose realized-history measures differ.
-
-
-
-Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2, Z/√2
-
-}, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±, {|+⟩⟨+|,
-
-|−⟩⟨−|}. Both first instruments implement the complete dephasing channel ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| +
-
-|1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial state |+⟩, I_1 yields
-
-outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which the X outcome is
-
-uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves |+⟩ or |−⟩, after
-
-which the X outcome is perfectly correlated with the first outcome. The joint laws of (first event,
-
-second event) are uniform in the first case and perfectly correlated in the second: the mutual

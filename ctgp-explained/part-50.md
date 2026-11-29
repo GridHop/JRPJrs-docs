@@ -1,6 +1,126 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 50 of 62 (1,794 words)
+Part 50 of 62 (1,798 words)
+
+                                             | collapse on fixed regions (Cor. 13.14), its energy
+
+                                             | cost (Prop. 13.16), and at Poisson locations,
+
+                                             | conditionally (Thm 13.21), with the obstructions to
+
+                                             | full covariance (Props 13.22–13.24); no-signaling by
+
+                                             | algebra preservation (Thm 13.17); a candidate cosmic-
+
+                                             | time completion and its gapless-pointer variant
+
+                                             | (§13.11, not adopted); covariant, matter-localizing,
+
+                                             | and interacting cases open.
+
+
+
+Temporal quantum reference frames?           | Generation, readings, and conditional descriptions
+
+                                             | distinguished (Def. 14.1, Prop. 14.2); criterion for
+
+                                             | overlapping descriptions (Def. 14.3), proved for
+
+                                             | late-record instruments with ideal clocks (Prop.
+
+                                             | 14.5); imperfect clocks open (Conj. 14.4).
+
+
+
+Quantum gravity?                             | Generative order distinguished from classical cosmic
+
+                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
+
+                                             | problems G1–G3 (§15).
+
+
+
+Table Q5. The open questions and where they are answered.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q19. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The present world is represented here by a perspective-neutral quantum state together with a
+
+Lucretian truth profile drawn from an exactly specified space of admissible histories. The
+
+generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
+
+relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
+
+probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
+
+reductions of the neutral state, and two descriptions describe one complete state exactly when they
+
+lie in one description orbit. The interpretive thesis that such an orbit is one realized world with
+
+one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
+
+
+
+The truth profile does work that the quantum state cannot do. With finite-width collapse, any
+
+present state can be reached along any sequence of events from a suitable initial state, so nothing
+
+in the present physical state settles what happened; what settles it is what the present world has
+
+been. That is the Lucretian thesis, given an exact form. The same results separate what is true
+
+about the past from what can be recovered about it and from what still influences the future: the
+
+past is definite, it may be unrecoverable, and it acts on the future only through the present.
+
+
+
+Beyond the finite model, the same structure points to a definite program. The distinction that
+
+matters most is between agreement about states and agreement about realized histories: theories can
+
+agree on every density operator and still disagree about what happened, so single-outcome
+
+compatibility with relativity must be proved at the level of histories. For causally local
+
+instruments in finite models it holds, and the choice of generative foliation is then empirically
+
+invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
+
+a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
+
+configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
+
+of regions and to collapses at Poisson-distributed locations on every causally orderable
+
+configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
+
+large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
+
+point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
+
+structure consistently, as a candidate extension, but only by giving the generative order a
+
+dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
+
+by a gapless pointer coupled to the field removes the need to order the collapses, although
+
+cosmological time still fixes their smearings and the definite pointer readings must still be
+
+postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
+
+Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
+
+may repeat readings, temporally delocalize events, and assign different clock-relative orderings
 
 without changing the identity of the underlying realized events; and for two ideal clocks with the
 
@@ -359,177 +479,3 @@ Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2),
 
 
 Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
-
-    systems. Physical Review D, 34(2), 470–491.
-
-
-
-Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
-
-    physical laws in quantum reference frames. Nature Communications, 10, 494.
-
-
-
-Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
-
-    Reviews of Modern Physics, 21, 447–450.
-
-
-
-Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
-
-    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
-
-
-
-Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
-
-    Energy Physics, 2004(03), 026.
-
-
-
-Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
-
-    2960–2975.
-
-
-
-Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
-
-    University Press.
-
-
-
-Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
-
-    incorporates the causal, differential, and conformal structures. Journal of Mathematical
-
-    Physics, 17(2), 174–181.
-
-
-
-Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
-
-
-
-Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
-
-    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
-
-    Astrophysical Journal, 699, 985–989.
-
-
-
-Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
-
-    Physical Review D, 104, 066001.
-
-
-
-Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
-
-
-
-Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
-
-
-
-Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
-
-    2004(02), 008.
-
-
-
-Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
-
-    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
-
-    Kluwer.
-
-
-
-Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
-
-
-
-Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
-
-    64, 024028.
-
-
-
-Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
-
-    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
-
-
-
-Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
-
-
-
-Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
-
-    Modern Physics, 83, 11–31.
-
-
-
-Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
-
-
-
-Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
-
-    symmetries and the paradox of the third particle. Quantum, 5, 530.
-
-
-
-Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
-
-    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
-
-    Relativistic Astrophysics (pp. 211–314). World Scientific.
-
-
-
-Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
-
-
-
-Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
-
-    Mathematical Physics, 48, 119–130.
-
-
-
-Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
-
-    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
-
-
-
-Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
-
-    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
-
-
-
-Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
-
-
-
-Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
-
-
-
-Merricks, T. (2007). Truth and Ontology. Oxford University Press.
-
-
-
-Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
-
-
-
-Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
-
-

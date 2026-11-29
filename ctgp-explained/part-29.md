@@ -1,6 +1,204 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 29 of 62 (1,785 words)
+Part 29 of 62 (1,788 words)
+
+§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
+
+constraint, and the generability commitment that presentism makes and eternalism does not (Parts
+
+I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
+
+consistent, precisely specified, and costs nothing empirically.
+
+
+
+====================================================================================================
+
+PART VII. A Concrete Single-Outcome Model
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q6. Three Particles on a Ring: Kinematics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q6.1 The Model
+
+~~~~~~~~~~~~~~
+
+
+
+Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
+
+at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
+
+the global translation is
+
+
+
+        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
+
+
+
+H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
+
+only the separations b−a, c−a, and c−b are physical.
+
+
+
+Q6.2 Frames and Frame Changes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
+
+uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
+
+
+
+        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
+
+
+
+        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
+
+
+
+By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
+
+
+
+        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
+
+
+
+The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
+
+−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
+
+
+
+Q6.3 A Worked Example of Frame-Relative Form
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let the frame-A description be
+
+
+
+        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
+
+
+
+Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
+
+separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
+
+Applying V_{A→B} gives
+
+
+
+        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
+
+
+
+so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
+
+one bit of entanglement.
+
+
+
+Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
+
+0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
+
+determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
+
+correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
+
+it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
+
+determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
+
+from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
+
+Proposition 5.2 requires, even though one frame represents the situation as a product state and the
+
+other as an entangled state.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q7. Dynamics: Relational Flashes
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q7.1 Deterministic Part
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
+
+configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
+
+Define
+
+
+
+        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
+
+
+
+        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
+
+
+
+Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
+
+P_{ij}(r) depends only on a separation. So H and W are invariant.
+
+
+
+Q7.2 The Flash Instrument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
+
+
+
+        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
+
+
+
+where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
+
+stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
+
+with Kraus operators
+
+
+
+        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
+
+
 
 Event (i, j, d) is a relational flash: an objective event centered on the separation d between
 
@@ -211,121 +409,3 @@ For finite width, the situation divides as follows.
 
 
     (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
-
-    The numerical check (Appendix B, item 11) takes a random present state and two different three-
-
-    stage histories, reconstructs the unique initial state for each, and confirms that both
-
-    histories end in the given present state with nonzero probability.
-
-
-
-    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
-
-    from one random initial state at the generic parameter values of §8.4, no two distinct histories
-
-    end in exactly the same present ray. This is evidence that fixed-initial-state coincidences are
-
-    non-generic, not a proof.
-
-
-
-    (iii) Near-coincidences occur. The largest overlap between the present states of two distinct
-
-    histories in that sample is 0.985, so by Proposition 5.19(iv) no measurement on the present
-
-    state distinguishes them with error probability below 0.414. Distinct histories can thus be
-
-    observationally nearly indistinguishable even when their present states are not equal.
-
-
-
-Q8.4 Numerical Verification
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The claims above were checked numerically with N = 5, λ = 0.6, s = 0.8, J = 0.7, g = 0.9, and τ =
-
-0.5 (and, for the continuous-time model of §9, hit rate Λ = 1.2 and total time T = 5), using a
-
-random initial frame-A state; the checks of Theorem 13.4, Proposition 13.2, and Proposition 14.2 use
-
-the separate settings stated in Appendix B. The checks of §§13.8–13.11 and §14.5 are reported
-
-separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
-
-specific instance and guard against sign and ordering errors; they are not independent proofs.
-
-Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
-
-precision arithmetic. The script, its output, the software versions, and the random seeds are in
-
-Appendix B.
-
-
-
-Check                                          | Status      | Result
-
------------------------------------------------+-------------+--------------------------------------
-
-R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
-
-V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
-
-Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
-
-Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
-
-V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
-
-Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
-
-Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
-
-States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
-
-Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
-
-Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
-
-Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
-
-Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
-
-Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
-
-Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
-
-Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
-
-History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
-
-History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
-
-Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
-
-Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
-
-No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
-
-Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
-
-Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
-
-Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
-
-Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
-
-Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
-
-Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
-
-Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
-
-

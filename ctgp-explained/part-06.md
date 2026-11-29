@@ -1,6 +1,170 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 62 (1,799 words)
+Part 06 of 62 (1,798 words)
+
+5.4 Continuous Causal Becoming and Conservation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
+
+disappearing independently. Rather, each present state emerges from immediately preceding states in
+
+unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
+
+of physical becoming, in which later states arise from prior states and inherit their consequences
+
+through lawful causal continuity.
+
+
+
+Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
+
+replacement but the gapless temporal and generative progression of physical reality itself.
+
+Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
+
+becomes what it next is, in accordance with physical law.
+
+
+
+Present physical records are instantiated in finite substrates and are therefore constrained by
+
+entropy production, decoherence, noise, and storage limitations. Record formation depends on
+
+amplification and stabilization of correlations; record persistence depends on resistance to
+
+thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
+
+incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
+
+that the universe’s accessible causal archive is finite and continually changing, without implying
+
+that all past truths are stored or that failure of record formation carries a Landauer cost.
+
+
+
+CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
+
+the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
+
+question for any presentist framework is what grounds physical continuity if earlier states do not
+
+persist. The structure of modern physics provides part of the answer. Conserved quantities arise
+
+from symmetries of physical law rather than from the persistence of particular physical
+
+configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
+
+momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
+
+however, these global conservation laws hold only where the spacetime possesses the corresponding
+
+symmetries; an expanding universe, for example, conserves no global energy in general. What holds
+
+generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
+
+Matter distributions, field configurations, and organizational structures may change, or cease to
+
+exist in their earlier form, while still participating in lawful transformations constrained by
+
+local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
+
+succession but lawful progression constrained by invariant structures inherited from spacetime and
+
+dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
+
+independent physical support for its continuity claims.
+
+
+
+Conservation laws govern physical quantities, not particular arrangements. The continued
+
+conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
+
+persistence of earlier physical organizations; conserved quantities remain embedded within
+
+continuously changing physical processes whose specific configurations change through time. CTGP
+
+therefore interprets conservation as evidence of lawful continuity across temporal and generative
+
+progression rather than as evidence that earlier states remain ontologically present. This refines
+
+item (i) of the conservation/organization/recoverability distinction above: physical existence
+
+continues through temporal and generative progression under symmetry-constrained laws, while what
+
+does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
+
+may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
+
+the persistence of causal influence reflects lawful causal continuity governed by conserved
+
+structure, not the continued existence of earlier states.
+
+
+
+====================================================================================================
+
+PART II. Formal Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. Mathematical Framework
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
+
+fields as an effective low-energy description valid in the regime where classical geometry has
+
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
+
+realization of its pre-geometric generative structure. The novelty is not in modifying field
+
+equations but in restricting ontological commitment to the present state while using M(σ) as a
+
+formal representation of generated history.
+
+
+
+6.1 The Generated Domain and the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+
+
+
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+
+
+
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+
+the level sets of a geometric invariant, the cosmological time function.
+
+
+
+Definition (Generative present). For each event p, let the cosmological time be
+
+
+
+        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
+
+
+
+where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
 
 along every past-inextendible causal curve. CTGP identifies the generative present with the level
 
@@ -153,129 +317,3 @@ show that the construction is well behaved, and they do not ground which slice i
 locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
 
 every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
-
-the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
-
-curve from q where it crosses S_a gives one inequality; joining a nearly maximal curve from S_a to q
-
-with nearly maximal past-directed curves from its starting point gives the other. The successor
-
-level sets are therefore the surfaces of constant maximal proper-time separation from the present
-
-level set, fixed by the geometry of its future domain of dependence. The past enters only through
-
-the value a, and since only the level sets are physical, that value is a labeling convention
-
-(Appendix A.3.1).
-
-
-
-Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
-
-implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
-
-Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
-
-progression, not something freestanding that reality simply “is.” The hypersurfaces function
-
-analogously to the instantaneous configurations used in classical mechanics or field theory: useful
-
-analytical cross-sections of a continuous process, not independently existing states stacked one
-
-against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
-
-generated history and should not be interpreted as an ontological accumulation of independently
-
-existing temporal slices; it represents a single, continuous causal-temporal process viewed through
-
-a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
-
-uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
-
-describes one continuous process of becoming, not a series of separately existing states.
-
-
-
-Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
-
-hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
-
-Because σ admits representation as a scalar field in this regime, this construction is covariant
-
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
-
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
-
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
-
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
-
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
-
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
-
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
-
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
-
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
-
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
-
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
-
-construction does not presuppose the idealized fundamental observers of standard cosmology: the
-
-maximizing geodesics of cosmological time play the role those observers would play, and they are
-
-fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
-
-
-
-This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
-
-M(σ). Figure 2 illustrates this structure.
-
-
-
-[FIGURE: Figure 2]
-
-  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
-
-  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part
-
-  of the domain. Lines are schematic level sets of σ, not independently existing slices.
-
-
-
-6.2 Causal-Theoretic Foundation of the Generation Parameter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP introduces a scalar parameter σ intended to index the growth of the generated spacetime domain
-
-M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
-
-ontological generation be determined by a particular scalar rather than another curvature invariant
-
-or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
-
-itself.
-
-
-
-The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
-
-suitably well-behaved relativistic spacetimes the chronological relation I⁺(p) — the set of events
-
-reachable from p by future-directed timelike curves — determines the conformal structure of the
-
-spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
-
-can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
-
-strengthened this result by indicating that the causal ordering relation alone suffices to determine
-
-the conformal metric structure under mild conditions. The philosophical significance is direct:

@@ -1,6 +1,178 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 57 of 66 (1,800 words)
+Part 57 of 67 (1,800 words)
+
+hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
+
+while mathematically definable within the full spacetime manifold, are not part of the generated
+
+domain.
+
+
+
+The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
+
+smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
+
+functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
+
+matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
+
+cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
+
+object introduced by CTGP; it is a distinguished time function that general relativity already
+
+provides.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix C. Vulnerability Assessment
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
+
+respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
+
+developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
+
+
+
+After these responses, the residual severity of each vulnerability is as follows. The foliation
+
+criticism is answered: the present is geometrically unique wherever cosmological time is regular,
+
+aligned with matter in cosmology, and globally defined through structure formation; the open cases
+
+are past-eternal, cyclic, and emergent cosmologies and non-uniform bounces, with single uniform
+
+bounces covered by §6.10.1. The underdetermination criticism is correct and is accepted in its
+
+precise form: the ontology is observationally equivalent to eternalism for fixed physics, and its
+
+empirical exposure is structural rather than observational (§12). The preferred-frame criticism is
+
+answered in its usual form, since cosmology already employs the same frame and CTGP predicts no
+
+local preferred-frame effects.
+
+
+
+The deep philosophical challenge that remains is whether a generative ontology is more than an
+
+interpretive preference. That question cannot be settled by formal argument or by measurement alone;
+
+it belongs to the broader debate over scientific realism, underdetermination, and inference to the
+
+best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
+
+precisely, to show which physical realizations of it are consistent, and to identify the structural
+
+commitment through which the ontology remains exposed to evidence.
+
+
+
+Branching adds one vulnerability and inherits the rest. The added vulnerability is that Postulate 6
+
+is empirically idle: the alternative branch domains make no difference to any record within any
+
+domain (Corollary 17.32), so the branching thesis cannot be confirmed or refuted by observation at
+
+fixed physics and stands or falls on explanatory grounds, as the presentist thesis does. BCTGP
+
+inherits the exposure of the collapse-type generative law to experiment (§12.6) and the open
+
+coupling of gravity to collapse (§10.6). Its distinctive structural requirements, slice-wide
+
+branching on regular level sets of cosmological time and the sharing condition of Postulate 6(v),
+
+are stated for the instrument networks of Part IX but have no complete relativistic realization.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix D. CTGP and Conscious Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The relationship between CTGP's temporal ontology and the philosophy of mind is among the
+
+framework's most distinctive contributions. This appendix develops the connection systematically.
+
+
+
+Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
+
+separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
+
+the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
+
+is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
+
+physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
+
+ontology into the domain of mind and experience. This extension is motivated by the core theory —
+
+the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
+
+prerequisite for accepting the core framework. Readers primarily interested in the physics case may
+
+treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
+
+formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
+
+(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
+
+of the core theory. The discussion of conscious temporal experience throughout this appendix is
+
+intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
+
+it. This scope restriction applies to the qualia material collected here and not to the explanatory
+
+arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
+
+and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
+
+are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
+
+they stand or fall independently of anything in this appendix.
+
+
+
+D.1 Qualia Ontology: Locus on Σσ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP locates qualia — the intrinsic, subjective character of experience — on the present
+
+hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
+
+would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
+
+qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
+
+localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
+
+physically instantiated, as all known biological experiences are, and it neither presupposes nor
+
+rules out nonphysical forms of consciousness. The key ontological theses are:
+
+
+
+• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
+
+  actively unfolding at the present edge of M(σ).
+
+• Past brain states belong to the formal history M(σ). They were fully real when present, and their
 
   consequences persist as causal records in present neural structure, but they do not persist as
 
@@ -203,153 +375,3 @@ that representing a process is not the same as instantiating it, and that this d
 for qualia.
 
 
-
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
-
-input–output behavior, but the simulation's states are symbolic representations of a process rather
-
-than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
-
-processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
-
-of representations. This view leaves open whether some digital or other substrates might instantiate
-
-the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
-
-the requisite physical processes are present.
-
-
-
-This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
-
-may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
-
-could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
-
-Representation–Instantiation Distinction and does not modify any equation of the core framework. It
-
-emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
-
-ontology, not empirically settled facts.
-
-
-
-The physically instantiated criterion is a philosophical extension of CTGP’s ontology, not part of
-
-its physical foundation: the generation rate depends only on cosmic epoch (§11), and nothing in the
-
-core framework makes temporal progression depend on any further property of physical systems. The
-
-physical framework of CTGP is therefore logically independent of the criterion; this appendix
-
-explores one philosophical extension consistent with the ontology but not required for its physical
-
-validity.
-
-
-
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
-
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
-
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
-
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
-
-structure itself: actual causal events are generated sequentially, each inheriting the full
-
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
-
-discreteness: a finite state machine manipulates representations of structure according to rules,
-
-without thereby instantiating the intrinsic properties of the system it represents. Whether the
-
-computing hardware has experiential properties of its own is a separate question this criterion
-
-leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
-
-such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
-
-so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
-
-system lacking those capacities could not have psychological pain, whatever it computes or
-
-represents. Having them would be necessary but not sufficient, and whether any artificial system has
-
-them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
-
-a genuine event with intrinsic physical properties; a bit in a register is a representation of such
-
-an event. The distinction is not between fine-grained and coarse-grained physics but between
-
-instantiation and representation. Russellian monism makes this precise: physical processes have both
-
-structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
-
-which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
-
-follows is a claim about level of description rather than about substrate: the represented structure
-
-— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
-
-not a locus of experience. This leaves entirely open what the physical system carrying out the
-
-computation may instantiate on its own account, which is a question about that system's intrinsic
-
-properties and is not settled by the fact that the system is being used to represent something else.
-
-This argument does not require physics to be continuous; it requires only that computation be
-
-representational, which is constitutive of what computation is.
-
-
-
-This distinction can be stated formally as the Representation–Instantiation Distinction.
-
-Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
-
-symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
-
-dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
-
-is that computation manipulates representations of states, while physical dynamics generate actual
-
-states. A computation is therefore a mapping between symbolic states that represents a physical
-
-process; a physical process instantiates that process. The corollary is familiar at the macroscopic
-
-level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
-
-the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
-
-intrinsic causal dynamics of the brain it represents, because the simulation operates on
-
-representations of those dynamics rather than on the dynamics themselves. The claim is that the
-
-simulated brain is not a second locus of experience; it is not a claim about whether the simulating
-
-machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
-
-stipulation but a direct application of the Representation–Instantiation Distinction to the case of
-
-qualia—grounded in the philosophy of computation, not merely asserted.
-
-
-
-Clarification of Intrinsic Physical Properties. The distinction between digital representation and
-
-ontological physical process requires clarification. CTGP’s physically instantiated criterion does
-
-not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
-
-quantum gravity). Rather, the claim concerns the difference between representation and
-
-instantiation.
-
-
-
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the

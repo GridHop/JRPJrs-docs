@@ -1,6 +1,126 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 49 of 62 (1,790 words)
+Part 49 of 62 (1,796 words)
+
+    diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
+
+    foliation-independent histories and no signaling between causally separated regions (Corollary
+
+    13.14), subject to the limitations (L1)–(L4).
+
+
+
+    (17) Generative succession, clock readings, and clock-conditional descriptions are distinct;
+
+    with an external generative order, imperfect clocks can repeat readings, delocalize events, and
+
+    invert their recorded order without affecting event identity or probability (Proposition 14.2).
+
+
+
+    (18) The unread Gaussian collapse channel is a Gaussian mixture of unitary kicks. Position
+
+    collapse of a particle injects exactly ħ²/(8mσ²), whatever the potential, and Gaussian collapse
+
+    of a smeared free field in 3 + 1 dimensions injects a state-independent, future-timelike
+
+    energy–momentum equal to that of the classical solution Eh divided by 4σ². On a curved
+
+    background it changes the renormalized stress–energy of a Hadamard state by the classical
+
+    stress–energy of Eh divided by 4σ² (Propositions 13.15 and 13.16).
+
+
+
+    (19) If the operations performed between a tested operation and the targets preserve an algebra
+
+    on which the tested operation acts trivially, the tested operation cannot signal to the targets,
+
+    whatever the field theory; microcausality supplies only the second condition (Theorem 13.17,
+
+    Corollary 13.18).
+
+
+
+    (20) For Gaussian collapses at Poisson-distributed locations with a covariant law, histories are
+
+    foliation-independent and non-signaling conditionally on causally orderable configurations,
+
+    which is not yet an unconditional collapse law (Theorem 13.21). Orderability fails in large
+
+    volumes, the order of interfering collapses then matters physically, and no Lorentz-invariant
+
+    law for point-centered smearings exists (Propositions 13.22–13.24). Covariant repairs require
+
+    additional structure at each event, and those that use cosmological time would give the
+
+    generative order a dynamical role (Remark 13.25).
+
+
+
+    (21) For two ideal clocks with the interventions in the constraint, a family of late-record
+
+    projective instruments has clock-neutral identities, probabilities, and instruments, which
+
+    intertwine with both reductions, while temporal localization differs between the clocks. When
+
+    the order of interactions depends on the clock offset, an offset-coherent observable exhibits
+
+    interference between the orders (Proposition 14.5).
+
+
+
+    (22) A candidate extension, not adopted, in which cosmological time fixes the smearing and the
+
+    order of collapses, is complete and normalized on every domain of finite four-volume, and on
+
+    infinite histories when cosmological-time slabs have finite volume; it can be generated forward
+
+    along cosmological time in its free-field representation and admits no signaling between
+
+    causally separated regions for the operations it covers. It agrees with the causal-order
+
+    dynamics wherever that is defined in the flat local model. It injects energy at rest in the
+
+    cosmic frame and makes the correlations among collapse outcomes depend on that frame, which is
+
+    distinct from superluminal signaling and not yet shown to be operationally detectable (Lemma
+
+    13.26, Proposition 13.28). Ordering the collapses by the completion of their regions gives the
+
+    same law, with forward generation from the generated past (Proposition 13.29). Realizing each
+
+    collapse as the reading of a gapless pointer coupled locally to the field derives the collapse
+
+    statistics and gives a variant with no ordering rule: its dynamics are foliation-independent on
+
+    every finite configuration, it admits no signaling by the modeled pointers and classical sources
+
+    outside the causal past of the targets, it agrees with sequential collapse on causally orderable
+
+    configurations, it has a law of outcome records on every FLRW spacetime of the class, and it
+
+    injects the same energy–momentum, while its outcome law differs from the candidate’s where
+
+    collapses interfere (Lemma 13.30, Proposition 13.31). Its forward generation is established for
+
+    finite configurations, and its definite readings require a primitive single-outcome postulate,
+
+    which the coupling does not supply. The energy–momentum injection is a theoretical prediction;
+
+    an experimental signature would require a collapse law for matter and an account of how an
+
+    apparatus records the effect.
+
+
+
+Q17.3 Open Problems
+
+~~~~~~~~~~~~~~~~~~~
+
+
+
+    (O1) *Continuous groups.* Physical QRFs use translations, rotations, and boosts, which form
 
     continuous groups (Giacomini et al. 2019). For non-compact groups, invariant states are not
 
@@ -239,123 +359,3 @@ Relativistic quantum field theory?           | Admissibility criterion (Def. 12.
                                              | consistency (Thm 13.4, Prop. 13.7); free-field
 
                                              | detectors with no-signaling (Thm 13.9); Gaussian
-
-                                             | collapse on fixed regions (Cor. 13.14), its energy
-
-                                             | cost (Prop. 13.16), and at Poisson locations,
-
-                                             | conditionally (Thm 13.21), with the obstructions to
-
-                                             | full covariance (Props 13.22–13.24); no-signaling by
-
-                                             | algebra preservation (Thm 13.17); a candidate cosmic-
-
-                                             | time completion and its gapless-pointer variant
-
-                                             | (§13.11, not adopted); covariant, matter-localizing,
-
-                                             | and interacting cases open.
-
-
-
-Temporal quantum reference frames?           | Generation, readings, and conditional descriptions
-
-                                             | distinguished (Def. 14.1, Prop. 14.2); criterion for
-
-                                             | overlapping descriptions (Def. 14.3), proved for
-
-                                             | late-record instruments with ideal clocks (Prop.
-
-                                             | 14.5); imperfect clocks open (Conj. 14.4).
-
-
-
-Quantum gravity?                             | Generative order distinguished from classical cosmic
-
-                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
-
-                                             | problems G1–G3 (§15).
-
-
-
-Table Q5. The open questions and where they are answered.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q19. Conclusion
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The present world is represented here by a perspective-neutral quantum state together with a
-
-Lucretian truth profile drawn from an exactly specified space of admissible histories. The
-
-generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
-
-relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
-
-probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
-
-reductions of the neutral state, and two descriptions describe one complete state exactly when they
-
-lie in one description orbit. The interpretive thesis that such an orbit is one realized world with
-
-one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
-
-
-
-The truth profile does work that the quantum state cannot do. With finite-width collapse, any
-
-present state can be reached along any sequence of events from a suitable initial state, so nothing
-
-in the present physical state settles what happened; what settles it is what the present world has
-
-been. That is the Lucretian thesis, given an exact form. The same results separate what is true
-
-about the past from what can be recovered about it and from what still influences the future: the
-
-past is definite, it may be unrecoverable, and it acts on the future only through the present.
-
-
-
-Beyond the finite model, the same structure points to a definite program. The distinction that
-
-matters most is between agreement about states and agreement about realized histories: theories can
-
-agree on every density operator and still disagree about what happened, so single-outcome
-
-compatibility with relativity must be proved at the level of histories. For causally local
-
-instruments in finite models it holds, and the choice of generative foliation is then empirically
-
-invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
-
-a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
-
-configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
-
-of regions and to collapses at Poisson-distributed locations on every causally orderable
-
-configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
-
-large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
-
-point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
-
-structure consistently, as a candidate extension, but only by giving the generative order a
-
-dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
-
-by a gapless pointer coupled to the field removes the need to order the collapses, although
-
-cosmological time still fixes their smearings and the definite pointer readings must still be
-
-postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
-
-Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
-
-may repeat readings, temporally delocalize events, and assign different clock-relative orderings

@@ -1,4 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 31 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 31 of 62 · 1,788 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-31.md">Raw Markdown</a><a href="part-30.html">Previous part</a><a href="part-32.html">Next part</a></nav><main class="source"><div>let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps Had(s,</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 31 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 31 of 62 · 1,790 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-31.md">Raw Markdown</a><a href="part-30.html">Previous part</a><a href="part-32.html">Next part</a></nav><main class="source"><div>“admissible” is used only in the positive-density sense. In the finite-width model every Kraus</div>
+<div>operator is invertible, so every record has positive density. In particular, records with an event</div>
+<div>exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process</div>
+<div>almost surely has no point at t. Such records are admitted so that the profile at time t is defined</div>
+<div>for every record, with right-continuous states, and so that the profiles of a single trajectory are</div>
+<div>nested at all times; no probabilistic statement depends on them. Since every result in this section</div>
+<div>is proved pointwise for all admissible records, it holds in particular almost surely. The</div>
+<div>conditional law in Proposition 9.9 is likewise given by an explicit density defined for every</div>
+<div>record, which is a version of the conditional distribution; any other version agrees with it almost</div>
+<div>surely.</div>
+<div>&nbsp;</div>
+<div>Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) : ω ∈</div>
+<div>𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an</div>
+<div>event proposition Had(s, k) with s &gt; 0; (a) the event propositions are finitely many, with distinct</div>
+<div>times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and</div>
+<div>none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the</div>
+<div>record read off from the event propositions, then p_t(ω) &gt; 0 and, for every s ∈ [0, t), the state</div>
+<div>proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t</div>
+<div>≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then</div>
+<div>ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).</div>
+<div>&nbsp;</div>
+<div>Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is</div>
+<div>admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude</div>
+<div>anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =</div>
+<div>p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) &gt; 0 implies p_t(ω) &gt; 0 and hence ω ∈ 𝒜_t. Restriction preserves</div>
+<div>the event propositions with times up to t and the states at all times before t, so every element of</div>
+<div>L_t(ω) belongs to L_{t′}(ω′); for t &lt; t′ the later profile also contains the state proposition at</div>
+<div>time t, which is why the inclusion can be strict. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s &lt; t and ω ∈ 𝒜_t, the present state</div>
+<div>S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times</div>
+<div>in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those</div>
+<div>events and the corresponding jump operators.</div>
+<div>&nbsp;</div>
+<div>Proof. Definition 9.3, applied from time s rather than time 0. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous</div>
+<div>time: any earlier time s, together with the events since s, suffices.</div>
+<div>&nbsp;</div>
+<div>Proposition 9.9 (Dynamical idleness in continuous time). For t &lt; t′, the conditional law of the</div>
+<div>record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is e^{−Λ(t′</div>
+<div>− t)} ‖J_{kᵣ} e^{−iH(tᵣ − tᵣ₋₁)} ⋯ J_{kₘ₊₁} e^{−iH(tₘ₊₁ − t)} Ψ_t‖², where (t_{m+1}, k_{m+1}), …,</div>
+<div>(t_r, k_r) are the events in (t, t′].</div>
+<div>&nbsp;</div>
+<div>Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0</div>
+<div>to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B Ψ_0‖² = ‖A Ψ_t‖²</div>
+<div>‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The density on [0, t′]</div>
+<div>therefore factorizes into the density on [0, t] and the stated factor, which depends on the past</div>
+<div>only through Ψ_t. □</div>
+<div>&nbsp;</div>
+<div>Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,</div>
+<div>let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps Had(s,</div>
 <div>[Ψ]) to Had(s, [R_A Ψ]) and Had(s, k) to Had(s, k, E^A_k). Then:</div>
 <div>&nbsp;</div>
 <div>    (a) For every record ω, the densities computed in frame A, in frame B, and in the neutral</div>
@@ -102,91 +153,4 @@
 <div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
 <div>&nbsp;</div>
 <div>At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition</div>
-<div>about a later stage is determinate (Definition 5.1). Before a transition there are only kernel</div>
-<div>probabilities over possible events; after it there is one realized event and its Had-property. This</div>
-<div>matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather</div>
-<div>than merely unknown.</div>
-<div>&nbsp;</div>
-<div>Q10.4 No Relative Facts</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem</div>
-<div>5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and</div>
-<div>relational quantities, which CTGP does not reject (§2.3).</div>
-<div>&nbsp;</div>
-<div>====================================================================================================</div>
-<div>PART VIII. Evaluation</div>
-<div>====================================================================================================</div>
-<div>&nbsp;</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>Q11. What CTGP Adds Beyond QRF Covariance</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>&nbsp;</div>
-<div>A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive</div>
-<div>constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached</div>
-<div>historical truth profile. It does. The test of whether a commitment adds content is whether it</div>
-<div>excludes some model that satisfies everything else. Each of the following commitments passes that</div>
-<div>test.</div>
-<div>&nbsp;</div>
-<div>CTGP commitment                 | Formal content in this          | Excludes</div>
-<div>                                | framework                       |</div>
-<div>--------------------------------+---------------------------------+---------------------------------</div>
-<div>Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not</div>
-<div>                                | present physical states; Cor.   | carried by the present state</div>
-<div>                                | 4.10, Cor. 5.14                 | (Example 11.3)</div>
-<div>&nbsp;</div>
-<div>Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all</div>
-<div>                                | transition; Theorem 4.8(a)      | branches are realized</div>
-<div>&nbsp;</div>
-<div>Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with</div>
-<div>(C-d)                           | under all frame changes; Prop.  | frame-relative facts</div>
-<div>                                | 5.2, Thm 5.16                   |</div>
-<div>&nbsp;</div>
-<div>No revision (C-b)               | Admissible profiles are nested; | Readings on which later events</div>
-<div>                                | Theorem 4.8; Prop. 5.17         | fix earlier facts</div>
-<div>&nbsp;</div>
-<div>Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal</div>
-<div>                                | invariant under frame changes;  | order at the level of stages</div>
-<div>                                | Prop. 10.1                      |</div>
-<div>&nbsp;</div>
-<div>Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with</div>
-<div>                                | accurate; Theorem 4.8, Prop.    | the law</div>
-<div>                                | 4.11                            |</div>
-<div>&nbsp;</div>
-<div>Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.</div>
-<div>&nbsp;</div>
-<div>Generability needs the most care, because a law that looks future-dependent may have an equivalent</div>
-<div>forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts</div>
-<div>against generability only if no empirically equivalent generable formulation exists. Three cases</div>
-<div>must therefore be distinguished: conditioning on the future as a mathematical operation, a final-</div>
-<div>boundary requirement imposed as a fundamental input, and genuine non-generability relative to the</div>
-<div>admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,</div>
-<div>the third by Example 11.3.</div>
-<div>&nbsp;</div>
-<div>Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and n ≥</div>
-<div>1 a stage with Pr(k_n = E | Ψ_{σ₀}) &gt; 0. For m &lt; n define h_m(Ψ) as the probability that k_n = E</div>
-<div>given state Ψ at stage σ_m, computed from the kernel K. The measure over histories conditioned on</div>
-<div>k_n = E is generated forward by the stage-dependent kernel</div>
-<div>&nbsp;</div>
-<div>        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m &lt; n−1,</div>
-<div>&nbsp;</div>
-<div>        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),</div>
-<div>&nbsp;</div>
-<div>where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in</div>
-<div>the present state at each stage, and it is frame-covariant.</div>
-<div>&nbsp;</div>
-<div>Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to</div>
-<div>Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ₀}), which is the conditioned probability of the</div>
-<div>history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame</div>
-<div>covariance holds because K and the h_m are computed from frame-independent probabilities (Theorem</div>
-<div>5.12). □</div>
-<div>&nbsp;</div>
-<div>The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the</div>
-<div>conditioned measure over all three-stage histories.</div>
-<div>&nbsp;</div>
-<div>Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and</div>
-<div>the event E = (B, C, 0) at stage σ_n.</div>
-<div>&nbsp;</div>
-<div>    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical</div>
-<div>    later event. It imposes nothing on the world and is not excluded.</div>
-<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-31.md">Raw Markdown</a><a href="part-30.html">Previous part</a><a href="part-32.html">Next part</a></nav></body></html>
+<div>about a later stage is determinate (Definition 5.1). Before a transition there are only kernel</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-31.md">Raw Markdown</a><a href="part-30.html">Previous part</a><a href="part-32.html">Next part</a></nav></body></html>

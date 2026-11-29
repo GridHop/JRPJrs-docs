@@ -1,6 +1,150 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 08 of 62 (1,784 words)
+Part 08 of 62 (1,799 words)
+
+convention. Laws in which the rate responds to local matter density — for instance f = ρ_c², with
+
+ρ_c := T_{μν}u^μu^ν the matter-frame energy density — are dynamically inconsistent with alignment
+
+and, in the presence of structure, with a timelike foliation (§11). A generation rate may vary with
+
+cosmic epoch through F, but not across space at fixed σ.
+
+
+
+6.4 Causality as a Fundamental Structural Principle
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A common objection to present-edge ontologies is that quantum mechanics or a future theory of
+
+quantum gravity may ultimately require the abandonment of causality. CTGP regards this conclusion as
+
+interpretive rather than established.
+
+
+
+Within CTGP, causality is a structural feature of the generated domain M(σ). Every event contained
+
+within the present possesses a causal past that is likewise contained within M(σ). This follows from
+
+the causal structure of globally hyperbolic spacetimes (Theorem 17.1) and does not depend on whether
+
+the underlying microphysics is deterministic or indeterministic.
+
+
+
+Current quantum theory does not require the conclusion that causal ordering is absent. Bell
+
+experiments constrain local hidden-variable theories but do not uniquely determine the metaphysical
+
+status of causality. Multiple interpretations of quantum mechanics remain compatible with
+
+relativistic causal structure and with all presently available observations.
+
+
+
+CTGP is therefore fully compatible with standard relativistic quantum field theory in its
+
+experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
+
+primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
+
+read as the continuum description of a deeper causal ordering whose directionality is preserved even
+
+where continuum spacetime ceases to apply.
+
+
+
+CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
+
+fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
+
+known determining cause for a particular outcome does not imply the absence of prerequisite physical
+
+structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
+
+require strict determinism; it requires only that present reality emerges from prior generated
+
+reality through lawful physical processes, and that no confirmed observation presently requires the
+
+existence of causal influence entirely disconnected from the dynamics of physical states.
+
+
+
+CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
+
+determining cause while still requiring a pre-existing physical framework, lawful constraints, and
+
+generated domain within which the event occurs. No confirmed observation presently requires the
+
+existence of events that occur independently of all prerequisite physical structure.
+
+
+
+Retrocausality is a speculative interpretive option rather than a settled feature of quantum
+
+physics, and it would conflict with CTGP’s postulate that the future is ontologically absent; CTGP
+
+does not require it. Singularities — black hole interiors and the Big Bang — mark the breakdown of
+
+the smooth continuum description, not the breakdown of causal ordering itself.
+
+
+
+One assumption deserves explicit statement. CTGP’s primitive ordering is definite: of two causally
+
+related stages, one precedes the other. Quantum processes with indefinite causal order, such as the
+
+quantum switch (Chiribella et al. 2013), which has been realized in photonic experiments (Procopio
+
+et al. 2015), superpose the order in which operations act on a target system. Their effective
+
+operations are causally nonseparable: they cannot be represented as a classical mixture of fixed
+
+operation orders. This does not by itself show that the underlying interactions lack definite causal
+
+relations; in fixed-spacetime implementations, a suitably fine-grained description has a definite
+
+acyclic causal order (Vilasini and Renner 2024). A definite causal structure is not, however, a
+
+uniquely realized history, which requires the single-outcome commitments of §10.1. CTGP requires one
+
+realized history, not a definite classical order for every effective quantum operation, so
+
+operational causal nonseparability alone neither establishes nor refutes it. Whether quantum gravity
+
+requires indefinite causal order at the level of spacetime itself is an open question; if it did,
+
+CTGP’s primitive ordering would require generalization.
+
+
+
+6.5 Timelike Character of the Spacetime Generation Field
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Wherever τ is differentiable, g^{μν}∂_μτ∂_ντ = −1, so ∇_μσ = F′(τ)∇_μτ is timelike there. This is
+
+not an additional assumption: it follows from the definition of cosmological time as maximal elapsed
+
+proper time. Because a timelike gradient defines a local causal orientation — a preferred arrow at
+
+each point consistent with the light-cone structure — the generation parameter behaves as a cosmic
+
+time field fixed by the spacetime’s own causal and metric structure rather than by any externally
+
+imposed coordinate.
+
+
+
+Two consequences follow. First, spacetime generation has a locally defined forward direction: the
+
+timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
 
 corresponds to ontological growth, in a fully covariant manner consistent with the causal structure
 
@@ -195,141 +339,3 @@ region; (2) as an ordering structure, it induces the causal ordering whose conti
 foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
 
 generative ordering represented by σ constitutes the minimal lawful structure required for the
-
-succession of physical states. In the emergent geometric regime, this primitive ordering admits
-
-representation as the σ field, but the field representation is not fundamental.
-
-
-
-This three-role structure elevates σ beyond a bookkeeping parameter. The deepest ontological
-
-commitment of CTGP is not that a fundamental scalar field generates reality, but that primitive
-
-generative ordering and its associated causal relations constitute the minimal lawful structure
-
-required for the succession of physical states and for the emergence of effective physical laws.
-
-
-
-At the level of continuum dynamics, σ is fixed by the geometry: cosmological time is a functional of
-
-the metric, so σ carries no initial data of its own. The action of §9.1 encodes σ through a Lagrange
-
-multiplier λ enforcing the norm condition ∇_μσ ∇^μσ = −f(σ). The multiplier sector is not inert in
-
-general: as in mimetic gravity, λ contributes a pressureless, dust-like stress-energy whose
-
-amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
-
-and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
-
-2 present is defined by cosmological time without reference to λ.
-
-
-
-This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
-
-Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
-
-vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
-
-content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
-
-they are constructed from the stress-energy tensor and thermodynamic state variables, track the
-
-causal direction of physical processes, and do not add new fields to the theory. York time in
-
-canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
-
-certain foliations — provides perhaps the closest structural analog: it is extracted from the
-
-existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
-
-without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
-
-physically calibrated member of the class of time functions that every globally hyperbolic spacetime
-
-possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
-
-and smooth wherever τ is differentiable.
-
-
-
-The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
-
-formalism. A new field modifies GR by adding independent degrees of freedom whose dynamics can
-
-diverge from those of the Einstein–matter system; scalar–tensor theories (Brans–Dicke), f(R)
-
-gravity, and quintessence models all do this. σ does not: it is fixed by the metric through
-
-cosmological time, and with λ = 0 the constraint sector carries no stress-energy. CTGP’s ontological
-
-claim — that σ indexes genuine spacetime generation — is interpretive, not dynamical. The physics is
-
-unmodified; the ontological reading of the physics is what CTGP proposes.
-
-
-
-In summary, with λ = 0 (§6.9) the continuum generation parameter introduces no new propagating
-
-degrees of freedom and modifies no gravitational dynamics. Physical hypotheses that would give σ
-
-dynamics of its own — density-dependent generation rates and soft completions of the norm condition
-
-— are analyzed in §11; none survives the consistency requirements while producing an observable
-
-effect.
-
-
-
-Covariance and compatibility with General Relativity. All quantities introduced in the CTGP
-
-framework are constructed from the metric, its causal structure, and scalar invariants.
-
-Consequently, the theory remains invariant under arbitrary spacetime diffeomorphisms. The Einstein
-
-field equations G_{μν} = 8πG T_{μν} are unchanged (§9.1), and the generative dynamics operate only
-
-at the level of the ontological realization of spacetime events rather than modifying the local
-
-gravitational field equations. In this sense CTGP extends the interpretation of the temporal
-
-progression of spacetime without altering the empirically verified structure of General Relativity.
-
-Within the emergent geometric regime, σ is represented by cosmological time, a geometric scalar, and
-
-therefore transforms covariantly under diffeomorphisms. Fundamentally, however, σ is interpreted as
-
-a pre-geometric generative ordering parameter rather than as a scalar field defined on a pre-
-
-existing manifold. This covariance is guaranteed by construction and does not require additional
-
-assumptions.
-
-
-
-6.9 Status of the Lagrange Multiplier λ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
-
-
-
-        ∇_μσ ∇^μσ = −f(σ).
-
-
-
-Variation with respect to σ gives the propagation equation
-
-
-
-        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
-
-
-
-which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f

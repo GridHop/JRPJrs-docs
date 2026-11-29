@@ -1,6 +1,180 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 32 of 62 (1,789 words)
+Part 32 of 62 (1,795 words)
+
+probabilities over possible events; after it there is one realized event and its Had-property. This
+
+matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
+
+than merely unknown.
+
+
+
+Q10.4 No Relative Facts
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem
+
+5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and
+
+relational quantities, which CTGP does not reject (§2.3).
+
+
+
+====================================================================================================
+
+PART VIII. Evaluation
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q11. What CTGP Adds Beyond QRF Covariance
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive
+
+constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached
+
+historical truth profile. It does. The test of whether a commitment adds content is whether it
+
+excludes some model that satisfies everything else. Each of the following commitments passes that
+
+test.
+
+
+
+CTGP commitment                 | Formal content in this          | Excludes
+
+                                | framework                       |
+
+--------------------------------+---------------------------------+---------------------------------
+
+Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not
+
+                                | present physical states; Cor.   | carried by the present state
+
+                                | 4.10, Cor. 5.14                 | (Example 11.3)
+
+
+
+Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all
+
+                                | transition; Theorem 4.8(a)      | branches are realized
+
+
+
+Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
+
+(C-d)                           | under all frame changes; Prop.  | frame-relative facts
+
+                                | 5.2, Thm 5.16                   |
+
+
+
+No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
+
+                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
+
+
+
+Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
+
+                                | invariant under frame changes;  | order at the level of stages
+
+                                | Prop. 10.1                      |
+
+
+
+Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
+
+                                | accurate; Theorem 4.8, Prop.    | the law
+
+                                | 4.11                            |
+
+
+
+Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
+
+
+
+Generability needs the most care, because a law that looks future-dependent may have an equivalent
+
+forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
+
+against generability only if no empirically equivalent generable formulation exists. Three cases
+
+must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
+
+boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
+
+admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
+
+the third by Example 11.3.
+
+
+
+Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and n ≥
+
+1 a stage with Pr(k_n = E | Ψ_{σ₀}) > 0. For m < n define h_m(Ψ) as the probability that k_n = E
+
+given state Ψ at stage σ_m, computed from the kernel K. The measure over histories conditioned on
+
+k_n = E is generated forward by the stage-dependent kernel
+
+
+
+        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m < n−1,
+
+
+
+        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),
+
+
+
+where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in
+
+the present state at each stage, and it is frame-covariant.
+
+
+
+Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to
+
+Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ₀}), which is the conditioned probability of the
+
+history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame
+
+covariance holds because K and the h_m are computed from frame-independent probabilities (Theorem
+
+5.12). □
+
+
+
+The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the
+
+conditioned measure over all three-stage histories.
+
+
+
+Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and
+
+the event E = (B, C, 0) at stage σ_n.
+
+
+
+    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical
+
+    later event. It imposes nothing on the world and is not excluded.
+
+
 
     (ii) As a fundamental final-boundary requirement, the theory would consist of the ring dynamics
 
@@ -179,147 +353,3 @@ variation by 0.1000 = λ/6.
 Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
 
 law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
-
-admissible present physical states, whether the comparison is made across initial conditions or with
-
-the initial condition held fixed. It could be made generable only by adding a record variable, such
-
-as a bit registering whether the first event was on the pair (A, B), to the present physical state.
-
-CTGP permits such an enlargement only if the variable is physically instantiated on the present
-
-stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
-
-physical ontology, not a forward formulation of the original one. In this sense generability does
-
-independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
-
-The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
-
-history-dependent process becomes Markov on a suitably enlarged state space, for instance by
-
-adjoining a memory bit. What CTGP adds is the requirement that the enlarged state be physically
-
-instantiated in the present, rather than serve as a bookkeeping variable that records the past.
-
-
-
-Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
-
-construction. First, requiring every realized event to carry physical states to physical states
-
-makes each collapse operator act on physical states as an invariant, relational operator does
-
-(§7.4). This constrains how a collapse realization of CTGP acts on physical states within the
-
-construction; it does not single out the particular flash ontology of §7.2. Second, for invertible
-
-single-outcome laws the complete past is not a function of the present state (Proposition 4.12),
-
-which gives CTGP’s acknowledged cost (C-c) an exact form.
-
-
-
-The answer to the skeptic, then, is that CTGP picks out a proper subclass of QRF-covariant single-
-
-outcome models: those whose laws are Markov kernels on the present physical state, whose determinacy
-
-is frame-invariant, whose truth profiles are admissible and nested, whose events are definitely
-
-ordered, and, within the perspective-neutral construction, whose collapse operators act on physical
-
-states as relational operators do. The model of Part VII shows that this subclass is not empty.
-
-
-
-====================================================================================================
-
-PART IX. A Compatibility Program: Quantum Fields, Quantum Clocks, and Quantum Gravity
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q12. The CTGP Admissibility Criterion
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Parts VI–VIII establish compatibility for a finite, non-relativistic model with spatial quantum
-
-reference frames. Part IX asks how the same commitments can be carried toward relativistic quantum
-
-field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign
-
-CTGP. It states the commitments to be preserved, turns them into a single admissibility criterion,
-
-proves the results that can be proved now in finite form, and identifies precisely what would have
-
-to be established, and what would count as an obstruction, in each of the three directions. Results
-
-in this Part are labeled by status: theorems and propositions are proved; definitions marked as
-
-proposals are offered for adoption rather than derived; conjectures and target results are open.
-
-
-
-Q12.1 The Central Principle and the Commitments to Preserve
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The organizing principle of the program is this:
-
-
-
-    CTGP requires one objectively generated physical history. It does not require every observer,
-
-    clock, quantum representation, or mathematical formulation to describe that history in the same
-
-    way.
-
-
-
-The principle is already at work in Parts VI–VIII: frame descriptions differ, sometimes as product
-
-versus entangled states (§6.3), while determinacy, truth, and the history measure are frame-
-
-independent (Proposition 5.2, Theorems 5.12 and 5.16). It leaves room for relativistic covariance,
-
-for quantum clocks, and potentially for quantum geometry, without abandoning the central ontology.
-
-It does not guarantee success: some quantum-gravity proposals could be fundamentally incompatible
-
-with CTGP, and no rigorous relativistic single-outcome model with CTGP’s structure yet exists.
-
-
-
-The commitments to be preserved are those of §2.3, grouped as follows.
-
-
-
-    (P1) *Presentism (C-a):* only the currently generated physical configuration exists.
-
-
-
-    (P2) *A single realized history (C-d):* there is one factual sequence of physical outcomes.
-
-
-
-    (P3) *Generability (C-f):* under the laws, which obtain in the present, the complete present
-
-    physical state fixes the probability distribution of successors, without indispensable
-
-    independent future boundary inputs.
-
-
-
-    (P4) *Causal inheritance (C-g):* whatever part of history can still affect future physics is
-
-    instantiated in present physical variables.
-
-

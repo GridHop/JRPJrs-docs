@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 66 (1,800 words)
+Part 03 of 67 (1,800 words)
 
 3.2 Flow, Asymmetry, and the Generated Present
 
@@ -326,6 +326,6 @@ generative reading over the static one.
 
 
 
-The point can be put more sharply. The field equations are local relations between geometry and
+The point can be put more sharply. Einstein’s field equations are local relations between geometry
 
-matter: wherever there is spacetime, they constrain how its curvature is related to its matter
+and matter: wherever there is spacetime, they constrain how its curvature is related to its matter

@@ -1,6 +1,168 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 66 (1,790 words)
+Part 38 of 67 (1,793 words)
+
+components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
+
+chosen because every claim about it can be proved.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q13. Relativistic Quantum Fields: Realized-History Consistency
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q13.1 Background Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
+
+g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
+
+p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
+
+
+
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
+
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
+
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
+
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
+
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
+
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
+
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
+
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
+
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
+
+they are.
+
+
+
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
+
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
+
+contains points at which T > a.
+
+
+
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
+
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
+
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
+
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
+
+its points, and extend it to the past to an inextendible causal curve. Because T is strictly
+
+increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
+
+it). The curve never meets S_a, so S_a is not a Cauchy surface. □
+
+
+
+In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
+
+time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
+
+singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
+
+met by it. In universes containing black holes, later level sets can therefore be future Cauchy
+
+surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
+
+accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
+
+property as the general statement.
+
+
+
+For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
+
+density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
+
+field theory there is in general no single preferred Fock representation, and the algebraic
+
+formulation, in which states are positive normalized functionals on a net of local observable
+
+algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
+
+
+
+Q13.2 Hypersurface Dynamics and Its Limits
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
+
+
+
+        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
+
+
+
+which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
+
+integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
+
+interacting fields this expression requires a treatment of operator-valued distributions and their
+
+domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue, δρ_Σ
+
+/ δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional continuum
+
+limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level results: they
+
+concern density operators. The next subsection shows why a single-outcome ontology needs more.
+
+
+
+Q13.3 Ensemble Consistency Is Not Realized-History Consistency
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
+
+channels coincide at every stage, so that they assign the same density operator to every stage for
+
+every initial state, but whose realized-history measures differ.
+
+
+
+Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2, Z/√2
+
+}, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±, {|+⟩⟨+|,
+
+|−⟩⟨−|}. Both first instruments implement the complete dephasing channel ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| +
+
+|1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial state |+⟩, I_1 yields
+
+outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which the X outcome is
+
+uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves |+⟩ or |−⟩, after
+
+which the X outcome is perfectly correlated with the first outcome. The joint laws of (first event,
+
+second event) are uniform in the first case and perfectly correlated in the second: the mutual
 
 information is 0 bits in one case and 1 bit in the other. □
 
@@ -163,153 +325,3 @@ interpretive thesis, supplied separately, in the same way that Thesis 5.10 suppl
 reading of description orbits.
 
 
-
-The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
-
-arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
-
-assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
-
-instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
-
-But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
-
-commute, the two orders assign history measures that differ by total-variation distance 0.165.
-
-
-
-Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
-
-statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
-
-designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
-
-spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
-
-relevant causal order. For idealized point-like slots it is. For extended regions, however, the
-
-transitive closure of “overlaps the causal future of” can relate two regions that are in fact
-
-spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
-
-1993). A relativistic version of the theorem therefore needs a measurement framework in which
-
-operations localized in regions respect relativistic causality; frameworks of this kind exist in
-
-algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
-
-theorem is an analogue of the relativistic result, not that result itself.
-
-
-
-The relativistic target can now be stated precisely.
-
-
-
-Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
-
-outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
-
-completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
-
-events between hypersurfaces, establish: (i) existence and normalization of the event-history
-
-measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
-
-spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
-
-restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
-
-realization. Then prove that the probability of every common event-history proposition is
-
-independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
-
-profile updates consistently from the realized history.
-
-
-
-Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
-
-(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes
-
-its measurement-model version for finite networks of gapless detectors on a free relativistic field.
-
-The assumptions of the relativistic version must be made precise enough not to assume the
-
-conclusion.
-
-
-
-Q13.5 Toward the Relativistic Case: Countable Event Structures and the Remaining Assumptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-One step beyond Theorem 13.4 can be taken now: from finitely many event slots to countably many,
-
-provided every slot has only finitely many predecessors.
-
-
-
-Proposition 13.7 (Countable past-finite event structures). Let (E, ≺) be a countable partially
-
-ordered set in which every slot x has a finite predecessor set ↓x. Let H be a Hilbert space with
-
-initial state Ψ_0, and attach to each slot an instrument with finitely many outcomes and bounded
-
-Kraus operators, such that the Kraus operators of incomparable slots commute. Then:
-
-
-
-    (a) There is a unique probability measure P on the product σ-algebra of the space ∏_{x∈E} A_x of
-
-    complete outcome assignments (the σ-algebra generated by cylinder sets) whose marginal on every
-
-    finite order ideal I is the law P_I(α_I) = ‖v_I(α_I)‖² of Theorem 13.4.
-
-
-
-    (b) E admits generative orders, that is, enumerations x_1, x_2, … in which every initial segment
-
-    is an order ideal. Sequential generation along any generative order reproduces P, so P does not
-
-    depend on which generative order is chosen.
-
-
-
-    (c) For every finite set X ⊆ E, the marginal of P on X depends only on the instruments in the
-
-    finite predecessor set ↓X.
-
-
-
-Proof. Theorem 13.4 and its proof apply verbatim to bounded Kraus operators on an arbitrary Hilbert
-
-space, since they use only finite products of operators and the completeness relation. (a) If I ⊆ J
-
-are finite order ideals, I is an order ideal of the finite structure J, so by Theorem 13.4(b) the
-
-marginal of P_J on I is P_I. Every finite set X lies in the finite order ideal ↓X, and finite order
-
-ideals are closed under finite unions, so {P_I} is a consistent family indexed by a directed set
-
-that exhausts E. Since every A_x is finite, the Kolmogorov extension theorem yields a unique
-
-probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for k
-
-= 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order
-
-compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every
-
-initial segment is an order ideal, and every element is eventually listed. Sequential generation
-
-along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and
-
-hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of
-
-P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □
-
-
-
-Proposition 13.7 removes the finiteness of the event set while keeping discreteness: countably many

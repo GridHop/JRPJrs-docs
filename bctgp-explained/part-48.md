@@ -1,6 +1,126 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 66 (1,789 words)
+Part 48 of 67 (1,794 words)
+
+h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
+
+configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
+
+Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
+
+and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
+
+therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
+
+unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
+
+law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
+
+gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
+
+p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
+
+joint law of these commuting operators is fixed by the data listed. A classical source f adds
+
+E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
+
+unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
+
+commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
+
+By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
+
+configuration, the law of the readings in S is the same for every finite configuration containing S
+
+∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
+
+regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
+
+are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
+
+with these marginals. It depends measurably on the configuration, because the characteristic
+
+functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
+
+coupled propagator may be computed slab by slab along T, and within a slab the source involves only
+
+the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
+
+(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
+
+many centers, the field together with finitely many pointers has a density operator conditioned on
+
+the realized readings, and the next increment, namely propagation through the next slab, preparation
+
+of the pointers whose regions begin there, and reading of those whose regions end there, depends
+
+only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
+
+a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
+
+13.21(e)). On a spatially closed FLRW spacetime, the centers with T(x) − τ below a given value lie
+
+in a set of finite four-volume, because the level sets are compact, so there are finitely many of
+
+them almost surely. □
+
+
+
+Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
+
+commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
+
+overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
+
+Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
+
+sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
+
+rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
+
+10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
+
+function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
+
+regions in which one meets the causal future of the other but not conversely, the pointer law equals
+
+that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
+
+the pointer law differs from the law of collapses in center-time order: the variances of the two
+
+readings are larger by 0.0011 and 0.0537.
+
+
+
+Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
+
+local coupling densities. It does not derive that the readings have definite values. The coupled
+
+propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
+
+pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
+
+collapse reading of the construction therefore needs, in addition, a primitive single-outcome
+
+postulate for the pointers.
+
+
+
+    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
+
+    y has the Born-rule probability density of q_k in the present state of the field and the
+
+    pointers, conditioned on the readings already made, and the event replaces that state by the
+
+    normalized conditional state, given y, of the field and the other pointers, together with the
+
+    record y.
+
+
+
+The state after a reading can be stated exactly. Write the present state as a density operator ρ on
+
+L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
 
 and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
 
@@ -163,149 +283,3 @@ implementations compare as follows.
     have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
 
     exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
-
-    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
-
-    present state containing infinitely many pointers, and it does not establish the generation of
-
-    those records in an infinite volume.
-
-
-
-What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
-
-non-admissible configurations the two differ, so the gapless-pointer construction is a different
-
-candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
-
-realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
-
-ordering rule.
-
-
-
-The pointer realization has further costs. First, as explained above, it adds physical degrees of
-
-freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
-
-through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
-
-the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
-
-point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
-
-function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
-
-and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
-
-freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
-
-the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
-
-of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
-
-Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
-
-each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
-
-pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
-
-not adopted.
-
-
-
-Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
-
-frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
-
-collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
-
-to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
-
-the candidate is defined for a free field on a fixed background, on every domain of finite four-
-
-volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
-
-13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
-
-the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
-
-particles from given initial data. In generability, the candidate can be generated forward along
-
-cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
-
-pointer form, for finite configurations and given its reading postulate, through a local coupling
-
-(Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
-
-be physically instantiated in the present state, which is open (§13.12). In phenomenology, the
-
-candidate predicts, as theoretical consequences of the free-field model, energy injected at rest in
-
-the cosmic frame and, at the scales τ and ℓ, order effects for interfering interventions and cosmic-
-
-frame-dependent correlations among collapse outcomes. The last two arise from the ordering rule and
-
-are absent in the gapless-pointer form, whose outcome correlations depend on the cosmic frame only
-
-through the smearings. None of these effects has yet been turned into an operational prediction for
-
-an apparatus; any that become observable must respect the experimental bounds on collapse effects
-
-(Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell 2011), whereas a fully
-
-covariant model predicts no such frame dependence. In localization, both leave open how matter,
-
-rather than a field amplitude, is localized (L2, D7).
-
-
-
-Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
-
-collapse law, and the generative foliation would become empirically accessible in principle. In the
-
-gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
-
-whose consequences become testable once its predicted preferred-frame effects are turned into
-
-operational predictions. It is recorded here as a candidate, with its law, its variants, and its
-
-predicted signatures stated, and it is not adopted.
-
-
-
-Q13.12 Candidate Relativistic Realizations
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
-
-as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
-
-fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
-
-hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
-
-frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
-
-continuous generative present can contain a locally finite set of discrete flash events, so discrete
-
-flashes do not imply discrete ontological time. The open questions are whether the flash law can be
-
-represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
-
-instantiated present state on each, and whether the construction extends to interacting fields,
-
-particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
-
-quantum field theory is a much harder target than a non-interacting model.
-
-
-
-Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
-
-triggered by specified couplings. A spontaneous relativistic model would replace them by events
-
-prescribed by the law itself, with a conditional intensity λ(x | S_Σ) defined from the present

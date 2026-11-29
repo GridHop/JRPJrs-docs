@@ -1,6 +1,186 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 28 of 66 (1,791 words)
+Part 28 of 67 (1,785 words)
+
+Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
+
+instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
+
+by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
+
+outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
+
+continuous time, the corresponding object is a piecewise-deterministic jump process: the state
+
+changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
+
+average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
+
+Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
+
+
+
+Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
+
+function by a Gaussian of fixed width centered at a random point, with the center drawn according to
+
+the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
+
+events themselves, the “flashes”, as the primitive ontology: the material world consists of the
+
+flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
+
+version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
+
+primitive-ontology theories.
+
+
+
+The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
+
+applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
+
+updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
+
+only on the current state, which is the form of law required by CTGP’s generability constraint
+
+(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
+
+on later stages.
+
+
+
+Q2.3 The CTGP Commitments Used Here
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following CTGP commitments are used below, cited to Parts I–IV. Under Postulate 6 (Parts I–IV,
+
+§5.5), each holds within every branch domain.
+
+
+
+    (C-a) *Ontological primacy of the present (Parts I–IV, Postulate 1).* Only the current stage
+
+    exists: within each branch domain, its present stage; for reality as a whole, the present stages
+
+    of all branch domains at a common value of cosmological time (Parts I–IV, §5.5).
+
+
+
+    (C-b) *Lucretian truthmakers (Parts I–IV, §5.2.1; Definition 17.20).* “At σ′ it was the case
+
+    that φ” is true at σ iff the present world W_σ instantiates the primitive property Had(σ′, φ).
+
+    The accuracy condition requires that W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ, and past-tensed
+
+    properties, once acquired, are retained (Parts I–IV, Proposition 17.22, No Revision of the
+
+    Past).
+
+
+
+    (C-c) *Non-supervenience.* Past-tensed properties do not supervene on the present’s categorical
+
+    physical configuration: two present states could agree in every categorical respect while
+
+    differing in their pasts (Parts I–IV, §5.2.1).
+
+
+
+    (C-d) *Single-outcome realism (Parts I–IV, §10.1).* At each stage, each measurement has exactly
+
+    one realized macroscopic outcome within each branch domain. Relational interpretations that make
+
+    facts relative to observers are not available to CTGP.
+
+
+
+    (C-e) *Definite generative ordering (Parts I–IV, §6.4).* Of two causally related stages, one
+
+    precedes the other.
+
+
+
+    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
+
+    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
+
+    legitimate only if the added variables are physically instantiated on the present stage and have
+
+    dynamics of their own.
+
+
+
+    (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
+
+    still affect the future must already be physically instantiated in the present; two present
+
+    states that agree in every physically instantiated respect have futures governed identically by
+
+    the laws, whatever their histories.
+
+
+
+    (C-h) *Continuous generation (Parts I–IV, Abstract and §5.4).* Generation is a continuous
+
+    causal-temporal progression, not a succession of disconnected states.
+
+
+
+    (C-i) *Truth versus recoverability (Parts I–IV, §§5.2.1 and 14.6).* Whether something happened
+
+    is settled by the present world’s past-tensed profile; whether anyone can establish that it
+
+    happened depends on surviving records and available signals. Some truths may be structurally
+
+    unknowable.
+
+
+
+    (C-j) *Relational descriptive freedom.* Different valid reference frames, clocks, and
+
+    formulations may describe the same physical history differently; CTGP requires one history in
+
+    each branch domain, not one description of it. This includes the frame-relative simultaneity
+
+    surfaces of relativistic observers: each remains a valid way of labeling events, while what
+
+    exists of any of them is only its overlap with the current stage (C-a, C-k).
+
+
+
+    (C-k) *Emergent classical cosmic time (Parts I–IV, §6).* In the general-relativistic regime,
+
+    where the structure exists, the generative present is identified with the level sets of a
+
+    regular cosmological time function. This commitment is conditional on the classical spacetime
+
+    admitting that structure; §13.1 states the regularity results precisely.
+
+
+
+    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions
+
+    become real at rates set by local matter density fail CTGP’s consistency analysis; the
+
+    generation rate may vary with cosmic epoch but not across space.
+
+
+
+One terminological point prevents a misunderstanding. The model below uses relational quantities:
+
+the transition events concern separations between particles, not positions relative to an external
+
+origin. This is not a relational interpretation in the sense rejected by (C-d). Whether a given
 
 event occurred is an absolute, frame-independent fact; what is relational is the quantity the event
 
@@ -213,181 +393,3 @@ the same in B’s coordinates. Section 5.3 turns this into the validity conditio
 laws, and §8 shows numerically that violating it produces a different world.
 
 
-
-Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
-
-any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
-
-Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
-
-framework, not an independent finding. The substantive assumption is that the universe is closed, so
-
-that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
-
-preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
-
-consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q4. Dynamics, Ontology, and the Complete State
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q4.1 The Generative Law
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
-
-denoting the successor of σ. The discrete index is used in Part VI because every statement about it
-
-can be proved by finite induction; §9 gives the continuous-time form and states how the two are
-
-related.
-
-
-
-Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
-
-unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
-
-{F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
-
-countable, and its elements are called transition events.
-
-
-
-Definition 4.2 (Generative kernel). For a normalized Ψ_σ ∈ H_{phys}, the transition to σ′ is the
-
-random pair (k, Ψ_{σ′}) with
-
-
-
-        Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
-
-
-
-The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
-
-Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
-
-e^{iθ} Ψ.
-
-
-
-A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
-
-Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
-
-Ψ_{σ₀}‖².
-
-
-
-Branching reading (Postulate 6). The kernel samples the event that continues the present branch
-
-domain. Under Postulate 6 (Parts I–IV, §5.5), every other event k with Pr(k | Ψ_σ) > 0 is also
-
-realized, as the first event of a new branch domain whose first state is F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
-
-The kernel, the probabilities, and every definition and theorem below concern a single branch domain
-
-and hold for each; a history of length n is the sequence of events along one domain’s lineage.
-
-
-
-Q4.2 Primitive Ontology: What Exists at a Stage
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic outcome label is not by itself an ontology. The following reading states what the
-
-formalism is taken to represent.
-
-
-
-Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
-
-
-
-    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
-
-    probabilities of all future events, but it is not itself material stuff located in space; it is
-
-    a holistic state of the relational degrees of freedom;
-
-
-
-    (ii) the present world’s past-tensed profile L_σ (§4.4);
-
-
-
-    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
-
-    a primitive nomic aspect of the present world: not a further existent alongside the present, and
-
-    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
-
-    the law only because the formalism separates a state from the law applied to it; that separation
-
-    is formal, not a second ontological ingredient.
-
-
-
-The material ontology consists of transition events. A transition event is a primitive occurrence:
-
-something that happens, once, in the generation of a stage from its predecessor. When it occurs it
-
-is part of the generating present; at every later stage it is something that was the case, recorded
-
-in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
-
-pointer points, are patterns of transition events.
-
-
-
-This is the flash ontology of GRW-type theories, with the wave function read realistically as part
-
-of the present physical state. An alternative reading treats the wave function as nomological, so
-
-that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
-
-(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
-
-every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
-
-present physical state governing successor generation (C-f).
-
-
-
-Q4.3 Primitive Events Versus Sharp Relational Properties
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Each transition event k has an associated effect
-
-
-
-        E_k = F_k† F_k,
-
-
-
-which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |
-
-Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect is part
-
-of the law. The event is an additional fact: that, of all the events the law made possible, this one
-
-occurred in this branch domain and continues it. That additional fact is what single-outcome realism
-
-(C-d) asserts and what Everettian ontology denies. Under Postulate 6 the other possible events also

@@ -1,3 +1,5 @@
+Einstein's field equations are local relations between geometry and matter: wherever there is spacetime, they constrain how its curvature is related to its matter content. They do not say which regions of spacetime exist, nor when any region exists. Because physical interaction is local, nothing interacts directly with an earlier or later event, and access to earlier events runs only through present records and signals; but the equations do not say whether that is because earlier and later events lie elsewhere in an existing spacetime or because they do not exist.
+
 Cosmic-Time Generative Presentism (CTGP)
 
 In brief: CTGP identifies the present with global cosmic-time slices, treats observations as present physical records, acknowledges observational equivalence with eternalism at fixed physics, and states which findings would refute it.
@@ -33,6 +35,4 @@ To distinguish formal collapse prescriptions from physical implementations, we c
 These results establish a concrete mathematical compatibility framework, not a completed relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions from the identity of realized events, identify which features of single-outcome dynamics survive changes of reference frame and foliation, and isolate the additional physical requirements for relativistic collapse, temporal quantum reference frames, and quantum gravity.
 
 CTGP doesn't say the past never was. The past no longer exists, but it genuinely happened. What makes that true now isn't records, which can be lost, but the present world itself, which has the permanent property of having been such that those events occurred. Erase every trace and it's still true.
-
-Within CTGP, σ is not a rendering engine that can independently pause or resume; it is a monotone parameter representing the universe's continuous generative ordering. A genuine halt of generation would not constitute an interval of paused physical time. A subsequent resumption would require an additional account of what makes that resumption possible. Thus, a literal stop-and-restart of reality's generation is not part of CTGP as currently formulated, whereas interruptions of particular physical processes do not necessarily interrupt the causal continuity of the universe itself.
 

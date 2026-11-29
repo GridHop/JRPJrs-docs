@@ -1,6 +1,254 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 66 (1,797 words)
+Part 61 of 67 (1,799 words)
+
+        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
+
+    return M
+
+pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+
+H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
+
+    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+W = expm(-1j*tau*H)
+
+def wfun(r, width):
+
+    dist = np.minimum(r % N, (-r) % N)
+
+    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
+
+def kraus(width, lam_=lam):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
+
+    for (i, j) in pairs:
+
+        for dd in range(N):
+
+            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                for r in range(N))
+
+    return F
+
+F = kraus(s)
+
+comp = sum(K.conj().T @ K for K in F.values())
+
+inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
+
+print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
+
+
+
+red = lambda O, JF: JF.T @ O @ JF
+
+WA, WB = red(W, JA), red(W, JB)
+
+FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
+
+ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
+
+     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
+
+print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
+
+
+
+# exhaustive record distribution over n stages, frame A vs frame B vs neutral
+
+def record_dist(psi0, Wm, Fm, n):
+
+    out = {}
+
+    def rec(psi, hist, p):
+
+        if len(hist) == n: out[hist] = (p, psi); return
+
+        phi = Wm @ psi
+
+        for k, K in Fm.items():
+
+            v = K @ phi; q = np.vdot(v, v).real
+
+            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
+
+    rec(psi0, (), 1.0); return out
+
+phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
+
+n = 3
+
+dA = record_dist(phiA0, WA, FA, n)
+
+dB = record_dist(V_AB @ phiA0, WB, FB, n)
+
+dN = record_dist(JA @ phiA0, W, F, n)
+
+maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
+
+maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
+
+maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
+
+print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
+
+      f"max |p_A-p_neutral| = {maxdpN:.2e}")
+
+print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
+
+      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
+
+
+
+# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
+
+dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
+
+tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
+
+print(f"5. naive same-form frame-B rule: total-variation distance "
+
+      f"from correct record measure = {tv:.3f}")
+
+
+
+# non-injectivity: same present state, different histories (sharp flashes, no hopping)
+
+Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+Wd = red(expm(-1j*tau*Hd), JA)
+
+Fs = {k: red(K, JA) for k, K in kraus(0).items()}
+
+def run(psi, hist):
+
+    for k in hist:
+
+        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
+
+    return psi
+
+h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
+
+s1, s2 = run(phiA0, h1), run(phiA0, h2)
+
+print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
+
+
+
+# frame-relative product state becomes entangled in the other frame
+
+def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
+
+prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
+
+def ent(v):
+
+    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
+
+    return -(sv*np.log2(sv)).sum()
+
+print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
+
+      f"frame B {ent(V_AB @ prodA):.3f} bits")
+
+
+
+# an absolute (non-invariant) collapse operator leaves the physical sector
+
+Pabs = np.zeros((D, D))
+
+for t in itertools.product(range(N), repeat=3):
+
+    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1
+
+v = Pabs @ (JA @ phiA0)
+
+leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)
+
+print(f"8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}")
+
+
+
+# ---- 9. continuous-time relational jump process (GRW-type), frames A and B
+
+Lam, T = 1.2, 5.0
+
+JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != 'none'}
+
+JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms
+
+HA, HB = red(H, JA), red(H, JB)
+
+assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))
+
+def trajectory(psi, Hm, ops, r):
+
+    t, events = 0.0, []
+
+    while True:
+
+        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam
+
+        if t + dt > T:
+
+            psi = expm(-1j*Hm*(T-t)) @ psi; break
+
+        t += dt; psi = expm(-1j*Hm*dt) @ psi
+
+        keys = list(ops)
+
+        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])
+
+        k = keys[r.choice(len(keys), p=p/p.sum())]
+
+        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)
+
+        events.append((round(t, 12), k))
+
+    return psi, events
+
+same, worst, nev = True, 0.0, 0
+
+for trial in range(200):
+
+    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))
+
+    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))
+
+    same &= (ea == eb); nev += len(ea)
+
+    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))
+
+print(f"9. continuous time: 200 trajectories, {nev} events; "
+
+      f"identical event records in A and B: {same}")
+
+print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
+
+
+
+# ---- 10. generic parameters: do distinct histories reach the same present ray?
+
+fin = [(h, v[1]) for h, v in dA.items()]
+
+G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
+
+np.fill_diagonal(ov, 0); best = ov.max()
+
+ncoinc = int((ov > 1 - 1e-10).sum() // 2)
+
+F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
+
+print(f"10. generic parameters, {len(fin)} three-stage histories: "
+
+      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
 
 print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
 
@@ -223,239 +471,3 @@ def lin_ext(r):
         ready = [x for x in left if not any((y, x) in prec for y in left)]
 
         x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
-
-    return tuple(order)
-
-def joint(order, ins, where=None):
-
-    where = where or {x: slots[x][1] for x in range(len(slots))}
-
-    out = {}
-
-    for outs in itertools.product((0, 1), repeat=len(slots)):
-
-        v = psi_c.copy()
-
-        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
-
-        out[outs] = v
-
-    return out
-
-def all_ext(left, prefix):
-
-    if not left: yield tuple(prefix); return
-
-    for x in sorted(left):
-
-        if not any((y, x) in prec for y in left):
-
-            yield from all_ext(left - {x}, prefix + [x])
-
-exts = set(all_ext(set(range(len(slots))), []))
-
-ref = joint(next(iter(exts)), instr)
-
-dp, ds = 0.0, 0.0
-
-for e in exts:
-
-    jj = joint(e, instr)
-
-    for o in ref:
-
-        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
-
-        dp = max(dp, abs(pa - pb))
-
-        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))
-
-print(f"14. causally local instruments: all {len(exts)} foliations (linear extensions), "
-
-      f"{len(ref)} outcome histories;")
-
-print(f"    max |p - p'| = {dp:.1e}, max state deviation = {ds:.1e}")
-
-# no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change
-
-X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}
-
-def marg(ins):
-
-    jj = joint(next(iter(exts)), ins); m = np.zeros(2)
-
-    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real
-
-    return m
-
-m0 = marg(instr); worst = 0.0
-
-for y in set(range(len(slots))) - past:
-
-    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())
-
-print(f"    instruments changed outside the predecessor set of slot {X}: "
-
-      f"max change = {worst:.1e}")
-
-# consistency on nested order ideals: law on I computed from instruments in I alone
-
-I_ideal = sorted(past)
-
-devI = 0.0
-
-full = joint(next(iter(exts)), instr)
-
-for oI in itertools.product((0, 1), repeat=len(I_ideal)):
-
-    v = psi_c.copy()
-
-    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v
-
-    pI = np.vdot(v, v).real
-
-    pm = sum(np.vdot(w, w).real for o, w in full.items()
-
-             if tuple(o[x] for x in I_ideal) == oI)
-
-    devI = max(devI, abs(pI - pm))
-
-print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
-
-      f"max diff = {devI:.1e}")
-
-# counterexample: two 'spacelike' slots acting on overlapping qubits
-
-where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
-
-o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
-
-j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
-
-tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
-
-print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
-
-
-
-# ---- 15. equal ensembles, different realized-history measures (two unravellings)
-
-plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
-
-I1 = [np.diag([1, 0]), np.diag([0, 1])]
-
-I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
-
-Xm = [np.outer(plus, plus), np.outer(minus, minus)]
-
-rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
-
-rho = rho @ rho.conj().T; rho /= np.trace(rho)
-
-ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
-
-same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
-
-def jd(I):
-
-    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
-
-J1, J2 = jd(I1), jd(I2)
-
-def mi(Jm):
-
-    pa, pb = Jm.sum(1), Jm.sum(0)
-
-    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
-
-               if Jm[i, j] > 1e-15)
-
-print(f"15. same channel: {same_channel}; joint law of (first event, later X outcome):")
-
-print(f"    {J1.round(3).tolist()} vs {J2.round(3).tolist()};")
-
-print(f"    mutual information {mi(J1):.3f} vs {mi(J2):.3f} bits")
-
-
-
-# ---- 16. imperfect quantum clocks: identity of events vs clock-relative timing
-
-Mc, th = 32, 0.9
-
-Sc = np.roll(np.eye(Mc), 1, axis=0)
-
-Uc = Sc @ expm(-1j*th*(Sc + Sc.T))
-
-step = np.abs(Uc[:, 0])**2                               # law of one recorded clock step
-
-signed = [(m if m <= Mc//2 else m - Mc) for m in range(Mc)]
-
-p_inv = sum(step[m] for m in range(Mc) if signed[m] < 0)
-
-p_stall = step[0]
-
-from scipy.special import jv
-
-bes_inv = (1 - jv(0, 2*th)**2 - 2*jv(1, 2*th)**2)/2; bes_stall = jv(1, 2*th)**2
-
-far = sum(step[m] for m in range(Mc) if abs(signed[m]) >= 8)
-
-print(f"16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):")
-
-print(f"    P(backward) = {p_inv:.9f}, P(no advance) = {p_stall:.9f};")
-
-print(f"    infinite-lattice Bessel values {bes_inv:.9f}, {bes_stall:.9f}")
-
-print(f"    max difference = {max(abs(p_inv-bes_inv), abs(p_stall-bes_stall)):.1e}; "
-
-      f"P(|displacement| >= 8) = {far:.1e}")
-
-per = [n % 2 for n in range(5)]
-
-print(f"    period-2 counter readings at stages 0-4: {per};")
-
-print("    superposed counter: reading at stage n is n or n+4, each with probability 0.5")
-
-
-
-# ---- 17. gapless detectors on a free field: three-region (Sorkin-type) signaling test
-
-# two-mode realization of the commutation pattern E_AB = 0, E_AC = E_CB = 1:
-
-# phi_A = q1, phi_C = p1 + q2, phi_B = p2; vacuum state; Fock cutoff nc per mode
-
-def sorkin(nc, lamA=0.9, lamC=0.8, lamB=0.7, kick=1.5):
-
-    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
-
-    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
-
-    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
-
-    v0 = np.zeros(nc*nc, complex); v0[0] = 1
-
-    def fn(Hm, f):
-
-        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
-
-    det = lambda ph, l: [fn(ph, lambda x: np.cos(l*x)), 1j*fn(ph, lambda x: np.sin(l*x))]
-
-    gg = lambda x: 0.5*(1 + np.tanh(2*x))
-
-    lud = lambda ph: [fn(ph, lambda x: np.sqrt(gg(x))), fn(ph, lambda x: np.sqrt(1 - gg(x)))]
-
-    def bob(KA, KC, KB):
-
-        pb = 0.0
-
-        for Ka in KA:
-
-            va = Ka @ v0
-
-            for Kc in KC: pb += np.linalg.norm(KB[1] @ (Kc @ va))**2
-
-        return pb
-
-    KB = det(phB, lamB); Id = [np.eye(nc*nc)]; kA = [fn(phA, lambda x: np.exp(1j*kick*x))]
-
-    out = {}

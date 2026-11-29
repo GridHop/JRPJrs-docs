@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 62 (1,795 words)
+Part 03 of 62 (1,791 words)
 
 of discrete snapshots, but a river whose front perpetually advances.
 
@@ -296,19 +296,27 @@ generative reading over the static one.
 
 
 
-The point can be put more sharply. The field equations are local relations between geometry and
+The point can be put more sharply. Einstein’s field equations are local relations between geometry
 
-matter: wherever there is spacetime, they constrain how its curvature is related to its matter
+and matter: wherever there is spacetime, they constrain how its curvature is related to its matter
 
-content. They do not say which regions of spacetime exist, or when. A block reading supplies one
+content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
-answer, that every region exists tenselessly; CTGP supplies another, that only the present stage
+physical interaction is local, nothing interacts directly with an earlier or later event, and access
 
-exists and that later stages come into existence as they are generated. Either answer is added to
+to earlier events runs only through present records and signals; but the equations do not say
 
-the equations rather than read off from them, which is why the choice between them is interpretive
+whether that is because earlier and later events lie elsewhere in an existing spacetime or because
 
-and why CTGP can adopt the equations without modification.
+they do not exist. A block reading answers both questions one way: every region exists tenselessly,
+
+so earlier and later events exist elsewhere in time. CTGP answers them another way: only the present
+
+stage exists, earlier stages have ceased to exist, and later stages come into existence as they are
+
+generated. Either answer is added to the equations rather than read off from them, which is why the
+
+choice between them is interpretive and why CTGP can adopt the equations without modification.
 
 
 
@@ -319,15 +327,3 @@ and why CTGP can adopt the equations without modification.
 
 
 The observation that GR is interpretation-neutral (§4.4) raises the question of how to adjudicate
-
-between ontologies that are empirically equivalent at the level of local predictions. Physics
-
-routinely faces this situation: quantum mechanics is compatible with Everettian, Bohmian, and
-
-collapse interpretations of the same Schrödinger equation; statistical mechanics admits both
-
-Boltzmann and Gibbs readings of the Liouville equation; and GR admits both block and growing-
-
-spacetime readings of the Einstein equation. Empirical equivalence does not imply ontological
-
-parity. The standard philosophical move is to apply explanatory criteria: among empirically

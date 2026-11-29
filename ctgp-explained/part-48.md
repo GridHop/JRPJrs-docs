@@ -1,6 +1,148 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 48 of 62 (1,796 words)
+Part 48 of 62 (1,795 words)
+
+    quantum state is not a contradiction, but CTGP requires a definite factual history rather than
+
+    many equally realized branches.
+
+
+
+    (Q3) *Gauge symmetry.* Does it respect the relevant gauge symmetries? A proposed generation
+
+    parameter must not promote an arbitrary coordinate label to a physical observable.
+
+
+
+    (Q4) *Classical spacetime.* Can it recover classical spacetime, reproducing Einstein’s equations
+
+    and the cosmological-time construction wherever CTGP’s classical assumptions hold?
+
+
+
+    (Q5) *Phenomenology.* Does it preserve acceptable relativistic phenomenology? Any preferred-
+
+    ordering dynamics must avoid experimentally excluded effects.
+
+
+
+The classical-limit requirement can be written schematically as 𝒬_{CTGP} → (M, g, Σ_{Tg}) in the
+
+appropriate semiclassical limit, where 𝒬_{CTGP} denotes a hypothetical completed quantum-generative
+
+theory. The arrow represents a research objective, not an existing derivation.
+
+
+
+Q15.4 What Would, and What Would Not, Rule Out Compatibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following would be genuinely problematic for CTGP:
+
+
+
+    (R1) a fundamental theory that requires independent final boundary conditions which cannot be
+
+    replaced by legitimate present-state dynamics;
+
+
+
+    (R2) a theory in which no invariant notion of realized physical history can be defined;
+
+
+
+    (R3) a quantum-gravity framework whose physical predictions necessarily depend on mutually
+
+    incompatible fundamental generative orderings;
+
+
+
+    (R4) a demonstrated impossibility of recovering CTGP’s classical cosmic-time structure in the
+
+    domain where CTGP claims to apply.
+
+
+
+By contrast, indefinite causal order, timeless constraint equations, and quantum superpositions of
+
+geometries are not by themselves sufficient to establish any of these conclusions. They are reasons
+
+to investigate, not refutations.
+
+
+
+Q15.5 First Test Problems
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Three finite problems would test the quantum-gravity conditions without attempting a complete
+
+theory. Each is a target, not a result.
+
+
+
+    (G1) *Label-invariant realized causal-set histories.* Define a stochastic growth law on labeled
+
+    causal sets, in which each step adds one element to the future of some of the existing ones,
+
+    with a quantum-instrument version in which operations at unrelated elements commute. Impose a
+
+    discrete form of general covariance and prove that the probabilities of unlabeled completed
+
+    causal sets do not depend on the natural labeling used to compute them. For a fixed causal order
+
+    this is Theorem 13.4 and Proposition 13.7. For growth models it adapts the discrete general
+
+    covariance of classical sequential growth (Rideout & Sorkin 2000), and it should be presented as
+
+    an adaptation rather than as a new theorem. CTGP’s contribution would be ontological: whether
+
+    one birth order can be real while its labeling is unobservable. That reading faces a genuine
+
+    tension. If the birth orders of unrelated elements are pure gauge, asserting that one of them is
+
+    physically real adds structure that the invariant theory cannot detect. That may be acceptable
+
+    as empirically inaccessible ontology, the interpretive case of §14.6, but it requires a
+
+    principled defense.
+
+
+
+    (G2) *A finite quantum-geometry model.* Take finitely many geometric configurations q, a
+
+    physical state Σ_q c_q |q⟩, and an instrument representing geometry-related events. Prove that
+
+    each update maps physical states to physical states, that outcome probabilities are gauge-
+
+    invariant, that the law generates one realized history without a future boundary condition, and
+
+    that the history measure is consistent under admissible changes of description. Such a model
+
+    would be a controlled finite analogue, not compatibility with an established theory of quantum
+
+    gravity.
+
+
+
+    (G3) *Two semiclassical branches.* Take a state concentrated on two classical geometries whose
+
+    cosmological-time functions T_1 and T_2 differ, without assuming that any cosmological time
+
+    exists on the superposition. Ask whether one branch-independent ordering of events can be
+
+    defined that reduces in each branch i to F_i(T_i), with F_i increasing, wherever T_i is regular.
+
+    The possible outcomes are that a common ordering exists, that it exists only approximately, that
+
+    an additional physical clock or reference field such as Brown–Kuchař dust is needed, or that the
+
+    construction fails. A failure would be informative, since it would identify a genuine
 
     incompatibility between a particular formulation of CTGP and a particular model of quantum
 
@@ -307,123 +449,3 @@ Part VII:
     (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
 
     instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-
-
-    diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
-
-    foliation-independent histories and no signaling between causally separated regions (Corollary
-
-    13.14), subject to the limitations (L1)–(L4).
-
-
-
-    (17) Generative succession, clock readings, and clock-conditional descriptions are distinct;
-
-    with an external generative order, imperfect clocks can repeat readings, delocalize events, and
-
-    invert their recorded order without affecting event identity or probability (Proposition 14.2).
-
-
-
-    (18) The unread Gaussian collapse channel is a Gaussian mixture of unitary kicks. Position
-
-    collapse of a particle injects exactly ħ²/(8mσ²), whatever the potential, and Gaussian collapse
-
-    of a smeared free field in 3 + 1 dimensions injects a state-independent, future-timelike
-
-    energy–momentum equal to that of the classical solution Eh divided by 4σ². On a curved
-
-    background it changes the renormalized stress–energy of a Hadamard state by the classical
-
-    stress–energy of Eh divided by 4σ² (Propositions 13.15 and 13.16).
-
-
-
-    (19) If the operations performed between a tested operation and the targets preserve an algebra
-
-    on which the tested operation acts trivially, the tested operation cannot signal to the targets,
-
-    whatever the field theory; microcausality supplies only the second condition (Theorem 13.17,
-
-    Corollary 13.18).
-
-
-
-    (20) For Gaussian collapses at Poisson-distributed locations with a covariant law, histories are
-
-    foliation-independent and non-signaling conditionally on causally orderable configurations,
-
-    which is not yet an unconditional collapse law (Theorem 13.21). Orderability fails in large
-
-    volumes, the order of interfering collapses then matters physically, and no Lorentz-invariant
-
-    law for point-centered smearings exists (Propositions 13.22–13.24). Covariant repairs require
-
-    additional structure at each event, and those that use cosmological time would give the
-
-    generative order a dynamical role (Remark 13.25).
-
-
-
-    (21) For two ideal clocks with the interventions in the constraint, a family of late-record
-
-    projective instruments has clock-neutral identities, probabilities, and instruments, which
-
-    intertwine with both reductions, while temporal localization differs between the clocks. When
-
-    the order of interactions depends on the clock offset, an offset-coherent observable exhibits
-
-    interference between the orders (Proposition 14.5).
-
-
-
-    (22) A candidate extension, not adopted, in which cosmological time fixes the smearing and the
-
-    order of collapses, is complete and normalized on every domain of finite four-volume, and on
-
-    infinite histories when cosmological-time slabs have finite volume; it can be generated forward
-
-    along cosmological time in its free-field representation and admits no signaling between
-
-    causally separated regions for the operations it covers. It agrees with the causal-order
-
-    dynamics wherever that is defined in the flat local model. It injects energy at rest in the
-
-    cosmic frame and makes the correlations among collapse outcomes depend on that frame, which is
-
-    distinct from superluminal signaling and not yet shown to be operationally detectable (Lemma
-
-    13.26, Proposition 13.28). Ordering the collapses by the completion of their regions gives the
-
-    same law, with forward generation from the generated past (Proposition 13.29). Realizing each
-
-    collapse as the reading of a gapless pointer coupled locally to the field derives the collapse
-
-    statistics and gives a variant with no ordering rule: its dynamics are foliation-independent on
-
-    every finite configuration, it admits no signaling by the modeled pointers and classical sources
-
-    outside the causal past of the targets, it agrees with sequential collapse on causally orderable
-
-    configurations, it has a law of outcome records on every FLRW spacetime of the class, and it
-
-    injects the same energy–momentum, while its outcome law differs from the candidate’s where
-
-    collapses interfere (Lemma 13.30, Proposition 13.31). Its forward generation is established for
-
-    finite configurations, and its definite readings require a primitive single-outcome postulate,
-
-    which the coupling does not supply. The energy–momentum injection is a theoretical prediction;
-
-    an experimental signature would require a collapse law for matter and an account of how an
-
-    apparatus records the effect.
-
-
-
-Q17.3 Open Problems
-
-~~~~~~~~~~~~~~~~~~~
-
-
-
-    (O1) *Continuous groups.* Physical QRFs use translations, rotations, and boosts, which form

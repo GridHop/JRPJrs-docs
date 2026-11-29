@@ -1,6 +1,164 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 62 (1,791 words)
+Part 28 of 62 (1,798 words)
+
+changing frames does not revise the past any more than the passage of stages does.
+
+
+
+Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+If L is dynamically idle and corresponds to no present observable, how could anyone determine which
+
+history occurred? The answer requires separating three relations that are easily run together.
+
+
+
+Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
+
+stage σ_n, h = (Ψ_{σ₀}, ω), consists of an initial state and an admissible event sequence of length
+
+n, so that it specifies everything from the initial state through σ_n; write S(h) for its present
+
+state and L(h) for its truth profile. For two complete finite histories h_1 and h_2 of the same
+
+length:
+
+
+
+    h_1 ∼_{phys} h_2 (same present physical state) iff S(h_1) = S(h_2);
+
+
+
+    h_1 ∼_{hist} h_2 (same realized history) iff L(h_1) = L(h_2);
+
+
+
+    h_1 ∼_{obs} h_2 relative to a class 𝒪 of observers and a tolerance ε (observationally
+
+    indistinguishable) iff no procedure available to 𝒪 discriminates h_1 from h_2, given equal prior
+
+    probabilities, with error probability below ε.
+
+
+
+Proposition 5.19 (How the relations are ordered). Let 𝒪 be any class of observers whose evidence
+
+consists of the outcomes of measurements on the present state.
+
+
+
+    (i) ∼_{hist} implies ∼_{phys}, by accuracy (Proposition 4.11; for n ≥ 1).
+
+
+
+    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
+
+    yield identical statistics for every measurement, so no procedure does better than guessing.
+
+
+
+    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
+
+
+
+    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
+
+    then with equal prior probabilities no measurement on the present state discriminates them with
+
+    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
+
+    close are therefore observationally nearly indistinguishable even when they are not physically
+
+    equivalent.
+
+
+
+Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
+
+equal priors. □
+
+
+
+The relations are thus nested in one direction and strictly separated in the other: same history
+
+implies same present, which implies indistinguishability by present observation, and neither
+
+converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
+
+state can be reached along every event sequence from some initial state, so for present-state
+
+observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
+
+record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
+
+histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
+
+error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
+
+though they are different histories.
+
+
+
+This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
+
+model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
+
+inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
+
+decision procedure. Agents in different frames check correspondence through records: present
+
+physical structures that carry evidence about which events occurred. Agreement of records,
+
+translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
+
+records are erased or never formed, the question has an answer that no one may be able to learn.
+
+This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
+
+boundary of fact (Parts I–IV, §5.2.1).
+
+
+
+Q5.6 Where L Sits Relative to the Quantum State (Task T4)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preceding results can be collected into a single statement.
+
+
+
+Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
+
+
+
+    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
+
+    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
+
+    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
+
+
+
+    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
+
+    Theorem 4.8.
+
+
+
+    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
+
+    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
+
+    of S (Proposition 4.12).
+
+
 
     (iv) L is accurate. Together with the law, L fixes S at every stage after the first (Proposition
 
@@ -193,201 +351,3 @@ tense, and of how objects persist through time.
 Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
 
 the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
-
-§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
-
-constraint, and the generability commitment that presentism makes and eternalism does not (Parts
-
-I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
-
-consistent, precisely specified, and costs nothing empirically.
-
-
-
-====================================================================================================
-
-PART VII. A Concrete Single-Outcome Model
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q6. Three Particles on a Ring: Kinematics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q6.1 The Model
-
-~~~~~~~~~~~~~~
-
-
-
-Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
-
-at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
-
-the global translation is
-
-
-
-        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
-
-
-
-H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
-
-only the separations b−a, c−a, and c−b are physical.
-
-
-
-Q6.2 Frames and Frame Changes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
-
-uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
-
-
-
-        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
-
-
-
-        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
-
-
-
-By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
-
-
-
-        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
-
-
-
-The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
-
-−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
-
-
-
-Q6.3 A Worked Example of Frame-Relative Form
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let the frame-A description be
-
-
-
-        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
-
-
-
-Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
-
-separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
-
-Applying V_{A→B} gives
-
-
-
-        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
-
-
-
-so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
-
-one bit of entanglement.
-
-
-
-Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
-
-0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
-
-determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
-
-correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
-
-it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
-
-determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
-
-from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
-
-Proposition 5.2 requires, even though one frame represents the situation as a product state and the
-
-other as an entangled state.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q7. Dynamics: Relational Flashes
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q7.1 Deterministic Part
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
-
-configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
-
-Define
-
-
-
-        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
-
-
-
-        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
-
-
-
-Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
-
-P_{ij}(r) depends only on a separation. So H and W are invariant.
-
-
-
-Q7.2 The Flash Instrument
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
-
-
-
-        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
-
-
-
-where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
-
-stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
-
-with Kraus operators
-
-
-
-        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
-
-

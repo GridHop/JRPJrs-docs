@@ -1,6 +1,150 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 62 (1,782 words)
+Part 33 of 62 (1,795 words)
+
+admissible present physical states, whether the comparison is made across initial conditions or with
+
+the initial condition held fixed. It could be made generable only by adding a record variable, such
+
+as a bit registering whether the first event was on the pair (A, B), to the present physical state.
+
+CTGP permits such an enlargement only if the variable is physically instantiated on the present
+
+stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
+
+physical ontology, not a forward formulation of the original one. In this sense generability does
+
+independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
+
+The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
+
+history-dependent process becomes Markov on a suitably enlarged state space, for instance by
+
+adjoining a memory bit. What CTGP adds is the requirement that the enlarged state be physically
+
+instantiated in the present, rather than serve as a bookkeeping variable that records the past.
+
+
+
+Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
+
+construction. First, requiring every realized event to carry physical states to physical states
+
+makes each collapse operator act on physical states as an invariant, relational operator does
+
+(§7.4). This constrains how a collapse realization of CTGP acts on physical states within the
+
+construction; it does not single out the particular flash ontology of §7.2. Second, for invertible
+
+single-outcome laws the complete past is not a function of the present state (Proposition 4.12),
+
+which gives CTGP’s acknowledged cost (C-c) an exact form.
+
+
+
+The answer to the skeptic, then, is that CTGP picks out a proper subclass of QRF-covariant single-
+
+outcome models: those whose laws are Markov kernels on the present physical state, whose determinacy
+
+is frame-invariant, whose truth profiles are admissible and nested, whose events are definitely
+
+ordered, and, within the perspective-neutral construction, whose collapse operators act on physical
+
+states as relational operators do. The model of Part VII shows that this subclass is not empty.
+
+
+
+====================================================================================================
+
+PART IX. A Compatibility Program: Quantum Fields, Quantum Clocks, and Quantum Gravity
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q12. The CTGP Admissibility Criterion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Parts VI–VIII establish compatibility for a finite, non-relativistic model with spatial quantum
+
+reference frames. Part IX asks how the same commitments can be carried toward relativistic quantum
+
+field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign
+
+CTGP. It states the commitments to be preserved, turns them into a single admissibility criterion,
+
+proves the results that can be proved now in finite form, and identifies precisely what would have
+
+to be established, and what would count as an obstruction, in each of the three directions. Results
+
+in this Part are labeled by status: theorems and propositions are proved; definitions marked as
+
+proposals are offered for adoption rather than derived; conjectures and target results are open.
+
+
+
+Q12.1 The Central Principle and the Commitments to Preserve
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The organizing principle of the program is this:
+
+
+
+    CTGP requires one objectively generated physical history. It does not require every observer,
+
+    clock, quantum representation, or mathematical formulation to describe that history in the same
+
+    way.
+
+
+
+The principle is already at work in Parts VI–VIII: frame descriptions differ, sometimes as product
+
+versus entangled states (§6.3), while determinacy, truth, and the history measure are frame-
+
+independent (Proposition 5.2, Theorems 5.12 and 5.16). It leaves room for relativistic covariance,
+
+for quantum clocks, and potentially for quantum geometry, without abandoning the central ontology.
+
+It does not guarantee success: some quantum-gravity proposals could be fundamentally incompatible
+
+with CTGP, and no rigorous relativistic single-outcome model with CTGP’s structure yet exists.
+
+
+
+The commitments to be preserved are those of §2.3, grouped as follows.
+
+
+
+    (P1) *Presentism (C-a):* only the currently generated physical configuration exists.
+
+
+
+    (P2) *A single realized history (C-d):* there is one factual sequence of physical outcomes.
+
+
+
+    (P3) *Generability (C-f):* under the laws, which obtain in the present, the complete present
+
+    physical state fixes the probability distribution of successors, without indispensable
+
+    independent future boundary inputs.
+
+
+
+    (P4) *Causal inheritance (C-g):* whatever part of history can still affect future physics is
+
+    instantiated in present physical variables.
+
+
 
     (P5) *Relational descriptive freedom (C-j):* different valid reference frames may describe the
 
@@ -257,129 +401,3 @@ increasing, T < a along the whole extended curve (were T = a at some point, T wo
 it). The curve never meets S_a, so S_a is not a Cauchy surface. □
 
 
-
-In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
-
-time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
-
-singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
-
-met by it. In universes containing black holes, later level sets can therefore be future Cauchy
-
-surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
-
-accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
-
-property as the general statement.
-
-
-
-For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
-
-density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
-
-field theory there is in general no single preferred Fock representation, and the algebraic
-
-formulation, in which states are positive normalized functionals on a net of local observable
-
-algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
-
-
-
-Q13.2 Hypersurface Dynamics and Its Limits
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
-
-
-
-        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
-
-
-
-which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
-
-integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
-
-interacting fields this expression requires a treatment of operator-valued distributions and their
-
-domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue, δρ_Σ
-
-/ δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional continuum
-
-limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level results: they
-
-concern density operators. The next subsection shows why a single-outcome ontology needs more.
-
-
-
-Q13.3 Ensemble Consistency Is Not Realized-History Consistency
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
-
-channels coincide at every stage, so that they assign the same density operator to every stage for
-
-every initial state, but whose realized-history measures differ.
-
-
-
-Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2, Z/√2
-
-}, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±, {|+⟩⟨+|,
-
-|−⟩⟨−|}. Both first instruments implement the complete dephasing channel ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| +
-
-|1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial state |+⟩, I_1 yields
-
-outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which the X outcome is
-
-uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves |+⟩ or |−⟩, after
-
-which the X outcome is perfectly correlated with the first outcome. The joint laws of (first event,
-
-second event) are uniform in the first case and perfectly correlated in the second: the mutual
-
-information is 0 bits in one case and 1 bit in the other. □
-
-
-
-Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman
-
-& Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master
-
-equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every
-
-density operator on every hypersurface and still disagree about the probabilities of the realized
-
-histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology
-
-therefore needs a consistency theorem at the level of realized histories, not only at the level of
-
-states.
-
-
-
-Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following theorem is a finite-dimensional analogue of the required relativistic result. Events
-
-occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;
-
-a foliation is any way of advancing through the slots consistently with that order.
-
-
-
-Definition 13.3 (Causally local event structure). A causally local event structure consists of a
-
-finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with

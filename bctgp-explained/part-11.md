@@ -1,6 +1,158 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 66 (1,796 words)
+Part 11 of 67 (1,792 words)
+
+The settled case. In an exact FLRW universe with a single bounce, the surface at the moment of the
+
+bounce — where the scale factor stops decreasing and begins increasing, ȧ = 0 — has zero mean
+
+curvature, is unique, and is a Cauchy surface. Taking S to be this surface, τ_S is cosmic time
+
+measured from the bounce, and the generative present is well defined through the bounce with no
+
+averaging prescription. The stages before the bounce are simply earlier stages, generated and ceased
+
+like any past stage. Such a universe has no first stage; CTGP’s ontology and its tense semantics
+
+(Definition 17.20) do not require the sequence of past stages to be finite.
+
+
+
+Scope. Three limits fix the scope of the extension. First, S is an input rather than an output: the
+
+construction presupposes a distinguished Cauchy surface instead of deriving one from the causal
+
+structure alone, as cosmological time does in the big-bang case. Second, in a non-uniform bounce the
+
+regions of zero mean curvature need not join into a single surface, and whether a unique maximal
+
+Cauchy surface exists is open; the existence and uniqueness theorems for such surfaces assume
+
+conditions — compact Cauchy surfaces, symmetries, or energy conditions — that a bounce typically
+
+violates. Third, a cyclic universe has many surfaces of zero mean curvature, and an emergent
+
+universe with an Einstein-static past has zero mean curvature on every slice, so neither supplies a
+
+distinguished S. These cases remain outside the present continuum representative. As before, the
+
+limitation concerns the representative, not the ontology: replacing τ by τ_S where S exists is a
+
+change of representative, not of the Layer 2 claim.
+
+
+
+6.11 Admissible Generation Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The kinematic structure of CTGP — a foliation by the level sets of cosmological time, aligned with
+
+matter in cosmology — rests on established results: the causal-structure theorems of Appendix B, the
+
+cosmological time function, and the observed CMB rest frame. The generation law is the one element
+
+that could in principle carry new physics: the function f that fixes how fast σ advances.
+
+
+
+This freedom is narrower than it appears. Any generation law in which f carries spatial matter
+
+dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
+
+(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
+
+structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
+
+Within the local, stable classes analyzed in §11, the viable generation laws are those of the form f
+
+= f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
+
+epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
+
+constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
+
+aligned with matter.
+
+
+
+6.12 Succession of Hypersurfaces
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
+
+same region, which leaves the development, and therefore which events are co-present, unchanged
+
+(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
+
+lived flow of time tracks.
+
+
+
+[FIGURE: Figure 3]
+
+  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
+
+  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
+
+  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
+
+  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
+
+
+
+6.13 The Branching Generated Domain
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Under Postulate 6 the generated domain of §6.1 is indexed by branch domain as well as by stage.
+
+Label each branch domain b by the finite sequence of branching events that separate it from the root
+
+domain, the domain that contains the earliest stages; the root has the empty label. The lineage of b
+
+is the chain of domains from the root to b, each the parent of the next. Write Σ_{σ,b} for the stage
+
+at σ of the member of b’s lineage that is present at σ: b itself after b begins, and the relevant
+
+ancestor of b before. The generated domain of b at stage σ is
+
+
+
+        M(σ, b) = ⋃_{σ′ < σ} Σ_{σ′, b}
+
+
+
+It is the formal representation of the past carried by b’s present stage, exactly as M(σ) is in
+
+§6.1, and it contains the shared past below b’s branching stage together with b’s own stages since.
+
+The generated domains of two branch domains coincide below their last common stage and are disjoint
+
+above it. The current hypersurface of reality at σ is
+
+
 
         ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
 
@@ -209,145 +361,3 @@ Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
         δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
 
 
-
-That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
-
-stationarity of S(σ). Varying with respect to σ yields the propagation equation ∇_μ(λ∇^μσ) =
-
-½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν} recovers
-
-G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
-
-identically for the configuration λ = 0 adopted in §6.9.
-
-
-
-The variational formulation shows how the norm condition enters a standard action principle: it is
-
-what stationarity with respect to the multiplier requires. It does not by itself explain why σ
-
-should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
-
-Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
-
-
-
-The restriction of the integration domain to M(σ) is the formal expression of the framework’s
-
-central ontological commitment — not merely a heuristic convenience. In the standard block universe
-
-interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
-
-treating all events as equally real elements of the variational principle. By explicitly limiting
-
-the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
-
-definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
-
-of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
-
-derived from this action are accordingly not constraints on a static block but rules by which each
-
-successor state is generated from the present one. The action expresses this reading; it does not
-
-establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
-
-implements the norm condition and the field equations within a domain that is already specified. It
-
-does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
-
-advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
-
-the formal representation of the history generated up to the present stage, and the field equations
-
-are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
-
-not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
-
-over which the laws are defined, not their local form. A completed block would serve as the domain
-
-for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
-
-formalized in Theorem 17.9 (§17).
-
-
-
-9.2 Domain of Validity and the Extended Action
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
-
-geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
-
-is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
-
-where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
-
-are themselves emergent structures that cannot be taken as primitive inputs to the variational
-
-principle. The two regimes and their respective formal machinery are distinguished as follows:
-
-
-
-• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
-
-  causal ordering is the operative structure.
-
-• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
-
-  applies.
-
-
-
-The transition between regimes is not a discontinuity but a crossover parameterized by the
-
-dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
-
-a density-dependent suppression factor α(ρ) on the GR Lagrangian:
-
-
-
-        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
-
-
-
-The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
-
-and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
-
-is retained at all densities, reflecting the fact that the generative ordering structure of σ is
-
-active across both regimes — it is never suppressed, because it is the structure from which the
-
-geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
-
-gives a smooth crossover centered at ρ = ρ_P.
-
-
-
-An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
-
-the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
-
-interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
-
-reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
-
-approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
-
-an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
-
-the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
-
-whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
-
-primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
-
-approximation holds. The extended action therefore serves a specific formal function: it models the

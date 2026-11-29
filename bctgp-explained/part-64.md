@@ -1,6 +1,218 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 64 of 66 (1,794 words)
+Part 64 of 67 (1,796 words)
+
+w, V = eigh(A)
+
+d = w[:, None] - w[None, :]
+
+Mex = np.exp(-d**2 / (8 * sig**2))
+
+dy = 0.01
+
+ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
+
+kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
+
+Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
+
+tq, wq = np.polynomial.hermite.hermgauss(80)
+
+st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
+
+Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
+
+Mru = Mru / np.sqrt(np.pi)
+
+print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
+
+print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
+
+
+
+print('C2. Energy-momentum cost')
+
+# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
+
+mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
+
+for nc in (140, 180):
+
+    a = ladder(nc + 8)
+
+    Q = (a + a.T) / np.sqrt(2 * mass * om)
+
+    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
+
+    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
+
+    H, Qt = H[:nc, :nc], Q[:nc, :nc]
+
+    e0, U0 = eigh(H)
+
+    rng = np.random.default_rng(31)
+
+    c = rng.normal(size=8) + 1j * rng.normal(size=8)
+
+    psi = np.zeros(nc, complex)
+
+    psi[:8] = c / np.linalg.norm(c)
+
+    dE = []
+
+    for vec in (U0[:, 0], psi):
+
+        rho = np.outer(vec, vec.conj())
+
+        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
+
+    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
+
+          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
+
+# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
+
+nc, sig = 24, 0.8
+
+Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+
+H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+
+H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+
+av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+
+A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+
+rng = np.random.default_rng(32)
+
+psi = np.zeros(nc * nc, complex)
+
+for n1 in range(3):
+
+    for n2 in range(3):
+
+        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+
+psi /= np.linalg.norm(psi)
+
+vac = np.zeros(nc * nc)
+
+vac[0] = 1
+
+pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
+
+res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
+
+       for v in (vac, psi)]
+
+print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
+
+# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
+
+Nl, mf, sig = 48, 0.6, 0.9
+
+Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
+
+Kl = mf**2 * np.eye(Nl) + Lap
+
+ev, Ev = eigh(Kl)
+
+Om = np.sqrt(ev)
+
+tn, tw = np.polynomial.legendre.leggauss(200)
+
+T0 = 2.5
+
+ts, tw = T0 * tn, T0 * tw
+
+xs = np.arange(Nl)
+
+hx = bump((xs - 24) / 3.0)
+
+avec, bvec = np.zeros(Nl), np.zeros(Nl)
+
+for t, wt in zip(ts, tw):
+
+    ht = bump(t / T0) * hx
+
+    avec += wt * Ev @ (np.cos(Om * t) * (Ev.T @ ht))
+
+    bvec += wt * Ev @ (np.sin(Om * t) / Om * (Ev.T @ ht))
+
+dE_can = (avec @ avec + bvec @ Kl @ bvec) / (8 * sig**2)
+
+ks = 2 * np.pi * np.arange(Nl) / Nl
+
+wk = np.sqrt(mf**2 + (2 * np.sin(ks / 2))**2)
+
+ht_hat = np.array([np.sum(tw * bump(ts / T0) * np.exp(1j * wk[j] * ts)) for j in range(Nl)])
+
+hx_hat = np.array([np.sum(hx * np.exp(-1j * ks[j] * xs)) for j in range(Nl)])
+
+dE_mode = np.sum(np.abs(ht_hat * hx_hat)**2) / (8 * sig**2 * Nl)
+
+print('   (c) lattice: canonical %.12f, Fourier formula %.12f, relative diff. %.1e'
+
+      % (dE_can, dE_mode, abs(dE_can - dE_mode) / dE_can))
+
+# (d) Delta P^mu transforms as a four-vector (continuum, 1+1 dimensions, mass 1)
+
+mf, sig = 1.0, 0.9
+
+
+
+def hfun(t, x):
+
+    return bump(t / 1.2) * bump((x - 0.3 - 0.4 * t) / 1.5) * (1 + 0.4 * x)
+
+
+
+def dP(hf, tmax, xmax, n):
+
+    """(1/(4 sig^2)) int dk/(2 pi 2 omega) k^mu |h^(omega_k, k)|^2 by quadrature"""
+
+    tt, xx = np.linspace(-tmax, tmax, n), np.linspace(-xmax, xmax, n)
+
+    TT, XX = np.meshgrid(tt, xx, indexing='ij')
+
+    kg = np.linspace(-80, 80, 8001)
+
+    omk = np.sqrt(mf**2 + kg**2)
+
+    Et, Ex = np.exp(1j * np.outer(omk, tt)), np.exp(-1j * np.outer(kg, xx))
+
+    hh = np.sum((Et @ hf(TT, XX)) * Ex, axis=1) * (tt[1] - tt[0]) * (xx[1] - xx[0])
+
+    wgt = np.abs(hh)**2 / (4 * np.pi * omk) * (kg[1] - kg[0]) / (4 * sig**2)
+
+    return np.array([np.sum(wgt * omk), np.sum(wgt * kg)])
+
+
+
+eta = 0.5
+
+L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
+
+Li = np.linalg.inv(L)
+
+P0 = dP(hfun, 1.25, 2.4, 500)
+
+P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
+
+        3.2, 3.6, 900)
+
+print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
+
+      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
+
+print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
+
+      % np.abs(P1 - L @ P0).max())
+
+
+
+print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
 
 # Collapse regions are causal diamonds of half-size dl in light-cone coordinates
 
@@ -279,225 +491,3 @@ def bin_probability(rho, eig, b, sgy):
     w_, V_ = eig
 
     dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
-
-    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
-
-    return np.trace((V_.conj().T @ rho @ V_) * M).real
-
-
-
-def binned_law(order, eigs, sg, k):
-
-    law = np.zeros((4,) * k)
-
-    for bins in np.ndindex(*law.shape):
-
-        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
-
-    return law
-
-
-
-found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
-
-while found < 4:
-
-    pts = rng.uniform(0, 1.6, size=(3, 2))
-
-    if topo(relation(pts, dl)) is None:
-
-        continue
-
-    R, E = geometry(pts, dl, scale)
-
-    orders = list({tuple(topo(R, rng)) for _ in range(30)})
-
-    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
-
-        continue
-
-    found += 1
-
-    cu, cw = realize(E)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    sg = np.array([0.8, 0.9, 1.0])
-
-    for s in rng.normal(size=(4, 3)):
-
-        def ms(m, w_, s=s):
-
-            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-        for o in orders:
-
-            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
-
-            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
-
-    laws = [binned_law(o, eigs, sg, 3) for o in orders]
-
-    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
-
-    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
-
-print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
-
-print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
-
-print('       64-cell binned history laws: max difference between linear extensions %.1e,'
-
-      % ord_dev)
-
-print('       normalization error %.1e' % norm_dev)
-
-pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
-
-R, E = geometry(pts, dl, scale)
-
-cu, cw = realize(E)
-
-eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-sg = np.array([0.8, 0.9])
-
-rho = np.zeros((ncut, ncut), complex)
-
-rho[0, 0] = 1
-
-A2 = cu[1] * qo + cw[1] * po
-
-rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
-
-var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
-
-var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
-
-print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
-
-print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
-
-      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
-
-l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
-
-print('       binned joint laws for the two orders: total-variation distance %.4f'
-
-      % (0.5 * np.abs(l12 - l21).sum()))
-
-A1 = cu[0] * qo + cw[0] * po
-
-r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
-
-r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
-
-print('       unread channels in the two orders: max difference of the final states %.1e'
-
-      % np.abs(r12 - r21).max())
-
-eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
-
-while nbad < 300:
-
-    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
-
-    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
-
-        continue
-
-    n = len(pts)
-
-    R, E = geometry(pts, dl, scale)
-
-    sg = np.full(n, 0.8)
-
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
-
-    o1 = list(np.argsort(pts[:, 0]))
-
-    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
-
-    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
-
-    nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)
-
-print('   (f) %d non-orderable configurations ordered by centre time in two frames' % nbad)
-
-print('       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f'
-
-      % (nchg, maxd))
-
-print('   (g) centre-time order is a linear extension of the causal order in %d of the %d'
-
-      % (t_ext, nconf))
-
-print('       orderable configurations of item (c)')
-
-
-
-# (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:
-
-# j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order
-
-# of t. Light-cone centres (u, v) give j < c1 < y causally, j and y causally separated.
-
-uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])
-
-pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])
-
-R, E = geometry(pts, dl, 8.0)
-
-print('   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,'
-
-      % (E[0, 1], E[1, 3]))
-
-print('       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f' % (E[1, 2], abs(E[0, 3])))
-
-gl = lambda x: (1 + np.tanh(2 * x)) / 2
-
-for nc in (36, 44):
-
-    a1, a2 = modes(nc, 2)
-
-    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
-
-    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
-
-    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
-
-    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
-
-            E[0, 2] * p1 - E[2, 3] * p2, q2]
-
-    for i in range(4):
-
-        for k in range(4):
-
-            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
-
-            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
-
-    ey = eigh(phis[3])
-
-    w1, V1 = eigh(phis[1])
-
-    w0, V0 = eigh(phis[0])
-
-
-
-    def target_law(at_j, luders):
-
-        rho = np.zeros((nc * nc, nc * nc), complex)
-
-        rho[0, 0] = 1
-
-        if at_j == 'kick':
-
-            U = expm(3j * phis[0])

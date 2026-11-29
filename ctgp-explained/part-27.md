@@ -1,6 +1,160 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 27 of 62 (1,791 words)
+Part 27 of 62 (1,799 words)
+
+translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
+
+E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
+
+
+
+Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
+
+present world, with the same realized history, iff
+
+
+
+    (C1) *Same stage:* σ = τ.
+
+
+
+    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
+
+
+
+    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
+
+
+
+Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
+
+single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
+
+and L^B = τ_B(L_σ).
+
+
+
+Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and L^B =
+
+τ_B(L_σ) = τ_B τ_A^{−1} τ_A(L_σ) = τ_{A→B}(L^A), which is (C3). (⇒) Given (C1)–(C3), define Ψ_σ =
+
+R_A^{−1} ψ^A and L_σ = τ_A^{−1}(L^A). Then R_A Ψ_σ = ψ^A by construction, R_B Ψ_σ = V_{A→B} ψ^A ≐
+
+ψ^B by (C2), τ_A(L_σ) = L^A, and τ_B(L_σ) = τ_{A→B}(L^A) = L^B by (C3). □
+
+
+
+The content of Theorem 5.6 is clearest when stated in terms of orbits.
+
+
+
+Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state Ω_σ
+
+= (S_σ, L_σ), its description orbit is
+
+
+
+        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
+
+
+
+Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
+
+belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
+
+orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
+
+equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
+
+that admissible complete state.
+
+
+
+Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
+
+description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
+
+that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
+
+of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
+
+definition of the orbit. □
+
+
+
+Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
+
+not (C3); they describe different realized histories with the same present state. More precisely:
+
+
+
+    (a) For complete histories, in which the initial condition counts as part of the past, such
+
+    pairs exist for every invertible law.
+
+
+
+    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
+
+    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
+
+
+
+Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
+
+initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
+
+profiles, since their transition propositions differ. Take the frame-A description of one and the
+
+frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
+
+to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
+
+
+
+Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
+
+presentism the initial condition is a past fact like any other, so this is the comparison relevant
+
+to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
+
+condition held fixed.
+
+
+
+Three levels of identity can now be distinguished, and the point at which interpretation enters can
+
+be located exactly.
+
+
+
+    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
+
+    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
+
+    is a mathematical relation between representations.
+
+
+
+    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
+
+    (Definition 5.11), so their probability laws and event records transform consistently (Theorem
+
+    5.12). This is a mathematical relation between laws.
+
+
+
+    *Ontological identity.* The two descriptions concern one realized present and one realized
+
+    history. Within the model, this is membership in one description orbit (Proposition 5.8).
+
+
+
+The first two levels are theorems. The step from orbit membership to ontological identity is not a
+
+theorem of quantum mechanics. It is the following interpretive thesis, which is what CTGP adds.
+
+
 
 Thesis 5.10 (Orbit realism). Each description orbit of an admissible complete state represents
 
@@ -213,161 +367,3 @@ Theorem 5.16. □
 
 
 Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
-
-changing frames does not revise the past any more than the passage of stages does.
-
-
-
-Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-If L is dynamically idle and corresponds to no present observable, how could anyone determine which
-
-history occurred? The answer requires separating three relations that are easily run together.
-
-
-
-Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
-
-stage σ_n, h = (Ψ_{σ₀}, ω), consists of an initial state and an admissible event sequence of length
-
-n, so that it specifies everything from the initial state through σ_n; write S(h) for its present
-
-state and L(h) for its truth profile. For two complete finite histories h_1 and h_2 of the same
-
-length:
-
-
-
-    h_1 ∼_{phys} h_2 (same present physical state) iff S(h_1) = S(h_2);
-
-
-
-    h_1 ∼_{hist} h_2 (same realized history) iff L(h_1) = L(h_2);
-
-
-
-    h_1 ∼_{obs} h_2 relative to a class 𝒪 of observers and a tolerance ε (observationally
-
-    indistinguishable) iff no procedure available to 𝒪 discriminates h_1 from h_2, given equal prior
-
-    probabilities, with error probability below ε.
-
-
-
-Proposition 5.19 (How the relations are ordered). Let 𝒪 be any class of observers whose evidence
-
-consists of the outcomes of measurements on the present state.
-
-
-
-    (i) ∼_{hist} implies ∼_{phys}, by accuracy (Proposition 4.11; for n ≥ 1).
-
-
-
-    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
-
-    yield identical statistics for every measurement, so no procedure does better than guessing.
-
-
-
-    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
-
-
-
-    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
-
-    then with equal prior probabilities no measurement on the present state discriminates them with
-
-    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
-
-    close are therefore observationally nearly indistinguishable even when they are not physically
-
-    equivalent.
-
-
-
-Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
-
-equal priors. □
-
-
-
-The relations are thus nested in one direction and strictly separated in the other: same history
-
-implies same present, which implies indistinguishability by present observation, and neither
-
-converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
-
-state can be reached along every event sequence from some initial state, so for present-state
-
-observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
-
-record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
-
-histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
-
-error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
-
-though they are different histories.
-
-
-
-This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
-
-model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
-
-inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
-
-decision procedure. Agents in different frames check correspondence through records: present
-
-physical structures that carry evidence about which events occurred. Agreement of records,
-
-translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
-
-records are erased or never formed, the question has an answer that no one may be able to learn.
-
-This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
-
-boundary of fact (Parts I–IV, §5.2.1).
-
-
-
-Q5.6 Where L Sits Relative to the Quantum State (Task T4)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The preceding results can be collected into a single statement.
-
-
-
-Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
-
-
-
-    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
-
-    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
-
-    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
-
-
-
-    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
-
-    Theorem 4.8.
-
-
-
-    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
-
-    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
-
-    of S (Proposition 4.12).
-
-

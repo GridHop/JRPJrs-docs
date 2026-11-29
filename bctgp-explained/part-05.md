@@ -1,6 +1,24 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 66 (1,800 words)
+Part 05 of 67 (1,788 words)
+
+    (i) ontological persistence, which is limited to present physical structures and their encoded
+
+    causal records, and
+
+
+
+    (ii) truth about past events, which may extend beyond what is currently encoded.
+
+
+
+On this view, past events were fully real at their corresponding present stage and remain
+
+determinately true as events that occurred, even if aspects of those events are no longer physically
+
+encoded or recoverable in the present state of the universe.
+
+
 
 Present encodings therefore function as partial physical persistence and evidential traces, not as
 
@@ -178,118 +196,88 @@ cessation of an earlier state is not the cessation of what it was a state of.
 
 
 
-5.2.3 Persistence Across Branching
+A state is not a part of the system whose state it is. A persisting system has no earlier temporal
 
+parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
 
+earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
 
-Postulate 4 says that a system persists through causal continuity, not that its states persist: a
+persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
 
-state does not persist, but what the state is a state of persists unless, by its own nature, it has
+rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
 
-undergone its end. Branching does not end anything by that criterion, because no system undergoes
+temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
 
-any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
+temporal parts: a system that is straight and was bent is straight, and the present world has the
 
-branch domain proceed exactly as in single-domain CTGP. What branching changes is how many regions a
+past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
 
-persisting system occupies.
+nothing has incompatible properties. Under Postulate 6 the same holds of each version within its
 
+branch domain. The versions of a branching whole (§5.2.3) are parts located in different branch
 
+domains, not temporal parts; because they are co-present at each value of cosmological time
 
-A system that exists on the shared stage at a branching therefore persists as a branching whole. Its
+(Definition 17.25), the whole is wholly present on the hypersurface of reality at every such value,
 
-post-branching versions are numerically distinct: the version in the continuing domain and the
+though after a branching no single branch domain contains all of it.
 
-version in each new domain are two, and each has its own later states. Before the branching there
 
-was one system, not several coinciding ones; the past up to the branching is shared, not duplicated.
 
-After it, the versions are parts of one persisting system located in different branch domains, in
+A stage is not a setting in which systems persist: it is the whole of what exists in its branch
 
-the way that two channels of one river are parts of one river system. Numerical identity is not
+domain at one value of cosmological time, persisting systems included, so no stage persists, and a
 
-strained. Version B is not version C, and neither is claimed to be identical to the other or to the
+later stage, however similar, is a different stage. Where successive states of a system are
 
-whole, so the transitivity of identity, which defeats the claim that one person could be identical
+qualitatively identical, nothing in the system has changed; the earlier state is still a different
 
-to each of two successors, is never invoked.
+state, because it was the system’s state at an earlier stage, and that stage is no longer present.
 
+The present world has acquired the past-tensed property of having been, at that stage, such that the
 
+system was in that state. When a system’s atoms break apart and disperse, by contrast, an
 
-For persons the consequence is direct. A person who makes a decision at a branching stage persists
+organization ceases (item (iii) above), and the system ends with it only if that organization is
 
-in every branch domain the branching generates. Each version’s memories of the shared past are
+among its conditions of persistence. Temporal and generative progression alone ends no system and no
 
-accurate, and they are memories of what that very person did, since the person the version belongs
+constituent of one; it ends only the earlier state.
 
-to did it; no version begins with borrowed records. Persistence across branching is causal
 
-continuity, not reconstruction: each version’s configuration is the immediate lawful successor of
 
-the person’s configuration on the shared stage, and nothing is rebuilt from records. Properties that
+An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
 
-differ between domains are had by different versions, as a poker can be hot at one end and cold at
+interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
 
-the other, so no person has incompatible properties, and no fact is relative to a domain in the
+that persist, and its shape stands for their state; the clay in its current shape is the present
 
-sense excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
+stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
 
+or changes its own form for as long as its conditions of persistence hold. On a block reading, every
 
+shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
 
-The natural objection is the fission problem (Parfit 1984). If continuity sufficed for identity,
+only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
 
-each of two successors of one person would be the original, and by transitivity the two successors
+had it has not, and what the earlier shape left behind is carried by the current shape itself:
 
-would be one, although they are plainly two people; a continuity view therefore needs either a
+impressions and traces, some of which are records from which the earlier shape can partly be
 
-condition excluding branching or a criterion that handles it. The criterion adopted here
+inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
 
-distinguishes transformation from reconstruction: personal identity consists in the uninterrupted
+acting on it admit. Representations of past or future shapes, whether records, memories, or a
 
-causal inheritance of an embodied organization, not in reconstruction from a representation of it.
+complete mathematical description, are real as information held in present systems, but they are not
 
-Branching in BCTGP is transformation. No representation of the person is made and nothing is rebuilt
+further shapes, and nothing they describe exists anywhere else.
 
-from one, so a branching is not a duplication in which a copy is produced from stored information.
 
-Every version satisfies the criterion, and BCTGP accordingly locates identity in the persisting
 
-person as a whole, with the versions as its parts. The judgment that two successors are plainly two
+The analogy has one main limit. Clay changes shape within a time and space that exist independently
 
-people concerns successors who share one world and can meet; versions occupy different branch
+of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
 
-domains and never share one. BCTGP thus takes a definite position on whether branching ends personal
+generative progression is itself the temporal ordering of what exists, and the time that tracks it
 
-identity: it does not.
-
-
-
-Two clarifications fix what the branching whole is. First, each version has its own experience. The
-
-person as a whole is not a single experiencer spanning domains, and nothing unifies the experiences
-
-of different versions, so no mechanism of shared awareness across domains is implied; the locus of
-
-experience remains the present stage of each domain (Appendix D). Second, both the person and each
-
-version are entities: each is a non-abstract existence, and each version can intentionally act
-
-within its domain. A person includes their mind, the ongoing activity of their brain, without being
-
-that activity, and after a branching the person includes the minds of all their versions, each mind
-
-belonging to one version.
-
-
-
-5.2.4 Agency Across Branching
-
-
-
-On the compatibilist account of agency adopted here, agency is the capacity of an integrated control
-
-system to model possible future states, evaluate them, and select and initiate actions, so that its
-
-present representations of possible futures help determine what occurs; it requires no exemption
-
-from physics (Palin 2026b). Postulate 6 leaves this account intact within each branch domain.
+belongs to the universe itself: cosmological time, a global time defined at every event by the

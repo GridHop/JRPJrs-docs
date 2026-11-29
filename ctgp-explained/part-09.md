@@ -1,6 +1,144 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 62 (1,794 words)
+Part 09 of 62 (1,795 words)
+
+succession of physical states. In the emergent geometric regime, this primitive ordering admits
+
+representation as the σ field, but the field representation is not fundamental.
+
+
+
+This three-role structure elevates σ beyond a bookkeeping parameter. The deepest ontological
+
+commitment of CTGP is not that a fundamental scalar field generates reality, but that primitive
+
+generative ordering and its associated causal relations constitute the minimal lawful structure
+
+required for the succession of physical states and for the emergence of effective physical laws.
+
+
+
+At the level of continuum dynamics, σ is fixed by the geometry: cosmological time is a functional of
+
+the metric, so σ carries no initial data of its own. The action of §9.1 encodes σ through a Lagrange
+
+multiplier λ enforcing the norm condition ∇_μσ ∇^μσ = −f(σ). The multiplier sector is not inert in
+
+general: as in mimetic gravity, λ contributes a pressureless, dust-like stress-energy whose
+
+amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
+
+and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
+
+2 present is defined by cosmological time without reference to λ.
+
+
+
+This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
+
+Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
+
+vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
+
+content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
+
+they are constructed from the stress-energy tensor and thermodynamic state variables, track the
+
+causal direction of physical processes, and do not add new fields to the theory. York time in
+
+canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
+
+certain foliations — provides perhaps the closest structural analog: it is extracted from the
+
+existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
+
+without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
+
+physically calibrated member of the class of time functions that every globally hyperbolic spacetime
+
+possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
+
+and smooth wherever τ is differentiable.
+
+
+
+The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
+
+formalism. A new field modifies GR by adding independent degrees of freedom whose dynamics can
+
+diverge from those of the Einstein–matter system; scalar–tensor theories (Brans–Dicke), f(R)
+
+gravity, and quintessence models all do this. σ does not: it is fixed by the metric through
+
+cosmological time, and with λ = 0 the constraint sector carries no stress-energy. CTGP’s ontological
+
+claim — that σ indexes genuine spacetime generation — is interpretive, not dynamical. The physics is
+
+unmodified; the ontological reading of the physics is what CTGP proposes.
+
+
+
+In summary, with λ = 0 (§6.9) the continuum generation parameter introduces no new propagating
+
+degrees of freedom and modifies no gravitational dynamics. Physical hypotheses that would give σ
+
+dynamics of its own — density-dependent generation rates and soft completions of the norm condition
+
+— are analyzed in §11; none survives the consistency requirements while producing an observable
+
+effect.
+
+
+
+Covariance and compatibility with General Relativity. All quantities introduced in the CTGP
+
+framework are constructed from the metric, its causal structure, and scalar invariants.
+
+Consequently, the theory remains invariant under arbitrary spacetime diffeomorphisms. The Einstein
+
+field equations G_{μν} = 8πG T_{μν} are unchanged (§9.1), and the generative dynamics operate only
+
+at the level of the ontological realization of spacetime events rather than modifying the local
+
+gravitational field equations. In this sense CTGP extends the interpretation of the temporal
+
+progression of spacetime without altering the empirically verified structure of General Relativity.
+
+Within the emergent geometric regime, σ is represented by cosmological time, a geometric scalar, and
+
+therefore transforms covariantly under diffeomorphisms. Fundamentally, however, σ is interpreted as
+
+a pre-geometric generative ordering parameter rather than as a scalar field defined on a pre-
+
+existing manifold. This covariance is guaranteed by construction and does not require additional
+
+assumptions.
+
+
+
+6.9 Status of the Lagrange Multiplier λ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
+
+
+
+        ∇_μσ ∇^μσ = −f(σ).
+
+
+
+Variation with respect to σ gives the propagation equation
+
+
+
+        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
+
+
+
+which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f
 
 is constant. Given σ, it transports λ along the generation flow from its value on an initial
 
@@ -173,169 +311,3 @@ conditions — compact Cauchy surfaces, symmetries, or energy conditions — tha
 violates. Third, a cyclic universe has many surfaces of zero mean curvature, and an emergent
 
 universe with an Einstein-static past has zero mean curvature on every slice, so neither supplies a
-
-distinguished S. These cases remain outside the present continuum representative. As before, the
-
-limitation concerns the representative, not the ontology: replacing τ by τ_S where S exists is a
-
-change of representative, not of the Layer 2 claim.
-
-
-
-6.11 Admissible Generation Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The kinematic structure of CTGP — a foliation by the level sets of cosmological time, aligned with
-
-matter in cosmology — rests on established results: the causal-structure theorems of Appendix B, the
-
-cosmological time function, and the observed CMB rest frame. The generation law is the one element
-
-that could in principle carry new physics: the function f that fixes how fast σ advances.
-
-
-
-This freedom is narrower than it appears. Any generation law in which f carries spatial matter
-
-dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
-
-(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
-
-structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
-
-Within the local, stable classes analyzed in §11, the viable generation laws are those of the form f
-
-= f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
-
-epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
-
-constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
-
-aligned with matter.
-
-
-
-6.12 Succession of Hypersurfaces
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
-
-this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
-
-understood as successive generative stages of the causal ordering:
-
-
-
-        Σ_σ → Σ_{σ+Δσ}
-
-
-
-Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
-
-data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
-
-same region, which leaves the development, and therefore which events are co-present, unchanged
-
-(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
-
-lived flow of time tracks.
-
-
-
-[FIGURE: Figure 3]
-
-  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
-
-  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
-
-  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
-
-  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-7. General Relativity as Initial-Value Generation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Einstein's equations can be written as a well-posed initial-value problem (under standard
-
-conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
-
-to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
-
-interprets this structure as ontological generation: the next hypersurface is not pre-existing but
-
-is computed from the present one by lawful dynamics.
-
-
-
-        G_{μν} = 8πG T_{μν}
-
-
-
-The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
-
-is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
-
-it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
-
-initial data rather than boundary data in the future — supports this reading structurally.
-
-
-
-Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
-
-Predecessor and successor are never present together, so there is no stage at which both exist and
-
-one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
-
-what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
-
-presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
-
-successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
-
-
-
-[FIGURE: Figure 4]
-
-  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
-
-  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
-
-  generation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-8. ADM Decomposition and Hypersurface Dynamics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
-
-h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
-
-
-
-        g_{μν} → (h_{ij}, N, N^i)
-
-
-
-        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-

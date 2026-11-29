@@ -1,6 +1,216 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 66 (1,129 words)
+Part 66 of 67 (1,792 words)
+
+                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
+
+                         for n in shifts)
+
+        if chirp:
+
+            r['seq'] = max(abs(chi_pointer(F, *n)
+
+                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
+
+                           for n in shifts)
+
+            rho_p = (F.T @ F.conj()) * dp * dp
+
+            rho0 = np.zeros((ncut, ncut), complex)
+
+            rho0[0, 0] = 1
+
+            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
+
+                            cu[1] * qo + cw[1] * po, sg[1])
+
+            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
+
+            r['trace'] = np.trace(rho_p).real
+
+    r['dev'] = dev
+
+    res[name] = r
+
+ov, ow = res['overlap'], res['one-way']
+
+print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
+
+      % (ov['split'], ow['split']))
+
+print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
+
+      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
+
+print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
+
+print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
+
+print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
+
+      % tuple(ov['disc']))
+
+print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
+
+print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
+
+print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
+
+      % (ov['dev'][True], ov['dev'][False]))
+
+print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
+
+      % ov['unread'])
+
+print('       trace %.12f' % ov['trace'])
+
+print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
+
+print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
+
+      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
+
+dC = ov['C'] - ov['Cord']
+
+print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
+
+print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
+
+print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
+
+
+
+Output:
+
+
+
+C1. Random-kick form of the unread Gaussian collapse channel
+
+   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
+
+   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
+
+C2. Energy-momentum cost
+
+   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
+
+   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
+
+   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
+
+       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
+
+C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
+
+   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
+
+   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
+
+                                              1.0   0.59905       0.79757
+
+                                              1.5   0.25833       0.60115
+
+                                              2.0   0.08060       0.40465
+
+                                              2.5   0.01510       0.24325
+
+   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
+
+       max covariance difference between linear extensions 1.8e-15
+
+   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:
+
+       characteristic function, direct vs closed form: max dev 1.8e-14
+
+       64-cell binned history laws: max difference between linear extensions 4.8e-16,
+
+       normalization error 3.1e-14
+
+   (e) overlapping pair, E(h1, h2) = 1.099141:
+
+       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385
+
+       binned joint laws for the two orders: total-variation distance 0.0570
+
+       unread channels in the two orders: max difference of the final states 6.8e-15
+
+   (f) 300 non-orderable configurations ordered by centre time in two frames
+
+       (relative rapidity 0.6): laws differ in 234, max covariance difference 0.701
+
+   (g) centre-time order is a linear extension of the causal order in 300 of the 300
+
+       orderable configurations of item (c)
+
+   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = 0.2334, E(h_c1, h_y) = 0.2334,
+
+       E(h_c1, h_c2) = 1.2221, E(h_j, h_y) = 0.0
+
+       cutoff 36: Gaussian c1: change of the target law by a kick at j 1.6e-15,
+
+       by a collapse at j 1.1e-16; target law sums to 1.000000000000
+
+       unsharp Lueders instrument at j (not Weyl-diagonal): change 2.8e-16
+
+       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
+
+       cutoff 44: Gaussian c1: change of the target law by a kick at j 8.9e-16,
+
+       by a collapse at j 1.1e-16; target law sums to 1.000000000000
+
+       unsharp Lueders instrument at j (not Weyl-diagonal): change 1.1e-16
+
+       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
+
+C4. Gapless pointer realization of the collapses (Proposition 13.31)
+
+   (a) E = Gamma - Gamma^T: max dev 2.2e-16 (overlapping pair), 0.0e+00 (one-way pair)
+
+       overlapping pair: Gamma_12 = -0.060881, Gamma_21 = -1.160022, Gamma_11 = Gamma_22 = -0.500000
+
+       phase of the time-ordered product, two foliations (relative rapidity 0.6):
+
+       max difference 0.0e+00 and 0.0e+00;
+
+       deviation from Gamma, 32 and 64 nodes per axis: 2.8e-02, 9.0e-03 (overlapping),
+
+       1.9e-03, 4.8e-04 (one-way)
+
+   (b) overlapping pair, explicit pointers, characteristic function vs closed form:
+
+       pre-chirped pointers 7.3e-14; without the pre-chirp, full Gamma, 2.0e-13
+
+   (c) unread field channel vs two Gaussian collapse channels: max dev 1.7e-14;
+
+       trace 1.000000000000
+
+   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct
+
+       characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00
+
+       overlapping pair, pointer law minus the law of collapses in centre-time order:
+
+       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
+
+       direct characteristic functions differ by up to 0.0049
+
+
+
+QC.2 Two Ideal Clocks
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
+
+# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
+
+# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with
 
 # H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.
 
@@ -219,49 +429,3 @@ for sgn in (-1, 1):                             # incoherent mixture of the two 
     sel = np.sign(Ds) == sgn
 
     ch = chi * sel[:, None] / np.sqrt(np.sum(np.abs(chi[sel])**2) * ds)
-
-    a_ = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, ch)) * ds
-
-    mix += 0.5 * np.vdot(a_, a_).real
-
-print('   P(+): clock-neutral %.12f, relative to A %.12f, relative to B %.12f'
-
-      % (np.vdot(amp_phys, amp_phys).real, np.vdot(amp_A, amp_A).real, np.vdot(amp_B, amp_B).real))
-
-print('   (1 + Re<W1 psi, W2 psi>)/2 = %.12f; incoherent mixture of offsets gives %.12f'
-
-      % (pred, mix))
-
-
-
-Output:
-
-
-
-Case 1: one record written by an interaction keyed to clock A
-
-   offsets Delta in [0.06, 1.64]; interaction in A-time [0, 1]
-
-   P_phys = 0.139627690767   P_A(2.0) = 0.139627690767   P_A(4.0) = 0.139627690767
-
-   P_B(0.94) = 0.139627690767   P_B(3.0) = 0.139627690767
-
-   A-time: P_A(-0.5) = 0.000000, P_A(0.0) = 0.000000, P_A(0.5) = 0.153583, P_A(1.0) = 0.139628
-
-   B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791
-
-   O is a projector on the sector: max |O^2 - O| = 4.0e-15
-
-Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S
-
-   P_phys = 0.706791827009   P_A(4.0) = 0.706791827009   P_B(4.68) = 0.706791827009
-
-   definite orders: record first 0.868488 (weight 0.5000), rotation first 0.545095 (weight 0.5000)
-
-   weighted mixture of the two definite orders = 0.706791827009
-
-Case 3: the same interactions, an offset-coherent observable (H_S = 0)
-
-   P(+): clock-neutral 0.926776695297, relative to A 0.926776695297, relative to B 0.926776695297
-
-   (1 + Re<W1 psi, W2 psi>)/2 = 0.926776695297; incoherent mixture of offsets gives 0.500000000000

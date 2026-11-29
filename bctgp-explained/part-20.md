@@ -1,6 +1,178 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 66 (1,798 words)
+Part 20 of 67 (1,788 words)
+
+physics do (§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2
+
+generally.
+
+
+
+The generative law that supplies branching events is exposed to experiment, and its exposure is
+
+shared with single-domain CTGP on the collapse route. Underground searches for collapse-induced
+
+radiation excluded the parameter-free Diósi–Penrose model (Donadi et al. 2021). XENONnT tightened
+
+the limits on continuous spontaneous localization (CSL) by about two orders of magnitude and on the
+
+Diósi–Penrose model by about a factor of five, reporting that, for the Markovian CSL model, values
+
+in the originally proposed parameter ranges are excluded for the first time (XENON Collaboration
+
+2026). A further underground analysis reports excluding a generalized Károlyházy model and an
+
+associated non-Markovian form of CSL (Bortolotti et al. 2026, not yet peer reviewed), and atom
+
+interferometry continues to tighten CSL limits (Zhu et al. 2026). A 16-microgram mechanical
+
+oscillator has been prepared in a Schrödinger-cat state (Bild et al. 2023), so branching events must
+
+not destroy superpositions at that scale within the experiment’s timescale. The law of Parts V–X
+
+fixes no collapse parameters; these results narrow the region in which a collapse-type generative
+
+law can operate without excluding the route.
+
+
+
+Three further results bear on the branching framework. The Born rule has been tested directly: a
+
+triple-slit experiment found no interference beyond that allowed by squared amplitudes (Sinha et al.
+
+2010), which supports the use of Born probabilities as the chances of main-line continuation.
+
+Quantum jumps observed in the laboratory are continuous, coherent processes that can be caught and
+
+reversed mid-flight (Minev et al. 2019). This supports CTGP’s gaplessness and fixes where branching
+
+is located: at the generative law’s own transition events, not at the observed completion of a jump.
+
+Loophole-free Bell tests (Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015) establish
+
+nonlocal correlations, so a framework that locates events and branching on a global slice rather
+
+than on purely local structure is not at odds with observation.
+
+
+
+Probability across domains. Born probabilities are chances of which event continues a domain, and
+
+branching leaves them unaffected. Statements about proportions across domains, such as the fraction
+
+of domains of a given age, depend on a choice of measure over the tree. Eternal inflation faces the
+
+analogous problem, in which the choice of global time used to compare pocket universes changes the
+
+resulting probabilities (Guth and Vanchurin 2011). BCTGP makes no claims of typicality across
+
+domains.
+
+
+
+====================================================================================================
+
+PART IV. Evaluation
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+13. Objections and Replies
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
+
+absolute simultaneity.
+
+
+
+Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
+
+spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
+
+initial-value structure. Cosmological time provides a physically grounded, non-absolute global
+
+'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
+
+fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
+
+by cosmological time, not the conventions individual observers use to label events as simultaneous
+
+(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
+
+simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
+
+
+
+Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
+
+
+
+Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
+
+(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
+
+predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
+
+
+
+Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
+
+
+
+Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
+
+structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
+
+ordering relation already determines the conformal structure of the spacetime metric. Geroch and
+
+Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
+
+whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
+
+selects a physically preferred representative of a class of orderings already latent in globally
+
+hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
+
+alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
+
+artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
+
+respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
+
+cosmological time is preserved by isometries (Proposition 17.8).
+
+
+
+Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
+
+
+
+Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
+
+identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
+
+through the requirement that physical law be generable from the present, which can be refuted
+
+(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
+
+(Appendix D).
+
+
+
+Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
+
+σ? This threatens an infinite regress of meta-laws.
+
+
+
+Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
 
 structure, and explanatory chains may terminate in primitives without contradiction, as causal set
 
@@ -169,159 +341,3 @@ chance settles only which continuation is the main line (Proposition 17.30). Whe
 gain outweighs the added ontology is a question of the kind CTGP already treats on explanatory
 
 grounds. Measured by the criteria for adjudicating between competing interpretations in Palin
-
-(2026a), the two frameworks tie on predictive power and reproducibility, single-domain CTGP is the
-
-more economical, and BCTGP’s case rests on whether the structural gain adds enough coherence across
-
-domains to offset its lower economy. The cost is real and is listed among the costs of the view
-
-(§16), and single-domain CTGP, obtained by deleting Postulate 6, remains available to anyone who
-
-judges otherwise.
-
-
-
-Objection O13 (Physical duplication): No known law or biological process duplicates a person or a
-
-universe, and nothing is observed to duplicate.
-
-
-
-Reply: Nothing is duplicated by any process within a domain. No matter is moved, assembled, or
-
-copied; no cell divides; no energy is transferred. Within each domain every process proceeds exactly
-
-as in single-domain CTGP, and each domain conserves what single-domain CTGP conserves. The
-
-generation of a new branch domain is a feature of the generative law, at the same level as the
-
-generation of each successor stage in CTGP, which is likewise not a process occurring within a
-
-stage. That no duplication is observed is predicted, since no record in one domain bears on another.
-
-The objection is right that no established law requires Postulate 6, and BCTGP does not claim that
-
-any does (§12.6).
-
-
-
-Objection O14 (Newcomers): Branching is ubiquitous, so the number of domains grows very rapidly and
-
-most domains are young. Most observers should therefore expect to have begun existing moments ago.
-
-
-
-Reply: The inference would follow if each branching created new persons. It does not. A person who
-
-exists on the shared stage persists in every domain the branching generates, as a branching whole
-
-whose versions are numerically distinct (§5.2.3); a version begins at a branching, but no person
-
-does. The age of a domain is therefore not the age of anyone in it. Questions about the fraction of
-
-domains or versions with a given property also require a measure over the tree, and BCTGP makes no
-
-claims of typicality across domains (§12.6).
-
-
-
-Objection O15 (Superluminal branching): A branching event on Earth makes Andromeda branch at once,
-
-which violates relativistic locality.
-
-
-
-Reply: The branching is global on the slice, but nothing physical propagates. The Andromedas of two
-
-domains are numerically distinct and qualitatively identical until signals from the branching event
-
-could reach them (Proposition 17.29), so no observer anywhere can detect when or whether a branching
-
-occurred elsewhere, and no signal is sent. The global structure is of the same kind as CTGP’s
-
-cosmological slicing, which relativity permits as a property of solutions (O1, O2), and it is
-
-consistent with the nonlocal correlations that loophole-free Bell tests establish (§12.6).
-
-
-
-A unifying response to the objections above is worth making explicit: CTGP’s ontological thesis does
-
-not modify the dynamical equations of physics; it modifies the ontological interpretation of their
-
-solutions, while its Layer 3 hypotheses are stated separately as testable physics. The Einstein
-
-equations are compatible with both static and generative readings; CTGP argues that the generative
-
-reading is superior because it simultaneously respects relativistic causal structure, accommodates
-
-cosmological foliation, aligns with causal-set growth models, and provides a natural ontological
-
-location for temporal experience. At the level of Layers 1 and 2, the theory therefore functions not
-
-as a competing physical model but as an interpretive completion of relativistic spacetime —
-
-consistent with existing physics while providing an account of an additional observed phenomenon
-
-(the phenomenology of temporal experience) that the block universe ontology leaves unaddressed.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-14. Cosmological Records and the Persistence of Causal Information
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Within the CTGP framework, the physical universe does not merely change over time — it continuously
-
-encodes its own causal history in the structures that persist from one generated hypersurface to the
-
-next. This section examines how major cosmological observables function as precisely this kind of
-
-causal record: present physical structures whose organization carries the consequences of earlier
-
-states represented in M(σ). These records establish physical causal relationships that any ontology
-
-must accommodate, and every fact they encode is equally available on a block-universe reading; they
-
-illustrate CTGP’s account of the past rather than discriminating it from eternalism, a difference
-
-that is tested only through the generability constraint (§12.2).
-
-
-
-14.1 The Cosmic Microwave Background as Causal Record
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The cosmic microwave background (CMB) is the most precisely characterized causal record in
-
-observational cosmology. The thermal photons constituting the CMB were last scattered at the surface
-
-of last scattering approximately 380,000 years after the Big Bang, when the plasma of the early
-
-universe recombined and became transparent. The anisotropies in the CMB temperature field — density
-
-fluctuations at the level of one part in 100,000 — encode information about the baryon-photon plasma
-
-at that epoch. The radiation that carries them has existed at every intervening stage as a present
-
-field configuration, redshifted by cosmic expansion, and is observed on the present hypersurface
-
-Σ_σ. Within CTGP, the CMB is not merely a probe of the past; it is literally a physical record
-
-embedded in the present state. The past hypersurfaces at which last scattering occurred no longer
-
-exist as independently real spacetime regions — they are encoded causally in the radiation field now
-
-permeating the universe. The temperature map of the CMB is the universe’s causal receipt for the
-
-events of its first 380,000 years.
-
-

@@ -1,6 +1,154 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 62 (1,797 words)
+Part 11 of 62 (1,794 words)
+
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
+
+
+
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
+
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
+
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
+
+active across both regimes — it is never suppressed, because it is the structure from which the
+
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
+
+gives a smooth crossover centered at ρ = ρ_P.
+
+
+
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
+
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
+
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
+
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the
+
+crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
+
+natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
+
+action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
+
+formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
+
+
+
+9.3 Cosmological Foliation and the CMB Frame
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
+
+t:
+
+
+
+        ds² = −dt² + a(t)² dΩ_k²
+
+
+
+This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
+
+universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
+
+artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
+
+Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
+
+non-absolute but physically grounded global 'now.' Different observers need not synchronize their
+
+local frames; they share the cosmological foliation without needing operational access to it.
+
+
+
+[FIGURE: Figure 5]
+
+  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
+
+  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
+
+  cosmological time and provide the physical basis for CTGP’s global present.
+
+
+
+9.3.1 Emergent Cosmological Foliation
+
+
+
+A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
+
+preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
+
+identifies the cosmological foliation as an emergent physical structure: the large-scale matter
+
+distribution shapes the spacetime geometry, and the geometry fixes the foliation.
+
+
+
+The logical chain that establishes this is as follows:
+
+
+
+        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
+
+
+
+CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
+
+cosmological foliation as an emergent feature of the geometry that the large-scale matter
+
+distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
+
+physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
+
+ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
+
+physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
+
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
+
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
+
+large scales, the CMB rest frame.
+
+
+
+9.4 Cosmological Simultaneity and Relativistic Locality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
+
+framework.
+
+
+
+    Local physical present: what an observer experiences at their worldline. This is the
+
+    phenomenological present, dependent on local physical processes and subject to the usual
+
+    relativistic effects of time dilation and gravitational redshift. The local present is the
 
     observer’s own portion of the ontological present, not a separate present.
 
@@ -169,117 +317,3 @@ not that it is a different sort of thing.
 This is why the matter-frame congruence enters as a realization rather than as a criterion of
 
 membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
-
-comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
-
-Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
-
-parameter; it does not impose a shared clock on the events the parameter orders.
-
-
-
-This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
-
-change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
-
-still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Participation in
-
-the advancing present is not conditional on possessing a changing state variable: under Postulate 2,
-
-a persisting system continues through the gapless generation of its successive states. What is
-
-generated at each stage is the system’s state, not the system anew: the system is not rebuilt
-
-(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
-
-whose successively generated states are qualitatively identical, not one standing outside the
-
-succession.
-
-
-
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
-
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
-
-agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
-
-to the same generative stage of reality, the same instant in the present's continuous unfolding. The
-
-dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
-
-produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
-
-Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
-
-local effects like time dilation stay fully intact. Picture two people raising their arms billions
-
-of light years apart. They can never signal each other, and their clocks don't agree, but they still
-
-belong to the same stage of the present. Think of a computer’s shared system time, with each program
-
-showing its own timer — except that no clock anywhere keeps the present; the universe’s own
-
-structure does.
-
-
-
-9.4.2 Why There Is Always a Present
-
-
-
-Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
-
-is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
-
-not a synchronization procedure — simply that reality has a current state, which is succeeded by
-
-another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
-
-which side of this dispute is the revisionary one. The block universe does not merely add a claim to
-
-ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
-
-ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
-
-assumption, not to motivate the assumption itself.
-
-
-
-The present also need not be postulated as an additional structure laid over spacetime. On this
-
-framework it is constituted. At any generative stage, every physical system in the universe is in
-
-transition from its present state to its next. This is CTGP’s ontological premise and is not
-
-established by general relativity, which describes lawful succession without asserting that later
-
-states are brought into existence; what follows here is what that premise yields, not a derivation
-
-of it. Take the totality of those transitions — one per system, across the whole universe — and that
-
-totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
-
-privileged; it is the present state of the universe as a whole, the single state currently being
-
-generated. Once the generative ontology is adopted, the universe-wide present is therefore not an
-
-additional structure appended to the physical dynamics; it is constituted by the totality of
-
-physically ongoing state transitions. The posit is the generative ontology itself, not a privileged
-
-surface added on top of it. A system undergoing no change is included on the same terms, its
-
-transition being to a qualitatively identical state (§9.4.1).
-
-
-
-Two things must be kept apart here, because the constitutive account establishes less than it may
-
-appear to. It establishes that there is a present: the totality of transitions is well defined
-
-whether or not any observer selects a slicing. It does not by itself establish either that those
-
-transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
-
-first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely

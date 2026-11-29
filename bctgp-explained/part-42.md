@@ -1,6 +1,134 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 42 of 66 (1,786 words)
+Part 42 of 67 (1,795 words)
+
+    …, p_n), let H = ½ Rᵀ M R with M real, symmetric, and positive definite, and let A be linear in
+
+    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the
+
+    sense of (a),
+
+
+
+        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
+
+
+
+    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional
+
+    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h
+
+    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) < ∞, satisfies Tr(N(ρ) P^μ) =
+
+    Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where
+
+
+
+        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),
+
+
+
+    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the
+
+    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on
+
+    the state; it is unchanged when h is translated; it transforms as a four-vector, ΔP(h ∘ Λ^{−1})
+
+    = Λ ΔP(h); and it is future-directed and timelike.
+
+
+
+    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a
+
+    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.
+
+    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its
+
+    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized
+
+    stress–energy tensor, defined by Hadamard point-splitting, is
+
+
+
+        ⟨T_{μν}⟩_{ωN} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),
+
+
+
+    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical
+
+    stress–energy tensor, in signature (+, −, −, −).
+
+
+
+Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary
+
+e^{−itQ} preserves the form domain: it commutes with V, and the Weyl relation e^{itQ} P e^{−itQ} = P
+
+− ħt gives P e^{−itQ} = e^{−itQ}(P − ħt) on D(P). Hence q(e^{−itQ}ψ) = q(ψ) − (ħt/m)⟨ψ, Pψ⟩ +
+
+ħ²t²‖ψ‖²/(2m), where ⟨ψ, Pψ⟩ is finite on the form domain. The energy functional ℰ is affine, and,
+
+being a supremum of normal functionals given by spectral truncations of the bounded-below operator
+
+H, it satisfies ℰ(∫ γ(t) ρ_t dt) = ∫ γ(t) ℰ(ρ_t) dt by monotone convergence. Averaging over t, with
+
+γ of mean zero and variance 1/(4σ²), gives the result. (b) The unitary e^{itA} is a Weyl operator of
+
+the canonical system. It preserves the form domain of H and shifts R by t times a constant vector s,
+
+so H becomes H + t L + t² H(s), with L linear in R and H(s) the value of the quadratic form on s.
+
+Averaging gives H(s)/(4σ²), and differentiating twice at t = 0 shows that −[A, [A, H]] = 2H(s). (c)
+
+For real t, e^{itφ(h)} φ(f) e^{−itφ(h)} = φ(f) − t E(h, f), so conjugation by e^{itφ(h)} displaces
+
+the field by the classical solution −t Eh. Under a displacement by a classical solution u of finite
+
+energy, the normal-ordered generators transform as P^μ ↦ P^μ + t L^μ + t² P^μ[u], with L^μ linear in
+
+the creation and annihilation operators and P^μ[u] the classical energy–momentum of u. Because ω_k ≥
+
+|k^i| mode by mode, −H ≤ P^i ≤ H as quadratic forms, so a state of finite energy has finite
+
+expectations of all four generators, and N(ρ) again has finite energy. The linear terms have the
+
+form L^μ = a(g_μ) + a(g_μ)*, with ω^{−1/2} g_μ square-integrable because ĥ decays rapidly on the
+
+mass shell, and the bound |Tr(ρ a(g))| ≤ ‖ω^{−1/2} g‖ Tr(ρ H)^{1/2} makes their expectations finite.
+
+Averaging over t therefore gives ΔP^μ = P^μ[Eh]/(4σ²). In the mode expansion, φ(h) = ∫ dμ_m(k)
+
+(ĥ(k)* a_k + ĥ(k) a_k†) with [a_k, a_q†] = (2π)³ 2ω_k δ³(k − q), and the same computation gives the
+
+stated integral. Translating h multiplies ĥ by a phase. Since ĥ ∘ Λ^{−1} is the transform of h ∘
+
+Λ^{−1} and dμ_m is Lorentz-invariant, ΔP transforms as a four-vector. The Fourier transform of Eh is
+
+proportional to ĥ on the mass shell, so Eh ≠ 0 exactly when ĥ is not identically zero there. Then ΔP
+
+is an integral of future-directed causal vectors with a nonnegative weight that is not almost
+
+everywhere zero. For m > 0 these vectors are timelike. For m = 0 they are null, but ĥ is real-
+
+analytic and the future light cone in 3 + 1 dimensions, with its vertex removed, is connected, so ĥ
+
+is nonzero on an open subset of the cone containing non-parallel null directions, and their sum is
+
+timelike. (d) By Proposition 13.12, ω_N(W(f)) = exp(−E(h, f)²/(8σ²)) ω(W(f)). Differentiating
+
+ω_N(W(sf + tg)) twice at s = t = 0 shows that the symmetrized two-point function changes by E(h, f)
+
+E(h, g)/(4σ²), whose integral kernel is (Eh)(x)(Eh)(y)/(4σ²), a smooth function because Eh is a
+
+smooth solution; the antisymmetric part, iE/2, is unchanged. Adding a smooth symmetric kernel
+
+preserves the wavefront-set condition that defines Hadamard states. In Hadamard point-splitting, the
+
+renormalized stress–energy tensor is obtained by applying a fixed bidifferential operator to the
+
+two-point function minus a state-independent Hadamard parametrix, taking the coincidence limit, and
+
+adding local curvature terms that are the same for every state (Wald 1994; Hollands & Wald 2015).
 
 The difference between ω_N and ω is therefore that operator applied to (Eh ⊗ Eh)/(4σ²), whose
 
@@ -151,147 +279,3 @@ family and hence on the integral. □
 
 
 The theorem locates the role of relativistic causality exactly. Microcausality supplies (iii): if 𝔐
-
-is generated by observables localized in the target regions and j is localized in a region causally
-
-separated from all of them, the Kraus operators of j commute with 𝔐. It does not supply (ii), which
-
-is a condition on the composed dynamics of the intervening operations. Example 13.10 is a case in
-
-which (ii) fails. The unread Lüders instrument at C maps W(s f_B) to W(s f_B) G(φ(f_C)) for a non-
-
-constant function G, which lies outside the algebra generated by W(s f_B), and Alice can then signal
-
-to Bob. Microcausality alone therefore does not exclude Sorkin-type signaling. What must be
-
-controlled is closure of a target algebra under the composed intervening operations. The theorem
-
-also concerns unconditioned statistics only: conditioning on the outcome of an intervening operation
-
-is not covered, and in general it can reveal what was done at j. Its scope is that of a sufficient
-
-condition. It shows that one particular unread operation cannot influence the unconditioned target
-
-statistics; it does not cover protocols in which later operations are chosen according to earlier
-
-outcomes, and it is not a theorem about every relativistic signaling protocol. Its operational
-
-reading depends on identifying correctly where each operation is localized and which regions are
-
-causally separated, and for interacting fields its hypotheses must be verified for physically
-
-realizable instruments before it yields any conclusion.
-
-
-
-Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with
-
-A an interacting local observable, does not in general map a target algebra into itself, and the
-
-problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling
-
-a probe to the field in a compact region are natural candidates, because their causal properties are
-
-controlled by the coupled dynamics (Fewster & Verch 2020). An operationally causal measurement
-
-scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical
-
-mechanism.
-
-
-
-Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-
-
-interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest
-
-nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions
-
-(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed
-
-operations, including an intermediate operation in Sorkin’s configuration, with a deliberately
-
-inadmissible instrument as a negative control. Such a calculation establishes a result to the order
-
-computed. It is not an existence theorem for interacting quantum field theory in four dimensions.
-
-
-
-Q13.10 Randomly Located Collapses
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the
-
-law choose the locations, with a distribution that refers to no coordinates or foliation. This
-
-subsection carries out that step on a fixed globally hyperbolic background, proves what survives
-
-exactly, and identifies the two places where the construction meets obstructions.
-
-
-
-Definition 13.20 (Poisson collapse network). Fix the free field of §13.6 on a globally hyperbolic
-
-spacetime (M, g), in a quasi-free state such as the vacuum or another quasi-free Hadamard state. Fix
-
-a Borel set D ⊆ M of finite four-volume, an intensity λ > 0, a width σ > 0, and a smearing rule x ↦
-
-h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,
-
-continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ
-
-on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent
-
-Poisson variables whose means are λ times the four-volumes of the sets (Last & Penrose 2017). A
-
-realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x₁}, …, O_{xₙ} are causally
-
-orderable in the sense of Definition 13.8. At each center of an admissible configuration a Gaussian
-
-collapse of φ(h_{xᵢ}) with width σ occurs (Proposition 13.12), in any order compatible with the
-
-causal order of the regions. The realized history is the finite marked configuration {(x_i, y_i)} of
-
-centers and outcomes.
-
-
-
-The location of each collapse is fixed by the law, independently of the field state; only its
-
-outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a
-
-Poisson process independently with probability p yields a Poisson process of intensity pλ.
-
-
-
-Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20
-
-defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define
-
-the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full
-
-Poisson configuration space. Within that scope:
-
-
-
-    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law
-
-    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,
-
-    and it depends measurably on ξ.
-
-
-
-    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of
-
-    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the
-
-    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on
-
-    𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.
-
-
-
-    (c) *Conditional no-signaling.* For an admissible ξ and any set Y of its collapses, the

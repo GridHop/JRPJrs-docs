@@ -1,6 +1,98 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 43 of 62 (1,793 words)
+Part 43 of 62 (1,796 words)
+
+    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any
+
+    order, of the unread Gaussian collapses of φ(h_1), …, φ(h_n) with widths σ_1, …, σ_n
+
+    (Proposition 13.15), with or without the pre-chirp and for every configuration. The
+
+    energy–momentum and the stress–energy injected are therefore those of Proposition 13.16, added
+
+    over the collapses.
+
+
+
+    (d) *Agreement with sequential collapse.* If the configuration is admissible, then for pre-
+
+    chirped pointers the joint law of the readings, together with the conditional field state, is
+
+    that of the Gaussian collapses of φ(h_k) with widths σ_k (Proposition 13.12) applied in any
+
+    linear extension of the causal order; in particular, in a quasi-free state, the law of the
+
+    readings is the law Q_ξ of Theorem 13.21. If the configuration is not admissible, Γ_{kl} and
+
+    Γ_{lk} can both be nonzero, and the law of part (b) then differs in general from the law of the
+
+    collapses applied in order of their centers.
+
+
+
+    (e) *No signaling without an ordering rule.* For a set S of pointers, let S⁻ be the set of
+
+    pointers whose regions meet the causal past of some O_k with k ∈ S. The joint law of the
+
+    readings in S depends only on the values ω(W(g)) for g in the span of the h_k with k ∈ S, and on
+
+    the smearings and states of the pointers in S and in S⁻. It is therefore unchanged by adding,
+
+    removing, re-preparing, or reading any further pointer, or by coupling the field to a classical
+
+    source, which acts as a kick, provided that its region does not meet the causal past of any O_k
+
+    with k ∈ S, in particular when that region is causally separated from all of them. This holds
+
+    for every configuration, admissible or not, including Sorkin’s. Part (e) concerns the modeled
+
+    operations, namely gapless pointers and classical sources. It is not a statement about arbitrary
+
+    interventions, such as operations involving interacting matter, probes with internal dynamics,
+
+    or measurements that such pointers do not realize.
+
+
+
+    (f) *A law of records for infinite configurations.* Let the centers form the Poisson process of
+
+    Candidate extension 13.27, with the smearings of its item (ii) and pre-chirped pointers of width
+
+    σ, on any FLRW spacetime of that class, whether its spatial sections are closed, flat, or open,
+
+    and let ω be quasi-free. Almost surely S⁻ is finite for every finite set S of centers, and there
+
+    is a unique probability law on the readings of all centers whose marginal on every finite set S
+
+    is the law of part (b) for the configuration S ∪ S⁻. Averaged over the Poisson process, it gives
+
+    a law of marked centers. Neither an enumeration of the centers in order of T nor finiteness of
+
+    the past regions is needed. This is a probability law for the readings, which are the outcome
+
+    records. It is not a present quantum state containing infinitely many pointers, and no such
+
+    state is constructed here. The law is compatible with a single-outcome reading, in which each
+
+    record is one definite event, but it does not establish the physical generation of infinitely
+
+    many actual events, one present after another, in an infinite volume; that infinite-volume
+
+    generability is open.
+
+
+
+    (g) *Forward generation for finite configurations.* For a finite configuration, let each pointer
+
+    be prepared when the generative present reaches the smallest value of T on its region and read
+
+    when it reaches the largest, which are T(x) − τ and T(x) + τ for the smearings of Candidate
+
+    extension 13.27. Between successive presents, the field then propagates by its field equation
+
+    with the local source Σ_k p_k h_k, each pointer interacts only within its region, and each
+
+    reading concerns a single pointer whose coupling has ended. The present state at each value of
 
     T, consisting of the field and the pointers whose couplings have begun, conditioned on the
 
@@ -137,103 +229,3 @@ many centers, the field together with finitely many pointers has a density opera
 the realized readings, and the next increment, namely propagation through the next slab, preparation
 
 of the pointers whose regions begin there, and reading of those whose regions end there, depends
-
-only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
-
-a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
-
-13.21(e)). On a spatially closed FLRW spacetime, the centers with T(x) − τ below a given value lie
-
-in a set of finite four-volume, because the level sets are compact, so there are finitely many of
-
-them almost surely. □
-
-
-
-Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
-
-commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
-
-overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
-
-Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
-
-sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
-
-rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
-
-10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
-
-function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
-
-regions in which one meets the causal future of the other but not conversely, the pointer law equals
-
-that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
-
-the pointer law differs from the law of collapses in center-time order: the variances of the two
-
-readings are larger by 0.0011 and 0.0537.
-
-
-
-Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
-
-local coupling densities. It does not derive that the readings have definite values. The coupled
-
-propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
-
-pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
-
-collapse reading of the construction therefore needs, in addition, a primitive single-outcome
-
-postulate for the pointers.
-
-
-
-    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
-
-    y has the Born-rule probability density of q_k in the present state of the field and the
-
-    pointers, conditioned on the readings already made, and the event replaces that state by the
-
-    normalized conditional state, given y, of the field and the other pointers, together with the
-
-    record y.
-
-
-
-The state after a reading can be stated exactly. Write the present state as a density operator ρ on
-
-L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
-
-and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
-
-weights w_i ≥ 0 summing to 1 and unit vectors Φ_i ∈ L²(ℝ, H_r), and for almost every y the operator
-
-ρ(y) = Σ_i w_i |Φ_i(y)⟩⟨Φ_i(y)| on H_r is positive and trace-class, with trace p(y), the Born-rule
-
-density of the reading, since Σ_i w_i ∫ ‖Φ_i(y)‖² dy = 1. For every such y with p(y) > 0, the post-
-
-reading state is the normalized density operator ρ(y)/p(y) on H_r together with the record y. The
-
-pointer that has been read does not enter this state as a quantum system: it takes no further part
-
-in the dynamics, and its idealized position eigenvector, which is not normalizable, is not needed.
-
-The present physical state after a reading is therefore well defined, as generability requires, for
-
-every reading outside a set of probability zero.
-
-
-
-Three achievements should be kept apart.
-
-
-
-    (i) Deriving the Gaussian measurement statistics, the effective field instruments, and their
-
-    causal properties from local coupling densities: established in the stated free-field model
-
-    (Proposition 13.31(a)–(e)).
-
-

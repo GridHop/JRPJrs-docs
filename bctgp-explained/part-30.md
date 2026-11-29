@@ -1,6 +1,168 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 30 of 66 (1,792 words)
+Part 30 of 67 (1,789 words)
+
+        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
+
+
+
+The admissible truth profiles and admissible complete states at stage σ_n are
+
+
+
+        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
+
+
+
+Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
+
+to ℒ_n if and only if all of the following hold:
+
+
+
+    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
+
+    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
+
+    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
+
+
+
+    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
+
+    form Had(σ_{m−1} → σ_m, k).
+
+
+
+    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
+
+    the form Had(σ_m, [Ψ]).
+
+
+
+    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
+
+
+
+    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and
+
+    Had(σ_{m−1} → σ_m, k), then F_k W Ψ ≠ 0 and the state proposition for σ_m is Had(σ_m, [F_k W
+
+    Ψ]); and, for the last event k_n, F_{kₙ} W Ψ ≠ 0 where [Ψ] is the state recorded for σ_{n−1}.
+
+
+
+    (e) *Past-stage restriction.* Every state proposition in L is indexed to a past stage σ_m with 0
+
+    ≤ m ≤ n−1, and every transition proposition is indexed to a transition σ_{m−1} → σ_m with 1 ≤ m
+
+    ≤ n. Thus L contains no state proposition about the present stage σ_n and no proposition of
+
+    either kind about any later stage.
+
+
+
+When these hold, the history ω with L = L(ω) is unique. Moreover, admissible profiles are nested: if
+
+ω ∈ ℋ_n and ω|m is its initial segment of length m ≤ n, then L(ω|m) ⊆ L(ω).
+
+
+
+Proof. (⇒) Each condition holds by construction of L(ω) and the definition of ℋ_n. (⇐) By (a),
+
+reading off the event proposition for each transition gives a unique sequence ω = (k_1, …, k_n). By
+
+(c) and (d), induction on m shows that the state proposition for σ_m is Had(σ_m, [Ψ_m(ω)]) and that
+
+each factor of Pr(ω | Ψ_{σ₀}) is nonzero, so ω ∈ ℋ_n. By (o), every element of L is a state or
+
+transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
+
+its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
+
+exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
+
+ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
+
+defining L(ω). □
+
+
+
+Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
+
+permitted forms only, exactly one realized event per transition, state propositions only about past
+
+stages and consistent with the law, no incompatible state assignments, preservation of acquired
+
+truths, and no claim that an unrealized future event has occurred. The restriction of state
+
+propositions to past stages matters: the present state is part of S, not of the past-tensed profile
+
+L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
+
+other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
+
+consistent interpretation of the model’s realized histories. It does not establish that Lucretian
+
+properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
+
+coherent.
+
+
+
+Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
+
+= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
+
+
+
+Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
+
+
+
+Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
+
+denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
+
+a random variable. Then for every admissible Ω_σ,
+
+
+
+        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
+
+
+
+Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
+
+on the preceding state (Proposition 4.9); the full trajectory measure is determined by its finite
+
+segments. □
+
+
+
+The measure in Corollary 4.10 is a probability measure over possible continuations of the present
+
+state. Defining it does not presuppose that any future trajectory exists: exactly one continuation
+
+becomes actual in each branch domain, event by event, as the corresponding transitions occur; under
+
+Postulate 6, every other continuation with nonzero probability becomes actual in a branch domain of
+
+its own.
+
+
+
+Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
+
+past being ontologically definite (L is determinate), the past being recoverable from present
+
+physical information (a matter of what S encodes, §5.5), and the past having further causal
 
 influence (it has none beyond what S carries). The first does not entail either of the others. L is
 
@@ -175,183 +337,3 @@ is determinate in the frame-A description, with the same truth value, for every 
 
 
 Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
-
-preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
-
-iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
-
-
-
-In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
-
-same proposition. What does occur is that one proposition takes different forms in different frames:
-
-a single-coordinate statement in frame A can be a statement about a correlation between two
-
-coordinates in frame B (§6.3). A different form is not a different fact.
-
-
-
-Q5.2 Cross-Frame Identification (Task T2)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
-
-L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
-
-forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
-
-frame-A form of the effect of event k.
-
-
-
-Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
-
-propositions:
-
-
-
-        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
-
-
-
-Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
-
-translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
-
-E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
-
-
-
-Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
-
-present world, with the same realized history, iff
-
-
-
-    (C1) *Same stage:* σ = τ.
-
-
-
-    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
-
-
-
-    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
-
-
-
-Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
-
-single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
-
-and L^B = τ_B(L_σ).
-
-
-
-Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and L^B =
-
-τ_B(L_σ) = τ_B τ_A^{−1} τ_A(L_σ) = τ_{A→B}(L^A), which is (C3). (⇒) Given (C1)–(C3), define Ψ_σ =
-
-R_A^{−1} ψ^A and L_σ = τ_A^{−1}(L^A). Then R_A Ψ_σ = ψ^A by construction, R_B Ψ_σ = V_{A→B} ψ^A ≐
-
-ψ^B by (C2), τ_A(L_σ) = L^A, and τ_B(L_σ) = τ_{A→B}(L^A) = L^B by (C3). □
-
-
-
-The content of Theorem 5.6 is clearest when stated in terms of orbits.
-
-
-
-Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state Ω_σ
-
-= (S_σ, L_σ), its description orbit is
-
-
-
-        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
-
-
-
-Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
-
-belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
-
-orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
-
-equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
-
-that admissible complete state.
-
-
-
-Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
-
-description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
-
-that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
-
-of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
-
-definition of the orbit. □
-
-
-
-Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
-
-not (C3); they describe different realized histories with the same present state. More precisely:
-
-
-
-    (a) For complete histories, in which the initial condition counts as part of the past, such
-
-    pairs exist for every invertible law.
-
-
-
-    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
-
-    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
-
-
-
-Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
-
-initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
-
-profiles, since their transition propositions differ. Take the frame-A description of one and the
-
-frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
-
-to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
-
-
-
-Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
-
-presentism the initial condition is a past fact like any other, so this is the comparison relevant
-
-to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
-
-condition held fixed.
-
-
-
-Three levels of identity can now be distinguished, and the point at which interpretation enters can
-
-be located exactly.
-
-
-
-    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
-
-    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
-
-    is a mathematical relation between representations.
-
-
-
-    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
