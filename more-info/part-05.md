@@ -1,6 +1,32 @@
 # More Info
 
-Part 05 of 5 (954 words)
+Part 05 of 5 (1,092 words)
+
+The analogy is strongest if the teapot is imagined forming inside the house from the house’s own
+
+clay, water, and heat. Even then it would not be the house. That matches the human case: people were
+
+not made outside the universe and inserted into it; they arose from processes within it. Originating
+
+within a system does not make a subsystem identical to the system.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+32. Wholes do not inherit every property of their parts
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A teapot can be hot without the house being a teapot, and a person can be conscious, hungry,
+
+remembering, or deciding without the universe as a whole having those experiences, memories, or
+
+decisions. Those properties belong to the particular organized system that instantiates them. “We
+
+are the universe experiencing itself” can work as poetry, but as a literal metaphysical claim it is
 
 much weaker. The precise statement is that persons are portions of the universe organized in ways
 

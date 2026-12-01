@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 5 (1,785 words)
+Part 01 of 5 (1,799 words)
 
 MORE INFO
 
@@ -121,6 +121,38 @@ kept distinct:
 
 
 They can correspond without collapsing into one another.
+
+
+
+The distinction holds even where a representation has nothing real to correspond to. Under CTGP,
+
+existence is present existence: alongside what exists at the current stage there is no further kind
+
+of existence, whether past, future, or merely conceptual. A concept, a story, or an entire fictional
+
+universe can nonetheless be conceived, discussed, and represented now. What exists in that case is
+
+the representation, an information-bearing physical state such as a neural pattern, a printed page,
+
+or a stored file, and its content is real as information. What that content is about need not exist
+
+at all:
+
+
+
+    existing concept of X ≠ existing X
+
+
+
+The referent’s standing differs from case to case. A past event existed and no longer does, and the
+
+present world itself makes truths about it true (section 9). A possible future has not been
+
+generated and may never be (section 16). The things in a fictional universe never existed in
+
+reality. In every case the representation’s present existence does not carry over to what it
+
+represents, and treating it as though it did is a category error.
 
 
 
@@ -405,37 +437,3 @@ been, at stage σ′, such that p. These properties belong to the present state 
 acquired, are retained at every later stage.
 
 
-
-Records play a different role. Records are categorical physical structures that carry evidence about
-
-the past, and they can be degraded or erased. They are evidence, not truthmakers. Losing a record
-
-therefore does not change what happened; it changes only what an embedded observer can come to know.
-
-CTGP states the cost of this position openly: past-tensed properties do not supervene on the
-
-present’s categorical physical configuration, since two present states could agree in every
-
-categorical respect while differing in their pasts. This is the familiar objection that Lucretian
-
-properties “cheat” (Sider).
-
-
-
-The distinction matters because it separates two questions that are easy to run together. Whether
-
-something happened is settled by the present world’s past-tensed profile. Whether anyone can
-
-establish that it happened depends on surviving records and on the signals available to an observer.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10. Causal influence, surviving information, and recoverability
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Suppose A causes B, B causes C, and C causes D. By the time D exists, A may be entirely gone, and

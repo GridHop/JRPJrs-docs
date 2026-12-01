@@ -192,11 +192,11 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 ## More Info
 - [Contents](more-info/index.html) — 5 parts
 
-- [Part 01 HTML](more-info/part-01.html) · [Markdown](more-info/part-01.md) — 1,785 words
-- [Part 02 HTML](more-info/part-02.html) · [Markdown](more-info/part-02.md) — 1,788 words
-- [Part 03 HTML](more-info/part-03.html) · [Markdown](more-info/part-03.md) — 1,789 words
-- [Part 04 HTML](more-info/part-04.html) · [Markdown](more-info/part-04.md) — 1,789 words
-- [Part 05 HTML](more-info/part-05.html) · [Markdown](more-info/part-05.md) — 954 words
+- [Part 01 HTML](more-info/part-01.html) · [Markdown](more-info/part-01.md) — 1,799 words
+- [Part 02 HTML](more-info/part-02.html) · [Markdown](more-info/part-02.md) — 1,799 words
+- [Part 03 HTML](more-info/part-03.html) · [Markdown](more-info/part-03.md) — 1,797 words
+- [Part 04 HTML](more-info/part-04.html) · [Markdown](more-info/part-04.md) — 1,799 words
+- [Part 05 HTML](more-info/part-05.html) · [Markdown](more-info/part-05.md) — 1,092 words
 
 ## Deal's Worth
 - [Contents](deals-worth/index.html) — 21 parts

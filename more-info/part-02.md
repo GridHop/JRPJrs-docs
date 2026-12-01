@@ -1,6 +1,40 @@
 # More Info
 
-Part 02 of 5 (1,788 words)
+Part 02 of 5 (1,799 words)
+
+Records play a different role. Records are categorical physical structures that carry evidence about
+
+the past, and they can be degraded or erased. They are evidence, not truthmakers. Losing a record
+
+therefore does not change what happened; it changes only what an embedded observer can come to know.
+
+CTGP states the cost of this position openly: past-tensed properties do not supervene on the
+
+present’s categorical physical configuration, since two present states could agree in every
+
+categorical respect while differing in their pasts. This is the familiar objection that Lucretian
+
+properties “cheat” (Sider).
+
+
+
+The distinction matters because it separates two questions that are easy to run together. Whether
+
+something happened is settled by the present world’s past-tensed profile. Whether anyone can
+
+establish that it happened depends on surviving records and on the signals available to an observer.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+10. Causal influence, surviving information, and recoverability
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Suppose A causes B, B causes C, and C causes D. By the time D exists, A may be entirely gone, and
 
 there may be no recoverable record from which any observer could reconstruct it. D can nevertheless
 
@@ -379,45 +413,3 @@ exist and representations of things that do not yet exist, and only the former c
 referent:
 
 
-
-• Memory: past event → present representation.
-
-• Perception: present interaction → present representation.
-
-• Intention: present representation → action → future event.
-
-
-
-The same kind of thing, an information-bearing physical state, can play radically different causal
-
-roles depending on its position in the causal network. A photograph of a fire and a plan to start a
-
-fire may share descriptive content while doing opposite causal work.
-
-
-
-====================================================================================================
-
-PART IV. Personal Identity
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-17. Identity as the continuity of one’s own mind
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A natural criterion of personal identity is the continuity of the individual’s own mind. This is
-
-stronger and more precise than requiring the same body, atoms, or physical configuration, all of
-
-which change over a lifetime: molecules are replaced, appearance changes, neural configuration
-
-shifts from moment to moment, and memories are formed and lost. The relevant continuity is
-
-continuity of the mind as an ongoing process, which makes identity fundamentally diachronic rather

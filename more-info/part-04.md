@@ -1,6 +1,38 @@
 # More Info
 
-Part 04 of 5 (1,789 words)
+Part 04 of 5 (1,799 words)
+
+The criterion is not without difficulty. Consider neurons replaced one at a time by functional
+
+equivalents until none of the originals remains. On a continuity reading, each replacement is
+
+incorporated into an already existing organization. On a “micro-reconstruction” reading, each
+
+replacement destroys one component and creates a successor from a description of it. Nothing in the
+
+physical process announces which reading is correct. Between gradual molecular turnover and
+
+whole-brain scan-and-rebuild lies a spectrum, and candidate dividing features include locality,
+
+temporal continuity, preservation of causal organization, the absence of an informational
+
+bottleneck, the absence of branching, or some combination. The framework has not established which
+
+of these is decisive; what it has done is locate the precise unresolved variable. Whatever criterion
+
+is chosen will settle the teleporter, the printer, gradual replacement, mind uploading, and the Ship
+
+of Theseus at once.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+23. Is the criterion discovered or chosen?
+
+----------------------------------------------------------------------------------------------------
+
+
 
 Ordinarily, “we do not know whether X” means that there is a determinate fact not yet discovered.
 
@@ -361,29 +393,3 @@ higher ones does not make the levels identical. A neuron is part of a brain, a b
 person, and a person is part of the universe, yet neuron ≠ brain ≠ person ≠ universe.
 
 
-
-The analogy is strongest if the teapot is imagined forming inside the house from the house’s own
-
-clay, water, and heat. Even then it would not be the house. That matches the human case: people were
-
-not made outside the universe and inserted into it; they arose from processes within it. Originating
-
-within a system does not make a subsystem identical to the system.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-32. Wholes do not inherit every property of their parts
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A teapot can be hot without the house being a teapot, and a person can be conscious, hungry,
-
-remembering, or deciding without the universe as a whole having those experiences, memories, or
-
-decisions. Those properties belong to the particular organized system that instantiates them. “We
-
-are the universe experiencing itself” can work as poetry, but as a literal metaphysical claim it is

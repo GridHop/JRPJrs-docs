@@ -51,9 +51,9 @@
       "title": "More Info",
       "slug": "more-info",
       "source_filename": "More_Info.docx",
-      "source_paragraphs": 907,
-      "published_paragraphs": 907,
-      "words": 8105,
+      "source_paragraphs": 923,
+      "published_paragraphs": 923,
+      "words": 8286,
       "parts": 5
     },
     {
@@ -1565,46 +1565,46 @@
       "work": "more-info",
       "part": 1,
       "source_paragraph_start": 0,
-      "source_paragraph_end_exclusive": 219,
-      "paragraphs": 219,
-      "words": 1785,
-      "sha256_paragraph_sequence": "f7acf3dbc6b7f46684a5ec0a5b79271d43986079a1ae4ed59c5e3feb4a2bad38"
+      "source_paragraph_end_exclusive": 218,
+      "paragraphs": 218,
+      "words": 1799,
+      "sha256_paragraph_sequence": "524b4a3b01b69ab7d4d80435f702536b379d606f13196762a3c1266bb3bedd8d"
     },
     {
       "work": "more-info",
       "part": 2,
-      "source_paragraph_start": 219,
-      "source_paragraph_end_exclusive": 429,
-      "paragraphs": 210,
-      "words": 1788,
-      "sha256_paragraph_sequence": "1cc769a0d10bc85b3f34c0165c571c3e1aa000a0428c1b259ba298afa1ae8d0c"
+      "source_paragraph_start": 218,
+      "source_paragraph_end_exclusive": 424,
+      "paragraphs": 206,
+      "words": 1799,
+      "sha256_paragraph_sequence": "98128dc8785d5fc86ad251fe3a0e64b45da3e57757ceb56b413dfebf5c106558"
     },
     {
       "work": "more-info",
       "part": 3,
-      "source_paragraph_start": 429,
+      "source_paragraph_start": 424,
       "source_paragraph_end_exclusive": 607,
-      "paragraphs": 178,
-      "words": 1789,
-      "sha256_paragraph_sequence": "0c3b62a9ef6ed51531750f704092b4a781921a88ed3f623630cf4490596a28c1"
+      "paragraphs": 183,
+      "words": 1797,
+      "sha256_paragraph_sequence": "2e328aa539c12cdeaf4aaf8bc53a5926e6d63bf483286572b085c0cec78976b7"
     },
     {
       "work": "more-info",
       "part": 4,
       "source_paragraph_start": 607,
-      "source_paragraph_end_exclusive": 800,
-      "paragraphs": 193,
-      "words": 1789,
-      "sha256_paragraph_sequence": "9bed9189345f1ddc2646b106bbd46aba885ca02be55a6a1b8593ad41ecf55661"
+      "source_paragraph_end_exclusive": 803,
+      "paragraphs": 196,
+      "words": 1799,
+      "sha256_paragraph_sequence": "1ee7099702ff3fb441076826d4b338e07ba6016ec507e9a271014d7d90f3d647"
     },
     {
       "work": "more-info",
       "part": 5,
-      "source_paragraph_start": 800,
-      "source_paragraph_end_exclusive": 907,
-      "paragraphs": 107,
-      "words": 954,
-      "sha256_paragraph_sequence": "927f08cd23c45fc8305f84371c52a2455109267ff01b0e0fbc74b7c103a7f639"
+      "source_paragraph_start": 803,
+      "source_paragraph_end_exclusive": 923,
+      "paragraphs": 120,
+      "words": 1092,
+      "sha256_paragraph_sequence": "05a090d253d27da0a7a23748a2b6536c5c3fa25f5e0bc12774463b1c931bb8b6"
     },
     {
       "work": "deals-worth",

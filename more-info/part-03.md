@@ -1,6 +1,48 @@
 # More Info
 
-Part 03 of 5 (1,789 words)
+Part 03 of 5 (1,797 words)
+
+• Memory: past event → present representation.
+
+• Perception: present interaction → present representation.
+
+• Intention: present representation → action → future event.
+
+
+
+The same kind of thing, an information-bearing physical state, can play radically different causal
+
+roles depending on its position in the causal network. A photograph of a fire and a plan to start a
+
+fire may share descriptive content while doing opposite causal work.
+
+
+
+====================================================================================================
+
+PART IV. Personal Identity
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+17. Identity as the continuity of one’s own mind
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A natural criterion of personal identity is the continuity of the individual’s own mind. This is
+
+stronger and more precise than requiring the same body, atoms, or physical configuration, all of
+
+which change over a lifetime: molecules are replaced, appearance changes, neural configuration
+
+shifts from moment to moment, and memories are formed and lost. The relevant continuity is
+
+continuity of the mind as an ongoing process, which makes identity fundamentally diachronic rather
 
 than configurational. A snapshot of a person at 10:00 and another at 20:00 can be different physical
 
@@ -323,37 +365,5 @@ If this criterion is adopted and applied consistently, it yields the following v
 • The Ship of Theseus repaired plank by plank: plausibly the same ship, since the existing
 
   organization continuously transforms rather than being rebuilt from a blueprint.
-
-
-
-The criterion is not without difficulty. Consider neurons replaced one at a time by functional
-
-equivalents until none of the originals remains. On a continuity reading, each replacement is
-
-incorporated into an already existing organization. On a “micro-reconstruction” reading, each
-
-replacement destroys one component and creates a successor from a description of it. Nothing in the
-
-physical process announces which reading is correct. Between gradual molecular turnover and
-
-whole-brain scan-and-rebuild lies a spectrum, and candidate dividing features include locality,
-
-temporal continuity, preservation of causal organization, the absence of an informational
-
-bottleneck, the absence of branching, or some combination. The framework has not established which
-
-of these is decisive; what it has done is locate the precise unresolved variable. Whatever criterion
-
-is chosen will settle the teleporter, the printer, gradual replacement, mind uploading, and the Ship
-
-of Theseus at once.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-23. Is the criterion discovered or chosen?
-
-----------------------------------------------------------------------------------------------------
 
 
