@@ -1,6 +1,110 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 62 (1,798 words)
+Part 13 of 62 (1,800 words)
+
+not to be regenerated, and nothing that persists is exempt from generation. An unchanging
+
+configuration is one whose successively generated states are qualitatively identical, not one
+
+standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
+
+a describable condition within it.
+
+
+
+9.5 Foliation in Strong-Curvature Regimes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
+
+and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
+
+topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
+
+undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
+
+framework:
+
+
+
+Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
+
+cosmological time. This is the primary intended domain of the framework. It is not confined to
+
+regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
+
+surfaces through strong anisotropy and collapsed structure, where only their smoothness fails (§6.1;
+
+§11.4).
+
+
+
+Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
+
+breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
+
+boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
+
+must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
+
+
+
+Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
+
+or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
+
+may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
+
+generative structure applies to the exterior region, and the interior is flagged as a domain
+
+requiring separate treatment in any future extension.
+
+
+
+CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
+
+CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
+
+global structure.
+
+
+
+Each option can be substantiated by existing results in GR. For Option (1), the empirical and
+
+theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
+
+cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
+
+generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
+
+development, would make it a consequence of the dynamics rather than an assumption, although the
+
+conjecture has inequivalent formulations that differ in the regularity required of an extension, and
+
+its strongest form, which rules out even extensions with a merely continuous metric, fails for
+
+perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
+
+Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
+
+CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
+
+precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
+
+in the same sense that thermodynamics restricts its domain to systems with well-defined state
+
+variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
+
+overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
+
+can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
+
+constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
+
+spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
 
 with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
 
@@ -8,29 +112,33 @@ black holes formed by collapse develop apparent horizons whose exterior regions 
 
 hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
 
-the exterior. Worldlines that fall inside and reach the singularity end there, typically at finite
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
 
 cosmological time; later level sets do not meet them, which is why those level sets are future
 
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Perturbations are also expected to make the
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
 
-Cauchy horizon singular through mass inflation. In Christodoulou’s formulation of strong cosmic
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
 
-censorship, the maximal globally hyperbolic development of generic initial data is expected to admit
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
 
-no extension whose metric has locally square-integrable Christoffel symbols, a regularity threshold
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
 
-associated with weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk
+globally hyperbolic development of generic initial data is expected to admit no extension whose
 
-2025). For generic perturbations of Kerr black holes, this inextendibility remains conjectural. Mass
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
 
-inflation therefore gives strong reason to doubt that the idealized analytic extension of the Kerr
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
 
-interior beyond the inner horizon is physically realized, although it does not by itself establish
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
 
-that no continuation is possible. These three anchors ground the three-option framework in
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
 
-established GR results.
+beyond the inner horizon is physically realized, although it does not by itself establish that no
+
+continuation is possible. These three anchors ground the three-option framework in established GR
+
+results.
 
 
 
@@ -263,137 +371,3 @@ single-outcome model with relational GRW-type events and a Lucretian truth profi
 independent determinacy and cross-frame identification of realized histories, and set out a
 
 compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity,
-
-including conditions under which outcome histories are foliation independent (§Q13.4) and the
-
-energy–momentum cost of Gaussian collapse (Proposition Q13.16).
-
-
-
-10.2 Pre-Classical Regime and Emergent Effective Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
-
-The earliest regime of the universe is governed by the minimal generative structure described in
-
-Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
-
-smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
-
-may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
-
-coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
-
-generative structure, not as a law that held unmodified from the initial singularity. This alignment
-
-places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
-
-emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
-
-without committing CTGP to any one of them.
-
-
-
-The following table formalizes the domain of validity for each ontological level and its associated
-
-formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
-
-the column “Status” specifies the ontological category per Postulate 5.
-
-
-
-Level                  | Description             | Status (per Postulate   | Formal domain
-
-                       |                         | 5)                      |
-
------------------------+-------------------------+-------------------------+------------------------
-
-σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
-
-                       | ordering parameter      |                         | geometric and emergent)
-
-
-
-Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
-
-                       | generative stages       | hybrid                  | representation valid
-
-                       |                         |                         | only post-emergence
-
-
-
-General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
-
-(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
-
-
-
-QFT                    | Relativistic quantum    | Effective               | Emergent geometric
-
-                       | field dynamics          |                         | regime only
-
-
-
-Thermodynamics         | Statistical             | Emergent                | After sufficient
-
-                       | regularities from       |                         | decoherence and coarse-
-
-                       | coarse-graining         |                         | graining
-
-
-
-The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
-
-present and active at all stages, while every other level of law acquires its formal machinery only
-
-after the conditions for that level have been realized. GR is therefore never retroactively applied
-
-to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
-
-table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
-
-unrestricted.
-
-
-
-10.3 Pre-Geometric Ontology
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
-
-generative ordering, of which classical spacetime geometry is an effective continuum approximation.
-
-The principles that govern this relationship are stated below and in §10.4.
-
-
-
-Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
-
-effective low-energy description of underlying generative and causal relations. Diffeomorphism
-
-invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
-
-feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
-
-should therefore be interpreted as an effective low-energy action valid after the emergence of
-
-classical geometry, not as a fundamental statement about pre-geometric structure.
-
-
-
-Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
-
-causal relations and generative ordering. This principle connects naturally to the
-
-Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
-
-that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
-
-strengthens these results from a mathematical convenience into an ontological commitment: geometry

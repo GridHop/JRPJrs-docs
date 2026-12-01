@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 12 of 62 (1,789 words)
+Part 12 of 62 (1,788 words)
+
+level set of cosmological time and so occurs at that level set’s global time. This introduces no
+
+second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
+
+cosmological time and local time are both time and equally valid as time: neither is a lesser or
+
+conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
+
+the cosmic value is the congruence along which it is measured and the fact that its level sets
+
+foliate the spacetime, not that it is a different sort of thing.
+
+
+
+This is why the matter-frame congruence enters as a realization rather than as a criterion of
+
+membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
 
 comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
 
@@ -30,6 +48,38 @@ succession.
 
 
 
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
+
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
+
+value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
+
+time since the initial singularity. The converse does not hold. A worldline that falls into a black
+
+hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
+
+proper time and at a finite value of τ, so it meets no later level set, although later level sets
+
+are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
+
+end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
+
+finite, but where cosmological time has no end, τ increases without bound along it, so it meets
+
+every later level set. In both cases local time ends after a finite proper time while cosmological
+
+time continues, so an end of local time does not imply an end of cosmological time.
+
+
+
 In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 
 outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
@@ -44,15 +94,33 @@ produces, and on large scales it's the frame in which the cosmic microwave backg
 
 Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
 
-local effects like time dilation stay fully intact. Picture two people raising their arms billions
+local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
 
-of light years apart. They can never signal each other, and their clocks don't agree, but they still
+tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
 
-belong to the same stage of the present. Think of a computer’s shared system time, with each program
+end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
 
-showing its own timer — except that no clock anywhere keeps the present; the universe’s own
+time are always co-present: global time is universal cosmological time, and any local time, for as
 
-structure does.
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
+
+equally valid as time: global time settles which events are co-present, and local time is the time
+
+each system's own physical processes run on. Clocks aren't tied to either one. A clock built
+
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
 
 
 
@@ -189,107 +257,3 @@ neither needs to be. An absence of known examples together with an absence of a 
 impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
 
 in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
-
-not to be regenerated, and nothing that persists is exempt from generation. An unchanging
-
-configuration is one whose successively generated states are qualitatively identical, not one
-
-standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
-
-a describable condition within it.
-
-
-
-9.5 Foliation in Strong-Curvature Regimes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
-
-and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
-
-topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
-
-undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
-
-framework:
-
-
-
-Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
-
-cosmological time. This is the primary intended domain of the framework. It is not confined to
-
-regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
-
-surfaces through strong anisotropy and collapsed structure, where only their smoothness fails (§6.1;
-
-§11.4).
-
-
-
-Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
-
-breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
-
-boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
-
-must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
-
-
-
-Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
-
-or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
-
-may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
-
-generative structure applies to the exterior region, and the interior is flagged as a domain
-
-requiring separate treatment in any future extension.
-
-
-
-CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
-
-CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
-
-global structure.
-
-
-
-Each option can be substantiated by existing results in GR. For Option (1), the empirical and
-
-theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
-
-cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
-
-generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
-
-development, would make it a consequence of the dynamics rather than an assumption, although the
-
-conjecture has inequivalent formulations that differ in the regularity required of an extension, and
-
-its strongest form, which rules out even extensions with a merely continuous metric, fails for
-
-perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
-
-Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
-
-CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
-
-precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
-
-in the same sense that thermodynamics restricts its domain to systems with well-defined state
-
-variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
-
-overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
-
-can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
-
-constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
-
-spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent

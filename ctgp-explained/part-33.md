@@ -1,6 +1,96 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 62 (1,795 words)
+Part 33 of 62 (1,796 words)
+
+    (b) *With one fixed initial condition (s = 0, J = 0).* For every initial state with nonzero
+
+    amplitude on the configuration b−a = 1, c−a = 3 (N ≥ 4), the two histories of Proposition 8.1
+
+    both have nonzero probability under the law of Example 11.3, both reach the same present ray,
+
+    and their next-event distributions again differ in total variation by exactly λ/6.
+
+
+
+Proof. A kernel on present states, even a stage-dependent one, assigns the same next-event
+
+distribution to any two histories of equal length that reach the same present ray. It therefore
+
+suffices to exhibit such pairs with different next-event distributions.
+
+
+
+(a) Take the histories ω_1 = ((A,B,d), k) and ω_2 = (∅, k) with any d and any flash k. Under the
+
+law, ω_1 applies F_k at its second transition (its first event is on the pair (A,B)), and ω_2
+
+applies F″_k (its first event is ∅). The branch products M_1 = F_k W F_{(A,B,d)} W and M_2 = F″_k W
+
+F_∅ W are invertible, because for s > 0 every Kraus operator of either instrument is invertible
+
+(w(r) > 0 for all r and λ < 1). Define the initial rays [M_1^{−1} Φ] and [M_2^{−1} Φ]. Running each
+
+history from its initial ray returns a vector proportional to Φ, and each transition has nonzero
+
+probability because invertible operators annihilate no nonzero vector. At the present stage, ω_1
+
+calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state with separations x, y, and
+
+y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
+
+w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is the
+
+corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over the
+
+three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
+
+variation distance is λ/6.
+
+
+
+(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
+
+Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
+
+P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
+
+basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
+
+applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
+
+multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
+
+the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
+
+projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
+
+unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
+
+3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
+
+have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
+
+y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
+
+state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
+
+by λ/6. □
+
+
+
+The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
+
+parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
+
+at the same present ray with nonzero probability, and the next-event distributions differ in total
+
+variation by 0.1000 = λ/6.
+
+
+
+Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
+
+law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
 
 admissible present physical states, whether the comparison is made across initial conditions or with
 
@@ -261,143 +351,5 @@ Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discre
 continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
 
 §3; (A7) is vacuous on their domain, which contains no classical spacetime.
-
-
-
-Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
-
-discrete time, composition is the product of one-step kernels; in continuous time it follows from
-
-the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
-
-Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
-
-Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
-
-
-
-Q12.3 Three Levels of Compatibility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
-
-in this Part.
-
-
-
-Level        | What has been established
-
--------------+----------------------------------------------------------------------------
-
-Conceptual   | No identified logical contradiction under specified assumptions
-
-Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
-
-Physical     | The model reproduces the required observations and survives empirical tests
-
-
-
-Table Q3. Three levels of compatibility.
-
-
-
-The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
-
-does not establish physical compatibility, and a mathematically consistent model can be physically
-
-inadequate. The results below for the relativistic, temporal, and gravitational directions are of
-
-three kinds: finite-dimensional theorems that are analogues of the required results, conditional
-
-propositions, and open targets.
-
-
-
-Q12.4 Ontology Versus Implementation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
-
-theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
-
-different physical mechanisms. They are therefore candidate realizations to be investigated, not
-
-components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
-
-chosen because every claim about it can be proved.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q13. Relativistic Quantum Fields: Realized-History Consistency
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q13.1 Background Structure
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
-
-g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
-
-p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
-
-
-
-The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
-
-stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
-
-inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
-
-strictly increasing along future-directed causal curves; every point p lies at the future end of a
-
-maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
-
-Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
-
-closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
-
-(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
-
-two-sided sense, and the paper says so explicitly. The following proposition states exactly when
-
-they are.
-
-
-
-Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
-
-nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
-
-contains points at which T > a.
-
-
-
-Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
-
-of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
-
-along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
-
-so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
-
-its points, and extend it to the past to an inextendible causal curve. Because T is strictly
-
-increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
-
-it). The curve never meets S_a, so S_a is not a Cauchy surface. □
 
 

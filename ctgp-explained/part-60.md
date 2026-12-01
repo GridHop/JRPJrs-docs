@@ -2,6 +2,218 @@
 
 Part 60 of 62 (1,796 words)
 
+    bvec += wt * Ev @ (np.sin(Om * t) / Om * (Ev.T @ ht))
+
+dE_can = (avec @ avec + bvec @ Kl @ bvec) / (8 * sig**2)
+
+ks = 2 * np.pi * np.arange(Nl) / Nl
+
+wk = np.sqrt(mf**2 + (2 * np.sin(ks / 2))**2)
+
+ht_hat = np.array([np.sum(tw * bump(ts / T0) * np.exp(1j * wk[j] * ts)) for j in range(Nl)])
+
+hx_hat = np.array([np.sum(hx * np.exp(-1j * ks[j] * xs)) for j in range(Nl)])
+
+dE_mode = np.sum(np.abs(ht_hat * hx_hat)**2) / (8 * sig**2 * Nl)
+
+print('   (c) lattice: canonical %.12f, Fourier formula %.12f, relative diff. %.1e'
+
+      % (dE_can, dE_mode, abs(dE_can - dE_mode) / dE_can))
+
+# (d) Delta P^mu transforms as a four-vector (continuum, 1+1 dimensions, mass 1)
+
+mf, sig = 1.0, 0.9
+
+
+
+def hfun(t, x):
+
+    return bump(t / 1.2) * bump((x - 0.3 - 0.4 * t) / 1.5) * (1 + 0.4 * x)
+
+
+
+def dP(hf, tmax, xmax, n):
+
+    """(1/(4 sig^2)) int dk/(2 pi 2 omega) k^mu |h^(omega_k, k)|^2 by quadrature"""
+
+    tt, xx = np.linspace(-tmax, tmax, n), np.linspace(-xmax, xmax, n)
+
+    TT, XX = np.meshgrid(tt, xx, indexing='ij')
+
+    kg = np.linspace(-80, 80, 8001)
+
+    omk = np.sqrt(mf**2 + kg**2)
+
+    Et, Ex = np.exp(1j * np.outer(omk, tt)), np.exp(-1j * np.outer(kg, xx))
+
+    hh = np.sum((Et @ hf(TT, XX)) * Ex, axis=1) * (tt[1] - tt[0]) * (xx[1] - xx[0])
+
+    wgt = np.abs(hh)**2 / (4 * np.pi * omk) * (kg[1] - kg[0]) / (4 * sig**2)
+
+    return np.array([np.sum(wgt * omk), np.sum(wgt * kg)])
+
+
+
+eta = 0.5
+
+L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
+
+Li = np.linalg.inv(L)
+
+P0 = dP(hfun, 1.25, 2.4, 500)
+
+P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
+
+        3.2, 3.6, 900)
+
+print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
+
+      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
+
+print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
+
+      % np.abs(P1 - L @ P0).max())
+
+
+
+print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
+
+# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
+
+# u = t - x, v = t + x, with product smearings beta(u) beta(v).
+
+zn, zw = np.polynomial.legendre.leggauss(200)
+
+Ib = np.sum(zw * bump(zn))
+
+beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
+
+gn, gw = np.polynomial.legendre.leggauss(64)
+
+
+
+def Bcdf(z):
+
+    z = np.clip(z, -1, 1)
+
+    s = -1 + np.outer(z + 1, gn + 1) / 2
+
+    return (z + 1) / 2 * (beta(s) @ gw)
+
+
+
+def Sfun(dd):
+
+    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
+
+    if dd >= 2:
+
+        return 1.0
+
+    if dd <= -2:
+
+        return -1.0
+
+    if dd < 0:
+
+        return -Sfun(-dd)
+
+    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
+
+
+
+def relation(pts, dl):
+
+    """R[i, j]: region j meets the causal future of region i"""
+
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+
+    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
+
+    np.fill_diagonal(R, False)
+
+    return R
+
+
+
+def geometry(pts, dl, scale):
+
+    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
+
+    n = len(pts)
+
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+
+    E = np.zeros((n, n))
+
+    for i in range(n):
+
+        for j in range(i + 1, n):
+
+            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
+
+            E[i, j], E[j, i] = val, -val
+
+    return relation(pts, dl), E
+
+
+
+def topo(R, rng=None):
+
+    """a linear extension of R (random if rng is given); None if R has a cycle"""
+
+    n = len(R)
+
+    indeg = R.sum(0).astype(int)
+
+    order, avail = [], [i for i in range(n) if indeg[i] == 0]
+
+    while avail:
+
+        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
+
+        order.append(k)
+
+        for j in np.nonzero(R[k])[0]:
+
+            indeg[j] -= 1
+
+            if indeg[j] == 0:
+
+                avail.append(j)
+
+    return order if len(order) == n else None
+
+
+
+def cov_closed(order, E, Sig, sg):
+
+    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
+
+    C = Sig + np.diag(sg**2)
+
+    for pos, m in enumerate(order):
+
+        e = np.zeros(len(order))
+
+        for m2 in order[pos + 1:]:
+
+            e[m2] = E[m2, m]
+
+        C = C + np.outer(e, e) / (4 * sg[m]**2)
+
+    return C
+
+
+
+def absE(E):
+
+    w_, V_ = eigh(1j * E)
+
+    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
+
+
+
 rng = np.random.default_rng(2027)
 
 dl, scale = 0.5, 4.0
@@ -291,183 +503,3 @@ while nbad < 300:
     dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
 
     nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)
-
-print('   (f) %d non-orderable configurations ordered by centre time in two frames' % nbad)
-
-print('       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f'
-
-      % (nchg, maxd))
-
-print('   (g) centre-time order is a linear extension of the causal order in %d of the %d'
-
-      % (t_ext, nconf))
-
-print('       orderable configurations of item (c)')
-
-
-
-# (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:
-
-# j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order
-
-# of t. Light-cone centres (u, v) give j < c1 < y causally, j and y causally separated.
-
-uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])
-
-pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])
-
-R, E = geometry(pts, dl, 8.0)
-
-print('   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,'
-
-      % (E[0, 1], E[1, 3]))
-
-print('       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f' % (E[1, 2], abs(E[0, 3])))
-
-gl = lambda x: (1 + np.tanh(2 * x)) / 2
-
-for nc in (36, 44):
-
-    a1, a2 = modes(nc, 2)
-
-    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
-
-    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
-
-    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
-
-    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
-
-            E[0, 2] * p1 - E[2, 3] * p2, q2]
-
-    for i in range(4):
-
-        for k in range(4):
-
-            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
-
-            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
-
-    ey = eigh(phis[3])
-
-    w1, V1 = eigh(phis[1])
-
-    w0, V0 = eigh(phis[0])
-
-
-
-    def target_law(at_j, luders):
-
-        rho = np.zeros((nc * nc, nc * nc), complex)
-
-        rho[0, 0] = 1
-
-        if at_j == 'kick':
-
-            U = expm(3j * phis[0])
-
-            rho = U @ rho @ U.conj().T
-
-        elif at_j == 'collapse':
-
-            rho = dephase(rho, phis[0], 0.8)
-
-        elif at_j == 'luders':                  # an operation outside the Weyl-diagonal class
-
-            K = [V0 @ np.diag(np.sqrt(gl(w0))) @ V0.conj().T,
-
-                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]
-
-            rho = sum(k @ rho @ k.conj().T for k in K)
-
-        if luders:
-
-            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,
-
-                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]
-
-            rho = sum(k @ rho @ k.conj().T for k in K)
-
-        else:
-
-            rho = dephase(rho, phis[1], 0.8)
-
-        rho = dephase(rho, phis[2], 0.9)
-
-        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])
-
-
-
-    base = target_law(None, False)
-
-    dk = np.abs(target_law('kick', False) - base).max()
-
-    dc = np.abs(target_law('collapse', False) - base).max()
-
-    lb = target_law(None, True)
-
-    dlk = np.abs(target_law('kick', True) - lb).max()
-
-    print('       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,' % (nc, dk))
-
-    dlj = np.abs(target_law('luders', False) - base).max()
-
-    print('       by a collapse at j %.1e; target law sums to %.12f' % (dc, base.sum()))
-
-    print('       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e' % dlj)
-
-    print('       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f'
-
-          % dlk)
-
-
-
-print('C4. Gapless pointer realization of the collapses (Proposition 13.31)')
-
-# Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the
-
-# density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded
-
-# part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.
-
-
-
-def Mret(pts, dl, scale):
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    n = len(pts)
-
-    M = np.zeros((n, n))
-
-    for k in range(n):
-
-        for l in range(n):
-
-            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))
-
-                                        * (1 + Sfun((v[k] - v[l]) / dl)))
-
-    return M
-
-
-
-def ordered_sums(pts, dl, scale, nn, eta):
-
-    """sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time
-
-    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings"""
-
-    z, wz = np.polynomial.legendre.leggauss(nn)
-
-    Zu, Zv = np.meshgrid(z, z, indexing='ij')
-
-    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()
-
-    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]
-
-    T = np.zeros((len(pts), len(pts)))
-
-    for k in range(len(pts)):
-
-        for l in range(len(pts)):

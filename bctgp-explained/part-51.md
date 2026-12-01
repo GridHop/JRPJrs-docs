@@ -2,6 +2,120 @@
 
 Part 51 of 67 (1,790 words)
 
+R_A ∘ ℐ^{phys} = ℐ^A ∘ R_A and R_B ∘ ℐ^{phys} = ℐ^B ∘ R_B, for compositions of events as well as
+
+single events. This holds although the two descriptions can assign different temporal localizations,
+
+and different orderings, to the events.
+
+
+
+A statement of the conjecture for a given class must specify the domains of the reductions and what
+
+makes events in two descriptions correspond. Agreement of probabilities is not enough, because one
+
+physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore
+
+concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is
+
+possible: a clock-relative description may admit no globally valid ordering of the events. Section
+
+14.5 proves it for one family of instruments, late-record projective measurements, in a model with
+
+two ideal clocks. A proof for a broader class would establish a realized-history measure shared
+
+across clocks. It would not show that the events are generated in a fundamental succession, which
+
+requires an ordering compatible with the constraint and its gauge symmetries (§14.6).
+
+
+
+Q14.5 Two Ideal Clocks With the Interventions in the Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The construction of this subsection removes the external stage index of Proposition 14.2. The
+
+interventions are part of the constraint, and the events, their probabilities, and their instruments
+
+are defined on the physical Hilbert space.
+
+
+
+Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonical pair (T, P) with [T,
+
+P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
+
+Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
+
+switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock, c(k) ∈
+
+{A, B}. The constraint is
+
+
+
+        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
+
+
+
+Proposition 14.5 (Two ideal clocks and record events).
+
+
+
+    (a) *Physical states and reductions.* In the representation in which T_A and T_B act by
+
+    multiplication, ĈΨ = 0 is the transport equation i(∂_{tA} + ∂_{tB})Ψ = H_Δ(t_A)Ψ along the lines
+
+    of constant offset Δ = t_A − t_B, where
+
+
+
+        H_Δ(s) = H_S + Σ_{c(k)=A} g_k(s) V_k + Σ_{c(k)=B} g_k(s − Δ) V_k.
+
+
+
+    Its solutions are Ψ(t_A, t_B) = U_Δ(t_A) χ(Δ), with U_Δ(s) the unitary propagator of H_Δ from a
+
+    fixed initial value s_0 and χ: ℝ → K. With the inner product ⟨Ψ, Ψ′⟩ = ∫ ⟨χ(Δ), χ′(Δ)⟩ dΔ, the
+
+    physical Hilbert space is H_{phys} ≅ L²(ℝ, K). The offset T_A − T_B commutes with Ĉ. For every
+
+    pair of readings τ and τ′, the reductions R_A(τ): Ψ ↦ Ψ(τ, ·) and R_B(τ′): Ψ ↦ Ψ(·, τ′) are
+
+    unitary from H_{phys} onto L²(ℝ, K).
+
+
+
+    (b) *Temporal localization.* Relative to clock A, interactions keyed to A act at the definite
+
+    A-times [a_k, b_k], and interactions keyed to B act at the A-times [a_k + Δ, b_k + Δ], which are
+
+    spread according to the distribution of the offset in the state. Relative to clock B the roles
+
+    are exchanged.
+
+
+
+    (c) *Record events.* Let E_1, …, E_n be commuting projections on K, each commuting with H_S. Let
+
+    H_{phys}^I be the subspace of physical states whose offsets lie in a bounded interval I = [δ_−,
+
+    δ_+], and let s* be an A-time after every interaction for every Δ ∈ I, that is, s* ≥ b_k for
+
+    interactions keyed to A and s* ≥ b_k + δ_+ for those keyed to B. Then the operators O_j =
+
+    U_Δ(s*)† E_j U_Δ(s*), acting pointwise in Δ, are commuting projections on H_{phys}^I, and
+
+
+
+        R_A(τ) O_j = E_j R_A(τ)  for τ ≥ s*,     R_B(τ′) O_j = E_j R_B(τ′)  for τ′ ≥ s* − δ_−.
+
+
+
+    Every finite history of record outcomes therefore has the same probability in the clock-neutral
+
     description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
 
     O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
@@ -165,117 +279,3 @@ instruments. CTGP’s definite-ordering commitment (C-e) concerns stages and the
 located in them, not unitary couplings, so parts (d) and (e) do not conflict with it. What
 
 Proposition 14.5 does not supply is a generative order of the record events. Their instruments
-
-commute, so every order gives the same law, and designating one order as generative is interpretive
-
-in the sense of §14.6. The proposition is also limited by its idealizations. Ideal clocks have
-
-Hamiltonians unbounded below, and for clocks with bounded Hamiltonians the reductions are no longer
-
-unitary (Höhn, Smith & Lock 2021). Events that occur while interactions are active, and
-
-interventions that do not single out one clock, are not covered.
-
-
-
-Q14.6 The Possible Obstruction
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A fully relational quantum theory may treat all clock choices as physically equivalent and deny that
-
-any further, objective generative ordering exists. CTGP could then still be added as an ontological
-
-interpretation, but the added structure would have to be compatible with the theory’s constraints
-
-and gauge symmetries. Two cases must be distinguished. If the added ordering has no physical
-
-effects, it is interpretive rather than a new physical variable. If it affects event probabilities,
-
-it is a physical hypothesis subject to empirical test. Section 13.10 meets the same alternative from
-
-the side of collapse dynamics: cosmological time could fix the local frame and the order of
-
-conflicting collapses covariantly, but only as a dynamical ordering (Remark 13.25).
-
-
-
-Recent work sharpens the problem. Baumann and Lock (2026) report that, of the ways of modeling
-
-interventions within relational dynamics, only one that builds the interventions into the constraint
-
-remains causally consistent across multiple clocks, that it requires some temporal delocalization,
-
-and that it naturally describes indefinite causal order. CTGP cannot simply stipulate that every
-
-clock-relative temporal ordering is the same. It must identify which physical ordering is
-
-ontologically fundamental and prove that legitimate temporal descriptions can be related to it. If
-
-indefinite causal order turned out to be fundamental, rather than a feature of clock-relative
-
-descriptions, CTGP’s primitive ordering would require generalization (C-e; Parts I–IV, §6.4).
-
-
-
-Three claims must be kept apart in assessing this possibility. (i) Every effective quantum operation
-
-has a definite classical order. The quantum switch (Chiribella, D’Ariano, Perinotti & Valiron 2013)
-
-is the standard example of a process for which this fails, and photonic quantum-switch experiments
-
-(Procopio et al. 2015) support processes whose effective operations cannot be represented as
-
-ordinary probabilistic mixtures of fixed orders within the relevant operational framework. (ii) The
-
-finer-grained physical interactions have a definite causal order. A failure of (i) does not
-
-establish a failure of (ii): for realizations in a classical background spacetime, and under
-
-specified assumptions about relativistic causality and the spacetime localization of systems,
-
-Vilasini and Renner (2024) show that such processes admit a fine-grained description with a definite
-
-acyclic causal order. This is not a general theorem that every quantum process has a definite
-
-underlying causal order, and it does not address superpositions of spacetime geometry (§15.1). (iii)
-
-A single history of physical events is realized in each branch domain. Neither (i) nor (ii) supplies
-
-this; it requires single-outcome realism (C-d). In suitable models, Bohmian mechanics supplies
-
-definite trajectories and thereby one realized history; a GRW flash ontology supplies definite
-
-flashes, but those flashes need not identify which effective operation order was realized. These are
-
-illustrations, not established relativistic solutions. CTGP’s definite-ordering commitment (C-e)
-
-concerns stages and the realized events located in them, so operational causal nonseparability alone
-
-neither establishes nor refutes CTGP. The generalization contemplated above would be needed only if
-
-indefinite order proved fundamental, at the level of (ii) or of the generative ordering itself,
-
-rather than a feature of effective operations or clock-relative descriptions.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q15. Quantum Gravity
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q15.1 Fundamental Generative Order Versus Classical Cosmological Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In the classical regime, CTGP identifies the present with a level set of the cosmological time
-
-T_g(p) = sup { L_g(γ) : γ a past-directed causal curve from p }, subject to the regularity

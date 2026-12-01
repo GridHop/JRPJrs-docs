@@ -1,6 +1,174 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 53 of 67 (1,795 words)
+Part 53 of 67 (1,796 words)
+
+                                | normalization, history          | detectors (Thm 13.9); fixed-
+
+                                | consistency, covariance         | region Gaussian collapse (Cor.
+
+                                |                                 | 13.14) and its energy cost
+
+                                |                                 | (Prop. 13.16); Poisson
+
+                                |                                 | locations, conditional (Thm
+
+                                |                                 | 13.21); obstructions to full
+
+                                |                                 | covariance (Props 13.22–13.24);
+
+                                |                                 | candidate cosmic-time completion
+
+                                |                                 | and its gapless-pointer variant
+
+                                |                                 | (§13.11), not adopted
+
+
+
+3. Temporal QRFs                | Clock reductions from a neutral | Distinctions and Prop. 14.2;
+
+                                | description; event identity     | late-record instruments with
+
+                                | across clock changes            | ideal clocks (Prop. 14.5);
+
+                                |                                 | Conjecture 14.4 open
+
+
+
+4. Interacting, curved quantum  | Interactions, regularization,   | Sufficient condition (Thm
+
+field theory                    | continuum limits, curved        | 13.17); probe test (Target
+
+                                | backgrounds                     | 13.19) open
+
+
+
+5. Quantum geometry             | Constrained or pre-geometric    | Test problems G1–G3 (§15.5);
+
+                                | model; event ontology;          | open
+
+                                | semiclassical limit             |
+
+
+
+Table Q4. A staged program, with the status of each stage.
+
+
+
+Each stage should be independently publishable if it yields a substantive result. Failure at a stage
+
+would also be informative: it would identify either a needed refinement of CTGP or a genuine
+
+incompatibility, rather than leaving the question open. CTGP does not need to abandon its continuous
+
+global generation, its rejection of density-weighted generation, or its unique factual past within
+
+each branch domain to pursue this program. It does need to keep a clear line between its
+
+foundational ontology and any particular quantum implementation.
+
+
+
+====================================================================================================
+
+PART X. Results and Outlook
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q17. Scope, Results, and Open Problems
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q17.1 What Kind of Result This Is
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preprint establishes an existence result, conditional on the CTGP interpretation: at least one
+
+well-defined model, within an explicitly specified class, has a structure that jointly satisfies the
+
+formal counterparts of CTGP’s quantum commitments. The mathematics establishes the structure;
+
+reading that structure as one realized present grounded in primitive past-tensed properties is
+
+CTGP’s interpretation (Ontological Reading 4.3, Thesis 5.10, §5.7), and mathematical consistency is
+
+not metaphysical vindication. It does not establish general compatibility, which would require
+
+showing that every physically admissible QRF theory can accommodate those commitments. It does not
+
+establish physical adequacy, which would require reproducing the relevant features of established
+
+quantum physics, including relativistic quantum field theory, and of general relativity. Existence
+
+results of this kind are a standard and useful form of progress: they show that a set of commitments
+
+is consistent and provide a concrete object on which objections can be tested. In the terms of Table
+
+3, the finite model establishes mathematical compatibility on its own domain. Part IX establishes
+
+finite-dimensional analogues of the relativistic and temporal results it requires, and states the
+
+rest as targets.
+
+
+
+Q17.2 Established
+
+~~~~~~~~~~~~~~~~~
+
+
+
+Within the class of models of Part VI (finite symmetry group, regular representations, invariant
+
+unitary-plus-instrument dynamics) and its continuous-time form (§9), and in the explicit instance of
+
+Part VII:
+
+
+
+    (1) Two frame descriptions describe one complete state iff they satisfy Criterion 5.5, iff they
+
+    lie in one description orbit; the orbits partition the frame descriptions (Theorem 5.6,
+
+    Proposition 5.8). Ontological identity of the represented world is the further interpretive
+
+    Thesis 5.10.
+
+
+
+    (2) Admissible truth profiles are characterized exactly (Theorem 4.8).
+
+
+
+    (3) State correspondence does not settle identity of history (Proposition 5.9); for invertible
+
+    laws, every present ray is reachable along every finite event sequence from a suitably chosen
+
+    initial ray (Proposition 4.12).
+
+
+
+    (4) Determinacy is frame-independent, with a three-tier criterion in which primitive events,
+
+    distinguished from sharp values, carry single-outcome realism (Definition 5.1, Propositions 4.4
+
+    and 5.2).
+
+
+
+    (5) Valid frame changes intertwine the generative law: the measure over histories, the
+
+    conditional independence of future from past given the present, and the truth of every
+
+    determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
 
     Corollary 5.14). Laws that merely look alike in different frames do not describe one world
 
@@ -241,101 +409,3 @@ Q17.3 Open Problems
     of the GRW or CSL smearing in continuous space, and its well-definedness must be proved.
 
 
-
-    (O2) *Relativistic quantum fields.* The ring model is non-relativistic, and Theorem 13.4 and
-
-    Proposition 13.7 are discrete analogues; the assumptions a relativistic extension must supply
-
-    are listed in §13.5 as (E1)–(E6). Theorem 13.9 settles the measurement-model case for finite
-
-    networks of gapless detectors on a free field. Theorem 13.13 with Corollary 13.14 gives a
-
-    regulated spontaneous-collapse network for Gaussian collapse of smeared fields on a fixed family
-
-    of regions, and Theorem 13.21 extends it to Poisson-distributed locations on causally orderable
-
-    configurations. Open are a covariant law for extended collapse events, for which Propositions
-
-    13.22–13.24 identify the obstructions, Remark 13.25 the available repairs, and §13.11 a
-
-    candidate completion that uses cosmological time, together with a gapless-pointer variant that
-
-    needs no ordering rule (Proposition 13.31), neither of which is adopted; a physical account of
-
-    the pointers and of their definite readings, which the variant postulates; a forward propagation
-
-    of the present state with infinitely many pointers; a local probe field in place of single-
-
-    degree-of-freedom pointers; an operational prediction for the predicted preferred-frame energy
-
-    injection; collapse of matter density rather than of linear field observables; detectors with
-
-    internal dynamics; interacting fields, for which Theorem 13.17 gives a sufficient condition and
-
-    Target 13.19 a first test; and continuously distributed events. The relativistic realized-
-
-    history consistency result (Target 13.6) is open: it requires an event-history measure for a
-
-    regulated relativistic single-outcome model, a measurement framework free of Sorkin-type
-
-    signaling, and, for CTGP, a generable representation on cosmological-time hypersurfaces that
-
-    would derive the identification postulated in §9.4. CTGP’s ensemble-level results (Parts I–IV,
-
-    Proposition 17.16 and Theorem 17.17) are conditional and do not by themselves supply a covariant
-
-    stochastic ontology (Proposition 13.2).
-
-
-
-    (O3) *Temporal QRFs.* This is the most consequential open problem; §14 sets out the
-
-    distinctions, a worked model, a proposed identification criterion for overlapping descriptions
-
-    (Definition 14.3), its proof for late-record instruments with ideal clocks and the interventions
-
-    in the constraint (Proposition 14.5), and a target for imperfect clocks (Conjecture 14.4). The
-
-    construction here assumes a shared stage or time index, and Proposition 10.1 preserves it
-
-    because frame changes act only on spatial relational degrees of freedom. Temporal QRFs, in which
-
-    a quantum clock is the frame (Page & Wootters 1983; Höhn, Smith & Lock 2021), can assign
-
-    superposed readings to one clock relative to another and can make the temporal localization of
-
-    events indefinite (Castro-Ruiz, Giacomini, Belenchia & Brukner 2020). Two structures must then
-
-    be distinguished: the ontological generation order, which CTGP requires to be definite, and
-
-    quantum-clock relational time, the readings of physical clock subsystems relative to one
-
-    another. CTGP does not require quantum clocks to reveal a preferred cosmic time. It requires an
-
-    account of how relational clock descriptions correspond to an underlying generative order, if
-
-    there is one. The research question is whether a temporally relational model can be constructed
-
-    with a definite underlying order of events that remains invariant under every admissible clock-
-
-    frame transformation, without that order being assumed and then merely preserved. One candidate
-
-    route is to add a quantum clock subsystem to the ring model: clock-relative descriptions would
-
-    assign superpositions of readings to events, while the order of events in the record is fixed by
-
-    generation. A second is a material reference system of the Brown–Kuchař dust type (Brown &
-
-    Kuchař 1995), whose proper time could serve as a physically instantiated cosmic time akin to
-
-    CTGP’s matter-frame cosmological time. Both are conjectures, and the result of Baumann and Lock
-
-    (2026) on causal consistency across clocks (§14.6) indicates that temporal delocalization, and
-
-    possibly indefinite causal order, must be expected in clock-relative descriptions.
-
-
-
-    (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
-
-    gravity requires indefinite causal order at the level of spacetime itself, CTGP’s primitive

@@ -1,6 +1,104 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 17 of 62 (1,796 words)
+Part 17 of 62 (1,787 words)
+
+formulations do not count against generability when they are equivalent to a well-posed initial-
+
+value problem: general relativity can be derived from an action over spacetime, but its classical
+
+content is captured by the Cauchy problem of §7.
+
+
+
+Laws and the present. The phrase “from the current one alone” should be read ontologically. Since
+
+only the present exists, the laws that govern generation are not an additional resource standing
+
+alongside the present; they obtain in it. The initial-value formalism separates a mathematical
+
+specification of the state from the equations applied to it, but that separation is a feature of the
+
+formalism, not a second ontological ingredient. What generability excludes is dependence on an
+
+independently existing future, not indeterminacy. The reading carries a commitment: laws must be
+
+grounded in the present rather than supervening on the whole spacetime mosaic, as Humean accounts of
+
+laws hold. A presentist must therefore take laws to govern rather than merely summarize. Stated
+
+precisely, the present world comprises its categorical physical state S_σ, its primitive past-tensed
+
+properties (§5.2.1), and the primitive generative laws that obtain in it (Postulate 5; §10.4). Those
+
+laws are neither further existents alongside the present nor derivable from S_σ alone; they are a
+
+primitive nomic aspect of the present world, distinct from its categorical configuration. Effective
+
+laws likewise obtain in the present insofar as its physical structure supports their stable
+
+realization (§10.2). Every law that obtains, obtains in the present: the present world includes the
+
+laws, although the present categorical state does not by itself entail them. The phrase should also
+
+be read as concerning the categorical physical state. The state S_σ in the criterion above is the
+
+configuration of fields and matter on Σ_σ, including any physically instantiated variables the
+
+dynamics require, such as definite measurement outcomes or a Bohmian configuration. The past-tensed
+
+properties of §5.2.1 are acquired through generation but are not inputs to it: two presents alike in
+
+every categorical respect have the same successors, or the same transition probabilities to their
+
+successors, whatever their pasts. A law that consulted past-tensed properties not carried by present
+
+categorical variables would involve the irreducible dependence on earlier states that generability
+
+excludes (§13, Objection O10). Past-tensed properties therefore do grounding work for truths about
+
+the past and no dynamical work.
+
+
+
+No particular probability is assigned here to generable laws on the eternalist view; the point is
+
+only that presentism is exposed to this evidence where eternalism is not.
+
+
+
+This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
+
+theories, not within a fixed one.
+
+
+
+The evidence. The successful physical theories considered here admit well-posed initial-value
+
+formulations: general relativity on globally hyperbolic spacetimes and relativistic field theories
+
+with hyperbolic equations of motion. No confirmed fundamental dynamics has required future-dependent
+
+input, and physics has survived increasingly stringent tests without it. The accurate summary is
+
+that the empirical physics examined so far has not revealed a confirmed violation of the
+
+generability requirement.
+
+
+
+The limits of the evidence. Three qualifications apply. First, the support is shared: the growing
+
+block entails generability as well, so the evidence favors dynamic ontologies as a class over
+
+eternalism, not CTGP over the growing block. Second, an eternalist may regard generable, locally
+
+predictive dynamics as independently natural for reasons unrelated to temporal ontology — one
+
+example is the argument that observers can arise only where the field equations are hyperbolic and
+
+the world is predictable (Tegmark 1997). To the extent that such reasons hold, the evidence has
+
+correspondingly little force. Third, the evidence is theory-relative: it bears on which laws nature
 
 has, and so on the ontology only through the constraint the ontology imposes on laws. The evidence
 
@@ -223,135 +321,3 @@ observations its rivals do not naturally reproduce, the support runs along a cha
 supports a physical theory, the theory supports objective becoming, and becoming lends indirect
 
 support to presentism. At no step does an observation verify the ontology directly. CTGP does not
-
-seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
-
-objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
-
-
-
-====================================================================================================
-
-PART IV. Evaluation
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-13. Objections and Replies
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
-
-absolute simultaneity.
-
-
-
-Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
-
-spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
-
-initial-value structure. Cosmological time provides a physically grounded, non-absolute global
-
-'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
-
-fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
-
-by cosmological time, not the conventions individual observers use to label events as simultaneous
-
-(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
-
-simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
-
-
-
-Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
-
-
-
-Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
-
-(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
-
-predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
-
-
-
-Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
-
-
-
-Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
-
-structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
-
-ordering relation already determines the conformal structure of the spacetime metric. Geroch and
-
-Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
-
-whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
-
-selects a physically preferred representative of a class of orderings already latent in globally
-
-hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
-
-alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
-
-artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
-
-respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
-
-cosmological time is preserved by isometries (Proposition 17.8).
-
-
-
-Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
-
-
-
-Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
-
-identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
-
-through the requirement that physical law be generable from the present, which can be refuted
-
-(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
-
-(Appendix D).
-
-
-
-Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
-
-σ? This threatens an infinite regress of meta-laws.
-
-
-
-Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
-
-structure, and explanatory chains may terminate in primitives without contradiction, as causal set
-
-theory terminates at the partial order. The point is formalized by the Generative Minimality
-
-Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
-
-
-
-Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
-
-does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
-
-claimed to be emergent.
-
-
-
-Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
-
-stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
-
-manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,

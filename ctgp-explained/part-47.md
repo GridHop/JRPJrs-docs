@@ -2,6 +2,118 @@
 
 Part 47 of 62 (1,797 words)
 
+        H_Δ(s) = H_S + Σ_{c(k)=A} g_k(s) V_k + Σ_{c(k)=B} g_k(s − Δ) V_k.
+
+
+
+    Its solutions are Ψ(t_A, t_B) = U_Δ(t_A) χ(Δ), with U_Δ(s) the unitary propagator of H_Δ from a
+
+    fixed initial value s_0 and χ: ℝ → K. With the inner product ⟨Ψ, Ψ′⟩ = ∫ ⟨χ(Δ), χ′(Δ)⟩ dΔ, the
+
+    physical Hilbert space is H_{phys} ≅ L²(ℝ, K). The offset T_A − T_B commutes with Ĉ. For every
+
+    pair of readings τ and τ′, the reductions R_A(τ): Ψ ↦ Ψ(τ, ·) and R_B(τ′): Ψ ↦ Ψ(·, τ′) are
+
+    unitary from H_{phys} onto L²(ℝ, K).
+
+
+
+    (b) *Temporal localization.* Relative to clock A, interactions keyed to A act at the definite
+
+    A-times [a_k, b_k], and interactions keyed to B act at the A-times [a_k + Δ, b_k + Δ], which are
+
+    spread according to the distribution of the offset in the state. Relative to clock B the roles
+
+    are exchanged.
+
+
+
+    (c) *Record events.* Let E_1, …, E_n be commuting projections on K, each commuting with H_S. Let
+
+    H_{phys}^I be the subspace of physical states whose offsets lie in a bounded interval I = [δ_−,
+
+    δ_+], and let s* be an A-time after every interaction for every Δ ∈ I, that is, s* ≥ b_k for
+
+    interactions keyed to A and s* ≥ b_k + δ_+ for those keyed to B. Then the operators O_j =
+
+    U_Δ(s*)† E_j U_Δ(s*), acting pointwise in Δ, are commuting projections on H_{phys}^I, and
+
+
+
+        R_A(τ) O_j = E_j R_A(τ)  for τ ≥ s*,     R_B(τ′) O_j = E_j R_B(τ′)  for τ′ ≥ s* − δ_−.
+
+
+
+    Every finite history of record outcomes therefore has the same probability in the clock-neutral
+
+    description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
+
+    O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
+
+    compose in any order.
+
+
+
+    (d) *Superposed order.* If an interaction keyed to A and one keyed to B have non-commuting
+
+    operators, the order in which they act depends on Δ. The law of the record outcomes is then the
+
+    mixture ∫ ‖χ(Δ)‖² P_Δ(α) dΔ of the laws P_Δ for the definite orders fixed by each offset, with
+
+    P_Δ computed from χ(Δ)/‖χ(Δ)‖. Interference between the orders appears only in observables that
+
+    are not diagonal in the offset.
+
+
+
+    (e) *Interference between the orders.* Suppose H_S = 0, let f be a wave packet in the offset
+
+    whose translates by δ_1 and δ_2 have disjoint supports in I, let ψ be a unit vector in K, and
+
+    let χ(Δ) = (f(Δ − δ_1) + f(Δ − δ_2)) ψ/√2. Suppose that U_Δ(s*) equals a fixed unitary W_k for
+
+    every Δ in the support of f(· − δ_k), as when each interaction is completed within either
+
+    branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
+
+    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
+
+    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
+
+    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
+
+    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
+
+    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
+
+    of the other clock, and
+
+
+
+        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
+
+
+
+    For an incoherent mixture of the two offsets the same probability is ½, and when W_{1ψ} = W_{2ψ}
+
+    it is 1. Its departure from ½ is half the real part of the overlap of the states produced by the
+
+    two orders of the interactions.
+
+
+
+Proof. (a) The operator ∂_{tA} + ∂_{tB} differentiates along the lines of constant Δ, with s = t_A
+
+as parameter, so on each line the constraint reads i dΨ/ds = H_Δ(s)Ψ, whose solutions are
+
+U_Δ(s)χ(Δ). The offset commutes with P_A + P_B, since [P_A, T_A] = [P_B, T_B] = −i, and with every
+
+function of T_A and T_B. Relative to A, the conditional state is ψ_A(τ)(t_B) = U_{τ − tB}(τ) χ(τ −
+
+t_B). Its norm is ∫ ‖χ(Δ)‖² dΔ because each U_Δ(τ) is unitary, and every ψ is attained, with χ(Δ) =
+
+U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the
+
 same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (relative to A) or t_B =
 
 τ′ (relative to B). (c) For Δ ∈ I and s ≥ s*, no interaction is active, so U_Δ(s) = e^{−iHS(s − s*)}
@@ -159,161 +271,3 @@ has a definite classical order. The quantum switch (Chiribella, D’Ariano, Peri
 is the standard example of a process for which this fails, and photonic quantum-switch experiments
 
 (Procopio et al. 2015) support processes whose effective operations cannot be represented as
-
-ordinary probabilistic mixtures of fixed orders within the relevant operational framework. (ii) The
-
-finer-grained physical interactions have a definite causal order. A failure of (i) does not
-
-establish a failure of (ii): for realizations in a classical background spacetime, and under
-
-specified assumptions about relativistic causality and the spacetime localization of systems,
-
-Vilasini and Renner (2024) show that such processes admit a fine-grained description with a definite
-
-acyclic causal order. This is not a general theorem that every quantum process has a definite
-
-underlying causal order, and it does not address superpositions of spacetime geometry (§15.1). (iii)
-
-A single history of physical events is realized. Neither (i) nor (ii) supplies this; it requires
-
-single-outcome realism (C-d). In suitable models, Bohmian mechanics supplies definite trajectories
-
-and thereby one realized history; a GRW flash ontology supplies definite flashes, but those flashes
-
-need not identify which effective operation order was realized. These are illustrations, not
-
-established relativistic solutions. CTGP’s definite-ordering commitment (C-e) concerns stages and
-
-the realized events located in them, so operational causal nonseparability alone neither establishes
-
-nor refutes CTGP. The generalization contemplated above would be needed only if indefinite order
-
-proved fundamental, at the level of (ii) or of the generative ordering itself, rather than a feature
-
-of effective operations or clock-relative descriptions.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q15. Quantum Gravity
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q15.1 Fundamental Generative Order Versus Classical Cosmological Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In the classical regime, CTGP identifies the present with a level set of the cosmological time
-
-T_g(p) = sup { L_g(γ) : γ a past-directed causal curve from p }, subject to the regularity
-
-conditions of §13.1. A fundamental quantum theory of gravity may have no single classical metric. A
-
-state of the schematic form α|g_1⟩ + β|g_2⟩, with g_1 and g_2 inducing different cosmological-time
-
-functions, has no unique classical T. The program therefore distinguishes
-
-
-
-        fundamental generative order  ≠  classical cosmological-time function.
-
-
-
-The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
-
-level. This develops the distinction between primitive generation and emergent geometry that CTGP
-
-already draws (Parts I–IV, §§10.3–10.4). It also raises a demanding question: what physical
-
-structure carries the objective generative ordering before classical spacetime exists? Naming a
-
-parameter does not answer it.
-
-
-
-Q15.2 Three Pathways
-
-~~~~~~~~~~~~~~~~~~~~
-
-
-
-    (i) *Semiclassical and quantum-geometric emergence.* Begin with quantum matter on an
-
-    approximately classical metric and progressively allow gravitational degrees of freedom to
-
-    fluctuate. This is the most incremental route from the constructions of this preprint, and it
-
-    tests how much geometric uncertainty CTGP can accommodate before its definition of a unique
-
-    present becomes problematic.
-
-
-
-    (ii) *Canonical quantum gravity.* Start from constrained gravitational dynamics, with the
-
-    Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
-
-    time permits a single-history generative interpretation. A formally stationary physical state
-
-    does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
-
-    succession of unique outcomes requires further interpretation or dynamics. Material reference
-
-    systems such as Brown–Kuchař dust (Brown & Kuchař 1995) are candidates for a physically
-
-    instantiated time.
-
-
-
-    (iii) *Causal sets.* Causal-set approaches make causal order fundamental, and classical
-
-    sequential growth models generate a causal set element by element (Bombelli, Lee, Meyer & Sorkin
-
-    1987; Rideout & Sorkin 2000). The labels of the growth sequence are, however, gauge: the physics
-
-    is required to be independent of the order in which elements are born. Theorem 13.4 and
-
-    Proposition 13.7 offer an analogue of this situation: for a past-finite causal order with
-
-    commuting operations at unrelated elements, every natural labeling generates the same history
-
-    measure, so the choice of generative labeling is empirically invisible (Corollary 13.5,
-
-    Proposition 13.7(b)). A CTGP reading would then treat one labeling as ontologically generative
-
-    without physical effect, which places it in the interpretive case of §14.6, unless an invariant
-
-    ordering or an appropriate continuum limit can be found.
-
-
-
-The recommended order is to begin with pathway (i), to use pathway (ii) to examine the problem of
-
-time, and to treat pathway (iii) as a possible realization rather than CTGP’s presumed foundation.
-
-
-
-Q15.3 Compatibility Conditions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A candidate quantum-gravity theory would have to answer five questions affirmatively.
-
-
-
-    (Q1) *Forward generation.* Does it admit a physically meaningful forward-generative formulation?
-
-    A global mathematical description is not disqualifying; an indispensable independent future
-
-    boundary input would conflict with generability.
-
-
-
-    (Q2) *One realized history.* Can it support one realized physical history? A superposition in a

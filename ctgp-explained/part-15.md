@@ -1,6 +1,114 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 62 (1,799 words)
+Part 15 of 62 (1,791 words)
+
+structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
+
+regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
+
+generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
+
+remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
+
+representative of σ.
+
+
+
+Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
+
+fundamental in CTGP is:
+
+
+
+    Present at the pre-geometric level: generative ordering parameter σ; causal relation structure
+
+    C; minimal generative laws governing lawful succession.
+
+
+
+    Absent at the pre-geometric level: metric; manifold; coordinates; light cones; proper time;
+
+    stress-energy tensor; Einstein equations. These emerge later and belong to the emergent or
+
+    effective layers of the hierarchy.
+
+
+
+Effective Action Principle. The continuum action of CTGP — S(σ) = ∫_{M(σ)} √(−g) [L_{GR} + λ(∇_μσ
+
+∇^μσ + f(σ))] d⁴x — is an effective low-energy action applicable only after emergent geometry has
+
+established classical spacetime as a valid continuum approximation. It is not claimed to represent
+
+the microscopic dynamics of the pre-geometric regime. The extended action S_{ext}(σ) of §9.2 models
+
+the crossover regime continuously but similarly does not constitute a fundamental pre-geometric
+
+theory. The UV completion of these actions lies in the pre-geometric structure (σ, C) described by
+
+the Pre-Geometric Minimal Ontology, and remains an open problem for the research program described
+
+below. The action is accordingly to be read as an effective field theory — a well-established status
+
+in contemporary physics — rather than as a fundamental statement; it does not presuppose that
+
+geometry is fundamental.
+
+
+
+Scope of the Research Program. CTGP specifies ontological constraints on possible quantum-gravity
+
+theories rather than providing a completed microscopic theory. The framework presently leaves open:
+
+the mathematical realization of σ at the Planck scale; the origin of causal relations C; the
+
+mechanism by which volume information arises from causal structure; the reconstruction of metric
+
+geometry from causal ordering; and the microscopic derivation of effective laws. CTGP should
+
+therefore be understood as a generative ontology and a research program constraining future theories
+
+of quantum gravity. The research program has a well-defined core: any adequate quantum-gravity
+
+theory must preserve causal directionality, produce emergent geometry from pre-geometric ordering,
+
+and recover the effective description characterized by the CTGP action in the low-energy limit.
+
+
+
+Primitive Generative Structure Principle. Explanatory chains terminate in primitive structures.
+
+Within CTGP, σ-ordering and minimal generative laws are primitive. The question “what governs σ?”
+
+receives the answer: nothing governs σ from without, for the same reason that causal order in
+
+causal-set theory requires no external explanation, logical consistency is not explained by a meta-
+
+logic, and quantum postulates are not derived from a more fundamental theory. Explanatory
+
+termination in primitive structures is a standard and unavoidable feature of any axiomatic
+
+framework. No contradiction arises from this termination; it is a feature of all foundational
+
+theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
+
+formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no
+
+regress threatens because no further explanation is required of a primitive.
+
+
+
+Unified Ontological Thesis of CTGP. Reality is fundamentally constituted by a minimal lawful
+
+generative structure consisting of a primitive ordering parameter σ and associated causal relations
+
+C. Classical spacetime geometry, relativistic causal structure, stress-energy descriptions, and
+
+Einsteinian dynamics are emergent effective representations arising when the generated domain
+
+acquires sufficient structure to support stable signal propagation and reproducible dynamical
+
+regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
 
 of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
 
@@ -235,127 +343,3 @@ integrand is non-negative, so ∇φ = 0. □
 
 
 Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
-
-with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
-
-excluded for the entire class.
-
-
-
-Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
-
-norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
-
-epoch with background norm X₁ is stable only if
-
-
-
-        P₀′(X₁) > κ [X⋆(ρ_{max}) − X₁].
-
-
-
-(b) Along the background, the no-ghost condition reads d(X^{1/2}P₀′)/dX > −κX^{1/2}. Integrating to
-
-an earlier epoch with X₂ > X₁ gives
-
-
-
-        P₀′(X₂) ≳ κ X⋆(ρ_{max}) (X₁/X₂)^{1/2},
-
-
-
-provided X⋆(ρ_{max}) X₁^{1/2} ≫ X₂^{3/2}. (c) The fractional modulation of the σ-sector by density
-
-perturbations δ at the earlier epoch is then bounded by
-
-
-
-        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X₂/X₁)^{1/2}.
-
-
-
-For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄₂/ρ_{max})² (ρ̄₂/ρ̄₁); the constants κ, the normalization of P₀,
-
-and ρ_* all cancel. At recombination (ρ̄₂ ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the epoch
-
-at which compact objects first exist (z ≈ 20, ρ̄₂/ρ̄₁ ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸ with
-
-ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
-
-condensed matter). □
-
-
-
-Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
-
-sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
-
-cosmological signature. □
-
-
-
-Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄₂, the bound relaxes to order δ.
-
-This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
-
-epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
-
-weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
-
-σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
-
-
-
-11.4 Caustics and the Cosmological-Time Completion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
-
-Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
-
-pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
-
-develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
-
-density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
-
-the literature (Babichev and Ramazanov 2017).
-
-
-
-CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
-
-the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
-
-τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
-
-(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
-
-therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
-
-σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
-
-the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
-
-of pressureless matter in single-stream regions, not with pressure-supported components or within
-
-multistream regions.
-
-
-
-11.5 No Intrinsic Cosmological Axis
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic (l,
-
-b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about 370
-
-km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with amplitude
-
-A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration 2020b), roughly

@@ -1,6 +1,130 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 35 of 62 (1,794 words)
+Part 35 of 62 (1,795 words)
+
+completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply
+
+(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of
+
+α_I. □
+
+
+
+Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In
+
+a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.
+
+Then every event proposition about any order ideal has the same probability whether computed along
+
+λ* or along any other foliation. The realized assignment α is a single object, which different
+
+foliations merely order differently; once the truth profile indexes events by slot rather than by
+
+stage number, the complete profile after the whole region has been generated is the same set of
+
+propositions whichever foliation is taken as generative.
+
+
+
+Proof. Theorem 13.4(a)–(b). □
+
+
+
+Corollary 13.5 is established for finite event structures under the stated locality assumption, not
+
+for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s
+
+observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the
+
+commutation assumption of Definition 13.3, the choice of generative foliation has no empirical
+
+signature, and a single realized history can be represented on any family of hypersurfaces without
+
+multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense
+
+of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.
+
+
+
+Foliation-independent probabilities do not by themselves establish that any foliation is
+
+ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically
+
+invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
+
+interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological
+
+reading of description orbits.
+
+
+
+The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
+
+arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
+
+assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
+
+instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
+
+But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
+
+commute, the two orders assign history measures that differ by total-variation distance 0.165.
+
+
+
+Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
+
+statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
+
+designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
+
+spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
+
+relevant causal order. For idealized point-like slots it is. For extended regions, however, the
+
+transitive closure of “overlaps the causal future of” can relate two regions that are in fact
+
+spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
+
+1993). A relativistic version of the theorem therefore needs a measurement framework in which
+
+operations localized in regions respect relativistic causality; frameworks of this kind exist in
+
+algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
+
+theorem is an analogue of the relativistic result, not that result itself.
+
+
+
+The relativistic target can now be stated precisely.
+
+
+
+Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
+
+outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
+
+completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
+
+events between hypersurfaces, establish: (i) existence and normalization of the event-history
+
+measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
+
+spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
+
+restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
+
+realization. Then prove that the probability of every common event-history proposition is
+
+independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
+
+profile updates consistently from the realized history.
+
+
+
+Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
+
+(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes
 
 its measurement-model version for finite networks of gapless detectors on a free relativistic field.
 
@@ -201,131 +325,3 @@ Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (
 linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy [φ(f),
 
 φ(h)] = i E(f, h), where E is the causal propagator, the difference of the advanced and retarded
-
-fundamental solutions (sign conventions aside). Its key property is that E(f, h) = 0 whenever no
-
-causal curve joins the supports of f and h (Wald 1994; Hollands & Wald 2015). Write W(f) = exp(i
-
-φ(f)) for the Weyl operators, which satisfy
-
-
-
-        W(f) W(h) = e^{−(i/2) E(f,h)} W(f + h),     W(−h) W(g) W(h) = e^{i E(h,g)} W(g).
-
-
-
-The field may be in any state ω; where a formula needs one, ω is a quasi-free state with vanishing
-
-one-point function, such as the vacuum, for which ω(W(g)) = exp(−½ ω(φ(g)²)).
-
-
-
-Definition 13.8 (Gapless detector network). A gapless detector network consists of finitely many
-
-two-level detectors j = 1, …, n. Detector j has a coupling region O_j, a real test function f_j
-
-(smooth and compactly supported) with support in O_j, and a coupling constant λ_j. It starts in the
-
-state |0⟩, interacts through the unitary U_j = exp(i λ_j σ_x^{(j)} ⊗ φ(f_j)), and is then read out
-
-by a projective measurement of σ_z^{(j)}. The regions are causally orderable: the transitive closure
-
-≺ of the relation “O_i meets the causal future of O_j”, for i ≠ j, is a strict partial order.
-
-
-
-Gapless means that the detector has no internal Hamiltonian while it interacts. The time-ordered
-
-propagator generated by a coupling λ_j χ_j(t) σ_x ∫ F_j φ then differs from U_j only by a phase,
-
-because the commutators of the interaction at different times are multiples of σ_x² = 1. Since U_j =
-
-cos(λ_j φ(f_j)) + i σ_x sin(λ_j φ(f_j)), the instrument induced on the field by detector j has Kraus
-
-operators
-
-
-
-        K^j_0 = cos(λ_j φ(f_j)),     K^j_1 = i sin(λ_j φ(f_j)),
-
-
-
-which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K^j_0 + (K^j_1)† K^j_1
-
-= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
-
-
-
-        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
-
-
-
-This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
-
-each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
-
-W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
-
-
-
-Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
-
-state of the field:
-
-
-
-    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
-
-    corresponding conditional state, are the same for every foliation, that is, for every linear
-
-    extension of ≺.
-
-
-
-    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
-
-    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
-
-    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
-
-    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
-
-    or not operated at all, whatever other detectors are operated before, between, or after them.
-
-
-
-    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
-
-    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
-
-    then
-
-
-
-        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
-
-
-
-        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
-
-
-
-Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
-
-operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)
-
-and φ(f_j). The Kraus operators of incomparable detectors therefore commute. Theorem 13.4 applies,
-
-in the form for bounded Kraus operators noted in the proof of Proposition 13.7, in the GNS
-
-representation of the state.
-
-
-
-(b) Compute the joint law of X in the Heisenberg picture, along any foliation. Every detector
-
-outside X is marginalized, so it contributes its nonselective update N_k*. Every detector in X
-
-contributes a selective update K† (·) K with K = cos(λφ(f_x)) or i sin(λφ(f_x)); each of these maps
-
-a Weyl operator W(g) to a linear combination of Weyl operators W(g + c f_x) with real c. Starting

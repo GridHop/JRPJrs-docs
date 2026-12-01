@@ -1,6 +1,138 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 67 (1,794 words)
+Part 60 of 67 (1,789 words)
+
+The claim that distant events are not real until observed is not a position any serious
+
+interpretation holds, and refuting it carries little weight. The live alternatives are eternalism
+
+and the growing block, neither of which this argument touches.
+
+
+
+E.4 What “Cosmic Receipts” May and May Not Mean
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
+
+repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
+
+
+
+Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
+
+organization whose structure is a lawful transformation of an earlier organization that no longer
+
+exists. Some consequences stay organized as records; others become distributed and effectively
+
+unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
+
+
+
+Stated carefully, the metaphor says this: the present carries forward organized consequences from
+
+which earlier stages can be reconstructed, because the transformations were lawful and partially
+
+information-preserving. The universe does not keep books. The universe is the current page, written
+
+by the previous page, with the previous page gone.
+
+
+
+E.5 Co-presence: What Is Entailed and What Is Selected
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+
+one of which is contested.
+
+
+
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+
+
+
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+
+incoherent rather than merely unsupported.
+
+
+
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
+
+lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
+
+hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
+
+still being carried forward — so its reality is independently attested, not inferred from the
+
+supernova.
+
+
+
+This follows from Postulate 1 together with the reality of the event. It does not require the
+
+supernova’s light, and it is not something the light could have established.
+
+
+
+E.5.2 Which Earth-Stage It Was Requires the Foliation
+
+
+
+What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
+
+cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
+
+pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
+
+subtraction, and the subtraction requires a slicing.
+
+
+
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+
+and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
+
+nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
+
+division drawn above.
+
+
+
+CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
+
+cosmological time fixes which stages are co-present, and in our universe it approximately coincides
+
+with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
+
+does not select the foliation, and it could not. Presenting it as doing so would invite a
+
+circularity objection against something the framework already supplies independently.
+
+
+
+E.5.3 The Placement
+
+
 
 The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
 
@@ -245,143 +377,3 @@ collapse at C (Proposition 13.12, Corollary 13.14).
 
 
 Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
-
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
-
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
-
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
-
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
-
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
-
-0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
-
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
-
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
-
-p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
-
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
-
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
-
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
-
-centered at separation d. Analytical results are proved in the text; the script checks them
-
-numerically to double-precision tolerance.
-
-
-
-# Numerical checks for the Z_N three-particle QRF model with
-
-# flash-type stochastic collapse (companion to Parts V–X of
-
-# "Branching Cosmic-Time Generative Presentism").
-
-import itertools
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-N = 5                      # sites on the ring Z_N
-
-lam = 0.6                  # hit probability per stage
-
-s = 0.8                    # flash width (in lattice units)
-
-Jhop, g, tau = 0.7, 0.9, 0.5
-
-rng = np.random.default_rng(7)
-
-
-
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
-
-def ridx(x, y): return (x % N) * N + (y % N)
-
-D, d2 = N**3, N**2
-
-
-
-# global translation U_g and projector onto the invariant (physical) sector
-
-def U(gg):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
-
-    return M
-
-Pi = sum(U(gg) for gg in range(N)) / N
-
-
-
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
-
-def J(frame):
-
-    M = np.zeros((D, d2))
-
-    for f in range(N):
-
-        for x, y in itertools.product(range(N), repeat=2):
-
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
-
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
-
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
-
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
-
-    return M
-
-JA, JB, JC = J('A'), J('B'), J('C')
-
-for M in (JA, JB, JC):
-
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
-
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
-
-perm = np.zeros((d2, d2))
-
-for x, y in itertools.product(range(N), repeat=2):
-
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
-
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
-
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
-
-
-
-# invariant generators: hopping + relational potential, and relational flashes
-
-def shift(i):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        t = [a, b, c]; t2 = list(t); t2[i] += 1
-
-        M[idx(*t2), idx(*t)] = 1
-
-    return M
-
-def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
-
-    M = np.zeros((D, D))
-
-    for t in itertools.product(range(N), repeat=3):

@@ -1,6 +1,116 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 67 (1,796 words)
+Part 16 of 67 (1,787 words)
+
+priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
+
+
+
+        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
+
+
+
+Each step in this chain has associated formal conditions for when the transition becomes valid. The
+
+step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
+
+theory. The step from conformal geometry to full metric requires specifying a volume element (in
+
+causal-set theory, this is supplied by the counting measure). The step from full metric to GR
+
+dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
+
+ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
+
+strictly one-directional. This provides the formal grounding for the claim that GR cannot be
+
+“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
+
+been completed.
+
+
+
+Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
+
+sufficient physical structure to support reproducible signal propagation and dynamical constraints.
+
+This links directly to the signal-based epistemological dimension of CTGP: the observability of
+
+physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
+
+the universe supports the propagation and persistence of the signals required to reveal those
+
+regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
+
+threshold.
+
+
+
+10.4 Pre-Geometric Consistency Principles
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The continuum formalism of Part II is an effective description, and a small set of interpretive
+
+principles governs how its language is to be read across the pre-geometric and emergent regimes.
+
+They are collected here so that each can be cited by name. Together they fix the framework’s
+
+ontological commitments: the metric is emergent, general relativity is effective, and σ is
+
+fundamentally a pre-geometric ordering parameter.
+
+
+
+Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
+
+on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
+
+reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
+
+scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
+
+scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
+
+becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
+
+“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
+
+exclusively within the emergent geometric regime. At the fundamental level, the correct
+
+characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
+
+representation is a smooth scalar field.
+
+
+
+Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
+
+never be conflated. The following table defines the regime-appropriate interpretation for every
+
+context in which σ is invoked:
+
+
+
+Regime             | Interpretation of σ
+
+-------------------+-------------------------------------------------------------------------
+
+Pre-geometric      | Generative ordering parameter (no manifold assumed)
+
+Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
+
+Cosmological limit | Cosmic proper time t of FLRW
+
+Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
+
+
+
+Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
+
+boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
 
 the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
 
@@ -217,105 +327,3 @@ regularities. The continuum formalism of General Relativity therefore describes 
 of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
 
 This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
-
-principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
-
-machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
-
-are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
-
-research program as much as a completed theory; and explanatory termination at the primitive level
-
-is not a deficiency but a philosophical necessity shared by all foundational theories.
-
-
-
-10.5 Single-Outcome Realism per Branch Domain, and Many-Worlds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 realizes every alternative a transition admits, which can look like the Everettian
-
-thesis that every branch is real. It is not, and the differences are structural rather than
-
-terminological.
-
-
-
-Single outcomes. In each branch domain, each measurement has exactly one realized macroscopic
-
-outcome, so (C-d) holds per domain. No stage of any domain contains two outcomes of one measurement:
-
-the stage before a branching contains the measurement in progress and no outcome, and each successor
-
-stage contains one. In standard Everettian quantum mechanics, by contrast, one universal state on
-
-each slice contains all outcomes as decohered components (Wallace 2012).
-
-
-
-Location. Everettian branches are not in different places. They overlap in physical space and are
-
-distinguished as components of one quantum state, separated in configuration space rather than in
-
-spacetime. Branch domains are numerically distinct regions of a branching spacetime (§9.7). A fact
-
-that holds in one domain and fails in another is therefore an absolute fact about each of two
-
-regions, as a fact about one place is not relative to another place. It is not a fact relative to an
-
-observer or to a branch in the sense excluded by (C-d) and by the rejection of relational
-
-interpretations (§10.1; §Q10.4).
-
-
-
-Sharpness. Decoherence suppresses interference gradually. It supplies no exact moment of branching
-
-and no exact count of branches (Wallace 2012), and it does not by itself select or create anything
-
-(§10.1, (Q1)). Branch domains need both a sharp beginning and an exact count, since numerical
-
-distinctness admits no degrees. BCTGP takes both from the generative law: the instrument of
-
-Definition Q4.1 has a countable outcome set, each transition is a discrete event, and each
-
-alternative with nonzero probability founds exactly one domain.
-
-
-
-The main line. Decoherence treats all components alike, so nothing in Everettian dynamics marks one
-
-branch as the continuation. In BCTGP the sampled event marks it in every domain, because every
-
-domain runs the same stochastic law.
-
-
-
-The quantum route BCTGP adopts. Branching generation fits the collapse route (Q2) in its instrument
-
-form: the instrument supplies sharp alternatives and a sampled continuation, and Postulate 6 adds
-
-only that the alternatives are generated too. On this route the alternatives are not remnants of a
-
-wavefunction, since collapse removes them from each domain’s state; they exist because the law
-
-generates them. A Bohmian route could ground offshoots differently, as the unoccupied branches of an
-
-uncollapsed wavefunction read as populated worlds (Brown and Wallace 2005), with the particle
-
-configuration marking the main line. An unoccupied branch contains no configuration, however, so
-
-offshoots would have no main lines of their own. BCTGP therefore adopts the instrument route.
-
-Decoherence-based and epistemic readings (Q1, Q3) supply neither sharp alternatives nor a marked
-
-continuation and are not available for Postulate 6.
-
-
-
-Local Friendliness. Bong et al. (2020) proved, and tested with photons serving as observers, that if
-
-quantum dynamics can be controlled at the scale of an observer, then the absoluteness of observed

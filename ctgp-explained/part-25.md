@@ -1,6 +1,132 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 62 (1,796 words)
+Part 25 of 62 (1,785 words)
+
+        R_A^{−1} φ = |G|^{−1/2} Σ_{a∈G} Σ_x φ(x_1, …, x_M) |a, a x_1, …, a x_M⟩.
+
+
+
+The same definitions apply with any other subsystem as the frame, with the remaining subsystems
+
+listed in a fixed order.
+
+
+
+Proposition 3.3 (Reductions are unitary). For every subsystem A, R_A is a unitary map from H_{phys}
+
+onto H_A, with inverse given above.
+
+
+
+Proof. Let Ψ ∈ H_{phys}. Invariance gives Ψ(g_0, g_1, …, g_M) = Ψ(e, g_0^{−1} g_1, …, g_0^{−1} g_M).
+
+Write φ(x) = Ψ(e, x_1, …, x_M). Then ‖Ψ‖² = Σ_{g₀} Σ_x |φ(x)|² = |G| ‖φ‖², so ‖R_A Ψ‖ = √|G| ‖φ‖ =
+
+‖Ψ‖. Conversely, for any φ ∈ H_A the vector R_A^{−1} φ defined above is invariant (left
+
+multiplication by h permutes the summation index a), and R_A R_A^{−1} φ = φ by direct substitution.
+
+Hence R_A is an isometry onto H_A, that is, unitary. □
+
+
+
+Definition 3.4 (Valid frame change). For frames A and B, the frame change is
+
+
+
+        V_{A→B} = R_B R_A^{−1} : H_A → H_B.
+
+
+
+Proposition 3.5 (Groupoid law). V_{A→B} is unitary; V_{A→A} = 1; V_{B→A} = V_{A→B}^{−1}; and V_{B→C}
+
+V_{A→B} = V_{A→C}.
+
+
+
+Proof. Immediate from Proposition 3.3 and Definition 3.4: V_{B→C} V_{A→B} = R_C R_B^{−1} R_B
+
+R_A^{−1} = R_C R_A^{−1}. □
+
+
+
+Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are x_j = g_0^{−1}
+
+g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1} and g_1^{−1} g_j
+
+= x_1^{−1} x_j, so
+
+
+
+        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
+
+
+
+where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
+
+basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
+
+frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
+
+frame-B entangled state (§6.3).
+
+
+
+Q3.3 Invariant Operators and Their Frame Forms
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
+
+to itself.
+
+
+
+Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
+
+R_A^{−1}, an operator on H_A.
+
+
+
+Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
+
+Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
+
+
+
+Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
+
+The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
+
+
+
+Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
+
+is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
+
+the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
+
+the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
+
+not restrict what a single frame can say. It restricts the relation between what different frames
+
+say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
+
+the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
+
+laws, and §8 shows numerically that violating it produces a different world.
+
+
+
+Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
+
+any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
+
+Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
+
+framework, not an independent finding. The substantive assumption is that the universe is closed, so
 
 that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
 
@@ -253,129 +379,3 @@ Definition 4.6 (Truth-profile update). When the transition σ → σ′ realizes
 
 
 The truths acquired in a transition are exactly two: the state that was present has become past, and
-
-the event that occurred in the transition is something that was the case. The initial condition is
-
-L_{σ₀} = ∅ and S_{σ₀} = [Ψ_{σ₀}].
-
-
-
-Q4.5 Admissible Histories
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The truth profile is not an arbitrary set of past-tensed propositions. It ranges over a space fixed
-
-by the law.
-
-
-
-Histories, actuality, and futurity. Three uses of the word history must be kept apart, because the
-
-mathematics speaks of histories in a sense that carries no ontological commitment. The actual past
-
-history at a stage consists of the states and events that have occurred and are now past. Past
-
-stages do not continue to exist; truths about them are grounded in the present world’s Lucretian
-
-profile. The actual history through the present, where that phrase is needed, adds the presently
-
-existing state to its past; it does not mean that the present has already become past. An admissible
-
-history, by contrast, is a mathematical object: a possible sequence of events permitted by the law,
-
-an element of the probability space defined below. The set of admissible histories lists the
-
-alternatives the law permits. It does not represent alternative histories that exist side by side,
-
-and a probability measure on future trajectories describes possible continuations of the present,
-
-not an existing future.
-
-
-
-Within CTGP no state or event exists as future. Each state first exists as the present, and each
-
-realized transition becomes part of the actual past only after it has occurred. The actual past is
-
-therefore not a completed structure containing future events: it grows as successive presents are
-
-generated, without revision of what has occurred. What has occurred cannot later become something
-
-else (C-b), although records, memories, and evidence about it can change, which is the distinction
-
-between truth and recoverability (C-i). Only one history is ever realized. At each stage its actual
-
-past consists exclusively of events that have already occurred, and the other admissible histories
-
-are possibilities represented by the law, not additional existing histories. When the text speaks of
-
-a complete history, completeness is relative to a specified finite stage, or to a trajectory used in
-
-probabilistic analysis; it never means that the future has occurred or exists tenselessly.
-
-
-
-Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state Ψ_{σ₀}.
-
-Let
-
-
-
-        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ₀}) > 0 }
-
-
-
-be the set of admissible histories of length n, the possible event sequences of nonzero probability.
-
-For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ₀}), and define its
-
-truth profile
-
-
-
-        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
-
-
-
-The admissible truth profiles and admissible complete states at stage σ_n are
-
-
-
-        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
-
-
-
-Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
-
-to ℒ_n if and only if all of the following hold:
-
-
-
-    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
-
-    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
-
-    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
-
-
-
-    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
-
-    form Had(σ_{m−1} → σ_m, k).
-
-
-
-    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
-
-    the form Had(σ_m, [Ψ]).
-
-
-
-    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
-
-
-
-    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and

@@ -1,33 +1,3 @@
-Take light emitted by a distant star and subsequently detected here. The detector interacts with the electromagnetic field physically available at the detection event. The star’s earlier emission is causally relevant, but that doesn’t establish that the detector directly interacts with the star as it was at the earlier stage. In the standard description, the field mediates the relationship. The detector doesn’t need the star’s earlier configuration to exist alongside it for the detection to occur.
-
-This also matters for what I mean by signals being made available, received, and/or acted upon. Making a signal available doesn’t automatically mean interacting with some particular future recipient, and receiving one doesn’t automatically mean directly interacting with its original source. Those are physical activities involving signals, but whether two specified entities directly interact is a further question. Requiring all three activities, or allowing any one of them, doesn’t change that distinction.
-
-In standard local relativistic quantum field theory, the locality of interactions is part of the mathematical structure. Interaction terms are built from fields and, where applicable, their derivatives evaluated at the same spacetime point. A simple example is:
-
-L_int(x) = g φ₁(x) φ₂(x) φ₃(x)
-
-The fields in that expression are coupled at x, not through a fundamental interaction term directly joining independently specified events at different times.
-
-There’s also microcausality, which for suitable local observables requires:
-
-[A(x), B(y)] = 0
-
-when x and y are spacelike separated. But that shouldn’t be confused with a general prohibition on every conceivable direct interaction between different temporal stages. Events on different hypersurfaces of a foliation can be spacelike, lightlike, or timelike related, and microcausality concerns only the spacelike case; the locality of the interaction terms is the more relevant point here.
-
-So, within standard local field theory, if we additionally define direct interaction as local physical coupling at a common spacetime event, entities instantiated exclusively at distinct global stages cannot directly interact as those distinct temporal instantiations. That’s a consequence of the definition and the theory’s local structure, not an independent experimental proof that every physically possible theory must work that way. An extended physical process can involve events at many different times, but that doesn’t make each local coupling an interaction between different whole-universe states.
-
-There’s another complication: what exactly counts as a whole-universe state? Relativity allows physical states to be specified on suitable spacelike hypersurfaces, but its fundamental laws don’t generally select one uniquely preferred succession of them. A particular spacetime geometry can distinguish a foliation, though. For example, where cosmological time is regular, its level sets provide geometrically distinguished Cauchy hypersurfaces under the relevant conditions.
-
-That distinction matters because a geometrically distinguished foliation isn’t automatically an ontologically privileged present. The geometry can supply the slicing without establishing that only one slice exists, or that all slices coexist. Those are additional claims about temporal existence. And regardless of which suitable foliation is chosen, a pointlike local interaction event belongs to one hypersurface of that foliation, even though a larger physical process can involve events on many hypersurfaces.
-
-Now, there are serious theoretical formulations that complicate any categorical claim that physical interactions must always be local in this particular sense. Wheeler–Feynman direct-action electrodynamics is an example. Rather than treating an independently propagating electromagnetic field as the fundamental mediator, it formulates interactions through direct relationships between charged particles at lightlike-separated events, with time-symmetric contributions associated with source events in both the past and future light cones.
-
-Schematically, its direct-action structure includes terms of the form:
-
-S_int ∼ Σ_{i≠j} ∫ dτᵢ dτⱼ (ẋᵢ · ẋⱼ) δ((xᵢ − xⱼ)²)
-
-Here the delta function restricts the coupled events to lightlike separation. Unlike the local interaction-density example, this term relates variables associated with different spacetime events. So I wouldn’t dismiss it as merely ordinary local field theory with different bookkeeping. The mathematical coupling really is nonlocal in its direct-action formulation.
-
 But I also wouldn’t infer from that mathematics that distinct whole-universe states physically coexist or directly interact as independently existing wholes. A relationship between charged-particle events isn’t automatically a relationship between entire global states as separate physical entities. Nor has Wheeler–Feynman theory been experimentally established as an indispensable fundamental replacement for conventional electromagnetic field theory. The appearance of advanced terms or future-absorber conditions also doesn’t, by itself, demonstrate that independent future boundary information is physically indispensable in every adequate account of the observations.
 
 I think the same caution applies more generally. A mathematical relationship between variables at different times, a physical interaction between specified entities, and an ontological claim that distinct temporal states coexist are three different propositions. Even if an experiment eventually established an indispensable direct coupling between temporally separated events, that wouldn’t automatically prove eternalism, or that whole-universe states themselves interact. It would first establish something about the dynamics of the physical degrees of freedom involved.
@@ -72,3 +42,28 @@ For example, a human can change height, location, age, and cellular composition 
 
 However, I’d distinguish the properties necessary for being a particular kind of entity from the conditions necessary for remaining the same individual. Those conditions may also involve causal or historical continuity, rather than just an unchanging set of properties.
 
+So I’m not claiming that every entity necessarily has a universally agreed-upon division of properties. I’m saying that changing a property doesn’t automatically entail losing numerical identity.
+
+Can a physical theory in principle derive a definite underlying event history while allowing some effective quantum operations to lack a definite order or allowing operational descriptions that assign no single classical ordering to those operations?
+
+Yes, in principle, in suitable theoretical settings. A definite underlying event history and an indefinite operational causal order are not necessarily contradictory. The crucial distinction is between the physical events that actually occur and the effective quantum operations used to describe an experiment.
+In nonrelativistic settings, single-outcome theories such as Bohmian mechanics and GRW-type collapse theories already derive definite trajectories or events from their dynamics while retaining quantum interference (section 3). However, these examples do not, by themselves, establish a complete relativistic theory deriving a single realized history for all operational indefinite-causal-order phenomena.
+1. What indefinite causal order (ICO) experiments establish
+In a quantum switch, two operations, A and B, can be coherently controlled so that the experiment cannot generally be represented as an ordinary probabilistic mixture of the fixed orders A-before-B and B-before-A.
+Interference between these alternatives can produce operational statistics incompatible with such a mixture. This is evidence of causal nonseparability at the level of the effective operations.
+However, causal nonseparability does not, by itself, establish that every underlying physical event lacks a definite causal relationship or that spacetime itself has no definite causal structure.
+Also, the standard quantum switch does not, by itself, violate a causal inequality. Causal nonseparability and causal-inequality violation are distinct properties.
+Recent device-independent tests certify the switch's indefinite order in a different way: they add a spacelike-separated party entangled with the switch and assume relativistic causality and free interventions, a Bell-type scenario rather than a standard causal inequality (van der Lugt, Barrett, and Chiribella 2023). Photonic experiments along these lines have been reported (Richter et al. 2026; Qu et al. 2025), with loopholes still open.
+2. How a definite underlying history can coexist with operational ICO
+Consider a quantum-switch experiment implemented using a coherent superposition of different paths through physical devices.
+At the effective level, operations A and B have no single classical order that adequately describes the process.
+At the more detailed physical level, however, the apparatus consists of interactions occurring in spacetime. A theory may assign definite causal relationships to these localized interactions while retaining the quantum coherence responsible for the operational statistics.
+Vilasini and Renner (2024) established an important result: under their assumptions, implementations of indefinite-order processes in a fixed classical spacetime that respect relativistic causality admit a finer-grained description with definite, acyclic causal order.
+This demonstrates that operational indefinite order can be compatible with a finer-grained, definite causal structure under those assumptions. It does not, by itself, establish a single objectively realized event history.
+The distinction matters because an effective operation is not necessarily identical to one uniquely localized spacetime event. It may represent a transformation implemented through multiple physical interactions or delocalized quantum degrees of freedom.
+Consequently, an underlying description with definite spacetime causal relationships need not imply that the effective operations admit a classical mixture of definite orders.
+This is not the same as saying that each run behaves like an A-before-B or a B-before-A circuit, with ordinary classical probabilities. That simpler explanation fails to reproduce quantum-switch interference, even in theories where some underlying variable, such as a particle’s path, does take one route.
+3. Examples from single-outcome quantum theories
+Two existing approaches illustrate how single-outcome ontologies can accommodate quantum interference without necessarily assigning a unique classical ordering to effective operations.
+Bohmian mechanics
+In Bohmian mechanics, particles have definite trajectories, while the guiding wave propagates through coherent alternatives.

@@ -1,6 +1,104 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 22 of 62 (1,799 words)
+Part 22 of 62 (1,797 words)
+
+distinction they encode is ontological: whether the domain of the laws is the formal history of a
+
+generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
+
+generability constraint (§12.2).
+
+
+
+Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
+
+cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
+
+physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
+
+fractional rate of change of local hypersurface volume along the matter congruence. Rather than
+
+defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
+
+quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
+
+Proposition 17.6; it is constrained directly by matter content through the Einstein equations.
+
+Cosmologically, this yields a physically meaningful picture: in the early dense universe, θ is large
+
+(rapid geometric expansion); in the matter-dominated and late universe, the Raychaudhuri equation
+
+predicts the observed deceleration and re-acceleration through the curvature and energy-condition
+
+terms, without requiring the parameter dM/dσ to be interpreted as a rate of literal spacetime
+
+production.
+
+
+
+Proposition 17.13 (Compatibility with Causal-Set Quantum Gravity). Let a discrete causal set (C, ≺)
+
+be generated via sequential growth dynamics in the sense of Rideout and Sorkin (2000). Assume the
+
+continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a smooth temporal
+
+function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
+
+directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
+
+every element in the causal set has a finite causal past at any finite stage of growth, and no
+
+future elements are present at that stage; (3) the element-by-element addition of causal elements in
+
+sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
+
+continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
+
+direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
+
+as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
+
+ontologically open future is compatible with at least one well-defined approach to quantum gravity.
+
+The claim that quantum gravity necessarily violates causality is accordingly a contingent
+
+interpretive claim, not a result established by any current quantum-gravity framework with empirical
+
+support. Remark: This result is stated as a compatibility proposition rather than a theorem because
+
+it depends on the unestablished identification of causal set theory as the correct theory of quantum
+
+gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
+
+gravity considerations in at least one well-developed approach.
+
+
+
+Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
+
+physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
+
+not the identification of a global present, which CTGP supplies separately through cosmological time
+
+(§15.2).
+
+
+
+Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
+
+denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
+
+dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
+
+(ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U). For
+
+Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0, ‖C(t)‖_{Hs-1} ≤ ε e^{Kt} ∫_0^t
+
+‖S(U(τ))‖_{Hs-1} dτ. Constraint violation therefore remains O(ε) in Sobolev norm on finite time
+
+intervals. If the source term S(U) lies within the standard gauge sector, the violation is
+
+absorbable by lapse and shift adjustment. The appropriate statement is a Sobolev-norm control bound
 
 rather than a fixed numerical tolerance: CTGP-compatible perturbations preserve constraint structure
 
@@ -207,135 +305,3 @@ generation parameter through S. In an exact FLRW universe with a single bounce, 
 surface of zero mean curvature at the bounce makes τ_S cosmic time measured from the bounce.
 
 
-
-Proof sketch. Restrict to the open region I⁺(S), itself globally hyperbolic. Every past-inextendible
-
-causal curve in it approaches S, and J⁻(p) ∩ J⁺(S) is compact for each p, so the supremum defining
-
-τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of I⁺(S) is regular.
-
-Theorem 17.4 then applies to that region, and the same argument with time reversed applies to I⁻(S).
-
-□
-
-
-
-====================================================================================================
-
-PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Overview of Parts V–X
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
-
-raising a foundational question for single-outcome theories: how can frame-dependent descriptions
-
-represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
-
-the present exists, that physical reality is generated through successive stages, and that truths
-
-about the determinate past are grounded in primitive past-tensed properties of the present world. We
-
-develop a mathematical compatibility framework connecting these commitments to QRF covariance,
-
-stochastic quantum instruments, and relativistic measurement theory.
-
-
-
-We first construct an explicit QRF-covariant, single-outcome quantum model using relational GRW-type
-
-events and a Lucretian truth profile. We establish a frame-independent determinacy criterion,
-
-characterize when different frame descriptions identify the same complete physical state and
-
-realized history, and prove covariance of the generative law and its history probabilities. We
-
-distinguish physical-state identity, historical identity, and observational indistinguishability,
-
-and show that the present quantum state need not determine the complete past. The construction
-
-demonstrates the joint mathematical consistency of these commitments without deriving their
-
-ontological interpretation or establishing physical adequacy.
-
-
-
-We then formulate a compatibility program for relativistic quantum field theory, quantum clocks, and
-
-quantum gravity. For specified causally local instruments, we establish conditions for foliation-
-
-independent outcome histories and operational no-signaling. Free-field detector and Gaussian-
-
-collapse constructions identify both sufficient conditions for causal admissibility and obstructions
-
-to extending them to arbitrary local operations and to covariantly located collapses. We calculate
-
-the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
-
-guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
-
-structure.
-
-
-
-To distinguish formal collapse prescriptions from physical implementations, we compare center-time
-
-ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
-
-yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
-
-orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
-
-records even in spatially infinite universes. Interfering collapse regions, however, produce
-
-different joint outcome laws, showing that this local coupling does not in general reproduce a
-
-prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
-
-postulate, and infinite-volume generation of the physical state remains open. We also give clock-
-
-neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
-
-between alternative clock-dependent interaction orders.
-
-
-
-These results establish a concrete mathematical compatibility framework, not a completed
-
-relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
-
-from the identity of realized events, identify which features of single-outcome dynamics survive
-
-changes of reference frame and foliation, and isolate the additional physical requirements for
-
-relativistic collapse, temporal quantum reference frames, and quantum gravity.
-
-
-
-Parts V–X develop the quantum reference frame formalism and the single-outcome dynamics on which
-
-CTGP’s quantum commitments rest. Within Parts V–X, unprefixed section, result, equation, table, and
-
-appendix numbers refer to Parts V–X, and references to Parts I–IV are marked as such.
-
-
-
-Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
-
-mathematics adopted without modification: the perspective-neutral framework for quantum reference
-
-frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
-
-outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
-
-consists of the definitions proposed here: the complete ontological state, the space of admissible

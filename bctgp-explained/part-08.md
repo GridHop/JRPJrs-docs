@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 67 (1,798 words)
+Part 08 of 67 (1,800 words)
+
+closed timelike curves and laws that allow them. The two views therefore do not make the same claim
+
+about global hyperbolicity, even though both are consistent with the observations to date: CTGP
 
 takes a risk that eternalism does not, which is the same asymmetry that underlies the generability
 
@@ -291,11 +295,3 @@ factors, CTGP’s commitment to fundamental causal ordering naturally supports t
 is emergent from causality rather than prior to it. The HKM and Malament theorems are not merely
 
 mathematical scaffolding for CTGP; under the pre-geometric reading, they become expressions of the
-
-ontological priority of causal ordering over metric structure. The reconstruction direction — from
-
-causal order to geometry, never the reverse — is precisely the direction CTGP’s Causal
-
-Reconstruction Principle requires.
-
-

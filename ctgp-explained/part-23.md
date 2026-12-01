@@ -1,6 +1,138 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 23 of 62 (1,795 words)
+Part 23 of 62 (1,787 words)
+
+Proof sketch. Restrict to the open region I⁺(S), itself globally hyperbolic. Every past-inextendible
+
+causal curve in it approaches S, and J⁻(p) ∩ J⁺(S) is compact for each p, so the supremum defining
+
+τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of I⁺(S) is regular.
+
+Theorem 17.4 then applies to that region, and the same argument with time reversed applies to I⁻(S).
+
+□
+
+
+
+====================================================================================================
+
+PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Overview of Parts V–X
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
+
+raising a foundational question for single-outcome theories: how can frame-dependent descriptions
+
+represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
+
+the present exists, that physical reality is generated through successive stages, and that truths
+
+about the determinate past are grounded in primitive past-tensed properties of the present world. We
+
+develop a mathematical compatibility framework connecting these commitments to QRF covariance,
+
+stochastic quantum instruments, and relativistic measurement theory.
+
+
+
+We first construct an explicit QRF-covariant, single-outcome quantum model using relational GRW-type
+
+events and a Lucretian truth profile. We establish a frame-independent determinacy criterion,
+
+characterize when different frame descriptions identify the same complete physical state and
+
+realized history, and prove covariance of the generative law and its history probabilities. We
+
+distinguish physical-state identity, historical identity, and observational indistinguishability,
+
+and show that the present quantum state need not determine the complete past. The construction
+
+demonstrates the joint mathematical consistency of these commitments without deriving their
+
+ontological interpretation or establishing physical adequacy.
+
+
+
+We then formulate a compatibility program for relativistic quantum field theory, quantum clocks, and
+
+quantum gravity. For specified causally local instruments, we establish conditions for foliation-
+
+independent outcome histories and operational no-signaling. Free-field detector and Gaussian-
+
+collapse constructions identify both sufficient conditions for causal admissibility and obstructions
+
+to extending them to arbitrary local operations and to covariantly located collapses. We calculate
+
+the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
+
+guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
+
+structure.
+
+
+
+To distinguish formal collapse prescriptions from physical implementations, we compare center-time
+
+ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
+
+yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
+
+orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
+
+records even in spatially infinite universes. Interfering collapse regions, however, produce
+
+different joint outcome laws, showing that this local coupling does not in general reproduce a
+
+prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
+
+postulate, and infinite-volume generation of the physical state remains open. We also give clock-
+
+neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
+
+between alternative clock-dependent interaction orders.
+
+
+
+These results establish a concrete mathematical compatibility framework, not a completed
+
+relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
+
+from the identity of realized events, identify which features of single-outcome dynamics survive
+
+changes of reference frame and foliation, and isolate the additional physical requirements for
+
+relativistic collapse, temporal quantum reference frames, and quantum gravity.
+
+
+
+Parts V–X develop the quantum reference frame formalism and the single-outcome dynamics on which
+
+CTGP’s quantum commitments rest. Within Parts V–X, unprefixed section, result, equation, table, and
+
+appendix numbers refer to Parts V–X, and references to Parts I–IV are marked as such.
+
+
+
+Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
+
+mathematics adopted without modification: the perspective-neutral framework for quantum reference
+
+frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
+
+outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
+
+consists of the definitions proposed here: the complete ontological state, the space of admissible
 
 histories, the determinacy criterion, the cross-frame identification criterion, and the validity
 
@@ -225,111 +357,3 @@ In brief, the answers are as follows. Determinacy is not frame-relative (§5.1).
 descriptions describe the same present and the same history exactly when they belong to one orbit of
 
 frame descriptions of a single complete state, which is equivalent to an explicit criterion on
-
-stage, state, and truth profile (§5.2). Matching states is not sufficient, because a present state
-
-does not fix its past; what settles identity of history is the truth profile (§5.2, §5.5). Valid
-
-frame changes intertwine the generative law, so the probability measure over histories, the
-
-conditional independence of the future from the past, and the truth of every determinate proposition
-
-are the same in every frame (§5.3–5.4). And L sits beside the quantum state without driving it: it
-
-is not a function of the present state, the law never takes it as input, and given the law it is
-
-accurate to the state it accompanies (§4.6, §5.6). Part VII shows that an explicit dynamics, in
-
-discrete-stage and continuous-time form, has all of these properties.
-
-
-
-Part IX looks beyond the finite model. Relativistic quantum field theory, temporal quantum reference
-
-frames, and quantum gravity each put CTGP’s commitments under new pressure, and none of them can be
-
-settled by the constructions of Parts VI–VIII. Part IX therefore turns the commitments into an
-
-admissibility criterion and proves what can be proved now. In finite form, this includes a realized-
-
-history consistency theorem under which, in causally local finite models, the choice of generative
-
-foliation is empirically invisible. In relativistic form, it includes networks of gapless detectors
-
-on a free field with operational no-signaling in Sorkin’s configuration, a regulated spontaneous-
-
-collapse network built from Gaussian collapses of smeared fields together with the exact energy cost
-
-of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
-
-Poisson-distributed locations, conditionally on causally orderable configurations, together with the
-
-obstructions to a fully covariant version and a candidate completion using cosmological time that is
-
-developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
-
-which the interventions are part of the constraint. Part IX also states the remaining obligations
-
-and possible obstructions precisely, so that each direction can be pursued as a sequence of
-
-mathematical results.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q2. Background
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In standard quantum mechanics, states are written relative to an external classical reference frame:
-
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
-
-external frame, and only relations between subsystems are physical. The perspective-neutral
-
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
-
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
-
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
-
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
-
-These states make no reference to any external frame. Choosing a subsystem as reference frame
-
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
-
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
-
-reduction map with the inverse of another. This construction reproduces the frame changes of
-
-Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
-
-transformations are canonically defined on the invariant sector. Related ideas appear in the
-
-literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
-
-Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
-
-
-
-Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
-
-facts” to consider; they are changes of description of one invariant state, which is the reading
-
-CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
-
-itself, so a law written in absolute, non-relational terms is not well defined on physical states.
-
-This constraint does substantive work in §7.4.
-
-

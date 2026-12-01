@@ -1,6 +1,110 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 35 of 67 (1,795 words)
+Part 35 of 67 (1,788 words)
+
+J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
+
+a uniform decay of norm, and the hit times are independent of the state. This is precisely the
+
+structure of the original GRW model, here with relational jump operators.
+
+
+
+Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
+
+a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
+
+surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
+
+(iii) Its ensemble average ρ(t) obeys the Lindblad equation
+
+
+
+        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
+
+
+
+which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
+
+processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
+
+every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
+
+ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
+
+
+
+Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
+
+construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
+
+any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
+
+are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
+
+follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
+
+with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
+
+conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
+
+exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
+
+state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
+
+over hits gives the state relation, as in Theorem 5.12. □
+
+
+
+Q9.3 Continuous-Time Histories as Marked Point Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In continuous time a history consists of event labels together with their times, and the truth
+
+profile contains a continuum of state propositions. Both must be defined explicitly.
+
+
+
+Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
+
+sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
+
+space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
+
+measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
+
+ω, the state at time s ∈ [0, t] is the normalized vector
+
+
+
+        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
+
+
+
+        for t_j ≤ s < t_{j+1},
+
+
+
+with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
+
+
+
+Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
+
+to the reference measure,
+
+
+
+        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
+
+
+
+The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
+
+
 
 Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
 
@@ -193,113 +297,3 @@ identities show that the frame-A state at time s is proportional to R_A Ψ_s(ω)
 R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the unitarity of the
 
 reductions and the bijectivity of the translations, both of which hold here; preservation of
-
-correspondence follows from (a) and (b), because both frames add, at each time, the translations of
-
-the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17 carry over
-
-verbatim, using (c) and the nesting in Theorem 9.7. □
-
-
-
-The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B
-
-with common random numbers: the 1,158 events, and their times, were identical in the two frames, and
-
-the final states were related by V_{A→B} to machine precision.
-
-
-
-The resulting picture matches CTGP’s description of generation: continuous generative progression of
-
-the present state, punctuated by discrete primitive events, with each moment’s state and each event
-
-becoming part of the past-tensed profile.
-
-
-
-Q9.4 What Is Postulated: The Identification of t With Cosmic Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The continuous parameter t in Definition 9.1 is the time variable of a non-relativistic dynamics.
-
-Identifying it with CTGP’s generation parameter σ, which in the emergent geometric regime is the
-
-cosmological time function (Parts I–IV, §6), is a postulate of the application, not a result.
-
-Nothing in the model derives cosmic time. What the model shows is conditional: if the generation
-
-parameter is a global time with respect to which the present state is generated by a law of this
-
-form, then the continuous-time model has every property established in Part VI and §9.3. Deriving
-
-the identification would require at least a relativistic version of the dynamics and an account of
-
-how its time parameter is fixed by the cosmological matter distribution; these are the subjects of
-
-§13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the
-
-identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in
-
-general, and Cauchy surfaces under the condition of Proposition 13.1.
-
-
-
-Q9.5 The Discrete Stages as a Coarse-Grained Description
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The discrete-stage model of Part VI is a coarse-grained description of the continuous one. With
-
-stage duration τ and λ = 1 − e^{−Λτ}, the probability of at least one hit in a stage is the same in
-
-both models. The discrete model differs in two respects: it allows at most one event per stage, and
-
-it places each event at the end of its stage. The probability of two or more hits in one stage is of
-
-order (Λτ)², so the discrete model approximates the continuous one when Λτ is small. The discrete
-
-stages are therefore not a claim that generation proceeds in jumps; they are a sampling of a
-
-continuous process, used in Part VI because finite induction makes every proof exact.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q10. CTGP’s Further Requirements (Task T5)
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Cross-frame consistency is not the whole of CTGP’s demands. A QRF-compatible single-outcome model
-
-must also satisfy definite generative ordering and generability. This section checks these and
-
-related requirements.
-
-
-
-Q10.1 Definite Generative Ordering
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 10.1 (Frame changes act within stages and commute with generation). For every admissible
-
-law, every pair of frames, and every event k, the frame-A and frame-B single-step maps G^A_k(ψ) =
-
-F^A_k W^A ψ / ‖F^A_k W^A ψ‖ and G^B_k satisfy V_{A→B} ∘ G^A_k ≐ G^B_k ∘ V_{A→B}. The stage index is
-
-unchanged by every frame change. The same holds in continuous time, with hit times unchanged.
-
-
-
-Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a

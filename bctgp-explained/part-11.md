@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 67 (1,792 words)
+Part 11 of 67 (1,795 words)
+
+Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
+
+(respectively past) Cauchy surfaces (Proposition 17.23).
+
+
 
 The settled case. In an exact FLRW universe with a single bounce, the surface at the moment of the
 
@@ -351,13 +357,5 @@ This action and all subsequent variational results are valid within the emergent
 pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
 
 crossover via the suppression function α(ρ) is developed in §9.2.
-
-
-
-Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
-
-
-
-        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
 
 

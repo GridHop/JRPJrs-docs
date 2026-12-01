@@ -2,6 +2,110 @@
 
 Part 39 of 67 (1,787 words)
 
+    of every complete event history, P(α) = P_λ(α), and the corresponding final state are foliation-
+
+    independent, and Σ_α P(α) = 1.
+
+
+
+    (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some
+
+    hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and
+
+    the conditional state on the hypersurface bounding I are the same for every foliation of I, and
+
+    they do not depend on the instruments at slots outside I.
+
+
+
+    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,
+
+    the marginal law of the outcomes in X depends only on the instruments in its predecessor set
+
+    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally
+
+    relevant relativistic causal past of X requires additional physical assumptions, discussed after
+
+    Corollary 13.5.
+
+
+
+Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of
+
+adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position
+
+j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′
+
+in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable
+
+with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear
+
+extension that agrees with λ′ in one more position, and induction completes the argument. Each such
+
+transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows
+
+from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I
+
+extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives
+
+independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using
+
+completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply
+
+(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of
+
+α_I. □
+
+
+
+Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In
+
+a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.
+
+Then every event proposition about any order ideal has the same probability whether computed along
+
+λ* or along any other foliation. The realized assignment α is a single object, which different
+
+foliations merely order differently; once the truth profile indexes events by slot rather than by
+
+stage number, the complete profile after the whole region has been generated is the same set of
+
+propositions whichever foliation is taken as generative.
+
+
+
+Proof. Theorem 13.4(a)–(b). □
+
+
+
+Corollary 13.5 is established for finite event structures under the stated locality assumption, not
+
+for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s
+
+observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the
+
+commutation assumption of Definition 13.3, the choice of generative foliation has no empirical
+
+signature, and a single realized history can be represented on any family of hypersurfaces without
+
+multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense
+
+of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.
+
+
+
+Foliation-independent probabilities do not by themselves establish that any foliation is
+
+ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically
+
+invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
+
+interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological
+
+reading of description orbits.
+
+
+
 The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
 
 arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
@@ -205,117 +309,3 @@ A relativistic extension of Theorem 13.4 must supply, in addition, at least the 
 
 
     (E4) *Continuum limit.* A limit in which the countable, past-finite slot structure is replaced
-
-    by spacetime regions, with the history measure surviving the limit as a point process or
-
-    measure-valued construction.
-
-
-
-    (E5) *Generative hypersurfaces.* The level sets of cosmological time (§13.1) must define order
-
-    ideals of the event structure. This requires a convention for events whose regions straddle a
-
-    level set, and, for generability, a physically instantiated present state on each level set.
-
-    Proposition 13.7 does not derive a preferred cosmic-time slicing; it shows only that any
-
-    generative order of the events yields the same history measure.
-
-
-
-    (E6) *Interactions and renormalization.* The instruments must arise from an interacting,
-
-    renormalized field dynamics rather than being posited.
-
-
-
-Proposition 13.7 settles none of (E1)–(E6). It shows that the step from finitely many to countably
-
-many events, with a single history measure independent of the generative order, raises no difficulty
-
-of its own. Section 13.6 shows that a finite network of gapless detectors on a free relativistic
-
-field satisfies (E1)–(E3), and (E5) when its coupling regions are separated by level sets of
-
-cosmological time, and §13.7 extends this to spontaneous Gaussian collapses of smeared fields on a
-
-fixed family of regions. Section 13.10 extends it further to collapses at Poisson-distributed
-
-locations, conditionally on causal orderability, and §13.9 gives a sufficient condition for (E3)
-
-that does not depend on free fields. (E4) and (E6) remain open.
-
-
-
-Q13.6 A Relativistic Construction: Gapless Detectors on a Free Field
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The requirements (E1)–(E3) and (E5) can be met exactly in one relativistic setting: finite networks
-
-of gapless two-level detectors coupled linearly to a free scalar field on a fixed globally
-
-hyperbolic spacetime. In this measurement model the realized events are detector outcomes triggered
-
-by specified couplings, not spontaneous flashes; the spontaneous version is discussed in §13.7.
-
-
-
-Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (M, g), obeying a
-
-linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy [φ(f),
-
-φ(h)] = i E(f, h), where E is the causal propagator, the difference of the advanced and retarded
-
-fundamental solutions (sign conventions aside). Its key property is that E(f, h) = 0 whenever no
-
-causal curve joins the supports of f and h (Wald 1994; Hollands & Wald 2015). Write W(f) = exp(i
-
-φ(f)) for the Weyl operators, which satisfy
-
-
-
-        W(f) W(h) = e^{−(i/2) E(f,h)} W(f + h),     W(−h) W(g) W(h) = e^{i E(h,g)} W(g).
-
-
-
-The field may be in any state ω; where a formula needs one, ω is a quasi-free state with vanishing
-
-one-point function, such as the vacuum, for which ω(W(g)) = exp(−½ ω(φ(g)²)).
-
-
-
-Definition 13.8 (Gapless detector network). A gapless detector network consists of finitely many
-
-two-level detectors j = 1, …, n. Detector j has a coupling region O_j, a real test function f_j
-
-(smooth and compactly supported) with support in O_j, and a coupling constant λ_j. It starts in the
-
-state |0⟩, interacts through the unitary U_j = exp(i λ_j σ_x^{(j)} ⊗ φ(f_j)), and is then read out
-
-by a projective measurement of σ_z^{(j)}. The regions are causally orderable: the transitive closure
-
-≺ of the relation “O_i meets the causal future of O_j”, for i ≠ j, is a strict partial order.
-
-
-
-Gapless means that the detector has no internal Hamiltonian while it interacts. The time-ordered
-
-propagator generated by a coupling λ_j χ_j(t) σ_x ∫ F_j φ then differs from U_j only by a phase,
-
-because the commutators of the interaction at different times are multiples of σ_x² = 1. Since U_j =
-
-cos(λ_j φ(f_j)) + i σ_x sin(λ_j φ(f_j)), the instrument induced on the field by detector j has Kraus
-
-operators
-
-
-
-        K^j_0 = cos(λ_j φ(f_j)),     K^j_1 = i sin(λ_j φ(f_j)),
-
-
-
-which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K^j_0 + (K^j_1)† K^j_1

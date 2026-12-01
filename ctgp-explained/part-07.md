@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 62 (1,784 words)
+Part 07 of 62 (1,795 words)
+
+locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
+
+every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
 
 the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
 
@@ -299,9 +303,3 @@ with the free-fall congruence of pressureless matter in single-stream regions at
 not claimed for pressure-supported components — the baryon–photon plasma and radiation do not follow
 
 the same geodesics — or within multistream regions of collapsed structure, where τ remains well
-
-defined but the matter flow is not single-valued.
-
-
-
-Admissibility of the generation law. The dependence of the generation rate on σ alone is not a

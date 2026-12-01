@@ -1,6 +1,96 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 23 of 67 (1,794 words)
+Part 23 of 67 (1,795 words)
+
+occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
+
+causal structure: within CTGP, the currently generated physical state is the ontological locus of
+
+physically instantiated conscious experience. Known biological experiences depend on physical
+
+processes, including the neural mechanisms responsible for sensation, internally generated imagery,
+
+cognition, and awareness. Dreams and mental imagery do not require ongoing external sensory
+
+stimulation, but they nevertheless involve physical neural activity. Insofar as qualia are
+
+physically instantiated, their occurrence belongs to the physical reality that exists at the
+
+corresponding generative stage, so the experiences occurring now belong to the currently generated
+
+state. Earlier conscious experiences genuinely occurred when their respective stages were present,
+
+but those earlier experiential states no longer exist as currently occurring experiences. The
+
+systems that underwent them may still exist, since a system can persist while its earlier states do
+
+not (§5.2.2), and present conscious systems may bear physical records and other consequences of
+
+earlier experiences without those earlier experiences themselves remaining instantiated. The past is
+
+therefore what actually occurred during earlier stages, not a collection of experiences that must
+
+still exist for their occurrence to remain true, and that an experience occurred does not depend on
+
+whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
+
+temporal ontology together with the physical instantiation of the experiences concerned. It does not
+
+depend on settling whether nonphysical forms of consciousness are possible, and it does not by
+
+itself establish that every possible experience is physical. This connects physics and phenomenology
+
+in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
+
+frameworks describe how causal structure grows, while CTGP also specifies where, within that
+
+structure, physically instantiated experience occurs. It does not explain why physically
+
+instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
+
+framework solves neither the hard problem nor the mapping problem, and the core ontology does not
+
+depend on it.
+
+
+
+The connection between the growth edge and the experiential edge is not a separate postulate layered
+
+onto the physics but a consequence of what the growth edge is. In CTGP, the present hypersurface Σ_σ
+
+is distinguished from all past hypersurfaces by a single structural fact: it is the only stratum at
+
+which causal dynamics are actively instantiated rather than recorded. Past hypersurfaces are
+
+represented within M(σ) as completed causal structure — fixed, encoded, no longer undergoing lawful
+
+change. Σ_σ alone is where the dynamical equations are being applied, where fields are being
+
+propagated, where the Cauchy problem is being solved. If qualia require anything at all, they
+
+require a physical process that is occurring, not one that has occurred. The experiential edge
+
+coincides with the growth edge not because CTGP stipulates it but because only the growth edge
+
+satisfies the necessary condition of being an active, non-completed physical process. Past slices,
+
+which no longer exist and appear only in the formal representation M(σ), are inert with respect to
+
+ongoing dynamics; Σ_σ is not. The localization of experience at the present edge is therefore not an
+
+additional postulate but a consequence of applying the Representation–Instantiation Distinction
+
+(§D.4) to the temporal structure of M(σ) itself: past hypersurfaces represent completed structure,
+
+while the physical configuration on the present hypersurface instantiates ongoing becoming.
+
+
+
+15.5 Relationship to Other Branching Frameworks
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Several frameworks realize alternatives or posit many worlds. BCTGP differs from each at an
 
@@ -249,105 +339,3 @@ companion framework. The future remains ontologically ungenerated rather than me
 inaccessible, and no retrocausal influences are required or predicted by the framework.
 
 
-
-Two results of the paper deserve emphasis because they are negative. First, the rate of generation
-
-cannot be tied to local matter density: such laws break the alignment of the present with matter
-
-within a light-crossing time of any structure, and their stable completions suppress every
-
-cosmological signature below observability. Second, no measurement can distinguish presentism from
-
-eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
-
-it stands.
-
-
-
-The costs of the view are explicit. It gives ontological significance to a foliation selected by the
-
-actual solution rather than by the laws; it applies only to globally hyperbolic spacetimes with
-
-regular cosmological time; it posits primitive past-tensed properties; it takes laws to govern
-
-rather than merely summarize; and it requires single-outcome realism in quantum theory within each
-
-branch domain. Cosmological time supplies the ordering of the present and general relativity its
-
-lawful succession, but becoming itself remains the posit that CTGP adds to both.
-
-
-
-BCTGP adds one postulate and one cost. Postulate 6 generates every alternative the law admits, each
-
-in its own branch domain, and the rest of CTGP holds within each domain under a single scope rule.
-
-The present of reality as a whole is the union of all domains’ stages at a common value of
-
-cosmological time; co-presence across domains is equality of cosmological time, made well defined by
-
-the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
-
-through branching as branching wholes. The added cost is that the alternative branch domains make no
-
-difference to any record within any domain, so the branching thesis, like the presentist thesis
-
-itself, can be assessed only on explanatory grounds. Its open problems are those of single-domain
-
-CTGP on the collapse route, chiefly a relativistic generative law and the coupling of gravity to
-
-collapse, together with one of its own: a relativistic implementation of slice-wide branching with
-
-the sharing condition of Postulate 6(v).
-
-
-
-Future work includes: (i) extending surface-relative time (§6.10.1) beyond exact FLRW, including
-
-determining when a unique maximal Cauchy surface exists in non-uniform bouncing cosmologies, and
-
-treating past-eternal, cyclic, and emergent cosmologies, for which neither cosmological time nor
-
-surface-relative time supplies the present; (ii) a quantum-gravity account of the primitive
-
-ordering, including whether it must admit indefinite causal order; (iii) connecting CTGP’s
-
-generative structure to concrete discrete dynamics, particularly causal sets; (iv) a sharper
-
-assessment of the evidential bearing of the generability constraint; and (v) development of the
-
-psychophysical program of Appendix D.
-
-
-
-CTGP is a coherent generative ontology, preserving general relativity and compatible with standard
-
-relativistic quantum theory in its tested domain, argued on explanatory grounds and exposed to
-
-refutation through the one structural commitment presentism cannot relinquish: that the world is
-
-made, moment by moment, from what exists now.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-17. Formal Theorems and Propositions
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Theorem 17.1 (Generated-domain causal closure). Let (M, g) be globally hyperbolic. By the Geroch
-
-splitting theorem (Geroch 1970), M admits a foliation by Cauchy hypersurfaces Σ_σ with M ≅ ℝ × Σ.
-
-Define M(σ) = ⋃_{σ′<σ} Σ_{σ′}. Then for any p ∈ Σ_σ, every event of the causal past J⁻(p) other than
-
-p itself lies in M(σ). Thus the generated domain is causally closed with respect to the present
-
-hypersurface.
-
-
-
-Sketch of proof. In globally hyperbolic spacetimes, each inextendible causal curve intersects each

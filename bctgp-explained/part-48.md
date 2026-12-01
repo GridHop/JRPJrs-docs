@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 67 (1,794 words)
+Part 48 of 67 (1,792 words)
+
+    constructed here; for these spacetimes part (f) supplies the law of the records only.
+
+
+
+Proof. (a) The coupling commutes with every p_k, so the momenta are conserved, and in their joint
+
+spectral representation the field is driven, for each value of the momenta, by the classical source
+
+j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
+
+picture propagator through the support of the source is W(−j) times the phase exp(−(i/2) E_{ret}(j,
+
+j)). To see this, order the coupling by a Cauchy time function and split j into pieces j_1, …, j_N
+
+supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections that vanish as
+
+the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2) Σ_{a>b} E(j_a,
+
+j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not meet the causal
+
+future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and E(j_a, j_b) = E_{ret}(j_a, j_b). The
+
+phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs are refined, the terms with a = b
+
+vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l does not refer to the time
+
+function. Since U is unitary and the q_k commute, so do the U† q_k U. To compute them, conjugate q_k
+
+first by the phase factor, which adds Σ_l Θ_{kl} p_l with Θ = (Γ + Γᵀ)/2, and then by exp(−i Σ_l p_l
+
+φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the commutator series terminating because E is a
+
+number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the coupling of pointer k has ended, the
+
+interaction density no longer contains p_k, so it commutes with q_k, and measuring q_k then has the
+
+same effect as measuring it at the end. (b) Because exp(−iΓ_{kk} p_k²/2) q_k exp(iΓ_{kk} p_k²/2) =
+
+q_k − Γ_{kk} p_k, expectations in the pre-chirped states equal expectations in the states η_k with
+
+q_k replaced by q_k − Γ_{kk} p_k. The readings thus become q_k + φ(h_k) + Σ_{l≠k} Γ_{kl} p_l in the
+
+state ω ⊗ η_1 ⊗ ⋯ ⊗ η_n. Then Σ_k s_k y_k corresponds to φ(Σ_k s_k h_k) + Σ_l (s_l q_l + b_l p_l), a
+
+sum of commuting terms, and for the Gaussian η_l, ⟨exp(i(s q_l + b p_l))⟩ = exp(−½ (s² σ_l² +
+
+b²/(4σ_l²))). The covariance is the quadratic term in s of the logarithm. Without the pre-chirp, the
+
+term Γ_{kk} p_k remains in the k-th reading. (c) In the momentum representation of the pointers, U
+
+acts for each value of the momenta as a phase times exp(−i Σ_k p_k φ(h_k)), which is the product of
+
+the single kicks exp(−i p_k φ(h_k)) up to a phase. Tracing out the pointers integrates over the
+
+momenta with the density Π_k |η̂_k(p_k)|², where η̂_k is the momentum-space wave function of η_k;
+
+the pre-chirp does not change this density. Each factor is the kick density γ of Proposition
+
+13.15(b) with σ = σ_k, so the unread channel is the composition of the unread Gaussian collapses,
+
+which commute (proof of Proposition 13.28(e)). Proposition 13.16 gives the energy–momentum. (d) A
+
+Gaussian collapse of φ(h_k) with width σ_k is the instrument obtained from an unchirped pointer by
+
+the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: its Kraus operator for
+
+the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
+
+applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,
 
 h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
 
@@ -175,111 +245,3 @@ Three achievements should be kept apart.
 Postulate (R) is of the same kind as the event law of the finite model (Definition 4.1) and as the
 
 collapse law of Candidate extension 13.27: in each, the occurrence of a definite event, with
-
-probabilities fixed by the law, is primitive. What the pointer variant changes is where the
-
-postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
-
-postulates readings of pointers and derives the instrument on the field. It thus relocates the
-
-collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
-
-three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
-
-labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
-
-in the dynamics and serves afterwards as the record of y, and the present physical state after the
-
-reading is the normalized conditional state of the field and the other pointers together with that
-
-record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
-
-belong to the present physical state: during its coupling a pointer is part of that state, and the
-
-law of its reading depends only on that state, so the variant is generable for finite configurations
-
-(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
-
-pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
-
-pre-chirped state, and what physical system carries its record. Without such an account, the pointer
-
-variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
-
-from the field to the pointers rather than solving it.
-
-
-
-Which properties survive. Measured against the six parts of Proposition 13.28, the three
-
-implementations compare as follows.
-
-
-
-    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
-
-    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
-
-    (Proposition 13.31(a)–(b)), and needs no ordering rule.
-
-
-
-    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
-
-    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
-
-    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
-
-    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
-
-    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
-
-    13.31(b).
-
-
-
-    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
-
-    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
-
-    region does not meet the causal past of the targets, on every configuration (Proposition
-
-    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
-
-    arise for such operations, since no rule orders them.
-
-
-
-    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
-
-    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
-
-    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
-
-    configurations and given postulate (R), by forward generation through a local coupling, each
-
-    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
-
-    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
-
-    constructed.
-
-
-
-    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
-
-    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
-
-    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
-
-    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
-
-    correlations depend on the cosmic frame only through the smearings.
-
-
-
-    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
-
-    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
-
-    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,

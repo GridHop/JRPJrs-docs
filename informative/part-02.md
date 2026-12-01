@@ -1,21 +1,3 @@
-In a block universe, if all existence could be mapped, then as you progress, everything the map refers to still exists, unchanged, as the content of the instant or state it was in when it was mapped. In CTGP, what you mapped, as you progress, existed when it was present and may still exist, changed; but the state you mapped no longer exists. What remains of that state are its consequences: present causal results, arrangements, and/or configurations, which may or may not still be recognizable or recoverable.
-
-A way to picture CTGP: "imagine (a hypothetical scenario whereby) all of planet Earth being a clay mold whose clay, at times, changes shape, "each event-instant" (of time) is an instant "that 'a state that the Earth's mold was, is, or will be in' 'is, was, or will be' during". But the "past and/or future" only exist(s) abstractly (you wouldn't say intuition exists non-abstractly)."
-
-Randomness alone doesn't build order. But randomness plus lawful dynamics does, constantly. The order comes from the laws and conditions that shape random variation, not from a separate force. And quantum randomness is what those laws leave undetermined: they fix the odds, not which outcome happens.
-
-(Andersson's, Galloway's and Howard's) "Cosmological Time (represented by the symbol τ)" is "the longest proper time along any causal path" or "the supremum of proper time along past-directed causal curves", which in a big-bang universe is the maximal proper time elapsed since the initial singularity. Regarding block-universe's "slice and loaf", a τ-slice is an instant of the universe as a whole in cosmological time. Our universe's cosmological time is gapless and each τ-slice has every part of our universe co-occurring during cosmological time. τ uses only the spacetime geometry. An alternative slice's "now" comes from synchronizing clocks with light signals in its own momentary rest frame, and it changes with its speed. Both slicings can be drawn, but they aren't on a par: one depends on who's doing the slicing, and the other doesn't. The observer-dependent slicing is still a valid way of labeling events, but what exists of any such slice is only where it meets the current τ-slice. That's why τ works as a universal time standard. It isn't a clock that sets anyone's local rate, since local clocks keep their own proper time, but it's the common time every one of them sits under. One can call a τ-slice "one shared tick of the cosmic clock", where "tick" means one instant of a gapless succession, not a discrete beat with gaps between beats.
-
-In accordance with the framework CTGP, I did not exist until the conditions for my formation were satisfied, and my parents' actions were among the necessary causes.
-
-Reality, Information, and Knowledge
-
-1. Reality and information about reality are different categories
-
-A record of something is not the thing itself. A photograph of yesterday is not yesterday, a memory of an event is not the event, and a spacetime diagram containing an event is not the event occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) represents the present world’s history mathematically, without implying that earlier stages continue to exist alongside the present. The signal-based epistemology makes the parallel point about knowledge: past events are inferred from present evidence rather than directly observed.
-
-A description can be structurally faithful without being ontologically identical to what it describes. A map can accurately describe a city without containing the city, and a mathematical model can represent a physical system without constituting another instance of that system. Three things must therefore be distinguished:
-
 referent ≠ representation ≠ instantiation
 
 They can correspond without being identical.
@@ -124,4 +106,68 @@ Cosmic-Time Generative Presentism (CTGP) proposes that only the currently genera
 The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves.
 
 The present is not merely whichever coordinate is labeled “now.” Under CTGP, it has ontological significance as the currently generated reality.
+
+A memory of yesterday exists presently; yesterday does not thereby exist again. Radiation detected from a distant event exists presently; the earlier configuration responsible for its emission does not.
+
+The past and future are asymmetric. Earlier events really occurred but no longer exist as events occurring. Future events have not yet been generated. The future is therefore not merely unknown; under CTGP, it does not yet exist.
+
+9. What makes truths about the past true
+
+Presentism faces a truthmaker problem: if earlier states no longer exist, what makes statements about them true?
+
+CTGP adopts a Lucretian approach, associated with Bigelow (1996). The presently existing world instantiates primitive past-tensed properties expressing that particular things occurred at earlier stages.
+
+These properties are attributed to the present world and, once acquired, are retained at subsequent stages.
+
+Physical records serve a different function. They provide evidence of earlier events and can be damaged, altered, or erased. They are not themselves the fundamental truthmakers.
+
+Erasing a record does not change what happened. It changes what observers can establish about what happened.
+
+CTGP accepts a metaphysical cost: primitive past-tensed properties need not supervene on the present categorical physical configuration. Two worlds could be categorically alike at a given stage yet have different histories.
+
+This invites the familiar objection that Lucretian properties are metaphysically unilluminating or “cheat,” associated with critics such as Sider.
+
+The central distinction remains:
+
+What happened is not identical to what can presently be established about what happened.
+
+10. Causal influence, surviving information, and recoverability
+
+Suppose A causes B, B causes C, and C causes D. When D exists, A may no longer exist, and no observer may be able to reconstruct A from surviving evidence.
+
+Nevertheless, D may have its particular properties partly because A occurred.
+
+Three notions must remain distinct:
+
+causal influence ≠ surviving information ≠ recoverability
+
+Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
+
+For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
+
+Even the reader’s memory could disappear without undoing those consequences.
+
+This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
+
+Under CTGP, present physical reality may bear consequences of earlier events without containing enough information to reconstruct those events.
+
+A present consequence is not necessarily a record of its cause.
+
+11. The present physical basis of future causation
+
+CTGP’s generability commitment requires the fundamental laws to determine, deterministically or probabilistically, the transition from the present state to subsequent states without independently imposed future boundary conditions, final-state conditions, or global consistency requirements spanning the whole history.
+
+CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
+
+A central principle follows within the framework:
+
+Whatever present or future effects depend on earlier events must be generated through physically instantiated present conditions and the lawful dynamics acting on them.
+
+Earlier states cannot perform new causal work after ceasing to exist.
+
+If two present states agree in every categorical physical respect, CTGP requires what comes next for each to be governed by the same laws and transition probabilities, regardless of differences in past-tensed truth profiles that have no dynamical role.
+
+This does not require observers to decode every causally relevant feature. Present physical conditions may be distributed, complex, scrambled, or computationally inaccessible.
+
+Physical causal relevance is not identical to recoverable historical information.
 

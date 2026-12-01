@@ -1,6 +1,108 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 67 (1,798 words)
+Part 24 of 67 (1,791 words)
+
+Two results of the paper deserve emphasis because they are negative. First, the rate of generation
+
+cannot be tied to local matter density: such laws break the alignment of the present with matter
+
+within a light-crossing time of any structure, and their stable completions suppress every
+
+cosmological signature below observability. Second, no measurement can distinguish presentism from
+
+eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
+
+it stands.
+
+
+
+The costs of the view are explicit. It gives ontological significance to a foliation selected by the
+
+actual solution rather than by the laws; it applies only to globally hyperbolic spacetimes with
+
+regular cosmological time; it posits primitive past-tensed properties; it takes laws to govern
+
+rather than merely summarize; and it requires single-outcome realism in quantum theory within each
+
+branch domain. Cosmological time supplies the ordering of the present and general relativity its
+
+lawful succession, but becoming itself remains the posit that CTGP adds to both.
+
+
+
+BCTGP adds one postulate and one cost. Postulate 6 generates every alternative the law admits, each
+
+in its own branch domain, and the rest of CTGP holds within each domain under a single scope rule.
+
+The present of reality as a whole is the union of all domains’ stages at a common value of
+
+cosmological time; co-presence across domains is equality of cosmological time, made well defined by
+
+the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
+
+through branching as branching wholes. The added cost is that the alternative branch domains make no
+
+difference to any record within any domain, so the branching thesis, like the presentist thesis
+
+itself, can be assessed only on explanatory grounds. Its open problems are those of single-domain
+
+CTGP on the collapse route, chiefly a relativistic generative law and the coupling of gravity to
+
+collapse, together with one of its own: a relativistic implementation of slice-wide branching with
+
+the sharing condition of Postulate 6(v).
+
+
+
+Future work includes: (i) extending surface-relative time (§6.10.1) beyond exact FLRW, including
+
+determining when a unique maximal Cauchy surface exists in non-uniform bouncing cosmologies, and
+
+treating past-eternal, cyclic, and emergent cosmologies, for which neither cosmological time nor
+
+surface-relative time supplies the present; (ii) a quantum-gravity account of the primitive
+
+ordering, including whether it must admit indefinite causal order; (iii) connecting CTGP’s
+
+generative structure to concrete discrete dynamics, particularly causal sets; (iv) a sharper
+
+assessment of the evidential bearing of the generability constraint; and (v) development of the
+
+psychophysical program of Appendix D.
+
+
+
+CTGP is a coherent generative ontology, preserving general relativity and compatible with standard
+
+relativistic quantum theory in its tested domain, argued on explanatory grounds and exposed to
+
+refutation through the one structural commitment presentism cannot relinquish: that the world is
+
+made, moment by moment, from what exists now.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+17. Formal Theorems and Propositions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Theorem 17.1 (Generated-domain causal closure). Let (M, g) be globally hyperbolic. By the Geroch
+
+splitting theorem (Geroch 1970), M admits a foliation by Cauchy hypersurfaces Σ_σ with M ≅ ℝ × Σ.
+
+Define M(σ) = ⋃_{σ′<σ} Σ_{σ′}. Then for any p ∈ Σ_σ, every event of the causal past J⁻(p) other than
+
+p itself lies in M(σ). Thus the generated domain is causally closed with respect to the present
+
+hypersurface.
+
+
+
+Sketch of proof. In globally hyperbolic spacetimes, each inextendible causal curve intersects each
 
 Cauchy surface exactly once. For p on Σ_σ, any point q ≠ p in J⁻(p) lies on Σ_{σ′} for some σ′ < σ,
 
@@ -74,13 +176,13 @@ Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a)
 
 nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
 
-causal curve passes beyond it (§6.1). In universes containing black holes, later level sets are
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
 
-therefore future Cauchy surfaces without being Cauchy surfaces. On the geometric side, generation
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
 
-needs only the future Cauchy property; that the data on a level set fix their successors is the
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
 
-separate dynamical requirement of generability (§12.2).
+set fix their successors is the separate dynamical requirement of generability (§12.2).
 
 
 
@@ -201,93 +303,3 @@ The significance of this proposition is methodological. A Lagrange multiplier im
 constraint exactly, so that the condition follows from stationarity of the action rather than being
 
 added separately; it does not by itself explain why that constraint, or that action, should be
-
-selected. The justification for the norm condition is geometric: cosmological time satisfies it
-
-(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard
-
-variational framework without altering the Einstein–matter dynamics, since λ = 0. Because the domain
-
-is held fixed during variation, the action also does not select the boundary of M(σ) or derive its
-
-advance; it implements constraints on a domain already specified. Which surface is present is fixed
-
-by cosmological time (§6.1), and that the present advances is CTGP's ontological posit (§7), not a
-
-consequence of the action. □
-
-
-
-Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
-
-isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
-
-generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
-
-the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
-
-present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
-
-
-
-Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
-
-defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
-
-
-
-Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
-
-action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
-
-hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for σ′ <
-
-σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism therefore
-
-represents reality stage-relatively, without modifying the field equations. This representation is
-
-not by itself inequivalent to a completed manifold: a block theorist may read each M(σ) as a region
-
-of a pre-existing spacetime. Whether the nested family represents a history generated stage by stage
-
-or a sequence of regions of a fixed whole is settled by an ontological assumption about the
-
-existence of future stages, not by the mathematics. CTGP adopts the first reading; the theorem shows
-
-that its formalism expresses that reading consistently, not that the field equations or observations
-
-favor it (§12.1).
-
-
-
-Proposition 17.10 (Domain Restriction and Local Dynamics). Let S_{block} = ∫_M √(−g) L_{GR} d⁴x and
-
-S_{CTGP}(σ₀) = ∫_{M(σ₀)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x. (i) At every point of M(σ₀), the
-
-Euler–Lagrange equations of S_{CTGP} with λ = 0 coincide with those of S_{block} together with the
-
-norm condition. (ii) M(σ₀) has a future boundary Σ_{σ₀} and M does not, so the two domains are not
-
-diffeomorphic as manifolds with boundary. The domain restriction is therefore not a difference in
-
-local dynamics or in any observable (Proposition 12.1). It is the formal expression of the stage-
-
-relative ontology, and whether the future boundary marks the edge of reality or only the edge of a
-
-description is an interpretive question.
-
-
-
-Proof. Part (i) holds because Euler–Lagrange equations are local and the constraint sector
-
-contributes nothing when λ = 0. Part (ii) holds because diffeomorphisms map boundary points to
-
-boundary points. □
-
-
-
-Corollary 17.11 (A Formal, Not Empirical, Distinction). The CTGP and block-universe variational
-
-principles differ in domain but not in local field equations or observable consequences. The
-
-distinction they encode is ontological: whether the domain of the laws is the formal history of a

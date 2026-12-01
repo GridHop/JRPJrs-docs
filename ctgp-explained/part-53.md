@@ -1,6 +1,136 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 53 of 62 (1,795 words)
+Part 53 of 62 (1,783 words)
+
+the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
+
+prerequisite for accepting the core framework. Readers primarily interested in the physics case may
+
+treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
+
+formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
+
+(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
+
+of the core theory. The discussion of conscious temporal experience throughout this appendix is
+
+intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
+
+it. This scope restriction applies to the qualia material collected here and not to the explanatory
+
+arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
+
+and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
+
+are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
+
+they stand or fall independently of anything in this appendix.
+
+
+
+D.1 Qualia Ontology: Locus on Σσ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP locates qualia — the intrinsic, subjective character of experience — on the present
+
+hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
+
+would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
+
+qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
+
+localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
+
+physically instantiated, as all known biological experiences are, and it neither presupposes nor
+
+rules out nonphysical forms of consciousness. The key ontological theses are:
+
+
+
+• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
+
+  actively unfolding at the present edge of M(σ).
+
+• Past brain states belong to the formal history M(σ). They were fully real when present, and their
+
+  consequences persist as causal records in present neural structure, but they do not persist as
+
+  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
+
+  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
+
+  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
+
+  occurred does not depend on any record of them surviving (§5.2.1).
+
+• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+
+  represents the past. This maps onto empirical findings about memory reconsolidation.
+
+
+
+Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+
+state is the one being experienced rather than another or all of them at once. Posed as a request
+
+for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
+
+is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+
+Assigning experiences to temporal parts establishes that each part has its experience; it is less
+
+clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+
+going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
+
+additional ontological fact: only the generatively active state is presently real and presently
+
+undergoing physical realization. Earlier states were experienced when they were present and are not
+
+experienced now, because they no longer exist; later states are not yet experienced, because they
+
+have not been generated.
+
+
+
+CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+
+grained experience. Because many internal processes leave limited or non-redundant causal traces,
+
+the detailed structure of subjective experience is often underdetermined by publicly accessible
+
+data. This follows directly from the limited persistence and recoverability of causal encodings,
+
+rather than from any non-physical property of consciousness.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+
+proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+
+as the physical bridge from microphysics to determinate experience. The mechanism works in three
+
+stages:
+
+
+
+First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+
+effective classicality at the scale of neural dynamics. Second, amplification through biological
+
+signal cascades converts microscopic state distinctions into macroscopic, causally potent
 
 differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
 
@@ -219,135 +349,3 @@ follows is a claim about level of description rather than about substrate: the r
 not a locus of experience. This leaves entirely open what the physical system carrying out the
 
 computation may instantiate on its own account, which is a question about that system's intrinsic
-
-properties and is not settled by the fact that the system is being used to represent something else.
-
-This argument does not require physics to be continuous; it requires only that computation be
-
-representational, which is constitutive of what computation is.
-
-
-
-This distinction can be stated formally as the Representation–Instantiation Distinction.
-
-Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
-
-symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
-
-dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
-
-is that computation manipulates representations of states, while physical dynamics generate actual
-
-states. A computation is therefore a mapping between symbolic states that represents a physical
-
-process; a physical process instantiates that process. The corollary is familiar at the macroscopic
-
-level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
-
-the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
-
-intrinsic causal dynamics of the brain it represents, because the simulation operates on
-
-representations of those dynamics rather than on the dynamics themselves. The claim is that the
-
-simulated brain is not a second locus of experience; it is not a claim about whether the simulating
-
-machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
-
-stipulation but a direct application of the Representation–Instantiation Distinction to the case of
-
-qualia—grounded in the philosophy of computation, not merely asserted.
-
-
-
-Clarification of Intrinsic Physical Properties. The distinction between digital representation and
-
-ontological physical process requires clarification. CTGP’s physically instantiated criterion does
-
-not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
-
-quantum gravity). Rather, the claim concerns the difference between representation and
-
-instantiation.
-
-
-
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
-
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
-
-properties determined by its participation in causal interactions. These properties are not merely
-
-structural relations but include the local physical character of the event itself.
-
-
-
-This position aligns with Russellian monism, which holds that physics describes relational structure
-
-while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
-
-following ontological claim: physical events possess intrinsic properties that ground both causal
-
-powers and qualitative character. Physics describes the structural relations between these events,
-
-while the intrinsic properties provide the ontological substrate of experience.
-
-
-
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
-
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
-
-functionally — by what a system does — and is therefore settled by functional duplication.
-
-Qualitative character is not specified functionally, and no argument from task performance
-
-establishes it. A system may satisfy the first set of conditions completely while the second remains
-
-an open question.
-
-
-
-The argument against strong functionalism does not depend on the representation/instantiation
-
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
-
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
-
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
-
-substrate of either system, and it is unaffected by any question about what a simulating machine
-
-instantiates.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-Three further claims should be kept apart here. The first is what the criterion denies: a system
-
-that represents another system's experience does not thereby have that experience. Experience is
-
-here understood to involve subject-relative registration — there being someone for whom the content
-
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
-
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is
-
-also available for report, attention, or behavioral control. The denial concerns representation
-
-only, and carries no implication about what the representing system may undergo on its own account.

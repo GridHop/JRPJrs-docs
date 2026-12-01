@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 67 (1,793 words)
+Part 14 of 67 (1,799 words)
+
+The posit is the generative ontology itself, not a privileged surface added on top of it. A system
+
+undergoing no change is included on the same terms, its transition being to a qualitatively
+
+identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
+
+whether or not any observer selects a slicing. It does not by itself establish either that those
+
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+
+the conditions under which local generative transitions are consistent with those in neighboring
+
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
+
+advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
+
+admit many-fingered time: different choices of lapse and shift foliate the same spacetime
+
+differently while describing identical physics. What selects one foliation among these is
+
+cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
+
+constitutive argument therefore answers why there is a cosmic present; cosmological time answers
+
+which one it is. Presenting either as discharging both burdens would overstate the case.
+
+
+
+The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
+
+CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
+
+unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
+
+and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
+
+no time function of the required kind exists on them. The solution space of GR is a space of
+
+mathematical objects, most of which are not realized. What CTGP holds is that physically realized
+
+spacetime — the actual history generated in each branch domain — possesses such a present, and that
+
+the solutions lacking one are for that reason not candidate histories.
+
+
+
+The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
+
+ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
+
+spacetime structure rather than a feature added to a spacetime already given. A solution with closed
+
+timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
+
+sequence of generative stages could produce, since producing it would require an event to be among
+
+the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
+
+drawn around the theory to protect it; it is what the theory says about which geometries can be
+
+real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
+
+also uses the requirement that each stage suffice for its successors and the ordering by regular
+
+cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
+
+requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
+
+(§13).
+
+
+
+This also disposes of a question sometimes raised as though it bore on the matter: whether current
+
+physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
 
 next, and whether such absolute stasis has been shown impossible. Neither has been established, and
 
@@ -120,29 +204,33 @@ black holes formed by collapse develop apparent horizons whose exterior regions 
 
 hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
 
-the exterior. Worldlines that fall inside and reach the singularity end there, typically at finite
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
 
 cosmological time; later level sets do not meet them, which is why those level sets are future
 
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Perturbations are also expected to make the
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
 
-Cauchy horizon singular through mass inflation. In Christodoulou’s formulation of strong cosmic
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
 
-censorship, the maximal globally hyperbolic development of generic initial data is expected to admit
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
 
-no extension whose metric has locally square-integrable Christoffel symbols, a regularity threshold
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
 
-associated with weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk
+globally hyperbolic development of generic initial data is expected to admit no extension whose
 
-2025). For generic perturbations of Kerr black holes, this inextendibility remains conjectural. Mass
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
 
-inflation therefore gives strong reason to doubt that the idealized analytic extension of the Kerr
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
 
-interior beyond the inner horizon is physically realized, although it does not by itself establish
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
 
-that no continuation is possible. These three anchors ground the three-option framework in
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
 
-established GR results.
+beyond the inner horizon is physically realized, although it does not by itself establish that no
+
+continuation is possible. These three anchors ground the three-option framework in established GR
+
+results.
 
 
 
@@ -247,101 +335,3 @@ Postulate 6 requires a spacetime that is single below a branching level set and 
 General relativity admits such structures. A manifold in which two regions share a common past and
 
 then separate fails the Hausdorff property: points just above the branching surface in different
-
-domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
-
-the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
-
-solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
-
-extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
-
-structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
-
-
-
-Philosophers of physics have examined whether such manifolds can be physically reasonable and how
-
-they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
-
-with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
-
-Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
-
-multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
-
-Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
-
-and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
-
-deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
-
-stochastic transition events of §Q4.1, not by any failure of the field equations.
-
-
-
-Two differences from the known general-relativistic examples should be stated. First, in Misner and
-
-Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
-
-already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
-
-cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
-
-The examples show that the structure is admissible in general relativity, not that it arises in the
-
-way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
-
-Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
-
-unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
-
-generative law is not deterministic at branching events. Branching thus presupposes exactly the
-
-indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
-
-
-
-Einstein’s equations hold unchanged in every lineage (Proposition 17.31). They are local, and every
-
-point of the branching spacetime has a neighborhood lying within a single lineage, so no point
-
-carries modified field equations. The equations do not themselves say which regions exist or when;
-
-that is supplied by CTGP’s ontological layer (§4.4). Postulate 6 belongs to that layer: above a
-
-branching level set several regions exist, and the equations hold in each.
-
-
-
-Cosmological time and co-presence across domains. On each lineage, cosmological time τ_b is defined
-
-as in §6.3. At a point of the shared past every past-directed causal curve stays in the shared past,
-
-so all lineages through that point assign it the same value of τ. Sibling domains therefore inherit
-
-a common zero, and equal τ defines co-presence across the whole tree (Definition 17.25, Proposition
-
-17.27). This realizes the outcome “a common ordering exists” of the two-geometry test problem
-
-(§Q15.5, (G3)) in the case where each domain’s geometry is definite: τ itself, with the identity
-
-relabeling in every domain, is a branch-independent ordering that reduces to each domain’s own
-
-cosmological time. The open part of that problem, superpositions of geometry within a single domain
-
-before a branching event, is unchanged.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10. Quantum Compatibility and Pre-Geometric Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
-
-causal structure and (ii) the open-future ontology at the global level. The layered structure of

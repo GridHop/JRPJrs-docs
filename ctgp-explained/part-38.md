@@ -1,6 +1,126 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 38 of 62 (1,797 words)
+Part 38 of 62 (1,786 words)
+
+genuinely narrows the distribution of A. The unread channel is a random-unitary channel, and it has
+
+a second unravelling in which the recorded outcome is the kick parameter t. That record is
+
+independent of the state, and each kick leaves the distribution of A unchanged. The two unravellings
+
+localize differently and have the same channel, which is Proposition 13.2 in its sharpest form. No-
+
+signaling, a property of the channel, can therefore be established in the random-kick picture, while
+
+localization, a property of the unravelling, cannot. For a free field, e^{itφ(h)} W(g) e^{−itφ(h)} =
+
+e^{−itE(h,g)} W(g), so each kick multiplies Weyl operators by phases. This is the mechanism behind
+
+Proposition 13.12, and it is what Theorem 13.17 below abstracts.
+
+
+
+Proposition 13.16 (Energy–momentum cost of Gaussian collapse). Let N be the unread channel of
+
+Proposition 13.15.
+
+
+
+    (a) *Position collapse of a particle.* Take one degree of freedom with [Q, P] = iħ and a real
+
+    potential V that is locally integrable and bounded below, and let H be the self-adjoint operator
+
+    of the closed quadratic form q(ψ) = ‖Pψ‖²/(2m) + ⟨ψ, Vψ⟩ on the form domain D(P) ∩ D(|V|^{1/2}).
+
+    Call a state ρ = Σ_i p_i |ψ_i⟩⟨ψ_i| of finite energy if every ψ_i lies in the form domain and
+
+    ℰ(ρ) = Σ_i p_i q(ψ_i) is finite. For A = Q, if ρ has finite energy, then so does N(ρ), and
+
+
+
+        ℰ(N(ρ)) − ℰ(ρ) = ħ² / (8mσ²),
+
+
+
+    independently of ρ and of V. Collapsing all three coordinates of a particle in three dimensions
+
+    costs 3ħ²/(8mσ²).
+
+
+
+    (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,
+
+    …, p_n), let H = ½ Rᵀ M R with M real, symmetric, and positive definite, and let A be linear in
+
+    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the
+
+    sense of (a),
+
+
+
+        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
+
+
+
+    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional
+
+    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h
+
+    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) < ∞, satisfies Tr(N(ρ) P^μ) =
+
+    Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where
+
+
+
+        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),
+
+
+
+    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the
+
+    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on
+
+    the state; it is unchanged when h is translated; it transforms as a four-vector, ΔP(h ∘ Λ^{−1})
+
+    = Λ ΔP(h); and it is future-directed and timelike.
+
+
+
+    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a
+
+    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.
+
+    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its
+
+    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized
+
+    stress–energy tensor, defined by Hadamard point-splitting, is
+
+
+
+        ⟨T_{μν}⟩_{ωN} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),
+
+
+
+    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical
+
+    stress–energy tensor, in signature (+, −, −, −).
+
+
+
+Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary
+
+e^{−itQ} preserves the form domain: it commutes with V, and the Weyl relation e^{itQ} P e^{−itQ} = P
+
+− ħt gives P e^{−itQ} = e^{−itQ}(P − ħt) on D(P). Hence q(e^{−itQ}ψ) = q(ψ) − (ħt/m)⟨ψ, Pψ⟩ +
+
+ħ²t²‖ψ‖²/(2m), where ⟨ψ, Pψ⟩ is finite on the form domain. The energy functional ℰ is affine, and,
+
+being a supremum of normal functionals given by spectral truncations of the bounded-below operator
+
+H, it satisfies ℰ(∫ γ(t) ρ_t dt) = ∫ γ(t) ℰ(ρ_t) dt by monotone convergence. Averaging over t, with
+
+γ of mean zero and variance 1/(4σ²), gives the result. (b) The unitary e^{itA} is a Weyl operator of
 
 the canonical system. It preserves the form domain of H and shifts R by t times a constant vector s,
 
@@ -163,111 +283,5 @@ Then the joint law of the target outcomes is the same whether j is performed, om
 by any other operation satisfying (iii). Condition (iii) holds in particular whenever j has Kraus
 
 operators in the commutant 𝔐′, and operations performed before j are unrestricted.
-
-
-
-Proof. Let j be the m-th operation and set B = T_{m+1}*(⋯ T_n*(1) ⋯). Starting from 1 ∈ 𝔐 and
-
-applying the maps T_n*, …, T_{m+1}* in turn, conditions (i) and (ii) keep every intermediate
-
-operator in 𝔐, so B ∈ 𝔐. By (iii), T_j*(B) = N_j*(B) = B, which is the value obtained when j is
-
-omitted, and the same holds for any replacement satisfying (iii). The remaining maps T_{m−1}*, …,
-
-T_1* and the state ω are unchanged. If K_y ∈ 𝔐′ for almost every outcome y of j, then N_j*(B) = ∫
-
-K_y† B K_y dν(y) = B ∫ K_y† K_y dν(y) = B. □
-
-
-
-Corollary 13.18 (Random local automorphisms). Suppose that every unread non-target operation k
-
-performed after j is an average of automorphisms, N_k*(B) = ∫ U_k(t)* B U_k(t) dμ_k(t) with
-
-unitaries U_k(t) and a probability measure μ_k, and that 𝔐 is σ-weakly closed and mapped into itself
-
-by B ↦ U_k(t)* B U_k(t) for μ_k-almost every t. Then (ii) holds. For a free field, Gaussian
-
-collapses and random displacements are of this form with U_k(t) = e^{−itφ(hₖ)} or W(h), each of
-
-which multiplies every Weyl operator by a phase. They therefore preserve the von Neumann algebra 𝔐_X
-
-generated by { W(g) : g ∈ V_X }, for every target set X, and Theorem 13.17 gives Theorem 13.13(b)
-
-for these operations.
-
-
-
-Proof. A weak integral of a bounded measurable family in a σ-weakly closed subspace lies in that
-
-subspace, since a normal functional that vanishes on the subspace vanishes on every member of the
-
-family and hence on the integral. □
-
-
-
-The theorem locates the role of relativistic causality exactly. Microcausality supplies (iii): if 𝔐
-
-is generated by observables localized in the target regions and j is localized in a region causally
-
-separated from all of them, the Kraus operators of j commute with 𝔐. It does not supply (ii), which
-
-is a condition on the composed dynamics of the intervening operations. Example 13.10 is a case in
-
-which (ii) fails. The unread Lüders instrument at C maps W(s f_B) to W(s f_B) G(φ(f_C)) for a non-
-
-constant function G, which lies outside the algebra generated by W(s f_B), and Alice can then signal
-
-to Bob. Microcausality alone therefore does not exclude Sorkin-type signaling. What must be
-
-controlled is closure of a target algebra under the composed intervening operations. The theorem
-
-also concerns unconditioned statistics only: conditioning on the outcome of an intervening operation
-
-is not covered, and in general it can reveal what was done at j. Its scope is that of a sufficient
-
-condition. It shows that one particular unread operation cannot influence the unconditioned target
-
-statistics; it does not cover protocols in which later operations are chosen according to earlier
-
-outcomes, and it is not a theorem about every relativistic signaling protocol. Its operational
-
-reading depends on identifying correctly where each operation is localized and which regions are
-
-causally separated, and for interacting fields its hypotheses must be verified for physically
-
-realizable instruments before it yields any conclusion.
-
-
-
-Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with
-
-A an interacting local observable, does not in general map a target algebra into itself, and the
-
-problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling
-
-a probe to the field in a compact region are natural candidates, because their causal properties are
-
-controlled by the coupled dynamics (Fewster & Verch 2020). An operationally causal measurement
-
-scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical
-
-mechanism.
-
-
-
-Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-
-
-interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest
-
-nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions
-
-(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed
-
-operations, including an intermediate operation in Sorkin’s configuration, with a deliberately
-
-inadmissible instrument as a negative control. Such a calculation establishes a result to the order
-
-computed. It is not an existence theorem for interacting quantum field theory in four dimensions.
 
 

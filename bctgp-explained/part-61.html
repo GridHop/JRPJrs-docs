@@ -1,4 +1,74 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 61 of 67 · 1,799 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 61 of 67 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default</div>
+<div>generator, with seed 7 for the initial state and for the present state used in item 11, seeds</div>
+<div>1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial</div>
+<div>state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0</div>
+<div>in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =</div>
+<div>0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome</div>
+<div>instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32</div>
+<div>clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =</div>
+<div>p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40</div>
+<div>and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,</div>
+<div>cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are</div>
+<div>indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)</div>
+<div>centered at separation d. Analytical results are proved in the text; the script checks them</div>
+<div>numerically to double-precision tolerance.</div>
+<div>&nbsp;</div>
+<div># Numerical checks for the Z_N three-particle QRF model with</div>
+<div># flash-type stochastic collapse (companion to Parts V–X of</div>
+<div># &quot;Branching Cosmic-Time Generative Presentism&quot;).</div>
+<div>import itertools</div>
+<div>import numpy as np</div>
+<div>from scipy.linalg import expm</div>
+<div>&nbsp;</div>
+<div>N = 5                      # sites on the ring Z_N</div>
+<div>lam = 0.6                  # hit probability per stage</div>
+<div>s = 0.8                    # flash width (in lattice units)</div>
+<div>Jhop, g, tau = 0.7, 0.9, 0.5</div>
+<div>rng = np.random.default_rng(7)</div>
+<div>&nbsp;</div>
+<div>def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)</div>
+<div>def ridx(x, y): return (x % N) * N + (y % N)</div>
+<div>D, d2 = N**3, N**2</div>
+<div>&nbsp;</div>
+<div># global translation U_g and projector onto the invariant (physical) sector</div>
+<div>def U(gg):</div>
+<div>    M = np.zeros((D, D))</div>
+<div>    for a, b, c in itertools.product(range(N), repeat=3):</div>
+<div>        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1</div>
+<div>    return M</div>
+<div>Pi = sum(U(gg) for gg in range(N)) / N</div>
+<div>&nbsp;</div>
+<div># embeddings J_F : reduced space of frame F -&gt; physical sector (J_F = R_F^{-1})</div>
+<div>def J(frame):</div>
+<div>    M = np.zeros((D, d2))</div>
+<div>    for f in range(N):</div>
+<div>        for x, y in itertools.product(range(N), repeat=2):</div>
+<div>            if frame == &#x27;A&#x27;: k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A</div>
+<div>            if frame == &#x27;B&#x27;: k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B</div>
+<div>            if frame == &#x27;C&#x27;: k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C</div>
+<div>            M[k, ridx(x, y)] += 1/np.sqrt(N)</div>
+<div>    return M</div>
+<div>JA, JB, JC = J(&#x27;A&#x27;), J(&#x27;B&#x27;), J(&#x27;C&#x27;)</div>
+<div>for M in (JA, JB, JC):</div>
+<div>    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)</div>
+<div>V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA</div>
+<div>perm = np.zeros((d2, d2))</div>
+<div>for x, y in itertools.product(range(N), repeat=2):</div>
+<div>    perm[ridx(-x, y-x), ridx(x, y)] = 1</div>
+<div>print(&quot;1. reductions unitary; V_AB = explicit permutation:&quot;, np.allclose(V_AB, perm))</div>
+<div>print(&quot;   groupoid law V_BC V_AB = V_AC:&quot;, np.allclose(V_BC @ V_AB, V_AC))</div>
+<div>&nbsp;</div>
+<div># invariant generators: hopping + relational potential, and relational flashes</div>
+<div>def shift(i):</div>
+<div>    M = np.zeros((D, D))</div>
+<div>    for a, b, c in itertools.product(range(N), repeat=3):</div>
+<div>        t = [a, b, c]; t2 = list(t); t2[i] += 1</div>
+<div>        M[idx(*t2), idx(*t)] = 1</div>
+<div>    return M</div>
+<div>def P(i, j, r):            # projector onto x_j - x_i = r (mod N)</div>
+<div>    M = np.zeros((D, D))</div>
+<div>    for t in itertools.product(range(N), repeat=3):</div>
+<div>        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1</div>
 <div>    return M</div>
 <div>pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)</div>
 <div>H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \</div>
@@ -156,80 +226,4 @@
 <div>def run_law(psi, hist, Fa, Fb, Wm):</div>
 <div>    pr = 1.0</div>
 <div>    for m, k in enumerate(hist):</div>
-<div>        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])</div>
-<div>        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)</div>
-<div>    return psi, pr</div>
-<div>def next_law(psi, first, Fa, Fb, Wm):</div>
-<div>    Fm = law(Fa, Fb)(first)</div>
-<div>    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])</div>
-<div># (a) finite width, across initial conditions: invert the two branch products</div>
-<div>FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}</div>
-<div>Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3&gt;</div>
-<div>br1, br2 = ((0, 1, 2), (1, 2, 0)), (&#x27;none&#x27;, (1, 2, 0))</div>
-<div>starts = []</div>
-<div>for hb in br1, br2:</div>
-<div>    Fsecond = law(FA, FA_q)(hb[0])</div>
-<div>    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA</div>
-<div>    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)</div>
-<div>    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))</div>
-<div>tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)</div>
-<div>                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()</div>
-<div>print(f&quot;12a. finite width: both branches end at the same ray &quot;</div>
-<div>      f&quot;(|&lt;end|Phi&gt;| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),&quot;)</div>
-<div>print(f&quot;     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; &quot;</div>
-<div>      f&quot;next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})&quot;)</div>
-<div># (b) sharp flashes, J = 0, one fixed initial state</div>
-<div>Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}</div>
-<div>Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}</div>
-<div>w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))</div>
-<div>e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)</div>
-<div>tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()</div>
-<div>print(f&quot;12b. sharp, fixed initial state: same present ray: &quot;</div>
-<div>      f&quot;{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};&quot;)</div>
-<div>print(f&quot;     next-event total variation = {tv_b:.4f}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform</div>
-<div>E, nT = (1, 2, 0), 3</div>
-<div>def h(psi, m):                                          # Pr(event E at stage nT | psi at m)</div>
-<div>    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2</div>
-<div>    tot = 0.0</div>
-<div>    for k in F:</div>
-<div>        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real</div>
-<div>        if q &gt; 1e-15: tot += q*h(v/np.sqrt(q), m+1)</div>
-<div>    return tot</div>
-<div>cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}</div>
-<div>Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}</div>
-<div>def doob(hist):</div>
-<div>    psi, p_ = phiA0.copy(), 1.0</div>
-<div>    for m, k in enumerate(hist):</div>
-<div>        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)</div>
-<div>        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)</div>
-<div>        p_ *= q*hn/h(psi, m); psi = nxt</div>
-<div>    return p_</div>
-<div>dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())</div>
-<div>print(f&quot;13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, &quot;</div>
-<div>      f&quot;max diff = {dmax:.1e}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 14. realized-history consistency for causally local instruments (brickwork circuit)</div>
-<div>rq = np.random.default_rng(2026)</div>
-<div>nq = 6</div>
-<div>slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)</div>
-<div>def qubits(x): return {slots[x][1], slots[x][1] + 1}</div>
-<div>direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))</div>
-<div>          if slots[x][0] &lt; slots[y][0] and qubits(x) &amp; qubits(y)}</div>
-<div>prec = set(direct)</div>
-<div>while True:                                             # transitive closure</div>
-<div>    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec</div>
-<div>    if not new: break</div>
-<div>    prec |= new</div>
-<div>def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits</div>
-<div>    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)</div>
-<div>    return [Q[0:4, :], Q[4:8, :]]</div>
-<div>def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))</div>
-<div>instr = {x: rand_instr(rq) for x in range(len(slots))}</div>
-<div>psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)</div>
-<div>def lin_ext(r):</div>
-<div>    left, order = set(range(len(slots))), []</div>
-<div>    while left:</div>
-<div>        ready = [x for x in left if not any((y, x) in prec for y in left)]</div>
-<div>        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>
+<div>        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>

@@ -1,6 +1,108 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 67 (1,793 words)
+Part 17 of 67 (1,798 words)
+
+principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
+
+machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
+
+are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
+
+research program as much as a completed theory; and explanatory termination at the primitive level
+
+is not a deficiency but a philosophical necessity shared by all foundational theories.
+
+
+
+10.5 Single-Outcome Realism per Branch Domain, and Many-Worlds
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 realizes every alternative a transition admits, which can look like the Everettian
+
+thesis that every branch is real. It is not, and the differences are structural rather than
+
+terminological.
+
+
+
+Single outcomes. In each branch domain, each measurement has exactly one realized macroscopic
+
+outcome, so (C-d) holds per domain. No stage of any domain contains two outcomes of one measurement:
+
+the stage before a branching contains the measurement in progress and no outcome, and each successor
+
+stage contains one. In standard Everettian quantum mechanics, by contrast, one universal state on
+
+each slice contains all outcomes as decohered components (Wallace 2012).
+
+
+
+Location. Everettian branches are not in different places. They overlap in physical space and are
+
+distinguished as components of one quantum state, separated in configuration space rather than in
+
+spacetime. Branch domains are numerically distinct regions of a branching spacetime (§9.7). A fact
+
+that holds in one domain and fails in another is therefore an absolute fact about each of two
+
+regions, as a fact about one place is not relative to another place. It is not a fact relative to an
+
+observer or to a branch in the sense excluded by (C-d) and by the rejection of relational
+
+interpretations (§10.1; §Q10.4).
+
+
+
+Sharpness. Decoherence suppresses interference gradually. It supplies no exact moment of branching
+
+and no exact count of branches (Wallace 2012), and it does not by itself select or create anything
+
+(§10.1, (Q1)). Branch domains need both a sharp beginning and an exact count, since numerical
+
+distinctness admits no degrees. BCTGP takes both from the generative law: the instrument of
+
+Definition Q4.1 has a countable outcome set, each transition is a discrete event, and each
+
+alternative with nonzero probability founds exactly one domain.
+
+
+
+The main line. Decoherence treats all components alike, so nothing in Everettian dynamics marks one
+
+branch as the continuation. In BCTGP the sampled event marks it in every domain, because every
+
+domain runs the same stochastic law.
+
+
+
+The quantum route BCTGP adopts. Branching generation fits the collapse route (Q2) in its instrument
+
+form: the instrument supplies sharp alternatives and a sampled continuation, and Postulate 6 adds
+
+only that the alternatives are generated too. On this route the alternatives are not remnants of a
+
+wavefunction, since collapse removes them from each domain’s state; they exist because the law
+
+generates them. A Bohmian route could ground offshoots differently, as the unoccupied branches of an
+
+uncollapsed wavefunction read as populated worlds (Brown and Wallace 2005), with the particle
+
+configuration marking the main line. An unoccupied branch contains no configuration, however, so
+
+offshoots would have no main lines of their own. BCTGP therefore adopts the instrument route.
+
+Decoherence-based and epistemic readings (Q1, Q3) supply neither sharp alternatives nor a marked
+
+continuation and are not available for Postulate 6.
+
+
+
+Local Friendliness. Bong et al. (2020) proved, and tested with photons serving as observers, that if
+
+quantum dynamics can be controlled at the scale of an observer, then the absoluteness of observed
 
 events, locality, and no-superdeterminism cannot all hold. BCTGP keeps the absoluteness of observed
 
@@ -237,113 +339,3 @@ fine-tuned to at least one part in 10²² initially or has already driven the fo
 And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
 
 so that alignment of the generation flow with matter survives only on scales comparable to or larger
-
-than the horizon.
-
-
-
-Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
-
-local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
-
-Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
-
-kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
-
-condition is imposed instead, the generation flow is repelled from density peaks within a light-
-
-crossing time and forms caustics. □
-
-
-
-11.3 Soft Completions
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
-
-∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
-
-constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
-
-requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
-
-constraint by a stable-sign preferred norm,
-
-
-
-        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
-
-
-
-with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
-
-sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
-
-absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
-
-opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
-
-depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
-
-term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
-
-= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an
-
-integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of the
-
-exact constraint, as in ghost condensation (Arkani-Hamed et al. 2004).
-
-
-
-Theorem 11.4 (Static rate uniformity). Let the σ-sector be shift-symmetric, S_σ = ∫√(−g) P(X, T)
-
-d⁴x, with T_{μν} depending only on metric and matter fields. Consider a static, asymptotically flat
-
-configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever it is supported. Then
-
-∇φ ≡ 0.
-
-
-
-Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
-
-make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
-
-integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
-
-integrand is non-negative, so ∇φ = 0. □
-
-
-
-Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
-
-with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
-
-excluded for the entire class.
-
-
-
-Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
-
-norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
-
-epoch with background norm X₁ is stable only if
-
-
-
-        P₀′(X₁) > κ [X⋆(ρ_{max}) − X₁].
-
-
-
-(b) Along the background, the no-ghost condition reads d(X^{1/2}P₀′)/dX > −κX^{1/2}. Integrating to
-
-an earlier epoch with X₂ > X₁ gives
-
-
-
-        P₀′(X₂) ≳ κ X⋆(ρ_{max}) (X₁/X₂)^{1/2},
-
-

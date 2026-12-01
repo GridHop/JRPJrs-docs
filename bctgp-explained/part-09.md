@@ -2,6 +2,14 @@
 
 Part 09 of 67 (1,795 words)
 
+ontological priority of causal ordering over metric structure. The reconstruction direction — from
+
+causal order to geometry, never the reverse — is precisely the direction CTGP’s Causal
+
+Reconstruction Principle requires.
+
+
+
 In the emergent regime the continuum generation parameter is σ = F(τ) with F smooth and F′ > 0.
 
 Wherever τ is differentiable, ∇_μσ = F′(τ)∇_μτ, and σ satisfies the norm condition
@@ -327,7 +335,3 @@ conditions. In this sense, σ labels not merely a monotone scalar ordering but a
 preserving family of generated presents. The parameter is not introduced as a freely chosen cosmic
 
 clock and only afterward tied to matter; rather, it indexes the sequence of hypersurfaces on which
-
-the relativistic initial-value problem is well posed. Cosmological time then selects one member of
-
-this class without further choice. Because its level sets are hypersurfaces in a solution of the

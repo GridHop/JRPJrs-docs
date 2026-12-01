@@ -1,6 +1,138 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 67 (1,798 words)
+Part 63 of 67 (1,783 words)
+
+for ph in (1.0, 0.4):
+
+    b_, a_, sh = gauss_test(p_hit=ph)
+
+    print(f"18. Gaussian collapse at C (hit probability {ph}): P = {b_:.10f} "
+
+          f"(analytic {a_:.10f});")
+
+    print(f"    shifts under Alice's detector / kick: {sh[0]:.1e}, {sh[1]:.1e}")
+
+import sys, scipy
+
+print(f"Environment: Python {sys.version.split()[0]}, NumPy {np.__version__}, "
+
+      f"SciPy {scipy.__version__}")
+
+print("Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); "
+
+      "2026 (items 14-15)")
+
+
+
+Output:
+
+
+
+1. reductions unitary; V_AB = explicit permutation: True
+
+   groupoid law V_BC V_AB = V_AC: True
+
+2. instrument complete: True | all generators G-invariant: True
+
+3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
+
+4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17
+
+   max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
+
+5. naive same-form frame-B rule: total-variation distance from correct record measure = 0.180
+
+6. records [(0, 1, 1), (0, 2, 3)] vs [(0, 2, 3), (0, 1, 1)] -> same present ray: True
+
+7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
+
+8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
+
+9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
+
+   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
+
+10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
+
+    minimum error probability for telling that pair apart (Helstrom) = 0.414
+
+11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
+
+    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
+
+12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
+
+     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
+
+12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
+
+     next-event total variation = 0.1000
+
+13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
+
+14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
+
+    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
+
+    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
+
+    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
+
+    non-commuting 'spacelike' pair: total variation between orders = 0.165
+
+15. same channel: True; joint law of (first event, later X outcome):
+
+    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
+
+    mutual information 0.000 vs 1.000 bits
+
+16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
+
+    P(backward) = 0.104042655, P(no advance) = 0.338161965;
+
+    infinite-lattice Bessel values 0.104042655, 0.338161965
+
+    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
+
+    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
+
+    superposed counter: reading at stage n is n or n+4, each with probability 0.5
+
+17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
+
+    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
+
+    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
+
+    cutoff 40 vs 50: max change = 8.8e-08
+
+18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
+
+    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
+
+18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
+
+    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
+
+Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
+
+Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QC. Verification of the Collapse and Two-Clock Results
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
+
+the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
+
+confirm the analytical results in specific instances and guard against sign and ordering errors.
 
 They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
 
@@ -253,129 +385,3 @@ A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0
 Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
 
 = 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
-
-((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
-
-and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
-
-0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
-
-scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
-
-boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
-
-uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
-
-(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
-
-0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
-
-Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
-
-on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
-
-same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
-
-centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
-
-momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
-
-and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
-
-σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
-
-and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
-
-with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
-
-In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
-
-smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
-
-Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
-
-
-
-QC.1 Collapse Networks
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
-
-# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
-
-# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
-
-# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
-
-#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
-
-# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
-
-import numpy as np
-
-from scipy.linalg import eigh, schur, expm
-
-from scipy.special import erf
-
-
-
-Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-def ladder(nc):
-
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
-
-
-
-def modes(nc, m):
-
-    """annihilation operators of m modes, each truncated at nc quanta"""
-
-    a1, I = ladder(nc), np.eye(nc)
-
-    out = []
-
-    for k in range(m):
-
-        A = np.array([[1.0]])
-
-        for j in range(m):
-
-            A = np.kron(A, a1 if j == k else I)
-
-        out.append(A)
-
-    return out
-
-
-
-def dephase(rho, A, sig):
-
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
-
-    w, V = eigh(A)
-
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
-
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
-
-
-
-print('C1. Random-kick form of the unread Gaussian collapse channel')
-
-nc, sig = 24, 0.8
-
-a1, a2 = modes(nc, 2)
-
-q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
-
-p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
-
-A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]

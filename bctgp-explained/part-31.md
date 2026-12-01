@@ -2,6 +2,120 @@
 
 Part 31 of 67 (1,791 words)
 
+Proof. Define Ψ_{σ₀} ∝ (F_{kₙ} W ⋯ F_{k₁} W)^{−1} Φ, which exists because each factor is invertible.
+
+Running ω forward from this state returns a vector proportional to Φ, and each transition
+
+probability is nonzero because an invertible operator annihilates no nonzero vector. Any other
+
+initial ray reaching [Φ] along ω is mapped to the same ray by the invertible product, so it
+
+coincides with this one. □
+
+
+
+Proposition 4.13 (Weak non-supervenience in a special regime). In the model of Part VII with sharp
+
+flashes (s → 0) and no hopping (J = 0), there exist an initial state and two distinct histories ω ≠
+
+ω* ∈ ℋ_2 that end in the same present ray.
+
+
+
+Proof. Proposition 8.1. □
+
+
+
+In the model of Part VII with finite width s > 0 and hit probability λ < 1, every Kraus operator is
+
+invertible (§7.2), so Proposition 4.12 applies: for all such parameter values, the complete past is
+
+not fixed by the present state, in the strong sense. Weak non-supervenience is established in the
+
+special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
+
+numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
+
+(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
+
+condition is one more fact about the past.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q5. The Criteria
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q5.1 The Determinacy Criterion (Task T1)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
+
+determinate propositions fall into three tiers.
+
+
+
+    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
+
+    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴, k) ∈
+
+    L_σ. Boolean combinations of Tier 1 propositions are determinate.
+
+
+
+    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
+
+    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
+
+
+
+    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
+
+    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
+
+    otherwise has no determinate truth value.
+
+
+
+No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
+
+probabilities assigned by the kernel.
+
+
+
+Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
+
+events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
+
+fact about the wave function. This avoids the tails problem of collapse models: collapse never
+
+produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position
+
+determinate, but Tier 1 does not depend on exact eigenstates (Proposition 4.4). Tier 3 is included
+
+because sharp-property talk is common and because, in the sharp-flash limit, events do produce sharp
+
+values (§8.2).
+
+
+
+Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
+
+propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
+
+is determinate in the frame-A description, with the same truth value, for every frame A.
+
+
+
+Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
+
 preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
 
 iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
@@ -249,121 +363,3 @@ Q5.3 Valid Transformations of the Law
 Definition 5.11 (Frame-relative laws describing one world). Frame-relative laws (W^A, {F^A_k}) on
 
 H_A and (W^B, {F^B_k}) on H_B describe one world iff W^B = V_{A→B} W^A V_{A→B}^{−1} and F^B_k =
-
-V_{A→B} F^A_k V_{A→B}^{−1} for every k. Equivalently, by Remark 3.8, both are frame forms of one
-
-admissible neutral law.
-
-
-
-Theorem 5.12 (Covariance of generation). Let (W, {F_k}) be an admissible neutral law, with frame
-
-forms (W^A, {F^A_k}) and (W^B, {F^B_k}). Let Ψ_{σ₀} ∈ H_{phys}, ψ^A_{σ₀} = R_A Ψ_{σ₀}, and ψ^B_{σ₀}
-
-= R_B Ψ_{σ₀}. Then:
-
-
-
-    (a) For every finite sequence ω = (k_1, …, k_n), the probability of ω is the same whether
-
-    computed in frame A, in frame B, or in the neutral description.
-
-
-
-    (b) Along every history ω of nonzero probability, the frame-propagated states satisfy ψ^B_{σⱼ} ≐
-
-    V_{A→B} ψ^A_{σⱼ} for j = 0, …, n.
-
-
-
-    (c) Consequently the probability measure over histories is frame-independent, the sets ℋ_n of
-
-    admissible histories coincide in all frames, and if D^A_{σ₀} and D^B_{σ₀} correspond, then for
-
-    every realized history the descriptions D^A_{σₙ} and D^B_{σₙ} generated from them correspond.
-
-
-
-Proof. By induction on n. Suppose ψ^A_{σⱼ} ≐ R_A Ψ_{σⱼ} and ψ^B_{σⱼ} ≐ R_B Ψ_{σⱼ}. By Lemma 3.7,
-
-Pr^A(k) = ‖F^A_k W^A R_A Ψ_{σⱼ}‖² = ‖R_A F_k W Ψ_{σⱼ}‖² = ‖F_k W Ψ_{σⱼ}‖², and likewise for frame B.
-
-The updated frame states are R_A Ψ_{σⱼ₊₁} and R_B Ψ_{σⱼ₊₁} after normalization, which gives (b). The
-
-probability of a sequence is the product of conditional probabilities, which gives (a) and the
-
-equality of the sets ℋ_n. For (c), the truth-profile updates in the two frames add τ_A(ΔL) and
-
-τ_B(ΔL) for the same neutral ΔL, so (C3) is preserved; (C1) is preserved because both frames advance
-
-the same stage index; and (C2) is (b). □
-
-
-
-Corollary 5.13 (Failure of same-form laws). If frame B adopts a law with the same matrices as frame
-
-A’s law but written in B’s coordinates, that is, W^B = W^A and F^B_k = F^A_k as matrices, then in
-
-general the two frames assign different probabilities to the same histories and do not describe one
-
-world.
-
-
-
-Proof. Such a pair satisfies Definition 5.11 only if W^A and every F^A_k commute with V_{A→B}, which
-
-fails in general. Section 8 gives an instance with total-variation distance 0.180 between the two
-
-measures over histories. □
-
-
-
-Corollary 5.13 shows what “valid transformation” excludes: it is not enough for each frame to use a
-
-law that looks natural from its own point of view; the laws must be related by the frame-change
-
-unitary. This is the QRF analogue of requiring that a law be written in covariant form.
-
-
-
-Corollary 5.14 (Covariant generability). In every frame A, the future is conditionally independent
-
-of the past given the present:
-
-
-
-        Pr^A(𝔉⁺_σ | ψ^A_σ, L^A_σ) = Pr^A(𝔉⁺_σ | ψ^A_σ),
-
-
-
-and this conditional distribution is the image under the frame change of the corresponding
-
-distribution in any other frame B, with event labels unchanged and states mapped by V_{A→B}.
-
-
-
-Proof. Apply Corollary 4.10 to the frame-A law, which is an admissible law on H_A because W^A is
-
-unitary and the F^A_k form an instrument (Lemma 3.7). The relation between frames follows from
-
-Theorem 5.12(a)–(b), applied from stage σ onward with initial states ψ^A_σ and ψ^B_σ ≐ V_{A→B}
-
-ψ^A_σ. □
-
-
-
-Corollary 5.14 connects CTGP’s generability and causal-inheritance commitments directly to the QRF
-
-formalism. It is not merely that the operators transform covariantly: the very property that makes
-
-the law generable from the present, and that makes the past causally idle beyond what the present
-
-carries, holds in every frame and is preserved by every valid frame change.
-
-
-
-Q5.4 Truth Preservation (Task T3)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

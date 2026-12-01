@@ -1,6 +1,12 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 08 of 62 (1,799 words)
+Part 08 of 62 (1,798 words)
+
+defined but the matter flow is not single-valued.
+
+
+
+Admissibility of the generation law. The dependence of the generation rate on σ alone is not a
 
 convention. Laws in which the rate responds to local matter density — for instance f = ρ_c², with
 
@@ -335,7 +341,3 @@ be explicitly distinguished: (1) as a generation parameter, it labels the sequen
 that constitute the generated history M(σ), a formal representation rather than an accumulating
 
 region; (2) as an ordering structure, it induces the causal ordering whose continuum limit admits
-
-foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
-
-generative ordering represented by σ constitutes the minimal lawful structure required for the

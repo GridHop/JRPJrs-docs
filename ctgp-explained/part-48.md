@@ -2,6 +2,164 @@
 
 Part 48 of 62 (1,795 words)
 
+ordinary probabilistic mixtures of fixed orders within the relevant operational framework. (ii) The
+
+finer-grained physical interactions have a definite causal order. A failure of (i) does not
+
+establish a failure of (ii): for realizations in a classical background spacetime, and under
+
+specified assumptions about relativistic causality and the spacetime localization of systems,
+
+Vilasini and Renner (2024) show that such processes admit a fine-grained description with a definite
+
+acyclic causal order. This is not a general theorem that every quantum process has a definite
+
+underlying causal order, and it does not address superpositions of spacetime geometry (§15.1). (iii)
+
+A single history of physical events is realized. Neither (i) nor (ii) supplies this; it requires
+
+single-outcome realism (C-d). In suitable models, Bohmian mechanics supplies definite trajectories
+
+and thereby one realized history; a GRW flash ontology supplies definite flashes, but those flashes
+
+need not identify which effective operation order was realized. These are illustrations, not
+
+established relativistic solutions. CTGP’s definite-ordering commitment (C-e) concerns stages and
+
+the realized events located in them, so operational causal nonseparability alone neither establishes
+
+nor refutes CTGP. The generalization contemplated above would be needed only if indefinite order
+
+proved fundamental, at the level of (ii) or of the generative ordering itself, rather than a feature
+
+of effective operations or clock-relative descriptions.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q15. Quantum Gravity
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q15.1 Fundamental Generative Order Versus Classical Cosmological Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In the classical regime, CTGP identifies the present with a level set of the cosmological time
+
+T_g(p) = sup { L_g(γ) : γ a past-directed causal curve from p }, subject to the regularity
+
+conditions of §13.1. A fundamental quantum theory of gravity may have no single classical metric. A
+
+state of the schematic form α|g_1⟩ + β|g_2⟩, with g_1 and g_2 inducing different cosmological-time
+
+functions, has no unique classical T. The program therefore distinguishes
+
+
+
+        fundamental generative order  ≠  classical cosmological-time function.
+
+
+
+The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
+
+level. This develops the distinction between primitive generation and emergent geometry that CTGP
+
+already draws (Parts I–IV, §§10.3–10.4). It also raises a demanding question: what physical
+
+structure carries the objective generative ordering before classical spacetime exists? Naming a
+
+parameter does not answer it.
+
+
+
+Q15.2 Three Pathways
+
+~~~~~~~~~~~~~~~~~~~~
+
+
+
+    (i) *Semiclassical and quantum-geometric emergence.* Begin with quantum matter on an
+
+    approximately classical metric and progressively allow gravitational degrees of freedom to
+
+    fluctuate. This is the most incremental route from the constructions of this preprint, and it
+
+    tests how much geometric uncertainty CTGP can accommodate before its definition of a unique
+
+    present becomes problematic.
+
+
+
+    (ii) *Canonical quantum gravity.* Start from constrained gravitational dynamics, with the
+
+    Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
+
+    time permits a single-history generative interpretation. A formally stationary physical state
+
+    does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
+
+    succession of unique outcomes requires further interpretation or dynamics. Material reference
+
+    systems such as Brown–Kuchař dust (Brown & Kuchař 1995) are candidates for a physically
+
+    instantiated time.
+
+
+
+    (iii) *Causal sets.* Causal-set approaches make causal order fundamental, and classical
+
+    sequential growth models generate a causal set element by element (Bombelli, Lee, Meyer & Sorkin
+
+    1987; Rideout & Sorkin 2000). The labels of the growth sequence are, however, gauge: the physics
+
+    is required to be independent of the order in which elements are born. Theorem 13.4 and
+
+    Proposition 13.7 offer an analogue of this situation: for a past-finite causal order with
+
+    commuting operations at unrelated elements, every natural labeling generates the same history
+
+    measure, so the choice of generative labeling is empirically invisible (Corollary 13.5,
+
+    Proposition 13.7(b)). A CTGP reading would then treat one labeling as ontologically generative
+
+    without physical effect, which places it in the interpretive case of §14.6, unless an invariant
+
+    ordering or an appropriate continuum limit can be found.
+
+
+
+The recommended order is to begin with pathway (i), to use pathway (ii) to examine the problem of
+
+time, and to treat pathway (iii) as a possible realization rather than CTGP’s presumed foundation.
+
+
+
+Q15.3 Compatibility Conditions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A candidate quantum-gravity theory would have to answer five questions affirmatively.
+
+
+
+    (Q1) *Forward generation.* Does it admit a physically meaningful forward-generative formulation?
+
+    A global mathematical description is not disqualifying; an indispensable independent future
+
+    boundary input would conflict with generability.
+
+
+
+    (Q2) *One realized history.* Can it support one realized physical history? A superposition in a
+
     quantum state is not a contradiction, but CTGP requires a definite factual history rather than
 
     many equally realized branches.
@@ -279,173 +437,3 @@ showing that every physically admissible QRF theory can accommodate those commit
 establish physical adequacy, which would require reproducing the relevant features of established
 
 quantum physics, including relativistic quantum field theory, and of general relativity. Existence
-
-results of this kind are a standard and useful form of progress: they show that a set of commitments
-
-is consistent and provide a concrete object on which objections can be tested. In the terms of Table
-
-3, the finite model establishes mathematical compatibility on its own domain. Part IX establishes
-
-finite-dimensional analogues of the relativistic and temporal results it requires, and states the
-
-rest as targets.
-
-
-
-Q17.2 Established
-
-~~~~~~~~~~~~~~~~~
-
-
-
-Within the class of models of Part VI (finite symmetry group, regular representations, invariant
-
-unitary-plus-instrument dynamics) and its continuous-time form (§9), and in the explicit instance of
-
-Part VII:
-
-
-
-    (1) Two frame descriptions describe one complete state iff they satisfy Criterion 5.5, iff they
-
-    lie in one description orbit; the orbits partition the frame descriptions (Theorem 5.6,
-
-    Proposition 5.8). Ontological identity of the represented world is the further interpretive
-
-    Thesis 5.10.
-
-
-
-    (2) Admissible truth profiles are characterized exactly (Theorem 4.8).
-
-
-
-    (3) State correspondence does not settle identity of history (Proposition 5.9); for invertible
-
-    laws, every present ray is reachable along every finite event sequence from a suitably chosen
-
-    initial ray (Proposition 4.12).
-
-
-
-    (4) Determinacy is frame-independent, with a three-tier criterion in which primitive events,
-
-    distinguished from sharp values, carry single-outcome realism (Definition 5.1, Propositions 4.4
-
-    and 5.2).
-
-
-
-    (5) Valid frame changes intertwine the generative law: the measure over histories, the
-
-    conditional independence of future from past given the present, and the truth of every
-
-    determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
-
-    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
-
-    (Corollary 5.13).
-
-
-
-    (6) Ontological identity, physical equivalence, and observational indistinguishability are
-
-    distinct relations, ordered by strict implication (Proposition 5.19).
-
-
-
-    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
-
-    idle (Theorem 5.20).
-
-
-
-    (8) The model has a continuous-time form, with histories as marked point processes, for which
-
-    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
-
-    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
-
-    time parameter with cosmic time is stated as a postulate (§9.4).
-
-
-
-    (9) Within the class, generative order is shared by all frames, the law is generable, the future
-
-    is open, and there are no relative facts (§10).
-
-
-
-    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
-
-    its independent role is ontological, as the present ground for past-tense truths required by
-
-    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
-
-    ontology rests on CTGP’s independent arguments (§5.7).
-
-
-
-    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
-
-    particular, a QRF-covariant law that depends on past facts not carried by the present state is
-
-    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
-
-    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
-
-    11.2). Within the perspective-neutral construction, events that carry physical states to
-
-    physical states require collapse operators whose action on physical states agrees with that of
-
-    invariant, relational operators; this does not single out the particular flash ontology used
-
-    here (§7.4).
-
-
-
-    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
-
-    Definition 12.1 (Proposition 12.2).
-
-
-
-    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
-
-    a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
-
-    (Proposition 13.1).
-
-
-
-    (14) Agreement of density operators on every hypersurface does not fix the probabilities of
-
-    realized histories (Proposition 13.2). For causally local instruments on a finite causal order,
-
-    realized-history probabilities are foliation-independent and outcome marginals do not depend on
-
-    instruments outside the designated predecessor set, so within such finite models the choice of
-
-    generative foliation is empirically invisible (Theorem 13.4, Corollary 13.5); the result extends
-
-    to countably many events with finite pasts (Proposition 13.7), and identifying the predecessor
-
-    set with the relativistic causal past requires the further assumptions (E1)–(E6).
-
-
-
-    (15) For finite networks of gapless detectors on a free relativistic field, realized-history
-
-    probabilities are foliation-independent, detector statistics are given explicitly, and there is
-
-    no operational signaling between causally separated regions, including in Sorkin’s three-region
-
-    configuration (Theorem 13.9). Localizing the Kraus operators of an operation does not by itself
-
-    secure this (Example 13.10).
-
-
-
-    (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
-
-    instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-

@@ -1,6 +1,140 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 14 of 62 (1,797 words)
+Part 14 of 62 (1,791 words)
+
+including conditions under which outcome histories are foliation independent (§Q13.4) and the
+
+energy–momentum cost of Gaussian collapse (Proposition Q13.16).
+
+
+
+10.2 Pre-Classical Regime and Emergent Effective Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
+
+The earliest regime of the universe is governed by the minimal generative structure described in
+
+Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
+
+smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
+
+may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
+
+coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
+
+generative structure, not as a law that held unmodified from the initial singularity. This alignment
+
+places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
+
+emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
+
+without committing CTGP to any one of them.
+
+
+
+The following table formalizes the domain of validity for each ontological level and its associated
+
+formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
+
+the column “Status” specifies the ontological category per Postulate 5.
+
+
+
+Level                  | Description             | Status (per Postulate   | Formal domain
+
+                       |                         | 5)                      |
+
+-----------------------+-------------------------+-------------------------+------------------------
+
+σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
+
+                       | ordering parameter      |                         | geometric and emergent)
+
+
+
+Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
+
+                       | generative stages       | hybrid                  | representation valid
+
+                       |                         |                         | only post-emergence
+
+
+
+General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
+
+(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
+
+
+
+QFT                    | Relativistic quantum    | Effective               | Emergent geometric
+
+                       | field dynamics          |                         | regime only
+
+
+
+Thermodynamics         | Statistical             | Emergent                | After sufficient
+
+                       | regularities from       |                         | decoherence and coarse-
+
+                       | coarse-graining         |                         | graining
+
+
+
+The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
+
+present and active at all stages, while every other level of law acquires its formal machinery only
+
+after the conditions for that level have been realized. GR is therefore never retroactively applied
+
+to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
+
+table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
+
+unrestricted.
+
+
+
+10.3 Pre-Geometric Ontology
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
+
+generative ordering, of which classical spacetime geometry is an effective continuum approximation.
+
+The principles that govern this relationship are stated below and in §10.4.
+
+
+
+Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
+
+effective low-energy description of underlying generative and causal relations. Diffeomorphism
+
+invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
+
+feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
+
+should therefore be interpreted as an effective low-energy action valid after the emergence of
+
+classical geometry, not as a fundamental statement about pre-geometric structure.
+
+
+
+Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
+
+causal relations and generative ordering. This principle connects naturally to the
+
+Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
+
+that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
+
+strengthens these results from a mathematical convenience into an ontological commitment: geometry
 
 is not prior to causality but is derived from it. The generative ordering therefore takes
 
@@ -223,111 +357,3 @@ Regime-Dependent Representation Principle. The relationship between σ and geome
 dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
 
 defined through any geometric or material quantity; it is the ontological ground from which causal
-
-structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
-
-regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
-
-generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
-
-remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
-
-representative of σ.
-
-
-
-Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
-
-fundamental in CTGP is:
-
-
-
-    Present at the pre-geometric level: generative ordering parameter σ; causal relation structure
-
-    C; minimal generative laws governing lawful succession.
-
-
-
-    Absent at the pre-geometric level: metric; manifold; coordinates; light cones; proper time;
-
-    stress-energy tensor; Einstein equations. These emerge later and belong to the emergent or
-
-    effective layers of the hierarchy.
-
-
-
-Effective Action Principle. The continuum action of CTGP — S(σ) = ∫_{M(σ)} √(−g) [L_{GR} + λ(∇_μσ
-
-∇^μσ + f(σ))] d⁴x — is an effective low-energy action applicable only after emergent geometry has
-
-established classical spacetime as a valid continuum approximation. It is not claimed to represent
-
-the microscopic dynamics of the pre-geometric regime. The extended action S_{ext}(σ) of §9.2 models
-
-the crossover regime continuously but similarly does not constitute a fundamental pre-geometric
-
-theory. The UV completion of these actions lies in the pre-geometric structure (σ, C) described by
-
-the Pre-Geometric Minimal Ontology, and remains an open problem for the research program described
-
-below. The action is accordingly to be read as an effective field theory — a well-established status
-
-in contemporary physics — rather than as a fundamental statement; it does not presuppose that
-
-geometry is fundamental.
-
-
-
-Scope of the Research Program. CTGP specifies ontological constraints on possible quantum-gravity
-
-theories rather than providing a completed microscopic theory. The framework presently leaves open:
-
-the mathematical realization of σ at the Planck scale; the origin of causal relations C; the
-
-mechanism by which volume information arises from causal structure; the reconstruction of metric
-
-geometry from causal ordering; and the microscopic derivation of effective laws. CTGP should
-
-therefore be understood as a generative ontology and a research program constraining future theories
-
-of quantum gravity. The research program has a well-defined core: any adequate quantum-gravity
-
-theory must preserve causal directionality, produce emergent geometry from pre-geometric ordering,
-
-and recover the effective description characterized by the CTGP action in the low-energy limit.
-
-
-
-Primitive Generative Structure Principle. Explanatory chains terminate in primitive structures.
-
-Within CTGP, σ-ordering and minimal generative laws are primitive. The question “what governs σ?”
-
-receives the answer: nothing governs σ from without, for the same reason that causal order in
-
-causal-set theory requires no external explanation, logical consistency is not explained by a meta-
-
-logic, and quantum postulates are not derived from a more fundamental theory. Explanatory
-
-termination in primitive structures is a standard and unavoidable feature of any axiomatic
-
-framework. No contradiction arises from this termination; it is a feature of all foundational
-
-theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
-
-formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no
-
-regress threatens because no further explanation is required of a primitive.
-
-
-
-Unified Ontological Thesis of CTGP. Reality is fundamentally constituted by a minimal lawful
-
-generative structure consisting of a primitive ordering parameter σ and associated causal relations
-
-C. Classical spacetime geometry, relativistic causal structure, stress-energy descriptions, and
-
-Einsteinian dynamics are emergent effective representations arising when the generated domain
-
-acquires sufficient structure to support stable signal propagation and reproducible dynamical
-
-regularities. The continuum formalism of General Relativity therefore describes the low-energy limit

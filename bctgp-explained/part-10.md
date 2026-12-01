@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 67 (1,786 words)
+Part 10 of 67 (1,793 words)
+
+the relativistic initial-value problem is well posed. Cosmological time then selects one member of
+
+this class without further choice. Because its level sets are hypersurfaces in a solution of the
 
 Einstein–matter equations, their induced data satisfy the constraints automatically.
 
@@ -319,9 +323,3 @@ curve approaching S — are not additional physical assumptions: in a globally h
 they follow from S being a Cauchy surface, since every past-inextendible causal curve on the future
 
 side reaches S and the region between S and any event is compact. The argument of Andersson,
-
-Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
-
-(respectively past) Cauchy surfaces (Proposition 17.23).
-
-

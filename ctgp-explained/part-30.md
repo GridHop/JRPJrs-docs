@@ -1,6 +1,136 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 62 (1,799 words)
+Part 30 of 62 (1,787 words)
+
+Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
+
+Other formulations require only that an instrument be covariant as a whole, with the symmetry
+
+permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+
+this kind. In such formulations the averaged channel can preserve the physical sector even though
+
+individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
+
+an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
+
+uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+
+densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+
+whether CSL must be so reformulated depends on the formulation and would require further argument.
+
+What the present construction establishes is sufficiency: invariant relational collapse operators
+
+provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
+
+proved above concerns the action of an operator on physical states; it does not show that every
+
+physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
+
+which is one realization among others.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q8. The Criteria in the Model, With Numerical Checks
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q8.1 Generative Law and Single Outcome
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
+
+‖F_k W Ψ_σ‖² and updates the state. The realized history is a single sequence of events. Unrealized
+
+sequences are not facts: they have kernel probabilities before the transition and no Had-properties
+
+afterward. This is single-outcome realism (C-d) at the level of the primitive ontology. Macroscopic
+
+outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-particle model,
+
+each flash is already an event.
+
+
+
+Q8.2 Weak Non-Supervenience in the Sharp Regime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
+
+exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
+
+Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
+
+The histories
+
+
+
+        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
+
+
+
+both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
+
+resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
+
+(A,C,3)) under ω*.
+
+
+
+Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
+
+P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
+
+rank-one projector
+
+
+
+        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
+
+
+
+With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
+
+e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
+
+therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
+
+⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
+
+above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
+
+final states are the ray [|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
+
+
+
+In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
+
+A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
+
+
+
+Q8.3 Generic Parameters
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+For finite width, the situation divides as follows.
+
+
+
+    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
 
     The numerical check (Appendix B, item 11) takes a random present state and two different three-
 
@@ -217,115 +347,3 @@ Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit
 construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
 
 any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
-
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
-
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
-
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
-
-exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
-
-state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
-
-over hits gives the state relation, as in Theorem 5.12. □
-
-
-
-Q9.3 Continuous-Time Histories as Marked Point Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In continuous time a history consists of event labels together with their times, and the truth
-
-profile contains a continuum of state propositions. Both must be defined explicitly.
-
-
-
-Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
-
-sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
-
-space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
-
-measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
-
-ω, the state at time s ∈ [0, t] is the normalized vector
-
-
-
-        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
-
-
-
-        for t_j ≤ s < t_{j+1},
-
-
-
-with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
-
-
-
-Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
-
-to the reference measure,
-
-
-
-        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
-
-
-
-The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
-
-
-
-Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
-
-(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
-
-where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
-
-Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
-
-squared norm of the unnormalized vector shown. □
-
-
-
-Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
-
-of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
-
-k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
-
-
-
-        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
-
-
-
-An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
-
-state, which is right-continuous.
-
-
-
-Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
-
-apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
-
-a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
-
-admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
-
-Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
-
-Because p_t is a density, an individual record has probability zero. Admissibility means positive
-
-density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
-
-is not in general the same as membership in the topological support of the law. Throughout,

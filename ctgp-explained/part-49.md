@@ -1,6 +1,176 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 49 of 62 (1,796 words)
+Part 49 of 62 (1,793 words)
+
+results of this kind are a standard and useful form of progress: they show that a set of commitments
+
+is consistent and provide a concrete object on which objections can be tested. In the terms of Table
+
+3, the finite model establishes mathematical compatibility on its own domain. Part IX establishes
+
+finite-dimensional analogues of the relativistic and temporal results it requires, and states the
+
+rest as targets.
+
+
+
+Q17.2 Established
+
+~~~~~~~~~~~~~~~~~
+
+
+
+Within the class of models of Part VI (finite symmetry group, regular representations, invariant
+
+unitary-plus-instrument dynamics) and its continuous-time form (§9), and in the explicit instance of
+
+Part VII:
+
+
+
+    (1) Two frame descriptions describe one complete state iff they satisfy Criterion 5.5, iff they
+
+    lie in one description orbit; the orbits partition the frame descriptions (Theorem 5.6,
+
+    Proposition 5.8). Ontological identity of the represented world is the further interpretive
+
+    Thesis 5.10.
+
+
+
+    (2) Admissible truth profiles are characterized exactly (Theorem 4.8).
+
+
+
+    (3) State correspondence does not settle identity of history (Proposition 5.9); for invertible
+
+    laws, every present ray is reachable along every finite event sequence from a suitably chosen
+
+    initial ray (Proposition 4.12).
+
+
+
+    (4) Determinacy is frame-independent, with a three-tier criterion in which primitive events,
+
+    distinguished from sharp values, carry single-outcome realism (Definition 5.1, Propositions 4.4
+
+    and 5.2).
+
+
+
+    (5) Valid frame changes intertwine the generative law: the measure over histories, the
+
+    conditional independence of future from past given the present, and the truth of every
+
+    determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
+
+    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
+
+    (Corollary 5.13).
+
+
+
+    (6) Ontological identity, physical equivalence, and observational indistinguishability are
+
+    distinct relations, ordered by strict implication (Proposition 5.19).
+
+
+
+    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
+
+    idle (Theorem 5.20).
+
+
+
+    (8) The model has a continuous-time form, with histories as marked point processes, for which
+
+    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
+
+    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
+
+    time parameter with cosmic time is stated as a postulate (§9.4).
+
+
+
+    (9) Within the class, generative order is shared by all frames, the law is generable, the future
+
+    is open, and there are no relative facts (§10).
+
+
+
+    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
+
+    its independent role is ontological, as the present ground for past-tense truths required by
+
+    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
+
+    ontology rests on CTGP’s independent arguments (§5.7).
+
+
+
+    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
+
+    particular, a QRF-covariant law that depends on past facts not carried by the present state is
+
+    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
+
+    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
+
+    11.2). Within the perspective-neutral construction, events that carry physical states to
+
+    physical states require collapse operators whose action on physical states agrees with that of
+
+    invariant, relational operators; this does not single out the particular flash ontology used
+
+    here (§7.4).
+
+
+
+    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
+
+    Definition 12.1 (Proposition 12.2).
+
+
+
+    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
+
+    a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
+
+    (Proposition 13.1).
+
+
+
+    (14) Agreement of density operators on every hypersurface does not fix the probabilities of
+
+    realized histories (Proposition 13.2). For causally local instruments on a finite causal order,
+
+    realized-history probabilities are foliation-independent and outcome marginals do not depend on
+
+    instruments outside the designated predecessor set, so within such finite models the choice of
+
+    generative foliation is empirically invisible (Theorem 13.4, Corollary 13.5); the result extends
+
+    to countably many events with finite pasts (Proposition 13.7), and identifying the predecessor
+
+    set with the relativistic causal past requires the further assumptions (E1)–(E6).
+
+
+
+    (15) For finite networks of gapless detectors on a free relativistic field, realized-history
+
+    probabilities are foliation-independent, detector statistics are given explicitly, and there is
+
+    no operational signaling between causally separated regions, including in Sorkin’s three-region
+
+    configuration (Theorem 13.9). Localizing the Kraus operators of an operation does not by itself
+
+    secure this (Example 13.10).
+
+
+
+    (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
+
+    instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-
 
     diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
 
@@ -193,169 +363,3 @@ Q17.3 Open Problems
     because frame changes act only on spatial relational degrees of freedom. Temporal QRFs, in which
 
     a quantum clock is the frame (Page & Wootters 1983; Höhn, Smith & Lock 2021), can assign
-
-    superposed readings to one clock relative to another and can make the temporal localization of
-
-    events indefinite (Castro-Ruiz, Giacomini, Belenchia & Brukner 2020). Two structures must then
-
-    be distinguished: the ontological generation order, which CTGP requires to be definite, and
-
-    quantum-clock relational time, the readings of physical clock subsystems relative to one
-
-    another. CTGP does not require quantum clocks to reveal a preferred cosmic time. It requires an
-
-    account of how relational clock descriptions correspond to an underlying generative order, if
-
-    there is one. The research question is whether a temporally relational model can be constructed
-
-    with a definite underlying order of events that remains invariant under every admissible clock-
-
-    frame transformation, without that order being assumed and then merely preserved. One candidate
-
-    route is to add a quantum clock subsystem to the ring model: clock-relative descriptions would
-
-    assign superpositions of readings to events, while the order of events in the record is fixed by
-
-    generation. A second is a material reference system of the Brown–Kuchař dust type (Brown &
-
-    Kuchař 1995), whose proper time could serve as a physically instantiated cosmic time akin to
-
-    CTGP’s matter-frame cosmological time. Both are conjectures, and the result of Baumann and Lock
-
-    (2026) on causal consistency across clocks (§14.6) indicates that temporal delocalization, and
-
-    possibly indefinite causal order, must be expected in clock-relative descriptions.
-
-
-
-    (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
-
-    gravity requires indefinite causal order at the level of spacetime itself, CTGP’s primitive
-
-    ordering would require generalization. Proposition 10.1 holds for the class of models here but
-
-    says nothing about such theories. Section 15 distinguishes fundamental generative order from
-
-    classical cosmological time, sets out three pathways, and lists the conditions a quantum-gravity
-
-    theory would have to meet (Q1–Q5) and the findings that would rule out compatibility (R1–R4),
-
-    and §15.5 states three finite test problems.
-
-
-
-    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
-
-    present state encodes. Adding pointer or environment systems would allow a formal treatment of
-
-    how records serve as evidence for L across frames, of how records degrade while L does not
-
-    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
-
-    state.
-
-
-
-    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
-
-    initial state can end in exactly the same present state for generic finite-width parameters is
-
-    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
-
-    (Proposition 4.12).
-
-
-
-    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
-
-    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
-
-    respect the same bounds.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q18. Answers to the Original Questions
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Question                                     | Answer in this preprint
-
----------------------------------------------+------------------------------------------------------
-
-(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
-
-                                             | properties; events are not sharp values (Prop. 4.4).
-
-                                             | Determinacy is frame-independent (Prop. 5.2).
-
-
-
-(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
-
-                                             | 5.8); identity of the world is Thesis 5.10. State
-
-                                             | alone is insufficient (Prop. 5.9).
-
-
-
-(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
-
-                                             | generation (Thm 5.12).
-
-
-
-(T4) Where does L sit relative to the state? | Generated, admissible, not a function of S, accurate,
-
-                                             | frame-covariant, dynamically idle (Thm 5.20).
-
-
-
-(T5) Generative ordering and generability?   | Order shared by all frames (Prop. 10.1); generable in
-
-                                             | every frame (Cor. 5.14); continuous form (§9).
-
-
-
-Same history, or merely assumed?             | Exact criterion (C3) that can fail and is preserved
-
-                                             | by the dynamics; checkable only through records, and
-
-                                             | possibly unknowable (Prop. 5.19).
-
-
-
-Does CTGP add anything beyond covariance?    | Yes: it excludes otherwise QRF-covariant models, e.g.
-
-                                             | history-dependent laws (Prop. 11.4), and, within the
-
-                                             | construction, requires collapse operators that act
-
-                                             | relationally on physical states (§7.4, §11).
-
-
-
-Why a primitive profile, not an encoding?    | Formally interchangeable (Prop. 5.21); given CTGP’s
-
-                                             | truthmaker principle and the non-existence of past
-
-                                             | events, the profile supplies the present ground for
-
-                                             | past-tense truths (§5.7).
-
-
-
-Concrete single-outcome model?               | Three particles on ℤ_N, relational flashes (§§6–9).
-
-
-
-Relativistic quantum field theory?           | Admissibility criterion (Def. 12.1); ensembles do not
-
-                                             | fix histories (Prop. 13.2); finite realized-history
-
-                                             | consistency (Thm 13.4, Prop. 13.7); free-field
-
-                                             | detectors with no-signaling (Thm 13.9); Gaussian

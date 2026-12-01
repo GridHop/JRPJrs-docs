@@ -1,6 +1,16 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 62 (1,794 words)
+Part 11 of 62 (1,792 words)
+
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
+
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
+
+
+
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
 
         α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
 
@@ -304,16 +314,8 @@ and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gra
 
 accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
 
-carry non-identical local times simultaneously. This introduces no second kind of time. There is one
+carry non-identical local times simultaneously. More generally, global time and local time are
 
-quantity, proper time, evaluated along different worldlines; what distinguishes the cosmic value is
+always co-present. Global time is universal cosmological time; local time is the proper time each
 
-the congruence along which it is measured and the fact that its level sets foliate the spacetime,
-
-not that it is a different sort of thing.
-
-
-
-This is why the matter-frame congruence enters as a realization rather than as a criterion of
-
-membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
+system carries; and while a system’s local time continues, every event on its worldline lies on a

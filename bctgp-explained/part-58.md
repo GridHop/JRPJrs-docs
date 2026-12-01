@@ -1,6 +1,166 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 58 of 67 (1,798 words)
+Part 58 of 67 (1,797 words)
+
+CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+
+grained experience. Because many internal processes leave limited or non-redundant causal traces,
+
+the detailed structure of subjective experience is often underdetermined by publicly accessible
+
+data. This follows directly from the limited persistence and recoverability of causal encodings,
+
+rather than from any non-physical property of consciousness.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+
+proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+
+as the physical bridge from microphysics to determinate experience. The mechanism works in three
+
+stages:
+
+
+
+First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+
+effective classicality at the scale of neural dynamics. Second, amplification through biological
+
+signal cascades converts microscopic state distinctions into macroscopic, causally potent
+
+differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
+
+deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
+
+continuous causal history, not isolated events.
+
+
+
+These three stages together produce the physical conditions under which determinate experiential
+
+states are possible. CTGP does not claim that classicalization provides an account of why there is
+
+experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
+
+architecture necessary for the qualia-capable processes that CTGP posits.
+
+
+
+D.3 Necessary Conditions for Qualia on Σσ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
+
+vehicle of qualia:
+
+
+
+• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
+
+  negligible at the relevant scale.
+
+• Organized integration: the process must integrate information across multiple degrees of freedom
+
+  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
+
+  below.)
+
+• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
+
+  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
+
+• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
+
+  not the structure that a description or simulation represents. This condition excludes represented
+
+  structure as a locus of experience; it does not by itself exclude any physical system, including
+
+  the physical system carrying out a simulation. See §D.4.
+
+
+
+D.4 Domain-Relative Instantiation Criterion
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+D.4.1 Operational Clarification of the Physically Instantiated Criterion
+
+
+
+The physically instantiated criterion should not be interpreted as a presently established empirical
+
+discriminator between conscious and non-conscious systems. Rather, it functions as a research
+
+hypothesis concerning the relationship between phenomenal experience and physical realization.
+
+
+
+Formally, CTGP distinguishes three claims:
+
+
+
+    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
+
+    implement isomorphic computational structures.
+
+
+
+    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
+
+    realized causal dynamics.
+
+
+
+    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
+
+    physical properties rather than solely upon abstract functional organization, then structurally
+
+    equivalent systems may differ phenomenally despite computational equivalence.
+
+
+
+CTGP does not presently provide an experimentally validated criterion capable of determining whether
+
+a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
+
+framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
+
+motivates empirical investigation rather than as a demonstrated result.
+
+
+
+Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
+
+that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
+
+artificial substrates instantiate the relevant intrinsic properties remains an open question.
+
+
+
+D.4.2 Representation and Instantiation
+
+
+
+One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
+
+that representing a process is not the same as instantiating it, and that this distinction matters
+
+for qualia.
+
+
 
 A computational simulation of neural dynamics encodes structural patterns and may reproduce
 
@@ -203,127 +363,3 @@ instantiates.
 The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
 
 structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-Three further claims should be kept apart here. The first is what the criterion denies: a system
-
-that represents another system's experience does not thereby have that experience. Experience is
-
-here understood to involve subject-relative registration — there being someone for whom the content
-
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
-
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is
-
-also available for report, attention, or behavioral control. The denial concerns representation
-
-only, and carries no implication about what the representing system may undergo on its own account.
-
-The second concerns range: a conscious existence can only be aware of what can reach it, and what
-
-can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces
-
-permit. Differently constituted systems therefore differ in their participatory capacities — in what
-
-they can receive, register, and enter into — and their experiential ranges, including the scope,
-
-integration, persistence, and contents of awareness, are correspondingly not identical. These
-
-constraints are specifiable in physical terms, whereas experiential range is not; the former
-
-constrains the latter without determining or revealing it. The criterion asserts the non-identity of
-
-ranges; it does not specify the content of any range, and it does not hold that experience is
-
-available only to non-digital substrates. The third concerns realization: within a shared
-
-experiential category, each experiencer instantiates that experience in a way particular to itself —
-
-a point holding between any two experiencers and implying nothing about substrate in particular.
-
-
-
-D.5 Substrate-Sensitivity and the Mapping Problem
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
-
-necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
-
-substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
-
-and causally continues information — shape the character of experience. This is the mapping problem,
-
-explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
-
-instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
-
-quale mapping. That mapping requires additional theoretical work.
-
-
-
-Three bridge principle options are available:
-
-
-
-• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
-
-  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
-
-  CTGP's temporal ontology.
-
-• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
-
-  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
-
-  successor theory provides the specific mapping.
-
-• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
-
-  present-slice structure constrains — into macro-experiential properties. CTGP's physically
-
-  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
-
-  roles.
-
-
-
-CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
-
-mapping from the intrinsic properties of causally continuous, classicalized physical processes at
-
-Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
-
-question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
-
-and protopanpsychist composition — the framework constrains but does not decide between them.
-
-
-
-D.6 The Remaining Mapping Problem
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
-
-experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
-
-the first but leaves the second partially open.
-
-
-
-The framework establishes that qualia occur only in ongoing, causally continuous physical processes
-
-located on the present hypersurface Σ_σ. It also provides constraints on candidate processes

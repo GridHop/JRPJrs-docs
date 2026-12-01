@@ -1,4 +1,67 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 64 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 64 of 67 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-64.md">Raw Markdown</a><a href="part-63.html">Previous part</a><a href="part-65.html">Next part</a></nav><main class="source"><div>w, V = eigh(A)</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 64 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 64 of 67 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-64.md">Raw Markdown</a><a href="part-63.html">Previous part</a><a href="part-65.html">Next part</a></nav><main class="source"><div>((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,</div>
+<div>and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =</div>
+<div>0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings</div>
+<div>scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square</div>
+<div>boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn</div>
+<div>uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),</div>
+<div>(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths</div>
+<div>0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp</div>
+<div>Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act</div>
+<div>on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the</div>
+<div>same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with</div>
+<div>centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81</div>
+<div>momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t</div>
+<div>and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths</div>
+<div>σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)</div>
+<div>and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins</div>
+<div>with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.</div>
+<div>In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are</div>
+<div>smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.</div>
+<div>Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).</div>
+<div>&nbsp;</div>
+<div>QC.1 Collapse Networks</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div># Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).</div>
+<div># C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).</div>
+<div># C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).</div>
+<div># C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions</div>
+<div>#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).</div>
+<div># C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).</div>
+<div>import numpy as np</div>
+<div>from scipy.linalg import eigh, schur, expm</div>
+<div>from scipy.special import erf</div>
+<div>&nbsp;</div>
+<div>Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF</div>
+<div>bump = lambda z: np.where(np.abs(z) &lt; 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)</div>
+<div>&nbsp;</div>
+<div>def ladder(nc):</div>
+<div>    return np.diag(np.sqrt(np.arange(1, nc)), 1)</div>
+<div>&nbsp;</div>
+<div>def modes(nc, m):</div>
+<div>    &quot;&quot;&quot;annihilation operators of m modes, each truncated at nc quanta&quot;&quot;&quot;</div>
+<div>    a1, I = ladder(nc), np.eye(nc)</div>
+<div>    out = []</div>
+<div>    for k in range(m):</div>
+<div>        A = np.array([[1.0]])</div>
+<div>        for j in range(m):</div>
+<div>            A = np.kron(A, a1 if j == k else I)</div>
+<div>        out.append(A)</div>
+<div>    return out</div>
+<div>&nbsp;</div>
+<div>def dephase(rho, A, sig):</div>
+<div>    &quot;&quot;&quot;unread Gaussian collapse of A: multiplier exp(-(a - a&#x27;)^2/(8 sig^2)) in A&#x27;s eigenbasis&quot;&quot;&quot;</div>
+<div>    w, V = eigh(A)</div>
+<div>    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))</div>
+<div>    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T</div>
+<div>&nbsp;</div>
+<div>print(&#x27;C1. Random-kick form of the unread Gaussian collapse channel&#x27;)</div>
+<div>nc, sig = 24, 0.8</div>
+<div>a1, a2 = modes(nc, 2)</div>
+<div>q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]</div>
+<div>p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]</div>
+<div>A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]</div>
+<div>w, V = eigh(A)</div>
 <div>d = w[:, None] - w[None, :]</div>
 <div>Mex = np.exp(-d**2 / (8 * sig**2))</div>
 <div>dy = 0.01</div>
@@ -144,102 +207,4 @@
 <div>            E[i, j], E[j, i] = val, -val</div>
 <div>    return relation(pts, dl), E</div>
 <div>&nbsp;</div>
-<div>def topo(R, rng=None):</div>
-<div>    &quot;&quot;&quot;a linear extension of R (random if rng is given); None if R has a cycle&quot;&quot;&quot;</div>
-<div>    n = len(R)</div>
-<div>    indeg = R.sum(0).astype(int)</div>
-<div>    order, avail = [], [i for i in range(n) if indeg[i] == 0]</div>
-<div>    while avail:</div>
-<div>        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)</div>
-<div>        order.append(k)</div>
-<div>        for j in np.nonzero(R[k])[0]:</div>
-<div>            indeg[j] -= 1</div>
-<div>            if indeg[j] == 0:</div>
-<div>                avail.append(j)</div>
-<div>    return order if len(order) == n else None</div>
-<div>&nbsp;</div>
-<div>def cov_closed(order, E, Sig, sg):</div>
-<div>    &quot;&quot;&quot;outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses&quot;&quot;&quot;</div>
-<div>    C = Sig + np.diag(sg**2)</div>
-<div>    for pos, m in enumerate(order):</div>
-<div>        e = np.zeros(len(order))</div>
-<div>        for m2 in order[pos + 1:]:</div>
-<div>            e[m2] = E[m2, m]</div>
-<div>        C = C + np.outer(e, e) / (4 * sg[m]**2)</div>
-<div>    return C</div>
-<div>&nbsp;</div>
-<div>def absE(E):</div>
-<div>    w_, V_ = eigh(1j * E)</div>
-<div>    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real</div>
-<div>&nbsp;</div>
-<div>rng = np.random.default_rng(2027)</div>
-<div>dl, scale = 0.5, 4.0</div>
-<div>cnt = rng.poisson(6.0 * 16.0, size=20000)</div>
-<div>print(&#x27;   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)&#x27;</div>
-<div>      % (cnt.mean(), cnt.var()))</div>
-<div>lam_b = 1.5</div>
-<div>print(&#x27;   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22&#x27;)</div>
-<div>for side in (1.0, 1.5, 2.0, 2.5):</div>
-<div>    ok = 0</div>
-<div>    for _ in range(40000):</div>
-<div>        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))</div>
-<div>        ok += topo(relation(pts, dl)) is not None</div>
-<div>    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2</div>
-<div>    print(&#x27;                                              %.1f   %.5f       %.5f&#x27;</div>
-<div>          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))</div>
-<div>lam_c, side = 0.4, 4.0</div>
-<div>nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0</div>
-<div>while nconf &lt; 300:</div>
-<div>    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))</div>
-<div>    if len(pts) &lt; 2 or topo(relation(pts, dl)) is None:</div>
-<div>        continue</div>
-<div>    n = len(pts)</div>
-<div>    R, E = geometry(pts, dl, scale)</div>
-<div>    sg = rng.uniform(0.5, 1.2, size=n)</div>
-<div>    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)</div>
-<div>    orders = {tuple(topo(R, rng)) for _ in range(40)}</div>
-<div>    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]</div>
-<div>    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))</div>
-<div>    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)</div>
-<div>    t_ext += all(pts[i, 0] &lt; pts[k, 0] for i, k in zip(*np.nonzero(R)))</div>
-<div>print(&#x27;   (c) %d orderable configurations, %d collapses, %d linear extensions:&#x27;</div>
-<div>      % (nconf, nev, next_))</div>
-<div>print(&#x27;       max covariance difference between linear extensions %.1e&#x27; % worst)</div>
-<div>&nbsp;</div>
-<div>def realize(E):</div>
-<div>    &quot;&quot;&quot;one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E&quot;&quot;&quot;</div>
-<div>    T, Z = schur(E, output=&#x27;real&#x27;)</div>
-<div>    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) &gt; 1e-12)</div>
-<div>    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]</div>
-<div>    if b &lt; 0:</div>
-<div>        b, uu, ww = -b, ww, uu</div>
-<div>    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww</div>
-<div>    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() &lt; 1e-12</div>
-<div>    return cu, cw</div>
-<div>&nbsp;</div>
-<div>ncut = 140</div>
-<div>a = ladder(ncut)</div>
-<div>qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)</div>
-<div>edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]</div>
-<div>&nbsp;</div>
-<div>def run_order(order, eigs, mult):</div>
-<div>    &quot;&quot;&quot;apply the maps rho -&gt; V (M o V* rho V) V* in the given order to the vacuum; trace&quot;&quot;&quot;</div>
-<div>    rho = np.zeros((ncut, ncut), complex)</div>
-<div>    rho[0, 0] = 1</div>
-<div>    for m in order:</div>
-<div>        w_, V_ = eigs[m]</div>
-<div>        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T</div>
-<div>    return np.trace(rho)</div>
-<div>&nbsp;</div>
-<div>def bin_mult(bins, sg):</div>
-<div>    def mb(m, w_):</div>
-<div>        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2</div>
-<div>        lo, hi = edges[bins[m]], edges[bins[m] + 1]</div>
-<div>        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])</div>
-<div>        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin</div>
-<div>    return mb</div>
-<div>&nbsp;</div>
-<div>def bin_probability(rho, eig, b, sgy):</div>
-<div>    &quot;&quot;&quot;probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)&quot;&quot;&quot;</div>
-<div>    w_, V_ = eig</div>
-<div>    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-64.md">Raw Markdown</a><a href="part-63.html">Previous part</a><a href="part-65.html">Next part</a></nav></body></html>
+<div>def topo(R, rng=None):</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-64.md">Raw Markdown</a><a href="part-63.html">Previous part</a><a href="part-65.html">Next part</a></nav></body></html>

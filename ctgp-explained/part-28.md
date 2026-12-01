@@ -1,6 +1,132 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 62 (1,798 words)
+Part 28 of 62 (1,799 words)
+
+The updated frame states are R_A Ψ_{σⱼ₊₁} and R_B Ψ_{σⱼ₊₁} after normalization, which gives (b). The
+
+probability of a sequence is the product of conditional probabilities, which gives (a) and the
+
+equality of the sets ℋ_n. For (c), the truth-profile updates in the two frames add τ_A(ΔL) and
+
+τ_B(ΔL) for the same neutral ΔL, so (C3) is preserved; (C1) is preserved because both frames advance
+
+the same stage index; and (C2) is (b). □
+
+
+
+Corollary 5.13 (Failure of same-form laws). If frame B adopts a law with the same matrices as frame
+
+A’s law but written in B’s coordinates, that is, W^B = W^A and F^B_k = F^A_k as matrices, then in
+
+general the two frames assign different probabilities to the same histories and do not describe one
+
+world.
+
+
+
+Proof. Such a pair satisfies Definition 5.11 only if W^A and every F^A_k commute with V_{A→B}, which
+
+fails in general. Section 8 gives an instance with total-variation distance 0.180 between the two
+
+measures over histories. □
+
+
+
+Corollary 5.13 shows what “valid transformation” excludes: it is not enough for each frame to use a
+
+law that looks natural from its own point of view; the laws must be related by the frame-change
+
+unitary. This is the QRF analogue of requiring that a law be written in covariant form.
+
+
+
+Corollary 5.14 (Covariant generability). In every frame A, the future is conditionally independent
+
+of the past given the present:
+
+
+
+        Pr^A(𝔉⁺_σ | ψ^A_σ, L^A_σ) = Pr^A(𝔉⁺_σ | ψ^A_σ),
+
+
+
+and this conditional distribution is the image under the frame change of the corresponding
+
+distribution in any other frame B, with event labels unchanged and states mapped by V_{A→B}.
+
+
+
+Proof. Apply Corollary 4.10 to the frame-A law, which is an admissible law on H_A because W^A is
+
+unitary and the F^A_k form an instrument (Lemma 3.7). The relation between frames follows from
+
+Theorem 5.12(a)–(b), applied from stage σ onward with initial states ψ^A_σ and ψ^B_σ ≐ V_{A→B}
+
+ψ^A_σ. □
+
+
+
+Corollary 5.14 connects CTGP’s generability and causal-inheritance commitments directly to the QRF
+
+formalism. It is not merely that the operators transform covariantly: the very property that makes
+
+the law generable from the present, and that makes the past causally idle beyond what the present
+
+carries, holds in every frame and is preserved by every valid frame change.
+
+
+
+Q5.4 Truth Preservation (Task T3)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
+
+belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
+
+about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
+
+at the relevant stage.
+
+
+
+Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
+
+frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the
+
+same truth value. Moreover, under the generative law, truth preservation continues to hold at every
+
+later stage of every realized history.
+
+
+
+Proof. For members of L, (C3) gives p ∈ L^A iff τ_{A→B}(p) ∈ L^B. For present-stage Tier 2
+
+propositions, (C2) gives [ψ^A] = [φ] iff [V_{A→B} ψ^A] = [V_{A→B} φ]. For Tier 3, Q^A ψ^A = ψ^A iff
+
+(V Q^A V^{−1})(V ψ^A) = V ψ^A, and V Q^A V^{−1} = Q^B by Lemma 3.7. The final clause follows from
+
+Theorem 5.12(c). □
+
+
+
+Proposition 5.17 (No revision across frames). For σ < σ″ and any frame A, a past-tensed frame-A
+
+proposition about a stage before σ is true in D^A_σ iff it is true in D^A_{σ″}. The same holds for
+
+its translation into any other frame.
+
+
+
+Proof. Admissible profiles are nested (Theorem 4.8), and τ_A is applied element-wise. Combine with
+
+Theorem 5.16. □
+
+
+
+Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
 
 changing frames does not revise the past any more than the passage of stages does.
 
@@ -251,103 +377,3 @@ are located, and that is fixed by the background ontology of time.
 
 
 On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
-
-they are the truthmakers for propositions about them; nothing in the present need do that work. A
-
-growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
-
-events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
-
-truths: what is true about the past must be grounded in what exists, and on presentism only the
-
-present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
-
-unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
-
-that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
-
-make past-tense propositions true, and the options are limited.
-
-
-
-    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
-
-    rules this out within the model: the present physical state is reachable along every event
-
-    sequence from a suitable initial state, so no function of the present physical state, and hence
-
-    no record contained in it, fixes the complete past. Grounding past truths in records would leave
-
-    many of them without truthmakers, and it would make the past revisable whenever records degrade,
-
-    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
-
-
-
-    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
-
-    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
-
-    representation is formally the event history again. It still requires a fact that selects which
-
-    abstract history is the actual one, and on presentism that fact must be a fact about the
-
-    present. Supplying it is exactly what a Lucretian property does.
-
-
-
-    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
-
-    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
-
-    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
-
-    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
-
-
-
-The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
-
-presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
-
-realized events true: what the eternalist locates in existing past flashes, the presentist locates
-
-in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
-
-profile carries the same structure as the history it grounds, located in the present rather than
-
-spread across existing times. Within the formalism the profile does two further jobs that any
-
-adequate ontology must assign to something: it settles identity of history across frames when the
-
-present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
-
-
-
-The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
-
-present, and future times exist simultaneously, which would identify distinct times with one time.
-
-In its standard sense, it holds that entities and events located at different times exist
-
-tenselessly, each at its own time, and their equal ontological status does not make those times
-
-simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
-
-different times into one. It is that CTGP denies that past and future stages exist alongside the
-
-present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
-
-longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
-
-properties, and the future becomes actual only through generation. This ontological question is
-
-distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
-
-tense, and of how objects persist through time.
-
-
-
-Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
-
-the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,

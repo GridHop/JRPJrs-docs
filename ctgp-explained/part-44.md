@@ -1,6 +1,88 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 44 of 62 (1,800 words)
+Part 44 of 62 (1,790 words)
+
+q_k replaced by q_k − Γ_{kk} p_k. The readings thus become q_k + φ(h_k) + Σ_{l≠k} Γ_{kl} p_l in the
+
+state ω ⊗ η_1 ⊗ ⋯ ⊗ η_n. Then Σ_k s_k y_k corresponds to φ(Σ_k s_k h_k) + Σ_l (s_l q_l + b_l p_l), a
+
+sum of commuting terms, and for the Gaussian η_l, ⟨exp(i(s q_l + b p_l))⟩ = exp(−½ (s² σ_l² +
+
+b²/(4σ_l²))). The covariance is the quadratic term in s of the logarithm. Without the pre-chirp, the
+
+term Γ_{kk} p_k remains in the k-th reading. (c) In the momentum representation of the pointers, U
+
+acts for each value of the momenta as a phase times exp(−i Σ_k p_k φ(h_k)), which is the product of
+
+the single kicks exp(−i p_k φ(h_k)) up to a phase. Tracing out the pointers integrates over the
+
+momenta with the density Π_k |η̂_k(p_k)|², where η̂_k is the momentum-space wave function of η_k;
+
+the pre-chirp does not change this density. Each factor is the kick density γ of Proposition
+
+13.15(b) with σ = σ_k, so the unread channel is the composition of the unread Gaussian collapses,
+
+which commute (proof of Proposition 13.28(e)). Proposition 13.16 gives the energy–momentum. (d) A
+
+Gaussian collapse of φ(h_k) with width σ_k is the instrument obtained from an unchirped pointer by
+
+the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: its Kraus operator for
+
+the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
+
+applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,
+
+h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
+
+configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
+
+Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
+
+and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
+
+therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
+
+unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
+
+law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
+
+gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
+
+p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
+
+joint law of these commuting operators is fixed by the data listed. A classical source f adds
+
+E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
+
+unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
+
+commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
+
+By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
+
+configuration, the law of the readings in S is the same for every finite configuration containing S
+
+∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
+
+regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
+
+are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
+
+with these marginals. It depends measurably on the configuration, because the characteristic
+
+functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
+
+coupled propagator may be computed slab by slab along T, and within a slab the source involves only
+
+the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
+
+(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
+
+many centers, the field together with finitely many pointers has a density operator conditioned on
+
+the realized readings, and the next increment, namely propagation through the next slab, preparation
+
+of the pointers whose regions begin there, and reading of those whose regions end there, depends
 
 only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
 
@@ -177,129 +259,3 @@ implementations compare as follows.
     model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
 
     needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
-
-    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
-
-    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
-
-    13.31(b).
-
-
-
-    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
-
-    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
-
-    region does not meet the causal past of the targets, on every configuration (Proposition
-
-    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
-
-    arise for such operations, since no rule orders them.
-
-
-
-    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
-
-    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
-
-    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
-
-    configurations and given postulate (R), by forward generation through a local coupling, each
-
-    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
-
-    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
-
-    constructed.
-
-
-
-    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
-
-    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
-
-    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
-
-    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
-
-    correlations depend on the cosmic frame only through the smearings.
-
-
-
-    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
-
-    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
-
-    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
-
-    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
-
-    present state containing infinitely many pointers, and it does not establish the generation of
-
-    those records in an infinite volume.
-
-
-
-What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
-
-non-admissible configurations the two differ, so the gapless-pointer construction is a different
-
-candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
-
-realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
-
-ordering rule.
-
-
-
-The pointer realization has further costs. First, as explained above, it adds physical degrees of
-
-freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
-
-through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
-
-the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
-
-point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
-
-function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
-
-and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
-
-freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
-
-the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
-
-of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
-
-Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
-
-each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
-
-pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
-
-not adopted.
-
-
-
-Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
-
-frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
-
-collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
-
-to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
-
-the candidate is defined for a free field on a fixed background, on every domain of finite four-
-
-volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
-
-13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
-
-the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
-
-particles from given initial data. In generability, the candidate can be generated forward along
-
-cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
-
-pointer form, for finite configurations and given its reading postulate, through a local coupling

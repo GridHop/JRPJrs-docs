@@ -1,6 +1,104 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 54 of 67 (1,790 words)
+Part 54 of 67 (1,798 words)
+
+    (O2) *Relativistic quantum fields.* The ring model is non-relativistic, and Theorem 13.4 and
+
+    Proposition 13.7 are discrete analogues; the assumptions a relativistic extension must supply
+
+    are listed in §13.5 as (E1)–(E6). Theorem 13.9 settles the measurement-model case for finite
+
+    networks of gapless detectors on a free field. Theorem 13.13 with Corollary 13.14 gives a
+
+    regulated spontaneous-collapse network for Gaussian collapse of smeared fields on a fixed family
+
+    of regions, and Theorem 13.21 extends it to Poisson-distributed locations on causally orderable
+
+    configurations. Open are a covariant law for extended collapse events, for which Propositions
+
+    13.22–13.24 identify the obstructions, Remark 13.25 the available repairs, and §13.11 a
+
+    candidate completion that uses cosmological time, together with a gapless-pointer variant that
+
+    needs no ordering rule (Proposition 13.31), neither of which is adopted; a physical account of
+
+    the pointers and of their definite readings, which the variant postulates; a forward propagation
+
+    of the present state with infinitely many pointers; a local probe field in place of single-
+
+    degree-of-freedom pointers; an operational prediction for the predicted preferred-frame energy
+
+    injection; collapse of matter density rather than of linear field observables; detectors with
+
+    internal dynamics; interacting fields, for which Theorem 13.17 gives a sufficient condition and
+
+    Target 13.19 a first test; and continuously distributed events. The relativistic realized-
+
+    history consistency result (Target 13.6) is open: it requires an event-history measure for a
+
+    regulated relativistic single-outcome model, a measurement framework free of Sorkin-type
+
+    signaling, and, for CTGP, a generable representation on cosmological-time hypersurfaces that
+
+    would derive the identification postulated in §9.4. CTGP’s ensemble-level results (Parts I–IV,
+
+    Proposition 17.16 and Theorem 17.17) are conditional and do not by themselves supply a covariant
+
+    stochastic ontology (Proposition 13.2).
+
+
+
+    (O3) *Temporal QRFs.* This is the most consequential open problem; §14 sets out the
+
+    distinctions, a worked model, a proposed identification criterion for overlapping descriptions
+
+    (Definition 14.3), its proof for late-record instruments with ideal clocks and the interventions
+
+    in the constraint (Proposition 14.5), and a target for imperfect clocks (Conjecture 14.4). The
+
+    construction here assumes a shared stage or time index, and Proposition 10.1 preserves it
+
+    because frame changes act only on spatial relational degrees of freedom. Temporal QRFs, in which
+
+    a quantum clock is the frame (Page & Wootters 1983; Höhn, Smith & Lock 2021), can assign
+
+    superposed readings to one clock relative to another and can make the temporal localization of
+
+    events indefinite (Castro-Ruiz, Giacomini, Belenchia & Brukner 2020). Two structures must then
+
+    be distinguished: the ontological generation order, which CTGP requires to be definite, and
+
+    quantum-clock relational time, the readings of physical clock subsystems relative to one
+
+    another. CTGP does not require quantum clocks to reveal a preferred cosmic time. It requires an
+
+    account of how relational clock descriptions correspond to an underlying generative order, if
+
+    there is one. The research question is whether a temporally relational model can be constructed
+
+    with a definite underlying order of events that remains invariant under every admissible clock-
+
+    frame transformation, without that order being assumed and then merely preserved. One candidate
+
+    route is to add a quantum clock subsystem to the ring model: clock-relative descriptions would
+
+    assign superpositions of readings to events, while the order of events in the record is fixed by
+
+    generation. A second is a material reference system of the Brown–Kuchař dust type (Brown &
+
+    Kuchař 1995), whose proper time could serve as a physically instantiated cosmic time akin to
+
+    CTGP’s matter-frame cosmological time. Both are conjectures, and the result of Baumann and Lock
+
+    (2026) on causal consistency across clocks (§14.6) indicates that temporal delocalization, and
+
+    possibly indefinite causal order, must be expected in clock-relative descriptions.
+
+
+
+    (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
+
+    gravity requires indefinite causal order at the level of spacetime itself, CTGP’s primitive
 
     ordering would require generalization. Proposition 10.1 holds for the class of models here but
 
@@ -263,187 +361,3 @@ realistic clocks, and carrying generation into quantum gravity remain open.
 
 
 The law generates the history, and the truth profile records it. Frames describe the result
-
-differently, but they never disagree about what happened.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-References
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
-
-
-
-Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
-
-    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
-
-    59, 353–389.
-
-
-
-Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
-
-    Quantum Gravity, 15, 309–322.
-
-
-
-Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
-
-    causal nonseparability. New Journal of Physics, 17, 102001.
-
-
-
-Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
-
-    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
-
-
-
-Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
-
-    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
-
-    qc/0405109)
-
-
-
-Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
-
-    k-essence. Journal of High Energy Physics, 2017(08), 040.
-
-
-
-Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
-
-    quantum information. Reviews of Modern Physics, 79, 555–609.
-
-
-
-Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
-
-    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
-
-
-
-Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
-
-    reference frames. arXiv:2603.08845.
-
-
-
-Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
-
-
-
-Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
-
-    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
-
-    Unspeakable in Quantum Mechanics.
-
-
-
-Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
-
-
-
-Belnap, N. (1992). Branching space-time. Synthese, 92, 385–434.
-
-
-
-Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
-
-    Communications in Mathematical Physics, 243(3), 461–470.
-
-
-
-Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
-
-    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
-
-
-
-Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
-
-
-
-Bild, M., Fadel, M., Yang, Y., von Lüpke, U., Martin, P., Bruno, A., & Chu, Y. (2023). Schrödinger
-
-    cat states of a 16-microgram mechanical oscillator. Science, 380, 274–278.
-
-
-
-Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
-
-    Physical Review, 85, 166–179; 180–193.
-
-
-
-Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
-
-    Review Letters, 59(5), 521–524.
-
-
-
-Bong, K.-W., Utreras-Alarcón, A., Ghafari, F., Liang, Y.-C., Tischler, N., Cavalcanti, E. G., Pryde,
-
-    G. J., & Wiseman, H. M. (2020). A strong no-go theorem on the Wigner’s friend paradox. Nature
-
-    Physics, 16, 1199–1205.
-
-
-
-Bortolotti, N., Piscicchia, K., Laubenstein, M., Manti, S., Marcianò, A., Nola, F., & Curceanu, C.
-
-    (2026). Experimental exclusion of a generalized Károlyházy gravity-induced decoherence model.
-
-    arXiv:2601.00651.
-
-
-
-Bose, S., Mazumdar, A., Morley, G. W., Ulbricht, H., Toroš, M., Paternostro, M., Geraci, A. A.,
-
-    Barker, P. F., Kim, M. S., & Milburn, G. (2017). Spin entanglement witness for quantum gravity.
-
-    Physical Review Letters, 119, 240401.
-
-
-
-Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
-
-    apparatus. Physical Review D, 103, 025017.
-
-
-
-Bourne, C. (2006). A Future for Presentism. Oxford University Press.
-
-
-
-Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
-
-    Press.
-
-
-
-Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
-
-    41–76.
-
-
-
-Broad, C. D. (1923). Scientific Thought. Routledge.
-
-
-
-Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
-
-    University Press.
-
-

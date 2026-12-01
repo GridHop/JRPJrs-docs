@@ -1,6 +1,132 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 45 of 62 (1,788 words)
+Part 45 of 62 (1,798 words)
+
+    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
+
+    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
+
+    13.31(b).
+
+
+
+    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
+
+    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
+
+    region does not meet the causal past of the targets, on every configuration (Proposition
+
+    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
+
+    arise for such operations, since no rule orders them.
+
+
+
+    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
+
+    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
+
+    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
+
+    configurations and given postulate (R), by forward generation through a local coupling, each
+
+    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
+
+    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
+
+    constructed.
+
+
+
+    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
+
+    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
+
+    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
+
+    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
+
+    correlations depend on the cosmic frame only through the smearings.
+
+
+
+    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
+
+    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
+
+    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
+
+    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
+
+    present state containing infinitely many pointers, and it does not establish the generation of
+
+    those records in an infinite volume.
+
+
+
+What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
+
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
+
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
+
+ordering rule.
+
+
+
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
+
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
+
+the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
+
+point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
+
+function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
+
+and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
+
+freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
+
+the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
+
+of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
+
+Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
+
+each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
+
+pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
+
+not adopted.
+
+
+
+Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
+
+frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
+
+collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
+
+to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
+
+the candidate is defined for a free field on a fixed background, on every domain of finite four-
+
+volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
+
+13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
+
+the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
+
+particles from given initial data. In generability, the candidate can be generated forward along
+
+cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
+
+pointer form, for finite configurations and given its reading postulate, through a local coupling
 
 (Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
 
@@ -205,153 +331,3 @@ Q13.13 Eight Distinctions Any Extension Must Respect
     background structure such as cosmological time; such structure can produce preferred-frame
 
     effects, which are measurable only if an operational prediction shows how they reach a record;
-
-    and a theory with preferred-frame effects need not permit superluminal signaling (§13.11). Each
-
-    of the four must be established or excluded separately.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q14. Temporal Quantum Reference Frames
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q14.1 Clock-Neutral Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A temporal quantum reference frame is not merely a coordinate clock. It is a quantum subsystem whose
-
-correlations with the rest define the dynamics of another subsystem. In a constrained system,
-
-physical states satisfy Ĉ Ψ_{phys} = 0, and such a state is clock-neutral: it is not yet a
-
-description relative to any particular clock. Choosing clock A yields a conditional description
-
-ψ^{(A)}(τ_A) of the remaining degrees of freedom; choosing clock B yields ψ^{(B)}(τ_B). Höhn, Smith
-
-and Lock (2021) show, for a class of constrained systems whose constraint is a sum of clock and
-
-system Hamiltonians, that three formulations of relational dynamics are equivalent (clock-neutral
-
-relational observables, Page–Wootters conditional states, and quantum deparametrization), and they
-
-develop transformations between temporal frames.
-
-
-
-The spatial construction of Part VI transfers only in part. Temporal reduction maps R_A and R_B can
-
-be defined, and where their inverses exist on the relevant sectors one can form V_{A→B} = R_B
-
-R_A^{−1}. For realistic clocks, however, these maps involve conditional states, clock POVMs, and
-
-sector restrictions, and they are not in general global unitaries of the kind used in Proposition
-
-3.3. For ideal clocks they are unitary (Proposition 14.5).
-
-
-
-Q14.2 Generation, Clock Readings, and Clock-Conditional Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
-
-
-
-    (i) The generative succession is the order of stages, or of event slots, in which the history is
-
-    generated.
-
-
-
-    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
-
-    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
-
-
-
-    (iii) A clock-conditional description is a description of the rest of the world conditioned on
-
-    the readings of a chosen clock.
-
-
-
-CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
-
-instantiated information about a process, in the sense of the signal-based epistemology of Palin
-
-(2026), not automatically the fundamental ordering of existence.
-
-
-
-Q14.3 A Worked Model With Imperfect Clocks
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
-
-Part VI whose physical state includes one or more clock subsystems.
-
-
-
-    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
-
-    events is fixed by the law and the complete initial state. Describing those events relative to
-
-    one clock rather than another changes no event label, no stage, and no probability.
-
-
-
-    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
-
-    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
-
-    repeated reading means that the clock fails to distinguish two stages, not that generation has
-
-    reversed.
-
-
-
-    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
-
-    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
-
-    value, although the event and its stage are determinate. For example, a counter prepared in an
-
-    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
-
-    each with probability 1/2, at stage n.
-
-
-
-    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
-
-    are recorded at successive events, the later event can carry an earlier reading. Consider a
-
-    drifting quantum-walk clock on a ring of 32 sites, which advances one site per stage on average
-
-    under the one-step propagator S exp(−i θ (S + S†)) with θ = 0.9. Because a ring has no intrinsic
-
-    linear order, comparing two readings requires a convention: the displacement between consecutive
-
-    readings r_1 and r_2 is the representative m of r_2 − r_1 modulo 32 in {−15, …, 16}, and the
-
-    second reading counts as lower when m < 0 and as equal when m = 0. Assume that each event
-
-    records the clock’s reading by a projective measurement of its position, so that the first
-
-    recording leaves the clock in a definite position state, and that exactly one stage transition
-
-    separates two consecutive recordings. Then, conditional on the first recorded reading, the exact

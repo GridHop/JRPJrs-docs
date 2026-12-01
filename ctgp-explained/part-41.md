@@ -1,6 +1,114 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 41 of 62 (1,800 words)
+Part 41 of 62 (1,796 words)
+
+a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
+
+O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
+
+meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
+
+−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
+
+a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
+
+contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
+
+− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
+
+A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
+
+regions is one-way, and the causal order is the transitive closure of these relations, so it
+
+increases the time of the centers. □
+
+
+
+Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
+
+spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
+
+the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
+
+of §13.6. The candidate is stated for this class only. For other spacetimes with regular
+
+cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
+
+
+
+    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
+
+    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
+
+    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
+
+    every collapse region lies in the spacetime.
+
+
+
+    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
+
+    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
+
+    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
+
+    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
+
+    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
+
+    from the big bang and the support lies within a normal neighborhood of the worldline in every
+
+    level set it meets, that is, inside the injectivity radius of those level sets, which is
+
+    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
+
+    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
+
+    can fail to be smooth at cut points, which this choice excludes.
+
+
+
+    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
+
+    zero.
+
+
+
+    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
+
+    13.12).
+
+
+
+The parameters are λ, τ, ℓ, σ, c, and t_0.
+
+
+
+Proposition 13.28 (Properties of the candidate extension).
+
+
+
+    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
+
+    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
+
+    dynamics on the full Poisson configuration space of any domain of finite four-volume.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
+
+    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
+
+    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
+
+    admissible configuration, and the candidate extends it to the remaining configurations.
+
+
+
+    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
+
+    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus
 
     operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations
 
@@ -157,105 +265,3 @@ from the target. If an unsharp Lüders instrument replaces the first intermediat
 shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
 
 rule produces no signaling for the specified interventions. The Lüders control shows that this
-
-conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
-
-channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
-
-although the joint laws of their outcomes differ.
-
-
-
-Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
-
-present Cauchy data, not physical causal locality. A smeared free-field observable can always be
-
-rewritten through the causal propagator as an observable on a single Cauchy surface, but the
-
-collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time T(x) +
-
-τ, so its physical localization is extended in time, and a fully local dynamical implementation of
-
-the center-time rule, for instance through a coupled field, has not been given; Propositions 13.29
-
-and 13.31 below examine two alternatives. Second, part (c) covers the stated class of operations. It
-
-does not show that arbitrary physically implementable interventions can be inserted without
-
-detectable effects of the ordering rule: an intervention whose region interferes, within 2τ in
-
-cosmological time, with a law collapse is ordered relative to it by the rule, and the joint
-
-statistics can then depend on that order, as in Proposition 13.23. In the realization of Proposition
-
-13.31, where the law’s collapses and the interventions are all realized by gapless pointers, no rule
-
-orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
-
-statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
-
-event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
-
-violation. By part (e), no unconditioned statistic of other operations reveals the order of law
-
-collapses among themselves, so whether these correlations induce operationally detectable signatures
-
-requires an explicit account of how collapse outcomes are recorded in accessible observables. The
-
-candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
-
-and the order effects for interfering interventions described under the second limit; neither has
-
-yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
-
-different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
-
-frame; a covariant formulation with additional background structure, here the cosmological time,
-
-which is covariant under all isometries but not Lorentz-invariant on scales where that structure
-
-matters; preferred-frame effects, which are physical consequences of such structure that single out
-
-the background frame, such as the energy–momentum injection of part (e), and which amount to
-
-measurable Lorentz violation only once an operational prediction for them is given; and superluminal
-
-signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
-
-structure and satisfies operational no-signaling for the class of interventions covered by
-
-Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
-
-arbitrary admissible interventions is open, and so is the quantitative question whether its
-
-preferred-frame effects are experimentally viable.
-
-
-
-Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
-
-Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
-
-per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
-
-the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
-
-this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
-
-momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
-
-cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
-
-the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
-
-a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
-
-for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
-
-of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
-
-needs an account of how the apparatus couples to the field, so that the injected energy–momentum
-
-appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
-
-directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,

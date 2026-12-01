@@ -1,6 +1,102 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 62 (1,792 words)
+Part 21 of 62 (1,797 words)
+
+Sketch of proof. In globally hyperbolic spacetimes, each inextendible causal curve intersects each
+
+Cauchy surface exactly once. For p on Σ_σ, any point q ≠ p in J⁻(p) lies on Σ_{σ′} for some σ′ < σ,
+
+since distinct points of a level set of a time function cannot be causally related; hence q ∈ M(σ).
+
+□
+
+
+
+Proposition 17.2 (Well-posed local growth). Let Σ be a smooth spacelike hypersurface carrying ADM
+
+initial data (h_{ij}, K_{ij}, matter data) that satisfy the Hamiltonian and momentum constraints and
+
+are of sufficient regularity (smooth data, or data of the finite Sobolev regularity required by the
+
+local existence theorems), and let the matter fields obey equations for which the coupled
+
+Einstein–matter system has a well-posed Cauchy problem, as minimally coupled scalar and Maxwell
+
+fields do. Then the Einstein–matter equations determine a development of the data in a neighborhood
+
+of Σ, unique up to diffeomorphism, and a maximal globally hyperbolic development in which Σ is a
+
+Cauchy surface, unique up to isometry (Choquet-Bruhat and Geroch 1969). Where τ is differentiable
+
+and its maximizing geodesics form a single-valued congruence, the level sets Σ_σ are smooth
+
+spacelike hypersurfaces and the proposition applies to them directly. A level set with corners
+
+(§6.1) does not satisfy the smoothness hypothesis, and the proposition does not apply to it as it
+
+stands. The development can still be computed in a smooth foliation (§8), but the stronger statement
+
+that the data on a cornered level set by themselves determine its future domain of dependence would
+
+require an initial-value formulation for nonsmooth hypersurfaces, which is not established here. The
+
+temporal ordering implicit in this initial-value structure is inherited from the causal structure of
+
+spacetime itself.
+
+
+
+Corollary 17.3 (No future boundary dependence). The development depends on initial data and
+
+dynamical equations, not on boundary conditions at σ′ > σ. CTGP interprets this as supporting non-
+
+teleological generation: the future is not consulted.
+
+
+
+Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
+
+past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
+
+along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
+
+a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
+
+every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
+
+(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
+
+geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
+
+is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
+
+
+
+Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
+
+nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
+
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
+
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
+
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
+
+set fix their successors is the separate dynamical requirement of generability (§12.2).
+
+
+
+Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
+
+then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
+
+surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
+
+cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
+
+alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
+
+(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
 
 of energy conditions.
 
@@ -195,101 +291,3 @@ boundary points. □
 Corollary 17.11 (A Formal, Not Empirical, Distinction). The CTGP and block-universe variational
 
 principles differ in domain but not in local field equations or observable consequences. The
-
-distinction they encode is ontological: whether the domain of the laws is the formal history of a
-
-generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
-
-generability constraint (§12.2).
-
-
-
-Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
-
-cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
-
-physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
-
-fractional rate of change of local hypersurface volume along the matter congruence. Rather than
-
-defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
-
-quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
-
-Proposition 17.6; it is constrained directly by matter content through the Einstein equations.
-
-Cosmologically, this yields a physically meaningful picture: in the early dense universe, θ is large
-
-(rapid geometric expansion); in the matter-dominated and late universe, the Raychaudhuri equation
-
-predicts the observed deceleration and re-acceleration through the curvature and energy-condition
-
-terms, without requiring the parameter dM/dσ to be interpreted as a rate of literal spacetime
-
-production.
-
-
-
-Proposition 17.13 (Compatibility with Causal-Set Quantum Gravity). Let a discrete causal set (C, ≺)
-
-be generated via sequential growth dynamics in the sense of Rideout and Sorkin (2000). Assume the
-
-continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a smooth temporal
-
-function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
-
-directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
-
-every element in the causal set has a finite causal past at any finite stage of growth, and no
-
-future elements are present at that stage; (3) the element-by-element addition of causal elements in
-
-sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
-
-continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
-
-direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
-
-as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
-
-ontologically open future is compatible with at least one well-defined approach to quantum gravity.
-
-The claim that quantum gravity necessarily violates causality is accordingly a contingent
-
-interpretive claim, not a result established by any current quantum-gravity framework with empirical
-
-support. Remark: This result is stated as a compatibility proposition rather than a theorem because
-
-it depends on the unestablished identification of causal set theory as the correct theory of quantum
-
-gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
-
-gravity considerations in at least one well-developed approach.
-
-
-
-Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
-
-physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
-
-not the identification of a global present, which CTGP supplies separately through cosmological time
-
-(§15.2).
-
-
-
-Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
-
-denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
-
-dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
-
-(ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U). For
-
-Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0, ‖C(t)‖_{Hs-1} ≤ ε e^{Kt} ∫_0^t
-
-‖S(U(τ))‖_{Hs-1} dτ. Constraint violation therefore remains O(ε) in Sobolev norm on finite time
-
-intervals. If the source term S(U) lies within the standard gauge sector, the violation is
-
-absorbable by lapse and shift adjustment. The appropriate statement is a Sobolev-norm control bound

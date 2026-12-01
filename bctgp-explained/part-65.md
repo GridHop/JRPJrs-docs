@@ -1,6 +1,202 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 67 (1,794 words)
+Part 65 of 67 (1,799 words)
+
+    """a linear extension of R (random if rng is given); None if R has a cycle"""
+
+    n = len(R)
+
+    indeg = R.sum(0).astype(int)
+
+    order, avail = [], [i for i in range(n) if indeg[i] == 0]
+
+    while avail:
+
+        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
+
+        order.append(k)
+
+        for j in np.nonzero(R[k])[0]:
+
+            indeg[j] -= 1
+
+            if indeg[j] == 0:
+
+                avail.append(j)
+
+    return order if len(order) == n else None
+
+
+
+def cov_closed(order, E, Sig, sg):
+
+    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
+
+    C = Sig + np.diag(sg**2)
+
+    for pos, m in enumerate(order):
+
+        e = np.zeros(len(order))
+
+        for m2 in order[pos + 1:]:
+
+            e[m2] = E[m2, m]
+
+        C = C + np.outer(e, e) / (4 * sg[m]**2)
+
+    return C
+
+
+
+def absE(E):
+
+    w_, V_ = eigh(1j * E)
+
+    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
+
+
+
+rng = np.random.default_rng(2027)
+
+dl, scale = 0.5, 4.0
+
+cnt = rng.poisson(6.0 * 16.0, size=20000)
+
+print('   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)'
+
+      % (cnt.mean(), cnt.var()))
+
+lam_b = 1.5
+
+print('   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22')
+
+for side in (1.0, 1.5, 2.0, 2.5):
+
+    ok = 0
+
+    for _ in range(40000):
+
+        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))
+
+        ok += topo(relation(pts, dl)) is not None
+
+    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2
+
+    print('                                              %.1f   %.5f       %.5f'
+
+          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))
+
+lam_c, side = 0.4, 4.0
+
+nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0
+
+while nconf < 300:
+
+    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = rng.uniform(0.5, 1.2, size=n)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    orders = {tuple(topo(R, rng)) for _ in range(40)}
+
+    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
+
+    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
+
+    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
+
+    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
+
+print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
+
+      % (nconf, nev, next_))
+
+print('       max covariance difference between linear extensions %.1e' % worst)
+
+
+
+def realize(E):
+
+    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
+
+    T, Z = schur(E, output='real')
+
+    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
+
+    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
+
+    if b < 0:
+
+        b, uu, ww = -b, ww, uu
+
+    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
+
+    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
+
+    return cu, cw
+
+
+
+ncut = 140
+
+a = ladder(ncut)
+
+qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
+
+edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
+
+
+
+def run_order(order, eigs, mult):
+
+    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
+
+    rho = np.zeros((ncut, ncut), complex)
+
+    rho[0, 0] = 1
+
+    for m in order:
+
+        w_, V_ = eigs[m]
+
+        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
+
+    return np.trace(rho)
+
+
+
+def bin_mult(bins, sg):
+
+    def mb(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        lo, hi = edges[bins[m]], edges[bins[m] + 1]
+
+        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
+
+        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
+
+    return mb
+
+
+
+def bin_probability(rho, eig, b, sgy):
+
+    """probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)"""
+
+    w_, V_ = eig
+
+    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
 
     in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
 
@@ -293,169 +489,3 @@ print('C4. Gapless pointer realization of the collapses (Proposition 13.31)')
 def Mret(pts, dl, scale):
 
     u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    n = len(pts)
-
-    M = np.zeros((n, n))
-
-    for k in range(n):
-
-        for l in range(n):
-
-            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))
-
-                                        * (1 + Sfun((v[k] - v[l]) / dl)))
-
-    return M
-
-
-
-def ordered_sums(pts, dl, scale, nn, eta):
-
-    """sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time
-
-    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings"""
-
-    z, wz = np.polynomial.legendre.leggauss(nn)
-
-    Zu, Zv = np.meshgrid(z, z, indexing='ij')
-
-    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()
-
-    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]
-
-    T = np.zeros((len(pts), len(pts)))
-
-    for k in range(len(pts)):
-
-        for l in range(len(pts)):
-
-            for c in range(0, len(w), 512):
-
-                du = nodes[k][0][c:c + 512, None] - nodes[l][0][None, :]
-
-                dv = nodes[k][1][c:c + 512, None] - nodes[l][1][None, :]
-
-                later = np.cosh(eta) * (du + dv) - np.sinh(eta) * (dv - du) > 0
-
-                Ev = np.where(later, -(np.sign(du) + np.sign(dv)) / 4, 0.0)
-
-                T[k, l] += w[c:c + 512] @ Ev @ w
-
-    return T
-
-
-
-def coherent_states(alphas, nc):
-
-    C = np.zeros((len(alphas), nc), complex)
-
-    C[:, 0] = np.exp(-np.abs(alphas)**2 / 2)
-
-    for n in range(1, nc):
-
-        C[:, n] = C[:, n - 1] * alphas / np.sqrt(n)
-
-    return C
-
-
-
-dp, npg = 0.12, 81
-
-pg = (np.arange(npg) - npg // 2) * dp
-
-
-
-def pointer_states(cu, cw, M, sg, chirp):
-
-    """field vector for each pair of pointer momenta after the coupling U, pointers prepared
-
-    in Gaussians of widths sg, pre-chirped by exp(i M_kk p_k^2/2) if chirp"""
-
-    P = np.stack([a.ravel() for a in np.meshgrid(pg, pg, indexing='ij')], 1)
-
-    amp = np.prod((2 * sg**2 / np.pi)**0.25 * np.exp(-sg**2 * P**2), axis=1)
-
-    ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
-
-    alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
-
-    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
-
-
-
-def chi_pointer(F, n1, n2):
-
-    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
-
-    G = F.reshape(npg, npg, -1)
-
-    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
-
-    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
-
-    return np.sum(A.conj() * B) * dp * dp
-
-
-
-def chi_sequential(order, eigs, sg, s):
-
-    def ms(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-    return run_order(order, eigs, ms)
-
-
-
-shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
-
-sg = np.array([0.8, 0.9])
-
-res = {}
-
-for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
-
-                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
-
-    R, E = geometry(pts, dl, scale)
-
-    M = Mret(pts, dl, scale)
-
-    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
-
-    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
-
-    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
-
-    r['fol'] = np.abs(T1 - T0[64]).max()
-
-    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
-
-    cu, cw = realize(E)
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    D = np.diag(1 / (4 * sg**2))
-
-    Mo = M - np.diag(np.diag(M))
-
-    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
-
-    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
-
-    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-    dev = {}
-
-    for chirp in (True, False):
-
-        F = pointer_states(cu, cw, M, sg, chirp)
-
-        C = r['C'] if chirp else r['Cfull']
-
-        dev[chirp] = max(abs(chi_pointer(F, *n)

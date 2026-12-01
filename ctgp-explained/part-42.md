@@ -1,6 +1,108 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 42 of 62 (1,800 words)
+Part 42 of 62 (1,782 words)
+
+conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
+
+channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
+
+although the joint laws of their outcomes differ.
+
+
+
+Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
+
+present Cauchy data, not physical causal locality. A smeared free-field observable can always be
+
+rewritten through the causal propagator as an observable on a single Cauchy surface, but the
+
+collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time T(x) +
+
+τ, so its physical localization is extended in time, and a fully local dynamical implementation of
+
+the center-time rule, for instance through a coupled field, has not been given; Propositions 13.29
+
+and 13.31 below examine two alternatives. Second, part (c) covers the stated class of operations. It
+
+does not show that arbitrary physically implementable interventions can be inserted without
+
+detectable effects of the ordering rule: an intervention whose region interferes, within 2τ in
+
+cosmological time, with a law collapse is ordered relative to it by the rule, and the joint
+
+statistics can then depend on that order, as in Proposition 13.23. In the realization of Proposition
+
+13.31, where the law’s collapses and the interventions are all realized by gapless pointers, no rule
+
+orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
+
+statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
+
+event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
+
+violation. By part (e), no unconditioned statistic of other operations reveals the order of law
+
+collapses among themselves, so whether these correlations induce operationally detectable signatures
+
+requires an explicit account of how collapse outcomes are recorded in accessible observables. The
+
+candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
+
+and the order effects for interfering interventions described under the second limit; neither has
+
+yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
+
+different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
+
+frame; a covariant formulation with additional background structure, here the cosmological time,
+
+which is covariant under all isometries but not Lorentz-invariant on scales where that structure
+
+matters; preferred-frame effects, which are physical consequences of such structure that single out
+
+the background frame, such as the energy–momentum injection of part (e), and which amount to
+
+measurable Lorentz violation only once an operational prediction for them is given; and superluminal
+
+signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
+
+structure and satisfies operational no-signaling for the class of interventions covered by
+
+Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
+
+arbitrary admissible interventions is open, and so is the quantitative question whether its
+
+preferred-frame effects are experimentally viable.
+
+
+
+Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
+
+Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
+
+per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
+
+the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
+
+this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
+
+momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
+
+cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
+
+the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
+
+a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
+
+for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
+
+of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
+
+needs an account of how the apparatus couples to the field, so that the injected energy–momentum
+
+appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
+
+directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
 
 which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any
 
@@ -157,125 +259,3 @@ cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix
 > τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the upper
 
 bound being absent if T_{max} = ∞. For such x, let R_x be the set of points p with |T(p) − T(x)| ≤ τ
-
-and a(T(p)) d_γ(π(p), π(x)) ≤ ℓ, which lies in M and contains the support of the smearing h_x of
-
-Candidate extension 13.27(ii).
-
-
-
-    (a) For every compact set K ⊂ M, the centers x whose sets R_x meet the causal past J⁻(K) lie in
-
-    a compact subset of M, which has finite four-volume.
-
-
-
-    (b) Let the centers form a Poisson process with intensity λ dVol_g on the region of centers.
-
-    Almost surely every compact set contains only finitely many centers, and then, for every finite
-
-    set S of centers, the set S⁻ of centers whose regions meet the causal past of the union of the
-
-    regions O_k, k ∈ S, is finite.
-
-
-
-Proof. (a) Let t_K be the largest value of T on K. The level set Σ = { T = t_0 − τ } is a Cauchy
-
-surface, because t_0 − τ > 0, and in a globally hyperbolic spacetime the intersection of the causal
-
-past of a compact set with the causal future of a Cauchy surface is compact. Hence A = J⁻(K) ∩ { T ≥
-
-t_0 − τ } is compact, and so is its projection π(A) ⊆ S. Suppose that R_x meets J⁻(K) at a point p.
-
-Then T(p) ≥ T(x) − τ > t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t_K + τ, because T increases along
-
-future-directed causal curves. The value T(p) lies in the compact interval [t_0 − τ, t_K], on which
-
-a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ gives d_γ(π(x), π(A)) ≤
-
-ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact
-
-by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the
-
-smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity
-
-measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
-
-with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
-
-that, almost surely, every compact set contains finitely many centers. For a finite set S of
-
-centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
-
-of part (a), which then contains finitely many centers. □
-
-
-
-The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
-
-on compact time intervals, and the completeness of the spatial sections. It is not claimed for
-
-arbitrary globally hyperbolic spacetimes.
-
-
-
-Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
-
-hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
-
-not, with pointers as just described.
-
-
-
-    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
-
-    propagator* from before all couplings to after them is the same unitary,
-
-
-
-        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
-
-
-
-    After the coupling, the pointer positions are
-
-
-
-        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
-
-
-
-    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
-
-    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
-
-    joint law of the readings, and the field state conditional on them, therefore do not depend on
-
-    when or in what order the pointers are read, provided that each is read after its own coupling
-
-    has ended.
-
-
-
-    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic
-
-    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝⁿ, given by
-
-
-
-        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),
-
-
-
-    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the
-
-    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_lᵀ / (4σ_l²), where Σ
-
-    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without
-
-    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-
-
-    reaction on its own reading.
-
-

@@ -1,6 +1,242 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 51 of 62 (1,785 words)
+Part 51 of 62 (1,797 words)
+
+    Physical Review, 85, 166–179; 180–193.
+
+
+
+Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
+
+    Review Letters, 59(5), 521–524.
+
+
+
+Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
+
+    apparatus. Physical Review D, 103, 025017.
+
+
+
+Bourne, C. (2006). A Future for Presentism. Oxford University Press.
+
+
+
+Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
+
+    Press.
+
+
+
+Broad, C. D. (1923). Scientific Thought. Routledge.
+
+
+
+Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
+
+    University Press.
+
+
+
+Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
+
+    gravity. Physical Review D, 51, 5600–5629.
+
+
+
+Callender, C. (2017). What Makes Time Special? Oxford University Press.
+
+
+
+Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
+
+    Wesley.
+
+
+
+Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
+
+
+
+Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
+
+    localisability of events in the presence of gravitating quantum systems. Nature Communications,
+
+    11, 2672.
+
+
+
+Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
+
+
+
+Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
+
+    2013(11), 135.
+
+
+
+Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
+
+    definite causal structure. Physical Review A, 88, 022318.
+
+
+
+Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
+
+    Society.
+
+
+
+Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
+
+    Physical Review D, 58, 116002.
+
+
+
+Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
+
+
+
+Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
+
+
+
+Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
+
+    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
+
+
+
+Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
+
+    quantum optics. Physical Review Letters, 68, 580–583.
+
+
+
+Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
+
+    in Mathematical Physics, 17, 239–260.
+
+
+
+de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
+
+    Quantum, 4, 367.
+
+
+
+de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
+
+    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
+
+    103, 085002.
+
+
+
+Dehaene, S. (2014). Consciousness and the Brain. Viking.
+
+
+
+Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
+
+    on the Present. Philosophia Verlag.
+
+
+
+Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
+
+
+
+Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
+
+    Bulletin de la Société Mathématique de France, 85, 431–458.
+
+
+
+Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
+
+    World Scientific.
+
+
+
+Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
+
+    Physical Review A, 60, 2729–2736.
+
+
+
+Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
+
+    relativistic? Proceedings of the Royal Society A, 470, 20130699.
+
+
+
+Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
+
+    148, 443–468.
+
+
+
+Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
+
+    der Wissenschaften.
+
+
+
+Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
+
+    New York Academy of Sciences, 1326, 26–41.
+
+
+
+Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
+
+    University Press.
+
+
+
+Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
+
+    International Journal of Theoretical Physics, 49, 988–1003.
+
+
+
+Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
+
+    cosmic microwave background. Physical Review D, 78, 083012.
+
+
+
+Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
+
+    29, 454–462.
+
+
+
+Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
+
+    Mathematical Physics, 378, 851–889.
+
+
+
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
+
+    11, 127–138.
+
+
+
+Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
+
+    219–225.
+
+
+
+Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
+
+
+
+Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
 
     systems. Physical Review D, 34(2), 470–491.
 
@@ -319,207 +555,3 @@ Stein, H. (1991). On relativity theory and openness of the future. Philosophy of
     147–167.
 
 
-
-Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous
-
-    alloys. Philosophical Transactions of the Royal Society A, 240(826), 599–642.
-
-
-
-Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
-
-
-
-Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
-
-    fields. Progress of Theoretical Physics, 1, 27–42.
-
-
-
-Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
-
-    Bulletin, 215, 216–242.
-
-
-
-Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
-
-    Statistical Physics, 125, 821–840.
-
-
-
-Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
-
-    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
-
-
-
-Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
-
-    Physical Review Letters, 133, 080201.
-
-
-
-Wald, R. M. (1984). General Relativity. University of Chicago Press.
-
-
-
-Wald, R. M. (1994). Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics.
-
-    University of Chicago Press.
-
-
-
-Wallace, D. (2012). The Emergent Multiverse. Oxford University Press.
-
-
-
-Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in
-
-    Relativity, 17, 4.
-
-
-
-Wiseman, H. M., & Milburn, G. J. (2010). Quantum Measurement and Control. Cambridge University
-
-    Press.
-
-
-
-Zimmerman, D. W. (2011). Presentism and the space-time manifold. In C. Callender (Ed.), The Oxford
-
-    Handbook of Philosophy of Time (pp. 163–244). Oxford University Press.
-
-
-
-Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. Reviews of
-
-    Modern Physics, 75, 715–775.
-
-
-
-Zurek, W. H. (2009). Quantum Darwinism. Nature Physics, 5, 181–188.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix A. ADM Dynamics and σ-Reparameterization (Derivations)
-
-----------------------------------------------------------------------------------------------------
-
-
-
-This appendix collects standard ADM equations and shows how CTGP's growth parameter σ can be used to
-
-reparameterize the dynamics. The presentation follows standard canonical GR notation and then adds
-
-CTGP's σ-change of variables.
-
-
-
-A.1 ADM Variables and Constraints
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-        g_{μν} → (h_{ij}, N, N^i);  K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-
-
-Hamiltonian constraint:
-
-
-
-        H = R^{(3)} + K² − K_{ij}K^{ij} − 16πG ρ = 0
-
-
-
-Momentum constraint:
-
-
-
-        H_i = ∇_j (K^j_i − δ^j_i K) − 8πG j_i = 0
-
-
-
-A.2 Dynamical Equations
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-        ∂_t h_{ij} = 2N K_{ij} + ∇_i N_j + ∇_j N_i
-
-
-
-        ∂_t K_{ij} = −∇_i ∇_j N + N( R^{(3)}_{ij} + K K_{ij} − 2K_{ik}K^k_j ) + (shift and matter terms)
-
-
-
-A.3 Cosmological Time and Its Relabelings
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
-
-induced data satisfy the ADM constraints and fix their successors under the Einstein equations. This
-
-appendix records the explicit form of the generation parameter in cosmological settings.
-
-
-
-In FLRW with a big-bang singularity, cosmological time is cosmic time: τ = t. A relabeling σ = F(t)
-
-with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity, σ
-
-= t.
-
-
-
-A.3.1 Well-Definedness, Dimensions, and Reparameterization of σ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three properties of the generation parameter are relied upon elsewhere and are stated explicitly
-
-here. The first is well-definedness. Cosmological time is defined as a supremum over all past-
-
-directed causal curves, not by integration along a chosen congruence, so no path-independence
-
-condition is required: τ(p) is well defined whenever it is finite. Its level sets are future Cauchy
-
-surfaces when τ is regular (Theorem 17.4). A rotating cosmology such as Gödel’s dust solution admits
-
-no regular cosmological time, consistent with the global hyperbolicity requirement of §6.1.
-
-
-
-The second is dimension. For the canonical choice σ = τ, σ carries dimensions of time; for other
-
-relabelings, its dimensions are those of F. The two are related monotonically, induce the same
-
-foliation, and differ only in normalization and units. Statements that σ “corresponds to”
-
-cosmological proper time are to be read in this sense.
-
-
-
-The third is reparameterization. Any strictly increasing F yields an equally admissible parameter,
-
-so σ is fixed only up to monotonic relabeling. This is harmless for every claim the framework makes,
-
-because those claims depend on the level sets of σ and the direction of ∇_μσ, both of which are
-
-relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carries no physical content.
-
-
-
-For reference, the chain from geometry to foliation is as follows: g_{μν} → causal structure → τ,
-
-the maximal elapsed proper time, defined without choice → Σ_τ, future Cauchy surfaces when τ is

@@ -1,6 +1,130 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 32 of 62 (1,795 words)
+Part 32 of 62 (1,783 words)
+
+the identification would require at least a relativistic version of the dynamics and an account of
+
+how its time parameter is fixed by the cosmological matter distribution; these are the subjects of
+
+§13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the
+
+identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in
+
+general, and Cauchy surfaces under the condition of Proposition 13.1.
+
+
+
+Q9.5 The Discrete Stages as a Coarse-Grained Description
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The discrete-stage model of Part VI is a coarse-grained description of the continuous one. With
+
+stage duration τ and λ = 1 − e^{−Λτ}, the probability of at least one hit in a stage is the same in
+
+both models. The discrete model differs in two respects: it allows at most one event per stage, and
+
+it places each event at the end of its stage. The probability of two or more hits in one stage is of
+
+order (Λτ)², so the discrete model approximates the continuous one when Λτ is small. The discrete
+
+stages are therefore not a claim that generation proceeds in jumps; they are a sampling of a
+
+continuous process, used in Part VI because finite induction makes every proof exact.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q10. CTGP’s Further Requirements (Task T5)
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Cross-frame consistency is not the whole of CTGP’s demands. A QRF-compatible single-outcome model
+
+must also satisfy definite generative ordering and generability. This section checks these and
+
+related requirements.
+
+
+
+Q10.1 Definite Generative Ordering
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 10.1 (Frame changes act within stages and commute with generation). For every admissible
+
+law, every pair of frames, and every event k, the frame-A and frame-B single-step maps G^A_k(ψ) =
+
+F^A_k W^A ψ / ‖F^A_k W^A ψ‖ and G^B_k satisfy V_{A→B} ∘ G^A_k ≐ G^B_k ∘ V_{A→B}. The stage index is
+
+unchanged by every frame change. The same holds in continuous time, with hit times unchanged.
+
+
+
+Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a
+
+fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of
+
+freedom. □
+
+
+
+The linear order of stages, and the order of events within a history, are therefore the same in
+
+every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
+
+superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
+
+should be stated plainly. The ordering is preserved because the stage or time index is a parameter
+
+on which frame changes do not act. That is an assumption of the class of models, not a derivation of
+
+definite order from more basic principles. Whether a definite order can be maintained when the
+
+reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
+
+
+
+Q10.2 Generability
+
+~~~~~~~~~~~~~~~~~~
+
+
+
+The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
+
+next state and event from the present state alone. They use no data from later stages, no final-
+
+state condition, and no global self-consistency condition, so the model is generable in exactly the
+
+sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
+
+present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
+
+on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
+
+every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
+
+explicitly allows.
+
+
+
+Q10.3 Open Future and Asymmetry
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
+
+about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
 
 probabilities over possible events; after it there is one realized event and its Had-property. This
 
@@ -263,93 +387,3 @@ states in H_{phys}, even one allowed to depend on the stage index, reproduces th
     by exactly λ/6.
 
 
-
-    (b) *With one fixed initial condition (s = 0, J = 0).* For every initial state with nonzero
-
-    amplitude on the configuration b−a = 1, c−a = 3 (N ≥ 4), the two histories of Proposition 8.1
-
-    both have nonzero probability under the law of Example 11.3, both reach the same present ray,
-
-    and their next-event distributions again differ in total variation by exactly λ/6.
-
-
-
-Proof. A kernel on present states, even a stage-dependent one, assigns the same next-event
-
-distribution to any two histories of equal length that reach the same present ray. It therefore
-
-suffices to exhibit such pairs with different next-event distributions.
-
-
-
-(a) Take the histories ω_1 = ((A,B,d), k) and ω_2 = (∅, k) with any d and any flash k. Under the
-
-law, ω_1 applies F_k at its second transition (its first event is on the pair (A,B)), and ω_2
-
-applies F″_k (its first event is ∅). The branch products M_1 = F_k W F_{(A,B,d)} W and M_2 = F″_k W
-
-F_∅ W are invertible, because for s > 0 every Kraus operator of either instrument is invertible
-
-(w(r) > 0 for all r and λ < 1). Define the initial rays [M_1^{−1} Φ] and [M_2^{−1} Φ]. Running each
-
-history from its initial ray returns a vector proportional to Φ, and each transition has nonzero
-
-probability because invertible operators annihilate no nonzero vector. At the present stage, ω_1
-
-calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state with separations x, y, and
-
-y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
-
-w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is the
-
-corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over the
-
-three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
-
-variation distance is λ/6.
-
-
-
-(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
-
-Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
-
-P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
-
-basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
-
-applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
-
-multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
-
-the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
-
-projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
-
-unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
-
-3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
-
-have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
-
-y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
-
-state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
-
-by λ/6. □
-
-
-
-The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
-
-parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
-
-at the same present ray with nonzero probability, and the next-event distributions differ in total
-
-variation by 0.1000 = λ/6.
-
-
-
-Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
-
-law depends on a past fact that the present state does not carry, so it is not a Markov kernel on

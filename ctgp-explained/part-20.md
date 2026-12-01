@@ -1,6 +1,106 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 20 of 62 (1,798 words)
+Part 20 of 62 (1,788 words)
+
+its succession of aeons, and various quantum gravity proposals also treat cosmic history
+
+dynamically, albeit with different formal structures. CTGP aligns with these process-oriented
+
+approaches in emphasizing the generative character of physical reality while providing a precise
+
+formal framework grounded in standard general relativity.
+
+
+
+15.4 The Distinguishing Integration of CTGP
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The distinguishing feature of CTGP lies in its integration of three elements that are typically
+
+treated separately in the existing literature. First, a generation parameter grounded in
+
+relativistic causal structure: CTGP identifies the growth parameter with cosmological time, fixed by
+
+the spacetime’s causal and metric structure and encoded in a constrained action. Second, a temporal
+
+ordering that is observationally accessible: in FLRW the level sets of cosmological time are the
+
+surfaces of constant cosmic time, so the generation parameter is realized by a quantity cosmology
+
+already measures, without introducing a preferred frame beyond what is already present in standard
+
+cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
+
+records embedded in successive present states provides a precise mechanism for how the past remains
+
+accessible despite no longer existing as an independent spacetime region. Together these components
+
+provide a framework in which temporal passage, causal structure, and cosmic expansion are treated as
+
+aspects of a single underlying generative process rather than as separate explananda requiring
+
+separate theoretical treatments.
+
+
+
+CTGP is compatible with all of these, and explicitly incorporates their formal resources where
+
+appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
+
+gravity growth models describe the growth of causal relations — the addition of ordered pairs of
+
+events, the extension of the causal partial order. CTGP adds to this an account of where experience
+
+occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
+
+causal structure: within CTGP, the currently generated physical state is the ontological locus of
+
+physically instantiated conscious experience. Known biological experiences depend on physical
+
+processes, including the neural mechanisms responsible for sensation, internally generated imagery,
+
+cognition, and awareness. Dreams and mental imagery do not require ongoing external sensory
+
+stimulation, but they nevertheless involve physical neural activity. Insofar as qualia are
+
+physically instantiated, their occurrence belongs to the physical reality that exists at the
+
+corresponding generative stage, so the experiences occurring now belong to the currently generated
+
+state. Earlier conscious experiences genuinely occurred when their respective stages were present,
+
+but those earlier experiential states no longer exist as currently occurring experiences. The
+
+systems that underwent them may still exist, since a system can persist while its earlier states do
+
+not (§5.2.2), and present conscious systems may bear physical records and other consequences of
+
+earlier experiences without those earlier experiences themselves remaining instantiated. The past is
+
+therefore what actually occurred during earlier stages, not a collection of experiences that must
+
+still exist for their occurrence to remain true, and that an experience occurred does not depend on
+
+whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
+
+temporal ontology together with the physical instantiation of the experiences concerned. It does not
+
+depend on settling whether nonphysical forms of consciousness are possible, and it does not by
+
+itself establish that every possible experience is physical. This connects physics and phenomenology
+
+in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
+
+frameworks describe how causal structure grows, while CTGP also specifies where, within that
+
+structure, physically instantiated experience occurs. It does not explain why physically
+
+instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
+
+framework solves neither the hard problem nor the mapping problem, and the core ontology does not
 
 depend on it.
 
@@ -215,99 +315,3 @@ p itself lies in M(σ). Thus the generated domain is causally closed with respec
 hypersurface.
 
 
-
-Sketch of proof. In globally hyperbolic spacetimes, each inextendible causal curve intersects each
-
-Cauchy surface exactly once. For p on Σ_σ, any point q ≠ p in J⁻(p) lies on Σ_{σ′} for some σ′ < σ,
-
-since distinct points of a level set of a time function cannot be causally related; hence q ∈ M(σ).
-
-□
-
-
-
-Proposition 17.2 (Well-posed local growth). Let Σ be a smooth spacelike hypersurface carrying ADM
-
-initial data (h_{ij}, K_{ij}, matter data) that satisfy the Hamiltonian and momentum constraints and
-
-are of sufficient regularity (smooth data, or data of the finite Sobolev regularity required by the
-
-local existence theorems), and let the matter fields obey equations for which the coupled
-
-Einstein–matter system has a well-posed Cauchy problem, as minimally coupled scalar and Maxwell
-
-fields do. Then the Einstein–matter equations determine a development of the data in a neighborhood
-
-of Σ, unique up to diffeomorphism, and a maximal globally hyperbolic development in which Σ is a
-
-Cauchy surface, unique up to isometry (Choquet-Bruhat and Geroch 1969). Where τ is differentiable
-
-and its maximizing geodesics form a single-valued congruence, the level sets Σ_σ are smooth
-
-spacelike hypersurfaces and the proposition applies to them directly. A level set with corners
-
-(§6.1) does not satisfy the smoothness hypothesis, and the proposition does not apply to it as it
-
-stands. The development can still be computed in a smooth foliation (§8), but the stronger statement
-
-that the data on a cornered level set by themselves determine its future domain of dependence would
-
-require an initial-value formulation for nonsmooth hypersurfaces, which is not established here. The
-
-temporal ordering implicit in this initial-value structure is inherited from the causal structure of
-
-spacetime itself.
-
-
-
-Corollary 17.3 (No future boundary dependence). The development depends on initial data and
-
-dynamical equations, not on boundary conditions at σ′ > σ. CTGP interprets this as supporting non-
-
-teleological generation: the future is not consulted.
-
-
-
-Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
-
-past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
-
-along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
-
-a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
-
-every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
-
-(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
-
-geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
-
-is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
-
-
-
-Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
-
-nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
-
-causal curve passes beyond it (§6.1). In universes containing black holes, later level sets are
-
-therefore future Cauchy surfaces without being Cauchy surfaces. On the geometric side, generation
-
-needs only the future Cauchy property; that the data on a level set fix their successors is the
-
-separate dynamical requirement of generability (§12.2).
-
-
-
-Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
-
-then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
-
-surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
-
-cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
-
-alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
-
-(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently

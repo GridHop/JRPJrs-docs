@@ -1,6 +1,114 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 40 of 62 (1,800 words)
+Part 40 of 62 (1,797 words)
+
+Proposition 13.23 (The order of interfering collapses matters). Let h_1 and h_2 be real test
+
+functions, σ_1, σ_2 > 0, and ρ a state in which φ(h_1) and φ(h_2) have finite variances V_1 and V_2.
+
+Apply Gaussian collapses of φ(h_1) and φ(h_2) to ρ in either order. If collapse 1 is applied first,
+
+the outcomes have variances V_1 + σ_1² and V_2 + σ_2² + E(h_1, h_2)²/(4σ_1²). If collapse 2 is
+
+applied first, the outcomes have variances V_1 + σ_1² + E(h_1, h_2)²/(4σ_2²) and V_2 + σ_2². Hence,
+
+whenever E(h_1, h_2) ≠ 0, the two orders give different joint laws, for every such state.
+
+
+
+Proof. Each outcome is the Born-rule value of the collapsed observable in the state at its collapse,
+
+plus independent Gaussian noise of variance σ_k² (Proposition 13.15(a)). If collapse 1 comes first,
+
+its unread effect on the second outcome is the random kick of Proposition 13.15(b). Since
+
+e^{itφ(h₁)} φ(h_2) e^{−itφ(h₁)} = φ(h_2) − t E(h_1, h_2), the distribution of φ(h_2) after the kick
+
+is that of its value in ρ shifted by −t E(h_1, h_2), with t independent of the state, of mean zero
+
+and of variance 1/(4σ_1²). The mean is unchanged and the variance grows by E(h_1, h_2)²/(4σ_1²). The
+
+other order is symmetric. □
+
+
+
+Proposition 13.24 (No Lorentz-invariant law for random smearings). On four-dimensional Minkowski
+
+space, with a free field of mass m ≥ 0, or in any dimension with m > 0, let x be a point and μ a
+
+Borel probability measure on the set of real test functions h with Eh ≠ 0. Then μ is not invariant
+
+under the Lorentz transformations about x. In particular, no single test function with Eh ≠ 0 is
+
+invariant under them.
+
+
+
+Proof. By Proposition 13.16(c), and its analogue in other dimensions for m > 0, the unit vector u(h)
+
+= ΔP(h)/(ΔP(h) · ΔP(h))^{1/2} is a continuous, Lorentz-equivariant map into the hyperboloid H³ of
+
+future-directed unit timelike vectors, and it is unaffected by translating h. If μ were invariant,
+
+its image under u would be a Lorentz-invariant probability measure ν on H³. Choose R with ν(K) >
+
+1/2, where K is the closed hyperbolic ball of radius R about a unit vector e. A boost of rapidity
+
+greater than 2R carries K onto the ball of radius R about a point at hyperbolic distance greater
+
+than 2R from e, which is disjoint from K. By invariance it also has measure greater than 1/2, so the
+
+total measure would exceed 1. □
+
+
+
+The hypothesis on dimension and mass excludes one genuine exception. For a massless field in 1 + 1
+
+dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
+
+map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
+
+class it states: point-centered smearings of a free field, drawn from a law attached to the center.
+
+It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
+
+Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
+
+this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
+
+
+
+What the obstructions teach. Randomizing the locations does not by itself yield a covariant
+
+spontaneous-collapse law. The construction holds exactly on every admissible configuration (Theorem
+
+13.21). It fails in two precise places. First, admissibility is lost in large volumes (Proposition
+
+13.22), and the order of interfering collapses then has physical consequences (Proposition 13.23).
+
+Second, no Lorentz-invariant law for the smearing of a free field at a center exists (Proposition
+
+13.24). A point process with a covariant law therefore does not supply covariant extended events.
+
+Each available repair adds structure at each event, and the structure should be named.
+
+
+
+Remark 13.25 (Repairs and their costs).
+
+
+
+    (i) *A background frame.* Translates of a fixed smearing are covariant under translations, and
+
+    under whatever rotations leave the smearing invariant, but not under boosts. By Campbell’s
+
+    formula, the expected energy–momentum injected by the collapses centered in D is then λ Vol(D)
+
+    ΔP(h). It is finite, and it is a fixed future-directed four-vector whose rest frame is a
+
+    preferred frame for the energy injection.
+
+
 
     (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
 
@@ -185,111 +293,3 @@ T(x)| ≤ τ }.
 Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has T ≤
 
 T(x_i) + τ < T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write vectors as
-
-a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
-
-O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
-
-meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
-
-−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
-
-a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
-
-contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
-
-− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
-
-A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
-
-regions is one-way, and the causal order is the transitive closure of these relations, so it
-
-increases the time of the centers. □
-
-
-
-Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
-
-spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
-
-the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
-
-of §13.6. The candidate is stated for this class only. For other spacetimes with regular
-
-cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
-
-
-
-    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
-
-    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
-
-    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
-
-    every collapse region lies in the spacetime.
-
-
-
-    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
-
-    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
-
-    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
-
-    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
-
-    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
-
-    from the big bang and the support lies within a normal neighborhood of the worldline in every
-
-    level set it meets, that is, inside the injectivity radius of those level sets, which is
-
-    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
-
-    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
-
-    can fail to be smooth at cut points, which this choice excludes.
-
-
-
-    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
-
-    zero.
-
-
-
-    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
-
-    13.12).
-
-
-
-The parameters are λ, τ, ℓ, σ, c, and t_0.
-
-
-
-Proposition 13.28 (Properties of the candidate extension).
-
-
-
-    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
-
-    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
-
-    dynamics on the full Poisson configuration space of any domain of finite four-volume.
-
-
-
-    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
-
-    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
-
-    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
-
-    admissible configuration, and the candidate extends it to the remaining configurations.
-
-
-
-    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
-
-    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus

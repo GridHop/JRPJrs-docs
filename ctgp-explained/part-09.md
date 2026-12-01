@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 62 (1,795 words)
+Part 09 of 62 (1,790 words)
+
+foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
+
+generative ordering represented by σ constitutes the minimal lawful structure required for the
 
 succession of physical states. In the emergent geometric regime, this primitive ordering admits
 
@@ -307,7 +311,3 @@ regions of zero mean curvature need not join into a single surface, and whether 
 Cauchy surface exists is open; the existence and uniqueness theorems for such surfaces assume
 
 conditions — compact Cauchy surfaces, symmetries, or energy conditions — that a bounce typically
-
-violates. Third, a cyclic universe has many surfaces of zero mean curvature, and an emergent
-
-universe with an Einstein-static past has zero mean curvature on every slice, so neither supplies a

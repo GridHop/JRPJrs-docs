@@ -1,6 +1,84 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 47 of 67 (1,790 words)
+Part 47 of 67 (1,793 words)
+
+is the retarded fundamental solution of the field equation, and the sign is fixed by the convention
+
+for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.
+
+For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{xₖ} and regions O_k, set
+
+Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the
+
+causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a
+
+pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled
+
+to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k
+
+obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the
+
+readings; whether the readings are definite events is a separate question, taken up after its proof.
+
+Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the
+
+state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to
+
+cancel the pointer’s back-reaction on its own reading.
+
+
+
+The following lemma supplies the geometric input for infinite configurations of centers.
+
+
+
+Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang
+
+singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and
+
+positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
+
+cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and t_0
+
+> τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the upper
+
+bound being absent if T_{max} = ∞. For such x, let R_x be the set of points p with |T(p) − T(x)| ≤ τ
+
+and a(T(p)) d_γ(π(p), π(x)) ≤ ℓ, which lies in M and contains the support of the smearing h_x of
+
+Candidate extension 13.27(ii).
+
+
+
+    (a) For every compact set K ⊂ M, the centers x whose sets R_x meet the causal past J⁻(K) lie in
+
+    a compact subset of M, which has finite four-volume.
+
+
+
+    (b) Let the centers form a Poisson process with intensity λ dVol_g on the region of centers.
+
+    Almost surely every compact set contains only finitely many centers, and then, for every finite
+
+    set S of centers, the set S⁻ of centers whose regions meet the causal past of the union of the
+
+    regions O_k, k ∈ S, is finite.
+
+
+
+Proof. (a) Let t_K be the largest value of T on K. The level set Σ = { T = t_0 − τ } is a Cauchy
+
+surface, because t_0 − τ > 0, and in a globally hyperbolic spacetime the intersection of the causal
+
+past of a compact set with the causal future of a Cauchy surface is compact. Hence A = J⁻(K) ∩ { T ≥
+
+t_0 − τ } is compact, and so is its projection π(A) ⊆ S. Suppose that R_x meets J⁻(K) at a point p.
+
+Then T(p) ≥ T(x) − τ > t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t_K + τ, because T increases along
+
+future-directed causal curves. The value T(p) lies in the compact interval [t_0 − τ, t_K], on which
+
+a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ gives d_γ(π(x), π(A)) ≤
 
 ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact
 
@@ -193,73 +271,3 @@ not, with pointers as just described.
     On spatially flat or open FLRW spacetimes, infinitely many pointers begin in every slab of
 
     cosmological time, and a complete stochastic dynamics for a present state containing them is not
-
-    constructed here; for these spacetimes part (f) supplies the law of the records only.
-
-
-
-Proof. (a) The coupling commutes with every p_k, so the momenta are conserved, and in their joint
-
-spectral representation the field is driven, for each value of the momenta, by the classical source
-
-j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
-
-picture propagator through the support of the source is W(−j) times the phase exp(−(i/2) E_{ret}(j,
-
-j)). To see this, order the coupling by a Cauchy time function and split j into pieces j_1, …, j_N
-
-supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections that vanish as
-
-the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2) Σ_{a>b} E(j_a,
-
-j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not meet the causal
-
-future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and E(j_a, j_b) = E_{ret}(j_a, j_b). The
-
-phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs are refined, the terms with a = b
-
-vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l does not refer to the time
-
-function. Since U is unitary and the q_k commute, so do the U† q_k U. To compute them, conjugate q_k
-
-first by the phase factor, which adds Σ_l Θ_{kl} p_l with Θ = (Γ + Γᵀ)/2, and then by exp(−i Σ_l p_l
-
-φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the commutator series terminating because E is a
-
-number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the coupling of pointer k has ended, the
-
-interaction density no longer contains p_k, so it commutes with q_k, and measuring q_k then has the
-
-same effect as measuring it at the end. (b) Because exp(−iΓ_{kk} p_k²/2) q_k exp(iΓ_{kk} p_k²/2) =
-
-q_k − Γ_{kk} p_k, expectations in the pre-chirped states equal expectations in the states η_k with
-
-q_k replaced by q_k − Γ_{kk} p_k. The readings thus become q_k + φ(h_k) + Σ_{l≠k} Γ_{kl} p_l in the
-
-state ω ⊗ η_1 ⊗ ⋯ ⊗ η_n. Then Σ_k s_k y_k corresponds to φ(Σ_k s_k h_k) + Σ_l (s_l q_l + b_l p_l), a
-
-sum of commuting terms, and for the Gaussian η_l, ⟨exp(i(s q_l + b p_l))⟩ = exp(−½ (s² σ_l² +
-
-b²/(4σ_l²))). The covariance is the quadratic term in s of the logarithm. Without the pre-chirp, the
-
-term Γ_{kk} p_k remains in the k-th reading. (c) In the momentum representation of the pointers, U
-
-acts for each value of the momenta as a phase times exp(−i Σ_k p_k φ(h_k)), which is the product of
-
-the single kicks exp(−i p_k φ(h_k)) up to a phase. Tracing out the pointers integrates over the
-
-momenta with the density Π_k |η̂_k(p_k)|², where η̂_k is the momentum-space wave function of η_k;
-
-the pre-chirp does not change this density. Each factor is the kick density γ of Proposition
-
-13.15(b) with σ = σ_k, so the unread channel is the composition of the unread Gaussian collapses,
-
-which commute (proof of Proposition 13.28(e)). Proposition 13.16 gives the energy–momentum. (d) A
-
-Gaussian collapse of φ(h_k) with width σ_k is the instrument obtained from an unchirped pointer by
-
-the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: its Kraus operator for
-
-the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
-
-applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,

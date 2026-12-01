@@ -1,6 +1,100 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 67 (1,794 words)
+Part 37 of 67 (1,783 words)
+
+test case. A genuine failure must be one for which no forward formulation on the admissible present
+
+physical states exists.
+
+
+
+Example 11.3 (A QRF-covariant, history-dependent law). Fix the physical state space H_{phys} of Part
+
+VII and a width s ≥ 0, where s = 0 denotes the sharp limit. Besides the flash instrument {F_k} of
+
+§7.2, which chooses each pair with weight 1/3, let {F″_k} be the instrument with the same flashes
+
+but pair weights q_{AB} = 1/2, q_{AC} = q_{BC} = 1/4:
+
+
+
+        F″_∅ = √(1−λ) · 1,     F″_{(i,j,d)} = √(λ q_{ij}) · Σ_r √(w(r−d)) P_{ij}(r).
+
+
+
+Completeness holds because the weights sum to 1. Define a law that applies {F_k} at the first
+
+transition and, at every later transition, applies {F_k} if the first event was a flash on the pair
+
+(A, B), and {F″_k} otherwise. Both instruments are invariant and the rule consults only an invariant
+
+event label, so the law is QRF-covariant; it is single-outcome; and each history carries a well-
+
+defined truth profile.
+
+
+
+The law is not generable on H_{phys} if two histories of the same length reach the same present ray
+
+while calling for different next-event distributions. Two versions of this claim should be
+
+distinguished: one across possible initial conditions, and one for a single fixed initial condition.
+
+Both hold, and the next proposition proves each by explicit construction.
+
+
+
+Proposition 11.4 (The history-dependent law is not generable on H_{phys}). No kernel on present
+
+states in H_{phys}, even one allowed to depend on the stage index, reproduces the law of Example
+
+11.3. Specifically:
+
+
+
+    (a) *Across initial conditions (s > 0).* For every present ray of the form [Φ] with W Φ =
+
+    R_A^{−1}|x, y⟩, there are two histories of length 2, with different initial rays, that both
+
+    reach [Φ] with nonzero probability and whose next-event distributions differ in total variation
+
+    by exactly λ/6.
+
+
+
+    (b) *With one fixed initial condition (s = 0, J = 0).* For every initial state with nonzero
+
+    amplitude on the configuration b−a = 1, c−a = 3 (N ≥ 4), the two histories of Proposition 8.1
+
+    both have nonzero probability under the law of Example 11.3, both reach the same present ray,
+
+    and their next-event distributions again differ in total variation by exactly λ/6.
+
+
+
+Proof. A kernel on present states, even a stage-dependent one, assigns the same next-event
+
+distribution to any two histories of equal length that reach the same present ray. It therefore
+
+suffices to exhibit such pairs with different next-event distributions.
+
+
+
+(a) Take the histories ω_1 = ((A,B,d), k) and ω_2 = (∅, k) with any d and any flash k. Under the
+
+law, ω_1 applies F_k at its second transition (its first event is on the pair (A,B)), and ω_2
+
+applies F″_k (its first event is ∅). The branch products M_1 = F_k W F_{(A,B,d)} W and M_2 = F″_k W
+
+F_∅ W are invertible, because for s > 0 every Kraus operator of either instrument is invertible
+
+(w(r) > 0 for all r and λ < 1). Define the initial rays [M_1^{−1} Φ] and [M_2^{−1} Φ]. Running each
+
+history from its initial ray returns a vector proportional to Φ, and each transition has nonzero
+
+probability because invertible operators annihilate no nonzero vector. At the present stage, ω_1
+
+calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state with separations x, y, and
 
 y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
 
@@ -241,147 +335,3 @@ Q12.2 The Criterion
 Write the ontological state at a generative stage σ as Ω_σ = (S_σ, L_σ), with S_σ the complete
 
 physically instantiated state and L_σ its primitive past-tensed truth profile. A physical extension
-
-must supply a forward transition law K_{σ,σ′}(S_σ, dS′ de) for σ′ > σ, where e denotes the realized
-
-event data of the transition.
-
-
-
-Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-admissible on a
-
-specified domain if it has a formulation with the following features.
-
-
-
-    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a
-
-    generative ordering.
-
-
-
-    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition
-
-    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ < σ′ < σ″, with integration over intermediate
-
-    states and concatenation of event data.
-
-
-
-    (A3) *One realized history.* A single realized sample path of events in each branch domain, with
-
-    the truth profile updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).
-
-
-
-    (A4) *No indispensable future input.* No independent future boundary condition is required, in
-
-    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically
-
-    equivalent forward formulation exists (compare §11).
-
-
-
-    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).
-
-
-
-    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations
-
-    preserve the probabilities and the identities of realized physical events.
-
-
-
-    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic
-
-    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of
-
-    regular cosmological time.
-
-
-
-Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal
-
-input absent from the complete physical state.
-
-
-
-Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-
-
-gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible
-
-with quantum physics into a list of precise mathematical obligations.
-
-
-
-Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and
-
-continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
-
-§3; (A7) is vacuous on their domain, which contains no classical spacetime.
-
-
-
-Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
-
-discrete time, composition is the product of one-step kernels; in continuous time it follows from
-
-the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
-
-Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
-
-Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
-
-
-
-Q12.3 Three Levels of Compatibility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
-
-in this Part.
-
-
-
-Level        | What has been established
-
--------------+----------------------------------------------------------------------------
-
-Conceptual   | No identified logical contradiction under specified assumptions
-
-Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
-
-Physical     | The model reproduces the required observations and survives empirical tests
-
-
-
-Table Q3. Three levels of compatibility.
-
-
-
-The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
-
-does not establish physical compatibility, and a mathematically consistent model can be physically
-
-inadequate. The results below for the relativistic, temporal, and gravitational directions are of
-
-three kinds: finite-dimensional theorems that are analogues of the required results, conditional
-
-propositions, and open targets.
-
-
-
-Q12.4 Ontology Versus Implementation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
-
-theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
-
-different physical mechanisms. They are therefore candidate realizations to be investigated, not

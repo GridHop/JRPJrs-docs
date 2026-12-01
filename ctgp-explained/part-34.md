@@ -1,20 +1,164 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 34 of 62 (1,796 words)
+Part 34 of 62 (1,787 words)
+
+Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
+
+discrete time, composition is the product of one-step kernels; in continuous time it follows from
+
+the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
+
+Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
+
+Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
+
+
+
+Q12.3 Three Levels of Compatibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
+
+in this Part.
+
+
+
+Level        | What has been established
+
+-------------+----------------------------------------------------------------------------
+
+Conceptual   | No identified logical contradiction under specified assumptions
+
+Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
+
+Physical     | The model reproduces the required observations and survives empirical tests
+
+
+
+Table Q3. Three levels of compatibility.
+
+
+
+The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
+
+does not establish physical compatibility, and a mathematically consistent model can be physically
+
+inadequate. The results below for the relativistic, temporal, and gravitational directions are of
+
+three kinds: finite-dimensional theorems that are analogues of the required results, conditional
+
+propositions, and open targets.
+
+
+
+Q12.4 Ontology Versus Implementation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
+
+theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
+
+different physical mechanisms. They are therefore candidate realizations to be investigated, not
+
+components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
+
+chosen because every claim about it can be proved.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q13. Relativistic Quantum Fields: Realized-History Consistency
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q13.1 Background Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
+
+g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
+
+p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
+
+
+
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
+
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
+
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
+
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
+
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
+
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
+
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
+
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
+
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
+
+they are.
+
+
+
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
+
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
+
+contains points at which T > a.
+
+
+
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
+
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
+
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
+
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
+
+its points, and extend it to the past to an inextendible causal curve. Because T is strictly
+
+increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
+
+it). The curve never meets S_a, so S_a is not a Cauchy surface. □
+
+
 
 In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
 
 time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
 
-singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
+spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and
 
-met by it. In universes containing black holes, later level sets can therefore be future Cauchy
+level sets beyond that bound are not met by it. In universes containing such black holes, later
 
-surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
+level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve
 
-accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
+that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal
 
-property as the general statement.
+past contains the entire exterior, so the curve meets every later level set despite its finite
+
+length (Parts I–IV, §9.4.1). Any CTGP claim that the present is a Cauchy surface should accordingly
+
+be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy property as the
+
+general statement.
 
 
 
@@ -195,127 +339,3 @@ from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set
 extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives
 
 independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using
-
-completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply
-
-(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of
-
-α_I. □
-
-
-
-Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In
-
-a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.
-
-Then every event proposition about any order ideal has the same probability whether computed along
-
-λ* or along any other foliation. The realized assignment α is a single object, which different
-
-foliations merely order differently; once the truth profile indexes events by slot rather than by
-
-stage number, the complete profile after the whole region has been generated is the same set of
-
-propositions whichever foliation is taken as generative.
-
-
-
-Proof. Theorem 13.4(a)–(b). □
-
-
-
-Corollary 13.5 is established for finite event structures under the stated locality assumption, not
-
-for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s
-
-observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the
-
-commutation assumption of Definition 13.3, the choice of generative foliation has no empirical
-
-signature, and a single realized history can be represented on any family of hypersurfaces without
-
-multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense
-
-of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.
-
-
-
-Foliation-independent probabilities do not by themselves establish that any foliation is
-
-ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically
-
-invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
-
-interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological
-
-reading of description orbits.
-
-
-
-The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
-
-arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
-
-assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
-
-instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
-
-But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
-
-commute, the two orders assign history measures that differ by total-variation distance 0.165.
-
-
-
-Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
-
-statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
-
-designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
-
-spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
-
-relevant causal order. For idealized point-like slots it is. For extended regions, however, the
-
-transitive closure of “overlaps the causal future of” can relate two regions that are in fact
-
-spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
-
-1993). A relativistic version of the theorem therefore needs a measurement framework in which
-
-operations localized in regions respect relativistic causality; frameworks of this kind exist in
-
-algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
-
-theorem is an analogue of the relativistic result, not that result itself.
-
-
-
-The relativistic target can now be stated precisely.
-
-
-
-Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
-
-outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
-
-completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
-
-events between hypersurfaces, establish: (i) existence and normalization of the event-history
-
-measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
-
-spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
-
-restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
-
-realization. Then prove that the probability of every common event-history proposition is
-
-independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
-
-profile updates consistently from the realized history.
-
-
-
-Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
-
-(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes

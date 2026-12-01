@@ -1,6 +1,14 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 67 (1,800 words)
+Part 12 of 67 (1,792 words)
+
+Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
+
+
+
+        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
+
+
 
 That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
 
@@ -329,7 +337,3 @@ fact stated twice. In the emergent geometric regime, where σ is a monotone rela
 cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
 
 emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
-
-time. What does not follow from equality of σ is equality of proper time, which differs between
-
-worldlines under relative motion and differing gravitational conditions; synchronization in any

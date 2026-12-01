@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 62 (1,796 words)
+Part 10 of 62 (1,790 words)
+
+violates. Third, a cyclic universe has many surfaces of zero mean curvature, and an emergent
+
+universe with an Einstein-static past has zero mean curvature on every slice, so neither supplies a
 
 distinguished S. These cases remain outside the present continuum representative. As before, the
 
@@ -355,13 +359,3 @@ principle. The two regimes and their respective formal machinery are distinguish
 
 
 The transition between regimes is not a discontinuity but a crossover parameterized by the
-
-dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
-
-a density-dependent suppression factor α(ρ) on the GR Lagrangian:
-
-
-
-        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-

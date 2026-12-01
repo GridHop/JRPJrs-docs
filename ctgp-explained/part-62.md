@@ -1,6 +1,202 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 62 of 62 (719 words)
+Part 62 of 62 (1,446 words)
+
+   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = 0.2334, E(h_c1, h_y) = 0.2334,
+
+       E(h_c1, h_c2) = 1.2221, E(h_j, h_y) = 0.0
+
+       cutoff 36: Gaussian c1: change of the target law by a kick at j 1.6e-15,
+
+       by a collapse at j 1.1e-16; target law sums to 1.000000000000
+
+       unsharp Lueders instrument at j (not Weyl-diagonal): change 2.8e-16
+
+       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
+
+       cutoff 44: Gaussian c1: change of the target law by a kick at j 8.9e-16,
+
+       by a collapse at j 1.1e-16; target law sums to 1.000000000000
+
+       unsharp Lueders instrument at j (not Weyl-diagonal): change 1.1e-16
+
+       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
+
+C4. Gapless pointer realization of the collapses (Proposition 13.31)
+
+   (a) E = Gamma - Gamma^T: max dev 2.2e-16 (overlapping pair), 0.0e+00 (one-way pair)
+
+       overlapping pair: Gamma_12 = -0.060881, Gamma_21 = -1.160022, Gamma_11 = Gamma_22 = -0.500000
+
+       phase of the time-ordered product, two foliations (relative rapidity 0.6):
+
+       max difference 0.0e+00 and 0.0e+00;
+
+       deviation from Gamma, 32 and 64 nodes per axis: 2.8e-02, 9.0e-03 (overlapping),
+
+       1.9e-03, 4.8e-04 (one-way)
+
+   (b) overlapping pair, explicit pointers, characteristic function vs closed form:
+
+       pre-chirped pointers 7.3e-14; without the pre-chirp, full Gamma, 2.0e-13
+
+   (c) unread field channel vs two Gaussian collapse channels: max dev 1.7e-14;
+
+       trace 1.000000000000
+
+   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct
+
+       characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00
+
+       overlapping pair, pointer law minus the law of collapses in centre-time order:
+
+       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
+
+       direct characteristic functions differ by up to 0.0049
+
+
+
+QC.2 Two Ideal Clocks
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
+
+# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
+
+# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with
+
+# H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.
+
+import numpy as np
+
+from scipy.linalg import expm
+
+
+
+sx = np.array([[0, 1], [1, 0]], complex)
+
+sy = np.array([[0, -1j], [1j, 0]])
+
+sz = np.diag([1.0, -1.0]).astype(complex)
+
+P1 = np.diag([0.0, 1.0]).astype(complex)
+
+I2 = np.eye(2)
+
+kron = np.kron
+
+bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+
+
+
+ds, s0, s1 = 0.01, -2.5, 7.0
+
+sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)
+
+mids = sgrid[:-1] + ds / 2
+
+
+
+def pulse(area):
+
+    """switching function supported in [0, 1]; its midpoint sum on the grid equals area"""
+
+    g = lambda s: bump((s - 0.5) / 0.5)
+
+    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds
+
+    return lambda s: area * g(s) / norm
+
+
+
+def propagate(Hfun):
+
+    """U(s) from s0 at every grid point"""
+
+    U = np.eye(4, dtype=complex)
+
+    out = [U]
+
+    for m in mids:
+
+        U = expm(-1j * ds * Hfun(m)) @ U
+
+        out.append(U)
+
+    return out
+
+
+
+at = lambda s: int(round((s - s0) / ds))
+
+rng = np.random.default_rng(5)
+
+
+
+def system_state():
+
+    v = rng.normal(size=2) + 1j * rng.normal(size=2)
+
+    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0>
+
+
+
+def packets(centres, width, states):
+
+    """chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states"""
+
+    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)
+
+    chi = np.zeros((len(Ds), 4), complex)
+
+    for c, st in zip(centres, states):
+
+        chi += bump((Ds - c) / width)[:, None] * st[None, :]
+
+    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)
+
+    keep = np.abs(chi).sum(1) > 0
+
+    return Ds[keep], chi[keep]
+
+
+
+print('Case 1: one record written by an interaction keyed to clock A')
+
+HS = kron(0.35 * sz, I2)
+
+V1 = kron(P1, sx) + 0.6 * kron(sx, I2)
+
+g1 = pulse(np.pi / 2)
+
+Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here
+
+E = kron(I2, P1)                                           # the record reads 1
+
+Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])
+
+sstar = 1.0
+
+O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c
+
+P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds
+
+
+
+def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2
+
+    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds
+
+
+
+def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2
+
+    return sum(np.linalg.norm(E @ Us[at(taup + D)] @ c)**2 for D, c in zip(Ds, chi)) * ds
+
+
 
 print('   offsets Delta in [%.2f, %.2f]; interaction in A-time [0, 1]' % (Ds.min(), Ds.max()))
 

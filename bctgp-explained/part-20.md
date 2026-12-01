@@ -1,6 +1,120 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 67 (1,788 words)
+Part 20 of 67 (1,791 words)
+
+extension of CTGP that would give the generation flow independent dynamics. The two halves of this
+
+claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
+
+it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
+
+results above bear on the first half, not the second, and no measurement of local physics could bear
+
+on the second.
+
+
+
+12.4 Operational Locatability of the Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generative present is not a posit beyond the reach of measurement. The universe contains nearly
+
+universal reference structures through which it becomes measurable: the CMB, the most comprehensive
+
+cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
+
+redshift and motion across cosmological distances (since reionization carried mainly by neutral
+
+hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
+
+observable. Any observer can determine the cosmic time of their own stage from the local CMB
+
+temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
+
+cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
+
+stage of the cosmic present am I in” therefore has an operational answer, and the correction it
+
+requires can be computed in practice: for SN1987A the difference between the cosmological-time
+
+placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
+
+(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
+
+discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
+
+their own present real is guaranteed under both readings, since every observation occurs at the
+
+observer’s stage; it therefore confirms physical instantiation without bearing on ontological
+
+exclusivity.
+
+
+
+12.5 Summary of Empirical Standing
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Level                 | Claim                                | Empirical status
+
+----------------------+--------------------------------------+--------------------------------------
+
+Ontology              | Only the present exists              | Not observable (Proposition 12.1)
+
+
+
+Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
+
+                      | the present (entailed by CTGP,       | consistent with current physics
+
+                      | merely permitted by eternalism)      | (§12.2)
+
+
+
+Physical realization  | Generation law, couplings, and       | Ordinary empirical hypotheses;
+
+                      | signatures of σ                      | density-weighted forms excluded (§11)
+
+
+
+Three outcomes are possible for any physical realization of CTGP. If the added physics fails, as
+
+density-weighted generation does, that refutes the realization, not the ontology. If the added
+
+physics succeeds but is observationally equivalent to its rivals, CTGP is a physically coherent
+
+formulation of presentism without experimental discrimination. If it succeeds and yields
+
+observations its rivals do not naturally reproduce, the support runs along a chain: the observation
+
+supports a physical theory, the theory supports objective becoming, and becoming lends indirect
+
+support to presentism. At no step does an observation verify the ontology directly. CTGP does not
+
+seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
+
+objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
+
+
+
+12.6 Empirical Standing of Branching
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 has no observational consequences of its own. Along any branch domain’s main line the
+
+law of transition events is the single-domain law, and no causal curve connects distinct domains, so
+
+no record in one domain bears on another (Corollary 17.32). BCTGP and single-domain CTGP therefore
+
+predict the same records for every observer, just as presentist and eternalist readings of identical
 
 physics do (§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2
 
@@ -247,97 +361,3 @@ D).
 
 
 Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
-
-event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
-
-a present consisting of a single point.
-
-
-
-Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
-
-invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
-
-not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
-
-accordingly does not derive the present from the symmetries of special relativity. It takes the
-
-present from the actual matter-filled solution of general relativity, whose cosmological time is
-
-regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
-
-whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
-
-model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
-
-construction selects nothing, is an idealization of those spacetimes rather than a model of the
-
-universe as a whole. That it depends on the actual solution rather than on the laws is the first of
-
-the costs acknowledged in §16.
-
-
-
-Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
-
-depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
-
-Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
-
-earlier. The present state therefore seems insufficient without the past.
-
-
-
-Reply: The history such systems depend on is carried by present physical variables, here the
-
-ferromagnet’s present magnetization, which is a spatially extended present state. Generation
-
-requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
-
-lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
-
-present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
-
-hysteresis and other familiar memory effects are not of that kind.
-
-
-
-Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
-
-marks one level set as the present one.
-
-
-
-Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
-
-not which stage is present. On an eternalist reading every level set exists, and something further
-
-would be needed to single one out. On CTGP no such selection problem arises: only the configurations
-
-on one level set of cosmological time exist, one in each branch domain, and the other level sets
-
-appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
-
-the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
-
-
-
-Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
-
-difference. They are idle.
-
-
-
-Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
-
-presentist thesis relative to eternalism (§12.1): an ontological thesis is not idle merely because
-
-records cannot decide it. What Postulate 6 changes is where chance lies. In single-domain CTGP
-
-chance settles what exists; in BCTGP what exists is fixed by the present stage and the law, and
-
-chance settles only which continuation is the main line (Proposition 17.30). Whether that structural
-
-gain outweighs the added ontology is a question of the kind CTGP already treats on explanatory
-
-grounds. Measured by the criteria for adjudicating between competing interpretations in Palin

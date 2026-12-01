@@ -1,4 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 61 of 62 · 1,792 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>            for c in range(0, len(w), 512):</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 61 of 62 · 1,795 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>print(&#x27;   (f) %d non-orderable configurations ordered by centre time in two frames&#x27; % nbad)</div>
+<div>print(&#x27;       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f&#x27;</div>
+<div>      % (nchg, maxd))</div>
+<div>print(&#x27;   (g) centre-time order is a linear extension of the causal order in %d of the %d&#x27;</div>
+<div>      % (t_ext, nconf))</div>
+<div>print(&#x27;       orderable configurations of item (c)&#x27;)</div>
+<div>&nbsp;</div>
+<div># (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:</div>
+<div># j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order</div>
+<div># of t. Light-cone centres (u, v) give j &lt; c1 &lt; y causally, j and y causally separated.</div>
+<div>uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])</div>
+<div>pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])</div>
+<div>R, E = geometry(pts, dl, 8.0)</div>
+<div>print(&#x27;   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,&#x27;</div>
+<div>      % (E[0, 1], E[1, 3]))</div>
+<div>print(&#x27;       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f&#x27; % (E[1, 2], abs(E[0, 3])))</div>
+<div>gl = lambda x: (1 + np.tanh(2 * x)) / 2</div>
+<div>for nc in (36, 44):</div>
+<div>    a1, a2 = modes(nc, 2)</div>
+<div>    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]</div>
+<div>    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]</div>
+<div>    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2</div>
+<div>    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,</div>
+<div>            E[0, 2] * p1 - E[2, 3] * p2, q2]</div>
+<div>    for i in range(4):</div>
+<div>        for k in range(4):</div>
+<div>            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]</div>
+<div>            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() &lt; 1e-9</div>
+<div>    ey = eigh(phis[3])</div>
+<div>    w1, V1 = eigh(phis[1])</div>
+<div>    w0, V0 = eigh(phis[0])</div>
+<div>&nbsp;</div>
+<div>    def target_law(at_j, luders):</div>
+<div>        rho = np.zeros((nc * nc, nc * nc), complex)</div>
+<div>        rho[0, 0] = 1</div>
+<div>        if at_j == &#x27;kick&#x27;:</div>
+<div>            U = expm(3j * phis[0])</div>
+<div>            rho = U @ rho @ U.conj().T</div>
+<div>        elif at_j == &#x27;collapse&#x27;:</div>
+<div>            rho = dephase(rho, phis[0], 0.8)</div>
+<div>        elif at_j == &#x27;luders&#x27;:                  # an operation outside the Weyl-diagonal class</div>
+<div>            K = [V0 @ np.diag(np.sqrt(gl(w0))) @ V0.conj().T,</div>
+<div>                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]</div>
+<div>            rho = sum(k @ rho @ k.conj().T for k in K)</div>
+<div>        if luders:</div>
+<div>            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,</div>
+<div>                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]</div>
+<div>            rho = sum(k @ rho @ k.conj().T for k in K)</div>
+<div>        else:</div>
+<div>            rho = dephase(rho, phis[1], 0.8)</div>
+<div>        rho = dephase(rho, phis[2], 0.9)</div>
+<div>        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])</div>
+<div>&nbsp;</div>
+<div>    base = target_law(None, False)</div>
+<div>    dk = np.abs(target_law(&#x27;kick&#x27;, False) - base).max()</div>
+<div>    dc = np.abs(target_law(&#x27;collapse&#x27;, False) - base).max()</div>
+<div>    lb = target_law(None, True)</div>
+<div>    dlk = np.abs(target_law(&#x27;kick&#x27;, True) - lb).max()</div>
+<div>    print(&#x27;       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,&#x27; % (nc, dk))</div>
+<div>    dlj = np.abs(target_law(&#x27;luders&#x27;, False) - base).max()</div>
+<div>    print(&#x27;       by a collapse at j %.1e; target law sums to %.12f&#x27; % (dc, base.sum()))</div>
+<div>    print(&#x27;       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e&#x27; % dlj)</div>
+<div>    print(&#x27;       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f&#x27;</div>
+<div>          % dlk)</div>
+<div>&nbsp;</div>
+<div>print(&#x27;C4. Gapless pointer realization of the collapses (Proposition 13.31)&#x27;)</div>
+<div># Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the</div>
+<div># density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded</div>
+<div># part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.</div>
+<div>&nbsp;</div>
+<div>def Mret(pts, dl, scale):</div>
+<div>    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]</div>
+<div>    n = len(pts)</div>
+<div>    M = np.zeros((n, n))</div>
+<div>    for k in range(n):</div>
+<div>        for l in range(n):</div>
+<div>            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))</div>
+<div>                                        * (1 + Sfun((v[k] - v[l]) / dl)))</div>
+<div>    return M</div>
+<div>&nbsp;</div>
+<div>def ordered_sums(pts, dl, scale, nn, eta):</div>
+<div>    &quot;&quot;&quot;sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time</div>
+<div>    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings&quot;&quot;&quot;</div>
+<div>    z, wz = np.polynomial.legendre.leggauss(nn)</div>
+<div>    Zu, Zv = np.meshgrid(z, z, indexing=&#x27;ij&#x27;)</div>
+<div>    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()</div>
+<div>    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]</div>
+<div>    T = np.zeros((len(pts), len(pts)))</div>
+<div>    for k in range(len(pts)):</div>
+<div>        for l in range(len(pts)):</div>
+<div>            for c in range(0, len(w), 512):</div>
 <div>                du = nodes[k][0][c:c + 512, None] - nodes[l][0][None, :]</div>
 <div>                dv = nodes[k][1][c:c + 512, None] - nodes[l][1][None, :]</div>
 <div>                later = np.cosh(eta) * (du + dv) - np.sinh(eta) * (dv - du) &gt; 0</div>
@@ -134,102 +224,4 @@
 <div>   (f) 300 non-orderable configurations ordered by centre time in two frames</div>
 <div>       (relative rapidity 0.6): laws differ in 234, max covariance difference 0.701</div>
 <div>   (g) centre-time order is a linear extension of the causal order in 300 of the 300</div>
-<div>       orderable configurations of item (c)</div>
-<div>   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = 0.2334, E(h_c1, h_y) = 0.2334,</div>
-<div>       E(h_c1, h_c2) = 1.2221, E(h_j, h_y) = 0.0</div>
-<div>       cutoff 36: Gaussian c1: change of the target law by a kick at j 1.6e-15,</div>
-<div>       by a collapse at j 1.1e-16; target law sums to 1.000000000000</div>
-<div>       unsharp Lueders instrument at j (not Weyl-diagonal): change 2.8e-16</div>
-<div>       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100</div>
-<div>       cutoff 44: Gaussian c1: change of the target law by a kick at j 8.9e-16,</div>
-<div>       by a collapse at j 1.1e-16; target law sums to 1.000000000000</div>
-<div>       unsharp Lueders instrument at j (not Weyl-diagonal): change 1.1e-16</div>
-<div>       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100</div>
-<div>C4. Gapless pointer realization of the collapses (Proposition 13.31)</div>
-<div>   (a) E = Gamma - Gamma^T: max dev 2.2e-16 (overlapping pair), 0.0e+00 (one-way pair)</div>
-<div>       overlapping pair: Gamma_12 = -0.060881, Gamma_21 = -1.160022, Gamma_11 = Gamma_22 = -0.500000</div>
-<div>       phase of the time-ordered product, two foliations (relative rapidity 0.6):</div>
-<div>       max difference 0.0e+00 and 0.0e+00;</div>
-<div>       deviation from Gamma, 32 and 64 nodes per axis: 2.8e-02, 9.0e-03 (overlapping),</div>
-<div>       1.9e-03, 4.8e-04 (one-way)</div>
-<div>   (b) overlapping pair, explicit pointers, characteristic function vs closed form:</div>
-<div>       pre-chirped pointers 7.3e-14; without the pre-chirp, full Gamma, 2.0e-13</div>
-<div>   (c) unread field channel vs two Gaussian collapse channels: max dev 1.7e-14;</div>
-<div>       trace 1.000000000000</div>
-<div>   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct</div>
-<div>       characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00</div>
-<div>       overlapping pair, pointer law minus the law of collapses in centre-time order:</div>
-<div>       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;</div>
-<div>       direct characteristic functions differ by up to 0.0049</div>
-<div>&nbsp;</div>
-<div>QC.2 Two Ideal Clocks</div>
-<div>~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div># Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the</div>
-<div># constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,</div>
-<div># where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with</div>
-<div># H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.</div>
-<div>import numpy as np</div>
-<div>from scipy.linalg import expm</div>
-<div>&nbsp;</div>
-<div>sx = np.array([[0, 1], [1, 0]], complex)</div>
-<div>sy = np.array([[0, -1j], [1j, 0]])</div>
-<div>sz = np.diag([1.0, -1.0]).astype(complex)</div>
-<div>P1 = np.diag([0.0, 1.0]).astype(complex)</div>
-<div>I2 = np.eye(2)</div>
-<div>kron = np.kron</div>
-<div>bump = lambda z: np.where(np.abs(z) &lt; 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)</div>
-<div>&nbsp;</div>
-<div>ds, s0, s1 = 0.01, -2.5, 7.0</div>
-<div>sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)</div>
-<div>mids = sgrid[:-1] + ds / 2</div>
-<div>&nbsp;</div>
-<div>def pulse(area):</div>
-<div>    &quot;&quot;&quot;switching function supported in [0, 1]; its midpoint sum on the grid equals area&quot;&quot;&quot;</div>
-<div>    g = lambda s: bump((s - 0.5) / 0.5)</div>
-<div>    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds</div>
-<div>    return lambda s: area * g(s) / norm</div>
-<div>&nbsp;</div>
-<div>def propagate(Hfun):</div>
-<div>    &quot;&quot;&quot;U(s) from s0 at every grid point&quot;&quot;&quot;</div>
-<div>    U = np.eye(4, dtype=complex)</div>
-<div>    out = [U]</div>
-<div>    for m in mids:</div>
-<div>        U = expm(-1j * ds * Hfun(m)) @ U</div>
-<div>        out.append(U)</div>
-<div>    return out</div>
-<div>&nbsp;</div>
-<div>at = lambda s: int(round((s - s0) / ds))</div>
-<div>rng = np.random.default_rng(5)</div>
-<div>&nbsp;</div>
-<div>def system_state():</div>
-<div>    v = rng.normal(size=2) + 1j * rng.normal(size=2)</div>
-<div>    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0&gt;</div>
-<div>&nbsp;</div>
-<div>def packets(centres, width, states):</div>
-<div>    &quot;&quot;&quot;chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states&quot;&quot;&quot;</div>
-<div>    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)</div>
-<div>    chi = np.zeros((len(Ds), 4), complex)</div>
-<div>    for c, st in zip(centres, states):</div>
-<div>        chi += bump((Ds - c) / width)[:, None] * st[None, :]</div>
-<div>    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)</div>
-<div>    keep = np.abs(chi).sum(1) &gt; 0</div>
-<div>    return Ds[keep], chi[keep]</div>
-<div>&nbsp;</div>
-<div>print(&#x27;Case 1: one record written by an interaction keyed to clock A&#x27;)</div>
-<div>HS = kron(0.35 * sz, I2)</div>
-<div>V1 = kron(P1, sx) + 0.6 * kron(sx, I2)</div>
-<div>g1 = pulse(np.pi / 2)</div>
-<div>Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here</div>
-<div>E = kron(I2, P1)                                           # the record reads 1</div>
-<div>Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])</div>
-<div>sstar = 1.0</div>
-<div>O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c</div>
-<div>P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds</div>
-<div>&nbsp;</div>
-<div>def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2</div>
-<div>    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds</div>
-<div>&nbsp;</div>
-<div>def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2</div>
-<div>    return sum(np.linalg.norm(E @ Us[at(taup + D)] @ c)**2 for D, c in zip(Ds, chi)) * ds</div>
-<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>
+<div>       orderable configurations of item (c)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>

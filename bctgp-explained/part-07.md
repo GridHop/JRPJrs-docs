@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 67 (1,794 words)
+Part 07 of 67 (1,799 words)
 
 structure, not the continued existence of earlier states.
 
@@ -250,33 +250,37 @@ it, such a curve meets a level set exactly once if it reaches larger values of �
 
 otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
 
-causal curve passes beyond it. A worldline that ends at a black-hole singularity typically has
+causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
 
-bounded τ, so in a universe containing black holes later level sets are not met by it and are future
+hole, whose causal past contains the entire exterior, meets every later level set despite its finite
 
-Cauchy surfaces without being Cauchy surfaces. This is the geometric condition that generation
+proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
 
-requires, and the geometry requires nothing more: a system whose worldline has ended at a
+Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
 
-singularity before a given stage is not among what exists at that stage, and every worldline that
+level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
 
-continues past a level set crosses it exactly once. The future Cauchy property is necessary for
+the geometric condition that generation requires, and the geometry requires nothing more: a system
 
-generative sufficiency but does not by itself establish it. That the data on a level set actually
+whose worldline has ended at a singularity before a given stage is not among what exists at that
 
-determine their successors, or fix the probabilities of their successors, is a further, dynamical
+stage, and every worldline that continues past a level set crosses it exactly once. The future
 
-matter. It holds for general relativity and for relativistic field theories with well-posed initial-
+Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
 
-value formulations, given data of suitable regularity on smooth spacelike hypersurfaces (§7;
+the data on a level set actually determine their successors, or fix the probabilities of their
 
-Proposition 17.2), and extending it to level sets with corners would require a generalized
+successors, is a further, dynamical matter. It holds for general relativity and for relativistic
 
-formulation not established here; for the fundamental laws, including any quantum-gravitational
+field theories with well-posed initial-value formulations, given data of suitable regularity on
 
-completion, it is the generability requirement of §12.2, which CTGP treats as a refutable commitment
+smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
 
-rather than as a consequence of the geometry.
+would require a generalized formulation not established here; for the fundamental laws, including
+
+any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
+
+as a refutable commitment rather than as a consequence of the geometry.
 
 
 
@@ -309,7 +313,3 @@ carries falsifiable content through what it excludes: a confirmed observation of
 curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
 
 would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
-
-closed timelike curves and laws that allow them. The two views therefore do not make the same claim
-
-about global hyperbolicity, even though both are consistent with the observations to date: CTGP

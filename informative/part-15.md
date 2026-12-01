@@ -1,35 +1,3 @@
-Nor is the metric neutral between time and space. At every event it sorts directions into three classes: timelike if g(v, v) < 0, null if g(v, v) = 0, and spacelike if g(v, v) > 0. That's the light cone, and no change of coordinates or orientation ever moves a direction from one class to another. It isn't a measurement bias either. The signature is what makes the field equations hyperbolic, which is what lets anything propagate. The wave equation
-
-−(1/c²) ∂²ψ/∂t² + ∇²ψ = 0
-
-carries signals at speed c. Flip the sign to make time just another direction,
-
-(1/c²) ∂²ψ/∂t² + ∇²ψ = 0
-
-and you get a four-dimensional Laplace equation, which is elliptic: it doesn't describe finite-speed wave propagation at all, and, as Hadamard showed, trying to propagate it from one slice to the next is ill-posed, since arbitrarily small changes in the data produce arbitrarily large changes in the solution. Whether empty space is fully isotropic in four dimensions or has Lorentz symmetry is also an empirical question, because the two make different predictions. Full isotropy would put time and space directions on an equal footing, with no light cone and so no speed limit built into the geometry. What we observe, in every test of special relativity from Michelson–Morley onward, is a universal speed limit and time dilation: rotations and boosts mix directions within each class, never across the cone. It's true that empty, flat spacetime singles out no particular timelike direction, so it has no preferred frame. Separately, its cosmological time is infinite, because causal paths of arbitrarily long proper time reach every event. But even there, time and space are not interchangeable. And the geometry doesn't need any predefined reference. Hawking, King and McCarthy (1976) and Malament (1977) showed that, under mild causality conditions, which events can send signals to which, a purely physical relation, fixes the spacetime geometry up to a local scale factor, and clocks supply the scale.
-
-Einstein's hole argument points the same way. Its lesson, on the standard reading from Einstein's own resolution through Earman and Norton's revival of it in 1987, is that bare manifold points have no physical identity apart from the metric and the matter. What's physical is whatever diffeomorphisms, smooth reshufflings of the points, leave unchanged. Diffeomorphisms never change the signature or the light cones, and cosmological time is exactly that kind of invariant, built from the metric alone. If φ is any diffeomorphism and φ*g the reshuffled metric, then
-
-τ_{φ*g} = τ_g ∘ φ
-
-so the reshuffling just carries τ along with the events, and every relation such as "these two events have the same τ" survives untouched. If you'd rather call the metric content than geometry, as many relationalists do by treating it as the gravitational field, nothing here changes. Our universe has that content, and the distinction between time and space is a feature of it, not of our measurements. What has no time or space at all is a bare manifold with the metric stripped away, and that isn't a vacuum; it just isn't spacetime.
-
-In an idealized expanding universe with the FLRW metric
-
-ds² = −c² dt² + a(t)² dΣ²
-
-beginning in a Big Bang (a(t) → 0 as t → 0), τ is just the cosmic time t, the proper time of observers who ride along with the expansion. That's what "the age of the universe" means, about 13.8 billion years. The cosmic microwave background is the strongest evidence that our universe is close to this picture. It has the same temperature in every direction to about one part in 100,000 once our own motion is removed, and it cools with the expansion as
-
-T(z) = T₀ (1 + z)
-
-with T₀ ≈ 2.725 K, a relation that has been checked out past redshift 1. So comoving observers anywhere who measure the same background temperature are at the same cosmic time, to good approximation, without anyone ever synchronizing anything. The dipole in that radiation, about 3.36 mK, is our own motion at roughly 370 km/s relative to the comoving frame, the frame whose clocks keep cosmological time to good approximation.
-
-Now, gapless. Andersson, Galloway and Howard showed that a regular τ is continuous (in fact locally Lipschitz). A continuous function on a connected spacetime takes all the values in between any two it takes, so the values of τ fill an unbroken interval. Since τ is positive everywhere and goes to zero toward the past without ever reaching it, that interval is
-
-0 < τ < T
-
-where T is infinite if the universe expands forever, as the standard model says ours does. So no cosmic time is skipped: between any two slices there's a slice for every value in between. The same holds along every worldline. If a future-directed worldline λ runs from τ = a to τ = b, then τ along it is continuous and strictly increasing, so for every c between a and b there's exactly one point on λ where τ = c. No worldline jumps over a slice.
-
 Notice also what the open bottom end means. There's no first slice. The beginning is a boundary of the loaf, not an instant in it, so cosmic time starts without a first moment, the way the numbers greater than zero have no smallest member.
 
 Two things can look like gaps but aren't. The first is the shape of the slices. In a lumpy universe τ stops being smooth where the longest-time paths from the past stop being unique, so the slices can pick up creases. Near a black hole, a slice can run up against the singularity, which isn't a place in spacetime but marks where spacetime stops, so the slice is left incomplete there, and a worldline that ends at the singularity simply stops crossing later slices; that's something ending, not time skipping. More generally, regularity alone doesn't guarantee that every slice is smooth or even connected. None of that is a gap in time: gaplessness is about τ's values, which still fill an unbroken interval, and about each worldline, which still passes through every value between any two it reaches. The second is an endless past. If causal paths reaching an event could have unboundedly long proper times, as in some models where the past goes on forever, τ would be infinite there rather than gappy, and you'd count instead from some physically distinguished slice, such as a bounce.
@@ -57,4 +25,26 @@ and more generally, if Sₐ is the slice τ = a, then for any event q with τ(q)
 where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between slices a and b, nothing accumulates more than b − a. An astronaut back from a fast trip and her stay-at-home twin are on the same slice, co-occurring, with different ages. Our own motion through the cosmic background costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year relative to comoving clocks on the same slices, before counting gravity and our other motions.
 
 In the block, every τ-slice exists equally. The loaf is the universe as a whole, and a τ-slice is one full-width instant of it, so co-occurring just means sharing a slice. None of that needs a special now, and the standard block doesn't have one.
+
+It's worth being clear about what the geometry settles. That the τ-slices exist, that their values run unbroken, and that they hold exactly one moment of every part are facts about the loaf, and so is the simultaneity they define. What the geometry doesn't settle is whether τ-slices are privileged over other ways of cutting the loaf. τ isn't the only geometry-defined candidate. In many cosmological spacetimes there's also a slicing by surfaces of constant mean curvature, which agrees with τ in an idealized uniform universe but not in a lumpy one. What singles τ out is that it's the ceiling on every clock's elapsed proper time. But the question here doesn't need τ to be privileged, only that it's there.
+
+Finally, whether our universe has a regular τ at all is open. The standard cosmological model gives one, but only by extrapolating back past anything observations test. Some proposals for the earliest epochs, such as a bounce after an endless contraction, could make τ infinite. And part of that openness is permanent: regularity is a property of the whole spacetime, including regions we can never observe, so observations can only ever support it through a model. Even so, the standard model assigns only minutes to everything before the earliest epoch we test directly, the formation of the first light nuclei. Counting from that nearly uniform epoch instead, the model describes everything since with the same continuous cosmic time, so the picture of an unbroken succession of slices holds over the span the model covers, whatever came before, though that's still a model-based conclusion rather than a proof about the whole spacetime.
+
+So, to the question. On the standard model, our universe's cosmological time is gapless in the sense that matters at the scales general relativity describes: its values fill an unbroken interval with no first instant, and every worldline passes through every slice between any two it reaches, exactly once. Whether time stays continuous at the Planck scale is open, although even in a discrete world with whole-universe instants, "each instant follows the one before with nothing in between" could still hold. And each τ-slice is an instant of the universe as a whole in which every part that exists at that cosmic time has something occurring: one moment each, all at the same τ, none able to affect another, with different local ages, together forming a state of the universe that everything later traces back through. None of that depends on a choice of coordinates. It's carried by the metric itself, which is as much a part of our universe's content as its matter.
+
+Cosmological time isn’t a coordinate choice. Andersson, Galloway and Howard (1998) define it at each event p as
+
+τ(p) = sup { L(λ) : λ a past-directed causal curve from p }
+
+the longest proper time along any causal path reaching p from its past. That uses only the spacetime geometry: no coordinates, no observers, no velocities. Every observer, comoving or not, gets the same τ at the same event. What is a coordinate choice is the neutrino’s slice. Its “now” comes from synchronizing clocks with light signals in its own momentary rest frame, and it changes with its speed. Both slicings can be drawn, but they aren’t on a par: one depends on who’s doing the slicing, and the other doesn’t. The neutrino’s slice is still a valid way of labeling events, but what exists of it is only where it meets the current τ-slice. That’s why τ works as a universal time standard. It isn’t a clock that sets anyone’s local rate, since local clocks keep their own proper time, but it’s the common time every one of them sits under. One can call a τ-slice “one shared tick of the cosmic clock,” and that’s exactly right, as long as “tick” means one instant of a gapless succession rather than a discrete beat with gaps between beats.
+
+The shift in simultaneity is Δt′ = γ v Δx / c², and Andromeda is about 2.5 million light-years away, so for motion along that line it comes to about γ(v/c) × 2.5 million years. “Thousands of years” corresponds to a few hundred km/s, roughly Earth’s own speed relative to the cosmic background; 370 km/s gives about 3,000 years. A neutrino moving near light speed would put those events millions of years apart or more.
+
+None of this makes the τ-slice an absolute “now” in the block universe, where every slice exists equally and none is special. But “not an absolute now” and “just a convenient coordinate choice” are different claims, and only the first is true.
+
+A clock can still be deliberately set to τ: read the local CMB temperature to find your cosmic time, and use the dipole to correct for your motion.
+
+There's a real-world precedent. GPS satellite clocks are deliberately rate-adjusted at the factory, because otherwise they'd drift about 38 microseconds a day from ground time. A clock built to track τ would work the same way: it would keep its own proper time but correct its rate for its motion relative to the CMB and for local gravity.
+
+Devices don't keep a server's time on their own; they sync to it by design, and local clocks relate to τ the same way.
 
