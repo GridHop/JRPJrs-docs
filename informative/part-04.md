@@ -1,3 +1,21 @@
+Similarly, reconstructing someone’s physical and psychological organization does not automatically establish preservation of that person’s numerical identity.
+
+The distinction motivates a candidate criterion:
+
+Personal identity consists in uninterrupted causal inheritance of an embodied organization, rather than reconstruction from a representation.
+
+This is a philosophical proposal, not an established theorem of physics.
+
+If adopted, it suggests:
+
+\* Sleep and anesthesia with continuing physical organization: identity preserved.  
+\* Gradual biological replacement within an ongoing organism: identity preserved.  
+\* Gradual synthetic replacement integrated into that organization: plausibly preserved.  
+\* Scan, destruction, and reconstruction elsewhere: identity not preserved under this criterion.  
+\* Reconstruction while the original survives: two distinct individuals.  
+\* Copying from stored information: creation of another individual.  
+\* Gradual repair of the Ship of Theseus: plausibly preservation of the original ship.
+
 Difficult cases remain. Replacing neurons individually with functional equivalents could be understood as continuing an organization or as successive local reconstructions.
 
 Potentially relevant features include locality, temporal continuity, preservation of causal organization, informational bottlenecks, and branching.
@@ -149,12 +167,4 @@ So, within standard local field theory, if we additionally define direct interac
 There’s another complication: what exactly counts as a whole-universe state? Relativity allows physical states to be specified on suitable spacelike hypersurfaces, but its fundamental laws don’t generally select one uniquely preferred succession of them. A particular spacetime geometry can distinguish a foliation, though. For example, where cosmological time is regular, its level sets provide geometrically distinguished Cauchy hypersurfaces under the relevant conditions.
 
 That distinction matters because a geometrically distinguished foliation isn’t automatically an ontologically privileged present. The geometry can supply the slicing without establishing that only one slice exists, or that all slices coexist. Those are additional claims about temporal existence. And regardless of which suitable foliation is chosen, a pointlike local interaction event belongs to one hypersurface of that foliation, even though a larger physical process can involve events on many hypersurfaces.
-
-Now, there are serious theoretical formulations that complicate any categorical claim that physical interactions must always be local in this particular sense. Wheeler–Feynman direct-action electrodynamics is an example. Rather than treating an independently propagating electromagnetic field as the fundamental mediator, it formulates interactions through direct relationships between charged particles at lightlike-separated events, with time-symmetric contributions associated with source events in both the past and future light cones.
-
-Schematically, its direct-action structure includes terms of the form:
-
-S_int ∼ Σ_{i≠j} ∫ dτᵢ dτⱼ (ẋᵢ · ẋⱼ) δ((xᵢ − xⱼ)²)
-
-Here the delta function restricts the coupled events to lightlike separation. Unlike the local interaction-density example, this term relates variables associated with different spacetime events. So I wouldn’t dismiss it as merely ordinary local field theory with different bookkeeping. The mathematical coupling really is nonlocal in its direct-action formulation.
 

@@ -1,3 +1,15 @@
+P(+) = P(−) = ½.
+That’s decoherence. The environment has become correlated with the alternative orderings, and interference in the reduced system is lost.
+Nobody has to look at the environment for this to happen. The effect depends on physical entanglement and distinguishability, not on whether a human observer learns anything.
+There is a familiar quantitative relation here from Englert’s 1996 work on interference visibility and which-way information. For two equally weighted alternatives with pure environmental marker states, define the distinguishability as
+D = √(1 − |⟨e_BA|e_AB⟩|²).
+If V denotes the normalized interference visibility, then in the ideal pure-state case,
+V = |⟨e_BA|e_AB⟩|,
+and
+V² + D² = 1.
+More generally, the complementarity relation is
+V² + D² ≤ 1.
+This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.
 It also explains why maintaining coherence becomes difficult when many environmental degrees of freedom are involved.
 Suppose the environmental state factors into N components and each component acquires a tiny amount of information distinguishing the alternatives. The total overlap is
 ⟨e_BA|e_AB⟩ = ∏ₖ ⟨eₖ,BA|eₖ,AB⟩.
@@ -68,12 +80,3 @@ After the controlled interactions, it becomes
 Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
 Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
 P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).
-Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
-If the two offset states are orthogonal and we measure the clock in the superposition basis
-|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
-then the corresponding probabilities are
-P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
-Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
-For example, if the real part of the overlap is 0.854, then
-P(+) = ½(1 + 0.854) = 0.927.
-That numerical result is just an illustration of the formula, not a universal prediction about quantum clocks.

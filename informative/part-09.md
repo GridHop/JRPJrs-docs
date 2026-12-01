@@ -1,3 +1,8 @@
+So my answer would be that the two alternatives in the question are not necessarily exhaustive, and they aren’t always mutually exclusive.
+For the effective operations in a quantum switch, the process can be causally nonseparable. An ordinary classical mixture of definite operation orders is not an adequate explanation of its statistics.
+For the finer-grained interactions in the laboratory, a definite spacetime causal ordering can still exist.
+For a proposed deeper ordering of reality, the answer depends on the theory. Some possible underlying descriptions may preserve definite facts about trajectories or events; others may not. Whether those descriptions make distinct empirical predictions is a separate question.
+And for genuinely quantum spacetime, we don’t yet have the experimental evidence needed to decide whether fundamental causal order must be indefinite.
 What I wouldn’t conclude is that the absence of an operationally definite order proves there is no objective fact about any deeper ordering. Nor would I conclude that a definite underlying order must exist simply because ordinary experience presents events as happening successively.
 The strongest conclusion currently justified is narrower but still remarkable: quantum theory permits experimentally supported processes whose effective causal ordering cannot be reduced to an ordinary classical choice between two definite orders, even though known laboratory realizations can be understood within a finer-grained, definitely ordered spacetime description.
 Whether nature ever produces fundamentally indefinite spacetime causal order, and what that would mean for the ontology of time, remains open.
@@ -47,6 +52,3 @@ Within its intended domain, CTGP identifies the global present with a level set 
 Schematically:
 Σₐ = { p ∈ M : τ(p) = a }
 Here M is the spacetime represented by the relativistic mathematical model, τ is the cosmological time function, and Σₐ is the set of events assigned the same cosmological-time value a.
-In CTGP, this construction is used to identify the currently generated global state. The spacetime model can represent the succession of states without requiring every represented state to coexist physically.
-That’s an important distinction: a mathematical representation of multiple temporal stages doesn’t automatically establish that all those stages physically exist together.
-For CTGP, two distant events are globally co-present when they belong to the currently generated cosmological-time hypersurface. Their simultaneity in that sense doesn’t require the observers involved to agree about simultaneity in their own inertial coordinates.

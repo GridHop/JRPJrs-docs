@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 11 of 21 (1,800 words)
+Part 11 of 21 (1,761 words)
 
 "'Which you're' designing. You may also copy any laws and implementations from other existing users' worlds. Or skip creation entirely and simply live in someone else's. Many do. It's considerably less work and there's no shame in it".
 
@@ -202,7 +202,7 @@ It simply went quiet and left him there with it — a man in a bed in a room he'
 
 
 
-Eric imagined, very deliberately and in high resolution, a duck in a business suit.
+Eric pictured himself, very deliberately and in high resolution, giving the room his middle finger — whole arm this time.
 
 
 
@@ -319,9 +319,5 @@ Death travels by local law. Die in a universe that isn't yours, and whatever dea
 
 
 "And the limits on your side?" Eric asked. "What can't your tech do?"
-
-
-
-"We're unable to detect intent. Not desire, not intention, not motive — we infer, like anyone else, and we can be wrong. We're unable to distinguish a true memory from a false one in a biological brain. We're unable to pause or reverse time itself".
 
 

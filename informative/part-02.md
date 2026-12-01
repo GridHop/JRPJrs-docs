@@ -1,3 +1,7 @@
+A record of something is not the thing itself. A photograph of yesterday is not yesterday, a memory of an event is not the event, and a spacetime diagram containing an event is not the event occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) represents the present world’s history mathematically, without implying that earlier stages continue to exist alongside the present. The signal-based epistemology makes the parallel point about knowledge: past events are inferred from present evidence rather than directly observed.
+
+A description can be structurally faithful without being ontologically identical to what it describes. A map can accurately describe a city without containing the city, and a mathematical model can represent a physical system without constituting another instance of that system. Three things must therefore be distinguished:
+
 referent ≠ representation ≠ instantiation
 
 They can correspond without being identical.
@@ -156,18 +160,4 @@ A present consequence is not necessarily a record of its cause.
 11. The present physical basis of future causation
 
 CTGP’s generability commitment requires the fundamental laws to determine, deterministically or probabilistically, the transition from the present state to subsequent states without independently imposed future boundary conditions, final-state conditions, or global consistency requirements spanning the whole history.
-
-CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
-
-A central principle follows within the framework:
-
-Whatever present or future effects depend on earlier events must be generated through physically instantiated present conditions and the lawful dynamics acting on them.
-
-Earlier states cannot perform new causal work after ceasing to exist.
-
-If two present states agree in every categorical physical respect, CTGP requires what comes next for each to be governed by the same laws and transition probabilities, regardless of differences in past-tensed truth profiles that have no dynamical role.
-
-This does not require observers to decode every causally relevant feature. Present physical conditions may be distributed, complex, scrambled, or computationally inaccessible.
-
-Physical causal relevance is not identical to recoverable historical information.
 

@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 12 of 21 (1,717 words)
+Part 12 of 21 (1,746 words)
+
+"We're unable to detect intent. Not desire, not intention, not motive — we infer, like anyone else, and we can be wrong. We're unable to distinguish a true memory from a false one in a biological brain. We're unable to pause or reverse time itself".
+
+
 
 "And what won't the system allow?"
 
@@ -30,7 +34,15 @@ The rest came in a steady stream, and Eric took all of it.
 
 
 
-No universe is ever self-aware. Time is never anything but the continuation of what already existed — moments that have passed have ceased to exist, the future does not yet exist, and the rate of temporal flow depends on how the physical laws of the non-digital universe affect time itself. What persists does so through causal continuity and through records, prior states shaping later ones by the lawful propagation of matter, energy, fields, and information-bearing structures.
+No universe is ever self-aware. Time, in every universe of the Simulation, works exactly as it does in the non-digital universe, as described by Generative Universal Relativistic Presentism — GURP — the account of time that Earth's science had come to accept as its closest explanation of reality yet.
+
+
+
+"GURP", Eric said. "Same as out there?"
+
+
+
+"Same as out there".
 
 
 

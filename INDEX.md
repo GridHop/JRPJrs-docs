@@ -211,8 +211,8 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 - [Part 08 HTML](deals-worth/part-08.html) · [Markdown](deals-worth/part-08.md) — 1,697 words
 - [Part 09 HTML](deals-worth/part-09.html) · [Markdown](deals-worth/part-09.md) — 1,737 words
 - [Part 10 HTML](deals-worth/part-10.html) · [Markdown](deals-worth/part-10.md) — 1,790 words
-- [Part 11 HTML](deals-worth/part-11.html) · [Markdown](deals-worth/part-11.md) — 1,800 words
-- [Part 12 HTML](deals-worth/part-12.html) · [Markdown](deals-worth/part-12.md) — 1,717 words
+- [Part 11 HTML](deals-worth/part-11.html) · [Markdown](deals-worth/part-11.md) — 1,761 words
+- [Part 12 HTML](deals-worth/part-12.html) · [Markdown](deals-worth/part-12.md) — 1,746 words
 - [Part 13 HTML](deals-worth/part-13.html) · [Markdown](deals-worth/part-13.md) — 1,799 words
 - [Part 14 HTML](deals-worth/part-14.html) · [Markdown](deals-worth/part-14.md) — 1,738 words
 - [Part 15 HTML](deals-worth/part-15.html) · [Markdown](deals-worth/part-15.md) — 1,768 words
@@ -226,19 +226,19 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 ## Informative
 - [Contents](informative/index.html) — 16 parts
 
-- [Part 01 HTML](informative/part-01.html) · [Markdown](informative/part-01.md) — 1,800 words
-- [Part 02 HTML](informative/part-02.html) · [Markdown](informative/part-02.md) — 1,786 words
-- [Part 03 HTML](informative/part-03.html) · [Markdown](informative/part-03.md) — 1,785 words
-- [Part 04 HTML](informative/part-04.html) · [Markdown](informative/part-04.md) — 1,797 words
-- [Part 05 HTML](informative/part-05.html) · [Markdown](informative/part-05.md) — 1,779 words
-- [Part 06 HTML](informative/part-06.html) · [Markdown](informative/part-06.md) — 1,800 words
-- [Part 07 HTML](informative/part-07.html) · [Markdown](informative/part-07.md) — 1,784 words
-- [Part 08 HTML](informative/part-08.html) · [Markdown](informative/part-08.md) — 1,770 words
-- [Part 09 HTML](informative/part-09.html) · [Markdown](informative/part-09.md) — 1,746 words
-- [Part 10 HTML](informative/part-10.html) · [Markdown](informative/part-10.md) — 1,772 words
-- [Part 11 HTML](informative/part-11.html) · [Markdown](informative/part-11.md) — 1,746 words
-- [Part 12 HTML](informative/part-12.html) · [Markdown](informative/part-12.md) — 1,734 words
-- [Part 13 HTML](informative/part-13.html) · [Markdown](informative/part-13.md) — 1,731 words
-- [Part 14 HTML](informative/part-14.html) · [Markdown](informative/part-14.md) — 1,798 words
-- [Part 15 HTML](informative/part-15.html) · [Markdown](informative/part-15.md) — 1,790 words
-- [Part 16 HTML](informative/part-16.html) · [Markdown](informative/part-16.md) — 181 words
+- [Part 01 HTML](informative/part-01.html) · [Markdown](informative/part-01.md) — 1,763 words
+- [Part 02 HTML](informative/part-02.html) · [Markdown](informative/part-02.md) — 1,782 words
+- [Part 03 HTML](informative/part-03.html) · [Markdown](informative/part-03.md) — 1,792 words
+- [Part 04 HTML](informative/part-04.html) · [Markdown](informative/part-04.md) — 1,789 words
+- [Part 05 HTML](informative/part-05.html) · [Markdown](informative/part-05.md) — 1,770 words
+- [Part 06 HTML](informative/part-06.html) · [Markdown](informative/part-06.md) — 1,798 words
+- [Part 07 HTML](informative/part-07.html) · [Markdown](informative/part-07.md) — 1,789 words
+- [Part 08 HTML](informative/part-08.html) · [Markdown](informative/part-08.md) — 1,785 words
+- [Part 09 HTML](informative/part-09.html) · [Markdown](informative/part-09.md) — 1,787 words
+- [Part 10 HTML](informative/part-10.html) · [Markdown](informative/part-10.md) — 1,752 words
+- [Part 11 HTML](informative/part-11.html) · [Markdown](informative/part-11.md) — 1,621 words
+- [Part 12 HTML](informative/part-12.html) · [Markdown](informative/part-12.md) — 1,785 words
+- [Part 13 HTML](informative/part-13.html) · [Markdown](informative/part-13.md) — 1,700 words
+- [Part 14 HTML](informative/part-14.html) · [Markdown](informative/part-14.md) — 1,786 words
+- [Part 15 HTML](informative/part-15.html) · [Markdown](informative/part-15.md) — 1,787 words
+- [Part 16 HTML](informative/part-16.html) · [Markdown](informative/part-16.md) — 408 words

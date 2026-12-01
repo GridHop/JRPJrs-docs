@@ -1,3 +1,17 @@
+CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
+
+A central principle follows within the framework:
+
+Whatever present or future effects depend on earlier events must be generated through physically instantiated present conditions and the lawful dynamics acting on them.
+
+Earlier states cannot perform new causal work after ceasing to exist.
+
+If two present states agree in every categorical physical respect, CTGP requires what comes next for each to be governed by the same laws and transition probabilities, regardless of differences in past-tensed truth profiles that have no dynamical role.
+
+This does not require observers to decode every causally relevant feature. Present physical conditions may be distributed, complex, scrambled, or computationally inaccessible.
+
+Physical causal relevance is not identical to recoverable historical information.
+
 This is a theoretical commitment of CTGP, not an independently established result about every possible fundamental theory.
 
 12. Causality is lawful dependence, not foreknowledge
@@ -201,22 +215,4 @@ Ordinary biological replacement involves ongoing physical organization participa
 Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
 
 Consider a city reconstructed elsewhere from detailed plans. The new city may closely resemble the original without thereby being numerically identical to it.
-
-Similarly, reconstructing someone’s physical and psychological organization does not automatically establish preservation of that person’s numerical identity.
-
-The distinction motivates a candidate criterion:
-
-Personal identity consists in uninterrupted causal inheritance of an embodied organization, rather than reconstruction from a representation.
-
-This is a philosophical proposal, not an established theorem of physics.
-
-If adopted, it suggests:
-
-\* Sleep and anesthesia with continuing physical organization: identity preserved.  
-\* Gradual biological replacement within an ongoing organism: identity preserved.  
-\* Gradual synthetic replacement integrated into that organization: plausibly preserved.  
-\* Scan, destruction, and reconstruction elsewhere: identity not preserved under this criterion.  
-\* Reconstruction while the original survives: two distinct individuals.  
-\* Copying from stored information: creation of another individual.  
-\* Gradual repair of the Ship of Theseus: plausibly preservation of the original ship.
 

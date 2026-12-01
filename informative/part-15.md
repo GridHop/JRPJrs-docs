@@ -1,3 +1,11 @@
+with T₀ ≈ 2.725 K, a relation that has been checked out past redshift 1. So comoving observers anywhere who measure the same background temperature are at the same cosmic time, to good approximation, without anyone ever synchronizing anything. The dipole in that radiation, about 3.36 mK, is our own motion at roughly 370 km/s relative to the comoving frame, the frame whose clocks keep cosmological time to good approximation.
+
+Now, gapless. Andersson, Galloway and Howard showed that a regular τ is continuous (in fact locally Lipschitz). A continuous function on a connected spacetime takes all the values in between any two it takes, so the values of τ fill an unbroken interval. Since τ is positive everywhere and goes to zero toward the past without ever reaching it, that interval is
+
+0 < τ < T
+
+where T is infinite if the universe expands forever, as the standard model says ours does. So no cosmic time is skipped: between any two slices there's a slice for every value in between. The same holds along every worldline. If a future-directed worldline λ runs from τ = a to τ = b, then τ along it is continuous and strictly increasing, so for every c between a and b there's exactly one point on λ where τ = c. No worldline jumps over a slice.
+
 Notice also what the open bottom end means. There's no first slice. The beginning is a boundary of the loaf, not an instant in it, so cosmic time starts without a first moment, the way the numbers greater than zero have no smallest member.
 
 Two things can look like gaps but aren't. The first is the shape of the slices. In a lumpy universe τ stops being smooth where the longest-time paths from the past stop being unique, so the slices can pick up creases. Near a black hole, a slice can run up against the singularity, which isn't a place in spacetime but marks where spacetime stops, so the slice is left incomplete there, and a worldline that ends at the singularity simply stops crossing later slices; that's something ending, not time skipping. More generally, regularity alone doesn't guarantee that every slice is smooth or even connected. None of that is a gap in time: gaplessness is about τ's values, which still fill an unbroken interval, and about each worldline, which still passes through every value between any two it reaches. The second is an endless past. If causal paths reaching an event could have unboundedly long proper times, as in some models where the past goes on forever, τ would be infinite there rather than gappy, and you'd count instead from some physically distinguished slice, such as a bounce.
@@ -37,14 +45,4 @@ Cosmological time isn’t a coordinate choice. Andersson, Galloway and Howard (1
 τ(p) = sup { L(λ) : λ a past-directed causal curve from p }
 
 the longest proper time along any causal path reaching p from its past. That uses only the spacetime geometry: no coordinates, no observers, no velocities. Every observer, comoving or not, gets the same τ at the same event. What is a coordinate choice is the neutrino’s slice. Its “now” comes from synchronizing clocks with light signals in its own momentary rest frame, and it changes with its speed. Both slicings can be drawn, but they aren’t on a par: one depends on who’s doing the slicing, and the other doesn’t. The neutrino’s slice is still a valid way of labeling events, but what exists of it is only where it meets the current τ-slice. That’s why τ works as a universal time standard. It isn’t a clock that sets anyone’s local rate, since local clocks keep their own proper time, but it’s the common time every one of them sits under. One can call a τ-slice “one shared tick of the cosmic clock,” and that’s exactly right, as long as “tick” means one instant of a gapless succession rather than a discrete beat with gaps between beats.
-
-The shift in simultaneity is Δt′ = γ v Δx / c², and Andromeda is about 2.5 million light-years away, so for motion along that line it comes to about γ(v/c) × 2.5 million years. “Thousands of years” corresponds to a few hundred km/s, roughly Earth’s own speed relative to the cosmic background; 370 km/s gives about 3,000 years. A neutrino moving near light speed would put those events millions of years apart or more.
-
-None of this makes the τ-slice an absolute “now” in the block universe, where every slice exists equally and none is special. But “not an absolute now” and “just a convenient coordinate choice” are different claims, and only the first is true.
-
-A clock can still be deliberately set to τ: read the local CMB temperature to find your cosmic time, and use the dipole to correct for your motion.
-
-There's a real-world precedent. GPS satellite clocks are deliberately rate-adjusted at the factory, because otherwise they'd drift about 38 microseconds a day from ground time. A clock built to track τ would work the same way: it would keep its own proper time but correct its rate for its motion relative to the CMB and for local gravity.
-
-Devices don't keep a server's time on their own; they sync to it by design, and local clocks relate to τ the same way.
 

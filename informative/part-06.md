@@ -1,3 +1,10 @@
+The distinction matters because an effective operation is not necessarily identical to one uniquely localized spacetime event. It may represent a transformation implemented through multiple physical interactions or delocalized quantum degrees of freedom.
+Consequently, an underlying description with definite spacetime causal relationships need not imply that the effective operations admit a classical mixture of definite orders.
+This is not the same as saying that each run behaves like an A-before-B or a B-before-A circuit, with ordinary classical probabilities. That simpler explanation fails to reproduce quantum-switch interference, even in theories where some underlying variable, such as a particle’s path, does take one route.
+3. Examples from single-outcome quantum theories
+Two existing approaches illustrate how single-outcome ontologies can accommodate quantum interference without necessarily assigning a unique classical ordering to effective operations.
+Bohmian mechanics
+In Bohmian mechanics, particles have definite trajectories, while the guiding wave propagates through coherent alternatives.
 Consider a quantum switch implemented using a massive particle whose spatial path controls whether it encounters operation A or B first. Before the paths recombine, the particle follows one actual route, but the interference observed at the output depends on the guiding wave associated with both routes.
 Bohmian mechanics reproduces the standard quantum predictions for output-position measurements under quantum equilibrium.
 Thus, a definite underlying trajectory does not make the experiment equivalent to an ordinary classical mixture of definite-order circuits.
@@ -77,15 +84,3 @@ If those states are identical, their overlap has magnitude one and they carry no
 If the environmental states are orthogonal,
 ⟨e_BA|e_AB⟩ = 0,
 they are perfectly distinguishable. The interference term disappears, leaving
-P(+) = P(−) = ½.
-That’s decoherence. The environment has become correlated with the alternative orderings, and interference in the reduced system is lost.
-Nobody has to look at the environment for this to happen. The effect depends on physical entanglement and distinguishability, not on whether a human observer learns anything.
-There is a familiar quantitative relation here from Englert’s 1996 work on interference visibility and which-way information. For two equally weighted alternatives with pure environmental marker states, define the distinguishability as
-D = √(1 − |⟨e_BA|e_AB⟩|²).
-If V denotes the normalized interference visibility, then in the ideal pure-state case,
-V = |⟨e_BA|e_AB⟩|,
-and
-V² + D² = 1.
-More generally, the complementarity relation is
-V² + D² ≤ 1.
-This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.

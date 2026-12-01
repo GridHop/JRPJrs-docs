@@ -1,3 +1,12 @@
+Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
+If the two offset states are orthogonal and we measure the clock in the superposition basis
+|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
+then the corresponding probabilities are
+P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
+Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
+For example, if the real part of the overlap is 0.854, then
+P(+) = ½(1 + 0.854) = 0.927.
+That numerical result is just an illustration of the formula, not a universal prediction about quantum clocks.
 There are several qualifications here. The clock states have to be defined consistently, the intervention model matters, and one must distinguish a genuine coherent measurement from merely reading out a classical clock value. The formula is an idealized two-branch model, not a general theorem covering every quantum-clock construction.
 This is relevant to quantum reference frames because different physical clocks need not supply identical descriptions of when an interaction occurs. Baumann and Lock investigated temporal localization and causality across quantum reference frames in 2026. Their analysis shows that consistent modeling of interventions across multiple clocks can require temporal delocalization, and that certain cases naturally lead to indefinite operational causal order.
 That still doesn’t mean different clocks literally create different objective histories. Nor does it prove that there’s one unique fundamental history. Those are further interpretive questions.
@@ -71,8 +80,3 @@ Suppose a particular event happened but left no recoverable record. The fact tha
 Conversely, the mere logical possibility of such a hidden fact does not give us evidence that it exists.
 Those two points are easy to confuse when discussing quantum mechanics.
 The experiments tell us something definite about which operational descriptions fail. They do not automatically provide a complete ontology of time.
-So my answer would be that the two alternatives in the question are not necessarily exhaustive, and they aren’t always mutually exclusive.
-For the effective operations in a quantum switch, the process can be causally nonseparable. An ordinary classical mixture of definite operation orders is not an adequate explanation of its statistics.
-For the finer-grained interactions in the laboratory, a definite spacetime causal ordering can still exist.
-For a proposed deeper ordering of reality, the answer depends on the theory. Some possible underlying descriptions may preserve definite facts about trajectories or events; others may not. Whether those descriptions make distinct empirical predictions is a separate question.
-And for genuinely quantum spacetime, we don’t yet have the experimental evidence needed to decide whether fundamental causal order must be indefinite.
