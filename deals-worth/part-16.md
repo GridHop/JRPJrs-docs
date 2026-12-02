@@ -2,117 +2,133 @@
 
 Part 16 of 21 (1,798 words)
 
-"Its back plates," Alicia said, and there it was again, the tone. She'd been sitting here for an hour and a half, and she had notes. "Before it does anything that isn't biting or clawing, the plates on its back stand up. Different arrangement every time.
+She turns the phone toward him without taking her eyes off the screen. A news feed scrolls past. Headlines. Clips of the same footage recorded off people's televisions.
 
-"The armored man turned into lightning," Biscuit said.
+Jeff stares at the tiny armored man, who is shouting at the sky between swings.
 
-"How long's this been going?" Jeff asked.
+A dry voice from the doorway says, "Somebody want to tell the blind man what's happening on the television?"
 
-"Since about noon." Alicia was practically bouncing on her toes. "He was just walking around this canyon on camera, showing off. Posing on rocks. Nobody knew there was a dragon there. He didn't know there was a dragon there. It wasn't in a cave, Jeff. It was one of the rock formations. He walked up and knocked on it with his axe, like knocking on a door, to see how it sounded."
+The room goes quiet in a new and uncomfortable way.
+
+"Oh my gosh." Alicia finally looks away from the screen, sees the short bald man in the cardigan and sunglasses, and is off the couch in one motion. "Hi. I'm so sorry. I thought you were a neighbor. I'm Alicia."
+
+"Yogi. I get that a lot."
+
+"The dragon's back is doing the thing again," Biscuit says, trotting to the middle of the rug.
+
+"What thing?" Yogi asks.
+
+"Its back plates," Alicia says, and there it is again, the tone. She's been sitting here for an hour and a half, and she has notes. "Before it does anything that isn't biting or clawing, the plates on its back stand up. Different arrangement every time."
+
+"The armored man turned into lightning," Biscuit says.
+
+"How long's this been going?" Jeff asks.
+
+"Since about noon." Alicia is practically bouncing on her toes. "He was just walking around this canyon on camera, showing off. Posing on rocks. Nobody knew there was a dragon there. He didn't know there was a dragon there. It wasn't in a cave, Jeff. It was one of the rock formations. He walked up and knocked on it with his axe, like knocking on a door, to see how it sounded."
 
 "And it sounded like a dragon."
 
 "It sounded like a dragon."
 
-Jeff watched the dragon track the lightning streak and pivot, it fought like something that had done so many times and had kept track of what worked.
+Jeff watches the dragon track the lightning streak and pivot, it fights like something that has done so many times and has kept track of what works.
 
-Jeff looked at the screen. At the canyon floor, the pillars, the scattered crystals, the tiny armored man and the huge dragon. He looked at every part of the picture he could.
+Jeff looks at the screen. At the canyon floor, the pillars, the scattered crystals, the tiny armored man and the huge dragon. He looks at every part of the picture he can.
 
-There was no genie anywhere in it.
+There's no genie anywhere in it.
 
-"Well," Jeff said, and felt his pulse pick up, and felt the familiar heat bloom behind his eyes. "It just so happens I've got two wishes left."
+"Well," Jeff says, and feels his pulse pick up, and feels the familiar heat bloom behind his eyes. "It just so happens I've got two wishes left."
 
-Alicia spun to face him so fast her hair clip finally gave up and hit the floor.
+Alicia spins to face him so fast her hair clip finally gives up and hits the floor.
 
 "You found another genie?"
 
-Jeff pointed both hands at Yogi, like a game show host revealing the car.
+Jeff points both hands at Yogi, like a game show host revealing the car.
 
-"Oh," Alicia said. "Oh, you're— I thought you were a neighbor!"
+"Oh," Alicia says. "Oh, you're— I thought you were a neighbor!"
 
-"You mentioned," Yogi said.
+"You mentioned," Yogi says.
 
-"Your eyes are doing the thing," Biscuit told Jeff.
+"Your eyes are doing the thing," Biscuit tells Jeff.
 
 "They're excited."
 
 "They're very excited."
 
-And then Biscuit went completely still, in the particular way that means everything inside has started moving at once.
+And then Biscuit goes completely still, in the particular way that means everything inside has started moving at once.
 
-"Two," he said.
+"Two," he says.
 
-"Two," Jeff agreed.
+"Two," Jeff agrees.
 
-"Jeff." Biscuit stood up. "You promised."
+"Jeff." Biscuit stands up. "You promised."
 
-"I didn't forget," Jeff said.
+"I didn't forget," Jeff says.
 
-He pulled the cyan die out of his pocket and held it up out of habit, for nobody in particular. "Real quick. Yogi, Alicia. Alicia, Yogi. Yogi, Biscuit. Biscuit, Yogi. Found him through this in the woods, he's great, he's blind, he knows where your hand is anyway, don't ask how, he'll say later. Okay."
+He pulls the cyan die out of his pocket and holds it up out of habit, for nobody in particular. "Real quick. Yogi, Alicia. Alicia, Yogi. Yogi, Biscuit. Biscuit, Yogi. Found him through this in the woods, he's great, he's blind, he knows where your hand is anyway, don't ask how, he'll say later. Okay."
 
-"Starts with 'I wish,'" Yogi said.
+"Starts with 'I wish,'" Yogi says.
 
-"I know it starts with 'I wish.'" Jeff squared his shoulders. "Yogi. I wish for Biscuit to change into a human."
+"I know it starts with 'I wish.'" Jeff squares his shoulders. "Yogi. I wish for Biscuit to change into a human."
 
-"Granted," Yogi said.
+"Granted," Yogi says.
 
-Light came up out of the rug.
+Light comes up out of the rug.
 
-It didn't flash. It poured upward and wrapped around the dog in slow, shifting ribbons, patterns folding inside patterns faster than Jeff's eyes could agree on, and the shape inside it stretched, and rose, and kept rising.
+It doesn't flash. It pours upward and wraps around the dog in slow, shifting ribbons, patterns folding inside patterns faster than Jeff's eyes can agree on, and the shape inside it stretches, and rises, and keeps rising.
 
-Alicia had the couch quilt airborne before the glow had even started to fade. It landed square on top of the new shape like a net dropped over a bird.
+Alicia has the couch quilt airborne before the glow has even started to fade. It lands square on top of the new shape like a net dropped over a bird.
 
-"Uh," said a voice from under the quilt. It was Biscuit's voice. Same kid. It just came out of a different throat now, a little lower, a little rougher at the edges, like a song played on a new instrument. "Why is it— oh. Oh. I have hands."
+"Uh," says a voice from under the quilt. It's Biscuit's voice. Same kid. It just comes out of a different throat now, a little lower, a little rougher at the edges, like a song played on a new instrument. "Why is it— oh. Oh. I have hands."
 
-Two hands came out from under the quilt and held themselves up in front of the fabric. Then the quilt got pulled down to the shoulders, wrapped tight like a cape, and there was a boy standing on the rug. Fifteen, maybe. Tan skin tone. Very dark brown eyes. Wild, spiky blond hair that was, to the shade, the exact yellow of his coat.
+Two hands come out from under the quilt and hold themselves up in front of the fabric. Then the quilt gets pulled down to the shoulders, wrapped tight like a cape, and there's a boy standing on the rug. Fifteen, maybe. Tan skin tone. Very dark brown eyes. Wild, spiky blond hair that is, to the shade, the exact yellow of his coat.
 
-He took one step, and his knee made a decision without consulting the rest of him. He caught the arm of the couch and hung there.
+He takes one step, and his knee makes a decision without consulting the rest of him. He catches the arm of the couch and hangs there.
 
 "Whoa. Whoa. Okay. Everything is really far down."
 
-"The dog got taller," Yogi observed.
+"The dog got taller," Yogi observes.
 
-"How do you even— later, right, later." Jeff's grin was taking over his whole face. He couldn't stop it and wasn't trying.
+"How do you even— later, right, later." Jeff's grin is taking over his whole face. He can't stop it and isn't trying.
 
-He watched the boy test his own weight, and a quiet thought slid in under the noise. The wish hadn't made anyone new. There was no stranger in the living room. It was the same someone who'd been there the whole time, who argued about the playoffs and read the book on the side table and waited by the door. The wish had just handed him a different set of hands.
+He watches the boy test his own weight, and a quiet thought slides in under the noise. The wish hasn't made anyone new. There's no stranger in the living room. It's the same someone who's been there the whole time, who argues about the playoffs and reads the book on the side table and waits by the door. The wish has just handed him a different set of hands.
 
-Biscuit let go of the couch. Stood. Swayed. Stayed up.
+Biscuit lets go of the couch. Stands. Sways. Stays up.
 
-"Two legs is so much easier than I thought," he said, amazed. "You guys make it look hard. You guys are so dramatic about it." His hip twitched. He looked over his shoulder. His hip twitched again. "I keep trying to wag. There's nothing there. It's like reaching for a step that's not there."
+"Two legs is so much easier than I thought," he says, amazed. "You guys make it look hard. You guys are so dramatic about it." His hip twitches. He looks over his shoulder. His hip twitches again. "I keep trying to wag. There's nothing there. It's like reaching for a step that's not there."
 
-"You'll get used to it," Alicia said.
+"You'll get used to it," Alicia says.
 
-"I don't want to get used to it, I liked it." Then his face changed, and Jeff saw the worry arrive all at once. Biscuit turned his head, closed his eyes, and breathed in through his nose. Long and slow.
+"I don't want to get used to it, I liked it." Then his face changes, and Jeff sees the worry arrive all at once. Biscuit turns his head, closes his eyes, and breathes in through his nose. Long and slow.
 
-His eyes snapped open.
+His eyes snap open.
 
-"Yogi had eggs," he said. "Over easy."
+"Yogi had eggs," he says. "Over easy."
 
-Yogi was quiet for a moment. "That was three days ago."
+Yogi is quiet for a moment. "That was three days ago."
 
-A grin split Biscuit's face so wide it looked like it hurt. "Still got it." He turned toward the kitchen. "And there's a bag of chips open in the pantry that somebody said they didn't open."
+A grin splits Biscuit's face so wide it looks like it hurts. "Still got it." He turns toward the kitchen. "And there's a bag of chips open in the pantry that somebody said they didn't open."
 
-"I have no idea what you're talking about," said Alicia, who had opened the chips.
+"I have no idea what you're talking about," says Alicia, who opened the chips.
 
-"You could've wished me switchable." He looked down at his hands, then back at Jeff, and the grin didn't leave, but something rueful sat down next to it. "Human and dog. Whenever I wanted."
+"You could've wished me switchable." He looks down at his hands, then back at Jeff, and the grin doesn't leave, but something rueful sits down next to it. "Human and dog. Whenever I wanted."
 
-Jeff opened his mouth, closed it, and pointed at him.
+Jeff opens his mouth, closes it, and points at him.
 
-"Yeah," he admitted. "That would've been the smarter wish."
+"Yeah," he admits. "That would've been the smarter wish."
 
-"Okay," Alicia said, and clapped once, and the whole house seemed to change gears. "Weapons. Stuff. Now."
+"Okay," Alicia says, and claps once, and the whole house seems to change gears. "Weapons. Stuff. Now."
 
-"Attic," Jeff said, already moving.
+"Attic," Jeff says, already moving.
 
 "Attic!"
 
-"Do I need clothes?" Biscuit called, following them down the hall with the quilt dragging behind him like a royal train.
+"Do I need clothes?" Biscuit calls, following them down the hall with the quilt dragging behind him like a royal train.
 
-"YES," Jeff said. "Obviously. Stay away from me until you have pants."
+"YES," Jeff says. "Obviously. Stay away from me until you have pants."
 
 "Whose pants?"
 
-Jeff yanked down the attic ladder. Alicia was up it in four quick steps, her head and shoulders vanishing into the dusty dark, and then her voice drifted down, flat with realization.
+Jeff yanks down the attic ladder. Alicia is up it in four quick steps, her head and shoulders vanishing into the dusty dark, and then her voice drifts down, flat with realization.
 
 "It's not up here."
 
@@ -124,19 +140,19 @@ Jeff yanked down the attic ladder. Alicia was up it in four quick steps, her hea
 
 "The raccoon thing, Jeff."
 
-Jeff closed his eyes briefly as the memory of the raccoon thing arrived. "Bedroom."
+Jeff closes his eyes briefly as the memory of the raccoon thing arrives. "Bedroom."
 
 "Bedroom!"
 
-Alicia came down the ladder fast and cracked the top of her head on the frame of the hatch on the way. It made a real sound, a solid wooden thunk.
+Alicia comes down the ladder fast and cracks the top of her head on the frame of the hatch on the way. It makes a real sound, a solid wooden thunk.
 
-"Huh," she said, mildly, and kept going.
+"Huh," she says, mildly, and keeps going.
 
-Jeff's own scalp prickled in sympathy, a reflex for a kind of hurt she'd never have to collect on. He'd been married to her for years, and he still flinched every single time.
+Jeff's own scalp prickles in sympathy, a reflex for a kind of hurt she'll never have to collect on. He's been married to her for years, and he still flinches every single time.
 
-In the bedroom, Alicia dove into the closet and came out with an armful of red-and-white fabric, which she lobbed past Jeff into the hallway. "Biscuit! Those are Jeff's pajamas I shrunk in the dryer."
+In the bedroom, Alicia dives into the closet and comes out with an armful of red-and-white fabric, which she lobs past Jeff into the hallway. "Biscuit! Those are Jeff's pajamas I shrunk in the dryer."
 
-"That's where those went," Jeff said.
+"That's where those went," Jeff says.
 
 "They went to a better place."
 
@@ -144,31 +160,31 @@ In the bedroom, Alicia dove into the closet and came out with an armful of red-a
 
 "And now they're his good pajamas."
 
-From the hallway came the sounds of a boy fighting pajama pants for the first time in his life and losing several early rounds. Jeff pulled a hoodie out of his dresser and tossed it out the door without looking. "And that."
+From the hallway come the sounds of a boy fighting pajama pants for the first time in his life and losing several early rounds. Jeff pulls a hoodie out of his dresser and tosses it out the door without looking. "And that."
 
-"This smells like you," Biscuit called.
+"This smells like you," Biscuit calls.
 
 "It's my hoodie."
 
 "It's nice. It's just a lot."
 
-Biscuit reappeared in the doorway wearing pajama pants that stopped a few inches above his ankles, a hoodie that went down to the middle of his thighs, and the fiercely dignified expression of someone who knows exactly how he looks and has decided to be above it. The drawstring hung loose. The waistband was already sliding.
+Biscuit reappears in the doorway wearing pajama pants that stop a few inches above his ankles, a hoodie that goes down to the middle of his thighs, and the fiercely dignified expression of someone who knows exactly how he looks and has decided to be above it. The drawstring hangs loose. The waistband is already sliding.
 
-Alicia crossed the room, knelt, and tied the drawstring in a firm double knot. "There. Now they'll stay up."
+Alicia crosses the room, kneels, and ties the drawstring in a firm double knot. "There. Now they'll stay up."
 
-"Thanks." He peered down at the knot. "How'd you do that so fast? Fingers are hard."
+"Thanks." He peers down at the knot. "How'd you do that so fast? Fingers are hard."
 
 "Practice."
 
-Biscuit wiggled all ten of his and looked at them with deep suspicion.
+Biscuit wiggles all ten of his and looks at them with deep suspicion.
 
-The bag wasn't under the bed, so it was in the basement, and the basement was dark, because the bulb at the bottom of the stairs had been dead for a month and a half and both of them had decided, independently and without discussion, that it was the other one's job.
+The bag isn't under the bed, so it's in the basement, and the basement is dark, because the bulb at the bottom of the stairs has been dead for a month and a half and both of them have decided, independently and without discussion, that it's the other one's job.
 
-Halfway down the stairs, the tattoo on the back of Jeff's neck woke up.
+Halfway down the stairs, the tattoo on the back of Jeff's neck wakes up.
 
-It always did in the dark. A faint gold halo, glowing soft through the collar of his hoodie, and lower, behind the fabric over the right side of his stomach, the dim outline of a smiley face with a single red tear. Not bright. Just enough to see by if you didn't mind a little atmosphere.
+It always does in the dark. A faint gold halo, glowing soft through the collar of his hoodie, and lower, behind the fabric over the right side of his stomach, the dim outline of a smiley face with a single red tear. Not bright. Just enough to see by if you don't mind a little atmosphere.
 
-"Your neck's on," Alicia said.
+"Your neck's on," Alicia says.
 
 "I know my neck's on."
 
@@ -176,20 +192,12 @@ It always did in the dark. A faint gold halo, glowing soft through the collar of
 
 "Find the bag."
 
-She found the bag.
+She finds the bag.
 
-It was nothing to look at. A cloth sack the size of a pillowcase, with thin shoulder straps that had been repaired twice with thread that didn't match. Alicia shrugged it on, slid her whole arm into it up to the shoulder, and started naming things.
+It's nothing to look at. A cloth sack the size of a pillowcase, with thin shoulder straps that have been repaired twice with thread that doesn't match. Alicia shrugs it on, slides her whole arm into it up to the shoulder, and starts naming things.
 
-"Healing shards." Her hand came out holding a velvet pouch that clinked, and she tucked it into her hoodie pocket. Arm back in. "Coins. Rope." A coil of rope came out. She looked at it and put it back. "Rope." Another coil came out. "Why do we have so much rope?"
+"Healing shards." Her hand comes out holding a velvet pouch that clinks, and she tucks it into her hoodie pocket. Arm back in. "Coins. Rope." A coil of rope comes out. She looks at it and puts it back. "Rope." Another coil comes out. "Why do we have so much rope?"
 
 "You said rope is always useful."
 
-"I did say that." She put the rope back. "Why did you listen to me."
-
-Jeff dragged a heavy wooden box off the bottom shelf and flipped the lid. Crystal shards lay inside on old towels, broken pieces of a dozen different formations, each one and each of their auras faintly glowing its own color in the dark: amber, frost-blue, a sullen red, a green so bright it looked fake. He started filling his pockets, but he did it the way he'd learned to, holding each piece up against his own finger first. Anything shorter than that was just a very pretty paperweight. He knew because he had a drawer full of very pretty paperweights.
-
-"Red," he muttered. "Blue. Blue. Too short. Too short. Why did I keep this one, it's a pebble."
-
-"Sentimental value," Alicia said from inside the bag.
-
-"It doesn't do anything."
+"I did say that." She puts the rope back. "Why did you listen to me."

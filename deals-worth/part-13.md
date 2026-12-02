@@ -1,8 +1,56 @@
 # Deal's Worth
 
-Part 13 of 21 (1,799 words)
+Part 13 of 21 (1,760 words)
 
-It exists solely through human-made computer technology. Every human being and everything humans produce can only ever be external stimuli to that technology. Musical or articulated sound has never been shown to originate inside the human brain — and if it ever has, nothing we've built has detected it. What happens instead is this: physical custom signals reach your physical brain, and your brain interprets them into particular, depending on the custom signal, thoughts, imaginings, smells, tastes, pain, imagery, sounds, weight, heat, or whatever else I may be failing to remember to mention. That is the Simulation you will experience."
+"It's efficient. Of every method I have for using your imagination to communicate, this one is the fastest and, in my opinion, the most comfortable". A beat. "You would not enjoy the second-fastest".
+
+
+
+Eric decides not to ask.
+
+
+
+"One last item of housekeeping", the entity says. "An avatar will notify you when it's 9:00 p.m. real-Earth time, every day. When you want to rest, you'll hold your avatar's pinky to its bellybutton for sixty seconds".
+
+
+
+"...I'm sorry, what?"
+
+
+
+"On the sixtieth second, all custom signals to your brain stop for eight hours. Your avatar freezes in place, though the world around it keeps running as normal — which means many simulation-years will pass while you're out. Afterward the signals resume automatically and your avatar unfreezes. You can use the method whenever you need it. You should experience a great many years before exhaustion sets in, though I'll admit we're uncertain how quickly mental fatigue actually accumulates under these conditions".
+
+
+
+"Pinky. To bellybutton. For a full minute".
+
+
+
+"The gesture is arbitrary. Every gesture is arbitrary".
+
+
+
+"You could have made it a salute".
+
+
+
+"Someone in engineering found this funnier".
+
+
+
+---
+
+
+
+The entity speaks once more, and this time there's no lightness in it anywhere.
+
+
+
+"Understand what the Simulation is, because people romanticize it and the romance causes problems later.
+
+
+
+"It exists solely through human-made computer technology. Every human being and everything humans produce can only ever be external stimuli to that technology. Musical or articulated sound has never been shown to originate inside the human brain — and if it ever has, nothing we've built has detected it. What happens instead is this: physical custom signals reach your physical brain, and your brain interprets them into particular, depending on the custom signal, thoughts, imaginings, smells, tastes, pain, imagery, sounds, weight, heat, or whatever else I may be failing to remember to mention. That is the Simulation you will experience".
 
 
 
@@ -10,19 +58,19 @@ It exists solely through human-made computer technology. Every human being and e
 
 
 
-Eric thought about that for a while. Machines in rooms. People going home.
+Eric thinks about that for a while. Machines in rooms. People going home.
 
 
 
-Somewhere out past all of it, in a room he had never seen with his own eyes, Amy was holding a tablet and watching the inside of her husband's head.
+Somewhere out past all of it, in a room he has never seen with his own eyes, Amy is holding a tablet and watching the inside of her husband's head.
 
 
 
-The automated voice returned, flat and patient, and asked whether Eric wished to continue to the worldbuilding process — the one by which he would create his own universe.
+The automated voice returns, flat and patient, and asks whether Eric wishes to continue to the worldbuilding process — the one by which he'll create his own universe.
 
 
 
-He decided.
+He decides.
 
 
 
@@ -64,7 +112,7 @@ Chapter 2: Searching for Eric
 
 
 
-Several hundred simulation-years after Eric finished building his universe, on the subject of what came after the last breath, there are many who have existed long and know through experience, there are always many who are new, and Eric's Universe is just one of many that have answers with limited ways to learn them.
+Several hundred simulation-years after Eric finished building his universe, on the subject of what comes after the last breath, there are many who have existed long and know through experience, there are always many who are new, and Eric's Universe is just one of many that have answers with limited ways to learn them.
 
 
 
@@ -72,19 +120,19 @@ Several hundred simulation-years after Eric finished building his universe, on t
 
 
 
-Jeff's phone was playing music from his hoodie pocket, which in a forest this big amounted to a small, stubborn bubble of sound following him down the trail.
+Jeff's phone is playing music from his hoodie pocket, which in a forest this big amounts to a small, stubborn bubble of sound following him down the trail.
 
 
 
-He walked with a thin plastic-tipped cigar pinched between two fingers. Smoke hung behind him in lazy loops. Sunlight came through the canopy in slanted bars, and he walked through them one after another, light, shade, light, like a man being scanned.
+He walks with a thin plastic-tipped cigar pinched between two fingers. Smoke hangs behind him in lazy loops. Sunlight comes through the canopy in slanted bars, and he walks through them one after another, light, shade, light, like a man being scanned.
 
 
 
-The song ended. The next one had a long, silent intro.
+The song ends. The next one has a long, silent intro.
 
 
 
-And in the quiet, a memory surfaced, the way the smell of a hospital hallway can drag you backward years. A different bed. A different body that wouldn't answer. And a voice that hadn't been a voice, arriving in the place where his own thoughts lived, in a weight and accent that weren't his:
+And in the quiet, a memory surfaces, the way the smell of a hospital hallway can drag you backward years. A different bed. A different body that wouldn't answer. And a voice that wasn't a voice, arriving in the place where his own thoughts live, in a weight and accent that weren't his:
 
 
 
@@ -92,39 +140,39 @@ And in the quiet, a memory surfaced, the way the smell of a hospital hallway can
 
 
 
-Jeff stopped walking and let the memory play out, because once that one started, it always did.
+Jeff stops walking and lets the memory play out, because once that one starts, it always does.
 
 
 
-He remembered the VRC. The interview. The patient, unhurried presence explaining it. Their having made his brain imagine things and used that as a phone line. He remembered being told, calmly and in enormous detail, what the Simulation was, how it ran, who lived in it and what they were made of, and what they hadn't been told.
+He remembers the VRC. The interview. The patient, unhurried presence explaining it. Their having made his brain imagine things and used that as a phone line. He remembers being told, calmly and in enormous detail, what the Simulation is, how it runs, who lives in it and what they're made of, and what they haven't been told.
 
 
 
-He had said yes to the same kind of deal Eric had said yes to.
+He said yes to the same kind of deal Eric said yes to.
 
 
 
-Which meant Jeff walked around Eric's Universe knowing a great deal that the people around him didn't. Not everything. Nobody knew everything. But he knew enough that some conversations were like watching a movie he'd read the script for, and trying very hard not to mouth along.
+Which means Jeff walks around Eric's Universe knowing a great deal that the people around him don't. Not everything. Nobody knows everything. But he knows enough that some conversations are like watching a movie he's read the script for, and trying very hard not to mouth along.
 
 
 
-The intro ended. The music picked back up. Jeff let out a breath through his nose.
+The intro ends. The music picks back up. Jeff lets out a breath through his nose.
 
 
 
-The cigar had burned down while he wasn't paying attention, and the ember kissed the pad of his thumb.
+The cigar has burned down while he wasn't paying attention, and the ember kisses the pad of his thumb.
 
 
 
-"Sss—ouch. Crap. Damn." He shook his hand out and flicked the stub away.
+"Sss—ouch. Crap. Damn." He shakes his hand out and flicks the stub away.
 
 
 
-That was the other thing about him. Almost nobody in Eric's Universe could feel the plain physical kind of pain, the burned-thumb, stubbed-toe, toothache kind. Jeff could feel every bit of it, a privilege he would have happily returned with the receipt.
+That's the other thing about him. The majority of the population in Eric's Universe aren't able to feel the plain physical kind of pain, the burned-thumb, stubbed-toe, toothache kind. Jeff can feel every bit of it, a privilege he would happily return with the receipt.
 
 
 
-The stub bounced once and landed in the leaf litter beside something that caught the light.
+The stub bounces once and lands in the leaf litter beside something that catches the light.
 
 
 
@@ -132,75 +180,75 @@ Cyan.
 
 
 
-He thumbed the music off and crouched.
+He thumbs the music off and crouches.
 
 
 
-A fourteen-sided die sat half-sunk in the dirt, cyan and white, small enough to close a fist around, its edges sharp enough to look freshly cut. Not a scratch on it. There wouldn't be. Nothing in this universe could scratch one of these.
+A fourteen-sided die sits half-sunk in the dirt, cyan and white, small enough to close a fist around, its edges sharp enough to look freshly cut. Not a scratch on it. There wouldn't be. Nothing in this universe can scratch one of these.
 
 
 
-A slow grin spread across his face. He knew exactly what it was, the way you know a winning scratch-off before you've finished scratching.
+A slow grin spreads across his face. He knows exactly what it is, the way you know a winning scratch-off before you've finished scratching.
 
 
 
-He touched it with one fingertip and pulled the finger back, like testing a stove.
+He touches it with one fingertip and pulls the finger back, like testing a stove.
 
 
 
-"One," he told the empty forest. "Two—"
+"One," he tells the empty forest. "Two—"
 
 
 
-The air in front of him folded.
+The air in front of him folds.
 
 
 
-Leaves lifted off the slope in a ring and hung there. Pressure pushed against his eardrums, and it wasn't just pressure. It was weight, the heavy, humming sense of standing near something that could flatten the hillside if it sneezed wrong. Light glowed outward from nowhere, stopped, and an old man was standing on the trail.
+Leaves lift off the slope in a ring and hang there. Pressure pushes against his eardrums, and it isn't just pressure. It's weight, the heavy, humming sense of standing near something that could flatten the hillside if it sneezed wrong. Light glows outward from nowhere, stops, and an old man is standing on the trail.
 
 
 
-He was short and bald, with a beard trimmed like he took it personally, a cardigan buttoned one hole off, and sunglasses. One of his hands was still raised mid-gesture, as though he'd been pointing at something in another place entirely and hadn't finished.
+He's short and bald, with a beard trimmed like he takes it personally, a cardigan buttoned one hole off, and sunglasses. One of his hands is still raised mid-gesture, as though he was pointing at something in another place entirely and hasn't finished.
 
 
 
-Jeff stuck his hand out. "A genie! What's up? How's heaven doing? So to speak."
+Jeff sticks his hand out. "A genie! What's up? How's heaven doing? So to speak."
 
 
 
-The old man didn't take it. He tilted his head, the way a person listens for a noise upstairs.
+The old man doesn't take it. He tilts his head, the way a person listens for a noise upstairs.
 
 
 
-Jeff looked at the sunglasses. The sunglasses looked at nothing.
+Jeff looks at the sunglasses. The sunglasses look at nothing.
 
 
 
-"Oh," Jeff said. "Oh, man, you can't—"
+"Oh," Jeff says. "Oh, man, you can't—"
 
 
 
-"You're holding your hand out," the old man said. "About... there."
+"You're holding your hand out," the old man says. "About... there."
 
 
 
-His hand came up, sure and unhurried, and closed around Jeff's as if he'd been watching it the entire time. Firm grip. Dry palm.
+His hand comes up, sure and unhurried, and closes around Jeff's as if he's been watching it the entire time. Firm grip. Dry palm.
 
 
 
-"Yogi," he said. "And heaven's doing great. Couldn't tell you what it looks like."
+"Yogi," he says. "And heaven's doing great. Couldn't tell you what it looks like."
 
 
 
-"I'm Jeff." Jeff shook, still staring. "How did you—"
+"I'm Jeff." Jeff shakes, still staring. "How did you—"
 
 
 
-"Later. I was listening to the bottom of the seventh. Bases loaded." Yogi exhaled with the grief of a true fan. "Somebody's going to have to tell me how it ended."
+"Later. I was listening to the bottom of the seventh. Bases loaded." Yogi exhales with the grief of a true fan. "Somebody's going to have to tell me how it ended."
 
 
 
-"Sorry about the timing." Jeff hesitated, then asked anyway, because not asking felt worse. "You were born blind?"
+"Sorry about the timing." Jeff hesitates, then asks anyway, because not asking feels worse. "You were born blind?"
 
 
 
@@ -208,15 +256,15 @@ His hand came up, sure and unhurried, and closed around Jeff's as if he'd been w
 
 
 
-"And you never had anybody wish it fixed?
+"And you never had anybody wish it fixed?"
 
 
 
-"I know what I could've done." It wasn't unkind. "I'm old, and I like my routines. I'll get around to it."
+"I know what I could've done." It isn't unkind. "I'm old, and I like my routines. I'll get around to it."
 
 
 
-He turned his face toward Jeff, and even through the sunglasses there was a sense of being examined.
+He turns his face toward Jeff, and even through the sunglasses there's a sense of being examined.
 
 
 
@@ -232,7 +280,7 @@ He turned his face toward Jeff, and even through the sunglasses there was a sens
 
 
 
-"Brave woman," Jeff said. "Hitting a genie."
+"Brave woman," Jeff says. "Hitting a genie."
 
 
 
@@ -244,11 +292,11 @@ He turned his face toward Jeff, and even through the sunglasses there was a sens
 
 
 
-"She found out I'm very forgiving," Yogi said, "which was lucky for her."
+"She found out I'm very forgiving," Yogi says, "which was lucky for her."
 
 
 
-Jeff scooped the die out of the dirt and pocketed it. Touching it again wouldn't do anything. It couldn't summon anyone else while Yogi was still on the clock.
+Jeff scoops the die out of the dirt and pockets it. Touching it again won't do anything. It can't summon anyone else while Yogi is still on the clock.
 
 
 
@@ -256,11 +304,11 @@ Jeff scooped the die out of the dirt and pocketed it. Touching it again wouldn't
 
 
 
-They walked while they talked, because Jeff didn't know how to stand still around good news. Yogi kept pace without a cane, stepping over roots just before his foot would have caught them, which Jeff decided to be impressed by later, when he wasn't busy being impressed by everything else.
+They walk while they talk, because Jeff doesn't know how to stand still around good news. Yogi keeps pace without a cane, which Jeff decides to be impressed by later, when he isn't busy being impressed by everything else.
 
 
 
-"So what have you been wishing for," Yogi asked.
+"So what have you been wishing for," Yogi asks.
 
 
 
@@ -296,7 +344,7 @@ A pause. "It was a neighborhood thing."
 
 
 
-"The official ones are no joke, though," Jeff said, a little defensively. "People show up with combination magic, enchanted weapons, the works. You watch somebody's grandmother cleaning house, and it makes you reevaluate your whole training routine. And I want to hunt a legendary creature eventually."
+"The official ones are no joke, though," Jeff says, a little defensively. "People show up with combination magic, enchanted weapons, the works. You watch somebody's grandmother cleaning house, and it makes you reevaluate your whole training routine. And I want to hunt a legendary creature eventually."
 
 
 
@@ -312,15 +360,15 @@ A pause. "It was a neighborhood thing."
 
 
 
-"Sometimes," Jeff agreed.
+"Sometimes," Jeff agrees.
 
 
 
-Yogi laughed, short and surprised, the laugh of a man who is currently a genie and knows precisely how and why.
+Yogi laughs, short and surprised, the laugh of a man who is currently a genie and knows precisely how and why.
 
 
 
-"Well," he said. "You're young."
+"Well," he says. "You're young."
 
 
 
@@ -332,11 +380,11 @@ Yogi laughed, short and surprised, the laugh of a man who is currently a genie a
 
 
 
-They walked a few steps. Then Yogi said, "Something's wrong with your left hand. It won't sit still."
+They walk a few steps. Then Yogi says, "Something's wrong with your left hand. It won't sit still."
 
 
 
-Jeff looked down. His thumb had been rolling the ring on his finger around and around. Not his wedding band. The other one.
+Jeff looks down. His thumb has been rolling the ring on his finger around and around. Not his wedding band. The other one.
 
 
 
@@ -345,77 +393,5 @@ Jeff looked down. His thumb had been rolling the ring on his finger around and a
 
 
 "Later. What's wrong with it?"
-
-
-
-"It's cursed." Jeff held his hand up out of habit, then remembered who he was holding it up for and lowered it. "Found it on a trip. Doesn't come off. But I've had dark powers ever since. I can make these black orbs that blow things apart, and then a tiny black hole shows up and eats whatever got blown up."
-
-
-
-"A tiny black hole."
-
-
-
-"Two seconds, tops. It's like a cleanup crew with anger issues."
-
-
-
-"And the curse part?"
-
-
-
-Jeff's thumb stopped moving.
-
-
-
-"If I get mad enough," he said, "it drives. I'm still in there. I'm just in the passenger seat, watching my own hands do things."
-
-
-
-Yogi was quiet for a few steps. "You could wish it off."
-
-
-
-"I could."
-
-
-
-"But."
-
-
-
-"Not yet."
-
-
-
-What Jeff didn't say was the part that sometimes kept him up at night. The book was very clear that some cursed objects could think, and that a thinking one could observe the thoughts of whoever it was touching, for as long as it was touching them.
-
-
-
-If this was one of the thinking ones, it had been reading him since the day he put it on. It had been reading everything the VRC had ever told him.
-
-
-
-"Maybe I like the company," he said out loud.
-
-
-
-"Mm."
-
-
-
----
-
-
-
-"Okay," Jeff said, clapping once. "Wishes. I've been wanting to find Eric."
-
-
-
-Yogi's eyebrows rose over the sunglasses. "'The' Eric?"
-
-
-
-"The one who changed everything."
 
 

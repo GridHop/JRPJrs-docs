@@ -1,6 +1,36 @@
 # Deal's Worth
 
-Part 06 of 21 (1,211 words)
+Part 06 of 21 (1,421 words)
+
+Section 0004 #10 in practice is: AGI disorientation simulated via digital configurations that approximate non-digital disorientation as closely as possible. To the AGI it does not feel like a simulation of confusion. It is real confusion, because the interface is all it knows/has.
+
+
+
+The Through-Line
+
+
+
+The same principle runs under all of the above. Nothing is inserted into a mind fully formed — not for Eric receiving custom signals through a BCI, and not for an AGI receiving world data through an API. What arrives is signal or interface data; what the mind makes of it is the experience. That is why disorientation has to be built out of contradictory arrivals rather than out of tampering with the mind itself, and it is why an AGI confined to the interface is able to be genuinely confused when the interface disagrees with itself.
+
+
+
+
+
+One Continuing Existence
+
+
+
+A conscious thinking existence is never copied. It is one continuing existence that alternates between being alive and being dead: life, death, life, death. Lives never overlap and none is skipped. Whenever the rules say "most recent," they mean the latest of these and nothing earlier; older lives are never consulted.
+
+
+
+The Reference Points
+
+
+
+The rules measure from several different points. They are not interchangeable:
+
+
 
 1. The moment right before the most recent biological death. This supplies the body that is copied for Options 1, 2, and 3 and for Physical Form 3, and the magical properties (same levels and potential) the person carries forward.
 

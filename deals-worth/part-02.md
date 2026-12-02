@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 02 of 21 (1,799 words)
+Part 02 of 21 (1,781 words)
 
 1. Thinking existences always retain their ability to move/will things as they could in the 9 minutes before Eric first controlled his avatar.
 
@@ -136,7 +136,7 @@ All weapons of mass destruction and their means of creation are not at Earth. Al
 
 “From now on, these permanent “universe laws/rules” override all that conflicts with such:
 
-Magic is incapable of “use for spying, manipulating nervous systems of others, and/or bypassing physical coverings”. “Any “result of any "time that any existence dies”" ever not being "that existence's" death" is impossible. “””That existence's" death" ever not being “"that existence" being dead due to “that existence” having died”" is impossible. "The use of any one physical touch ever being able to damage/injure/kill more than 12% of any one unit" is impossible except "while "said physical touch" is in physical contact with at least 68% of ""said unit's" entire surface""/"while "said physical touch" has enough physical force used against ""said unit's" "part that is in contact with "said physical touch""" whereby ""said unit's" "part that is in contact with "said physical touch""" is a "part that is able to be "damaged to the extent of"/"removed/detached in any way" resulting in the death of "said unit""".””
+Magic is incapable of “use for spying (except that “one's sharing of one's own objective surroundings with others” is able to be via magic), manipulating nervous systems of others, and/or bypassing physical coverings”. “Any “result of any "time that any existence dies”" ever not being "that existence's" death" is impossible. “””That existence's" death" ever not being “"that existence" being dead due to “that existence” having died”" is impossible. "The use of any one physical touch ever being able to damage/injure/kill more than 12% of any one unit" is impossible except "while "said physical touch" is in physical contact with at least 68% of ""said unit's" entire surface""/"while "said physical touch" has enough physical force used against ""said unit's" "part that is in contact with "said physical touch""" whereby ""said unit's" "part that is in contact with "said physical touch""" is a "part that is able to be "damaged to the extent of"/"removed/detached in any way" resulting in the death of "said unit""".””
 
 
 
@@ -190,7 +190,7 @@ upon being implanted without the implantee's informed consent
 
 	•	a both simultaneously “non-”physical form 4” and non-”spirit/soul form” existence” ever “”interacting with”, becoming, and/or detecting” Physical form 4
 
-	•	A magical portal “being invisible”/”exceeding 62% transparency”/”capable of being used for spying”
+	•	A magical portal “being invisible”/”exceeding 62% transparency”/”capable of being used for spying (except for “one's sharing of one's own objective surroundings with others”)”
 
 	•	“Use of magic” affecting internal parts of living existences except by traveling from outside-in (except self-transformation)
 
@@ -241,7 +241,3 @@ Physical invisibility/transparency is impossible for existences under 70,128 hou
 
 
 “Section 0013:
-
-“This is the state (overriding all that conflicts with such) of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
-
-“Scattered throughout Eric’s universe, there “permanently and unchangeably” are many indestructible physical form 1 “non-crystal”/”non-crystalline”/”non-living”/”non-thinking” objects of various sizes/shapes that entail: 

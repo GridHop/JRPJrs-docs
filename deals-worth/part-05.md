@@ -1,6 +1,18 @@
 # Deal's Worth
 
-Part 05 of 21 (1,786 words)
+Part 05 of 21 (1,776 words)
+
+“Permanent, unbreakable magical constraints on all wish-granters summoned via any of Eric’s system's objects, “apply and are in effect” from now on:
+
+1. “Any wish to make “a dead existence be/become alive again”” is not able to be granted
+
+2. “Any wish “observably motivated by evil/malice”” is not able to be granted
+
+3. “Any wish to make an existence appear/be revealed as guilty” is not able to be granted
+
+4. “Any wish to make an existence immortal” is not able to be granted
+
+5. “Any wish with an irreversible effect and/or causing an inability” is not able to be granted
 
 6. “Any wish to to “locate a “””wish-granter”-summoning” object” or create a new “””wish-granter”-summoning” object”””” is not able to be granted
 
@@ -47,6 +59,8 @@ Part 05 of 21 (1,786 words)
 22. “Any wish for a 'delayed/future-dated wish effect that would (still) be in effect 24.1 hours after granted” is not able to be granted
 
 23. “Any wish that would 'interfere with a non-conscious electronic device's “medium-related functions regarding audio, video, and/or communication” via a wish effect due to that wish' that would (still) be in effect 24.1 hours after granted” is not able to be granted
+
+24. “Per ”what is granted via ”a wish granted by a wish-granter””, “one's sharing of one's own objective surroundings with others” is limited to what is within a 660ft radius of the sharer's current location, and only (1) of “publicly open areas” and “the enclosed space the sharer is within”, (2) from a viewpoint within that radius that is not within any other conscious thinking existence's 27ft “invisible radius”, (3) at no more visual detail than “20/20 vision” would have from that viewpoint, and (4) of sound no more than what is audible at the sharer's location via “normal hearing””
 
 
 
@@ -145,33 +159,3 @@ To be disorientation specifically, the configuration has to target the AGI's ori
 * Identity: reflection and mirror data mismatch the avatar; name and role metadata conflict; self-recognition cues become unreliable.
 
 Identity is the constrained one. Eric's rules forbid direct mental or memory manipulation by another existence, so identity disorientation must arise indirectly, out of contradictions in the interface. No one rewrites the AGI's mind.
-
-Section 0004 #10 in practice is: AGI disorientation simulated via digital configurations that approximate non-digital disorientation as closely as possible. To the AGI it does not feel like a simulation of confusion. It is real confusion, because the interface is all it knows/has.
-
-
-
-The Through-Line
-
-
-
-The same principle runs under all of the above. Nothing is inserted into a mind fully formed — not for Eric receiving custom signals through a BCI, and not for an AGI receiving world data through an API. What arrives is signal or interface data; what the mind makes of it is the experience. That is why disorientation has to be built out of contradictory arrivals rather than out of tampering with the mind itself, and it is why an AGI confined to the interface is able to be genuinely confused when the interface disagrees with itself.
-
-
-
-
-
-One Continuing Existence
-
-
-
-A conscious thinking existence is never copied. It is one continuing existence that alternates between being alive and being dead: life, death, life, death. Lives never overlap and none is skipped. Whenever the rules say "most recent," they mean the latest of these and nothing earlier; older lives are never consulted.
-
-
-
-The Reference Points
-
-
-
-The rules measure from several different points. They are not interchangeable:
-
-

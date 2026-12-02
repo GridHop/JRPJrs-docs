@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 03 of 21 (1,746 words)
+Part 03 of 21 (1,785 words)
+
+“This is the state (overriding all that conflicts with such) of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
+
+“Scattered throughout Eric’s universe, there “permanently and unchangeably” are many indestructible physical form 1 “non-crystal”/”non-crystalline”/”non-living”/”non-thinking” objects of various sizes/shapes that entail: 
 
 “When a biological conscious “thinking existence” first touches one of these objects, and that object's longest/shortest dimension is 0.17%–150% of that biological conscious “thinking existence's” longest dimension, a physical form 1 wish-granter is summoned within 4 seconds and within 10ft of the last one who broke physical touch-contact with the “wish-granter”-summoning object that summoned that wish-granter. If multiple qualifying biological conscious “thinking existences” touch simultaneously, the summoning triggers when the last one breaks physical touch-contact.
 
@@ -74,7 +78,7 @@ The biological conscious “thinking existence” who was last touching the obje
 
 	•	Residue ever being "partially and/or completely" composed of magic
 
-	•	“Magical ability/attribute/power/effect/”auto-response”" not "(1) via “what is granted via “wishes granted by a wish-granter”” or “Eric's Wish-granter System” or “Eric’s One's-Still-Existing-After-Own-Death System” or “Eric's Magical Crystals System” or “Eric's Cursed Objects System” or “”obtained/acquired during first hour of one's “birth or origination”” as specified in Eric's sections of information”, (2) “”activated/triggered only via "at least one particular observable physical action, physical movement, gesture, or audible utterance (varies per individual)—whether using the same such observable doing(s)-requirements for multiple magical effects or different such observable doing(s)-requirements for different effects”"” (except when it comes to any magical auto-response), (3) “”functioning only when actively maintained by doing such observable doing(s)-requirements (deactivating immediately when doing such observable doing(s)-requirements stop)”” (except when it comes to any magical auto-response), and (4) actually doing something".
+	•	“Magical ability/attribute/power/effect/”auto-response”" not "(1) via “what is granted via “wishes granted by a wish-granter”” or “Eric's Wish-granter System” or “Eric’s One's-Still-Existing-After-Own-Death System” or “Eric's Magical Crystals System” or “Eric's Cursed Objects System” or “”obtained/acquired during first hour of one's “birth or origination”” as specified in Eric's sections of information”, (2) “”activated/triggered only via "at least one particular observable physical action, physical movement, gesture, or audible utterance (varies per individual)—whether using the same such observable doing(s)-requirements for multiple magical effects or different such observable doing(s)-requirements for different effects”"” (except when it comes to any magical auto-response and any magical portal that exists via “what is granted via “a wish granted by a wish-granter””, via any of Eric's systems, and/or because “Eric's sections of information” require that portal to exist), (3) “”functioning only when actively maintained by doing such observable doing(s)-requirements (deactivating immediately when doing such observable doing(s)-requirements stop)”” (except when it comes to any magical auto-response and any magical portal that exists via “what is granted via “a wish granted by a wish-granter””, via any of Eric's systems, and/or because “Eric's sections of information” require that portal to exist), and (4) actually doing something".
 
 	•	One's thought alone accomplishing anything/anyone other than ““real or simulated” “what a non-digital one's thought is able to accomplish”” 
 
@@ -96,7 +100,7 @@ The biological conscious “thinking existence” who was last touching the obje
 
 	•	“Use of magic”/Magic causing a hallucination in a mind
 
-	•	Magic itself “mimicking non-magic”, “mirroring non-magic”, and/or “”non-magic” and “magic itself” being visibly completely exactly identical”
+	•	Magic itself “mimicking non-magic” and/or “mirroring non-magic” in any way whereby one is not able to easily tell via ordinary observation that it is magic, and/or “”non-magic” and “magic itself” being visibly completely exactly identical”
 
 	•	“Magic itself” being conscious
 
@@ -131,21 +135,3 @@ The biological conscious “thinking existence” who was last touching the obje
 	•	“Creating a “thinking existence”/”living existence”” by non-physical means (except via ”what is granted via ”a wish granted by a wish-granter””)
 
 	•	Having a physically invisible part interact with/affect another existence (except via gravity manipulation and/or via if “said part is completely visible when any “thinking existence” is within 5ft”)
-
-	•	Immortality and/or invincibility when it comes to “”any conscious thinking existence (except all cursed objects and all “wish-granter”-summoning objects) “who or that” originated/originate in Eric's Universe” and “any “who or that” chose/choose to be Eric’s universe when the VRC offered them the option to create their own world instead””.
-
-	•	An existence being invulnerable to simultaneously over 79% detriments to that existence
-
-	•	A non-””physical form 4”-native doppelganger” existence being/becoming physical form 4””
-
-
-
-
-
-
-
-“Section 0017:
-
-“From now on, these permanent “universe laws/rules” override all that conflicts with such:
-
-“Excluding cursed objects: 

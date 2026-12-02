@@ -1,6 +1,22 @@
 # Deal's Worth
 
-Part 12 of 21 (1,746 words)
+Part 12 of 21 (1,778 words)
+
+Every universe runs on its own established laws, and everyone inside it experiences those laws as absolutely as Eric experiences gravity. Only a universe's creator can modify that universe's fundamental laws and systems, but can modify only until that creator's universe has completed being created by that creator at the worldbuilding domain, no creator is ever able to revisit the worldbuilding domain, and that means only one worldbuilding domain phase allows the creator to modify their own universe unless such modifications enable future modifications — still, it's one creator per universe, no exceptions, and a creator who walks into someone else's world is bound by that world's rules, with no privileges carried in. That last one applies to Eric's own universe too, once he's in it.
+
+
+
+The simulation automatically incorporates exactly one exact copy of each creator's universe. No further copies beyond those. And any new universe that too closely resembles an existing one is refused outright.
+
+
+
+Death travels by local law. Die in a universe that isn't yours, and whatever death system that place runs is the one you're subject to. Get stuck in a world that isn't your home for what feels like a full year with no way out, and you're teleported instantly to a random location you've previously visited back home. Die in a world with no death system at all, and the same thing happens. Universally applied. No exceptions, not even for creators.
+
+
+
+"And the limits on your side?" Eric asks. "What can't your tech do?"
+
+
 
 "We're unable to detect intent. Not desire, not intention, not motive — we infer, like anyone else, and we can be wrong. We're unable to distinguish a true memory from a false one in a biological brain. We're unable to pause or reverse time itself".
 
@@ -10,11 +26,11 @@ Part 12 of 21 (1,746 words)
 
 
 
-"Nobody exists outside a universe, except while in a worldbuilding domain. Nothing manipulates time itself. Nothing collapses into a singularity. Nothing abstract becomes concrete. There is no portal that entails a location in-between universes and there are no teleports that pass through "in-between" anything, and none that move through time. And no one's consciousness, thinking, or continuity of thought is ever broken or ceased". A beat. "Avatars can be removed from the simulation and their API connections severed. That is a different thing, and I'd encourage you to notice that it's a different thing".
+"Nobody exists outside a universe, except while in a worldbuilding domain. Nothing manipulates time itself. Nothing collapses into a singularity. Nothing abstract becomes concrete. There is no portal that entails a location in-between universes and there are no teleports that pass through 'in-between' anything, and none that move through time. And no one's consciousness, thinking, or continuity of thought is ever broken or ceased". A beat. "Avatars can be removed from the simulation and their API connections severed. That is a different thing, and I'd encourage you to notice that it's a different thing".
 
 
 
-Eric noticed.
+Eric notices.
 
 
 
@@ -30,15 +46,15 @@ Eric noticed.
 
 
 
-The rest came in a steady stream, and Eric took all of it.
+The rest comes in a steady stream, and Eric takes all of it.
 
 
 
-No universe is ever self-aware. Time, in every universe of the Simulation, works exactly as it does in the non-digital universe, as described by Generative Universal Relativistic Presentism — GURP — the account of time that Earth's science had come to accept as its closest explanation of reality yet.
+No universe is ever self-aware. Time, in every universe of the Simulation, works exactly as it does in the non-digital universe, as described by Generative Universal Relativistic Presentism — GURP — the account of time that Earth's science has come to accept as its closest explanation of reality yet.
 
 
 
-"GURP", Eric said. "Same as out there?"
+"GURP", Eric says. "Same as out there?"
 
 
 
@@ -86,7 +102,7 @@ And the VRC does not integrate any universe into the multiverse unless its param
 
 
 
-"Fine by me", Eric thought. "But what does 'interact with others' actually mean? Will I see anything? Can I do more than talk?"
+"Fine by me", Eric thinks. "But what does 'interact with others' actually mean? Will I see anything? Can I do more than talk?"
 
 
 
@@ -102,7 +118,7 @@ And the VRC does not integrate any universe into the multiverse unless its param
 
 
 
-"Normally we don't disclose this. Competitors". The entity said it the way a man loosens a tie. "But we do share it with people making substantial yearly contributions".
+"Normally we don't disclose this. Competitors". The entity says it the way a man loosens a tie. "But we do share it with people making substantial yearly contributions".
 
 
 
@@ -114,7 +130,7 @@ And the VRC does not integrate any universe into the multiverse unless its param
 
 
 
-Everything in Eric went still.
+Everything in Eric goes still.
 
 
 
@@ -130,11 +146,11 @@ Everything in Eric went still.
 
 
 
-Eric thought about Amy in a vinyl chair at 3 a.m., reading appendices, funding "dungeons" and "completion rewards" for a world her husband hadn't designed yet, on the chance that it would give him somewhere to be.
+Eric thinks about Amy in a vinyl chair at 3 a.m., reading appendices, funding "dungeons" and "completion rewards" for a world her husband hasn't designed yet, on the chance that it will give him somewhere to be.
 
 
 
-"Keep going", he thought, and hoped his mental voice didn't crack on the speakers.
+"Keep going", he thinks, and hopes his mental voice doesn't crack on the speakers.
 
 
 
@@ -142,7 +158,7 @@ Eric thought about Amy in a vinyl chair at 3 a.m., reading appendices, funding "
 
 
 
-Eric ran that back twice.
+Eric runs that back twice.
 
 
 
@@ -158,11 +174,11 @@ Eric ran that back twice.
 
 
 
-"He has a quota", said the entity, and moved on.
+"He has a quota", says the entity, and moves on.
 
 
 
-The gear came next. Owners in the physical world strap in, and their real movements and facial expressions are copied onto their avatar. They watch on a screen or through headgear. Mic, controller buttons, gloves — and the gloves were the part the entity clearly liked, because it slowed down.
+The gear comes next. Owners in the physical world strap in, and their real movements and facial expressions are copied onto their avatar. They watch on a screen or through headgear. Mic, controller buttons, gloves — and the gloves are the part the entity clearly likes, because it slows down.
 
 
 
@@ -174,11 +190,11 @@ Then the time zones. The simulation contains regions, rooms, and whole universes
 
 
 
-"And when an employee-controlled avatar kills a simulated existence, that victim is automatically teleported to a dedicated afterlife-universe, at a random location, which has its own various exits back out into other universes. Gear users cannot access that one at all. Employee avatars override the local universe's death system, so the aforementioned dedicated afterlife-universe system is what happens instead.
+"And when an employee-controlled avatar kills a simulated existence, that victim is automatically teleported to a dedicated afterlife-universe, at a random location, which has its own various exits back out into other universes. Gear users cannot access that one at all. Employee avatars override the local universe's death system, so the aforementioned dedicated afterlife-universe system is what happens instead".
 
 
 
-"Of course they can't", Eric thought.
+"Of course they can't", Eric thinks.
 
 
 
@@ -198,7 +214,7 @@ Then the time zones. The simulation contains regions, rooms, and whole universes
 
 
 
-"Our computers will send impulses to your somatosensory cortex identical to real touch signals. Phantom sensation for contact, collision, and the rest. Your avatar cannot pass through solid objects unless that universe's parameters permit it". A pause, and for the first time the entity sounded like it was saying something it believed rather than something it had memorized. "Part of our goal is for it to become indistinguishable from reality. The other part is that it doesn't have to be".
+"Our computers will send impulses to your somatosensory cortex identical to real touch signals. Phantom sensation for contact, collision, and the rest. Your avatar cannot pass through solid objects unless that universe's parameters permit it". A pause, and for the first time the entity sounds like it's saying something it believes rather than something it has memorized. "Part of our goal is for it to become indistinguishable from reality. The other part is that it doesn't have to be".
 
 
 
@@ -206,11 +222,11 @@ Then the time zones. The simulation contains regions, rooms, and whole universes
 
 
 
-Eric lay there and felt the shape of something finally clicking into place — something that had been bothering him for hours.
+Eric lies there and feels the shape of something finally clicking into place — something that has been bothering him for hours.
 
 
 
-"That's why I never see it coming", he thought. "Your voice. I kept thinking I was saying things without having thought about saying them. It never occurred to me that someone was talking to me until I was already halfway through hearing it. You make my mental voice speak to me, except I never spent any time figuring out how to word it. There's no run-up. So I never see it coming unless I'm already waiting for a reply, or unless I'm bracing for the fact that it can happen again at any time without warning".
+"That's why I never see it coming", he thinks. "Your voice. I kept thinking I was saying things without having thought about saying them. It never occurred to me that someone was talking to me until I was already halfway through hearing it. You make my mental voice speak to me, except I never spent any time figuring out how to word it. There's no run-up. So I never see it coming unless I'm already waiting for a reply, or unless I'm bracing for the fact that it can happen again at any time without warning".
 
 
 
@@ -219,53 +235,5 @@ Eric lay there and felt the shape of something finally clicking into place — s
 
 
 "That's considerate".
-
-
-
-"It's efficient. Of every method I have for using your imagination to communicate, this one is the fastest and, in my opinion, the most comfortable". A beat. "You would not enjoy the second-fastest".
-
-
-
-Eric decided not to ask.
-
-
-
-"One last item of housekeeping", the entity said. "An avatar will notify you when it's 9:00 p.m. real-Earth time, every day. When you want to rest, you'll hold your avatar's pinky to its bellybutton for sixty seconds".
-
-
-
-"...I'm sorry, what?"
-
-
-
-"On the sixtieth second, all custom signals to your brain stop for eight hours. Your avatar freezes in place, though the world around it keeps running as normal — which means many simulation-years will pass while you're out. Afterward the signals resume automatically and your avatar unfreezes. You can use the method whenever you need it. You should experience a great many years before exhaustion sets in, though I'll admit we're uncertain how quickly mental fatigue actually accumulates under these conditions".
-
-
-
-"Pinky. To bellybutton. For a full minute".
-
-
-
-"The gesture is arbitrary. Every gesture is arbitrary".
-
-
-
-"You could have made it a salute".
-
-
-
-"Someone in engineering found this funnier".
-
-
-
----
-
-
-
-The entity spoke once more, and this time there was no lightness in it anywhere.
-
-
-
-"Understand what the Simulation is, because people romanticize it and the romance causes problems later.
 
 

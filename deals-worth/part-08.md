@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 08 of 21 (1,697 words)
+Part 08 of 21 (1,774 words)
+
+“Option 2: They immediately “exist as own spirit/soul form until they exist as a Physical Form 1 existence again” starting at their most recent biological death location. A copy of their last Physical Form 1 own body (from the moment right before their own most recent biological death) magically “regenerates into fully healthy” at the physical form 1 location where they most recently biologically died. They choose either: (1) keep “all of their magical properties (same levels and potential) that they had the moment right before their own most recent biological death” as-is, (2) replace some with random new ones, or (3) discard some. They get to select their “visible form's visibly aged state and/or its associated “what is visibly present that is not behavior” only if they have ever “'"thought while moving" for 149,022+ hours', doesn't have to be a gapless amount of time". Immediately after they finished making their selections, the “copy of their body”'s regeneration completes within 20 seconds. Upon completion of such regeneration, their spirit/soul magically merges with their regenerated “own body” copy whereby “”they (solely that conscious thinking existence) are ““alive as a physical form 1 existence existing as the aforementioned regenerated body from that point” at the physical form 1 location where they most recently biologically died”, are still with their original mind, and are still with their original consciousness. They are then able to choose to be instantly magically teleported to any former home physical form 1 location (if adequate for 48-hour survival) or to the nearest safe physical form 1 location near a former physical form 1 home. If such choices aren’t made within 30 minutes, defaults apply: they still have all of their magical properties (same levels and potential) that they had the moment right before their own most recent biological death, their body is “”what their most recent physical form 1 “body's visibly aged state” was during the moment right before their own most recent biological death” but fully healthy” (or half if they biologically died of own bodily functionality failure due to old age), they instantly magically auto-teleport to nearest observably safe adequate former physical form 1 home.”
+
+
 
 “Option 3: They immediately exist as own spirit/soul form, then immediately “magically merge with a “magically fully healthy physical form 2 copy of their last Physical Form 1 own body (from the moment right before their own most recent biological death)” that is magically fully healthy” at the location where they most recently died, and are still with their original mind, and are still with their original consciousness (such is the only way for a non-”physical form 2” existence to become physical form 2). They have all their magical properties (same levels and potential) that they had the moment right before their own most recent biological death.
 
@@ -117,51 +121,3 @@ Death-in-Place Mechanics:
 If the deceased conscious thinking existence dies in Physical Form 3: the deceased conscious thinking existence instantly respawns at same physical form 3 location as their fully healthy Physical Form 3 self's form
 
 Communication Magic:
-
-All observable word-based communication within 37ft between twin/”the deceased conscious thinking existence” is magically automatically magically translated in real-time into appropriate language, in chronological order, in detectable physical form
-
-Environment Maintenance:
-
-Every 168 hours, required “healthy-”bodily-sustenance” non-thinking existences” magically appear within 5 miles if such “healthy-”bodily-sustenance” non-thinking existences” are no longer in the environment or have become unusable for required “healthy-”bodily-sustenance”
-
-At/In Physical Form 3:
-
-	•	There are no wish-granting objects in/at Physical Form 3
-
-	•	Wishes are not able to affect Physical Form 3
-
-	•	birthing/originating life in/at Physical Form 3 is impossible
-
-	•	“Exiting physical form 3” via teleportation is impossible
-
-	•	Physical form 3 always permanently unaffected by anyone’s granted wishes
-
-Post-Encounter:
-
-Upon the deceased conscious thinking existence exiting physical form 3, the evil twin becomes that evil twin's spirit/soul form and undergoes Option 1, except that:
-
-	•	The evil twin spawns at a random location NOT in the same galaxy where the deceased conscious thinking existence was last Physical Form 1
-
-	•	The evil twin's new body is a Physical Form 1 form that is compatible with survival within 5-mile radius of the location that the evil twin spawned at
-
-	•	The evil twin becomes alive, whole, healthy, and never an evil twin again””””
-
-
-
-
-
-
-
-“Section 0029:
-
-“This is the state of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
-
-“Pertaining to Earth inhabitants:
-
-““Each room of each home” contains “reading material that discloses all of "Eric's Rules/etc." but/”except that” each of those reading materials exclude all info that have any potential to reveal "any of "what and how" "one existing after/while that/said one died" works" and "that someone/something is a digital simulation"””.””””””
-
-
-
-
-
-
