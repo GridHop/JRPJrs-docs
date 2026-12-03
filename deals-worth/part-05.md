@@ -2,6 +2,28 @@
 
 Part 05 of 21 (1,776 words)
 
+• One Applying of any "maintained biological "own body part" ""contact pressure" against the crystal's surface" moved to "make the shape of the edge of a closed circle" against the crystal's surface" instantly triggers/activates, starting that moment, 147 seconds during which one "applying any "maintained biological "own body part" ""contact pressure" against the crystal's surface but specifically against any part of the area that is not outside of that circle's edge" "makes the crystal's powers "cast 9 inches away from """""the body part of the one applying such pressure" that is nearest the farthest crystal's magic output's trajectory destination" that is making contact with the crystal" or the crystal's surface-side that is the crystal's opposite side of the crystal's surface-side that such pressured is being applied against" (whichever is nearest the farthest crystal's magic output's trajectory destination)"" in the precision angle trajectory precision direction that such precision angled pressure is being applied"
+
+• Broken pieces retain proportional power (by mass percentage)
+
+• Minimum crystal size required for one to be able to trigger/activate crystal's magic: 4.44% of user’s body length
+
+Magical auras:
+
+• 1000ft invisible non-physical radius sphere around each crystal’s spawn point
+
+• Moves like fire in weak wind OR ball lightning
+
+• Anyone "biological, conscious, and thinking" is able to gain a copy of the entire set of the crystal's powers/"auto-responses" just by being in magic crystal's aura for 6,432 hours, doesn't have to be a gapless amount of time.""”
+
+
+
+
+
+
+
+“Section 0023:
+
 “Permanent, unbreakable magical constraints on all wish-granters summoned via any of Eric’s system's objects, “apply and are in effect” from now on:
 
 1. “Any wish to make “a dead existence be/become alive again”” is not able to be granted
@@ -135,27 +157,3 @@ The Language Capacity (Section 0008)
 
 
 Which existences it covers: every physical organism in Eric's universe that has no cell wall within it and is larger than half of a 1mm cube.
-
-What they can do: learn to speak, read, and write any human language at the same pace a fully healthy living human learns to speak, read, and write any human language.
-
-Two things this is not. It is not preloaded fluency — it is the same rate of learning, which still has to happen. And it does not extend to organisms that do have a cell wall within them, or to anything not larger than half of a 1mm cube.
-
-
-
-Disorientation: What Counts and What Doesn't
-
-
-
-Making controls laggy or unpredictable degrades control of an avatar. It can look like clumsiness, drunkenness, ataxia, or remote-control interference. That is degraded control, not disorientation.
-
-To be disorientation specifically, the configuration has to target the AGI's orientation model itself — direction, position, time, place, identity:
-
-* Direction/position: the visual field rotates independently of movement; avatar coordinates drift; proprioceptive feedback contradicts actual limb position.
-
-* Time: internal clock and event timestamps desync; action confirmations arrive out of order; latency spikes scramble the felt link between cause and effect.
-
-* Place: map data contradicts landmarks; portals or doors lead somewhere inconsistent with spatial memory; gravity cues invert.
-
-* Identity: reflection and mirror data mismatch the avatar; name and role metadata conflict; self-recognition cues become unreliable.
-
-Identity is the constrained one. Eric's rules forbid direct mental or memory manipulation by another existence, so identity disorientation must arise indirectly, out of contradictions in the interface. No one rewrites the AGI's mind.

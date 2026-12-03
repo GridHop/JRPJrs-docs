@@ -1,6 +1,6 @@
 # Info
 
-Part 08 of 23 (1,798 words)
+Part 08 of 24 (1,798 words)
 
 That is close to usage-based accounts of how children learn language (for example, Michael
 

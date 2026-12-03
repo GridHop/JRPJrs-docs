@@ -1,6 +1,6 @@
 # Info
 
-Part 04 of 23 (1,799 words)
+Part 04 of 24 (1,799 words)
 
 Extra dimensions: Additional spatial dimensions beyond 3D + time (e.g., string theory’s 10-11 total
 

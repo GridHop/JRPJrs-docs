@@ -1,6 +1,6 @@
 # Info
 
-Part 01 of 23 (1,792 words)
+Part 01 of 24 (1,792 words)
 
 INFO
 

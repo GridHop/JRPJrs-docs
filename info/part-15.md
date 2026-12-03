@@ -1,6 +1,6 @@
 # Info
 
-Part 15 of 23 (1,786 words)
+Part 15 of 24 (1,786 words)
 
 Everyday speech uses “unconscious” to mean “not awake and not responding”.
 

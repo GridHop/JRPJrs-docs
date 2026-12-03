@@ -1,166 +1,14 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 3 (1,795 words)
-
-FREE WILL — HUMANS MIGHT ACTUALLY HAVE WILL, VOLITION, AND SELF-AGENCY
-
-
-
-====================================================================================================
-
-
-
-This is how I define free will: in my compatibilist view, free will isn’t absolute uncaused freedom
-
-or “breaking physics". It’s the capacity of a brain to form intentions, evaluate options, select
-
-actions, and initiate behavior through its own internally integrated, self-referential processes
-
-rather than through immediate external override or coercion.
-
-
-
-Will = forming an internal commitment or goal. Volition = selecting and initiating an action. Self-
-
-agency = the functional + felt authorship that emerges when the brain’s predictions and outcomes
-
-align in its feedback loops.
-
-
-
-So the system is still fully physical and causally embedded, but the causation meaningfully flows
-
-through the organism’s own decision-making architecture.
-
-
-
-Why this isn’t just “+x where x = 0”: Higher-level organization can still be causally real even if
-
-it’s fully grounded in lower-level physics. A hurricane is made of molecules, but “hurricane” still
-
-identifies a real dynamical structure with predictive and causal usefulness. Same with brains.
-
-
-
-If we only described reality at the lowest level (“just particles” or “just neurons firing”), we’d
-
-lose explanatory power about planning, self-control, prediction, error correction, long-term goals,
-
-and decision-making. Those higher-level processes constrain and guide future system behavior through
-
-feedback, modeling, and internal state integration.
-
-
-
-So I'm not saying that agency floats above physics. I'm saying that sufficiently organized physical
-
-systems can become genuine control systems whose internally generated evaluations and selections
-
-affect future outcomes in non-trivial ways.
-
-
-
-Humans might actually have will, volition, and self-agency as real but fully physical emergent
-
-processes that emerge from brain activity. These are conceptually distinguishable aspects of an
-
-ongoing, distributed control process rather than separate stages: The brain integrates sensory info,
-
-memories, emotions, and goals to form intentions (that’s will - the internal commitment to do
-
-something without immediate outside force pushing it). Volition involves evaluating options, picking
-
-one, and turning that intention into actual movement or speech through areas like the prefrontal
-
-cortex and motor pathways (with selection/execution outcomes looping back to inform ongoing
-
-computation/evaluation). Self-agency is the feeling and function of being the author of your
-
-actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a
-
-sense of control and a feedback loop for adjusting on the fly.
-
-
-
-Even though everything here is caused by prior brain states, biology, memories, and limits on what
-
-we know, agency still feels genuine because your actions come from internal computation and self-
-
-referential processing rather than just straight stimulus-response. It’s like the system generates
-
-directives through its own ongoing internal dynamics instead of being a puppet. This fits best with
-
-"compatibilism: free will exists when you act according to your own internal decision-making, even
-
-if that system has causes behind it". We don’t directly “see” our will but infer it from internal
-
-cues and results. Decisions unfold only in the present moment, and predictive brain mechanisms help
-
-assemble thoughts. The "guiding, self-directed part" isn’t an extra ingredient on top of physics -
-
-it’s the integrative architecture itself acting as a real causal handle. On an interventionist
-
-reading of higher-level causation, interventions at the level of intentions can track organizational
-
-structure that is not well described by isolating individual neurons, because the higher-level
-
-organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
-
-the emergent layer is doing - no mystery spark required. So, self-agency can work as an emergent
-
-layer in thought formation - it arises from earlier causes but then operates as a causal factor at
-
-its own level, influencing what comes next. Volition acts as a selection-and-initiation process
-
-embedded right in the causal chain, volition being both an effect of what came before and a cause
-
-shaping future outcomes. This keeps things mechanistic without needing absolute freedom, while
-
-leaving room for the brain’s integrated, anticipatory nature to generate real influence from within.
-
-
-
-Also compatible with quantum indeterminacy/randomness. My framework is compatible with quantum
-
-indeterminacy at the micro level, but that doesn’t mean macro-level behavior becomes random. Higher-
-
-level emergent systems routinely constrain and stabilize lower-level variability. Brains, like other
-
-complex control systems, integrate noisy lower-level activity into coherent large-scale behavior
-
-through feedback, prediction, error correction, and organizational structure.
-
-
-
-So even if quantum mechanics allows microscopic differences across reruns, that does not imply
-
-scientists would behave chaotically or lose coherent agency. The whole point of the emergent
-
-architecture is that macro-level organization remains causally operative despite lower-level
-
-stochasticity.
-
-
-
-And I don’t think randomness by itself solves the free-will problem anyway. A different outcome
-
-caused purely by quantum fluctuation would not automatically count as greater authorship or control.
-
-Compatibilism, at least in my framework, is about whether actions genuinely flow through the
-
-organism’s internally integrated evaluative architecture, not whether the universe contains
-
-microscopic indeterminacy.
-
-
-
-----------------------------------------------------------------------------------------------------
+Part 01 of 2 (1,794 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
 A COMPATIBILIST ACCOUNT
 
-----------------------------------------------------------------------------------------------------
+
+
+====================================================================================================
 
 
 
@@ -186,7 +34,11 @@ level organizational processes are argued to be causally meaningful despite bein
 
 instantiated. The paper also addresses objections from source incompatibilism and explains why
 
-quantum indeterminacy alone does not generate authorship or control.
+quantum indeterminacy alone does not generate authorship or control. It further argues that the
+
+reasons-responsive control at the center of the account supports moral responsibility in the form of
+
+accountability, without requiring basic desert.
 
 
 
@@ -352,7 +204,13 @@ This framework aligns naturally with predictive processing models in cognitive s
 
 neuroscience, according to which brains are fundamentally prediction-generating systems rather than
 
-purely reactive mechanisms.
+purely reactive mechanisms. The same comparison of expected with actual outcomes also operates at a
+
+more basic level: a mismatch between a predicted and a registered signal is among the main factors
+
+that determine which signals gain attention, so prediction shapes not only what an organism does but
+
+what it notices in the first place.
 
 
 
@@ -411,3 +269,151 @@ decisions (Strawson, 1994; Pereboom, 2001). Genes, developmental history, enviro
 and prior brain states all contribute to the organism's structure.
 
 
+
+This objection only succeeds if agency requires ultimate self-creation. That standard is implausibly
+
+strong. No physically instantiated system could satisfy it. Any causal system embedded within
+
+reality necessarily depends on prior conditions. If ultimate origination were required for agency,
+
+then agency would be impossible for any physical being whatsoever.
+
+
+
+The more relevant question is therefore not whether the organism is the ultimate uncaused source of
+
+itself, but whether actions emerge from the organism's current evaluative, predictive, and self-
+
+regulating processes. Authorship in this framework is online — occurring within the organism's
+
+ongoing real-time evaluative and control processes — rather than original. What matters is that the
+
+organism itself performs the relevant computation, evaluation, prediction, and behavioral
+
+integration in real time. The organism need not have created its own architecture ex nihilo for
+
+those processes to count as genuinely its own.
+
+
+
+6. Determinism, Indeterminism, and Control
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This framework is compatible with either determinism or limited microscopic indeterminacy.
+
+
+
+If determinism is true, agency remains possible because the relevant issue is not metaphysical
+
+exemption from causation but the existence of internally integrated control architecture through
+
+which actions are generated. As Dennett (1984) argues, the freedom worth wanting is not freedom from
+
+causation but freedom from coercion, compulsion, and the bypass of one's own evaluative processes.
+
+
+
+If quantum indeterminacy exists at the micro level, this does not automatically produce greater
+
+freedom or authorship. Randomness by itself does not generate meaningful control. A different
+
+outcome caused purely by stochastic fluctuation would not constitute enhanced agency. Complex
+
+emergent systems routinely stabilize lower-level variability into coherent macro-level organization.
+
+Brains, like other control systems, integrate noisy lower-level activity through feedback,
+
+prediction, state integration, and error correction. Consequently, microscopic indeterminacy does
+
+not imply chaotic macro-level behavior or the collapse of coherent agency. Higher-level organization
+
+remains causally operative despite lower-level variability.
+
+
+
+7. Responsibility and Accountability
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The source-incompatibilist arguments considered in Section 5 are, in the end, arguments about moral
+
+responsibility (Strawson, 1994; Pereboom, 2001). Having argued that actions issuing from the
+
+organism's own integrated control architecture are genuinely its own, the account must also say what
+
+kind of responsibility follows.
+
+
+
+The relevant capacity is reasons-responsiveness. On a leading compatibilist account of
+
+responsibility, an agent is responsible for an action when the action issues from the agent's own
+
+mechanism and that mechanism is responsive to reasons: receptive to reasons for acting otherwise and
+
+capable of acting on them (Fischer & Ravizza, 1998). The control architecture described here has
+
+this character. It evaluates options, predicts consequences, detects errors, and updates its
+
+strategies in light of feedback. An organism with such an architecture can be asked for its reasons,
+
+can be criticized or praised, and can revise its future conduct in response. Where that architecture
+
+is bypassed—through coercion, manipulation, or compulsion—responsibility is correspondingly
+
+diminished, which is the same line Section 4 draws between an agent and a puppet.
+
+
+
+This supports responsibility in the sense of accountability: being answerable for one's actions and
+
+appropriately subject to responses aimed at protection, correction, and repair. It does not require
+
+settling whether anyone basically deserves to suffer for what they have done, which is the stronger
+
+notion that Strawson's and Pereboom's arguments target. Even Pereboom, who rejects basic desert,
+
+retains the legitimacy of responses aimed at protecting others and correcting conduct (Pereboom,
+
+2001). The account defended here is compatible with either verdict on desert; its claim is that
+
+reasons-responsive control is sufficient for accountability.
+
+
+
+Accountability, so understood, attaches to actions: to what an organism brings into the shared world
+
+through its conduct. Intentions matter insofar as they bear on what was done, but because intentions
+
+are internal states that no one else can observe directly, they must be established from evidence
+
+such as statements, records, and patterns of conduct. Private thoughts that issue in no action are
+
+not grounds for accountability.
+
+
+
+Scope of the Claim
+
+~~~~~~~~~~~~~~~~~~
+
+
+
+This framework does not claim to solve the hard problem of consciousness, nor does it claim to fully
+
+explain the ultimate origins of the emergent architectures that make agency possible. Those remain
+
+separate philosophical and scientific questions.
+
+
+
+The more modest claim defended here is that meaningful agency does not require metaphysically
+
+uncaused choices, absolute self-creation, or multiple genuinely open alternatives arising from
+
+identical prior conditions. What matters is the presence of an internally integrated control

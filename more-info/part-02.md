@@ -1,6 +1,158 @@
 # More Info
 
-Part 02 of 5 (1,799 words)
+Part 02 of 5 (1,798 words)
+
+Different observers possess different information because they differ in location, sensors, history,
+
+computational capacity, causal access, and interpretive models. This does not require each observer
+
+to inhabit a different reality. Observers can be differently connected to the same reality. The
+
+resulting position is neither naive realism nor “everything is subjective”: it is one reality
+
+accessed through many information channels. Disagreement between observers can then be explained by
+
+differences in evidence, access, processing, or interpretation, without positing different
+
+underlying worlds.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+7. Coherence versus contact
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The signal-based framework distinguishes internal coherence from external contact. Coherence shows
+
+that a model hangs together; contact shows whether reality agrees with it. A perfectly coherent
+
+model can still be wrong, because coherence is a property of the model alone, while contact requires
+
+action and feedback from the world. The framework also characterizes good explanations as portable
+
+“loop-packages”: structures that another mind can run, that preserve invariants, and that support
+
+prediction and intervention.
+
+
+
+On this view, knowing is not the possession of a complete picture of reality. It is the possession
+
+of a representation that participates successfully in reality-directed loops of inference,
+
+prediction, and action. Science is accordingly less like collecting photographs of the world and
+
+more like building increasingly effective interfaces with it.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+8. Reality is intelligible because it exceeds our models
+
+----------------------------------------------------------------------------------------------------
+
+
+
+If reality were identical to whatever model an observer currently held, there would be no difference
+
+between discovering something and constructing it. Because reality exceeds every observer’s
+
+representation of it, reality can surprise the observer. That excess is what makes error, discovery,
+
+science, and learning possible.
+
+
+
+A related ladder shows how much is assumed at each step from contact to identity:
+
+
+
+    causal access → information → representation → reconstruction → identity
+
+
+
+Each arrow requires further conditions. One can detect a star without describing it fully, describe
+
+it without reproducing it, and in principle reproduce the information in a brain without thereby
+
+reproducing the person whose brain it was. Many conceptual mistakes consist in silently treating one
+
+of these arrows as automatic.
+
+
+
+====================================================================================================
+
+PART II. Causation, Time, and Becoming
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+9. The present as the place where reality is generated
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP holds that reality exists only at an advancing present boundary. Earlier states do not persist
+
+as independently real regions of spacetime; their causal consequences persist as present matter,
+
+fields, and records and continue to propagate through later structures. Present systems therefore
+
+exhibit lawful physical continuity and may bear transformed structures, causal records, and
+
+distributed consequences of earlier states, without preserving those earlier states themselves.
+
+
+
+The present is accordingly not merely “the point whose coordinate happens to be now.” It does
+
+ontological work: it is the generated edge of reality. A memory of yesterday exists now, but
+
+yesterday does not thereby become present again. Radiation arriving from a distant event exists now,
+
+but the distant configuration that emitted it does not. The present can contain causal inheritance
+
+from what no longer exists without containing the earlier state itself.
+
+
+
+The past and the future are therefore radically asymmetric. The past can leave effects without
+
+continuing to exist; the future can be causally possible without already existing as a realized
+
+state. Under CTGP the future is not merely unknown but genuinely ungenerated.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+10. What makes truths about the past true
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Presentism faces a well-known question: if the past does not exist, what makes statements about it
+
+true? CTGP adopts a Lucretian answer (after Bigelow, 1996). The truthmaker for a past-tense truth is
+
+the present world itself, which instantiates primitive past-tensed properties of the form having
+
+been, at stage σ′, such that p. These properties belong to the present state as a whole and, once
+
+acquired, are retained at every later stage.
+
+
 
 Records play a different role. Records are categorical physical structures that carry evidence about
 
@@ -28,7 +180,7 @@ establish that it happened depends on surviving records and on the signals avail
 
 ----------------------------------------------------------------------------------------------------
 
-10. Causal influence, surviving information, and recoverability
+11. Causal influence, surviving information, and recoverability
 
 ----------------------------------------------------------------------------------------------------
 
@@ -74,7 +226,7 @@ its past-tensed properties, without being representation-bearing.
 
 ----------------------------------------------------------------------------------------------------
 
-11. Everything causally active from the past is present now
+12. Everything causally active from the past is present now
 
 ----------------------------------------------------------------------------------------------------
 
@@ -160,7 +312,7 @@ observationally equivalent to eternalism at fixed physics.
 
 ----------------------------------------------------------------------------------------------------
 
-12. Causality is lawful dependence, not foreknowledge
+13. Causality is lawful dependence, not foreknowledge
 
 ----------------------------------------------------------------------------------------------------
 
@@ -214,7 +366,7 @@ of how it would end.
 
 ----------------------------------------------------------------------------------------------------
 
-13. A complete causal history without a complete history book
+14. A complete causal history without a complete history book
 
 ----------------------------------------------------------------------------------------------------
 
@@ -264,152 +416,8 @@ PART III. Agency and the Representation of the Future
 
 ----------------------------------------------------------------------------------------------------
 
-14. Agency does not require exemption from physics
+15. Agency does not require exemption from physics
 
 ----------------------------------------------------------------------------------------------------
-
-
-
-CTGP describes conscious agency, where it exists, as an emergent causal process within lawful
-
-physical dynamics rather than as an extra-physical selector of outcomes. This separates two ideas
-
-that are often run together:
-
-
-
-    agency ≠ exemption from causality
-
-
-
-An agent can be physically constituted, causally influenced, internally structured, capable of
-
-deliberation, capable of representing alternatives, and capable of changing its behavior for
-
-reasons, and still be part of the causal chain. If an agent’s reasoning had no causal influence at
-
-all, calling it an agent would be difficult. Causal efficacy is part of what makes agency
-
-intelligible. A hurricane is caused by atmospheric conditions and is still a real process doing
-
-things; a decision can be caused by prior conditions while the person’s reasoning, memories, values,
-
-and actions are themselves links in the chain. “Caused” and “not really doing anything” are not
-
-synonyms.
-
-
-
-The signal-based framework makes a related point about creativity. The brain need not manufacture a
-
-finished idea somewhere “in advance” and then merely reveal it to consciousness; creative
-
-construction can occur through ongoing interaction, recombination, feedback, and modification in the
-
-present. Causal systems can generate genuinely new configurations through their own dynamics.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-15. Memories and plans point in opposite causal directions
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Under CTGP, a memory and a plan are both present states about something that does not exist: a past
-
-that is gone and a future not yet generated. They relate to their targets in opposite ways. A memory
-
-is an effect of what it represents, since yesterday caused the memory of yesterday. A plan is a
-
-cause, or at least a candidate cause, of what it represents, since a plan for tomorrow is among the
-
-things that may generate tomorrow.
-
-
-
-    A memory is accurate insofar as its content corresponds to what happened, and it is a genuine
-
-    memory of that event only if it was caused by it in the right way. A plan comes true, if it
-
-    does, partly through its causal descendants.
-
-
-
-This yields a non-mystical definition of agency:
-
-
-
-    An agent is a causal system whose present representations of possible future states participate
-
-    in determining which future state actually occurs.
-
-
-
-It also explains why prediction and intention are easily confused. A forecast and a plan can look
-
-identical on paper, but they relate to the world differently:
-
-
-
-• Prediction: present model → later correspondence. It succeeds by accurately describing what
-
-  happens.
-
-• Intention: present model → causal action → later correspondence. It can succeed partly because it
-
-  existed.
-
-
-
-A weather forecast predicts tomorrow; a human plan can help cause tomorrow. Nothing here involves
-
-retrocausation. It is not the future affecting the present; it is a present representation of a
-
-possible future affecting the present.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-16. Possibilities can matter causally without existing
-
-----------------------------------------------------------------------------------------------------
-
-
-
-An intelligent system can represent alternatives: “I could do A; I could do B; if A, probably C; if
-
-B, probably D.” Neither imagined future needs to exist, but their present physical representations
-
-do, and comparing them changes what happens next. Physically existing alternative futures are
-
-therefore not required for alternatives to matter causally.
-
-
-
-    possible future ≠ existing future, while a representation of a possible future is part of
-
-    present causal reality
-
-
-
-An open future does not imply an informationally empty present. The present can be full of models of
-
-futures that do not exist, including plans, fears, simulations, forecasts, and contingency trees,
-
-and those present representations help determine which later state occurs. Agency is one way reality
-
-becomes causally responsive to possibilities without those possibilities being realities.
-
-
-
-The present is thus an unusual junction. It contains causal inheritance from things that no longer
-
-exist and representations of things that do not yet exist, and only the former came from its
-
-referent:
 
 

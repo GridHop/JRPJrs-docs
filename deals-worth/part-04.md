@@ -1,6 +1,20 @@
 # Deal's Worth
 
-Part 04 of 21 (1,792 words)
+Part 04 of 21 (1,687 words)
+
+	•	A wish-granter granter granting more wishes than 3 wishes per each time summoned as temporarily a wish-granter
+
+	•	“One changing/losing any ability to sense” via a way other than ”what is granted via ”a wish granted by a wish-granter””
+
+	•	Non-””gravity-magic”-related” magically manipulating physical biology (except via “”magical “wound-reparation regeneration”” and ”new existence being created/generated/originated/actualized via ”what is granted via ”a wish granted by a wish-granter””””)
+
+	•	A crystal/object/crystalline spawning inside a “conscious thinking existence”/”living existence”
+
+	•	“A dead existence becoming alive again” not  via Eric’s One's-Still-Existing-After-Own-Death System
+
+	•	“Creating a “thinking existence”/”living existence”” by non-physical means (except via ”what is granted via ”a wish granted by a wish-granter””)
+
+	•	Having a physically invisible part interact with/affect another existence (except via gravity manipulation and/or via if “said part is completely visible when any “thinking existence” is within 5ft”)
 
 	•	Immortality and/or invincibility when it comes to “”any conscious thinking existence (except all cursed objects and all “wish-granter”-summoning objects) “who or that” originated/originate in Eric's Universe” and “any “who or that” chose/choose to be Eric’s universe when the VRC offered them the option to create their own world instead””.
 
@@ -123,25 +137,3 @@ Crystal properties per crystal:
 Usage mechanics:
 
 • Only any thinking conscious biological existence touching the crystal is able to use the crystal's powers only regarding any such crystal that is not too small
-
-• One Applying of any "maintained biological "own body part" ""contact pressure" against the crystal's surface" moved to "make the shape of the edge of a closed circle" against the crystal's surface" instantly triggers/activates, starting that moment, 147 seconds during which one "applying any "maintained biological "own body part" ""contact pressure" against the crystal's surface but specifically against any part of the area that is not outside of that circle's edge" "makes the crystal's powers "cast 9 inches away from """""the body part of the one applying such pressure" that is nearest the farthest crystal's magic output's trajectory destination" that is making contact with the crystal" or the crystal's surface-side that is the crystal's opposite side of the crystal's surface-side that such pressured is being applied against" (whichever is nearest the farthest crystal's magic output's trajectory destination)"" in the precision angle trajectory precision direction that such precision angled pressure is being applied"
-
-• Broken pieces retain proportional power (by mass percentage)
-
-• Minimum crystal size required for one to be able to trigger/activate crystal's magic: 4.44% of user’s body length
-
-Magical auras:
-
-• 1000ft invisible non-physical radius sphere around each crystal’s spawn point
-
-• Moves like fire in weak wind OR ball lightning
-
-• Anyone "biological, conscious, and thinking" is able to gain a copy of the entire set of the crystal's powers/"auto-responses" just by being in magic crystal's aura for 6,432 hours, doesn't have to be a gapless amount of time.""”
-
-
-
-
-
-
-
-“Section 0023:

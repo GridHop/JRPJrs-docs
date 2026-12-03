@@ -1,6 +1,50 @@
 # Deal's Worth
 
-Part 03 of 21 (1,785 words)
+Part 03 of 21 (1,796 words)
+
+	•	An existence becoming a spirit/soul form not via Eric’s One's-Still-Existing-After-Own-Death System
+
+	•	A simulated existence able to do a “directly-”to/into”-”mind/brain” conveyance”
+
+	•	A spirit/soul existence ever being able to be in “physical-touch contact” with non-”spirit/soul” existence
+
+	•	A spirit/soul existence ever being able to make a non-”spirit/soul” existence motion-move””
+
+
+
+
+
+
+
+
+
+“Section 0011:
+
+“These permanent “universe laws/rules” “apply and are in effect” from now on:
+
+“Magical Anti-Teleport Barrier:
+
+Once per 24hrs, “species with anti-teleport magic” create an 8-hour non-physical invisible sphere (radius: 1100% of longest body dimension of any “sub-70128 hour old” species member). Effect: blocks all magical illusion-sensing and magical teleportation within radius for existences inside the barrier.”””
+
+
+
+
+
+
+
+“Section 0012:
+
+“These permanent “universe laws/rules” “apply and are in effect” from now on:
+
+Physical invisibility/transparency is impossible for existences under 70,128 hours old, limited to 18 uses per 24 hours (max 7 minutes each), and cannot occur during invisibility.””
+
+
+
+
+
+
+
+“Section 0013:
 
 “This is the state (overriding all that conflicts with such) of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
 
@@ -121,17 +165,3 @@ The biological conscious “thinking existence” who was last touching the obje
 	•	“Use of magic”/Magic actualizing/originating an instinct (except via “”what is granted via ”a wish granted by a wish-granter”” or “Eric’s One's-Still-Existing-After-Own-Death System””)
 
 	•	”what is granted via ”a wish granted by a wish-granter”” actualizing more auto-responses than 5 auto-responses (that don’t affect physical forms’ automatic functions) between each wish granted by that wish-granter
-
-	•	A wish-granter granter granting more wishes than 3 wishes per each time summoned as temporarily a wish-granter
-
-	•	“One changing/losing any ability to sense” via a way other than ”what is granted via ”a wish granted by a wish-granter””
-
-	•	Non-””gravity-magic”-related” magically manipulating physical biology (except via “”magical “wound-reparation regeneration”” and ”new existence being created/generated/originated/actualized via ”what is granted via ”a wish granted by a wish-granter””””)
-
-	•	A crystal/object/crystalline spawning inside a “conscious thinking existence”/”living existence”
-
-	•	“A dead existence becoming alive again” not  via Eric’s One's-Still-Existing-After-Own-Death System
-
-	•	“Creating a “thinking existence”/”living existence”” by non-physical means (except via ”what is granted via ”a wish granted by a wish-granter””)
-
-	•	Having a physically invisible part interact with/affect another existence (except via gravity manipulation and/or via if “said part is completely visible when any “thinking existence” is within 5ft”)

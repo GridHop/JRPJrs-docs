@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 5 (1,799 words)
+Part 01 of 5 (1,800 words)
 
 MORE INFO
 
@@ -48,11 +48,11 @@ The connecting theme is a set of distinctions that are easy to collapse and cost
 
 reality versus descriptions of reality, causal influence versus surviving information, truth versus
 
-recoverability, causation versus prediction, and numerical identity versus informational similarity.
+recoverability, truth versus truthfulness, causation versus prediction, and numerical identity
 
-Keeping these apart yields a picture of the world that is neither a prewritten script nor random
+versus informational similarity. Keeping these apart yields a picture of the world that is neither a
 
-improvisation.
+prewritten script nor random improvisation.
 
 
 
@@ -146,9 +146,9 @@ at all:
 
 The referent’s standing differs from case to case. A past event existed and no longer does, and the
 
-present world itself makes truths about it true (section 9). A possible future has not been
+present world itself makes truths about it true (section 10). A possible future has not been
 
-generated and may never be (section 16). The things in a fictional universe never existed in
+generated and may never be (section 17). The things in a fictional universe never existed in
 
 reality. In every case the representation’s present existence does not carry over to what it
 
@@ -230,7 +230,129 @@ a large class of errors:
 
 ----------------------------------------------------------------------------------------------------
 
-4. Epistemic limits do not imply ontological vagueness
+4. Truth versus truthfulness
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The two principles just stated have a counterpart in communication. Whether a statement is true is
+
+fixed by reality. Whether a person conveying it is being truthful is fixed by something else: the
+
+relation between what they convey, what they believe, and what they intend. The two can come apart
+
+in every direction:
+
+
+
+• True, and believed true: accurate and sincere.
+
+• False, but believed true: sincere but mistaken.
+
+• True, but believed false and conveyed in order to deceive: accurate but deceitful.
+
+• False, believed false, and conveyed in order to deceive: inaccurate and deceitful.
+
+• Asserted with indifference to whether it is true or false: neither sincere nor a lie, the
+
+  condition Harry Frankfurt analyzed in On Bullshit (2005).
+
+• Literally true but selected to create a false impression: accurate, believed, and still deceitful.
+
+
+
+Deceit requires intent. Asserting what one believes false is not deceit when no one is meant to
+
+believe it, as in irony, acting, or fiction. Lying, on the classic definition found in Augustine’s
+
+De Mendacio, depends on the speaker’s belief and intent rather than on the falsity of what is said,
+
+so a person who says something true while believing it false, in order to deceive, has lied. Law
+
+draws the line differently. Perjury generally requires that the statement actually be false, and in
+
+Bronston v. United States (1973) the U.S. Supreme Court held that a literally true answer cannot
+
+support a perjury conviction even when it may have been meant to mislead.
+
+
+
+Five matters can therefore be assessed independently, and each requires its own confirmation:
+
+
+
+• Accuracy: whether the asserted event actually occurred.
+
+• Justification: whether the speaker had sufficient evidence for the assertion when making it.
+
+• Sincerity: whether the speaker expressed what they actually believed.
+
+• Intent: whether the conduct was deliberately deceptive.
+
+• Accountability: whether the conduct and its associated intent warrant responsibility.
+
+
+
+Confirming one of these does not confirm the others. Justification in particular depends on the
+
+evidence available when the assertion was made: a later confirmation that the assertion was accurate
+
+does not supply grounds the speaker lacked.
+
+
+
+In signal-based terms, accuracy lies on reality’s side, justification is a matter of confirmation,
+
+and sincerity and intent are internal states that no one else can observe directly; they are
+
+inferred from signals such as statements, records, and conduct. Sincerity operates at two levels:
+
+about content (does the speaker believe what they say?) and about status (does the speaker present a
+
+belief as knowledge?). Presenting a mere belief as knowledge is a failure of truthfulness even when
+
+the belief itself is sincerely held.
+
+
+
+Sincerity also relies on self-knowledge, though not on it alone. A sincere assertion expresses a
+
+belief, and most beliefs are formed from signals about the world, as when one observes that the moon
+
+is full. The self-knowledge involved is usually implicit: one settles whether one believes the moon
+
+is full by looking at the moon. But it can fail in two ways. A person can sincerely misreport their
+
+own beliefs: after learning how events turned out, people often sincerely recall having expected
+
+that outcome more strongly than records of their earlier predictions show (Fischhoff & Beyth, 1975).
+
+And a person can sincerely believe, and say, “I’m not biased” while their conduct shows a systematic
+
+bias; there the report of the belief is accurate, but the belief about themselves is mistaken.
+
+
+
+A person can convey a truth while attempting to deceive, just as a person can convey a falsehood
+
+without attempting to deceive:
+
+
+
+    the truth of information ≠ the truthfulness of its conveyer
+
+
+
+Confirmation matters because accuracy can occur without knowledge, sincerity can occur without
+
+accuracy, and deceit can occur without inaccuracy.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+5. Epistemic limits do not imply ontological vagueness
 
 ----------------------------------------------------------------------------------------------------
 
@@ -280,160 +402,8 @@ permanent, or principled.
 
 ----------------------------------------------------------------------------------------------------
 
-5. One reality, many information channels
+6. One reality, many information channels
 
 ----------------------------------------------------------------------------------------------------
-
-
-
-Different observers possess different information because they differ in location, sensors, history,
-
-computational capacity, causal access, and interpretive models. This does not require each observer
-
-to inhabit a different reality. Observers can be differently connected to the same reality. The
-
-resulting position is neither naive realism nor “everything is subjective”: it is one reality
-
-accessed through many information channels. Disagreement between observers can then be explained by
-
-differences in evidence, access, processing, or interpretation, without positing different
-
-underlying worlds.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Coherence versus contact
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The signal-based framework distinguishes internal coherence from external contact. Coherence shows
-
-that a model hangs together; contact shows whether reality agrees with it. A perfectly coherent
-
-model can still be wrong, because coherence is a property of the model alone, while contact requires
-
-action and feedback from the world. The framework also characterizes good explanations as portable
-
-“loop-packages”: structures that another mind can run, that preserve invariants, and that support
-
-prediction and intervention.
-
-
-
-On this view, knowing is not the possession of a complete picture of reality. It is the possession
-
-of a representation that participates successfully in reality-directed loops of inference,
-
-prediction, and action. Science is accordingly less like collecting photographs of the world and
-
-more like building increasingly effective interfaces with it.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-7. Reality is intelligible because it exceeds our models
-
-----------------------------------------------------------------------------------------------------
-
-
-
-If reality were identical to whatever model an observer currently held, there would be no difference
-
-between discovering something and constructing it. Because reality exceeds every observer’s
-
-representation of it, reality can surprise the observer. That excess is what makes error, discovery,
-
-science, and learning possible.
-
-
-
-A related ladder shows how much is assumed at each step from contact to identity:
-
-
-
-    causal access → information → representation → reconstruction → identity
-
-
-
-Each arrow requires further conditions. One can detect a star without describing it fully, describe
-
-it without reproducing it, and in principle reproduce the information in a brain without thereby
-
-reproducing the person whose brain it was. Many conceptual mistakes consist in silently treating one
-
-of these arrows as automatic.
-
-
-
-====================================================================================================
-
-PART II. Causation, Time, and Becoming
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-8. The present as the place where reality is generated
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP holds that reality exists only at an advancing present boundary. Earlier states do not persist
-
-as independently real regions of spacetime; their causal consequences persist as present matter,
-
-fields, and records and continue to propagate through later structures. Present systems therefore
-
-exhibit lawful physical continuity and may bear transformed structures, causal records, and
-
-distributed consequences of earlier states, without preserving those earlier states themselves.
-
-
-
-The present is accordingly not merely “the point whose coordinate happens to be now.” It does
-
-ontological work: it is the generated edge of reality. A memory of yesterday exists now, but
-
-yesterday does not thereby become present again. Radiation arriving from a distant event exists now,
-
-but the distant configuration that emitted it does not. The present can contain causal inheritance
-
-from what no longer exists without containing the earlier state itself.
-
-
-
-The past and the future are therefore radically asymmetric. The past can leave effects without
-
-continuing to exist; the future can be causally possible without already existing as a realized
-
-state. Under CTGP the future is not merely unknown but genuinely ungenerated.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-9. What makes truths about the past true
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Presentism faces a well-known question: if the past does not exist, what makes statements about it
-
-true? CTGP adopts a Lucretian answer (after Bigelow, 1996). The truthmaker for a past-tense truth is
-
-the present world itself, which instantiates primitive past-tensed properties of the form having
-
-been, at stage σ′, such that p. These properties belong to the present state as a whole and, once
-
-acquired, are retained at every later stage.
 
 

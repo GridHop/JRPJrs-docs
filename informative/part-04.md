@@ -1,3 +1,75 @@
+Under CTGP, a person can persist while their earlier states do not: what no longer exists is the state they were in ten years ago, not necessarily the person. Saying “I am the person I was ten years ago” claims that the presently existing individual is the one who was in that earlier state.
+
+CTGP grounds the relevant past-tense truth in the present world’s primitive past-tensed properties.
+
+Present memories, neural organization, habits, dispositions, and commitments may also provide physical evidence of causal continuity.
+
+Memory does not create the historical fact of identity. Nor does remembering an event automatically establish that the rememberer personally experienced it.
+
+The proposed account emphasizes that the person’s present state is a causal continuation of their earlier states, while recognizing that causal continuation alone does not settle every question about numerical identity.
+
+20. Three kinds of persistence
+
+persistence of organization ≠ persistence of information ≠ persistence of experience
+
+An organized system may persist while its constituent materials change.
+
+Information may survive the destruction of its original encoding if another encoding exists.
+
+An experience may cease even though information describing it remains available.
+
+These distinctions become especially important in hypothetical cases involving copying, reconstruction, and consciousness.
+
+21. Duplication: information is not numerical identity
+
+Imagine producing a second human with the original person’s relevant brain structure, memories, personality, and cognitive dispositions.
+
+The duplicate sincerely believes it has lived the original person’s life. That belief is mistaken, and its sincerity does not establish its accuracy.
+
+Nevertheless, the two are physically distinct individuals after duplication.
+
+Thus:
+
+same information ≠ same causal history ≠ numerical identity
+
+The duplicate’s memories are not necessarily causally disconnected from the original experiences. Their causal ancestry may run through the original brain, scanning equipment, stored information, and reconstruction.
+
+But causal ancestry alone does not establish numerical identity. A child is causally descended from a parent without being that parent.
+
+An identity theory must specify which causal relationships constitute continuation of an individual rather than production of another.
+
+The duplicate need not be considered unreal or inferior. If conscious, it would be a real individual whose psychological state includes information derived from another person’s experiences.
+
+22. Branching and psychological continuity
+
+Suppose one person produces two psychologically continuous successors, each possessing the original memories and personality.
+
+If psychological continuity alone guaranteed numerical identity, both successors would be identical to the original. By transitivity, they would then be identical to each other, despite being two distinct individuals.
+
+This is the fission problem associated with Derek Parfit.
+
+It demonstrates that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity.
+
+The quantum no-cloning theorem prohibits perfect copying of arbitrary unknown quantum states. It does not, by itself, establish that producing functionally or psychologically similar successors is impossible.
+
+Whether such duplication could ever be technologically achieved remains unknown.
+
+Under CTGP, each successor would possess its own present physical state and causal history. Records might establish which successor underwent which procedure, but the numerical-identity question still requires a theory of persistence.
+
+Even if every distinguishing record disappeared, that would not automatically erase the historical facts.
+
+23. Transformation versus reconstruction
+
+Continuity of activity is not identical to continuity of identity.
+
+During sleep or anesthesia, conscious experience may be absent or altered while the brain’s organized physical structure remains. Temporary suppression of detectable neural activity need not imply destruction of the individual.
+
+Ordinary biological replacement involves ongoing physical organization participating in its own maintenance.
+
+Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
+
+Consider a city reconstructed elsewhere from detailed plans. The new city may closely resemble the original without thereby being numerically identical to it.
+
 Similarly, reconstructing someone’s physical and psychological organization does not automatically establish preservation of that person’s numerical identity.
 
 The distinction motivates a candidate criterion:
@@ -22,7 +94,7 @@ Potentially relevant features include locality, temporal continuity, preservatio
 
 The framework has not established which combination is decisive. It identifies the unresolved identity conditions.
 
-23. Is the identity criterion discovered or chosen?
+24. Is the identity criterion discovered or chosen?
 
 Some disagreements concern unknown empirical facts. Others concern which criteria should determine the application of a concept.
 
@@ -42,7 +114,7 @@ A theory of identity must explain what kind of continuity, if any, makes a later
 
 PART V. Human Duplication as a Future Technology
 
-24. Clones and duplicates
+25. Clones and duplicates
 
 A biological clone is primarily a genetic copy, not a copy of an existing person’s memories and personality.
 
@@ -54,7 +126,7 @@ Human reproductive cloning is not an established technology and raises substanti
 
 A duplicate possessing someone’s detailed physical and mental organization would be a much more demanding achievement.
 
-25. Why full duplication remains remote
+26. Why full duplication remains remote
 
 The human brain contains approximately 86 billion neurons and an estimated hundreds of trillions of synaptic connections, depending on counting methods.
 
@@ -68,7 +140,7 @@ A 2025 survey of 312 neuroscientists reported substantial support for the role o
 
 Its median estimate for the possible arrival of human whole-brain emulation was approximately 2125. This represents surveyed expectations, not a validated technological forecast.
 
-26. Degrees of technological plausibility
+27. Degrees of technological plausibility
 
 Different kinds of copying require different capabilities.
 
@@ -84,7 +156,7 @@ Even if two individuals began with nearly identical relevant states, their exper
 
 Successful copying would not automatically settle whether the result was the original individual or a newly created one.
 
-27. What would need to be copied
+28. What would need to be copied
 
 A functional duplicate would not necessarily require reproducing every photon, field fluctuation, or environmental detail associated with a person.
 
@@ -96,7 +168,7 @@ Brain–computer interfaces can already decode restricted forms of neural activi
 
 Functional equivalence, conscious experience, and numerical identity are separate questions.
 
-28. The unaware duplicate
+29. The unaware duplicate
 
 A hypothetical duplicate possessing the original’s memories might sincerely believe it personally experienced every remembered event.
 
@@ -112,11 +184,11 @@ This separates two claims:
 
 The first does not logically guarantee the second.
 
-29. Social and legal consequences
+30. Social and legal consequences
 
 Human duplication, if technologically possible, would raise difficult questions concerning identity, consent, property, relationships, contracts, citizenship, employment, and responsibility.
 
-Both individuals might sincerely claim the same autobiographical history and associated relationships.
+Both individuals might sincerely claim the same autobiographical history and associated relationships. Both claims would be sincere, but sincerity does not settle which of them is accurate.
 
 A reasonable ethical starting point is to recognize each conscious duplicate as an individual deserving appropriate moral consideration, rather than treating one as less real because of its origin.
 
@@ -124,7 +196,7 @@ The legal allocation of rights and responsibilities would require new rules.
 
 PART VI. Parts and Wholes
 
-30. Being in the universe is not being the universe
+31. Being in the universe is not being the universe
 
 The relation “is part of” must be distinguished from “is identical to.”
 
@@ -141,30 +213,4 @@ Can “agony from fire-burn” be only via the literal sensory experience, while
 If an entity can undergo subjective experience but doesn’t have “capacity/capability to analyze/evaluate” to even be able to have an opinion about it, is that entity capable of suffering? Can apples/mushrooms undergo subjective experience when eaten?
 
 With “interaction” meaning signals being made available, received, and/or acted upon within “the universe as a whole”, can whole-universe states’ things/entities physically directly interact from distinct states, not just only be causally connected?
-
-When it comes to experimentally established physics and mathematical descriptions that successfully account for observations, no direct physical interaction between entities as instantiated in distinct whole-universe states has been demonstrated, established, and/or required by the evidence. That doesn’t mean such interaction has been proved impossible under every conceivable physical theory. There’s an important difference between what established physics describes, what a particular theory excludes by construction, and what we can conclude about the universe itself.
-
-I think the first thing to distinguish is physical interaction from causal connection. By direct physical interaction, I mean a physical coupling between specified entities, rather than merely a causal relationship established through intermediate physical carriers or processes. I’m not assuming in advance that direct coupling must occur at a single spacetime event, because that would partly settle the question by definition.
-
-Take light emitted by a distant star and subsequently detected here. The detector interacts with the electromagnetic field physically available at the detection event. The star’s earlier emission is causally relevant, but that doesn’t establish that the detector directly interacts with the star as it was at the earlier stage. In the standard description, the field mediates the relationship. The detector doesn’t need the star’s earlier configuration to exist alongside it for the detection to occur.
-
-This also matters for what I mean by signals being made available, received, and/or acted upon. Making a signal available doesn’t automatically mean interacting with some particular future recipient, and receiving one doesn’t automatically mean directly interacting with its original source. Those are physical activities involving signals, but whether two specified entities directly interact is a further question. Requiring all three activities, or allowing any one of them, doesn’t change that distinction.
-
-In standard local relativistic quantum field theory, the locality of interactions is part of the mathematical structure. Interaction terms are built from fields and, where applicable, their derivatives evaluated at the same spacetime point. A simple example is:
-
-L_int(x) = g φ₁(x) φ₂(x) φ₃(x)
-
-The fields in that expression are coupled at x, not through a fundamental interaction term directly joining independently specified events at different times.
-
-There’s also microcausality, which for suitable local observables requires:
-
-[A(x), B(y)] = 0
-
-when x and y are spacelike separated. But that shouldn’t be confused with a general prohibition on every conceivable direct interaction between different temporal stages. Events on different hypersurfaces of a foliation can be spacelike, lightlike, or timelike related, and microcausality concerns only the spacelike case; the locality of the interaction terms is the more relevant point here.
-
-So, within standard local field theory, if we additionally define direct interaction as local physical coupling at a common spacetime event, entities instantiated exclusively at distinct global stages cannot directly interact as those distinct temporal instantiations. That’s a consequence of the definition and the theory’s local structure, not an independent experimental proof that every physically possible theory must work that way. An extended physical process can involve events at many different times, but that doesn’t make each local coupling an interaction between different whole-universe states.
-
-There’s another complication: what exactly counts as a whole-universe state? Relativity allows physical states to be specified on suitable spacelike hypersurfaces, but its fundamental laws don’t generally select one uniquely preferred succession of them. A particular spacetime geometry can distinguish a foliation, though. For example, where cosmological time is regular, its level sets provide geometrically distinguished Cauchy hypersurfaces under the relevant conditions.
-
-That distinction matters because a geometrically distinguished foliation isn’t automatically an ontologically privileged present. The geometry can supply the slicing without establishing that only one slice exists, or that all slices coexist. Those are additional claims about temporal existence. And regardless of which suitable foliation is chosen, a pointlike local interaction event belongs to one hypersurface of that foliation, even though a larger physical process can involve events on many hypersurfaces.
 

@@ -1,6 +1,6 @@
 # Info
 
-Part 17 of 23 (1,787 words)
+Part 17 of 24 (1,787 words)
 
 for someone moving differently. The math treats time as a dimension similar to space, where all
 

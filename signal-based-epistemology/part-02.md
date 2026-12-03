@@ -1,10 +1,126 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 10 (1,793 words)
+Part 02 of 12 (1,794 words)
+
+• Reliability emerges from structured interaction with signals, not from a foundational guarantee
+
+
+
+Thus, the apparent regress does not undermine the framework. Instead, it reflects a fundamental
+
+feature of epistemic systems:
+
+
+
+> All knowledge is maintained within a self-correcting, signal-dependent process rather than
+
+grounded in an unchallengeable starting point.
+
+
+
+2.2.2 Logical Regress vs Operational Stability
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The stabilization of confirmation through iterative, self-correcting processes addresses the
+
+practical functioning of knowledge systems. However, it is important to distinguish this from the
+
+underlying logical structure of the regress problem.
+
+
+
+At the logical level:
+
+
+
+Each act of interpretation appears to require further validation
+
+
+
+This generates an infinite regress that cannot be fully resolved within a purely justificatory
+
+framework
+
+
+
+This regress is not eliminated by the present model. Instead, the framework distinguishes between:
+
+
+
+Logical regress (a structural feature of justification)
+
+
+
+Operational stability (a property of functioning epistemic systems)
+
+
+
+Epistemic systems do not require termination of the regress in order to function. Rather, they
+
+operate through:
+
+
+
+Continuous updating
+
+
+
+Error correction
+
+
+
+Constraint-based evaluation
+
+
+
+Predictive success over time
+
+
+
+Thus:
+
+
+
+The regress remains at the level of formal justification
+
+
+
+But is rendered non-disruptive at the level of practice
+
+
+
+This distinction allows the framework to remain internally consistent while acknowledging that:
+
+
+
+No system of knowledge achieves absolute foundational closure
+
+
+
+Yet systems can still produce reliable, progressively refined knowledge
+
+
+
+Accordingly:
+
+
 
 The framework does not resolve the regress—it situates it within a dynamic, self-correcting
 
 structure
+
+
+
+The regress concerns justification. The sequence of access, by contrast, has a floor: a system's
+
+built-in capacity and its registering of signals are physical events that occur without needing to
+
+be justified (Section 3.6). The regress of justification remains, but it rests on processes that do
+
+not themselves require justification in order to occur.
 
 
 
@@ -592,158 +708,20 @@ information.
 
 
 
+This mutual dependence rests on something that is neither signal nor interpretation: the system's
+
+built-in capacity. The tuning of a system's receptors and its innate biases are physical structure
+
+rather than interpretation, and they determine which variations can count as signals for that system
+
+before any interpretation takes place (Section 3.6). Signal and interpretation are co-defined within
+
+a system's activity; the structure that makes that activity possible underlies both.
+
+
+
 3.2 Detection as the Only Access Mechanism
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-If signals are the carriers of information, then detection is the only mechanism by which reality
-
-can be accessed.
-
-
-
-This leads to a fundamental constraint:
-
-
-
-> No detection → no knowledge
-
-
-
-An entity that produces no detectable signal—across all available modalities—is effectively
-
-indistinguishable from non-existence from the perspective of the observer. This does not imply that
-
-the entity does not exist, only that it is epistemically inaccessible.
-
-
-
-All forms of observation follow this structure:
-
-
-
-1.  A system or event produces or alters a signal
-
-
-
-2.  A detector (biological or technological) receives that signal
-
-
-
-3.  The signal is processed into usable information
-
-
-
-4.  An interpretation is formed
-
-
-
-This applies universally:
-
-
-
-• Vision → detection of reflected light
-
-
-
-• Hearing → detection of pressure waves
-
-
-
-• Smell → detection of chemical particles
-
-
-
-• Scientific instruments → detection of specialized physical signals
-
-
-
-Even highly abstract measurements—such as those in particle physics—ultimately rely on detecting
-
-secondary effects (e.g., particle tracks, energy deposits) rather than the entities themselves.
-
-
-
-3.3 Environmental Imprints and Residual Traces
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Not all signals are produced in real time. Many are residual traces—signals that persist after the
-
-originating event has occurred.
-
-
-
-These include:
-
-
-
-• Footprints, wear patterns, and physical deformations
-
-
-
-• Thermal residues (e.g., heat left on a surface)
-
-
-
-• Chemical traces (e.g., scent trails, molecular residue)
-
-
-
-• Radiation relics (e.g., cosmic background radiation)
-
-
-
-• Recorded data (e.g., images, logs, measurements)
-
-
-
-Such traces function as environmental imprints—present-day structures that encode information
-
-about past events.
-
-
-
-This leads to an important principle:
-
-
-
-> Access to the past is mediated through present signals.
-
-
-
-We do not observe past events directly; we observe the current state of systems that carry
-
-information about those events. Our present access to past events depends on their causal
-
-consequences, including detectable traces and records. These traces are not the past events
-
-themselves.
-
-
-
-3.4 Limits of Detection
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ability to detect signals is not unlimited. It is constrained by:
-
-
-
-• Biological limitations (e.g., human sensory ranges)
-
-
-
-• Technological limitations (e.g., resolution, sensitivity, noise)
-
-
-
-• Physical constraints (e.g., signal attenuation, quantum limits)
 
 

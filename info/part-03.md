@@ -1,6 +1,6 @@
 # Info
 
-Part 03 of 23 (1,794 words)
+Part 03 of 24 (1,794 words)
 
 • Omit or alter details,
 

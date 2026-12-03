@@ -1,6 +1,6 @@
 # Info
 
-Part 14 of 23 (1,790 words)
+Part 14 of 24 (1,790 words)
 
 If you want to know whether a form of hate is malevolent or not, ask:
 

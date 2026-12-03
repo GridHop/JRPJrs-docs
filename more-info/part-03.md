@@ -1,6 +1,150 @@
 # More Info
 
-Part 03 of 5 (1,797 words)
+Part 03 of 5 (1,799 words)
+
+CTGP describes conscious agency, where it exists, as an emergent causal process within lawful
+
+physical dynamics rather than as an extra-physical selector of outcomes. This separates two ideas
+
+that are often run together:
+
+
+
+    agency ≠ exemption from causality
+
+
+
+An agent can be physically constituted, causally influenced, internally structured, capable of
+
+deliberation, capable of representing alternatives, and capable of changing its behavior for
+
+reasons, and still be part of the causal chain. If an agent’s reasoning had no causal influence at
+
+all, calling it an agent would be difficult. Causal efficacy is part of what makes agency
+
+intelligible. A hurricane is caused by atmospheric conditions and is still a real process doing
+
+things; a decision can be caused by prior conditions while the person’s reasoning, memories, values,
+
+and actions are themselves links in the chain. “Caused” and “not really doing anything” are not
+
+synonyms.
+
+
+
+The signal-based framework makes a related point about creativity. The brain need not manufacture a
+
+finished idea somewhere “in advance” and then merely reveal it to consciousness; creative
+
+construction can occur through ongoing interaction, recombination, feedback, and modification in the
+
+present. Causal systems can generate genuinely new configurations through their own dynamics.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+16. Memories and plans point in opposite causal directions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Under CTGP, a memory and a plan are both present states about something that does not exist: a past
+
+that is gone and a future not yet generated. They relate to their targets in opposite ways. A memory
+
+is an effect of what it represents, since yesterday caused the memory of yesterday. A plan is a
+
+cause, or at least a candidate cause, of what it represents, since a plan for tomorrow is among the
+
+things that may generate tomorrow.
+
+
+
+    A memory is accurate insofar as its content corresponds to what happened, and it is a genuine
+
+    memory of that event only if it was caused by it in the right way. A plan comes true, if it
+
+    does, partly through its causal descendants.
+
+
+
+This yields a non-mystical definition of agency:
+
+
+
+    An agent is a causal system whose present representations of possible future states participate
+
+    in determining which future state actually occurs.
+
+
+
+It also explains why prediction and intention are easily confused. A forecast and a plan can look
+
+identical on paper, but they relate to the world differently:
+
+
+
+• Prediction: present model → later correspondence. It succeeds by accurately describing what
+
+  happens.
+
+• Intention: present model → causal action → later correspondence. It can succeed partly because it
+
+  existed.
+
+
+
+A weather forecast predicts tomorrow; a human plan can help cause tomorrow. Nothing here involves
+
+retrocausation. It is not the future affecting the present; it is a present representation of a
+
+possible future affecting the present.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+17. Possibilities can matter causally without existing
+
+----------------------------------------------------------------------------------------------------
+
+
+
+An intelligent system can represent alternatives: “I could do A; I could do B; if A, probably C; if
+
+B, probably D.” Neither imagined future needs to exist, but their present physical representations
+
+do, and comparing them changes what happens next. Physically existing alternative futures are
+
+therefore not required for alternatives to matter causally.
+
+
+
+    possible future ≠ existing future, while a representation of a possible future is part of
+
+    present causal reality
+
+
+
+An open future does not imply an informationally empty present. The present can be full of models of
+
+futures that do not exist, including plans, fears, simulations, forecasts, and contingency trees,
+
+and those present representations help determine which later state occurs. Agency is one way reality
+
+becomes causally responsive to possibilities without those possibilities being realities.
+
+
+
+The present is thus an unusual junction. It contains causal inheritance from things that no longer
+
+exist and representations of things that do not yet exist, and only the former came from its
+
+referent:
+
+
 
 • Memory: past event → present representation.
 
@@ -28,7 +172,7 @@ PART IV. Personal Identity
 
 ----------------------------------------------------------------------------------------------------
 
-17. Identity as the continuity of one’s own mind
+18. Identity as the continuity of one’s own mind
 
 ----------------------------------------------------------------------------------------------------
 
@@ -72,7 +216,7 @@ and other mental occurrences. The mind is therefore an ongoing process that belo
 
 rather than something separate from the person, and its continuity does not require uninterrupted
 
-activity. When brain activity falls silent, as in the cases discussed in section 22, the person
+activity. When brain activity falls silent, as in the cases discussed in section 23, the person
 
 persists through the brain’s organized physical structure, and later mental activity is causally
 
@@ -104,7 +248,7 @@ present access to part of that history. The view therefore has three interconnec
 
 ----------------------------------------------------------------------------------------------------
 
-18. Identity under presentism
+19. Identity under presentism
 
 ----------------------------------------------------------------------------------------------------
 
@@ -124,7 +268,7 @@ Memory is evidence of this continuity, not what creates it. A present brain is n
 
 ----------------------------------------------------------------------------------------------------
 
-19. Three kinds of continuity
+20. Three kinds of continuity
 
 ----------------------------------------------------------------------------------------------------
 
@@ -164,7 +308,7 @@ coincide, which is why their distinctness is rarely noticed:
 
 ----------------------------------------------------------------------------------------------------
 
-20. Duplication: same information is not the same individual
+21. Duplication: same information is not the same individual
 
 ----------------------------------------------------------------------------------------------------
 
@@ -192,7 +336,9 @@ present state can be reproduced without the history that produced it being repro
 
 history. The duplicate is not thereby “fake.” It would be a fully real conscious individual whose
 
-present state happens to encode another person’s history.
+present state happens to encode another person’s history. Its sincere belief that it remembers
+
+living that history is mistaken, which shows that sincerity does not establish accuracy.
 
 
 
@@ -220,7 +366,7 @@ pathway constitute continuation of an individual rather than production of a new
 
 ----------------------------------------------------------------------------------------------------
 
-21. Branching shows that psychological continuity is not enough
+22. Branching shows that psychological continuity is not enough
 
 ----------------------------------------------------------------------------------------------------
 
@@ -233,137 +379,3 @@ ancestry up to the branching point. If psychological continuity were sufficient 
 successor would be the original. But numerical identity is transitive: if A = B and A = C, then B =
 
 C, and B and C are plainly two people. Therefore whatever relation preserves personal identity
-
-cannot be unrestricted psychological continuity. This is the fission problem familiar from Derek
-
-Parfit’s work, and it shows something structural: a relation can preserve everything that matters
-
-psychologically while failing to preserve numerical identity.
-
-
-
-The literary fiction work confronts this directly. In its fictional universe, a single continuing
-
-existence can transition between different forms without being duplicated; non-duplication is a
-
-world rule. That rule does real metaphysical work. It answers a question that psychological
-
-continuity alone leaves open, namely what happens when continuity branches. In the actual world,
-
-known physics does not rule out producing two successors that are alike in every physical and
-
-psychological respect that plausibly matters (the no-cloning theorem forbids exact copies of unknown
-
-quantum states, not copies at that level of detail), so a real-world continuity view needs an
-
-explicit non-branching condition or an alternative criterion.
-
-
-
-Presentism sharpens the problem in an instructive way. After a split, both successors carry
-
-identical records of the pre-split history, and records can be copied. Under CTGP the fact of which
-
-successor walked out of the scanner and which out of the printer is still grounded, because it
-
-belongs to the present world’s past-tensed profile. What can be lost is access: if every
-
-distinguishing record is duplicated or erased, the fact may become unrecoverable. The duplication
-
-case is thus a clean example of a fact that exists without being accessible to the observers it most
-
-concerns.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-22. Transformation versus reconstruction
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Continuity of activity and continuity of identity are not the same thing. Temporary inactivity is
-
-not necessarily discontinuity: during sleep, general anesthesia, or the deep hypothermic circulatory
-
-arrest used in some surgery, during which the brain’s electrical activity can fall silent, the
-
-brain’s organized physical structure remains intact, and later activity is causally continuous with
-
-earlier activity through that persisting structure. “Uninterrupted electrical activity” therefore
-
-cannot be the criterion.
-
-
-
-Ordinary biological replacement preserves an ongoing causal organization: the existing organization
-
-participates in determining how its own components are replaced, and at no stage does the person’s
-
-complete state exist merely as information outside the person. Scan-and-rebuild procedures differ in
-
-kind, because they insert a representation as an intermediate step. The original is measured, its
-
-state is encoded, and another system is built from the encoding. If City A were converted into a map
-
-and City B were then built from the map, no one would say that City A had traveled to B; something
-
-informationally derived from A produced B. The same applies to persons: the information required to
-
-reconstruct someone can survive without the individual whose information it is.
-
-
-
-    Earlier state → later state through causal continuity: transformation. Earlier state →
-
-      representation → new instantiation: reconstruction.
-
-
-
-One candidate criterion is therefore:
-
-
-
-    Personal identity consists in the uninterrupted causal inheritance of an embodied organization,
-
-    rather than in reconstruction from a representation.
-
-
-
-The contrast motivates this criterion; it does not by itself prove that a reconstructed person is
-
-not the original.
-
-
-
-If this criterion is adopted and applied consistently, it yields the following verdicts:
-
-
-
-• Sleep, general anesthesia, and temporary cessation of detectable brain activity with structure
-
-  intact: continuity.
-
-• Gradual biological replacement incorporated into the existing organization: continuity.
-
-• Gradual synthetic replacement incorporated in the same way: plausibly continuity, for the same
-
-  reason.
-
-• Scan, destruction of the original, and reconstruction elsewhere: discontinuity, meaning the death
-
-  of the original and the creation of a new person. Many people find this conclusion hard to accept,
-
-  and it is the crux of Parfit’s teletransporter case.
-
-• Scan and reconstruction while the original survives: two individuals, not one becoming the other.
-
-• A perfect copy made from stored information: a new individual, however psychologically identical.
-
-• The Ship of Theseus repaired plank by plank: plausibly the same ship, since the existing
-
-  organization continuously transforms rather than being rebuilt from a blueprint.
-
-

@@ -1,6 +1,6 @@
 # Info
 
-Part 09 of 23 (1,786 words)
+Part 09 of 24 (1,786 words)
 
 • Direct-loop standard: “I only count it if *I* can personally test it.”
 

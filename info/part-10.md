@@ -1,6 +1,6 @@
 # Info
 
-Part 10 of 23 (1,794 words)
+Part 10 of 24 (1,794 words)
 
 If everything is defined in terms of loop closure, we must be careful not to reduce all epistemic
 

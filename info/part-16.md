@@ -1,6 +1,6 @@
 # Info
 
-Part 16 of 23 (1,796 words)
+Part 16 of 24 (1,796 words)
 
 Regarding digital universe layers occupying the same coordinates, such a setup can be configured to
 

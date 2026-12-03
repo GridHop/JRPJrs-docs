@@ -1,6 +1,6 @@
 # Info
 
-Part 18 of 23 (1,794 words)
+Part 18 of 24 (1,794 words)
 
 embedded right in the causal chain, volition being both an effect of what came before and a cause
 

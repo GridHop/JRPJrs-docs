@@ -1,6 +1,6 @@
 # Info
 
-Part 02 of 23 (1,798 words)
+Part 02 of 24 (1,798 words)
 
 • To keep it alive, surgeons would need to reconnect all major arteries and veins seamlessly in
 

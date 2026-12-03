@@ -1,6 +1,6 @@
 # Info
 
-Part 19 of 23 (1,788 words)
+Part 19 of 24 (1,796 words)
 
 actually externalize into the shared world rather than what exists solely within their minds. A
 
@@ -18,11 +18,11 @@ I also think such a system results in less overall suffering when applied equall
 
 exception. People remain accountable for intentional mistreatment, callous conduct, recklessness,
 
-coercion, fraud, violence, and other actions that affect others, while remaining free to think,
+coercion, fraud, deliberate deception, violence, and other actions that affect others, while
 
-imagine, question, doubt, fantasize, or internally struggle without fear of punishment merely for
+remaining free to think, imagine, question, doubt, fantasize, or internally struggle without fear of
 
-having certain thoughts.
+punishment merely for having certain thoughts.
 
 
 
@@ -153,6 +153,66 @@ observed, but it may be inferred from the circumstances and their conduct. Conve
 merely claims fear while the evidence strongly indicates aggression or retaliation, the claim may
 
 not be supported.
+
+
+
+Suppose a person accuses someone of theft and swears that the accusation is true while believing
+
+that the accused did not commit it, intending to deceive those who receive the accusation, and it is
+
+later discovered that the accused did commit the theft. That discovery does not make the accuser’s
+
+conduct sincere. The accuser conveyed true information while attempting to deceive, and
+
+accountability would attach to that deliberate deception, an act brought into the shared world, with
+
+the accuser’s belief and intent inferred from evidence such as earlier statements, messages,
+
+admissions, or conduct, never from the private belief alone. Morally, the accuser lied, since lying
+
+depends on belief and intent rather than on falsity. Legally, it is generally not perjury, which
+
+requires a false statement; but where impossibility is no defense to attempt, as in New York, it may
+
+be chargeable as attempted perjury.
+
+
+
+The case shows that four aspects of an assertion can be assessed independently, and that each
+
+requires its own confirmation: its accuracy (whether it corresponds to reality), its justification
+
+(whether the speaker had sufficient grounds for it when making it), its sincerity (whether the
+
+speaker conveyed what they actually believed), and its intent (what the speaker was attempting to
+
+accomplish by conveying it). Confirming one does not confirm the others. The later finding confirmed
+
+the accusation’s accuracy, but it did not supply the accuser with grounds they lacked when making
+
+the accusation, and it did nothing to establish their sincerity. The truth of information is
+
+independent of the sincerity of its conveyer, but the truthfulness of one’s conduct is not
+
+independent of one’s sincerity. A person can convey a truth while attempting to deceive, just as a
+
+person can convey a falsehood without attempting to deceive.
+
+
+
+Confusing these aspects produces predictable errors of accountability: punishing a sincerely
+
+mistaken person as though they were deliberately deceitful; exonerating a deliberately deceitful
+
+person merely because their assertion happened to be accurate; punishing an innocent person on the
+
+strength of a sincere but inaccurate accusation; and treating someone’s confidence or credibility as
+
+confirmation of factual accuracy. Each error confuses distinct aspects of reality, and each results
+
+in holding people accountable for what they are not responsible for, or failing to hold them
+
+accountable for what they are responsible for.
 
 
 
@@ -315,73 +375,3 @@ vehicle of qualia:
 D.4 Domain-Relative Instantiation Criterion
 
 
-
-Domain-relative instantiation criterion. It claims that representing a process is not the same as
-
-instantiating it, and that this distinction matters for qualia.
-
-
-
-The criterion is not a presently established empirical discriminator between conscious and non-
-
-conscious systems; it is a research hypothesis about how phenomenal experience relates to physical
-
-realization. It does not claim that digital simulations are known to lack qualia. It claims only
-
-that functional equivalence by itself is insufficient to establish phenomenal equivalence; whether
-
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
-
-
-
-Three questions must be kept apart: whether a system is biological, whether it has experiences, and
-
-whether it preserves the numerical identity of an existing conscious individual. A digital system is
-
-not biological, but that alone does not settle whether it has experiences; and even if a digital
-
-system had experiences, that would not show that uploading a person’s mind preserves that person’s
-
-original consciousness.
-
-
-
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
-
-input–output behavior, but the simulation’s states are symbolic representations of a process rather
-
-than the process itself. Qualia depend on the actual physical instantiation of processes—physical
-
-dynamics actively unfolding in the present—rather than on the manipulation of representations. This
-
-view leaves open whether some digital or other substrates might instantiate the relevant dynamics;
-
-it cautions only that functional equivalence alone does not guarantee that the requisite physical
-
-processes are present.
-
-
-
-This criterion grounds a cautious stance on strong functionalism. While functional organization may
-
-be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
-
-could matter.
-
-
-
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
-
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
-
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
-
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
-
-structure itself: actual causal events are transitioning sequentially, each inheriting the full
-
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
-
-discreteness: a finite state machine manipulates representations of structure according to rules,
-
-without thereby instantiating the intrinsic properties of the system it represents. Whether the

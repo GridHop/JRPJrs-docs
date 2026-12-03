@@ -1,3 +1,39 @@
+The experimental evidence for indefinite causal order (ICO) is real, but it doesn’t settle every one of those questions. What experiments support is that certain quantum processes cannot be represented as ordinary mixtures of processes in which A definitely precedes B or B definitely precedes A. That’s stronger than saying we don’t happen to know the order. It isn’t, by itself, a proof that reality contains no deeper fact about which interaction occurred first.
+So the experiments rule out an ordinary classical mixture of definite operation orders, not every possible deeper account in which events have a definite history.
+The standard example is the quantum switch. Imagine two quantum operations, A and B, acting on a target system initially in state |ψ⟩. A control qubit determines which operation comes first. If the control is |0⟩, A acts first and B second, giving BA|ψ⟩. If the control is |1⟩, B acts first and A second, giving AB|ψ⟩. The notation is right-to-left because the rightmost operator acts first.
+If the control is prepared in a superposition, (|0⟩ + |1⟩)/√2, the combined output is
+(|0⟩ ⊗ BA|ψ⟩ + |1⟩ ⊗ AB|ψ⟩)/√2.
+The important thing is that this is a coherent superposition, not merely a situation where the experimenter doesn’t know which setting was chosen.
+Now measure the control in the basis
+|±⟩ = (|0⟩ ± |1⟩)/√2.
+The probabilities are
+P(±) = ½[1 ± Re⟨BAψ|ABψ⟩].
+That inner product measures the interference between the two possible orderings.
+For a particularly simple example, choose A = X and B = Z, the Pauli matrices. They anticommute:
+XZ = −ZX.
+Consequently,
+⟨BAψ|ABψ⟩ = −1,
+and therefore
+P(−) = 1, P(+) = 0.
+The minus outcome occurs with certainty. If A and B commute instead, the plus outcome occurs with certainty.
+This is not something an ordinary classical random choice between the two orders reproduces. If the control is an incoherent mixture of |0⟩ and |1⟩, measuring it in the |±⟩ basis gives
+P(+) = P(−) = ½.
+If both branches instead perform the same operation sequence coherently, the control remains |+⟩, giving P(−) = 0.
+Notice the qualification, though. These calculations distinguish particular coherent and incoherent implementations. They do not, by themselves, rule out every conceivable definite-order quantum circuit. The stronger result comes from the theory of quantum supermaps and quantum circuits: under specified restrictions, including a single use of each unknown operation, the quantum switch can accomplish discrimination tasks that circuits with a fixed order or a classical mixture of orders cannot accomplish with the same resources. Chiribella’s 2012 work on perfect discrimination and the 2013 paper by Chiribella, D’Ariano, Perinotti and Valiron establish results of this kind.
+So when physicists call the quantum switch causally nonseparable, they’re making a precise statement. Within the relevant operational framework, the process cannot be decomposed into a probabilistic mixture of an A-before-B process and a B-before-A process.
+That does not mean all conceivable underlying descriptions of the experiment have been ruled out.
+This distinction matters when asking whether there’s “objectively no fact” about the order. In the standard operational quantum description, the process has no definite order of the relevant operations in the sense just explained. It’s not an ordinary unknown classical variable selecting one of two process orders. But interpreting that as a statement about every possible underlying physical fact is an additional step.
+There is a useful way to see why ordinary ignorance is inadequate. Suppose the two alternatives leave distinguishable records in the environment. Let |e_BA⟩ be the environmental state associated with the A-then-B branch, and |e_AB⟩ the state associated with the B-then-A branch. The joint state becomes
+(|0⟩ ⊗ BA|ψ⟩ ⊗ |e_BA⟩ + |1⟩ ⊗ AB|ψ⟩ ⊗ |e_AB⟩)/√2.
+The interference probabilities are then
+P(±) = ½[1 ± Re(⟨BAψ|ABψ⟩⟨e_BA|e_AB⟩)].
+The additional factor,
+⟨e_BA|e_AB⟩,
+is the overlap between the environmental states associated with the two alternatives.
+If those states are identical, their overlap has magnitude one and they carry no distinguishable which-order information. The interference can remain intact.
+If the environmental states are orthogonal,
+⟨e_BA|e_AB⟩ = 0,
+they are perfectly distinguishable. The interference term disappears, leaving
 P(+) = P(−) = ½.
 That’s decoherence. The environment has become correlated with the alternative orderings, and interference in the reduced system is lost.
 Nobody has to look at the environment for this to happen. The effect depends on physical entanglement and distinguishability, not on whether a human observer learns anything.
@@ -42,41 +78,3 @@ Rubino and colleagues studied correlations involving entangled temporal orders, 
 These are significant developments, but “device-independent” doesn’t mean completely assumption-free. Such tests still depend on physical conditions that must be justified experimentally, and loopholes can remain.
 Nor does a violation of a causal inequality automatically mean that fundamental spacetime itself has no definite causal structure. It means the observed correlations are incompatible with the relevant class of causally ordered models under the test’s assumptions.
 The next distinction is probably the most important one for the original question.
-In an ordinary laboratory quantum switch, the physical apparatus exists in a spacetime with an ordinary causal structure. The photon’s route can be coherently controlled so that it encounters the devices in different orders, but the apparatus itself doesn’t require spacetime to lose its causal ordering.
-For example, imagine two possible routes. Along one route the photon encounters A at an earlier time t₁ and B at a later time t₂. Along the other route it encounters B at t₁ and A at t₂.
-The target operations are therefore associated with different spacetime regions depending on the route.
-We can represent the alternatives schematically as
-Route 1: A(t₁) → B(t₂)
-Route 2: B(t₁) → A(t₂),
-with
-t₁ < t₂.
-The coherent quantum process doesn’t simply choose one route randomly. Both alternatives contribute to the quantum state, and their relative phase can affect measurement probabilities.
-Nevertheless, the individual time-localized interactions can be described within an ordinary spacetime causal structure.
-This is closely related to a result by Vilasini and Renner, published in Physical Review Letters in 2024. They showed, under their assumptions about relativistic causality and realizations in classical background spacetime, that indefinite-order processes require systems that are not localized in spacetime in the ordinary way. They also showed that such realizations admit a finer-grained description with a definite, acyclic causal order.
-That is a substantial result. It means an operationally indefinite ordering of two effective operations can coexist with a definite causal ordering of the finer-grained spacetime interactions.
-The distinction isn’t merely philosophical wordplay. The effective operation A may be associated with different spacetime regions in different branches of the quantum process. Treating A as one operation localized at one fixed spacetime event would then be misleading.
-Oreshkov’s 2019 work on time-delocalized quantum subsystems and operations develops precisely this sort of idea. Paunković and Vojinović, in their 2020 paper on causal orders, quantum circuits and spacetime, discuss why it matters when interpreting experimental claims about indefinite causal order.
-The important point is that we have to specify what the supposed ordering relation is between.
-If we’re talking about effective operations acting on a quantum system, the order can be indefinite in the operational sense.
-If we’re talking about finer-grained physical interactions in a fixed spacetime, those interactions may have a definite causal organization.
-And if we’re talking about an even deeper ordering of physical reality, neither of those descriptions automatically settles whether such an ordering exists.
-So the two possibilities in the question aren’t necessarily mutually exclusive. There can be no definite operational order of A and B while a definite causal ordering exists in a finer-grained description of the apparatus.
-There’s another way to formulate the problem that doesn’t depend on photons traveling along different optical routes. It involves quantum clocks.
-Suppose two clocks, A and B, have a relative offset
-Δ = t_A − t_B.
-Let operation U_A occur when clock A reads τ_A, and operation U_B occur when clock B reads τ_B.
-Using clock A’s time coordinate, the second operation occurs at
-t_A = τ_B + Δ,
-whereas the first occurs at
-t_A = τ_A.
-The order therefore depends on the sign of
-τ_A − (τ_B + Δ).
-If the relative offset is a definite classical quantity, then for fixed intervention readings the order can be definite.
-But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ₁ and δ₂, chosen so that the operations occur in opposite orders.
-Schematically, the initial state might be
-(|f_δ₁⟩ + |f_δ₂⟩)/√2 ⊗ |ψ⟩.
-After the controlled interactions, it becomes
-(|f_δ₁⟩ ⊗ U_AU_B|ψ⟩ + |f_δ₂⟩ ⊗ U_BU_A|ψ⟩)/√2.
-Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
-Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
-P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).

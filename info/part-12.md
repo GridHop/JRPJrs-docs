@@ -1,6 +1,6 @@
 # Info
 
-Part 12 of 23 (1,792 words)
+Part 12 of 24 (1,792 words)
 
 • What about extremely simple conscious experiences? Pure pain with no self-model, no memory access,
 

@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 01 of 21 (1,783 words)
+Part 01 of 21 (1,776 words)
 
 Literary Fiction Work titled "Deal's Worth"
 
@@ -77,6 +77,10 @@ The design entails such that justice concerns only externalized physical conduct
 
 
 Thoughts, fantasies, emotions, desires, beliefs, imaginings, and internal struggles are never punishable simply because they exist. Intent remains important, but only insofar as it can reasonably be inferred from observable conduct, preparation, statements, surrounding circumstances, and physical evidence. A person is judged for poisoning someone—not for privately imagining it. A self-defense claim succeeds or fails according to observable evidence from which fear may reasonably be inferred, not because fear itself becomes independently punishable.
+
+
+
+Deception is judged the same way. What can count against a person is a deliberately deceptive assertion actually brought into the shared world—an accusation, a sworn claim, a lie told for advantage—with the belief and intent behind it inferred from evidence such as earlier statements, records, and conduct. Four questions about any assertion stay separate: whether it is accurate, whether the speaker had grounds for it, whether the speaker believed it, and what the speaker meant to accomplish by it. VRC reviewers confirm each of these separately, since an accurate accusation can still be deceitful and a sincere one can still be false. Someone who knowingly makes an accusation they believe false, intending to deceive, has deceived even if the accusation later turns out to be accurate. Someone who sincerely repeats a falsehood has been mistaken, not deceitful. Fiction, jokes, and performances that no one is meant to take as true deceive no one.
 
 
 
@@ -201,19 +205,3 @@ Everything described in Eric’s Systems and Sections becomes unchangeable, perm
 “Section 0001:
 
 “These permanent “universe laws/rules” “apply and are in effect” from now on:
-
-1. Only conscious thinking existences requiring biological components to think/be conscious qualify as alive/living conscious thinking existences. Physical forms 1, 2, 3, 4, and/or spirit/soul form are singular, unique, and there is not able to be more than one physical form 1, physical form 2, physical form 3, physical form 4, and/or spirit/soul form. Auras are never biological and/or thinking existences.
-
-2. Except when it comes to any magical auto-response, “doing/creating magic requires at least one particular observable physical action, physical movement, gesture, or audible utterance (varies per individual)—whether using the same such observable doing(s)-requirements for multiple magical effects or different such observable doing(s)-requirements for different effects”.
-
-3. Except when it comes to any magical auto-response, “channeling/coursing/gathering/manipulating magic requires at least one particular observable physical action, movement, gesture, or utterance per magical effect (varies per individual)—whether identical actions for multiple effects or different actions for different effects”.””
-
-
-
-
-
-
-
-“Section 0002:
-
-“From this moment forward in Eric’s universe, these “universe laws/rules” apply permanently:

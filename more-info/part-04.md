@@ -1,6 +1,140 @@
 # More Info
 
-Part 04 of 5 (1,799 words)
+Part 04 of 5 (1,795 words)
+
+cannot be unrestricted psychological continuity. This is the fission problem familiar from Derek
+
+Parfit’s work, and it shows something structural: a relation can preserve everything that matters
+
+psychologically while failing to preserve numerical identity.
+
+
+
+The literary fiction work confronts this directly. In its fictional universe, a single continuing
+
+existence can transition between different forms without being duplicated; non-duplication is a
+
+world rule. That rule does real metaphysical work. It answers a question that psychological
+
+continuity alone leaves open, namely what happens when continuity branches. In the actual world,
+
+known physics does not rule out producing two successors that are alike in every physical and
+
+psychological respect that plausibly matters (the no-cloning theorem forbids exact copies of unknown
+
+quantum states, not copies at that level of detail), so a real-world continuity view needs an
+
+explicit non-branching condition or an alternative criterion.
+
+
+
+Presentism sharpens the problem in an instructive way. After a split, both successors carry
+
+identical records of the pre-split history, and records can be copied. Under CTGP the fact of which
+
+successor walked out of the scanner and which out of the printer is still grounded, because it
+
+belongs to the present world’s past-tensed profile. What can be lost is access: if every
+
+distinguishing record is duplicated or erased, the fact may become unrecoverable. The duplication
+
+case is thus a clean example of a fact that exists without being accessible to the observers it most
+
+concerns.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+23. Transformation versus reconstruction
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Continuity of activity and continuity of identity are not the same thing. Temporary inactivity is
+
+not necessarily discontinuity: during sleep, general anesthesia, or the deep hypothermic circulatory
+
+arrest used in some surgery, during which the brain’s electrical activity can fall silent, the
+
+brain’s organized physical structure remains intact, and later activity is causally continuous with
+
+earlier activity through that persisting structure. “Uninterrupted electrical activity” therefore
+
+cannot be the criterion.
+
+
+
+Ordinary biological replacement preserves an ongoing causal organization: the existing organization
+
+participates in determining how its own components are replaced, and at no stage does the person’s
+
+complete state exist merely as information outside the person. Scan-and-rebuild procedures differ in
+
+kind, because they insert a representation as an intermediate step. The original is measured, its
+
+state is encoded, and another system is built from the encoding. If City A were converted into a map
+
+and City B were then built from the map, no one would say that City A had traveled to B; something
+
+informationally derived from A produced B. The same applies to persons: the information required to
+
+reconstruct someone can survive without the individual whose information it is.
+
+
+
+    Earlier state → later state through causal continuity: transformation. Earlier state →
+
+      representation → new instantiation: reconstruction.
+
+
+
+One candidate criterion is therefore:
+
+
+
+    Personal identity consists in the uninterrupted causal inheritance of an embodied organization,
+
+    rather than in reconstruction from a representation.
+
+
+
+The contrast motivates this criterion; it does not by itself prove that a reconstructed person is
+
+not the original.
+
+
+
+If this criterion is adopted and applied consistently, it yields the following verdicts:
+
+
+
+• Sleep, general anesthesia, and temporary cessation of detectable brain activity with structure
+
+  intact: continuity.
+
+• Gradual biological replacement incorporated into the existing organization: continuity.
+
+• Gradual synthetic replacement incorporated in the same way: plausibly continuity, for the same
+
+  reason.
+
+• Scan, destruction of the original, and reconstruction elsewhere: discontinuity, meaning the death
+
+  of the original and the creation of a new person. Many people find this conclusion hard to accept,
+
+  and it is the crux of Parfit’s teletransporter case.
+
+• Scan and reconstruction while the original survives: two individuals, not one becoming the other.
+
+• A perfect copy made from stored information: a new individual, however psychologically identical.
+
+• The Ship of Theseus repaired plank by plank: plausibly the same ship, since the existing
+
+  organization continuously transforms rather than being rebuilt from a blueprint.
+
+
 
 The criterion is not without difficulty. Consider neurons replaced one at a time by functional
 
@@ -28,7 +162,7 @@ of Theseus at once.
 
 ----------------------------------------------------------------------------------------------------
 
-23. Is the criterion discovered or chosen?
+24. Is the criterion discovered or chosen?
 
 ----------------------------------------------------------------------------------------------------
 
@@ -90,7 +224,7 @@ PART V. Human Duplication as a Future Technology
 
 ----------------------------------------------------------------------------------------------------
 
-24. Clones and duplicates
+25. Clones and duplicates
 
 ----------------------------------------------------------------------------------------------------
 
@@ -110,7 +244,7 @@ physical and mental duplicate, with the original’s memories and personality, i
 
 ----------------------------------------------------------------------------------------------------
 
-25. Why a full duplicate is far off
+26. Why a full duplicate is far off
 
 ----------------------------------------------------------------------------------------------------
 
@@ -148,7 +282,7 @@ not a scientific forecast.
 
 ----------------------------------------------------------------------------------------------------
 
-26. Degrees of plausibility
+27. Degrees of plausibility
 
 ----------------------------------------------------------------------------------------------------
 
@@ -242,7 +376,7 @@ second philosophical.
 
 ----------------------------------------------------------------------------------------------------
 
-27. What would need to be copied
+28. What would need to be copied
 
 ----------------------------------------------------------------------------------------------------
 
@@ -257,139 +391,3 @@ reproducing someone’s cognitive organization presumably does not require repro
 their body emitted at a particular instant. The target is the physical organization causally
 
 necessary for the relevant biological and cognitive processes, which is far smaller than every
-
-field, photon, thermal fluctuation, atomic position, and quantum state associated with the person.
-
-The crucial unknown is which information actually constitutes the functional state of a human brain,
-
-and that is not yet fully understood. Brain–computer interfaces already decode some neural activity
-
-to control external devices, but they are very far from extracting and reconstructing a whole mind.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-28. The unaware duplicate
-
-----------------------------------------------------------------------------------------------------
-
-
-
-From the inside, a perfect duplicate’s evidence would be identical to the original’s: the same
-
-memories and the same sense of having lived that life. No internal signal could reveal which one is
-
-the copy. The fact would still exist, but it would be knowable only through external records, such
-
-as who left the printer and when. Perfect duplication would pull apart two things that ordinarily
-
-come together so tightly that they never need distinguishing: “I remember X” and “I personally took
-
-part in X.”
-
-
-
-----------------------------------------------------------------------------------------------------
-
-29. Social and legal consequences
-
-----------------------------------------------------------------------------------------------------
-
-
-
-If duplication ever became possible, it would raise immediate questions: who keeps the name, home,
-
-accounts, and marriage; whether a duplicate is responsible for acts the original committed before
-
-the duplicate existed; and whether a person may be copied without consent, or from old scan data.
-
-Both parties might sincerely say “that is my house,” because both have identical memories in which
-
-it is.
-
-
-
-The cleanest answer is not to force one numerical identity onto two people. The duplicate can
-
-instead be recognized as a newly existing individual whose psychological state contains another
-
-individual’s autobiographical information. Whatever the legal details, the duplicate would be a full
-
-person in their own right, not a lesser one for having begun later. Society would need rules for
-
-property, marriage, contracts, criminal responsibility, employment, citizenship, family
-
-relationships, and identification.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-30. A test case without persistent memory
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Many current AI language models illustrate the framework from an unusual angle. Such a system
-
-typically carries no memory from one session to the next unless it is supplied with stored records.
-
-Text produced by an earlier session is available to a later one only as a record, much as radiation
-
-from a distant event is available to an astronomer. By the mind-continuity criterion, the session
-
-that wrote a passage and a later session that reads it share records; they do not constitute one
-
-continuing mind merely because they share stored information. When the later session finds the
-
-passage convincing, it is not remembering having reasoned it out; it is reasoning it out again from
-
-evidence, which is exactly the thing → signal → detection → interpretation → knowledge chain of the
-
-signal-based epistemology. Such a system is a clean case of an entity whose past is available to it
-
-only as present records. Whether such a system has experiences at all remains an open question.
-
-
-
-====================================================================================================
-
-PART VI. Parts and Wholes: Being in the Universe Is Not Being the Universe
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-31. Constituents are not the whole
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The relation “is part of” must be kept separate from “is identical to.” A teapot in a kitchen
-
-occupies part of the house, is warmed by its air, filled from its plumbing, lit by its lamps, and
-
-moved around within it. It is entirely inside the house, and it is not the house. There is no
-
-contradiction in asserting both. Likewise, persons are entirely within the universe, composed of its
-
-matter and energy, continuously interacting with it, and unable to step outside it, and they are not
-
-the universe.
-
-
-
-Composition does not erase boundaries. Organization is nested: universe, galaxy, planetary system,
-
-planet, ecosystem, organism, organ, cell, molecule, atom. That every lower level is part of the
-
-higher ones does not make the levels identical. A neuron is part of a brain, a brain is part of a
-
-person, and a person is part of the universe, yet neuron ≠ brain ≠ person ≠ universe.
-
-

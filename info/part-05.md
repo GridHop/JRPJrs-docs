@@ -1,6 +1,6 @@
 # Info
 
-Part 05 of 23 (1,800 words)
+Part 05 of 24 (1,800 words)
 
 Summary table
 

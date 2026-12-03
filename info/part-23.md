@@ -1,6 +1,92 @@
 # Info
 
-Part 23 of 23 (1,524 words)
+Part 23 of 24 (1,789 words)
+
+the brain to “figure out”/interpret, and that brain is limited to “experience without any raw what-
+
+it-is-likeness” but with “deliberative evaluation” capabilities intact, that brain is unequivocally
+
+“experiencing” its observing, imagining, and evaluating.
+
+
+
+Without invoking raw qualia even once:
+
+
+
+“Experience” has a legitimate, non-phenomenal definition - the cognitive-scientific or enactive
+
+definition. Under this definition, experience = the dynamic, situated process of engaging with,
+
+modeling, and responding to internal and external states.
+
+
+
+The brain, with the BCI camera feed, is doing all three simultaneously:
+
+
+
+1. Observing the external world → It is continuously coupled to the surveillance feed. Its neural
+
+   dynamics track, predict, and react to real-time events in that distant environment. This is
+
+   experiential coupling—the brain lives through that data stream.
+
+2. Imagining → It deliberately generates offline simulations (the “what-if” scenarios). These
+
+   simulations are not just static files; they are active constructions that compete with and
+
+   modulate the incoming BCI data. The brain lives through those generated models.
+
+3. Evaluating → It weighs alternatives, runs self-referential loops, and initiates behavior based on
+
+   its own conclusions. It lives through the tension of choosing, the resolution of deciding, and
+
+   the feedback from its actions.
+
+
+
+Crucially, these three processes are not isolated. They continuously interact:
+
+
+
+The camera feed triggers an imaginative simulation of where the car will be in 5 seconds.
+
+
+
+That simulation feeds back into the evaluation: “What are the potential possibilities?”
+
+
+
+That evaluation changes how the brain attends to the next chunk of camera data.
+
+
+
+This ongoing, interwoven causal dance between perception, imagination, and deliberation is a form of
+
+experiencing—what philosophers call access consciousness, as distinct from phenomenal consciousness
+
+(the “feel”).
+
+
+
+Think of it this way:
+
+
+
+When you are deeply absorbed in a complex task - say, driving a race car at 200 mph - you are not
+
+introspecting on the “rawness” of the colors or the “feeling” of the G-forces. You are in the zone:
+
+purely coupling, predicting, and deciding. If we subtracted the raw feels from that zone, would we
+
+say you are “not experiencing” the race? No—you are intensely experiencing it in every functional,
+
+cognitive, and behavioral sense. Your brain is living that race.
+
+
+
+So, the brain is not a detached automaton passively crunching numbers. It is an active, situated,
 
 anticipatory agent engaged in a continuous loop with an external world (via camera) and its own
 
@@ -247,17 +333,3 @@ Is energy a requirement for thought? Can thinking exist without energy? Is energ
 
 
 
-
-Are "BCI that have 'AI and/or auditory neurofeedback system'" the only confirmed ways that "'sentence-level communication' via solely 'thought'" was accomplished by a severely paralyzed person? Did that first happen in 2021 or in 2022?
-
-
-
-
-
-"A fact itself isn't identical to any particular physical representation, is informational/propositional content & isn't a physical entity, but can be physically represented or instantiated; the words 'fact' & 'state' aren't synonymous", correct?
-
-
-
-
-
-Could our universe eventually return to a state from which a new Big Bang occurs, resulting in a new universe configuration that differs from our current one, such as having its contents located in different places as the universe expands?

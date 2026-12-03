@@ -1,6 +1,142 @@
 # More Info
 
-Part 05 of 5 (1,092 words)
+Part 05 of 5 (1,777 words)
+
+field, photon, thermal fluctuation, atomic position, and quantum state associated with the person.
+
+The crucial unknown is which information actually constitutes the functional state of a human brain,
+
+and that is not yet fully understood. Brain–computer interfaces already decode some neural activity
+
+to control external devices, but they are very far from extracting and reconstructing a whole mind.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+29. The unaware duplicate
+
+----------------------------------------------------------------------------------------------------
+
+
+
+From the inside, a perfect duplicate’s evidence would be identical to the original’s: the same
+
+memories and the same sense of having lived that life. No internal signal could reveal which one is
+
+the copy. The fact would still exist, but it would be knowable only through external records, such
+
+as who left the printer and when. Perfect duplication would pull apart two things that ordinarily
+
+come together so tightly that they never need distinguishing: “I remember X” and “I personally took
+
+part in X.”
+
+
+
+----------------------------------------------------------------------------------------------------
+
+30. Social and legal consequences
+
+----------------------------------------------------------------------------------------------------
+
+
+
+If duplication ever became possible, it would raise immediate questions: who keeps the name, home,
+
+accounts, and marriage; whether a duplicate is responsible for acts the original committed before
+
+the duplicate existed; and whether a person may be copied without consent, or from old scan data.
+
+Both parties might sincerely say “that is my house,” because both have identical memories in which
+
+it is. Both claims are sincere, but sincerity does not settle whose house it is.
+
+
+
+The cleanest answer is not to force one numerical identity onto two people. The duplicate can
+
+instead be recognized as a newly existing individual whose psychological state contains another
+
+individual’s autobiographical information. Whatever the legal details, the duplicate would be a full
+
+person in their own right, not a lesser one for having begun later. Society would need rules for
+
+property, marriage, contracts, criminal responsibility, employment, citizenship, family
+
+relationships, and identification.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+31. A test case without persistent memory
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Many current AI language models illustrate the framework from an unusual angle. Such a system
+
+typically carries no memory from one session to the next unless it is supplied with stored records.
+
+Text produced by an earlier session is available to a later one only as a record, much as radiation
+
+from a distant event is available to an astronomer. By the mind-continuity criterion, the session
+
+that wrote a passage and a later session that reads it share records; they do not constitute one
+
+continuing mind merely because they share stored information. When the later session finds the
+
+passage convincing, it is not remembering having reasoned it out; it is reasoning it out again from
+
+evidence, which is exactly the thing → signal → detection → interpretation → knowledge chain of the
+
+signal-based epistemology. Such a system is a clean case of an entity whose past is available to it
+
+only as present records. Whether such a system has experiences at all remains an open question.
+
+
+
+====================================================================================================
+
+PART VI. Parts and Wholes: Being in the Universe Is Not Being the Universe
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+32. Constituents are not the whole
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The relation “is part of” must be kept separate from “is identical to.” A teapot in a kitchen
+
+occupies part of the house, is warmed by its air, filled from its plumbing, lit by its lamps, and
+
+moved around within it. It is entirely inside the house, and it is not the house. There is no
+
+contradiction in asserting both. Likewise, persons are entirely within the universe, composed of its
+
+matter and energy, continuously interacting with it, and unable to step outside it, and they are not
+
+the universe.
+
+
+
+Composition does not erase boundaries. Organization is nested: universe, galaxy, planetary system,
+
+planet, ecosystem, organism, organ, cell, molecule, atom. That every lower level is part of the
+
+higher ones does not make the levels identical. A neuron is part of a brain, a brain is part of a
+
+person, and a person is part of the universe, yet neuron ≠ brain ≠ person ≠ universe.
+
+
 
 The analogy is strongest if the teapot is imagined forming inside the house from the house’s own
 
@@ -14,7 +150,7 @@ within a system does not make a subsystem identical to the system.
 
 ----------------------------------------------------------------------------------------------------
 
-32. Wholes do not inherit every property of their parts
+33. Wholes do not inherit every property of their parts
 
 ----------------------------------------------------------------------------------------------------
 
@@ -68,7 +204,7 @@ PART VII. Fiction as a Laboratory for Philosophy
 
 ----------------------------------------------------------------------------------------------------
 
-33. Changing one assumption and following the consequences
+34. Changing one assumption and following the consequences
 
 ----------------------------------------------------------------------------------------------------
 
@@ -88,17 +224,19 @@ coherence. If artificial general intelligences genuinely experience existence, �
 
 settle questions of meaning or personhood. The literary fiction work turns these questions into
 
-permanent world rules rather than convenient plot devices, and its justice system is explicitly
+permanent world rules rather than convenient plot devices, and its justice system is explicitly non-
 
-non-omniscient: judgments rest on observable evidence and human inference rather than supernatural
+omniscient: judgments rest on observable evidence and human inference rather than supernatural
 
-certainty.
+certainty. Fiction can serve this purpose honestly because it states what is not so without
+
+deceiving anyone: its statements are not offered as assertions about the actual world.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-34. Outcomes without foreknowledge
+35. Outcomes without foreknowledge
 
 ----------------------------------------------------------------------------------------------------
 
@@ -134,7 +272,7 @@ whether one is inside a process or holding its record.
 
 ----------------------------------------------------------------------------------------------------
 
-35. External perturbation of the simulation
+36. External perturbation of the simulation
 
 ----------------------------------------------------------------------------------------------------
 

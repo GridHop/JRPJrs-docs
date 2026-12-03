@@ -1,3 +1,65 @@
+The distinction between representation and instantiation is essential.
+
+PART II. Causation, Time, and Becoming
+
+9. The present as the place where reality is generated
+
+Cosmic-Time Generative Presentism (CTGP) proposes that only the currently generated state of the universe exists. Earlier states do not persist as independently real regions of spacetime. What ceases to exist is each earlier state itself; the systems that were in those states may persist, subject to their own conditions of persistence.
+
+The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves.
+
+The present is not merely whichever coordinate is labeled “now.” Under CTGP, it has ontological significance as the currently generated reality.
+
+A memory of yesterday exists presently; yesterday does not thereby exist again. Radiation detected from a distant event exists presently; the earlier configuration responsible for its emission does not.
+
+The past and future are asymmetric. Earlier events really occurred but no longer exist as events occurring. Future events have not yet been generated. The future is therefore not merely unknown; under CTGP, it does not yet exist.
+
+10. What makes truths about the past true
+
+Presentism faces a truthmaker problem: if earlier states no longer exist, what makes statements about them true?
+
+CTGP adopts a Lucretian approach, associated with Bigelow (1996). The presently existing world instantiates primitive past-tensed properties expressing that particular things occurred at earlier stages.
+
+These properties are attributed to the present world and, once acquired, are retained at subsequent stages.
+
+Physical records serve a different function. They provide evidence of earlier events and can be damaged, altered, or erased. They are not themselves the fundamental truthmakers.
+
+Erasing a record does not change what happened. It changes what observers can establish about what happened.
+
+CTGP accepts a metaphysical cost: primitive past-tensed properties need not supervene on the present categorical physical configuration. Two worlds could be categorically alike at a given stage yet have different histories.
+
+This invites the familiar objection that Lucretian properties are metaphysically unilluminating or “cheat,” associated with critics such as Sider.
+
+The central distinction remains:
+
+What happened is not identical to what can presently be established about what happened.
+
+11. Causal influence, surviving information, and recoverability
+
+Suppose A causes B, B causes C, and C causes D. When D exists, A may no longer exist, and no observer may be able to reconstruct A from surviving evidence.
+
+Nevertheless, D may have its particular properties partly because A occurred.
+
+Three notions must remain distinct:
+
+causal influence ≠ surviving information ≠ recoverability
+
+Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
+
+For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
+
+Even the reader’s memory could disappear without undoing those consequences.
+
+This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
+
+Under CTGP, present physical reality may bear consequences of earlier events without containing enough information to reconstruct those events.
+
+A present consequence is not necessarily a record of its cause.
+
+12. The present physical basis of future causation
+
+CTGP’s generability commitment requires the fundamental laws to determine, deterministically or probabilistically, the transition from the present state to subsequent states without independently imposed future boundary conditions, final-state conditions, or global consistency requirements spanning the whole history.
+
 CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
 
 A central principle follows within the framework:
@@ -14,7 +76,7 @@ Physical causal relevance is not identical to recoverable historical information
 
 This is a theoretical commitment of CTGP, not an independently established result about every possible fundamental theory.
 
-12. Causality is lawful dependence, not foreknowledge
+13. Causality is lawful dependence, not foreknowledge
 
 A cause need not know its effect.
 
@@ -36,7 +98,7 @@ CTGP allows lawful generation without an already existing future. Whether a part
 
 A completed causal sequence can be reconstructed retrospectively even when no earlier participant possessed a complete representation of its outcome.
 
-13. A complete causal history without a complete history book
+14. A complete causal history without a complete history book
 
 Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
 
@@ -56,7 +118,7 @@ Reality can be determinate without furnishing observers with a complete recovera
 
 PART III. Agency and the Representation of the Future
 
-14. Agency does not require exemption from physics
+15. Agency does not require exemption from physics
 
 CTGP can accommodate conscious agency, where it exists, as a physically instantiated causal process rather than an extra-physical power that selects outcomes independently of physical laws.
 
@@ -72,7 +134,7 @@ The signal-based framework similarly allows creative thought to develop through 
 
 New configurations can arise through lawful physical processes.
 
-15. Memories and plans have different causal roles
+16. Memories and plans have different causal roles
 
 Under CTGP, memories and plans are presently existing physical and mental states representing events at other times.
 
@@ -96,7 +158,7 @@ An agent is a causal system whose representations of possible future states can 
 
 Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
 
-16. Representing alternatives does not require existing alternative futures
+17. Representing alternatives does not require existing alternative futures
 
 An intelligent system can consider alternatives:
 
@@ -118,7 +180,7 @@ A photograph of a fire and a plan to start a fire may represent similar events w
 
 PART IV. Personal Identity
 
-17. Identity as continuity of one’s own mind
+18. Identity as continuity of one’s own mind
 
 One candidate account of personal identity emphasizes the continuity of an individual’s mind as an ongoing causal and psychological process.
 
@@ -132,7 +194,7 @@ Personal identity consists in the continuity of one’s own mind as an ongoing c
 
 Here, “mind” cannot mean only the thoughts currently experienced. Sleep, anesthesia, temporary unconsciousness, and memory loss need not terminate personal identity.
 
-The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 22).
+The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
 
 Three forms of continuity are relevant:
 
@@ -142,77 +204,5 @@ Three forms of continuity are relevant:
 
 These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
 
-18. Identity under presentism
-
-Under CTGP, a person can persist while their earlier states do not: what no longer exists is the state they were in ten years ago, not necessarily the person. Saying “I am the person I was ten years ago” claims that the presently existing individual is the one who was in that earlier state.
-
-CTGP grounds the relevant past-tense truth in the present world’s primitive past-tensed properties.
-
-Present memories, neural organization, habits, dispositions, and commitments may also provide physical evidence of causal continuity.
-
-Memory does not create the historical fact of identity. Nor does remembering an event automatically establish that the rememberer personally experienced it.
-
-The proposed account emphasizes that the person’s present state is a causal continuation of their earlier states, while recognizing that causal continuation alone does not settle every question about numerical identity.
-
-19. Three kinds of persistence
-
-persistence of organization ≠ persistence of information ≠ persistence of experience
-
-An organized system may persist while its constituent materials change.
-
-Information may survive the destruction of its original encoding if another encoding exists.
-
-An experience may cease even though information describing it remains available.
-
-These distinctions become especially important in hypothetical cases involving copying, reconstruction, and consciousness.
-
-20. Duplication: information is not numerical identity
-
-Imagine producing a second human with the original person’s relevant brain structure, memories, personality, and cognitive dispositions.
-
-The duplicate sincerely believes it has lived the original person’s life.
-
-Nevertheless, the two are physically distinct individuals after duplication.
-
-Thus:
-
-same information ≠ same causal history ≠ numerical identity
-
-The duplicate’s memories are not necessarily causally disconnected from the original experiences. Their causal ancestry may run through the original brain, scanning equipment, stored information, and reconstruction.
-
-But causal ancestry alone does not establish numerical identity. A child is causally descended from a parent without being that parent.
-
-An identity theory must specify which causal relationships constitute continuation of an individual rather than production of another.
-
-The duplicate need not be considered unreal or inferior. If conscious, it would be a real individual whose psychological state includes information derived from another person’s experiences.
-
-21. Branching and psychological continuity
-
-Suppose one person produces two psychologically continuous successors, each possessing the original memories and personality.
-
-If psychological continuity alone guaranteed numerical identity, both successors would be identical to the original. By transitivity, they would then be identical to each other, despite being two distinct individuals.
-
-This is the fission problem associated with Derek Parfit.
-
-It demonstrates that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity.
-
-The quantum no-cloning theorem prohibits perfect copying of arbitrary unknown quantum states. It does not, by itself, establish that producing functionally or psychologically similar successors is impossible.
-
-Whether such duplication could ever be technologically achieved remains unknown.
-
-Under CTGP, each successor would possess its own present physical state and causal history. Records might establish which successor underwent which procedure, but the numerical-identity question still requires a theory of persistence.
-
-Even if every distinguishing record disappeared, that would not automatically erase the historical facts.
-
-22. Transformation versus reconstruction
-
-Continuity of activity is not identical to continuity of identity.
-
-During sleep or anesthesia, conscious experience may be absent or altered while the brain’s organized physical structure remains. Temporary suppression of detectable neural activity need not imply destruction of the individual.
-
-Ordinary biological replacement involves ongoing physical organization participating in its own maintenance.
-
-Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
-
-Consider a city reconstructed elsewhere from detailed plans. The new city may closely resemble the original without thereby being numerically identical to it.
+19. Identity under presentism
 

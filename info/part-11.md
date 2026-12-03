@@ -1,6 +1,6 @@
 # Info
 
-Part 11 of 23 (1,787 words)
+Part 11 of 24 (1,787 words)
 
 This also quietly protects against a really nasty moral error: assuming unresponsiveness equals
 

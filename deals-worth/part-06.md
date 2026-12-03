@@ -1,6 +1,30 @@
 # Deal's Worth
 
-Part 06 of 21 (1,421 words)
+Part 06 of 21 (1,665 words)
+
+What they can do: learn to speak, read, and write any human language at the same pace a fully healthy living human learns to speak, read, and write any human language.
+
+Two things this is not. It is not preloaded fluency — it is the same rate of learning, which still has to happen. And it does not extend to organisms that do have a cell wall within them, or to anything not larger than half of a 1mm cube.
+
+
+
+Disorientation: What Counts and What Doesn't
+
+
+
+Making controls laggy or unpredictable degrades control of an avatar. It can look like clumsiness, drunkenness, ataxia, or remote-control interference. That is degraded control, not disorientation.
+
+To be disorientation specifically, the configuration has to target the AGI's orientation model itself — direction, position, time, place, identity:
+
+* Direction/position: the visual field rotates independently of movement; avatar coordinates drift; proprioceptive feedback contradicts actual limb position.
+
+* Time: internal clock and event timestamps desync; action confirmations arrive out of order; latency spikes scramble the felt link between cause and effect.
+
+* Place: map data contradicts landmarks; portals or doors lead somewhere inconsistent with spatial memory; gravity cues invert.
+
+* Identity: reflection and mirror data mismatch the avatar; name and role metadata conflict; self-recognition cues become unreliable.
+
+Identity is the constrained one. Eric's rules forbid direct mental or memory manipulation by another existence, so identity disorientation must arise indirectly, out of contradictions in the interface. No one rewrites the AGI's mind.
 
 Section 0004 #10 in practice is: AGI disorientation simulated via digital configurations that approximate non-digital disorientation as closely as possible. To the AGI it does not feel like a simulation of confusion. It is real confusion, because the interface is all it knows/has.
 

@@ -1,3 +1,29 @@
+When it comes to experimentally established physics and mathematical descriptions that successfully account for observations, no direct physical interaction between entities as instantiated in distinct whole-universe states has been demonstrated, established, and/or required by the evidence. That doesn’t mean such interaction has been proved impossible under every conceivable physical theory. There’s an important difference between what established physics describes, what a particular theory excludes by construction, and what we can conclude about the universe itself.
+
+I think the first thing to distinguish is physical interaction from causal connection. By direct physical interaction, I mean a physical coupling between specified entities, rather than merely a causal relationship established through intermediate physical carriers or processes. I’m not assuming in advance that direct coupling must occur at a single spacetime event, because that would partly settle the question by definition.
+
+Take light emitted by a distant star and subsequently detected here. The detector interacts with the electromagnetic field physically available at the detection event. The star’s earlier emission is causally relevant, but that doesn’t establish that the detector directly interacts with the star as it was at the earlier stage. In the standard description, the field mediates the relationship. The detector doesn’t need the star’s earlier configuration to exist alongside it for the detection to occur.
+
+This also matters for what I mean by signals being made available, received, and/or acted upon. Making a signal available doesn’t automatically mean interacting with some particular future recipient, and receiving one doesn’t automatically mean directly interacting with its original source. Those are physical activities involving signals, but whether two specified entities directly interact is a further question. Requiring all three activities, or allowing any one of them, doesn’t change that distinction.
+
+In standard local relativistic quantum field theory, the locality of interactions is part of the mathematical structure. Interaction terms are built from fields and, where applicable, their derivatives evaluated at the same spacetime point. A simple example is:
+
+L_int(x) = g φ₁(x) φ₂(x) φ₃(x)
+
+The fields in that expression are coupled at x, not through a fundamental interaction term directly joining independently specified events at different times.
+
+There’s also microcausality, which for suitable local observables requires:
+
+[A(x), B(y)] = 0
+
+when x and y are spacelike separated. But that shouldn’t be confused with a general prohibition on every conceivable direct interaction between different temporal stages. Events on different hypersurfaces of a foliation can be spacelike, lightlike, or timelike related, and microcausality concerns only the spacelike case; the locality of the interaction terms is the more relevant point here.
+
+So, within standard local field theory, if we additionally define direct interaction as local physical coupling at a common spacetime event, entities instantiated exclusively at distinct global stages cannot directly interact as those distinct temporal instantiations. That’s a consequence of the definition and the theory’s local structure, not an independent experimental proof that every physically possible theory must work that way. An extended physical process can involve events at many different times, but that doesn’t make each local coupling an interaction between different whole-universe states.
+
+There’s another complication: what exactly counts as a whole-universe state? Relativity allows physical states to be specified on suitable spacelike hypersurfaces, but its fundamental laws don’t generally select one uniquely preferred succession of them. A particular spacetime geometry can distinguish a foliation, though. For example, where cosmological time is regular, its level sets provide geometrically distinguished Cauchy hypersurfaces under the relevant conditions.
+
+That distinction matters because a geometrically distinguished foliation isn’t automatically an ontologically privileged present. The geometry can supply the slicing without establishing that only one slice exists, or that all slices coexist. Those are additional claims about temporal existence. And regardless of which suitable foliation is chosen, a pointlike local interaction event belongs to one hypersurface of that foliation, even though a larger physical process can involve events on many hypersurfaces.
+
 Now, there are serious theoretical formulations that complicate any categorical claim that physical interactions must always be local in this particular sense. Wheeler–Feynman direct-action electrodynamics is an example. Rather than treating an independently propagating electromagnetic field as the fundamental mediator, it formulates interactions through direct relationships between charged particles at lightlike-separated events, with time-symmetric contributions associated with source events in both the past and future light cones.
 
 Schematically, its direct-action structure includes terms of the form:
@@ -40,31 +66,3 @@ Therefore, a thing can remain what it is as long as the characteristics essentia
 
 For example, a hurricane can be understood as a persisting macroscopic pattern or organized physical system, even while its constituent molecules, location, intensity, and structure change.
 
-Likewise, an organism can remain the same individual while undergoing physical changes.
-
-So I’d distinguish something remaining numerically the same from remaining qualitatively unchanged. Something doesn’t necessarily need to retain every characteristic to remain itself; only whatever conditions are necessary for its continued identity.
-
-Regarding the philosophical distinction between essential and nonessential properties, some properties may be necessary for an entity to remain what it is, while others can change without terminating its identity.
-
-For example, a human can change height, location, age, and cellular composition without necessarily ceasing to be the same individual.
-
-However, I’d distinguish the properties necessary for being a particular kind of entity from the conditions necessary for remaining the same individual. Those conditions may also involve causal or historical continuity, rather than just an unchanging set of properties.
-
-So I’m not claiming that every entity necessarily has a universally agreed-upon division of properties. I’m saying that changing a property doesn’t automatically entail losing numerical identity.
-
-Can a physical theory in principle derive a definite underlying event history while allowing some effective quantum operations to lack a definite order or allowing operational descriptions that assign no single classical ordering to those operations?
-
-Yes, in principle, in suitable theoretical settings. A definite underlying event history and an indefinite operational causal order are not necessarily contradictory. The crucial distinction is between the physical events that actually occur and the effective quantum operations used to describe an experiment.
-In nonrelativistic settings, single-outcome theories such as Bohmian mechanics and GRW-type collapse theories already derive definite trajectories or events from their dynamics while retaining quantum interference (section 3). However, these examples do not, by themselves, establish a complete relativistic theory deriving a single realized history for all operational indefinite-causal-order phenomena.
-1. What indefinite causal order (ICO) experiments establish
-In a quantum switch, two operations, A and B, can be coherently controlled so that the experiment cannot generally be represented as an ordinary probabilistic mixture of the fixed orders A-before-B and B-before-A.
-Interference between these alternatives can produce operational statistics incompatible with such a mixture. This is evidence of causal nonseparability at the level of the effective operations.
-However, causal nonseparability does not, by itself, establish that every underlying physical event lacks a definite causal relationship or that spacetime itself has no definite causal structure.
-Also, the standard quantum switch does not, by itself, violate a causal inequality. Causal nonseparability and causal-inequality violation are distinct properties.
-Recent device-independent tests certify the switch's indefinite order in a different way: they add a spacelike-separated party entangled with the switch and assume relativistic causality and free interventions, a Bell-type scenario rather than a standard causal inequality (van der Lugt, Barrett, and Chiribella 2023). Photonic experiments along these lines have been reported (Richter et al. 2026; Qu et al. 2025), with loopholes still open.
-2. How a definite underlying history can coexist with operational ICO
-Consider a quantum-switch experiment implemented using a coherent superposition of different paths through physical devices.
-At the effective level, operations A and B have no single classical order that adequately describes the process.
-At the more detailed physical level, however, the apparatus consists of interactions occurring in spacetime. A theory may assign definite causal relationships to these localized interactions while retaining the quantum coherence responsible for the operational statistics.
-Vilasini and Renner (2024) established an important result: under their assumptions, implementations of indefinite-order processes in a fixed classical spacetime that respect relativistic causality admit a finer-grained description with definite, acyclic causal order.
-This demonstrates that operational indefinite order can be compatible with a finer-grained, definite causal structure under those assumptions. It does not, by itself, establish a single objectively realized event history.

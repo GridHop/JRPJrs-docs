@@ -1,6 +1,6 @@
 # Info
 
-Part 13 of 23 (1,795 words)
+Part 13 of 24 (1,795 words)
 
 • there would be no stable records or observers as we know them
 

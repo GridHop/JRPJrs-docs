@@ -1,6 +1,6 @@
 # Info
 
-Part 06 of 23 (1,799 words)
+Part 06 of 24 (1,799 words)
 
 them, discovery halts.
 

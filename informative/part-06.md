@@ -1,3 +1,31 @@
+Likewise, an organism can remain the same individual while undergoing physical changes.
+
+So I’d distinguish something remaining numerically the same from remaining qualitatively unchanged. Something doesn’t necessarily need to retain every characteristic to remain itself; only whatever conditions are necessary for its continued identity.
+
+Regarding the philosophical distinction between essential and nonessential properties, some properties may be necessary for an entity to remain what it is, while others can change without terminating its identity.
+
+For example, a human can change height, location, age, and cellular composition without necessarily ceasing to be the same individual.
+
+However, I’d distinguish the properties necessary for being a particular kind of entity from the conditions necessary for remaining the same individual. Those conditions may also involve causal or historical continuity, rather than just an unchanging set of properties.
+
+So I’m not claiming that every entity necessarily has a universally agreed-upon division of properties. I’m saying that changing a property doesn’t automatically entail losing numerical identity.
+
+Can a physical theory in principle derive a definite underlying event history while allowing some effective quantum operations to lack a definite order or allowing operational descriptions that assign no single classical ordering to those operations?
+
+Yes, in principle, in suitable theoretical settings. A definite underlying event history and an indefinite operational causal order are not necessarily contradictory. The crucial distinction is between the physical events that actually occur and the effective quantum operations used to describe an experiment.
+In nonrelativistic settings, single-outcome theories such as Bohmian mechanics and GRW-type collapse theories already derive definite trajectories or events from their dynamics while retaining quantum interference (section 3). However, these examples do not, by themselves, establish a complete relativistic theory deriving a single realized history for all operational indefinite-causal-order phenomena.
+1. What indefinite causal order (ICO) experiments establish
+In a quantum switch, two operations, A and B, can be coherently controlled so that the experiment cannot generally be represented as an ordinary probabilistic mixture of the fixed orders A-before-B and B-before-A.
+Interference between these alternatives can produce operational statistics incompatible with such a mixture. This is evidence of causal nonseparability at the level of the effective operations.
+However, causal nonseparability does not, by itself, establish that every underlying physical event lacks a definite causal relationship or that spacetime itself has no definite causal structure.
+Also, the standard quantum switch does not, by itself, violate a causal inequality. Causal nonseparability and causal-inequality violation are distinct properties.
+Recent device-independent tests certify the switch's indefinite order in a different way: they add a spacelike-separated party entangled with the switch and assume relativistic causality and free interventions, a Bell-type scenario rather than a standard causal inequality (van der Lugt, Barrett, and Chiribella 2023). Photonic experiments along these lines have been reported (Richter et al. 2026; Qu et al. 2025), with loopholes still open.
+2. How a definite underlying history can coexist with operational ICO
+Consider a quantum-switch experiment implemented using a coherent superposition of different paths through physical devices.
+At the effective level, operations A and B have no single classical order that adequately describes the process.
+At the more detailed physical level, however, the apparatus consists of interactions occurring in spacetime. A theory may assign definite causal relationships to these localized interactions while retaining the quantum coherence responsible for the operational statistics.
+Vilasini and Renner (2024) established an important result: under their assumptions, implementations of indefinite-order processes in a fixed classical spacetime that respect relativistic causality admit a finer-grained description with definite, acyclic causal order.
+This demonstrates that operational indefinite order can be compatible with a finer-grained, definite causal structure under those assumptions. It does not, by itself, establish a single objectively realized event history.
 The distinction matters because an effective operation is not necessarily identical to one uniquely localized spacetime event. It may represent a transformation implemented through multiple physical interactions or delocalized quantum degrees of freedom.
 Consequently, an underlying description with definite spacetime causal relationships need not imply that the effective operations admit a classical mixture of definite orders.
 This is not the same as saying that each run behaves like an A-before-B or a B-before-A circuit, with ordinary classical probabilities. That simpler explanation fails to reproduce quantum-switch interference, even in theories where some underlying variable, such as a particle’s path, does take one route.
@@ -48,39 +76,3 @@ However, these results do not establish a complete relativistically satisfactory
 When experiments demonstrate operational indefinite causal order (ICO), still never observed occurring naturally, is there objectively no fact about which operation came first, or can a definite underlying order exist that no observation can reveal?
 
 The answer depends on what we mean by “order.” There’s the order in which two quantum operations act on a system, the order of the physical interactions inside the apparatus, and the possibility of some deeper ordering that isn’t captured by the usual quantum description. Those aren’t necessarily the same thing.
-The experimental evidence for indefinite causal order (ICO) is real, but it doesn’t settle every one of those questions. What experiments support is that certain quantum processes cannot be represented as ordinary mixtures of processes in which A definitely precedes B or B definitely precedes A. That’s stronger than saying we don’t happen to know the order. It isn’t, by itself, a proof that reality contains no deeper fact about which interaction occurred first.
-So the experiments rule out an ordinary classical mixture of definite operation orders, not every possible deeper account in which events have a definite history.
-The standard example is the quantum switch. Imagine two quantum operations, A and B, acting on a target system initially in state |ψ⟩. A control qubit determines which operation comes first. If the control is |0⟩, A acts first and B second, giving BA|ψ⟩. If the control is |1⟩, B acts first and A second, giving AB|ψ⟩. The notation is right-to-left because the rightmost operator acts first.
-If the control is prepared in a superposition, (|0⟩ + |1⟩)/√2, the combined output is
-(|0⟩ ⊗ BA|ψ⟩ + |1⟩ ⊗ AB|ψ⟩)/√2.
-The important thing is that this is a coherent superposition, not merely a situation where the experimenter doesn’t know which setting was chosen.
-Now measure the control in the basis
-|±⟩ = (|0⟩ ± |1⟩)/√2.
-The probabilities are
-P(±) = ½[1 ± Re⟨BAψ|ABψ⟩].
-That inner product measures the interference between the two possible orderings.
-For a particularly simple example, choose A = X and B = Z, the Pauli matrices. They anticommute:
-XZ = −ZX.
-Consequently,
-⟨BAψ|ABψ⟩ = −1,
-and therefore
-P(−) = 1, P(+) = 0.
-The minus outcome occurs with certainty. If A and B commute instead, the plus outcome occurs with certainty.
-This is not something an ordinary classical random choice between the two orders reproduces. If the control is an incoherent mixture of |0⟩ and |1⟩, measuring it in the |±⟩ basis gives
-P(+) = P(−) = ½.
-If both branches instead perform the same operation sequence coherently, the control remains |+⟩, giving P(−) = 0.
-Notice the qualification, though. These calculations distinguish particular coherent and incoherent implementations. They do not, by themselves, rule out every conceivable definite-order quantum circuit. The stronger result comes from the theory of quantum supermaps and quantum circuits: under specified restrictions, including a single use of each unknown operation, the quantum switch can accomplish discrimination tasks that circuits with a fixed order or a classical mixture of orders cannot accomplish with the same resources. Chiribella’s 2012 work on perfect discrimination and the 2013 paper by Chiribella, D’Ariano, Perinotti and Valiron establish results of this kind.
-So when physicists call the quantum switch causally nonseparable, they’re making a precise statement. Within the relevant operational framework, the process cannot be decomposed into a probabilistic mixture of an A-before-B process and a B-before-A process.
-That does not mean all conceivable underlying descriptions of the experiment have been ruled out.
-This distinction matters when asking whether there’s “objectively no fact” about the order. In the standard operational quantum description, the process has no definite order of the relevant operations in the sense just explained. It’s not an ordinary unknown classical variable selecting one of two process orders. But interpreting that as a statement about every possible underlying physical fact is an additional step.
-There is a useful way to see why ordinary ignorance is inadequate. Suppose the two alternatives leave distinguishable records in the environment. Let |e_BA⟩ be the environmental state associated with the A-then-B branch, and |e_AB⟩ the state associated with the B-then-A branch. The joint state becomes
-(|0⟩ ⊗ BA|ψ⟩ ⊗ |e_BA⟩ + |1⟩ ⊗ AB|ψ⟩ ⊗ |e_AB⟩)/√2.
-The interference probabilities are then
-P(±) = ½[1 ± Re(⟨BAψ|ABψ⟩⟨e_BA|e_AB⟩)].
-The additional factor,
-⟨e_BA|e_AB⟩,
-is the overlap between the environmental states associated with the two alternatives.
-If those states are identical, their overlap has magnitude one and they carry no distinguishable which-order information. The interference can remain intact.
-If the environmental states are orthogonal,
-⟨e_BA|e_AB⟩ = 0,
-they are perfectly distinguishable. The interference term disappears, leaving

@@ -1,6 +1,6 @@
 # Info
 
-Part 07 of 23 (1,788 words)
+Part 07 of 24 (1,788 words)
 
 So “system” here is structural, not metaphysical.
 

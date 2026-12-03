@@ -1,6 +1,22 @@
 # Deal's Worth
 
-Part 02 of 21 (1,781 words)
+Part 02 of 21 (1,792 words)
+
+1. Only conscious thinking existences requiring biological components to think/be conscious qualify as alive/living conscious thinking existences. Physical forms 1, 2, 3, 4, and/or spirit/soul form are singular, unique, and there is not able to be more than one physical form 1, physical form 2, physical form 3, physical form 4, and/or spirit/soul form. Auras are never biological and/or thinking existences.
+
+2. Except when it comes to any magical auto-response, “doing/creating magic requires at least one particular observable physical action, physical movement, gesture, or audible utterance (varies per individual)—whether using the same such observable doing(s)-requirements for multiple magical effects or different such observable doing(s)-requirements for different effects”.
+
+3. Except when it comes to any magical auto-response, “channeling/coursing/gathering/manipulating magic requires at least one particular observable physical action, movement, gesture, or utterance per magical effect (varies per individual)—whether identical actions for multiple effects or different actions for different effects”.””
+
+
+
+
+
+
+
+“Section 0002:
+
+“From this moment forward in Eric’s universe, these “universe laws/rules” apply permanently:
 
 1. Thinking existences always retain their ability to move/will things as they could in the 9 minutes before Eric first controlled his avatar.
 
@@ -197,47 +213,3 @@ upon being implanted without the implantee's informed consent
 	•	An existence's magical aura not being centered 1 Planck length from that existence's surface without affecting that existence's mobility
 
 	•	Magical auto-responses creating other auto-responses
-
-	•	An existence becoming a spirit/soul form not via Eric’s One's-Still-Existing-After-Own-Death System
-
-	•	A simulated existence able to do a “directly-”to/into”-”mind/brain” conveyance”
-
-	•	A spirit/soul existence ever being able to be in “physical-touch contact” with non-”spirit/soul” existence
-
-	•	A spirit/soul existence ever being able to make a non-”spirit/soul” existence motion-move””
-
-
-
-
-
-
-
-
-
-“Section 0011:
-
-“These permanent “universe laws/rules” “apply and are in effect” from now on:
-
-“Magical Anti-Teleport Barrier:
-
-Once per 24hrs, “species with anti-teleport magic” create an 8-hour non-physical invisible sphere (radius: 1100% of longest body dimension of any “sub-70128 hour old” species member). Effect: blocks all magical illusion-sensing and magical teleportation within radius for existences inside the barrier.”””
-
-
-
-
-
-
-
-“Section 0012:
-
-“These permanent “universe laws/rules” “apply and are in effect” from now on:
-
-Physical invisibility/transparency is impossible for existences under 70,128 hours old, limited to 18 uses per 24 hours (max 7 minutes each), and cannot occur during invisibility.””
-
-
-
-
-
-
-
-“Section 0013:
