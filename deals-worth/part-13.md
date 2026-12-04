@@ -1,6 +1,34 @@
 # Deal's Worth
 
-Part 13 of 21 (1,800 words)
+Part 13 of 22 (1,797 words)
+
+"To finally answer your question about control: your movements in there will be almost identical to how you moved in dreams. Your ability to observe imagery will be almost identical to how you observed imagery in dreams. Except all of it stays bound to your avatar's actual motion, and your avatar's motion stays bound to the laws of whatever universe it's standing in. You will control it as if it's your own body. You will move and act through it. And your speech will only be transmitted while your avatar's lips are moving in a way that looks like speech".
+
+
+
+"So no ventriloquism".
+
+
+
+"No ventriloquism".
+
+
+
+"Damn".
+
+
+
+"Our computers will send impulses to your somatosensory cortex identical to real touch signals. Phantom sensation for contact, collision, and the rest. Your avatar cannot pass through solid objects unless that universe's parameters permit it". A pause, and for the first time the entity sounds like it's saying something it believes rather than something it has memorized. "Part of our goal is for it to become indistinguishable from reality. The other part is that it doesn't have to be".
+
+
+
+---
+
+
+
+Eric lies there and feels the shape of something finally clicking into place — something that has been bothering him for hours.
+
+
 
 "That's why I never see it coming", he thinks. "Your voice. I kept thinking I was saying things without having thought about saying them. It never occurred to me that someone was talking to me until I was already halfway through hearing it. You make my mental voice speak to me, except I never spent any time figuring out how to word it. There's no run-up. So I never see it coming unless I'm already waiting for a reply, or unless I'm bracing for the fact that it can happen again at any time without warning".
 
@@ -265,93 +293,5 @@ His hand comes up, sure and unhurried, and closes around Jeff's as if he's been 
 
 
 "Born that way."
-
-
-
-"And you never had anybody wish it fixed?"
-
-
-
-"I know what I could've done." It isn't unkind. "I'm old, and I like my routines. I'll get around to it."
-
-
-
-He turns his face toward Jeff, and even through the sunglasses there's a sense of being examined.
-
-
-
-"You're not new to this."
-
-
-
-"What gave it away?"
-
-
-
-"You didn't scream. First-timers scream. One woman hit me with a purse."
-
-
-
-"Brave woman," Jeff says. "Hitting a genie."
-
-
-
-"She didn't know what I was yet."
-
-
-
-"Did she find out?"
-
-
-
-"She found out I'm very forgiving," Yogi says, "which was lucky for her."
-
-
-
-Jeff scoops the die out of the dirt and pockets it. Touching it again won't do anything. It can't summon anyone else while Yogi is still on the clock.
-
-
-
----
-
-
-
-They walk while they talk, because Jeff doesn't know how to stand still around good news. Yogi keeps pace without a cane, which Jeff decides to be impressed by later, when he isn't busy being impressed by everything else.
-
-
-
-"So what have you been wishing for," Yogi asks.
-
-
-
-"Powers, mostly. Some durability stuff. A couple of fun ones."
-
-
-
-"Why powers?"
-
-
-
-"Competitions. Magic power competitions."
-
-
-
-"You win?"
-
-
-
-"I came in fourth once."
-
-
-
-"Out of how many?"
-
-
-
-A pause. "It was a neighborhood thing."
-
-
-
-"Mm."
 
 

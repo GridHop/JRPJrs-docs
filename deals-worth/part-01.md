@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 01 of 21 (1,776 words)
+Part 01 of 22 (1,776 words)
 
 Literary Fiction Work titled "Deal's Worth"
 

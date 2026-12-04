@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 10 of 21 (1,790 words)
+Part 10 of 22 (1,790 words)
 
 "It would require multiple surgeries," the man goes on, because of course it would. "Including brain surgery."
 

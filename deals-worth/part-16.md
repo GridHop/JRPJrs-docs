@@ -1,6 +1,20 @@
 # Deal's Worth
 
-Part 16 of 21 (1,753 words)
+Part 16 of 22 (1,799 words)
+
+Yogi's eyebrows have climbed so high over his sunglasses they're in danger of leaving. "Your dog talks clearer than my nephew."
+
+"Cost me a wish," Jeff says. "It's one of my best ones too."
+
+"He wanted somebody to argue with about the playoffs," Biscuit says.
+
+"I have Alicia for that."
+
+From deep inside the house, without a trace of hesitation: "You have me for losing that! Jeff! Get in here!"
+
+The living room is warm in the way rooms get when people actually live in them. A couch that surrendered its original shape years ago. Two quilts, one on the couch, one on the floor where it has apparently been kicked. A lamp with a slightly crooked shade that Jeff keeps meaning to fix and has decided, at some point, is simply the lamp's personality now. On the side table sits a thick, plain book with a coffee ring on the cover. Every room of every home has one. This one has the coffee ring.
+
+Alicia is on the couch with her knees pulled up, hoodie sleeves pushed down over her hands, dark brunette waves escaping a clip that gave up an hour ago. She has her phone in one hand, thumb scrolling without her looking at it, because her hazel eyes are locked on the television with the focus of someone defusing it.
 
 "Jeff. Sit. No, don't sit, there's no time. Look."
 
@@ -177,21 +191,3 @@ In the bedroom, Alicia dives into the closet and comes out with an armful of red
 From the hallway come the sounds of a boy fighting pajama pants for the first time in his life and losing several early rounds. Jeff pulls a hoodie out of his dresser and tosses it out the door without looking. "And that."
 
 "This smells like you," Biscuit calls.
-
-"It's my hoodie."
-
-"It's nice. It's just a lot."
-
-Biscuit reappears in the doorway wearing pajama pants that stop a few inches above his ankles, a hoodie that goes down to the middle of his thighs, and the fiercely dignified expression of someone who knows exactly how he looks and has decided to be above it. The drawstring hangs loose. The waistband is already sliding.
-
-Alicia crosses the room, kneels, and ties the drawstring in a firm double knot. "There. Now they'll stay up."
-
-"Thanks." He peers down at the knot. "How'd you do that so fast? Fingers are hard."
-
-"Practice."
-
-Biscuit wiggles all ten of his and looks at them with deep suspicion.
-
-The bag isn't under the bed, so it's in the basement, and the basement is dark, because the bulb at the bottom of the stairs has been dead for a month and a half and both of them have decided, independently and without discussion, that it's the other one's job.
-
-Halfway down the stairs, the tattoo on the back of Jeff's neck wakes up.

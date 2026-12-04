@@ -1,6 +1,54 @@
 # Deal's Worth
 
-Part 12 of 21 (1,747 words)
+Part 12 of 22 (1,760 words)
+
+"Think of it less as your life speeding up, and more as your life becoming denser. The same you. The same continuous thread of experience. Simply more woven into each interval of real-world time than would otherwise be possible".
+
+
+
+Eric lets that settle.
+
+
+
+"So my body stays in real time. My mind gets more time".
+
+
+
+"Precisely".
+
+
+
+"And I won't feel the difference? It won't feel accelerated from the inside?"
+
+
+
+"It will feel", the entity says, "exactly like living".
+
+
+
+---
+
+
+
+They talk for a long while after that, and for the first time in twenty-three days Eric is enjoying himself.
+
+
+
+He imagines things and asks whether they can exist. He pushes on limits to find where they are. He gets interested in questions he's never once cared about before. The entity, watching all of it on a screen somewhere, answers every question with the same unhurried patience, and helps him see how far the thing can actually go.
+
+
+
+And somewhere in there, a bigger idea arrives.
+
+
+
+"Wait", Eric thinks. "If I do this — can I connect other people's worlds to mine?"
+
+
+
+"Normally, that would not be done". A pause, and Eric would swear something in it has shifted, become interested. "But according to how you just imagined it — yes".
+
+
 
 And then it lays out the terms, and it lays them out fast, the way you read the part of the contract nobody reads.
 
@@ -162,7 +210,7 @@ Eric thinks about Amy in a vinyl chair at 3 a.m., reading appendices, funding "d
 
 
 
-"The same funding pays for their customization. Every human who connects gets avatar customization as standard — anyone who needs an avatar to start out in a universe gets one, and each universe's parameters apply to the avatars made there. AGI don't customize theirs; an AGI's avatar stays modeled on the person whose data it was built from. The attacker avatars aren't bound by any universe's parameters. They're bound by one rule instead: every one of them can be defeated, through means that aren't ridiculously unfair. None of them is invincible. None of them is immortal".
+"The same funding pays for their customization. Every human who connects gets avatar customization as standard — anyone who needs an avatar to start out in a universe gets one, and each universe's parameters apply to the avatars made there. AGI don't customize theirs; an AGI's avatar starts out modeled on whoever or whatever that AGI's data came from, and changes only in the ways that universe's laws allow. The attacker avatars aren't bound by any universe's parameters. They're bound by one rule instead: every one of them can be defeated, through means that aren't ridiculously unfair. None of them is invincible. None of them is immortal".
 
 
 
@@ -203,33 +251,5 @@ Then the time zones. The simulation contains regions, rooms, and whole universes
 
 
 "Of course they can't", Eric thinks.
-
-
-
-"To finally answer your question about control: your movements in there will be almost identical to how you moved in dreams. Your ability to observe imagery will be almost identical to how you observed imagery in dreams. Except all of it stays bound to your avatar's actual motion, and your avatar's motion stays bound to the laws of whatever universe it's standing in. You will control it as if it's your own body. You will move and act through it. And your speech will only be transmitted while your avatar's lips are moving in a way that looks like speech".
-
-
-
-"So no ventriloquism".
-
-
-
-"No ventriloquism".
-
-
-
-"Damn".
-
-
-
-"Our computers will send impulses to your somatosensory cortex identical to real touch signals. Phantom sensation for contact, collision, and the rest. Your avatar cannot pass through solid objects unless that universe's parameters permit it". A pause, and for the first time the entity sounds like it's saying something it believes rather than something it has memorized. "Part of our goal is for it to become indistinguishable from reality. The other part is that it doesn't have to be".
-
-
-
----
-
-
-
-Eric lies there and feels the shape of something finally clicking into place — something that has been bothering him for hours.
 
 

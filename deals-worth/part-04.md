@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 04 of 21 (1,687 words)
+Part 04 of 22 (1,687 words)
 
 	•	A wish-granter granter granting more wishes than 3 wishes per each time summoned as temporarily a wish-granter
 

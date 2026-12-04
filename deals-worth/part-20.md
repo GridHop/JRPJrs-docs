@@ -1,6 +1,46 @@
 # Deal's Worth
 
-Part 20 of 21 (1,782 words)
+Part 20 of 22 (1,759 words)
+
+The dragon drags itself toward the nearest green crystal formation, one foreclaw stretching out, a talon already beginning the curve of a circle against its surface—
+
+
+
+Jeff brings both hands down in a chopping motion.
+
+
+
+The maelstrom descends.
+
+
+
+Everything—shadow, lightning, ice, fire, and wind—slams into the dragon simultaneously. The creature's remaining armor shatters like glass. Its scales peel away. Its flesh burns and freezes and electrifies and cuts all at once.
+
+
+
+When the maelstrom dissipates, the dragon lies still, its body a ruined mess of torn flesh and broken plating, the talon resting an inch short of completing its circle.
+
+
+
+Jeff hovers in the air, breathing heavily. His eyes remain black with red irises, his wings completely black. His tattoos that have been glowing still glow, though the light is beginning to fade.
+
+
+
+He descends slowly, landing on the ground near the dragon's head. He walks forward, his movements being controlled.
+
+
+
+The dragon's eye opens slightly, its vast body barely clinging to life.
+
+
+
+"You..."
+
+
+
+Jeff raises his hand, fingers beginning to form another configuration.
+
+
 
 Jeff's breathing slows. The black in the whites of his eyes begins to recede, color returning gradually. The red glow in his irises flickers.
 
@@ -191,33 +231,5 @@ It looks down at the dragon's corpse with the specific unimpressed air of someon
 
 
 "You're new," Jeff says. "Recently summoned, I mean."
-
-
-
-"This morning," Corwin says. "Found the object two towns back. Carved thing, about the size of a walnut. I touched it and there he was, mid-sentence, like he'd already been having the conversation and just hadn't had anyone to have it with."
-
-
-
-"I had been having the conversation the whole time," Rook says. "Standby doesn't prevent socializing."
-
-
-
-"How long do you get him for?" Alicia asks.
-
-
-
-"Eleven days," Rook says, "unless I die first, or he dies first, or he spends the last wish first, whichever gets there sooner. Then duty's over, the little walnut packs itself up and relocates several trillion miles in whatever direction feels appropriately dramatic, and somebody on some other planet gets to find a very lucky-looking rock."
-
-
-
-"And the wishes he's spent," Jeff says, "so far—"
-
-
-
-"First one," Corwin says, with the specific pride of a man who has rehearsed this speech and is thrilled to finally give it, "was worded exactly right. I wished for a magical livestream showing me in the public general area I'm at to be publicly accessible through a most viewed Sports Smart TV app. Precise. Airtight."
-
-
-
-"And the second," Rook says, "was, somehow, even more precise."
 
 

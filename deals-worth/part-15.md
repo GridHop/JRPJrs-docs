@@ -1,6 +1,70 @@
 # Deal's Worth
 
-Part 15 of 21 (1,793 words)
+Part 15 of 22 (1,787 words)
+
+The prints don't come "out" of the pond. They start at the waterline, as though whoever made them stood there a while looking at the water. Then they lead away across the rock, eight steps, nine, ten, straight to a portal about the size of a front door.
+
+
+
+And stop.
+
+
+
+"Yogi." Jeff's voice comes out quieter than he means it to. "Somebody was just here. Like, 'just' here. Wet footprints. They walk straight into a portal."
+
+
+
+Yogi comes and stands beside him. "Which one?"
+
+
+
+"Door-sized. Kind of a bluish glow."
+
+
+
+"What's on the other side?"
+
+
+
+Jeff leans in until his nose is a foot from the surface. Blue light. Maybe a ceiling. Maybe a sky. Maybe the inside of a whale.
+
+
+
+"No idea."
+
+
+
+"Then don't."
+
+
+
+"If it was him—"
+
+
+
+"If it was him, he walked through that door right as a wish was pointing at him, and he didn't come back out to say hello." Yogi's voice stays calm. "Think about what kind of man does that."
+
+
+
+Jeff stays crouched, staring at the blue light, feeling the pull of it in his chest like a hook.
+
+
+
+"I need a better look at this place first," he says finally, standing. "I'm gonna go up."
+
+
+
+"Up."
+
+
+
+"I've got wings."
+
+
+
+"Of course you do." Yogi folds his arms. "Go on, then."
+
+
 
 Jeff pulls off his hoodie, then his undershirt-"tank top", and ties both around his waist. In the dappled light, his tattoos show dark against his light-brown skin: the yellow outline of a smiley face on the right side of his stomach, one red teardrop falling from its left eye, and black runic script running up his left forearm.
 
@@ -369,17 +433,3 @@ The door swings open. A young yellow Australian shepherd stands in the doorway, 
 "Cedar block," Yogi says. "Keeps the moths honest."
 
 Biscuit's nose swings to Jeff, and his ears go flat with disappointment. "And you smell like you were smoking. The usual."
-
-Yogi's eyebrows have climbed so high over his sunglasses they're in danger of leaving. "Your dog talks clearer than my nephew."
-
-"Cost me a wish," Jeff says. "It's one of my best ones too."
-
-"He wanted somebody to argue with about the playoffs," Biscuit says.
-
-"I have Alicia for that."
-
-From deep inside the house, without a trace of hesitation: "You have me for losing that! Jeff! Get in here!"
-
-The living room is warm in the way rooms get when people actually live in them. A couch that surrendered its original shape years ago. Two quilts, one on the couch, one on the floor where it has apparently been kicked. A lamp with a slightly crooked shade that Jeff keeps meaning to fix and has decided, at some point, is simply the lamp's personality now. On the side table sits a thick, plain book with a coffee ring on the cover. Every room of every home has one. This one has the coffee ring.
-
-Alicia is on the couch with her knees pulled up, hoodie sleeves pushed down over her hands, dark brunette waves escaping a clip that gave up an hour ago. She has her phone in one hand, thumb scrolling without her looking at it, because her hazel eyes are locked on the television with the focus of someone defusing it.

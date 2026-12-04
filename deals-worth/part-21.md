@@ -1,6 +1,34 @@
 # Deal's Worth
 
-Part 21 of 21 (1,797 words)
+Part 21 of 22 (1,763 words)
+
+"This morning," Corwin says. "Found the object two towns back. Carved thing, about the size of a walnut. I touched it and there he was, mid-sentence, like he'd already been having the conversation and just hadn't had anyone to have it with."
+
+
+
+"I had been having the conversation the whole time," Rook says. "Standby doesn't prevent socializing."
+
+
+
+"How long do you get him for?" Alicia asks.
+
+
+
+"Eleven days," Rook says, "unless I die first, or he dies first, or he spends the last wish first, whichever gets there sooner. Then duty's over, the little walnut packs itself up and relocates several trillion miles in whatever direction feels appropriately dramatic, and somebody on some other planet gets to find a very lucky-looking rock."
+
+
+
+"And the wishes he's spent," Jeff says, "so far—"
+
+
+
+"First one," Corwin says, with the specific pride of a man who has rehearsed this speech and is thrilled to finally give it, "was worded exactly right. I wished for a magical livestream showing me in the public general area I'm at to be publicly accessible through a most viewed Sports Smart TV app. Precise. Airtight."
+
+
+
+"And the second," Rook says, "was, somehow, even more precise."
+
+
 
 "'I wished for that livestream to continue following me wherever I go for the next 24 hours,'" Corwin says. "I workshopped that for four minutes before I said it out loud. Some people wing their wishes. I do not wing my wishes."
 
@@ -165,33 +193,3 @@ He's right. A man stands in the alley's shadow, gesturing animatedly at empty ai
 The man in the alley finishes his conversation, nods once at the empty air like he's thanking someone for their time, and turns to leave — and stops dead when he sees the three of them watching him. Four, if the bird counts, and the way the man's eyes flick to Rook and linger a beat too long suggests he counts.
 
 
-
-For a moment nobody moves. Somewhere behind them, the town goes on being a town, oblivious — a child laughing, a hammer striking hot metal, the low murmur of people reading rules they don't yet know are the walls of their world.
-
-
-
-The man's expression doesn't do anything dramatic. He doesn't flinch or bolt or reach for a weapon. He just looks, very briefly, like someone who's been caught doing something he assumed no one nearby would ever be equipped to notice — and then, worse, like someone recalculating, in real time, exactly how much that assumption is about to cost him.
-
-
-
-Then he smiles, pleasant as a shopkeeper, and the smile doesn't reach anywhere near his eyes.
-
-
-
-He turns and walks deeper into the alley — not running, not even hurrying, just a man keeping an appointment he has no intention of missing — and by the time Jeff's legs remember they're allowed to move, the man is already gone around the alley's bend, like he knew exactly how many seconds of shock he had to work with and spent every one of them on purpose.
-
-
-
-"I don't like him," Rook says, into the quiet that follows.
-
-
-
-"Nobody asked," Corwin says, already limping toward the alley's mouth, axe held like it weighs nothing at all anymore.
-
-
-
-"Nobody had to," Rook says. "I'm telling you anyway. Professional courtesy."
-
-
-
-To Be Continued.​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​

@@ -1,6 +1,18 @@
 # Deal's Worth
 
-Part 18 of 21 (1,775 words)
+Part 18 of 22 (1,788 words)
+
+Scattered across the canyon floor, far apart from one another, glass-like polygonal crystals rise out of the sandstone. No two formations resemble each other. One near the canyon's mouth stands taller than a man, tinted deep orange with darker orange twisting through its interior. Another, a hundred yards off, is barely knee-high, colorless and clear as ice, studded with small polygonal sub-growths. A third, alone atop a ridge in the distance, glows faintly green from somewhere inside itself. They sit in the landscape like they have simply decided to be there.
+
+
+
+Exiting the magical portal leg first, Jeff, then Alicia, step onto the terrain. The sound that hits them first is deafening—the roar of combat, the crash of magic against scale and stone, the ground-shaking impacts of a massive creature in battle.
+
+
+
+Before them, perhaps two hundred yards distant, an enormous dragon dominates the battlefield. Its body is a fortress of armor plating, and its wing membranes are patterned in geometric whorls too regular to be natural. The dragon stands easily forty feet tall at the shoulder, its wingspan—when fully extended—capable of creating devastating windstorms.
+
+
 
 Already engaged with the beast is the armored figure they saw on the broadcast. The warrior wields a battle axe, its haft short enough to control one-handed, its twin blades a dull black that doesn't match the gleam of his enchanted armor at all. As they watch, he slams his gauntleted fist against his chest plate twice in rapid succession, then sweeps the axe forward in a wide arc. Lightning erupts from the axe's blades, striking multiple points along the dragon's flank with thunderous cracks. Without pause, the armored warrior plants his feet shoulder-width apart, raises the axe overhead with both hands, then brings it down in a chopping motion—not striking anything physically, but completing the gesture. His entire body converts into crackling electricity that shoots forward, reforming beside the dragon's foreleg where his axe appears mid-swing, crashing against the armor plating.
 
@@ -151,21 +163,5 @@ The irises of his eyes shift from glowing neon yellow to glowing orange.
 
 
 The dragon's attention fixes on Jeff, its massive head tilting with what might be amusement. "Fragile creatures."
-
-
-
-Pushing off from the wall, Jeff locks his double-jointed middle finger into position. Flames erupt from his hands, channeling through his sword's blade. He directs the fire's trajectory with his left thumb, sending a spiraling column of flame toward the dragon's face.
-
-
-
-The dragon simply closes its eyes. The armored eyelids deflect the flames harmlessly.
-
-
-
-"Fire took my eyes once. Several bodies ago," the dragon remarks, opening them again. "I corrected that."
-
-
-
-Alicia reaches another crystal formation, this one shot through with bright yellow. She uses her finger to draw a circle on it, presses both palms against it within the circle, fingers splayed, and pushes hard on a facet angled low, toward the dragon's rear left leg. A jagged arc of yellow electricity leaps from the crystal's far side, streaks across the canyon floor, and strikes the limb—current coursing up through it, every muscle clenching at once. The crystal hums under her hands as she holds the pressure and the angle, feeding the arc. The dragon's leg buckles, its weight shifting.
 
 

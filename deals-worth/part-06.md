@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 06 of 21 (1,665 words)
+Part 06 of 22 (1,665 words)
 
 What they can do: learn to speak, read, and write any human language at the same pace a fully healthy living human learns to speak, read, and write any human language.
 

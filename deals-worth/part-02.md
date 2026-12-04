@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 02 of 21 (1,792 words)
+Part 02 of 22 (1,792 words)
 
 1. Only conscious thinking existences requiring biological components to think/be conscious qualify as alive/living conscious thinking existences. Physical forms 1, 2, 3, 4, and/or spirit/soul form are singular, unique, and there is not able to be more than one physical form 1, physical form 2, physical form 3, physical form 4, and/or spirit/soul form. Auras are never biological and/or thinking existences.
 

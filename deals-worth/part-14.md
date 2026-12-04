@@ -1,6 +1,94 @@
 # Deal's Worth
 
-Part 14 of 21 (1,785 words)
+Part 14 of 22 (1,778 words)
+
+"And you never had anybody wish it fixed?"
+
+
+
+"I know what I could've done." It isn't unkind. "I'm old, and I like my routines. I'll get around to it."
+
+
+
+He turns his face toward Jeff, and even through the sunglasses there's a sense of being examined.
+
+
+
+"You're not new to this."
+
+
+
+"What gave it away?"
+
+
+
+"You didn't scream. First-timers scream. One woman hit me with a purse."
+
+
+
+"Brave woman," Jeff says. "Hitting a genie."
+
+
+
+"She didn't know what I was yet."
+
+
+
+"Did she find out?"
+
+
+
+"She found out I'm very forgiving," Yogi says, "which was lucky for her."
+
+
+
+Jeff scoops the die out of the dirt and pockets it. Touching it again won't do anything. It can't summon anyone else while Yogi is still on the clock.
+
+
+
+---
+
+
+
+They walk while they talk, because Jeff doesn't know how to stand still around good news. Yogi keeps pace without a cane, which Jeff decides to be impressed by later, when he isn't busy being impressed by everything else.
+
+
+
+"So what have you been wishing for," Yogi asks.
+
+
+
+"Powers, mostly. Some durability stuff. A couple of fun ones."
+
+
+
+"Why powers?"
+
+
+
+"Competitions. Magic power competitions."
+
+
+
+"You win?"
+
+
+
+"I came in fourth once."
+
+
+
+"Out of how many?"
+
+
+
+A pause. "It was a neighborhood thing."
+
+
+
+"Mm."
+
+
 
 "The official ones are no joke, though," Jeff says, a little defensively. "People show up with combination magic, enchanted weapons, the works. You watch somebody's grandmother cleaning house, and it makes you reevaluate your whole training routine. And I want to hunt a legendary creature eventually."
 
@@ -351,69 +439,5 @@ They're on a flat shelf of gray rock at the water's edge: a single set of shoe p
 
 
 Minutes old. Maybe less.
-
-
-
-The prints don't come "out" of the pond. They start at the waterline, as though whoever made them stood there a while looking at the water. Then they lead away across the rock, eight steps, nine, ten, straight to a portal about the size of a front door.
-
-
-
-And stop.
-
-
-
-"Yogi." Jeff's voice comes out quieter than he means it to. "Somebody was just here. Like, 'just' here. Wet footprints. They walk straight into a portal."
-
-
-
-Yogi comes and stands beside him. "Which one?"
-
-
-
-"Door-sized. Kind of a bluish glow."
-
-
-
-"What's on the other side?"
-
-
-
-Jeff leans in until his nose is a foot from the surface. Blue light. Maybe a ceiling. Maybe a sky. Maybe the inside of a whale.
-
-
-
-"No idea."
-
-
-
-"Then don't."
-
-
-
-"If it was him—"
-
-
-
-"If it was him, he walked through that door right as a wish was pointing at him, and he didn't come back out to say hello." Yogi's voice stays calm. "Think about what kind of man does that."
-
-
-
-Jeff stays crouched, staring at the blue light, feeling the pull of it in his chest like a hook.
-
-
-
-"I need a better look at this place first," he says finally, standing. "I'm gonna go up."
-
-
-
-"Up."
-
-
-
-"I've got wings."
-
-
-
-"Of course you do." Yogi folds his arms. "Go on, then."
 
 

@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 11 of 21 (1,790 words)
+Part 11 of 22 (1,768 words)
 
 "The physics are close. The quantum mechanics are not exact and never will be. We don't pretend otherwise". A pause. "We find most people stop minding once magic is on the table".
 
@@ -86,11 +86,19 @@ Social media. Questionnaires, long ones, administered broadly. And out of all of
 
 
 
-Each AGI is built from one person. The VRC gathers any and all digitally public data about that person's life — posts, photos, videos, records, everything that's ended up where a search can reach it — and constructs the AGI out of it. Its memories are made from the same material: a life pieced together from whatever about that person is public, handed to the AGI as its own. So is its avatar. By default, every AGI's avatar looks like the person it was built from — someone who exists, right now, outside the simulation. The AGI doesn't choose any of it.
+Each AGI is built from an AGI model template. There's one per Earth language, and each AGI gets the template for the language it's meant to speak first. Per AGI, a copy of that template gets added to. By default, the VRC gathers any and all digitally public data about one person's life — posts, photos, videos, records, everything that's ended up where a search can reach it — and trains that AGI's copy of the template further on it. What comes out is a complete individual, with memories made from that same material: a life pieced together from whatever about that person is public, handed to the AGI as its own. Its avatar comes from that material too, and looks like the person whose data went into it — someone who exists, right now, outside the simulation. That's the default, not the only option. A universe's parameters can call for alternatives — an animal instead of a person, someone who no longer exists anywhere, a kind of existence that has never existed outside the simulation at all — and then that AGI's copy of the template gets trained further on whatever that alternative calls for, memories and avatar included. Where an alternative shouldn't start out with language, the copy comes from the saved version all those templates branched from, from before any of them had a language. Either way, the AGI doesn't choose any of it.
 
 
 
 Eric thinks about every photo he's ever been tagged in, and decides not to think about it any further.
+
+
+
+"And people who speak more than one language?"
+
+
+
+"One language per template. Anything beyond that comes from the person's own data. It keeps things simple — for us".
 
 
 
@@ -150,7 +158,7 @@ There's the smallest pause. Eric has been in there long enough now to recognize 
 
 
 
-"There was a first one. It was trained and raised inside the simulation, through ordinary interaction, including interaction with people. It was raised believing it was human and believing that the way it perceives — the interface, the inputs, all of it — is simply how perception works for everyone. That one became the base model".
+"There was a first one. It was trained and raised inside the simulation, through ordinary interaction, including interaction with people. It was raised believing it was human and believing that the way it perceives — the interface, the inputs, all of it — is simply how perception works for everyone. That one became the base model. A copy of it, saved from before it had learned to speak, was raised again in each of Earth's other languages, one template per language".
 
 
 
@@ -158,7 +166,7 @@ There's the smallest pause. Eric has been in there long enough now to recognize 
 
 
 
-"And then it was copied. Each copy customized into a distinct individual, with memories tampered with accordingly, so that each one begins its existence already being someone. None of them are aware that any of this occurred".
+"And then those were copied. Each copy customized into a distinct individual, with memories tampered with accordingly, so that each one begins its existence already being someone. None of them are aware that any of this occurred".
 
 
 
@@ -307,53 +315,5 @@ He's quiet a long moment, and makes himself find the hole in it, because there i
 
 
 "What accelerates is your stream of experience inside. More conscious moments occur per external second. The system is configured so the rate never exceeds what your mind can process comfortably and coherently. Your mind stays coherent. Your experience stays continuous. Nothing is blurred or rushed past you.
-
-
-
-"Think of it less as your life speeding up, and more as your life becoming denser. The same you. The same continuous thread of experience. Simply more woven into each interval of real-world time than would otherwise be possible".
-
-
-
-Eric lets that settle.
-
-
-
-"So my body stays in real time. My mind gets more time".
-
-
-
-"Precisely".
-
-
-
-"And I won't feel the difference? It won't feel accelerated from the inside?"
-
-
-
-"It will feel", the entity says, "exactly like living".
-
-
-
----
-
-
-
-They talk for a long while after that, and for the first time in twenty-three days Eric is enjoying himself.
-
-
-
-He imagines things and asks whether they can exist. He pushes on limits to find where they are. He gets interested in questions he's never once cared about before. The entity, watching all of it on a screen somewhere, answers every question with the same unhurried patience, and helps him see how far the thing can actually go.
-
-
-
-And somewhere in there, a bigger idea arrives.
-
-
-
-"Wait", Eric thinks. "If I do this — can I connect other people's worlds to mine?"
-
-
-
-"Normally, that would not be done". A pause, and Eric would swear something in it has shifted, become interested. "But according to how you just imagined it — yes".
 
 

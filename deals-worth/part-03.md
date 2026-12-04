@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 03 of 21 (1,796 words)
+Part 03 of 22 (1,796 words)
 
 	•	An existence becoming a spirit/soul form not via Eric’s One's-Still-Existing-After-Own-Death System
 

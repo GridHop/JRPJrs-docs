@@ -1,6 +1,22 @@
 # Deal's Worth
 
-Part 19 of 21 (1,794 words)
+Part 19 of 22 (1,792 words)
+
+Pushing off from the wall, Jeff locks his double-jointed middle finger into position. Flames erupt from his hands, channeling through his sword's blade. He directs the fire's trajectory with his left thumb, sending a spiraling column of flame toward the dragon's face.
+
+
+
+The dragon simply closes its eyes. The armored eyelids deflect the flames harmlessly.
+
+
+
+"Fire took my eyes once. Several bodies ago," the dragon remarks, opening them again. "I corrected that."
+
+
+
+Alicia reaches another crystal formation, this one shot through with bright yellow. She uses her finger to draw a circle on it, presses both palms against it within the circle, fingers splayed, and pushes hard on a facet angled low, toward the dragon's rear left leg. A jagged arc of yellow electricity leaps from the crystal's far side, streaks across the canyon floor, and strikes the limb—current coursing up through it, every muscle clenching at once. The crystal hums under her hands as she holds the pressure and the angle, feeding the arc. The dragon's leg buckles, its weight shifting.
+
+
 
 The armored warrior sees the opening. He grips the axe with both hands, holds it horizontal at chest level, then thrusts it forward while speaking three sharp syllables. A massive bolt of lightning tears from the black blades into the ground beneath the dragon's compromised leg. The earth explodes upward in a shower of rock and electrical discharge.
 
@@ -179,45 +195,5 @@ He locks all ten of his double-jointed fingers into a configuration so complex i
 
 
 The air around Jeff darkens, shadows gathering from every direction. Lightning crackles through the shadows, purple and black instead of blue and white. Ice crystals form in the air, each one wreathed in dark fire. Wind howls, carrying all these elements together into a swirling maelstrom of destructive power.
-
-
-
-The dragon drags itself toward the nearest green crystal formation, one foreclaw stretching out, a talon already beginning the curve of a circle against its surface—
-
-
-
-Jeff brings both hands down in a chopping motion.
-
-
-
-The maelstrom descends.
-
-
-
-Everything—shadow, lightning, ice, fire, and wind—slams into the dragon simultaneously. The creature's remaining armor shatters like glass. Its scales peel away. Its flesh burns and freezes and electrifies and cuts all at once.
-
-
-
-When the maelstrom dissipates, the dragon lies still, its body a ruined mess of torn flesh and broken plating, the talon resting an inch short of completing its circle.
-
-
-
-Jeff hovers in the air, breathing heavily. His eyes remain black with red irises, his wings completely black. His tattoos that have been glowing still glow, though the light is beginning to fade.
-
-
-
-He descends slowly, landing on the ground near the dragon's head. He walks forward, his movements being controlled.
-
-
-
-The dragon's eye opens slightly, its vast body barely clinging to life.
-
-
-
-"You..."
-
-
-
-Jeff raises his hand, fingers beginning to form another configuration.
 
 

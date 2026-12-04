@@ -1,6 +1,24 @@
 # Deal's Worth
 
-Part 17 of 21 (1,758 words)
+Part 17 of 22 (1,751 words)
+
+"It's my hoodie."
+
+"It's nice. It's just a lot."
+
+Biscuit reappears in the doorway wearing pajama pants that stop a few inches above his ankles, a hoodie that goes down to the middle of his thighs, and the fiercely dignified expression of someone who knows exactly how he looks and has decided to be above it. The drawstring hangs loose. The waistband is already sliding.
+
+Alicia crosses the room, kneels, and ties the drawstring in a firm double knot. "There. Now they'll stay up."
+
+"Thanks." He peers down at the knot. "How'd you do that so fast? Fingers are hard."
+
+"Practice."
+
+Biscuit wiggles all ten of his and looks at them with deep suspicion.
+
+The bag isn't under the bed, so it's in the basement, and the basement is dark, because the bulb at the bottom of the stairs has been dead for a month and a half and both of them have decided, independently and without discussion, that it's the other one's job.
+
+Halfway down the stairs, the tattoo on the back of Jeff's neck wakes up.
 
 It always does in the dark. A faint gold halo, glowing soft through the collar of his hoodie, and lower, behind the fabric over the right side of his stomach, the dim outline of a smiley face with a single red tear. Not bright. Just enough to see by if you don't mind a little atmosphere.
 
@@ -175,17 +193,5 @@ Chapter 4: Joining the Battle
 
 
 The air shimmers with heat waves rising from the sandstone formations that dominate the harsh landscape. Massive pillars of weathered rock jut skyward like the fingers of buried titans, their surfaces carved smooth by wind and sand. The ground beneath is a mixture of compacted sand and exposed bedrock, cracked and broken in places where tectonic forces have reshaped the terrain.
-
-
-
-Scattered across the canyon floor, far apart from one another, glass-like polygonal crystals rise out of the sandstone. No two formations resemble each other. One near the canyon's mouth stands taller than a man, tinted deep orange with darker orange twisting through its interior. Another, a hundred yards off, is barely knee-high, colorless and clear as ice, studded with small polygonal sub-growths. A third, alone atop a ridge in the distance, glows faintly green from somewhere inside itself. They sit in the landscape like they have simply decided to be there.
-
-
-
-Exiting the magical portal leg first, Jeff, then Alicia, step onto the terrain. The sound that hits them first is deafening—the roar of combat, the crash of magic against scale and stone, the ground-shaking impacts of a massive creature in battle.
-
-
-
-Before them, perhaps two hundred yards distant, an enormous dragon dominates the battlefield. Its body is a fortress of armor plating, and its wing membranes are patterned in geometric whorls too regular to be natural. The dragon stands easily forty feet tall at the shoulder, its wingspan—when fully extended—capable of creating devastating windstorms.
 
 

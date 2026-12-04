@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 09 of 21 (1,789 words)
+Part 09 of 22 (1,790 words)
 
 All observable word-based communication within 37ft between twin/”the deceased conscious thinking existence” is magically automatically magically translated in real-time into appropriate language, in chronological order, in detectable physical form
 
@@ -50,7 +50,7 @@ Upon the deceased conscious thinking existence exiting physical form 3, the evil
 
 
 
-The VRC representative explains to Eric that Eric's Universe's doppelgangers will have unique "APIing with the simulation"-privileges that enable them the observation-"scope/scale" in accordance with Eric's Universe's parameters. Conscious cursed objects as well and all conscious existences experiencing the simulation-multiverse are “'AGI or non-digital individuals' controlling avatars” but those avatars may also be referred to as those conscious existences. The VRC representative also explains to Eric that, because Eric’s Universe entails many thousands of existences while the VRC’s available AGIs, avatars, and related resources are comparatively limited, Eric’s Universe will initially begin populated only within your universe's modified Solar System's “'Earth and its moons' and etc.”. The remainder of Eric’s Universe will be gradually added to and populated over time, with VRC non-simulated employees being paid weekly to implement the additional “AGIs and their avatars”, digital content, inhabitants, and related simulation elements required for such expansion, including for any simulation-universe. But the VRC representative explains to Eric to keep in mind that the VRC's computers that run the VRC's simulation, even though those computers are supercomputers, the simulation-multiverse will be running within only those supercomputers' "capacity and capabilities".
+The VRC representative explains to Eric that Eric's Universe's doppelgangers will have unique "APIing with the simulation"-privileges that enable them the observation-"scope/scale" in accordance with Eric's Universe's parameters. Conscious cursed objects as well and all conscious existences experiencing the simulation-multiverse are “'AGI or non-digital individuals' controlling avatars” but those avatars may also be referred to as those conscious existences. The VRC representative also explains to Eric that, because Eric’s Universe entails an immense number of existences while the VRC’s available AGIs, avatars, and related resources are comparatively limited, Eric’s Universe will initially begin populated only within your universe's modified Solar System's “'Earth and its moons' and etc.”. The remainder of Eric’s Universe will be gradually added to and populated over time, with VRC non-simulated employees being paid weekly to implement the additional “AGIs and their avatars”, digital content, inhabitants, and related simulation elements required for such expansion, including for any simulation-universe. But the VRC representative explains to Eric to keep in mind that the VRC's computers that run the VRC's simulation, even though those computers are supercomputers, the simulation-multiverse will be running within only those supercomputers' "capacity and capabilities".
 
 
 
