@@ -1,6 +1,18 @@
 # Deal's Worth
 
-Part 13 of 21 (1,760 words)
+Part 13 of 21 (1,800 words)
+
+"That's why I never see it coming", he thinks. "Your voice. I kept thinking I was saying things without having thought about saying them. It never occurred to me that someone was talking to me until I was already halfway through hearing it. You make my mental voice speak to me, except I never spent any time figuring out how to word it. There's no run-up. So I never see it coming unless I'm already waiting for a reply, or unless I'm bracing for the fact that it can happen again at any time without warning".
+
+
+
+"Yes". Something almost like approval. "The mind cannot produce sound. But I can use your mental voice to do a non-audio imitation of the sound of anything or anyone, and you'll observe that imitation through your own imagination. Which is why I deliberately use an imitation of a very noticeably different voice than yours. If I used yours, you would eventually stop being able to tell which thoughts were which, and people who reach that point tend to stop being useful to talk to".
+
+
+
+"That's considerate".
+
+
 
 "It's efficient. Of every method I have for using your imagination to communicate, this one is the fastest and, in my opinion, the most comfortable". A beat. "You would not enjoy the second-fastest".
 
@@ -341,57 +353,5 @@ A pause. "It was a neighborhood thing."
 
 
 "Mm."
-
-
-
-"The official ones are no joke, though," Jeff says, a little defensively. "People show up with combination magic, enchanted weapons, the works. You watch somebody's grandmother cleaning house, and it makes you reevaluate your whole training routine. And I want to hunt a legendary creature eventually."
-
-
-
-"Found one?"
-
-
-
-"Not yet."
-
-
-
-"Those'll kill you."
-
-
-
-"Sometimes," Jeff agrees.
-
-
-
-Yogi laughs, short and surprised, the laugh of a man who is currently a genie and knows precisely how and why.
-
-
-
-"Well," he says. "You're young."
-
-
-
-"I'm older than I sound."
-
-
-
-"Aren't we all."
-
-
-
-They walk a few steps. Then Yogi says, "Something's wrong with your left hand. It won't sit still."
-
-
-
-Jeff looks down. His thumb has been rolling the ring on his finger around and around. Not his wedding band. The other one.
-
-
-
-"How can you even tell that?"
-
-
-
-"Later. What's wrong with it?"
 
 

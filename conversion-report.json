@@ -60,9 +60,9 @@
       "title": "Deal's Worth",
       "slug": "deals-worth",
       "source_filename": "Deals_Worth.docx",
-      "source_paragraphs": 2395,
-      "published_paragraphs": 2395,
-      "words": 36695,
+      "source_paragraphs": 2401,
+      "published_paragraphs": 2401,
+      "words": 36940,
       "parts": 21
     },
     {
@@ -1718,100 +1718,100 @@
       "work": "deals-worth",
       "part": 11,
       "source_paragraph_start": 939,
-      "source_paragraph_end_exclusive": 1115,
-      "paragraphs": 176,
-      "words": 1696,
-      "sha256_paragraph_sequence": "4046b7aec9d15e4ef8d8ce8fd2e8b01acda45580c42f91312e5c06072fd8741d"
+      "source_paragraph_end_exclusive": 1117,
+      "paragraphs": 178,
+      "words": 1790,
+      "sha256_paragraph_sequence": "3edde3eabb2af03261d2204d07aa47059b7b87c51d3ac1765beda4751ee6495e"
     },
     {
       "work": "deals-worth",
       "part": 12,
-      "source_paragraph_start": 1115,
+      "source_paragraph_start": 1117,
       "source_paragraph_end_exclusive": 1233,
-      "paragraphs": 118,
-      "words": 1778,
-      "sha256_paragraph_sequence": "41ceb6a0bf2fdbf77b419885519f9183ea29a50b12f5b7b1bb52695f8147e0bc"
+      "paragraphs": 116,
+      "words": 1747,
+      "sha256_paragraph_sequence": "02c6f719773976f3a3c68208a27c1c9810b46122377b58be432fea469cd6bb32"
     },
     {
       "work": "deals-worth",
       "part": 13,
       "source_paragraph_start": 1233,
-      "source_paragraph_end_exclusive": 1430,
-      "paragraphs": 197,
-      "words": 1760,
-      "sha256_paragraph_sequence": "449a46a28c10e5998d157f14bbf928b5b6936c96b5e92d1e0154e3835b43bad1"
+      "source_paragraph_end_exclusive": 1410,
+      "paragraphs": 177,
+      "words": 1800,
+      "sha256_paragraph_sequence": "1a8ef2289442253db76bd08484804af8f535106da137c20c562a034971bd2d3d"
     },
     {
       "work": "deals-worth",
       "part": 14,
-      "source_paragraph_start": 1430,
-      "source_paragraph_end_exclusive": 1626,
-      "paragraphs": 196,
-      "words": 1799,
-      "sha256_paragraph_sequence": "403a023ace64f19417b38677e4f6b8b2b5ccee4f39a0e630818bbd5073aecd44"
+      "source_paragraph_start": 1410,
+      "source_paragraph_end_exclusive": 1618,
+      "paragraphs": 208,
+      "words": 1785,
+      "sha256_paragraph_sequence": "1d259cddb9e9c7beeff56963a4a9c4452ade90cfca29d2a29e1371d5c5959fc7"
     },
     {
       "work": "deals-worth",
       "part": 15,
-      "source_paragraph_start": 1626,
-      "source_paragraph_end_exclusive": 1810,
-      "paragraphs": 184,
-      "words": 1792,
-      "sha256_paragraph_sequence": "6b4c82460e490d4f5c38e81b8676538328f43eec00301d5428cc3d667d6919c6"
+      "source_paragraph_start": 1618,
+      "source_paragraph_end_exclusive": 1809,
+      "paragraphs": 191,
+      "words": 1793,
+      "sha256_paragraph_sequence": "ceea86e32e8828ebb745a0af9be46e170d2130a9df161e2f05d850887f98bb22"
     },
     {
       "work": "deals-worth",
       "part": 16,
-      "source_paragraph_start": 1810,
-      "source_paragraph_end_exclusive": 1910,
-      "paragraphs": 100,
-      "words": 1798,
-      "sha256_paragraph_sequence": "a1527d416373582e357b29ce4891c2a543ccd5b9c39b4a37c5179150d77ce899"
+      "source_paragraph_start": 1809,
+      "source_paragraph_end_exclusive": 1906,
+      "paragraphs": 97,
+      "words": 1753,
+      "sha256_paragraph_sequence": "d4accd4dcf660fb350f32301db79da9faa825775ecf0628a828c68bce1c4a4db"
     },
     {
       "work": "deals-worth",
       "part": 17,
-      "source_paragraph_start": 1910,
-      "source_paragraph_end_exclusive": 2002,
-      "paragraphs": 92,
-      "words": 1772,
-      "sha256_paragraph_sequence": "9984fee5fd7502c96b26d6d35e1ef9aee69ff1f2c973c2ac6d44d84530b5dbbd"
+      "source_paragraph_start": 1906,
+      "source_paragraph_end_exclusive": 2000,
+      "paragraphs": 94,
+      "words": 1758,
+      "sha256_paragraph_sequence": "d9d26c959becf230bcf6c2634698edeeeb3af00408672e2c88b9966b1f1b9256"
     },
     {
       "work": "deals-worth",
       "part": 18,
-      "source_paragraph_start": 2002,
-      "source_paragraph_end_exclusive": 2090,
-      "paragraphs": 88,
-      "words": 1799,
-      "sha256_paragraph_sequence": "f4dde2ddca15fe2f4b222f84af9a7f86ae59ef0d89b04928bbbb3b2005f4aff2"
+      "source_paragraph_start": 2000,
+      "source_paragraph_end_exclusive": 2084,
+      "paragraphs": 84,
+      "words": 1775,
+      "sha256_paragraph_sequence": "b61077ba179d2aa0ae7c0b011ebfe42f61e481ef18d3ea439854199128dcfb26"
     },
     {
       "work": "deals-worth",
       "part": 19,
-      "source_paragraph_start": 2090,
-      "source_paragraph_end_exclusive": 2213,
-      "paragraphs": 123,
-      "words": 1728,
-      "sha256_paragraph_sequence": "6702bec84e79172967bb58252facf7c40b4be50ced120327e40fdef466dd3c13"
+      "source_paragraph_start": 2084,
+      "source_paragraph_end_exclusive": 2194,
+      "paragraphs": 110,
+      "words": 1794,
+      "sha256_paragraph_sequence": "40d12eca9c0bed2a8cee1f8d38f88a64ab0be8c1106b58caf367e529b401cfd5"
     },
     {
       "work": "deals-worth",
       "part": 20,
-      "source_paragraph_start": 2213,
-      "source_paragraph_end_exclusive": 2306,
-      "paragraphs": 93,
-      "words": 1754,
-      "sha256_paragraph_sequence": "286965a5298395339c4266f1d9100107291a0f21e86494b1f0e6be5cdec4f1f0"
+      "source_paragraph_start": 2194,
+      "source_paragraph_end_exclusive": 2304,
+      "paragraphs": 110,
+      "words": 1782,
+      "sha256_paragraph_sequence": "7301fbe197738649a456333ee3318cc2e60a690d3ce25b316d04b9ad8b8fd986"
     },
     {
       "work": "deals-worth",
       "part": 21,
-      "source_paragraph_start": 2306,
-      "source_paragraph_end_exclusive": 2395,
-      "paragraphs": 89,
-      "words": 1653,
-      "sha256_paragraph_sequence": "891120f2676ad90d66c1044e031fc56aa07121f657ec5054f81d35d5435ef59d"
+      "source_paragraph_start": 2304,
+      "source_paragraph_end_exclusive": 2401,
+      "paragraphs": 97,
+      "words": 1797,
+      "sha256_paragraph_sequence": "be5bad8ca92668057b8376847082db28417ec2d8e8577a671c579a52dabc7af9"
     },
     {
       "work": "informative",

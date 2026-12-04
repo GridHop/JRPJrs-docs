@@ -1,6 +1,20 @@
 # Deal's Worth
 
-Part 16 of 21 (1,798 words)
+Part 16 of 21 (1,753 words)
+
+"Jeff. Sit. No, don't sit, there's no time. Look."
+
+Jeff looks.
+
+The screen shows a canyon from high above, the way a hawk would see one. Sandstone pillars stand up out of the ground like the knuckles of something buried. Glass-like crystals glitter among them in scattered clusters, orange here, green there, one far off throwing back light like a signal mirror. And in the middle of all of it, very small, a figure in red armor is fighting a dragon.
+
+The dragon is not small.
+
+It opens its jaws, and a column of blue flame pours out and misses the armored figure by a body length.
+
+Alicia gestures at the TV with her ring hand. "It's streaming on the main Smart TV app for Sports. Some guy wished for himself to be streamed this morning and it's been streaming since. The view is from high above and follows him."
+
+"The sports bars are furious."
 
 She turns the phone toward him without taking her eyes off the screen. A news feed scrolls past. Headlines. Clips of the same footage recorded off people's televisions.
 
@@ -181,23 +195,3 @@ Biscuit wiggles all ten of his and looks at them with deep suspicion.
 The bag isn't under the bed, so it's in the basement, and the basement is dark, because the bulb at the bottom of the stairs has been dead for a month and a half and both of them have decided, independently and without discussion, that it's the other one's job.
 
 Halfway down the stairs, the tattoo on the back of Jeff's neck wakes up.
-
-It always does in the dark. A faint gold halo, glowing soft through the collar of his hoodie, and lower, behind the fabric over the right side of his stomach, the dim outline of a smiley face with a single red tear. Not bright. Just enough to see by if you don't mind a little atmosphere.
-
-"Your neck's on," Alicia says.
-
-"I know my neck's on."
-
-"I'm just saying, you're very easy to find down here."
-
-"Find the bag."
-
-She finds the bag.
-
-It's nothing to look at. A cloth sack the size of a pillowcase, with thin shoulder straps that have been repaired twice with thread that doesn't match. Alicia shrugs it on, slides her whole arm into it up to the shoulder, and starts naming things.
-
-"Healing shards." Her hand comes out holding a velvet pouch that clinks, and she tucks it into her hoodie pocket. Arm back in. "Coins. Rope." A coil of rope comes out. She looks at it and puts it back. "Rope." Another coil comes out. "Why do we have so much rope?"
-
-"You said rope is always useful."
-
-"I did say that." She puts the rope back. "Why did you listen to me."

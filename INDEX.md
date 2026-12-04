@@ -213,17 +213,17 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 - [Part 08 HTML](deals-worth/part-08.html) · [Markdown](deals-worth/part-08.md) — 1,774 words
 - [Part 09 HTML](deals-worth/part-09.html) · [Markdown](deals-worth/part-09.md) — 1,789 words
 - [Part 10 HTML](deals-worth/part-10.html) · [Markdown](deals-worth/part-10.md) — 1,790 words
-- [Part 11 HTML](deals-worth/part-11.html) · [Markdown](deals-worth/part-11.md) — 1,696 words
-- [Part 12 HTML](deals-worth/part-12.html) · [Markdown](deals-worth/part-12.md) — 1,778 words
-- [Part 13 HTML](deals-worth/part-13.html) · [Markdown](deals-worth/part-13.md) — 1,760 words
-- [Part 14 HTML](deals-worth/part-14.html) · [Markdown](deals-worth/part-14.md) — 1,799 words
-- [Part 15 HTML](deals-worth/part-15.html) · [Markdown](deals-worth/part-15.md) — 1,792 words
-- [Part 16 HTML](deals-worth/part-16.html) · [Markdown](deals-worth/part-16.md) — 1,798 words
-- [Part 17 HTML](deals-worth/part-17.html) · [Markdown](deals-worth/part-17.md) — 1,772 words
-- [Part 18 HTML](deals-worth/part-18.html) · [Markdown](deals-worth/part-18.md) — 1,799 words
-- [Part 19 HTML](deals-worth/part-19.html) · [Markdown](deals-worth/part-19.md) — 1,728 words
-- [Part 20 HTML](deals-worth/part-20.html) · [Markdown](deals-worth/part-20.md) — 1,754 words
-- [Part 21 HTML](deals-worth/part-21.html) · [Markdown](deals-worth/part-21.md) — 1,653 words
+- [Part 11 HTML](deals-worth/part-11.html) · [Markdown](deals-worth/part-11.md) — 1,790 words
+- [Part 12 HTML](deals-worth/part-12.html) · [Markdown](deals-worth/part-12.md) — 1,747 words
+- [Part 13 HTML](deals-worth/part-13.html) · [Markdown](deals-worth/part-13.md) — 1,800 words
+- [Part 14 HTML](deals-worth/part-14.html) · [Markdown](deals-worth/part-14.md) — 1,785 words
+- [Part 15 HTML](deals-worth/part-15.html) · [Markdown](deals-worth/part-15.md) — 1,793 words
+- [Part 16 HTML](deals-worth/part-16.html) · [Markdown](deals-worth/part-16.md) — 1,753 words
+- [Part 17 HTML](deals-worth/part-17.html) · [Markdown](deals-worth/part-17.md) — 1,758 words
+- [Part 18 HTML](deals-worth/part-18.html) · [Markdown](deals-worth/part-18.md) — 1,775 words
+- [Part 19 HTML](deals-worth/part-19.html) · [Markdown](deals-worth/part-19.md) — 1,794 words
+- [Part 20 HTML](deals-worth/part-20.html) · [Markdown](deals-worth/part-20.md) — 1,782 words
+- [Part 21 HTML](deals-worth/part-21.html) · [Markdown](deals-worth/part-21.md) — 1,797 words
 
 ## Informative
 - [Contents](informative/index.html) — 16 parts

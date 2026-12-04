@@ -1,6 +1,34 @@
 # Deal's Worth
 
-Part 15 of 21 (1,792 words)
+Part 15 of 21 (1,793 words)
+
+Jeff pulls off his hoodie, then his undershirt-"tank top", and ties both around his waist. In the dappled light, his tattoos show dark against his light-brown skin: the yellow outline of a smiley face on the right side of his stomach, one red teardrop falling from its left eye, and black runic script running up his left forearm.
+
+
+
+"Why'd everything just go quiet?" Yogi asks.
+
+
+
+"Taking my shirt off. Wings don't come out through cotton."
+
+
+
+"And you're telling a blind man this because?"
+
+
+
+"Transparency."
+
+
+
+Then Jeff folds his tongue in three places at once, a trick that looks deeply wrong from the outside and that he has absolutely no plans to explain, and the wings arrive.
+
+
+
+They don't unfold so much as "appear", attached to his back as if they've always been there, white-feathered and wide enough to shade them both. Yogi turns his head a half-second later, one hand coming up toward his left side.
+
+
 
 "Did you just grow something?"
 
@@ -355,17 +383,3 @@ From deep inside the house, without a trace of hesitation: "You have me for losi
 The living room is warm in the way rooms get when people actually live in them. A couch that surrendered its original shape years ago. Two quilts, one on the couch, one on the floor where it has apparently been kicked. A lamp with a slightly crooked shade that Jeff keeps meaning to fix and has decided, at some point, is simply the lamp's personality now. On the side table sits a thick, plain book with a coffee ring on the cover. Every room of every home has one. This one has the coffee ring.
 
 Alicia is on the couch with her knees pulled up, hoodie sleeves pushed down over her hands, dark brunette waves escaping a clip that gave up an hour ago. She has her phone in one hand, thumb scrolling without her looking at it, because her hazel eyes are locked on the television with the focus of someone defusing it.
-
-"Jeff. Sit. No, don't sit, there's no time. Look."
-
-Jeff looks.
-
-The screen shows a canyon from high above, the way a hawk would see one. Sandstone pillars stand up out of the ground like the knuckles of something buried. Glass-like crystals glitter among them in scattered clusters, orange here, green there, one far off throwing back light like a signal mirror. And in the middle of all of it, very small, a figure in red armor is fighting a dragon.
-
-The dragon is not small.
-
-It opens its jaws, and a column of blue flame pours out and misses the armored figure by a body length.
-
-Alicia gestures at the TV with her ring hand. "It's streaming on the main Smart TV app for Sports. Some guy wished for himself to be streamed this morning and it's been streaming since. The view is from high above and follows him."
-
-"The sports bars are furious."

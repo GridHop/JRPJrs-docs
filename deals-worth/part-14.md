@@ -1,6 +1,58 @@
 # Deal's Worth
 
-Part 14 of 21 (1,799 words)
+Part 14 of 21 (1,785 words)
+
+"The official ones are no joke, though," Jeff says, a little defensively. "People show up with combination magic, enchanted weapons, the works. You watch somebody's grandmother cleaning house, and it makes you reevaluate your whole training routine. And I want to hunt a legendary creature eventually."
+
+
+
+"Found one?"
+
+
+
+"Not yet."
+
+
+
+"Those'll kill you."
+
+
+
+"Sometimes," Jeff agrees.
+
+
+
+Yogi laughs, short and surprised, the laugh of a man who is currently a genie and knows precisely how and why.
+
+
+
+"Well," he says. "You're young."
+
+
+
+"I'm older than I sound."
+
+
+
+"Aren't we all."
+
+
+
+They walk a few steps. Then Yogi says, "Something's wrong with your left hand. It won't sit still."
+
+
+
+Jeff looks down. His thumb has been rolling the ring on his finger around and around. Not his wedding band. The other one.
+
+
+
+"How can you even tell that?"
+
+
+
+"Later. What's wrong with it?"
+
+
 
 "It's cursed." Jeff holds his hand up out of habit, then remembers who he's holding it up for and lowers it. "Found it on a trip. Doesn't come off. But I've had dark powers ever since. I can make these black orbs that blow things apart, and then a tiny black hole shows up and eats whatever got blown up."
 
@@ -363,33 +415,5 @@ Jeff stays crouched, staring at the blue light, feeling the pull of it in his ch
 
 
 "Of course you do." Yogi folds his arms. "Go on, then."
-
-
-
-Jeff pulls off his hoodie, then his undershirt-"tank top", and ties both around his waist. In the dappled light, his tattoos show dark against his light-brown skin: the yellow outline of a smiley face on the right side of his stomach, one red teardrop falling from its left eye, and black runic script running up his left forearm.
-
-
-
-"Why'd everything just go quiet?" Yogi asks.
-
-
-
-"Taking my shirt off. Wings don't come out through cotton."
-
-
-
-"And you're telling a blind man this because?"
-
-
-
-"Transparency."
-
-
-
-Then Jeff folds his tongue in three places at once, a trick that looks deeply wrong from the outside and that he has absolutely no plans to explain, and the wings arrive.
-
-
-
-They don't unfold so much as "appear", attached to his back as if they've always been there, white-feathered and wide enough to shade them both. Yogi turns his head a half-second later, one hand coming up toward his left side.
 
 

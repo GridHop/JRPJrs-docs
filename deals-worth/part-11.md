@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 11 of 21 (1,696 words)
+Part 11 of 21 (1,790 words)
 
 "The physics are close. The quantum mechanics are not exact and never will be. We don't pretend otherwise". A pause. "We find most people stop minding once magic is on the table".
 
@@ -70,7 +70,7 @@ The entity explains where the people will come from, and that's where the floor 
 
 
 
-The VRC maintains a database. An enormous one — an extremely large number of people's information, gathered through scanning procedures and computer data, assembled originally for gaming and simulation.
+The VRC maintains a database. An enormous one — an extremely large number of people's information, gathered through computer data, assembled originally for gaming and simulation.
 
 
 
@@ -83,6 +83,14 @@ The VRC maintains a database. An enormous one — an extremely large number of p
 
 
 Social media. Questionnaires, long ones, administered broadly. And out of all of that raw material, the VRC produces AGI — artificial general intelligences, each one controlling exactly one avatar, each with its own machine learning, its own deep learning, its own capacity to develop into someone specific over time.
+
+
+
+Each AGI is built from one person. The VRC gathers any and all digitally public data about that person's life — posts, photos, videos, records, everything that's ended up where a search can reach it — and constructs the AGI out of it. Its memories are made from the same material: a life pieced together from whatever about that person is public, handed to the AGI as its own. So is its avatar. By default, every AGI's avatar looks like the person it was built from — someone who exists, right now, outside the simulation. The AGI doesn't choose any of it.
+
+
+
+Eric thinks about every photo he's ever been tagged in, and decides not to think about it any further.
 
 
 
@@ -347,9 +355,5 @@ And somewhere in there, a bigger idea arrives.
 
 
 "Normally, that would not be done". A pause, and Eric would swear something in it has shifted, become interested. "But according to how you just imagined it — yes".
-
-
-
-And then it lays out the terms, and it lays them out fast, the way you read the part of the contract nobody reads.
 
 

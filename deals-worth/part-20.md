@@ -1,6 +1,56 @@
 # Deal's Worth
 
-Part 20 of 21 (1,754 words)
+Part 20 of 21 (1,782 words)
+
+Jeff's breathing slows. The black in the whites of his eyes begins to recede, color returning gradually. The red glow in his irises flickers.
+
+
+
+Jeff's hand lowers.
+
+
+
+Jeff's eyes return fully to glowing orange, the black receding from the whites of his eyes. His wings begin showing white feathers again among the black. Able to control his own body again, Jeff turns away from the dragon.
+
+
+
+"Jeff!"
+
+
+
+Alicia steps out from behind the rock formation, leaving the unconscious warrior safely concealed.
+
+
+
+Jeff's wings tremble. His eyes shift from glowing orange to glowing neon yellow, then begin to dim.
+
+
+
+Jeff's legs buckle. Alicia rushes forward, catching him before he falls.
+
+
+
+"I've got you," she says, supporting his weight. "I've got you."
+
+
+
+Jeff's eyes complete their return to non-glowing dark brown. His wings—now half white feathers, half black feathers—droop with exhaustion.
+
+
+
+"The warrior..." Jeff manages to say.
+
+
+
+"He's alive. Unconscious, but alive," Alicia assures him.
+
+
+
+The armored warrior groans from behind the rock formation. Alicia helps Jeff over to him, both of them exhausted...
+
+
+
+
 
 ("Jeff's eyes automatically turn the "glowing colors" ""neon yellow" and/or red" under particular conditions". Jeff's eyes, as soon as Jeff's adrenaline level is 25% above Jeff's usual adrenaline level, automatically "turn ""glowing neon yellow"" and remain that way" and then turn "non-glowing dark brown" as soon as Jeff is relaxed, it's one of the wishes Jeff made in one of his lives because he always wanted glowing neon yellow eyes, his wish granted by a wish-granter. Ever since Jeff got the cursed ring, Jeff's eyes, when he gets somewhat angry, automatically "turn from ""glowing "neon yellow""" to ""glowing "orange""" and remain that way" and then turn "non-glowing dark brown" as soon as Jeff is relaxed, Jeff's eyes, when he gets a little more angry, automatically "turn "glowing "orange"" to ""glowing "red""" and remain that way" and then turn "non-glowing dark brown" as soon as Jeff is relaxed, and then Jeff's eyes, when he gets "completely angry", automatically "turn ""glowing "red" with the white part of Jeff's eyes turned black"" and remain that way" and then turn "non-glowing dark brown" as soon as Jeff is relaxed. Jeff's eyes, when he is ""almost completely" angry", automatically ""glow different colors, one glowing "neon yellow" and one glowing "red"" and remain that way" and then turn "non-glowing dark brown" as soon as Jeff is relaxed. When Jeff is ""almost completely" angry", ""more runes automatically start spreading up Jeff's left arm and then the runes remain" and then such extra runes "unspread and vanish" as soon as Jeff is relaxed", and Jeff's wings, when Jeff is "completely angry", automatically ""change from white wings to black wings" and remain that way" and then turn to white wings as soon as Jeff is relaxed, and Jeff's wings, when Jeff is ""almost completely" angry", automatically "change to """one random wing black and one random wing white" or "a random mix of "black and white" wing feathers on both wings""" and remain that way" and then turn to white wings as soon as Jeff is relaxed. While Jeff is not angry, ""the whites of Jeff's eyes" and "Jeff's eyes' pupils"" "always remain normal ""unless, in the future, ""Jeff wishes for otherwise in some way" whereby such gets "granted via a wish-granter""" or "unless, in the future, Jeff's eyes get changed by other magical means""".
 
@@ -169,21 +219,5 @@ It looks down at the dragon's corpse with the specific unimpressed air of someon
 
 
 "And the second," Rook says, "was, somehow, even more precise."
-
-
-
-"'I wished for that livestream to continue following me wherever I go for the next 24 hours,'" Corwin says. "I workshopped that for four minutes before I said it out loud. Some people wing their wishes. I do not wing my wishes."
-
-
-
-"You're currently being watched," Jeff says slowly, "by an unknown number of strangers, on television, on this planet."
-
-
-
-"Sports bars have odds on whether I survive the day," Corwin says, not without some satisfaction. "I checked before we left the last town. I was fourteen-to-one against. I intend to make several people very rich by staying alive out of spite alone."
-
-
-
-"You look like you walked out of a storybook and never walked back in," Alicia says to Rook, studying him with the same open, unhurried curiosity she'd aim at a rare stone, and which would be rude aimed at a person.
 
 

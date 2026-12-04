@@ -1,6 +1,22 @@
 # Deal's Worth
 
-Part 18 of 21 (1,799 words)
+Part 18 of 21 (1,775 words)
+
+Already engaged with the beast is the armored figure they saw on the broadcast. The warrior wields a battle axe, its haft short enough to control one-handed, its twin blades a dull black that doesn't match the gleam of his enchanted armor at all. As they watch, he slams his gauntleted fist against his chest plate twice in rapid succession, then sweeps the axe forward in a wide arc. Lightning erupts from the axe's blades, striking multiple points along the dragon's flank with thunderous cracks. Without pause, the armored warrior plants his feet shoulder-width apart, raises the axe overhead with both hands, then brings it down in a chopping motion—not striking anything physically, but completing the gesture. His entire body converts into crackling electricity that shoots forward, reforming beside the dragon's foreleg where his axe appears mid-swing, crashing against the armor plating.
+
+
+
+"We're doing this," Jeff says, his adrenaline rising. The irises of both his dark brown eyes turn glowing neon yellow, the pupils remaining black.
+
+
+
+Alicia nods, her hands already moving through the beginning gestures of a spell preparation, her fingers splayed and rotating in small circles at her sides.
+
+
+
+Jeff performs his tongue simultaneous triple-fold. White feathered wings appear attached to his back, the appendages flexing and spreading to their full span.
+
+
 
 "Coordinated strikes on the wound points!" Alicia calls out, already running toward a better vantage point, her eyes scanning the dragon's body for the spots where previous attacks have damaged its armor.
 
@@ -151,29 +167,5 @@ The dragon simply closes its eyes. The armored eyelids deflect the flames harmle
 
 
 Alicia reaches another crystal formation, this one shot through with bright yellow. She uses her finger to draw a circle on it, presses both palms against it within the circle, fingers splayed, and pushes hard on a facet angled low, toward the dragon's rear left leg. A jagged arc of yellow electricity leaps from the crystal's far side, streaks across the canyon floor, and strikes the limb—current coursing up through it, every muscle clenching at once. The crystal hums under her hands as she holds the pressure and the angle, feeding the arc. The dragon's leg buckles, its weight shifting.
-
-
-
-The armored warrior sees the opening. He grips the axe with both hands, holds it horizontal at chest level, then thrusts it forward while speaking three sharp syllables. A massive bolt of lightning tears from the black blades into the ground beneath the dragon's compromised leg. The earth explodes upward in a shower of rock and electrical discharge.
-
-
-
-The dragon's leg gives way beneath it, and the creature adjusts, redistributing its weight across three limbs. Jeff flies in close again, his orange eyes blazing, slashing and stabbing with his sword, the fiery blade now cutting deep into an exposed wound. Ichor sprays across his arms and chest.
-
-
-
-The dragon's tail whips around with devastating speed, the movement creating a sonic boom. Jeff barely manages to pull up, the tail passing inches beneath his feet. The wind from its passage spins him in a complete rotation before he regains control.
-
-
-
-"Jeff! Its left wing joint!" Alicia shouts, pointing. "There's a gap in the armor!"
-
-
-
-Jeff adjusts his flight path, but the dragon is faster than he anticipated. It does a massive swipe through the air, talons extended. Jeff twists, his wings folding partially, but one talon catches his left wing's edge. Feathers scatter—some white, some now black.
-
-
-
-Pain lances through Jeff's wing. He drops several feet before recovering, his flight now slightly uneven. His eyes flicker, the orange glow intensifying, and more black feathers begin appearing among the white.
 
 

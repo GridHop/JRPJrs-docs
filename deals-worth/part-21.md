@@ -1,6 +1,22 @@
 # Deal's Worth
 
-Part 21 of 21 (1,653 words)
+Part 21 of 21 (1,797 words)
+
+"'I wished for that livestream to continue following me wherever I go for the next 24 hours,'" Corwin says. "I workshopped that for four minutes before I said it out loud. Some people wing their wishes. I do not wing my wishes."
+
+
+
+"You're currently being watched," Jeff says slowly, "by an unknown number of strangers, on television, on this planet."
+
+
+
+"Sports bars have odds on whether I survive the day," Corwin says, not without some satisfaction. "I checked before we left the last town. I was fourteen-to-one against. I intend to make several people very rich by staying alive out of spite alone."
+
+
+
+"You look like you walked out of a storybook and never walked back in," Alicia says to Rook, studying him with the same open, unhurried curiosity she'd aim at a rare stone, and which would be rude aimed at a person.
+
+
 
 "I wasn't granted into existence looking like this, if that's the theory." Rook tilts his head, considering how much of the answer is worth giving. "I was a plain gray fledgling once, a very long time ago, in a body that had nothing gold or black-teal about it whatsoever. This is several centuries and a great deal of editing later. Every life I've lived, I've been small enough and biological enough to set off objects sized for creatures like me — and every time one summoned a wish-granter for me, I spent at least one of my own three wishes on myself. A little more color here. A little more precision to the voice there. Nobody wishes a plain gray bird into existing this loudly. I did that. Slowly. Over and over. It's the only kind of vanity project available to something that keeps dying and coming back."
 

@@ -1,6 +1,26 @@
 # Deal's Worth
 
-Part 17 of 21 (1,772 words)
+Part 17 of 21 (1,758 words)
+
+It always does in the dark. A faint gold halo, glowing soft through the collar of his hoodie, and lower, behind the fabric over the right side of his stomach, the dim outline of a smiley face with a single red tear. Not bright. Just enough to see by if you don't mind a little atmosphere.
+
+"Your neck's on," Alicia says.
+
+"I know my neck's on."
+
+"I'm just saying, you're very easy to find down here."
+
+"Find the bag."
+
+She finds the bag.
+
+It's nothing to look at. A cloth sack the size of a pillowcase, with thin shoulder straps that have been repaired twice with thread that doesn't match. Alicia shrugs it on, slides her whole arm into it up to the shoulder, and starts naming things.
+
+"Healing shards." Her hand comes out holding a velvet pouch that clinks, and she tucks it into her hoodie pocket. Arm back in. "Coins. Rope." A coil of rope comes out. She looks at it and puts it back. "Rope." Another coil comes out. "Why do we have so much rope?"
+
+"You said rope is always useful."
+
+"I did say that." She puts the rope back. "Why did you listen to me."
 
 Jeff drags a heavy wooden box off the bottom shelf and flips the lid. Crystal shards lie inside on old towels, broken pieces of a dozen different formations, each one and each of their auras faintly glowing its own color in the dark: amber, frost-blue, a sullen red, a green so bright it looks fake. He starts filling his pockets, but he does it the way he's learned to, holding each piece up against his own finger first. Anything shorter than that is just a very pretty paperweight. He knows because he has a drawer full of very pretty paperweights.
 
@@ -167,21 +187,5 @@ Exiting the magical portal leg first, Jeff, then Alicia, step onto the terrain. 
 
 
 Before them, perhaps two hundred yards distant, an enormous dragon dominates the battlefield. Its body is a fortress of armor plating, and its wing membranes are patterned in geometric whorls too regular to be natural. The dragon stands easily forty feet tall at the shoulder, its wingspan—when fully extended—capable of creating devastating windstorms.
-
-
-
-Already engaged with the beast is the armored figure they saw on the broadcast. The warrior wields a battle axe, its haft short enough to control one-handed, its twin blades a dull black that doesn't match the gleam of his enchanted armor at all. As they watch, he slams his gauntleted fist against his chest plate twice in rapid succession, then sweeps the axe forward in a wide arc. Lightning erupts from the axe's blades, striking multiple points along the dragon's flank with thunderous cracks. Without pause, the armored warrior plants his feet shoulder-width apart, raises the axe overhead with both hands, then brings it down in a chopping motion—not striking anything physically, but completing the gesture. His entire body converts into crackling electricity that shoots forward, reforming beside the dragon's foreleg where his axe appears mid-swing, crashing against the armor plating.
-
-
-
-"We're doing this," Jeff says, his adrenaline rising. The irises of both his dark brown eyes turn glowing neon yellow, the pupils remaining black.
-
-
-
-Alicia nods, her hands already moving through the beginning gestures of a spell preparation, her fingers splayed and rotating in small circles at her sides.
-
-
-
-Jeff performs his tongue simultaneous triple-fold. White feathered wings appear attached to his back, the appendages flexing and spreading to their full span.
 
 

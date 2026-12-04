@@ -1,6 +1,30 @@
 # Deal's Worth
 
-Part 19 of 21 (1,728 words)
+Part 19 of 21 (1,794 words)
+
+The armored warrior sees the opening. He grips the axe with both hands, holds it horizontal at chest level, then thrusts it forward while speaking three sharp syllables. A massive bolt of lightning tears from the black blades into the ground beneath the dragon's compromised leg. The earth explodes upward in a shower of rock and electrical discharge.
+
+
+
+The dragon's leg gives way beneath it, and the creature adjusts, redistributing its weight across three limbs. Jeff flies in close again, his orange eyes blazing, slashing and stabbing with his sword, the fiery blade now cutting deep into an exposed wound. Ichor sprays across his arms and chest.
+
+
+
+The dragon's tail whips around with devastating speed, the movement creating a sonic boom. Jeff barely manages to pull up, the tail passing inches beneath his feet. The wind from its passage spins him in a complete rotation before he regains control.
+
+
+
+"Jeff! Its left wing joint!" Alicia shouts, pointing. "There's a gap in the armor!"
+
+
+
+Jeff adjusts his flight path, but the dragon is faster than he anticipated. It does a massive swipe through the air, talons extended. Jeff twists, his wings folding partially, but one talon catches his left wing's edge. Feathers scatter—some white, some now black.
+
+
+
+Pain lances through Jeff's wing. He drops several feet before recovering, his flight now slightly uneven. His eyes flicker, the orange glow intensifying, and more black feathers begin appearing among the white.
+
+
 
 He locks his double-jointed thumb into a specific configuration while keeping his middle finger locked. The tattoo on his stomach—the yellow outlined smiley face with the red tear drop—begins glowing. Dark energy and fire combine in his free hand, swirling together into a volatile sphere. With immense throwing force, he launches it directly at the dragon's wing joint.
 
@@ -195,55 +219,5 @@ The dragon's eye opens slightly, its vast body barely clinging to life.
 
 
 Jeff raises his hand, fingers beginning to form another configuration.
-
-
-
-Jeff's breathing slows. The black in the whites of his eyes begins to recede, color returning gradually. The red glow in his irises flickers.
-
-
-
-Jeff's hand lowers.
-
-
-
-Jeff's eyes return fully to glowing orange, the black receding from the whites of his eyes. His wings begin showing white feathers again among the black. Able to control his own body again, Jeff turns away from the dragon.
-
-
-
-"Jeff!"
-
-
-
-Alicia steps out from behind the rock formation, leaving the unconscious warrior safely concealed.
-
-
-
-Jeff's wings tremble. His eyes shift from glowing orange to glowing neon yellow, then begin to dim.
-
-
-
-Jeff's legs buckle. Alicia rushes forward, catching him before he falls.
-
-
-
-"I've got you," she says, supporting his weight. "I've got you."
-
-
-
-Jeff's eyes complete their return to non-glowing dark brown. His wings—now half white feathers, half black feathers—droop with exhaustion.
-
-
-
-"The warrior..." Jeff manages to say.
-
-
-
-"He's alive. Unconscious, but alive," Alicia assures him.
-
-
-
-The armored warrior groans from behind the rock formation. Alicia helps Jeff over to him, both of them exhausted...
-
-
 
 

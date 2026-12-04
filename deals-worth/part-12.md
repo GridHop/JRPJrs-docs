@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 12 of 21 (1,778 words)
+Part 12 of 21 (1,747 words)
+
+And then it lays out the terms, and it lays them out fast, the way you read the part of the contract nobody reads.
+
+
 
 Every universe runs on its own established laws, and everyone inside it experiences those laws as absolutely as Eric experiences gravity. Only a universe's creator can modify that universe's fundamental laws and systems, but can modify only until that creator's universe has completed being created by that creator at the worldbuilding domain, no creator is ever able to revisit the worldbuilding domain, and that means only one worldbuilding domain phase allows the creator to modify their own universe unless such modifications enable future modifications — still, it's one creator per universe, no exceptions, and a creator who walks into someone else's world is bound by that world's rules, with no privileges carried in. That last one applies to Eric's own universe too, once he's in it.
 
@@ -134,7 +138,7 @@ Everything in Eric goes still.
 
 
 
-"Amy signed a contract agreeing to contribute toward public simulation access, Sim-control gear hardware, and game features — quests, dungeons, temples, mazes, completion rewards. It also funds customized avatar creation, with each universe's parameters applying to the avatars made there".
+"Amy signed an optional add-on agreement, separate from the testing program. The program itself stays free. Through the add-on, she contributes toward public simulation access, Sim-control gear hardware, and game-like features — quests, dungeons, temples, mazes, completion rewards".
 
 
 
@@ -142,7 +146,7 @@ Everything in Eric goes still.
 
 
 
-"Before your surgery. She read every page first. She read the appendices, which almost nobody does".
+"The night before your surgery, after the main paperwork. She asked for it herself. She read every page first. She read the appendices, which almost nobody does".
 
 
 
@@ -154,7 +158,11 @@ Eric thinks about Amy in a vinyl chair at 3 a.m., reading appendices, funding "d
 
 
 
-"Her contributions also pay employees to control specialized attacker avatars. Those employees drive boss-class avatars that relentlessly assault every living, non-imaginary existence within their proximity. They wreak havoc. They pursue targets until simulated death. They choose their targets themselves, and they will continually attempt to prevent others from completing objectives. Those boss avatars will almost certainly never be available for non-employees to create or control".
+"One thing her contributions don't touch: the specialized attacker avatars. The VRC funds those through its own channels, entirely apart from anything any user signs — including the employees who control them. Those employees drive boss-class avatars that relentlessly assault every living, non-imaginary existence within their proximity. They wreak havoc. They pursue targets until simulated death. They choose their targets themselves, and they will continually attempt to prevent others from completing objectives. Those boss avatars will almost certainly never be available for non-employees to create or control".
+
+
+
+"The same funding pays for their customization. Every human who connects gets avatar customization as standard — anyone who needs an avatar to start out in a universe gets one, and each universe's parameters apply to the avatars made there. AGI don't customize theirs; an AGI's avatar stays modeled on the person whose data it was built from. The attacker avatars aren't bound by any universe's parameters. They're bound by one rule instead: every one of them can be defeated, through means that aren't ridiculously unfair. None of them is invincible. None of them is immortal".
 
 
 
@@ -223,17 +231,5 @@ Then the time zones. The simulation contains regions, rooms, and whole universes
 
 
 Eric lies there and feels the shape of something finally clicking into place — something that has been bothering him for hours.
-
-
-
-"That's why I never see it coming", he thinks. "Your voice. I kept thinking I was saying things without having thought about saying them. It never occurred to me that someone was talking to me until I was already halfway through hearing it. You make my mental voice speak to me, except I never spent any time figuring out how to word it. There's no run-up. So I never see it coming unless I'm already waiting for a reply, or unless I'm bracing for the fact that it can happen again at any time without warning".
-
-
-
-"Yes". Something almost like approval. "The mind cannot produce sound. But I can use your mental voice to do a non-audio imitation of the sound of anything or anyone, and you'll observe that imitation through your own imagination. Which is why I deliberately use an imitation of a very noticeably different voice than yours. If I used yours, you would eventually stop being able to tell which thoughts were which, and people who reach that point tend to stop being useful to talk to".
-
-
-
-"That's considerate".
 
 
