@@ -1,6 +1,6 @@
 # Info
 
-Part 19 of 24 (1,796 words)
+Part 19 of 24 (1,793 words)
 
 actually externalize into the shared world rather than what exists solely within their minds. A
 
@@ -162,19 +162,21 @@ that the accused did not commit it, intending to deceive those who receive the a
 
 later discovered that the accused did commit the theft. That discovery does not make the accuser’s
 
-conduct sincere. The accuser conveyed true information while attempting to deceive, and
+conduct sincere. The accuser conveyed true information in order to deceive, and anyone who took the
 
-accountability would attach to that deliberate deception, an act brought into the shared world, with
+accusation as sincere was deceived about the accuser’s own belief and grounds, though not about the
 
-the accuser’s belief and intent inferred from evidence such as earlier statements, messages,
+theft. Accountability would attach to that deliberate deception, an act brought into the shared
 
-admissions, or conduct, never from the private belief alone. Morally, the accuser lied, since lying
+world, with the accuser’s belief and intent inferred from evidence such as earlier statements,
 
-depends on belief and intent rather than on falsity. Legally, it is generally not perjury, which
+messages, admissions, or conduct, never from the private belief alone. Morally, the accuser lied,
 
-requires a false statement; but where impossibility is no defense to attempt, as in New York, it may
+since lying depends on belief and intent rather than on falsity. Legally, it is generally not
 
-be chargeable as attempted perjury.
+perjury, which requires a false statement; but where impossibility is no defense to attempt, as in
+
+New York, it may be chargeable as attempted perjury.
 
 
 
@@ -197,6 +199,42 @@ independent of the sincerity of its conveyer, but the truthfulness of one’s co
 independent of one’s sincerity. A person can convey a truth while attempting to deceive, just as a
 
 person can convey a falsehood without attempting to deceive.
+
+
+
+The same distinctions show up in everyday life. Suppose a group of young friends is hanging out near
+
+snacks that someone else set down. The owner notices that one of the snacks is missing and starts
+
+questioning the group. One boy assumes that one of his friends secretly took it and, to keep
+
+suspicion off that friend, points to someone else nearby and accuses them. It then turns out that
+
+the person he pointed to did take the snack. The boy’s accusation was accurate, but he had no
+
+grounds for it: the only thing pointing anywhere, his own assumption, pointed at his friend. He was
+
+not sincere, since he did not believe what he said, and his intent was to mislead the owner in order
+
+to shield his friend.
+
+
+
+The boy did not merely attempt to deceive. An assertion presents more than its content; it also
+
+presents the speaker as believing it and, usually, as having some basis for it. If the owner took
+
+the accusation at face value, the owner came to believe that the boy believed it and knew something,
+
+and both beliefs were false and were what the boy meant the owner to hold. The owner ended up with a
+
+true belief about who took the snack and was misled only about the boy, but that was enough:
+
+succeeding at any deceptive aspect of an act accomplishes deceit, even when it is only part of the
+
+outcome. Had the owner not believed him at all, nothing deceptive would have been accomplished; the
+
+boy would still have lied and acted deceitfully, but the deception would have been only attempted.
 
 
 
@@ -303,75 +341,5 @@ neural patterns are re-activated in the present, producing a current experience 
 
 
 D.2 Classicalization as the Bridge Mechanism
-
-
-
-Classicalization — the combination of decoherence, amplification, and causal continuity — is
-
-proposed as the physical bridge from microphysics to determinate experience. The mechanism works in
-
-three stages:
-
-
-
-First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
-
-effective classicality at the scale of neural dynamics. Second, amplification through biological
-
-signal cascades converts microscopic state distinctions into macroscopic, causally potent
-
-differences. Third, causal continuity ensures that experiential states are embedded in a continuous
-
-causal history, not isolated events.
-
-
-
-These three stages together produce the physical conditions under which determinate experiential
-
-states are possible. Decoherence does not by itself select which alternative is realized;
-
-determinate outcomes also require a single-outcome commitment. Classicalization does not provide an
-
-account of why there is experience at all (the ‘hard problem’ in Chalmers’s sense) but identifies
-
-the physical architecture necessary for the qualia-capable processes.
-
-
-
-D.3 Necessary Conditions for Qualia
-
-
-
-The following are proposed as necessary (not sufficient) conditions for a physical process to be a
-
-vehicle of qualia:
-
-
-
-1. Robust classical dynamics: the process must be sufficiently decohered that quantum interference
-
-   is negligible at the relevant scale.
-
-2. Organized integration: the process must integrate information across multiple degrees of freedom
-
-   in an organized, non-random way. (This condition is related to but not identical to IIT’s phi)
-
-3. Causal continuity: the process must be embedded in a continuous causal chain connecting it to
-
-   past states within M(σ). Isolated, causally disconnected events are not qualia-capable on this
-
-   account.
-
-4. Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
-
-   not the structure that a description or simulation represents. This condition excludes
-
-   represented structure as a locus of experience; it does not by itself exclude any physical
-
-   system, including the physical system carrying out a simulation.
-
-
-
-D.4 Domain-Relative Instantiation Criterion
 
 

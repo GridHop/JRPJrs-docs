@@ -184,12 +184,12 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 - [Part 16 HTML](info/part-16.html) · [Markdown](info/part-16.md) — 1,796 words
 - [Part 17 HTML](info/part-17.html) · [Markdown](info/part-17.md) — 1,787 words
 - [Part 18 HTML](info/part-18.html) · [Markdown](info/part-18.md) — 1,794 words
-- [Part 19 HTML](info/part-19.html) · [Markdown](info/part-19.md) — 1,796 words
-- [Part 20 HTML](info/part-20.html) · [Markdown](info/part-20.md) — 1,798 words
-- [Part 21 HTML](info/part-21.html) · [Markdown](info/part-21.md) — 1,800 words
-- [Part 22 HTML](info/part-22.html) · [Markdown](info/part-22.md) — 1,791 words
-- [Part 23 HTML](info/part-23.html) · [Markdown](info/part-23.md) — 1,789 words
-- [Part 24 HTML](info/part-24.html) · [Markdown](info/part-24.md) — 108 words
+- [Part 19 HTML](info/part-19.html) · [Markdown](info/part-19.md) — 1,793 words
+- [Part 20 HTML](info/part-20.html) · [Markdown](info/part-20.md) — 1,797 words
+- [Part 21 HTML](info/part-21.html) · [Markdown](info/part-21.md) — 1,798 words
+- [Part 22 HTML](info/part-22.html) · [Markdown](info/part-22.md) — 1,796 words
+- [Part 23 HTML](info/part-23.html) · [Markdown](info/part-23.md) — 1,766 words
+- [Part 24 HTML](info/part-24.html) · [Markdown](info/part-24.md) — 424 words
 
 ## More Info
 - [Contents](more-info/index.html) — 5 parts

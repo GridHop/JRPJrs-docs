@@ -1,6 +1,66 @@
 # Info
 
-Part 21 of 24 (1,800 words)
+Part 21 of 24 (1,798 words)
+
+substrate matters is supported.
+
+
+
+Where a Tension Might Arise
+
+
+
+If, instead, you are suggesting that the digital AI does have genuine qualia (wetness) but that
+
+those qualia are confined to the digital substrate, then the nondigital criterion would need to be
+
+revised. A dilemma: either it must allow that any computational process instantiating the right
+
+functional organization also instantiates qualia (functionalism), which it explicitly rejects, or it
+
+must articulate a principled distinction between “digital physical processes” and “nondigital
+
+physical processes” that still permits digital qualia. The latter is possible—e.g., one could say
+
+that all physical processes, digital or not, instantiate some intrinsic nature—but then the
+
+nondigital criterion would no longer be about digital vs. nondigital but about representational vs.
+
+nonrepresentational.
+
+
+
+Your analogy leans toward a representational reading: digital wetness is real for the digital system
+
+but does not extend beyond its own representational domain. We can treat the digital system’s
+
+“experience” as itself a representational state, not a primitive qualitative one. If the digital
+
+system were to have genuine qualia, it would be because its physical substrate (the transistors)
+
+instantiates them—and that would make the substrate itself the locus of qualia, in line with the
+
+emphasis on the present-edge physical process.
+
+
+
+Conclusion
+
+
+
+Your clarification makes the nondigital criterion more specific: substrate matters because the
+
+qualitative character of an experience is tied to the actual physical becoming of the system that
+
+has it. Digital rain cannot wet physical skin, and digital “experience of wetness” does not
+
+automatically become the same ontological kind as a nondigital experience, because the underlying
+
+physical processes are different. Whether a digital AI could have genuine qualia would then depend
+
+on whether its physical substrate (silicon, electrons) can instantiate the kind of integrated,
+
+classically resolved, causally continuous dynamics associated with consciousness—a question that
 
 remains open, but one that the nondigital criterion forces us to ask explicitly.
 
@@ -317,71 +377,3 @@ support within our current framework.
 
 
 At the same time, a lack of observation alone does not imply a violation of natural laws. Black
-
-holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
-
-mathematically before they were observed. Something unobserved today may be impossible,
-
-technologically inaccessible, extraordinarily rare, hidden behind observational limits, or simply
-
-undiscovered.
-
-
-
-Ultimately, mathematics defines a vast landscape of logically possible structures, while physics
-
-seeks to determine which portions of that landscape correspond to reality. The boundary between the
-
-mathematically possible and the physically possible is shaped by both empirical evidence and
-
-theoretical consistency, and that boundary can shift as scientific understanding advances. For that
-
-reason, a mathematical construct that does not currently correspond to anything observed is not
-
-automatically outside our universe’s natural laws - but neither does mathematical consistency alone
-
-guarantee physical possibility.
-
-
-
-Would any “progress regarding any new Science Physics-related
-
-discoveries/breakthroughs/frameworks/progress” have taken much longer without AI use?
-
-
-
-What ultimately gives rise to the subjective felt quality of emotion, and are those feelings
-
-emergent or non-emergent?
-
-
-
-May reality contain higher levels of organization (e.g., organized structure [e.g., hurricane
-
-comprised of molecules] comprised of quantum things) “beyond or too mathematically complex for”
-
-current humans’ grasping/tools, possibly even regarding universe-span?
-
-
-
-Is “all is one” incoherent when meaning “no existence of distinctions at all”, but “all is one” has
-
-coherence when meaning “there are varying aspects of ‘the one and only’ reality and that
-
-aforementioned reality has everything as its parts”?
-
-
-
-Can a human originate “a coherent consistent logic that is entirely different from
-
-Mathematics/English and does not align with any basis acquired via observation/experience acquired
-
-via our universe/reality” (genuine logical novelty from scratch)?
-
-
-
-Symbols don’t have to directly reference physical objects, the mind capable of generating and
-
-manipulating abstract symbols at all was/is itself shaped by existing in this universe. The
-
-abstraction being untethered doesn’t mean the mind performing it is. Whether mathematics itself is

@@ -1,6 +1,76 @@
 # Info
 
-Part 20 of 24 (1,798 words)
+Part 20 of 24 (1,797 words)
+
+Classicalization — the combination of decoherence, amplification, and causal continuity — is
+
+proposed as the physical bridge from microphysics to determinate experience. The mechanism works in
+
+three stages:
+
+
+
+First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+
+effective classicality at the scale of neural dynamics. Second, amplification through biological
+
+signal cascades converts microscopic state distinctions into macroscopic, causally potent
+
+differences. Third, causal continuity ensures that experiential states are embedded in a continuous
+
+causal history, not isolated events.
+
+
+
+These three stages together produce the physical conditions under which determinate experiential
+
+states are possible. Decoherence does not by itself select which alternative is realized;
+
+determinate outcomes also require a single-outcome commitment. Classicalization does not provide an
+
+account of why there is experience at all (the ‘hard problem’ in Chalmers’s sense) but identifies
+
+the physical architecture necessary for the qualia-capable processes.
+
+
+
+D.3 Necessary Conditions for Qualia
+
+
+
+The following are proposed as necessary (not sufficient) conditions for a physical process to be a
+
+vehicle of qualia:
+
+
+
+1. Robust classical dynamics: the process must be sufficiently decohered that quantum interference
+
+   is negligible at the relevant scale.
+
+2. Organized integration: the process must integrate information across multiple degrees of freedom
+
+   in an organized, non-random way. (This condition is related to but not identical to IIT’s phi)
+
+3. Causal continuity: the process must be embedded in a continuous causal chain connecting it to
+
+   past states within M(σ). Isolated, causally disconnected events are not qualia-capable on this
+
+   account.
+
+4. Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
+
+   not the structure that a description or simulation represents. This condition excludes
+
+   represented structure as a locus of experience; it does not by itself exclude any physical
+
+   system, including the physical system carrying out a simulation.
+
+
+
+D.4 Domain-Relative Instantiation Criterion
+
+
 
 Domain-relative instantiation criterion. It claims that representing a process is not the same as
 
@@ -283,63 +353,3 @@ So your analogy can be read as supporting the nondigital criterion: the digital 
 not “cross over” to the nondigital world precisely because it is a different ontological
 
 kind—representational rather than intrinsically physical. If we accept that, then the claim that
-
-substrate matters is supported.
-
-
-
-Where a Tension Might Arise
-
-
-
-If, instead, you are suggesting that the digital AI does have genuine qualia (wetness) but that
-
-those qualia are confined to the digital substrate, then the nondigital criterion would need to be
-
-revised. A dilemma: either it must allow that any computational process instantiating the right
-
-functional organization also instantiates qualia (functionalism), which it explicitly rejects, or it
-
-must articulate a principled distinction between “digital physical processes” and “nondigital
-
-physical processes” that still permits digital qualia. The latter is possible—e.g., one could say
-
-that all physical processes, digital or not, instantiate some intrinsic nature—but then the
-
-nondigital criterion would no longer be about digital vs. nondigital but about representational vs.
-
-nonrepresentational.
-
-
-
-Your analogy leans toward a representational reading: digital wetness is real for the digital system
-
-but does not extend beyond its own representational domain. We can treat the digital system’s
-
-“experience” as itself a representational state, not a primitive qualitative one. If the digital
-
-system were to have genuine qualia, it would be because its physical substrate (the transistors)
-
-instantiates them—and that would make the substrate itself the locus of qualia, in line with the
-
-emphasis on the present-edge physical process.
-
-
-
-Conclusion
-
-
-
-Your clarification makes the nondigital criterion more specific: substrate matters because the
-
-qualitative character of an experience is tied to the actual physical becoming of the system that
-
-has it. Digital rain cannot wet physical skin, and digital “experience of wetness” does not
-
-automatically become the same ontological kind as a nondigital experience, because the underlying
-
-physical processes are different. Whether a digital AI could have genuine qualia would then depend
-
-on whether its physical substrate (silicon, electrons) can instantiate the kind of integrated,
-
-classically resolved, causally continuous dynamics associated with consciousness—a question that

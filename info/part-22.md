@@ -1,6 +1,74 @@
 # Info
 
-Part 22 of 24 (1,791 words)
+Part 22 of 24 (1,796 words)
+
+holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
+
+mathematically before they were observed. Something unobserved today may be impossible,
+
+technologically inaccessible, extraordinarily rare, hidden behind observational limits, or simply
+
+undiscovered.
+
+
+
+Ultimately, mathematics defines a vast landscape of logically possible structures, while physics
+
+seeks to determine which portions of that landscape correspond to reality. The boundary between the
+
+mathematically possible and the physically possible is shaped by both empirical evidence and
+
+theoretical consistency, and that boundary can shift as scientific understanding advances. For that
+
+reason, a mathematical construct that does not currently correspond to anything observed is not
+
+automatically outside our universe’s natural laws - but neither does mathematical consistency alone
+
+guarantee physical possibility.
+
+
+
+Would any “progress regarding any new Science Physics-related
+
+discoveries/breakthroughs/frameworks/progress” have taken much longer without AI use?
+
+
+
+What ultimately gives rise to the subjective felt quality of emotion, and are those feelings
+
+emergent or non-emergent?
+
+
+
+May reality contain higher levels of organization (e.g., organized structure [e.g., hurricane
+
+comprised of molecules] comprised of quantum things) “beyond or too mathematically complex for”
+
+current humans’ grasping/tools, possibly even regarding universe-span?
+
+
+
+Is “all is one” incoherent when meaning “no existence of distinctions at all”, but “all is one” has
+
+coherence when meaning “there are varying aspects of ‘the one and only’ reality and that
+
+aforementioned reality has everything as its parts”?
+
+
+
+Can a human originate “a coherent consistent logic that is entirely different from
+
+Mathematics/English and does not align with any basis acquired via observation/experience acquired
+
+via our universe/reality” (genuine logical novelty from scratch)?
+
+
+
+Symbols don’t have to directly reference physical objects, the mind capable of generating and
+
+manipulating abstract symbols at all was/is itself shaped by existing in this universe. The
+
+abstraction being untethered doesn’t mean the mind performing it is. Whether mathematics itself is
 
 independent of reality is a separate philosophical question from whether humans can originate
 
@@ -303,55 +371,3 @@ design, style consistency in LLMs/generative AI, and enabling diverse “AI pers
 
 
 I think that such would create stylistic variation. Two AIs using different template libraries,
-
-different weighting rules, or different selection criteria could appear to have noticeably different
-
-personalities or communication styles even if their underlying reasoning system were identical.
-
-
-
-I think that such would definitely enable many different AI styles. It would not necessarily create
-
-fundamentally different intelligences unless the style-selection mechanism also influences
-
-reasoning, priorities, interpretation, planning, or decision-making rather than merely wording and
-
-presentation. “Different clothes on the same mind” gives different styles, while changing how the
-
-system interprets and responds to situations can begin to produce what people might regard as
-
-different Ais.
-
-
-
-Lightweight adapters (LoRA/PEFT) (cheap, and this is a real answer to one of your questions). This
-
-tier is feasible. Instead of retraining a whole model per AI, you freeze the giant base and train a
-
-tiny adapter — often well under 1% of the parameters — on each AI’s specific data. A LoRA for a 7–8B
-
-model can be trained for low single-digit dollars to low tens of dollars on rented GPU time, and the
-
-adapter file is megabytes, not gigabytes. You can host one base model in memory and hot-swap
-
-hundreds or thousands of adapters against it. That is, concretely, financially feasible
-
-mass-production of weight-level-distinct AIs. Each adapter is a real, persistent “upbringing” baked
-
-into parameters while sharing the expensive base. This is the sweet spot the economics actually
-
-allow today.
-
-
-
-Does each form of a human’s non-mental effort count as one of that human’s doings? What about “a
-
-human’s audibly speaking”?
-
-
-
-Hypothetically, if a BCI feeds custom signals to the brain but the signals are solely based on an
-
-external surveillance electronic device-camera that records the external world in real time and the
-
-brain receives “live streams of that camera’s data in real time” converted into brain signals for
