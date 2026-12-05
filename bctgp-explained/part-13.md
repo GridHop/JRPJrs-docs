@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 67 (1,796 words)
+Part 13 of 68 (1,796 words)
 
 time. What does not follow from equality of σ is equality of proper time, which differs between
 

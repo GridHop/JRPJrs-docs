@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 67 (1,800 words)
+Part 08 of 68 (1,800 words)
 
 closed timelike curves and laws that allow them. The two views therefore do not make the same claim
 

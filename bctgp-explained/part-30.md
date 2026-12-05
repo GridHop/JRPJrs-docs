@@ -1,6 +1,248 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 30 of 67 (1,788 words)
+Part 30 of 68 (1,789 words)
+
+framework, not an independent finding. The substantive assumption is that the universe is closed, so
+
+that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
+
+preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
+
+consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q4. Dynamics, Ontology, and the Complete State
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q4.1 The Generative Law
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
+
+denoting the successor of σ. The discrete index is used in Part VI because every statement about it
+
+can be proved by finite induction; §9 gives the continuous-time form and states how the two are
+
+related.
+
+
+
+Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
+
+unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
+
+{F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
+
+countable, and its elements are called transition events.
+
+
+
+Definition 4.2 (Generative kernel). For a normalized Ψ_σ ∈ H_{phys}, the transition to σ′ is the
+
+random pair (k, Ψ_{σ′}) with
+
+
+
+        Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
+
+
+
+The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
+
+Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
+
+e^{iθ} Ψ.
+
+
+
+A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
+
+Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
+
+Ψ_{σ₀}‖².
+
+
+
+Branching reading (Postulate 6). The kernel samples the event that continues the present branch
+
+domain. Under Postulate 6 (Parts I–IV, §5.5), every other event k with Pr(k | Ψ_σ) > 0 is also
+
+realized, as the first event of a new branch domain whose first state is F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
+
+The kernel, the probabilities, and every definition and theorem below concern a single branch domain
+
+and hold for each; a history of length n is the sequence of events along one domain’s lineage.
+
+
+
+Q4.2 Primitive Ontology: What Exists at a Stage
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic outcome label is not by itself an ontology. The following reading states what the
+
+formalism is taken to represent.
+
+
+
+Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
+
+
+
+    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
+
+    probabilities of all future events, but it is not itself material stuff located in space; it is
+
+    a holistic state of the relational degrees of freedom;
+
+
+
+    (ii) the present world’s past-tensed profile L_σ (§4.4);
+
+
+
+    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
+
+    a primitive nomic aspect of the present world: not a further existent alongside the present, and
+
+    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
+
+    the law only because the formalism separates a state from the law applied to it; that separation
+
+    is formal, not a second ontological ingredient.
+
+
+
+The material ontology consists of transition events. A transition event is a primitive occurrence:
+
+something that happens, once, in the generation of a stage from its predecessor. When it occurs it
+
+is part of the generating present; at every later stage it is something that was the case, recorded
+
+in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
+
+pointer points, are patterns of transition events.
+
+
+
+This is the flash ontology of GRW-type theories, with the wave function read realistically as part
+
+of the present physical state. An alternative reading treats the wave function as nomological, so
+
+that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
+
+(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
+
+every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
+
+present physical state governing successor generation (C-f).
+
+
+
+Q4.3 Primitive Events Versus Sharp Relational Properties
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each transition event k has an associated effect
+
+
+
+        E_k = F_k† F_k,
+
+
+
+which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |
+
+Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect is part
+
+of the law. The event is an additional fact: that, of all the events the law made possible, this one
+
+occurred in this branch domain and continues it. That additional fact is what single-outcome realism
+
+(C-d) asserts and what Everettian ontology denies. Under Postulate 6 the other possible events also
+
+occur, each in a branch domain of its own, so the additional fact concerns which event continues the
+
+domain, not which events are generated at all.
+
+
+
+In particular, an event concerning a relational quantity need not be the possession of a sharp value
+
+of that quantity. In the model of Part VII, an event (i, j, d) is a flash centered on the separation
+
+d between particles i and j, with finite width s. Its occurrence does not make the proposition “the
+
+separation of i and j is d” true.
+
+
+
+Proposition 4.4 (Finite-width events do not create sharp values). Let F_k = Σ_r c_k(r) P(r) where
+
+{P(r)} is a complete family of orthogonal invariant projectors and c_k(r) ≠ 0 for every r. If,
+
+before the event, W Ψ_σ is not an eigenvector of a given P(r), then after the event Ψ_{σ′} is not an
+
+eigenvector of P(r) either.
+
+
+
+Proof. Since F_k is diagonal in the decomposition {P(r)} with nonzero coefficients, P(r′) Ψ_{σ′} ∝
+
+c_k(r′) P(r′) W Ψ_σ is nonzero exactly when P(r′) W Ψ_σ is nonzero. The set of r′ with nonzero
+
+component is therefore unchanged by the event, and a vector is an eigenvector of P(r) (with
+
+eigenvalue 1 or 0) exactly when that set is {r} or omits r. □
+
+
+
+So in the finite-width model the event is a Tier 1 fact, while the sharp-value proposition about
+
+separation remains without a determinate value (Tier 3 of §5.1). The sharp limit s → 0, in which
+
+c_k(r) vanishes for r ≠ d, is the special case in which an event does produce a sharp value. This
+
+distinction answers the objection that a flash ontology merely renames a measurement outcome: the
+
+event is not the readout of a pre-existing value, and not the acquisition of a sharp one, but a
+
+primitive occurrence whose probability the law fixes.
+
+
+
+Q4.4 The Complete Ontological State and the Truth Profile
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 4.5 (Complete ontological state). The complete ontological state at stage σ is
+
+
+
+        Ω_σ = (S_σ, L_σ),
+
+
+
+where S_σ = [Ψ_σ] is the ray of the perspective-neutral state, and L_σ, the Lucretian truth profile,
+
+is a set of past-tensed propositions of two kinds:
+
+
 
     Had(σ″, [Ψ_{σ″}]), read “at stage σ″ the state was [Ψ_{σ″}]”, for σ″ < σ;
 
@@ -119,219 +361,5 @@ truth profile
 
 
 The admissible truth profiles and admissible complete states at stage σ_n are
-
-
-
-        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
-
-
-
-Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
-
-to ℒ_n if and only if all of the following hold:
-
-
-
-    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
-
-    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
-
-    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
-
-
-
-    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
-
-    form Had(σ_{m−1} → σ_m, k).
-
-
-
-    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
-
-    the form Had(σ_m, [Ψ]).
-
-
-
-    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
-
-
-
-    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and
-
-    Had(σ_{m−1} → σ_m, k), then F_k W Ψ ≠ 0 and the state proposition for σ_m is Had(σ_m, [F_k W
-
-    Ψ]); and, for the last event k_n, F_{kₙ} W Ψ ≠ 0 where [Ψ] is the state recorded for σ_{n−1}.
-
-
-
-    (e) *Past-stage restriction.* Every state proposition in L is indexed to a past stage σ_m with 0
-
-    ≤ m ≤ n−1, and every transition proposition is indexed to a transition σ_{m−1} → σ_m with 1 ≤ m
-
-    ≤ n. Thus L contains no state proposition about the present stage σ_n and no proposition of
-
-    either kind about any later stage.
-
-
-
-When these hold, the history ω with L = L(ω) is unique. Moreover, admissible profiles are nested: if
-
-ω ∈ ℋ_n and ω|m is its initial segment of length m ≤ n, then L(ω|m) ⊆ L(ω).
-
-
-
-Proof. (⇒) Each condition holds by construction of L(ω) and the definition of ℋ_n. (⇐) By (a),
-
-reading off the event proposition for each transition gives a unique sequence ω = (k_1, …, k_n). By
-
-(c) and (d), induction on m shows that the state proposition for σ_m is Had(σ_m, [Ψ_m(ω)]) and that
-
-each factor of Pr(ω | Ψ_{σ₀}) is nonzero, so ω ∈ ℋ_n. By (o), every element of L is a state or
-
-transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
-
-its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
-
-exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
-
-ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
-
-defining L(ω). □
-
-
-
-Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
-
-permitted forms only, exactly one realized event per transition, state propositions only about past
-
-stages and consistent with the law, no incompatible state assignments, preservation of acquired
-
-truths, and no claim that an unrealized future event has occurred. The restriction of state
-
-propositions to past stages matters: the present state is part of S, not of the past-tensed profile
-
-L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
-
-other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
-
-consistent interpretation of the model’s realized histories. It does not establish that Lucretian
-
-properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
-
-coherent.
-
-
-
-Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
-
-= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
-
-
-
-Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
-
-
-
-Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
-
-denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
-
-a random variable. Then for every admissible Ω_σ,
-
-
-
-        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
-
-
-
-Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
-
-on the preceding state (Proposition 4.9); the full trajectory measure is determined by its finite
-
-segments. □
-
-
-
-The measure in Corollary 4.10 is a probability measure over possible continuations of the present
-
-state. Defining it does not presuppose that any future trajectory exists: exactly one continuation
-
-becomes actual in each branch domain, event by event, as the corresponding transitions occur; under
-
-Postulate 6, every other continuation with nonzero probability becomes actual in a branch domain of
-
-its own.
-
-
-
-Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
-
-past being ontologically definite (L is determinate), the past being recoverable from present
-
-physical information (a matter of what S encodes, §5.5), and the past having further causal
-
-influence (it has none beyond what S carries). The first does not entail either of the others. L is
-
-part of the complete ontology but not a dynamical variable, so generability’s restriction on
-
-enlarging the state space (C-f) is not triggered: L does not enlarge the space on which the law
-
-acts.
-
-
-
-Proposition 4.11 (Accuracy). For n ≥ 1 and ω ∈ ℋ_n, the present state is fixed by the two most
-
-recent entries of L(ω) together with the law: if Had(σ_{n−1}, [Ψ]) and Had(σ_{n−1} → σ_n, k) belong
-
-to L(ω), then S_{σₙ} = [F_k W Ψ]. At the initial stage σ_0, L is empty and S_{σ₀} is an initial
-
-condition not fixed by L.
-
-
-
-Proof. Definitions 4.2 and 4.6. □
-
-
-
-Proposition 4.11 is a consistency condition, not a dependence of the dynamics on L. Both S_{σₙ} and
-
-ΔL are outputs of the same transition, and L does not select k. Reconstructing S from L uses the
-
-law; reconstructing earlier states uses the initial-state entry Had(σ_0, [Ψ_{σ₀}]) as well.
-
-
-
-The non-supervenience thesis (C-c) says that a present state does not fix its past. Under presentism
-
-the initial stage is a past stage like any other, so the past includes the initial state. Two senses
-
-of non-supervenience should therefore be distinguished. The weak sense fixes the initial state and
-
-asks whether different event sequences can end in the same present. The strong sense asks whether
-
-the present state fixes the complete past, including the initial state.
-
-
-
-Proposition 4.12 (Strong non-supervenience for invertible laws). Suppose W is unitary and every F_k
-
-is invertible on H_{phys}. Then for every n ≥ 1, every present ray [Φ] in H_{phys}, and every
-
-sequence ω ∈ 𝒦^n, there is exactly one initial ray [Ψ_{σ₀}], depending on ω, from which ω has
-
-nonzero probability and ends at [Φ]. Consequently, across possible initial conditions, every present
-
-ray can be reached along every finite event sequence, and the complete past, including the initial
-
-condition, is not a function of the present state. The proposition does not assert that a single
-
-fixed initial state reaches a given present ray along every event sequence.
 
 

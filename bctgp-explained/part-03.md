@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 67 (1,800 words)
+Part 03 of 68 (1,800 words)
 
 3.2 Flow, Asymmetry, and the Generated Present
 

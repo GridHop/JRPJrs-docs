@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 67 (1,792 words)
+Part 12 of 68 (1,792 words)
 
 Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
 

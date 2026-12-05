@@ -1,6 +1,314 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 67 (1,789 words)
+Part 60 of 68 (1,798 words)
+
+CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
+
+experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
+
+the first but leaves the second partially open.
+
+
+
+The framework establishes that qualia occur only in ongoing, causally continuous physical processes
+
+located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
+
+(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
+
+not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
+
+why a given neural pattern corresponds to the experience of red rather than blue).
+
+
+
+D.6.1 Scope of the Mapping Claim
+
+
+
+CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
+
+problem. Its contribution is more limited.
+
+
+
+The framework proposes:
+
+
+
+    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
+
+
+
+    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
+
+    continuity, and classicalized dynamics);
+
+
+
+    (c) constraints on acceptable bridge theories.
+
+
+
+The framework does not derive a unique mapping from physical states to phenomenal states. Such a
+
+mapping would require additional psychophysical principles beyond those supplied by the current CTGP
+
+formalism.
+
+
+
+Consequently, CTGP should be understood as providing an ontological framework within which a
+
+consciousness theory might operate, rather than as a complete theory of consciousness itself.
+
+
+
+D.7 Empirical Implications
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP's account of qualia generates several empirical implications, distinguishing it from purely
+
+abstract philosophy-of-mind positions:
+
+
+
+• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
+
+  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are
+
+  incompatible with CTGP's classicalization requirement.
+
+• Substrate signatures: if the physically instantiated criterion is correct, there should in
+
+  principle be signatures distinguishing genuinely qualia-capable processes from digital
+
+  simulations, even when they are functionally equivalent. Identifying such signatures is a research
+
+  program, not a settled result.
+
+• Memory as re-instantiation: CTGP suggests that memory recovery is best understood as re-
+
+  instantiation of patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the
+
+  empirical finding of memory reconsolidation — the fact that recalled memories are transiently
+
+  labile and can be modified by conditions at the time of recall.
+
+
+
+D.8 Pause Argument and Process Continuity
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A system whose physical processes are intermittently halted and resumed may report uninterrupted
+
+subjective continuity. From its internal perspective the process may appear continuous even though
+
+the underlying physical process is discontinuous. This suggests that experienced continuity does not
+
+strictly track uninterrupted physical process continuity.
+
+
+
+Within CTGP, this distinction is taken to support the view that the physical instantiation of
+
+processes—rather than their abstract functional structure alone—plays a role in determining whether
+
+experience occurs. The framework does not claim that all paused systems lack experience; instead,
+
+the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
+
+nature of a process’s physical unfolding, including its causal continuity, may be relevant to
+
+whether it is associated with experience.
+
+
+
+D.9 Process Continuity vs. Experienced Continuity
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This section contrasts process continuity with experienced continuity. A thought experiment in which
+
+a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
+
+guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
+
+arise from representational mechanisms even when physical becoming is intermittent.
+
+
+
+CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
+
+present edge Σ_σ—may be required for processes to be associated with experience. This argument does
+
+not prove that paused systems lack experience; rather, it underscores the open question of how the
+
+continuity of physical processes relates to phenomenal experience.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
+
+----------------------------------------------------------------------------------------------------
+
+
+
+SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
+
+Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
+
+is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
+
+block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
+
+law be generable from the present (§12.2). The role of the supernova here is narrower and still
+
+worth filling: it shows that CTGP’s account of access to the past — never retrieval, only
+
+inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.
+
+
+
+E.1 Distant Is Not the Same as Spacelike
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This distinction is stated first, because every confusion about the case descends from conflating
+
+the two. The interval between two events is not classified by spatial distance alone. A signal that
+
+crosses between them disqualifies the pair from being spacelike, however far apart they are.
+
+
+
+Pair of events                  | Interval                        | Significance for CTGP
+
+--------------------------------+---------------------------------+---------------------------------
+
+Collapse → photon detection     | Null                            | Ordinary causal propagation
+
+(1987)                          |                                 |
+
+
+
+Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
+
+                                | (ultrarelativistic; strictly    |
+
+                                | timelike, since neutrinos are   |
+
+                                | massive)                        |
+
+
+
+Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
+
+Earth-state                     |                                 | “contemporaneous”
+
+
+
+1987 detection → Earth now      | Timelike                        | Ordinary causal succession
+
+
+
+Table E.1. Interval classification of the event pairs relevant to SN1987A.
+
+
+
+The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
+
+inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
+
+simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
+
+with us; §E.5 concerns that pair alone.
+
+
+
+E.2 The Event in CTGP’s Tenses
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
+
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
+
+hours.
+
+
+
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
+
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
+
+out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
+
+indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
+
+description is as follows.
+
+
+
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
+
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
+
+  field configurations, in unbroken causal continuity.
+
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
+
+  present-state field whose organization is a lawful transformation of the organization the source
+
+  had when the source was present.
+
+• There is no retrieval across time. There is only inheritance within the present.
+
+
+
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
+
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
+
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+
+point does a photon carry a preserved fragment of the source stage forward as an existing past
+
+object.
+
+
+
+E.3 The Event’s Reality Did Not Depend on Being Observed
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The independence of the event from its observation is CTGP-consistent: the collapse was a generative
+
+stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
+
+channels, emitted under different source conditions, arrived in the order and with the separation
+
+that source physics dictates. An observation-constituted event would owe no such debt to stellar-
+
+interior physics that had, on that view, never occurred.
+
+
 
 The claim that distant events are not real until observed is not a position any serious
 
@@ -119,261 +427,3 @@ division drawn above.
 
 
 CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
-
-cosmological time fixes which stages are co-present, and in our universe it approximately coincides
-
-with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
-
-does not select the foliation, and it could not. Presenting it as doing so would invite a
-
-circularity objection against something the framework already supplies independently.
-
-
-
-E.5.3 The Placement
-
-
-
-The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
-
-approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
-
-peculiar velocity and the relevant gravitational potential differences are small; cosmological time
-
-is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
-
-
-
-One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
-
-a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
-
-is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
-
-asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
-
-to, and that is a claim about the foliation. The figure also carries an observational spread of a
-
-few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova (Panagia
-
-1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc (Pietrzyński et al.
-
-2019), corresponds to about 162,000 light-years. None of the argument turns on which value is
-
-correct.
-
-
-
-The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
-
-relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
-
-subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
-
-and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
-
-which CTGP points, not a coincidence.
-
-
-
-It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
-
-terrestrial history falling well within the span of anatomically modern humans in Africa. This is
-
-co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
-
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
-
-generative stage.
-
-
-
-E.6 Against Retrofitting
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
-
-detection was constrained by conditions at the source stage, whose consequences propagated through
-
-an unbroken chain of lawful transformations, with no point at which the chain could have been
-
-inserted after the fact. The present inherited the causal consequences of the past; it did not
-
-author them.
-
-
-
-E.7 What SN1987A Bears On
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Claim                                        | Does SN1987A bear on it?
-
----------------------------------------------+------------------------------------------------------
-
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
-
-                                             | determinate σ-placement is incompatible with a purely
-
-                                             | local-bubble ontology.
-
-
-
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
-
-
-
-“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
-
-                                             | low value.
-
-
-
-“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
-
-                                             | cross-validating given a foliation; the case cannot
-
-                                             | select the foliation.
-
-
-
-“The block universe is false”                | No. Nothing here discriminates between CTGP and
-
-                                             | eternalism.
-
-
-
-Table E.2. The bearing of SN1987A on claims about time and co-presence.
-
-
-
-E.8 Summary
-
-~~~~~~~~~~~
-
-
-
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
-
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
-
-stage; those messengers propagated as present-state configurations through every intervening stage;
-
-and their present organization is structured enough that the source stage can be reconstructed from
-
-it, consistently across independent channels. That a co-present terrestrial stage existed follows
-
-from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
-
-time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
-
-supernova does not.
-
-
-
-The past is gone. Its consequences are here, organized well enough to read — and the reading is
-
-nearly independent of reference frame, because we are nearly comoving.
-
-
-
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
-
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
-
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
-
-the objection that the framework reads its own ontology into evidence that does not select for it.
-
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
-
-harder to dislodge.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QA. Frame-Relative Forms in the Ring Model
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
-
-(p, q) = (a−c, b−c).
-
-
-
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
-
----------------------+---------------------+---------------------+--------------------
-
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
-
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
-
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
-
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
-
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
-
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
-
-
-
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
-
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
-
-
-
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
-
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QB. Verification Script and Output
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The following Python script builds the model of Part VII in the kinematical space, constructs the
-
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
-
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
-
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
-
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
-
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
-
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
-
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
-
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
-
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
-
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
-
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
-
-collapse at C (Proposition 13.12, Corollary 13.14).
-
-
-
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced

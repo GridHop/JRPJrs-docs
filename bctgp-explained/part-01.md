@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 67 (1,787 words)
+Part 01 of 68 (1,800 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -150,17 +150,19 @@ confirmation of BCTGP.
 
 BCTGP and single-domain CTGP are likewise observationally equivalent: the law of records along any
 
-domain’s main line is the single-domain law, and no record in one domain bears on another. The
+domain’s main line is the single-domain law, branch weights reproduce the single-domain probability
 
-branching thesis is therefore not testable on its own, while the generative law it relies on is
+of every pattern of records, and no record in one domain bears on another. The branching thesis is
 
-exposed to collapse-model experiments that continue to narrow its parameters. Without Postulate 6,
+therefore not testable on its own, while the generative law it relies on is exposed to
 
-the framework reduces exactly to single-domain CTGP. BCTGP is offered as a coherent branching
+collapse-model experiments that continue to narrow its parameters. Without Postulate 6, the
 
-presentism that preserves the Einstein equations, with its one distinctive cost stated plainly: the
+framework reduces exactly to single-domain CTGP. BCTGP is offered as a coherent branching presentism
 
-alternative branch domains it posits make no difference to any record within any domain.
+that preserves the Einstein equations, with its one distinctive cost stated plainly: the alternative
+
+branch domains it posits make no difference to any record within any domain.
 
 
 
@@ -228,7 +230,7 @@ of branch domains, whose present is the union of all domains’ stages at one va
 
 time. Without Postulate 6 the framework reduces to single-domain CTGP, with which BCTGP is
 
-observationally equivalent (Corollary 17.32).
+observationally equivalent (Corollary 17.32; Proposition 17.36).
 
 
 

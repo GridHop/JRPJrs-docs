@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 67 (1,799 words)
+Part 07 of 68 (1,799 words)
 
 structure, not the continued existence of earlier states.
 

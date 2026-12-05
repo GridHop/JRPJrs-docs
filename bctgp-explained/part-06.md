@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 67 (1,794 words)
+Part 06 of 68 (1,794 words)
 
 geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
 

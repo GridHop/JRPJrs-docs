@@ -1,6 +1,114 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 67 (1,797 words)
+Part 21 of 68 (1,788 words)
+
+alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
+
+artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
+
+respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
+
+cosmological time is preserved by isometries (Proposition 17.8).
+
+
+
+Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
+
+
+
+Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
+
+identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
+
+through the requirement that physical law be generable from the present, which can be refuted
+
+(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
+
+(Appendix D).
+
+
+
+Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
+
+σ? This threatens an infinite regress of meta-laws.
+
+
+
+Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
+
+structure, and explanatory chains may terminate in primitives without contradiction, as causal set
+
+theory terminates at the partial order. The point is formalized by the Generative Minimality
+
+Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
+
+
+
+Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
+
+does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
+
+claimed to be emergent.
+
+
+
+Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
+
+stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
+
+manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
+
+with the same status GR occupies within quantum gravity.
+
+
+
+Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
+
+foliation fails, and with it the generated present.
+
+
+
+Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
+
+curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
+
+admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
+
+the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
+
+idealizations that break down before the chronology-violating region is reached (§9.5). The
+
+restriction is therefore physically motivated, and a confirmed observation of chronology violation
+
+would falsify the framework (§12.3).
+
+
+
+Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
+
+perspective within the block.
+
+
+
+Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
+
+as a representational illusion — a feature of how observers inside the block model their situation,
+
+not of how things are. CTGP rejects this on the grounds developed in §§2.2 and 3: structure alone
+
+does not amount to experience, and the felt asymmetry between past and future is a positive
+
+constraint on ontology. The worldline perspective is descriptive and cannot say why any part of a
+
+static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
+
+processes, causal continuity, classicalization — within which that question can be posed (Appendix
+
+D).
+
+
+
+Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
 
 event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
 
@@ -144,11 +252,11 @@ exists on the shared stage persists in every domain the branching generates, as 
 
 whose versions are numerically distinct (§5.2.3); a version begins at a branching, but no person
 
-does. The age of a domain is therefore not the age of anyone in it. Questions about the fraction of
+does. The age of a domain is therefore not the age of anyone in it. Nor is a domain’s age a feature
 
-domains or versions with a given property also require a measure over the tree, and BCTGP makes no
+of its lineage history, so branch weight does not settle it and no record bears on it; BCTGP makes
 
-claims of typicality across domains (§12.6).
+no claims of typicality about it (§12.6).
 
 
 
@@ -223,89 +331,5 @@ that is tested only through the generability constraint (§12.2).
 14.1 The Cosmic Microwave Background as Causal Record
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The cosmic microwave background (CMB) is the most precisely characterized causal record in
-
-observational cosmology. The thermal photons constituting the CMB were last scattered at the surface
-
-of last scattering approximately 380,000 years after the Big Bang, when the plasma of the early
-
-universe recombined and became transparent. The anisotropies in the CMB temperature field — density
-
-fluctuations at the level of one part in 100,000 — encode information about the baryon-photon plasma
-
-at that epoch. The radiation that carries them has existed at every intervening stage as a present
-
-field configuration, redshifted by cosmic expansion, and is observed on the present hypersurface
-
-Σ_σ. Within CTGP, the CMB is not merely a probe of the past; it is literally a physical record
-
-embedded in the present state. The past hypersurfaces at which last scattering occurred no longer
-
-exist as independently real spacetime regions — they are encoded causally in the radiation field now
-
-permeating the universe. The temperature map of the CMB is the universe’s causal receipt for the
-
-events of its first 380,000 years.
-
-
-
-14.1.1 The 21 cm Hydrogen Line: The Volumetric Causal Archive
-
-
-
-While the CMB provides a single, high-fidelity causal surface from the recombination epoch, the 21cm
-
-hyperfine transition line of neutral hydrogen (λ = 21.106 cm, ν = 1420.405 MHz) offers a uniquely
-
-powerful extension of CTGP’s causal continuity thesis and constitutes the most extensive known
-
-physical realization of Postulate 4 (Persistence Through Causal Continuity and Records). Before
-
-cosmic reionization (z ≳ 6), neutral hydrogen filled the intergalactic medium, the diffuse cosmic
-
-web between the first luminous structures; afterward it resides mainly in and around galaxies, where
-
-it serves as a tracer of the large-scale matter distribution. Across both epochs it provides a
-
-three-dimensional screen for mapping causal structure. The logical structure is precisely that
-
-demanded by CTGP’s ontology: the signal exists now; the emitting hydrogen existed earlier; the
-
-earlier state itself no longer exists as an independently real spacetime region under CTGP; what
-
-remains is not the earlier organization itself but its physical consequences, carried by the present
-
-configuration, one subset of which functions as a causal record. On CTGP’s reading this is a direct
-
-physical instance of Postulate 4 rather than an analogy to it, although, as with every record in
-
-this section, the same facts are equally available on a block reading. Within the CTGP framework,
-
-this signal is therefore not merely a probe of distant structure; it is a present-day physical
-
-encoding of the universe’s own generative history, tying the framework’s ontology, its treatment of
-
-the past, and the signal-based structure of causal records together in a particularly coherent way.
-
-
-
-Temporal layering: the observed frequency of the 21 cm line is redshifted (ν_{obs} = ν_{rest}/(1 +
-
-z)). A radio telescope observing across a continuous band (for example 50–200 MHz) is not observing
-
-different spatial locations but present radiation carrying information about different stages
-
-represented in M(σ): lower frequencies correspond to higher z, and hence to earlier stages Σ_σ.
-
-Whereas the CMB is a single two-dimensional surface (z ≈ 1100), 21 cm tomography can in principle
-
-reconstruct the neutral hydrogen distribution across the generated history from z ≈ 0 to z ≈ 200,
-
-providing a spatially resolved causal archive of how baryonic matter developed under gravitational
-
-collapse.
 
 

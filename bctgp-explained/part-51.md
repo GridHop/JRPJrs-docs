@@ -1,6 +1,202 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 51 of 67 (1,790 words)
+Part 51 of 68 (1,796 words)
+
+    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
+
+    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
+
+
+
+    (iii) A clock-conditional description is a description of the rest of the world conditioned on
+
+    the readings of a chosen clock.
+
+
+
+CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
+
+instantiated information about a process, in the sense of the signal-based epistemology of Palin
+
+(2026a), not automatically the fundamental ordering of existence.
+
+
+
+Q14.3 A Worked Model With Imperfect Clocks
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
+
+Part VI whose physical state includes one or more clock subsystems.
+
+
+
+    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
+
+    events is fixed by the law and the complete initial state. Describing those events relative to
+
+    one clock rather than another changes no event label, no stage, and no probability.
+
+
+
+    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
+
+    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
+
+    repeated reading means that the clock fails to distinguish two stages, not that generation has
+
+    reversed.
+
+
+
+    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
+
+    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
+
+    value, although the event and its stage are determinate. For example, a counter prepared in an
+
+    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
+
+    each with probability 1/2, at stage n.
+
+
+
+    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
+
+    are recorded at successive events, the later event can carry an earlier reading. Consider a
+
+    drifting quantum-walk clock on a ring of 32 sites, which advances one site per stage on average
+
+    under the one-step propagator S exp(−i θ (S + S†)) with θ = 0.9. Because a ring has no intrinsic
+
+    linear order, comparing two readings requires a convention: the displacement between consecutive
+
+    readings r_1 and r_2 is the representative m of r_2 − r_1 modulo 32 in {−15, …, 16}, and the
+
+    second reading counts as lower when m < 0 and as equal when m = 0. Assume that each event
+
+    records the clock’s reading by a projective measurement of its position, so that the first
+
+    recording leaves the clock in a definite position state, and that exactly one stage transition
+
+    separates two consecutive recordings. Then, conditional on the first recorded reading, the exact
+
+    probabilities on the 32-site ring are P(m < 0) = 0.104042655 and P(m = 0) = 0.338161965, to nine
+
+    decimal places. They agree to better than 10⁻¹² with the infinite-lattice expressions (1 −
+
+    J_0(1.8)² − 2 J_1(1.8)²)/2 and J_1(1.8)², where J_n are Bessel functions. By translation
+
+    invariance these values do not depend on the first reading. Displacements of eight or more sites
+
+    have total probability below 10⁻⁸, so any comparison convention that agrees with this one on
+
+    displacements of fewer than eight sites gives the same values to that accuracy. The values do
+
+    depend on the preparation and recording procedure: a clock not recorded at the first event, an
+
+    unsharp recording, or a comparison across more than one transition gives different values.
+
+
+
+Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present
+
+state as input; the choice of a subsystem as clock for purposes of description is not an input to
+
+the law. If a clock interacts with the system, event probabilities depend on the clock’s physical
+
+state, but that is a dependence on the present physical state, not on the choice of description. (b)
+
+and (c) follow from the definitions. (d) The first recording projects the clock onto a position
+
+eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated
+
+propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on
+
+the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the
+
+ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all
+
+displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)
+
+with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice
+
+values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives
+
+Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0
+
+gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site
+
+propagator. The computation is item 16 of Appendix B. □
+
+
+
+Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
+
+model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that
+
+clock-relative localization and ordering can differ from generative order without contradiction. It
+
+does not derive a definite generative order from clock-neutral data. That is the task of
+
+§§14.4–14.6.
+
+
+
+Q14.4 A Proposed Temporal Identification Criterion
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 14.3 (Temporal cross-frame identification; a proposal). A clock-relative description
+
+consists of a valid clock reduction, which may be partial, state-dependent, or defined only on a
+
+subspace, together with its domain of physical states. Two clock-relative descriptions identify the
+
+same CTGP history when (i) the physical state lies in both domains, (ii) they arise from the same
+
+realized event history, and (iii) they agree on every clock-neutral event proposition, that is,
+
+every Tier 1 proposition stated without reference to clock readings, that can be evaluated in both.
+
+A family of clock-relative descriptions is consistent when every pair satisfies (i)–(iii) on the
+
+intersection of their domains, and when, wherever three descriptions share a domain, the
+
+correspondences between events that they induce compose.
+
+
+
+The criterion deliberately does not require that two clocks assign the same time coordinates to
+
+events, nor that their conditional state vectors coincide. It is the temporal counterpart of
+
+Criterion 5.5, with clock-neutral event propositions in place of the translated truth profile.
+
+Criterion 5.5 identifies descriptions through a single global orbit, which presupposes globally
+
+defined unitary reductions. Definition 14.3 replaces that orbit by a family of overlapping
+
+admissible descriptions with consistency conditions on their common domains, which is what is needed
+
+when temporal reductions are partial, state-dependent, or available only locally (§14.1).
+
+
+
+Conjecture 14.4 (Clock-neutral realized-history equivalence). For a specified class of constrained
+
+systems with two admissible quantum clocks, possibly imperfect, and a clock-neutral normalized event
+
+instrument whose interventions are represented within the constraint, all valid clock reductions
+
+assign the same probabilities to corresponding finite realized-event histories. Moreover, on the
+
+domains of the reductions, the clock-neutral instrument intertwines with clock-relative instruments,
 
 R_A ∘ ℐ^{phys} = ℐ^A ∘ R_A and R_B ∘ ℐ^{phys} = ℐ^B ∘ R_B, for compositions of events as well as
 
@@ -115,167 +311,3 @@ Proposition 14.5 (Two ideal clocks and record events).
 
 
     Every finite history of record outcomes therefore has the same probability in the clock-neutral
-
-    description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
-
-    O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
-
-    compose in any order.
-
-
-
-    (d) *Superposed order.* If an interaction keyed to A and one keyed to B have non-commuting
-
-    operators, the order in which they act depends on Δ. The law of the record outcomes is then the
-
-    mixture ∫ ‖χ(Δ)‖² P_Δ(α) dΔ of the laws P_Δ for the definite orders fixed by each offset, with
-
-    P_Δ computed from χ(Δ)/‖χ(Δ)‖. Interference between the orders appears only in observables that
-
-    are not diagonal in the offset.
-
-
-
-    (e) *Interference between the orders.* Suppose H_S = 0, let f be a wave packet in the offset
-
-    whose translates by δ_1 and δ_2 have disjoint supports in I, let ψ be a unit vector in K, and
-
-    let χ(Δ) = (f(Δ − δ_1) + f(Δ − δ_2)) ψ/√2. Suppose that U_Δ(s*) equals a fixed unitary W_k for
-
-    every Δ in the support of f(· − δ_k), as when each interaction is completed within either
-
-    branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
-
-    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
-
-    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
-
-    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
-
-    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
-
-    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
-
-    of the other clock, and
-
-
-
-        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
-
-
-
-    For an incoherent mixture of the two offsets the same probability is ½, and when W_{1ψ} = W_{2ψ}
-
-    it is 1. Its departure from ½ is half the real part of the overlap of the states produced by the
-
-    two orders of the interactions.
-
-
-
-Proof. (a) The operator ∂_{tA} + ∂_{tB} differentiates along the lines of constant Δ, with s = t_A
-
-as parameter, so on each line the constraint reads i dΨ/ds = H_Δ(s)Ψ, whose solutions are
-
-U_Δ(s)χ(Δ). The offset commutes with P_A + P_B, since [P_A, T_A] = [P_B, T_B] = −i, and with every
-
-function of T_A and T_B. Relative to A, the conditional state is ψ_A(τ)(t_B) = U_{τ − tB}(τ) χ(τ −
-
-t_B). Its norm is ∫ ‖χ(Δ)‖² dΔ because each U_Δ(τ) is unitary, and every ψ is attained, with χ(Δ) =
-
-U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the
-
-same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (relative to A) or t_B =
-
-τ′ (relative to B). (c) For Δ ∈ I and s ≥ s*, no interaction is active, so U_Δ(s) = e^{−iHS(s − s*)}
-
-U_Δ(s*), and E_j commutes with the first factor. For τ ≥ s* this gives U_Δ(τ) O_j(Δ) = E_j U_Δ(τ),
-
-pointwise in t_B = τ − Δ, which is the first identity. For τ′ ≥ s* − δ_−, every point t_A = τ′ + Δ
-
-with Δ ∈ I satisfies t_A ≥ s*, and the same computation gives the second. The O_j are projections
-
-that commute because the E_j do, and they preserve H_{phys}^I because they act pointwise in Δ.
-
-Probabilities agree because the reductions are unitary. (d) Each O_j acts pointwise in Δ, so ‖Π_j
-
-O_j^{(αⱼ)} Ψ‖² = ∫ ‖Π_j O_j^{(αⱼ)}(Δ) χ(Δ)‖² dΔ. (e) The probability is ⟨χ, 𝒰*† F_+ 𝒰* χ⟩ = ‖F_+ 𝒰*
-
-χ‖², in which the propagator 𝒰* is applied once, to the initial data χ = f_+ ⊗ ψ. By construction
-
-𝒰*χ = (f(· − δ_1) W_{1ψ} + f(· − δ_2) W_{2ψ})/√2, so F_+ 𝒰*χ = f_+ ⊗ (W_{1ψ} + W_{2ψ})/2, whose
-
-squared norm is ½(1 + Re⟨W_{1ψ}, W_{2ψ}⟩). Since H_S = 0, U_Δ(s) = U_Δ(s*) for s ≥ s*, so at late
-
-readings R_A(τ) and R_B(τ′) differ from 𝒰* only by relabeling the offset as a reading of the other
-
-clock, which gives the stated forms. For a mixture, each branch has overlap ½ with f_+. □
-
-
-
-Proposition 14.5 proves clock-neutral equivalence for a specified family of instruments, late-record
-
-projective measurements built from commuting projections, together with the offset-coherent
-
-projection of part (e), in an ideal two-clock constrained model. It is the ideal-clock case of
-
-Conjecture 14.4 for this family only. It does not establish equivalence for arbitrary clock-neutral
-
-instruments, for events that occur while interactions are active, or for an indefinitely extended
-
-succession of physically generated records, and it is not a general solution of temporal-QRF
-
-compatibility. In the numerical check (Appendix C.2), a record written by an interaction keyed to A,
-
-with the offset spread over [0.06, 1.64], has probability 0.139627690767 in the clock-neutral
-
-description and in both reductions at late readings. Relative to A, the record probability is
-
-exactly zero before A-time 0, the start of the interaction. Relative to B, it is already 0.021 at
-
-B-time −1.0, because in part of the offset distribution the interaction has begun. For these
-
-instruments, the event, its probability, and its instrument are the same in both descriptions; only
-
-its temporal localization differs. With one interaction keyed to each clock and the offset in an
-
-equal superposition of two wave packets centered at −1.6 and +1.6, the record law is 0.706791827009
-
-in all three descriptions. This equals the equal-weight mixture of the two definite-order values,
-
-0.868488 and 0.545095.
-
-
-
-Part (e) answers the question that part (d) leaves open: whether the superposition of orders has
-
-operational consequences. It does, for an observable that measures the clocks’ relative offset in a
-
-coherent basis. In the numerical check, this probability is 0.926776695297 in the clock-neutral
-
-description and in both reductions, equal to ½(1 + Re⟨W_{1ψ}, W_{2ψ}⟩), whereas an incoherent
-
-mixture of the two offsets gives exactly ½. The statistic depends jointly on both orders. It is
-
-reproduced neither by one definite order common to both offsets, which would give 1, nor by an order
-
-correlated classically with the offset, which would give ½. This is a calculation within the model,
-
-not a device-independent certification of indefinite causal order, which would require a causal
-
-witness in the sense of Araújo et al. (2015).
-
-
-
-For CTGP, parts (d) and (e) have a specific lesson. The order of unitary interactions keyed to
-
-different clocks can be indefinite, with operational consequences, as in the analyses of Castro-Ruiz
-
-et al. (2020) and Baumann and Lock (2026). The realized events, the record outcomes and the outcome
-
-of an offset-coherent measurement, nevertheless have clock-neutral identities, probabilities, and
-
-instruments. CTGP’s definite-ordering commitment (C-e) concerns stages and the realized events
-
-located in them, not unitary couplings, so parts (d) and (e) do not conflict with it. What
-
-Proposition 14.5 does not supply is a generative order of the record events. Their instruments

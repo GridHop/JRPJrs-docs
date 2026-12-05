@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 67 (1,790 words)
+Part 18 of 68 (1,790 words)
 
 than the horizon.
 

@@ -1,6 +1,86 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 26 of 67 (1,795 words)
+Part 26 of 68 (1,794 words)
+
+on the overlap is sufficiently small in H^{s-1}, there exists T > 0 and a unique local solution U ∈
+
+C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound ‖U − U^{(a)}‖_{Hs-1(V′a)} ≤ C_T ‖overlap
+
+mismatch‖_{Hs-1(V1 ∩ V2)} on each subpatch V′_a ⋐ V_a. The gluing claim is thereby a standard PDE
+
+construction: local CTGP foliations may be patched only through overlap data first reconciled at the
+
+level of the Einstein constraint equations, after which the hyperbolic dynamics apply to the
+
+corrected blended data. □
+
+
+
+Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
+
+spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
+
+ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
+
+Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
+
+(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
+
+satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
+
+on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
+
+not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
+
+superluminal signaling is introduced. CTGP requires only collapse densities built from local
+
+commuting field polynomials or smeared number/energy densities with spacelike-separated supports
+
+commuting in the AQFT sense; this admissible class satisfies the conditions above, making
+
+hypersurface-path independence a conditional theorem rather than an assumed property. □
+
+
+
+Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
+
+generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
+
+Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2) ∑_α L_α† L_α ≤ c_1 H_0
+
++ c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated semigroups e^{tℒ(n)} are
+
+CPTP; (4) initial states satisfy Tr(ρ H_0) < ∞. Then for each finite interval [0,T]: sup_{t ≤ T}
+
+‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 → 0 as n → ∞. The error bound is ‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 ≤ C_T(ε_n(ρ) +
+
+δ_n), where ε_n(ρ) = Tr(ρ Π_{>Λn}) is the UV tail measure and δ_n is the truncation error. The
+
+theorem gives the finite-mode-to-continuum passage the form of a trace-norm convergence statement,
+
+supplying the reference Hamiltonian, common domain, UV tail parameter, and finite-time control that
+
+make the claim a genuine mathematical program. □
+
+
+
+Proposition 17.18 (Emergent Status of σ Near Planck Scale). For curvature invariants satisfying
+
+|R_{μνρσ}| ≪ M_{Pl}^2, σ exists as a time function whose level sets are future Cauchy surfaces,
+
+given by cosmological time as in §§6.1–6.3, and it is a smooth temporal scalar field wherever the
+
+maximizing congruence is single-valued. Near Planck curvature, the smooth representation may break
+
+down; CTGP then treats σ as the continuum image of an underlying growth ordering variable, with
+
+causal-set counting as the preferred candidate discrete realization. CTGP is therefore fundamental
+
+at the ordering level, not necessarily at the smooth-manifold level: the smooth σ-field is emergent
+
+in the classical regime, and singular classical regions mark breakdown of the continuum
+
+representation rather than breakdown of temporal ordering itself. This avoids a false dichotomy
 
 between “σ is fundamental as a smooth field everywhere” and “CTGP fails wherever classical GR
 
@@ -221,109 +301,3 @@ between the complements of J⁺(e) in the lineages of b and b′ that restricts 
 shared past and carries the events realized in one onto the events realized in the other.
 
 
-
-Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
-
-at e. Order the transition slots outside J⁺(e) by cosmological time. The causal past of each such
-
-slot excludes e, so by induction the two domains agree on it; by Theorem Q13.4(c) the law’s
-
-probabilities for the slot depend only on its predecessor set, and by Postulate 6(v) the same event
-
-is realized in both. The classical field data agree outside J⁺(e) by the domain-of-dependence
-
-property of hyperbolic equations (Geroch 1970). □
-
-
-
-Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
-
-b at a transition with generative law (W, {F_k}). The transition generates one successor state for
-
-each k with Pr(k | Ψ_σ) > 0, namely Ψ^{(k)}_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖. This set of successor
-
-states is determined by Ψ_σ and the law; only the index k* of the main-line event is random, with
-
-Pr(k* = k) = ‖F_k W Ψ_σ‖².
-
-
-
-Proof. Immediate from Definition Q4.2 and Postulate 6(i)–(ii). □
-
-
-
-Proposition 17.31 (Local field equations in a branching spacetime). Let the branching spacetime be
-
-the union of the lineage spacetimes (M_b, g_b), joined along their shared pasts. If each (M_b, g_b)
-
-satisfies G_{μν} = 8πG T_{μν} away from branching events, then every point of the branching
-
-spacetime away from branching events has a neighborhood in which Einstein’s equations hold
-
-unmodified. At a branching event, the discontinuity of T_{μν} in each successor domain is one that
-
-single-domain CTGP already contains; Postulate 6 introduces none beyond it.
-
-
-
-Proof. Every point has a neighborhood contained in a single lineage, which is a Hausdorff spacetime,
-
-and the field equations are local. Each successor domain’s state at a branching event is a state
-
-that single-domain CTGP could have generated from the same predecessor, so its stress-energy
-
-discontinuity is one single-domain CTGP already contains (Proposition Q13.16). □
-
-
-
-Corollary 17.32 (Observational equivalence of branching and single-domain CTGP). For every domain b
-
-and stage σ, the conditional law of transition events and records along b’s main line after σ, given
-
-b’s stage at σ, is the single-domain CTGP law. No record in one domain depends on the state of
-
-another.
-
-
-
-Proof. The first claim follows from Postulate 6(ii) and (iv) and Proposition 17.30, since the main
-
-line’s events are sampled by the single-domain kernel. The second follows from Proposition 17.28. □
-
-
-
-Definition 17.33 (Branching persistence). A system persists through a branching with branching value
-
-σ_b if it exists on the shared stage at σ_b. Its versions are its parts in the successor domains;
-
-the versions are numerically distinct from one another, and all are parts of the one persisting
-
-system (§5.2.3).
-
-
-
-====================================================================================================
-
-PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics in Each Branch Domain
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Overview of Parts V–X
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
-
-raising a foundational question for single-outcome theories: how can frame-dependent descriptions
-
-represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
-
-the present exists, that physical reality is generated through successive stages, and that truths
-
-about the determinate past are grounded in primitive past-tensed properties of the present world. We

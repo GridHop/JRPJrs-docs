@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 67 (1,795 words)
+Part 11 of 68 (1,795 words)
 
 Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
 

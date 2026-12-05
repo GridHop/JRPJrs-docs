@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 67 (1,791 words)
+Part 20 of 68 (1,797 words)
 
 extension of CTGP that would give the generation flow independent dynamics. The two halves of this
 
@@ -112,13 +112,13 @@ Postulate 6 has no observational consequences of its own. Along any branch domai
 
 law of transition events is the single-domain law, and no causal curve connects distinct domains, so
 
-no record in one domain bears on another (Corollary 17.32). BCTGP and single-domain CTGP therefore
+no record in one domain bears on another (Corollary 17.32). With the branch weights defined below,
 
-predict the same records for every observer, just as presentist and eternalist readings of identical
+BCTGP and single-domain CTGP assign the same probability to every pattern of records an observer can
 
-physics do (§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2
+hold (Proposition 17.36), just as presentist and eternalist readings of identical physics do
 
-generally.
+(§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2 generally.
 
 
 
@@ -172,15 +172,95 @@ than on purely local structure is not at odds with observation.
 
 Probability across domains. Born probabilities are chances of which event continues a domain, and
 
-branching leaves them unaffected. Statements about proportions across domains, such as the fraction
+branching leaves them unaffected. By themselves they do not say what an observer should expect its
 
-of domains of a given age, depend on a choice of measure over the tree. Eternal inflation faces the
+records to show. Corollary 17.32 concerns a domain’s main line after a given stage, but the records
 
-analogous problem, in which the choice of global time used to compare pocket universes changes the
+held in a domain also reflect every founding event in its lineage, and Postulate 6 realizes each
 
-resulting probabilities (Guth and Vanchurin 2011). BCTGP makes no claims of typicality across
+admissible sequence of transition events in exactly one domain (Proposition 17.34). Proportions by
 
-domains.
+count therefore depart from the Born rule: after many repetitions of an experiment whose two
+
+outcomes have probabilities 0.9 and 0.1, nearly all domains, counted one by one, record relative
+
+frequencies near one half (Proposition 17.37). Everettian quantum mechanics can set the analogous
+
+problem aside, because decoherence supplies no exact count of branches (Wallace 2012). Branch
+
+domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
+
+BCTGP must say why it does not govern expectation.
+
+
+
+BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
+
+sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
+
+domains present at any stage sum to one, and at every branching the weights of the successor domains
+
+sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
+
+weight, not by count:
+
+
+
+Weight Principle. A version’s credence that its domain’s lineage history has a given property,
+
+conditional on its records, equals the weight of the domains whose lineage histories are compatible
+
+with those records and have that property, divided by the weight of all domains whose lineage
+
+histories are compatible with those records.
+
+
+
+The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
+
+does for chance within a single history: it is a norm connecting chance to credence, adopted rather
+
+than derived from the dynamics. Three features favor weight over count. First, weight is defined for
+
+every admissible generative law, including instruments with countably infinite outcome sets
+
+(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
+
+weight of the domains in which a given event occurred is fixed when the event occurs and is retained
+
+at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
+
+later stages according to how much branching follows in the domains concerned, although nothing
+
+about the event has changed. Third, weight reproduces exactly the record statistics of single-domain
+
+CTGP (Proposition 17.36(iv)), including the Born frequencies confirmed in repeated-measurement
+
+experiments, which expectation by count would contradict. Under the Weight Principle an observer in
+
+any domain should expect Born frequencies in its own records, with the same confidence as an
+
+observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
+
+among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
+
+person facing a measurement has the same expectations as in single-domain CTGP.
+
+
+
+Some features of a domain are not features of its lineage history, such as its age and whether it is
+
+the root. They depend on which events the law sampled rather than on which events occurred, and no
+
+record bears on them, since a founding event produces the same successor state that it would have
+
+produced as a main-line event (Proposition 17.30). Proportions of such features across domains
+
+require a further choice of measure over the tree, as comparisons between pocket universes in
+
+eternal inflation depend on the choice of global time (Guth and Vanchurin 2011), and BCTGP makes no
+
+claims of typicality about them.
 
 
 
@@ -253,111 +333,3 @@ whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce tem
 selects a physically preferred representative of a class of orderings already latent in globally
 
 hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
-
-alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
-
-artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
-
-respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
-
-cosmological time is preserved by isometries (Proposition 17.8).
-
-
-
-Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
-
-
-
-Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
-
-identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
-
-through the requirement that physical law be generable from the present, which can be refuted
-
-(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
-
-(Appendix D).
-
-
-
-Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
-
-σ? This threatens an infinite regress of meta-laws.
-
-
-
-Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
-
-structure, and explanatory chains may terminate in primitives without contradiction, as causal set
-
-theory terminates at the partial order. The point is formalized by the Generative Minimality
-
-Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
-
-
-
-Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
-
-does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
-
-claimed to be emergent.
-
-
-
-Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
-
-stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
-
-manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
-
-with the same status GR occupies within quantum gravity.
-
-
-
-Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
-
-foliation fails, and with it the generated present.
-
-
-
-Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
-
-curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
-
-admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
-
-the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
-
-idealizations that break down before the chronology-violating region is reached (§9.5). The
-
-restriction is therefore physically motivated, and a confirmed observation of chronology violation
-
-would falsify the framework (§12.3).
-
-
-
-Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
-
-perspective within the block.
-
-
-
-Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
-
-as a representational illusion — a feature of how observers inside the block model their situation,
-
-not of how things are. CTGP rejects this on the grounds developed in §§2.2 and 3: structure alone
-
-does not amount to experience, and the felt asymmetry between past and future is a positive
-
-constraint on ontology. The worldline perspective is descriptive and cannot say why any part of a
-
-static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
-
-processes, causal continuity, classicalization — within which that question can be posed (Appendix
-
-D).
-
-
-
-Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an

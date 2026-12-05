@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 15 of 67 (1,799 words)
+Part 15 of 68 (1,799 words)
 
 domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
 

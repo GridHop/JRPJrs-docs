@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 67 (1,795 words)
+Part 09 of 68 (1,795 words)
 
 ontological priority of causal ordering over metric structure. The reconstruction direction — from
 

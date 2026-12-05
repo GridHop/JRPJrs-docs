@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 67 (1,798 words)
+Part 17 of 68 (1,798 words)
 
 principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
 

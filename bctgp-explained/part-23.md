@@ -1,6 +1,102 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 23 of 67 (1,795 words)
+Part 23 of 68 (1,798 words)
+
+as a continuum analogue of causal set cosmology: as discussed in §6.2, the continuous generation
+
+parameter σ may correspond, in an appropriate continuum approximation, to an averaged measure of
+
+generated causal structure — a motivating analogy rather than an established correspondence. One
+
+contrast deserves emphasis. Classical sequential growth dynamics is required to satisfy discrete
+
+general covariance: physical content must be independent of the order in which elements are born, so
+
+the birth order is itself a gauge labeling, and causal-set theorists generally read the resulting
+
+becoming as asynchronous, without a global now. CTGP’s physically calibrated global present is
+
+therefore an additional commitment, supplied by cosmological time in the continuum regime (§6.1),
+
+rather than something inherited from causal-set dynamics. CTGP differs from causal set theory in
+
+that it does not require spacetime to be fundamentally discrete. The framework remains fully
+
+compatible with the continuous spacetime manifolds of general relativity while interpreting their
+
+temporal structure as dynamically generated through the variational structure of σ.
+
+
+
+15.3 Process-Based and Dynamical Approaches
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Several philosophical and physical frameworks treat reality as fundamentally processual rather than
+
+static. Smolin’s temporal naturalism (2013) argues that time is ontologically fundamental and that
+
+physical laws change over time, sharing with CTGP the rejection of a completed four-dimensional
+
+block as the primary ontological category. Process cosmology in the tradition of Whitehead treats
+
+reality as composed of processes of becoming rather than static substances, a commitment that maps
+
+naturally onto CTGP’s generative hypersurface structure. Penrose’s conformal cyclic cosmology, with
+
+its succession of aeons, and various quantum gravity proposals also treat cosmic history
+
+dynamically, albeit with different formal structures. CTGP aligns with these process-oriented
+
+approaches in emphasizing the generative character of physical reality while providing a precise
+
+formal framework grounded in standard general relativity.
+
+
+
+15.4 The Distinguishing Integration of CTGP
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The distinguishing feature of CTGP lies in its integration of three elements that are typically
+
+treated separately in the existing literature. First, a generation parameter grounded in
+
+relativistic causal structure: CTGP identifies the growth parameter with cosmological time, fixed by
+
+the spacetime’s causal and metric structure and encoded in a constrained action. Second, a temporal
+
+ordering that is observationally accessible: in FLRW the level sets of cosmological time are the
+
+surfaces of constant cosmic time, so the generation parameter is realized by a quantity cosmology
+
+already measures, without introducing a preferred frame beyond what is already present in standard
+
+cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
+
+records embedded in successive present states provides a precise mechanism for how the past remains
+
+accessible despite no longer existing as an independent spacetime region. Together these components
+
+provide a framework in which temporal passage, causal structure, and cosmic expansion are treated as
+
+aspects of a single underlying generative process rather than as separate explananda requiring
+
+separate theoretical treatments.
+
+
+
+CTGP is compatible with all of these, and explicitly incorporates their formal resources where
+
+appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
+
+gravity growth models describe the growth of causal relations — the addition of ordered pairs of
+
+events, the extension of the causal partial order. CTGP adds to this an account of where experience
 
 occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
 
@@ -152,9 +248,9 @@ Main line                 | None; all branches alike           | The sampled eve
 
 
 
-Probability               | Born weights, whose interpretation | Chances of main-line continuation
+Probability               | Born weights, whose interpretation | Chances of main-line continuation;
 
-                          | is disputed                        |
+                          | is disputed                        | branch weights of domains (§12.6)
 
 
 
@@ -253,89 +349,3 @@ rather than an accumulating region, and the physical configuration instantiated 
 hypersurface Σ_σ, together with the configurations on the present stages of all other branch domains
 
 at the same value of cosmological time, is the whole of what exists. The framework preserves local
-
-relativistic physics while interpreting GR’s initial-value structure as genuine becoming. It begins
-
-from a phenomenological constraint — that an adequate ontology of time must sustain the conditions
-
-under which genuine temporal becoming is possible — and develops this constraint into a formal
-
-framework grounded in cosmological time and the ADM dynamics.
-
-
-
-CTGP provides a unified ontological account of three classes of phenomena that static spacetime
-
-ontologies explain through separate structures. First, experiential temporal flow: the felt
-
-asymmetry between past and future, the sense of genuine succession, and the directedness of
-
-conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
-
-propagation of the present boundary along n^μ — rather than being explained away as cognitive
-
-artifacts of observer perspective within a completed block. Second, cosmological time: the natural
-
-temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
-
-merely a convenient coordinate choice but a physical expression of the generation parameter σ that
-
-parameterizes the progression of the present boundary. Third, the persistence of physical records:
-
-the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
-
-relics function as causal records embedded in successive present states — present physical
-
-structures whose organization is a lawful transformation of earlier stages represented in M(σ).
-
-
-
-The theory reframes spacetime not as a static block in which past, present, and future co-exist as
-
-equally real regions of a completed manifold, but as a continuously generated causal structure whose
-
-present boundary advances through cosmological time. This reframing is not a modification of the
-
-Einstein field equations but a different ontological interpretation of the same mathematical
-
-formalism — one that accounts for the phenomenological datum of temporal experience that the block
-
-universe leaves unexplained, and whose empirical exposure lies in a structural constraint on the
-
-form of physical law rather than in any measurement of the ontology itself.
-
-
-
-CTGP’s most distinctive contributions relative to prior growing-block models are: (a) the
-
-identification of the generative present with the level sets of cosmological time, a foliation by
-
-future Cauchy surfaces that survives caustic formation and approximately coincides with the
-
-cosmological rest frame; (b) the grounding of the generation parameter in standard cosmic time, with
-
-an explicit account of its admissible relabelings; (c) the account of cosmological observables as
-
-causal records embedded in successive present states, with decoherence as the mechanism of record
-
-formation; (d) the explicit treatment of qualia as intrinsic to physically instantiated processes at
-
-Σ_σ; (e) a consistency analysis establishing which generation laws are dynamically admissible,
-
-together with a precise statement of the ontology’s empirical standing — observationally equivalent
-
-to eternalism for fixed physics, yet exposed through the requirement that physical law be generable
-
-from the present; and (f) the structural preservation of causality rather than its abandonment. CTGP
-
-rejects the claim that quantum gravity necessarily violates causality. Instead, it treats causality
-
-as a structural feature of the generated domain M(σ), compatible with standard relativistic quantum
-
-field theory at tested scales and with causal set theory as an especially natural quantum-gravity
-
-companion framework. The future remains ontologically ungenerated rather than merely epistemically
-
-inaccessible, and no retrocausal influences are required or predicted by the framework.
-
-

@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 67 (1,787 words)
+Part 16 of 68 (1,787 words)
 
 priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
 

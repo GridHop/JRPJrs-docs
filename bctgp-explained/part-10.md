@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 67 (1,793 words)
+Part 10 of 68 (1,793 words)
 
 the relativistic initial-value problem is well posed. Cosmological time then selects one member of
 

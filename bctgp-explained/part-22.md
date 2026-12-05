@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 67 (1,785 words)
+Part 22 of 68 (1,800 words)
+
+The cosmic microwave background (CMB) is the most precisely characterized causal record in
+
+observational cosmology. The thermal photons constituting the CMB were last scattered at the surface
+
+of last scattering approximately 380,000 years after the Big Bang, when the plasma of the early
+
+universe recombined and became transparent. The anisotropies in the CMB temperature field — density
+
+fluctuations at the level of one part in 100,000 — encode information about the baryon-photon plasma
+
+at that epoch. The radiation that carries them has existed at every intervening stage as a present
+
+field configuration, redshifted by cosmic expansion, and is observed on the present hypersurface
+
+Σ_σ. Within CTGP, the CMB is not merely a probe of the past; it is literally a physical record
+
+embedded in the present state. The past hypersurfaces at which last scattering occurred no longer
+
+exist as independently real spacetime regions — they are encoded causally in the radiation field now
+
+permeating the universe. The temperature map of the CMB is the universe’s causal receipt for the
+
+events of its first 380,000 years.
+
+
+
+14.1.1 The 21 cm Hydrogen Line: The Volumetric Causal Archive
+
+
+
+While the CMB provides a single, high-fidelity causal surface from the recombination epoch, the 21cm
+
+hyperfine transition line of neutral hydrogen (λ = 21.106 cm, ν = 1420.405 MHz) offers a uniquely
+
+powerful extension of CTGP’s causal continuity thesis and constitutes the most extensive known
+
+physical realization of Postulate 4 (Persistence Through Causal Continuity and Records). Before
+
+cosmic reionization (z ≳ 6), neutral hydrogen filled the intergalactic medium, the diffuse cosmic
+
+web between the first luminous structures; afterward it resides mainly in and around galaxies, where
+
+it serves as a tracer of the large-scale matter distribution. Across both epochs it provides a
+
+three-dimensional screen for mapping causal structure. The logical structure is precisely that
+
+demanded by CTGP’s ontology: the signal exists now; the emitting hydrogen existed earlier; the
+
+earlier state itself no longer exists as an independently real spacetime region under CTGP; what
+
+remains is not the earlier organization itself but its physical consequences, carried by the present
+
+configuration, one subset of which functions as a causal record. On CTGP’s reading this is a direct
+
+physical instance of Postulate 4 rather than an analogy to it, although, as with every record in
+
+this section, the same facts are equally available on a block reading. Within the CTGP framework,
+
+this signal is therefore not merely a probe of distant structure; it is a present-day physical
+
+encoding of the universe’s own generative history, tying the framework’s ontology, its treatment of
+
+the past, and the signal-based structure of causal records together in a particularly coherent way.
+
+
+
+Temporal layering: the observed frequency of the 21 cm line is redshifted (ν_{obs} = ν_{rest}/(1 +
+
+z)). A radio telescope observing across a continuous band (for example 50–200 MHz) is not observing
+
+different spatial locations but present radiation carrying information about different stages
+
+represented in M(σ): lower frequencies correspond to higher z, and hence to earlier stages Σ_σ.
+
+Whereas the CMB is a single two-dimensional surface (z ≈ 1100), 21 cm tomography can in principle
+
+reconstruct the neutral hydrogen distribution across the generated history from z ≈ 0 to z ≈ 200,
+
+providing a spatially resolved causal archive of how baryonic matter developed under gravitational
+
+collapse.
+
+
 
 14.2 Gravitational Waves as Records of Causal Events
 
@@ -255,99 +339,3 @@ organization of spacetime, and the treatment of temporal ordering as arising fro
 connectivity rather than being imposed externally. Both frameworks treat causal ordering as primary
 
 and view spacetime structure as emerging from chains of physical interaction. CTGP can be understood
-
-as a continuum analogue of causal set cosmology: as discussed in §6.2, the continuous generation
-
-parameter σ may correspond, in an appropriate continuum approximation, to an averaged measure of
-
-generated causal structure — a motivating analogy rather than an established correspondence. One
-
-contrast deserves emphasis. Classical sequential growth dynamics is required to satisfy discrete
-
-general covariance: physical content must be independent of the order in which elements are born, so
-
-the birth order is itself a gauge labeling, and causal-set theorists generally read the resulting
-
-becoming as asynchronous, without a global now. CTGP’s physically calibrated global present is
-
-therefore an additional commitment, supplied by cosmological time in the continuum regime (§6.1),
-
-rather than something inherited from causal-set dynamics. CTGP differs from causal set theory in
-
-that it does not require spacetime to be fundamentally discrete. The framework remains fully
-
-compatible with the continuous spacetime manifolds of general relativity while interpreting their
-
-temporal structure as dynamically generated through the variational structure of σ.
-
-
-
-15.3 Process-Based and Dynamical Approaches
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Several philosophical and physical frameworks treat reality as fundamentally processual rather than
-
-static. Smolin’s temporal naturalism (2013) argues that time is ontologically fundamental and that
-
-physical laws change over time, sharing with CTGP the rejection of a completed four-dimensional
-
-block as the primary ontological category. Process cosmology in the tradition of Whitehead treats
-
-reality as composed of processes of becoming rather than static substances, a commitment that maps
-
-naturally onto CTGP’s generative hypersurface structure. Penrose’s conformal cyclic cosmology, with
-
-its succession of aeons, and various quantum gravity proposals also treat cosmic history
-
-dynamically, albeit with different formal structures. CTGP aligns with these process-oriented
-
-approaches in emphasizing the generative character of physical reality while providing a precise
-
-formal framework grounded in standard general relativity.
-
-
-
-15.4 The Distinguishing Integration of CTGP
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The distinguishing feature of CTGP lies in its integration of three elements that are typically
-
-treated separately in the existing literature. First, a generation parameter grounded in
-
-relativistic causal structure: CTGP identifies the growth parameter with cosmological time, fixed by
-
-the spacetime’s causal and metric structure and encoded in a constrained action. Second, a temporal
-
-ordering that is observationally accessible: in FLRW the level sets of cosmological time are the
-
-surfaces of constant cosmic time, so the generation parameter is realized by a quantity cosmology
-
-already measures, without introducing a preferred frame beyond what is already present in standard
-
-cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
-
-records embedded in successive present states provides a precise mechanism for how the past remains
-
-accessible despite no longer existing as an independent spacetime region. Together these components
-
-provide a framework in which temporal passage, causal structure, and cosmic expansion are treated as
-
-aspects of a single underlying generative process rather than as separate explananda requiring
-
-separate theoretical treatments.
-
-
-
-CTGP is compatible with all of these, and explicitly incorporates their formal resources where
-
-appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
-
-gravity growth models describe the growth of causal relations — the addition of ordered pairs of
-
-events, the extension of the causal partial order. CTGP adds to this an account of where experience

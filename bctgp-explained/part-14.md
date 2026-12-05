@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 67 (1,799 words)
+Part 14 of 68 (1,799 words)
 
 The posit is the generative ontology itself, not a privileged surface added on top of it. A system
 

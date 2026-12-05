@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 67 (1,788 words)
+Part 05 of 68 (1,788 words)
 
     (i) ontological persistence, which is limited to present physical structures and their encoded
 

@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 67 (1,800 words)
+Part 04 of 68 (1,800 words)
 
 content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
