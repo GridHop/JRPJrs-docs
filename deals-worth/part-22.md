@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 22 of 22 (231 words)
+Part 22 of 22 (292 words)
+
+The man in the alley finishes his conversation, nods once at the empty air like he's thanking someone for their time, and turns to leave — and stops dead when he sees the three of them watching him. Four, if the bird counts, and the way the man's eyes flick to Rook and linger a beat too long suggests he counts.
+
+
 
 For a moment nobody moves. Somewhere behind them, the town goes on being a town, oblivious — a child laughing, a hammer striking hot metal, the low murmur of people reading rules they don't yet know are the walls of their world.
 

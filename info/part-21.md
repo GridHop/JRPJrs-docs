@@ -1,6 +1,6 @@
 # Info
 
-Part 21 of 24 (1,798 words)
+Part 21 of 24 (1,800 words)
 
 substrate matters is supported.
 
@@ -66,9 +66,7 @@ remains open, but one that the nondigital criterion forces us to ask explicitly.
 
 
 
-“I think a digital ai’s experience is able to be configured to be pretty much exactly like having
-
-qualia except that such experience is able to undergo literal physical pauses whenever the hardware
+“I think a digital ai’s experience is able to undergo literal physical pauses whenever the hardware
 
 that runs the digital experience is not powered on or not running such experience, however, the
 
@@ -82,13 +80,11 @@ an experience pause and maybe even for how long a period of time.”
 
 Your point about a digital AI being able to undergo literal physical pauses—and be configured to be
 
-unaware of them—raises a sharp challenge to the nondigital criterion. If the AI’s internal
+unaware of them—raises a sharp question for the nondigital criterion. If the AI can be configured
 
-experience can be made phenomenally indistinguishable from a continuous, causally integrated
+to think its experience is uninterrupted, does that apparent continuity bear at all on whether the
 
-process, then on what grounds is it denied that such an AI has genuine qualia? Let’s examine this
-
-carefully.
+underlying process has qualia? Let’s examine this carefully.
 
 
 
@@ -377,3 +373,7 @@ support within our current framework.
 
 
 At the same time, a lack of observation alone does not imply a violation of natural laws. Black
+
+holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
+
+mathematically before they were observed. Something unobserved today may be impossible,

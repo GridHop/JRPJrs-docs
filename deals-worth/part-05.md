@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 05 of 22 (1,776 words)
+Part 05 of 22 (1,795 words)
 
 • One Applying of any "maintained biological "own body part" ""contact pressure" against the crystal's surface" moved to "make the shape of the edge of a closed circle" against the crystal's surface" instantly triggers/activates, starting that moment, 147 seconds during which one "applying any "maintained biological "own body part" ""contact pressure" against the crystal's surface but specifically against any part of the area that is not outside of that circle's edge" "makes the crystal's powers "cast 9 inches away from """""the body part of the one applying such pressure" that is nearest the farthest crystal's magic output's trajectory destination" that is making contact with the crystal" or the crystal's surface-side that is the crystal's opposite side of the crystal's surface-side that such pressured is being applied against" (whichever is nearest the farthest crystal's magic output's trajectory destination)"" in the precision angle trajectory precision direction that such precision angled pressure is being applied"
 
@@ -34,7 +34,7 @@ Magical auras:
 
 4. “Any wish to make an existence immortal” is not able to be granted
 
-5. “Any wish with an irreversible effect and/or causing an inability” is not able to be granted
+5. “Any wish with an irreversible effect and/or causing an inability” is not able to be granted (“except that a wish that changes an existence’s form (such as from a dog form to a human form) does not count as “causing an inability”, even when the changed form is not able to do something that the prior form was able to do”)
 
 6. “Any wish to to “locate a “””wish-granter”-summoning” object” or create a new “””wish-granter”-summoning” object”””” is not able to be granted
 
@@ -155,5 +155,3 @@ The Template and the Vocabulary
 The Language Capacity (Section 0008)
 
 
-
-Which existences it covers: every physical organism in Eric's universe that has no cell wall within it and is larger than half of a 1mm cube.

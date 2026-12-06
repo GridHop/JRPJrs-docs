@@ -1,6 +1,8 @@
 # Deal's Worth
 
-Part 06 of 22 (1,665 words)
+Part 06 of 22 (1,691 words)
+
+Which existences it covers: every physical organism in Eric's universe that has no cell wall within it and is larger than half of a 1mm cube.
 
 What they can do: learn to speak, read, and write any human language at the same pace a fully healthy living human learns to speak, read, and write any human language.
 

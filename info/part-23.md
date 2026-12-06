@@ -1,12 +1,6 @@
 # Info
 
-Part 23 of 24 (1,766 words)
-
-different weighting rules, or different selection criteria could appear to have noticeably different
-
-personalities or communication styles even if their underlying reasoning system were identical.
-
-
+Part 23 of 24 (1,799 words)
 
 I think that such would definitely enable many different AI styles. It would not necessarily create
 
@@ -327,5 +321,19 @@ For something confirmed, belief is not really belief anymore. Once one has confi
 
 
 For something unconfirmed, belief has no such anchor, so its strength is whatever the plausibility is. Belief in the unconfirmed is proportional: it rises and falls with how plausible the thing is, given what one actually has.
+
+
+
+So the two cases differ in kind, not just in degree. Confirmed belief is held in place by the confirming; unconfirmed belief is held in place only by its plausibility percentage, and it should move whenever that percentage moves.
+
+
+
+
+
+
+
+When was "the 'most similar to ChatGPT' ai" first available to the average retail consumer and on what devices?
+
+
 
 

@@ -70,7 +70,7 @@ Part 21 of 22 (1,763 words)
 
 
 
-"That wish changed my life," Rook admits, something almost like satisfaction in it. "Perfectly clear speech. 100% worth the wish. And while we're handing out the practical version of events rather than the flattering one: While within thirty-seven feet of me, whenever someone speaks to me and whenever I speak to them, the speech is magically translated translated into one's own language in real-time. It runs the whole time I'm active. I don't turn it off, and I can't turn it up. Professional courtesy of the position."
+"That wish changed my life," Rook admits, something almost like satisfaction in it. "Perfectly clear speech. 100% worth the wish. The language itself I learned the slow way, one word at a time, same as anybody. The wish only made sure it comes out of me sounding like this instead of like a rusty gate. And while we're handing out the practical version of events rather than the flattering one: the position comes with translation magic, but none of it is for you two. It covers Corwin and me, nobody else, and only while we're within thirty-seven feet of each other. Whatever he says to me reaches me in my own language, and whatever I say to him reaches him in his. It runs the whole time I'm on duty. I don't turn it off, and I can't stretch it to anyone else. Professional courtesy of the position."
 
 
 
@@ -187,9 +187,5 @@ He's right. A man stands in the alley's shadow, gesturing animatedly at empty ai
 
 
 "Unless he's talking to something, maybe," Jeff says.
-
-
-
-The man in the alley finishes his conversation, nods once at the empty air like he's thanking someone for their time, and turns to leave — and stops dead when he sees the three of them watching him. Four, if the bird counts, and the way the man's eyes flick to Rook and linger a beat too long suggests he counts.
 
 

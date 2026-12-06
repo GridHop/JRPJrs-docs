@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 11 of 22 (1,768 words)
+Part 11 of 22 (1,770 words)
 
 "The physics are close. The quantum mechanics are not exact and never will be. We don't pretend otherwise". A pause. "We find most people stop minding once magic is on the table".
 
@@ -290,7 +290,7 @@ The entity moves on to time, and time is where the pitch stops being a pitch.
 
 
 
-"Lived. Fully. Each second as complete and as real as the seconds you're experiencing right now".
+"Lived. Fully. Every moment of it as complete and as real as the one you're experiencing right now".
 
 
 

@@ -1,20 +1,6 @@
 # Info
 
-Part 24 of 24 (424 words)
-
-So the two cases differ in kind, not just in degree. Confirmed belief is held in place by the confirming; unconfirmed belief is held in place only by its plausibility percentage, and it should move whenever that percentage moves.
-
-
-
-
-
-
-
-When was "the 'most similar to ChatGPT' ai" first available to the average retail consumer and on what devices?
-
-
-
-
+Part 24 of 24 (366 words)
 
 Does current physics provide an example of a non-abstract physical existence known to be "'absolutely static' from any one instant to the next instant" in the strongest possible sense? Has physics proven such logically or metaphysically impossible?
 

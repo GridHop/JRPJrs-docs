@@ -1,10 +1,6 @@
 # Info
 
-Part 22 of 24 (1,796 words)
-
-holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
-
-mathematically before they were observed. Something unobserved today may be impossible,
+Part 22 of 24 (1,798 words)
 
 technologically inaccessible, extraordinarily rare, hidden behind observational limits, or simply
 
@@ -371,3 +367,9 @@ design, style consistency in LLMs/generative AI, and enabling diverse “AI pers
 
 
 I think that such would create stylistic variation. Two AIs using different template libraries,
+
+different weighting rules, or different selection criteria could appear to have noticeably different
+
+personalities or communication styles even if their underlying reasoning system were identical.
+
+

@@ -10,7 +10,7 @@ Eric lets that settle.
 
 
 
-"So my body stays in real time. My mind gets more time".
+"So my body keeps the hospital's clock. My mind keeps the simulation's".
 
 
 
