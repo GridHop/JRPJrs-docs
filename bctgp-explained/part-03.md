@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 68 (1,800 words)
+Part 03 of 68 (1,794 words)
+
+that such mechanisms explain why an observer has the experience of passage, not whether passage is
+
+ontologically real. That is the philosophical disagreement at issue.
+
+
 
 3.2 Flow, Asymmetry, and the Generated Present
 
@@ -325,7 +331,3 @@ reason — grounded in the initial-value structure and the phenomenological cons
 generative reading over the static one.
 
 
-
-The point can be put more sharply. Einstein’s field equations are local relations between geometry
-
-and matter: wherever there is spacetime, they constrain how its curvature is related to its matter

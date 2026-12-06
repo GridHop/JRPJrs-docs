@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 68 (1,800 words)
+Part 08 of 68 (1,787 words)
+
+stage, and every worldline that continues past a level set crosses it exactly once. The future
+
+Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
+
+the data on a level set actually determine their successors, or fix the probabilities of their
+
+successors, is a further, dynamical matter. It holds for general relativity and for relativistic
+
+field theories with well-posed initial-value formulations, given data of suitable regularity on
+
+smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
+
+would require a generalized formulation not established here; for the fundamental laws, including
+
+any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
+
+as a refutable commitment rather than as a consequence of the geometry.
+
+
+
+CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
+
+stated postulates rather than being adopted for convenience, and it matters which postulates deliver
+
+it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
+
+its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
+
+Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
+
+must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
+
+stronger requirement that each stage suffice for its successors, with no input from a boundary, a
+
+naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
+
+cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
+
+these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
+
+classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
+
+not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
+
+carries falsifiable content through what it excludes: a confirmed observation of closed timelike
+
+curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
+
+would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
 
 closed timelike curves and laws that allow them. The two views therefore do not make the same claim
 
@@ -237,61 +287,3 @@ Two further lines of motivation indicate that the cosmological-time foliation is
 representative of this class. First, in FLRW cosmologies the level sets of cosmological time
 
 coincide with the rest frame of the matter flow, along which entropy production supplies a natural
-
-thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
-
-from entropy production. Second, in a discrete quantum-gravity setting, σ admits a possible
-
-realization within causal-set approaches, where growth dynamics suggest a natural analogue of
-
-spacetime generation (Rideout and Sorkin 2000): one possible interpretation is that σ corresponds,
-
-in an appropriate continuum approximation, to an averaged measure of generated causal structure.
-
-CTGP does not presently provide a rigorous derivation of this correspondence and therefore treats it
-
-as a motivating analogy rather than a proven result. Importantly, causal-set approaches represent
-
-one possible discrete realization of CTGP’s more general continuous generative-flow ontology; CTGP’s
-
-continuum structure is the generation flow ∇_μσ, and discrete models provide compatible but non-
-
-foundational instantiations. These two independent lines of motivation suggest possible deeper
-
-foundations for σ, but neither presently constitutes a derivation of the CTGP formalism.
-
-
-
-6.3 The Generation Parameter as Cosmological Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The causal-structure results of HKM, Malament, Geroch, and Bernal–Sánchez jointly establish three
-
-facts: that relativistic spacetime possesses an objective causal ordering not reducible to
-
-coordinate choice; that this ordering can be represented by a continuous global time function; and
-
-that in globally hyperbolic spacetimes it can be smoothed into a temporal function whose level sets
-
-are spacelike Cauchy hypersurfaces. Geometry alone determines the existence of admissible temporal
-
-orderings, though not yet their physical interpretation. CTGP resolves that remaining freedom
-
-through cosmological time, which is fixed by the causal and metric structure alone. In FLRW its
-
-level sets are orthogonal to the comoving matter congruence; beyond FLRW the alignment is
-
-approximate (see *Alignment with matter* below). The matter frame is where the present is realized,
-
-not what defines it. These reconstruction results are additionally strengthened by the pre-geometric
-
-ontology of §10.3: since causal structure determines most geometric information up to conformal
-
-factors, CTGP’s commitment to fundamental causal ordering naturally supports the claim that geometry
-
-is emergent from causality rather than prior to it. The HKM and Malament theorems are not merely
-
-mathematical scaffolding for CTGP; under the pre-geometric reading, they become expressions of the

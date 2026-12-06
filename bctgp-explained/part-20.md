@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 68 (1,797 words)
+Part 20 of 68 (1,800 words)
+
+do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
+
+in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
+
+retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
+
+standard. Either would contradict the requirement that each present be generated from its past alone
+
+(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
+
+ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
+
+delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
+
+among present records, not persisting links across time.
+
+
+
+Other observations would change the cost of holding the ontology without deciding it. A physically
+
+preferred global foliation, whether detected as preferred-frame effects or required by an
+
+empirically successful theory of quantum gravity, would remove the principal relativistic objection
+
+to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
+
+confirmed to ever deeper levels raises the cost without refuting the view.
+
+
+
+CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
+
+local physics. Because the generative present is defined by cosmological time and introduces no new
+
+field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
+
+For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
+
+produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
+
+timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
+
+and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
+
+spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
+
+Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
+
+discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
+
+dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
+
+2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
 
 extension of CTGP that would give the generation flow independent dynamics. The two halves of this
 
@@ -253,83 +307,3 @@ Some features of a domain are not features of its lineage history, such as its a
 the root. They depend on which events the law sampled rather than on which events occurred, and no
 
 record bears on them, since a founding event produces the same successor state that it would have
-
-produced as a main-line event (Proposition 17.30). Proportions of such features across domains
-
-require a further choice of measure over the tree, as comparisons between pocket universes in
-
-eternal inflation depend on the choice of global time (Guth and Vanchurin 2011), and BCTGP makes no
-
-claims of typicality about them.
-
-
-
-====================================================================================================
-
-PART IV. Evaluation
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-13. Objections and Replies
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
-
-absolute simultaneity.
-
-
-
-Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
-
-spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
-
-initial-value structure. Cosmological time provides a physically grounded, non-absolute global
-
-'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
-
-fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
-
-by cosmological time, not the conventions individual observers use to label events as simultaneous
-
-(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
-
-simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
-
-
-
-Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
-
-
-
-Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
-
-(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
-
-predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
-
-
-
-Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
-
-
-
-Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
-
-structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
-
-ordering relation already determines the conformal structure of the spacetime metric. Geroch and
-
-Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
-
-whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
-
-selects a physically preferred representative of a class of orderings already latent in globally
-
-hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure

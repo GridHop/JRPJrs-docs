@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 12 (1,800 words)
+Part 05 of 12 (1,798 words)
 
 > Memory is not stored as a discrete "file," but as a distributed configuration of physical and
 
@@ -226,7 +226,7 @@ As a result:
 
 
 
-    Imagination (generation without prior encoding)
+    Imagination (generation that need not be constrained by a specific past event)
 
 
 
@@ -847,17 +847,5 @@ Biological systems operate through:
 
 
 • Chemical reactions
-
-
-
-• Molecular interactions
-
-
-
-• Electrochemical signaling
-
-
-
-• Metabolic processes
 
 

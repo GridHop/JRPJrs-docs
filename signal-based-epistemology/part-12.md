@@ -1,6 +1,12 @@
 # Signal-Based Epistemology — Explained
 
-Part 12 of 12 (210 words)
+Part 12 of 12 (229 words)
+
+    in Cognitive Sciences, 11(1), 16–22.
+
+
+
+Moray, N. (1959). Attention in dichotic listening: Affective cues and the influence of instructions.
 
     Quarterly Journal of Experimental Psychology, 11(1), 56–60.
 

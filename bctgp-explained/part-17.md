@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 68 (1,798 words)
+Part 17 of 68 (1,786 words)
+
+Scope of the Research Program. CTGP specifies ontological constraints on possible quantum-gravity
+
+theories rather than providing a completed microscopic theory. The framework presently leaves open:
+
+the mathematical realization of σ at the Planck scale; the origin of causal relations C; the
+
+mechanism by which volume information arises from causal structure; the reconstruction of metric
+
+geometry from causal ordering; and the microscopic derivation of effective laws. CTGP should
+
+therefore be understood as a generative ontology and a research program constraining future theories
+
+of quantum gravity. The research program has a well-defined core: any adequate quantum-gravity
+
+theory must preserve causal directionality, produce emergent geometry from pre-geometric ordering,
+
+and recover the effective description characterized by the CTGP action in the low-energy limit.
+
+
+
+Primitive Generative Structure Principle. Explanatory chains terminate in primitive structures.
+
+Within CTGP, σ-ordering and minimal generative laws are primitive. The question “what governs σ?”
+
+receives the answer: nothing governs σ from without, for the same reason that causal order in
+
+causal-set theory requires no external explanation, logical consistency is not explained by a meta-
+
+logic, and quantum postulates are not derived from a more fundamental theory. Explanatory
+
+termination in primitive structures is a standard and unavoidable feature of any axiomatic
+
+framework. No contradiction arises from this termination; it is a feature of all foundational
+
+theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
+
+formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no
+
+regress threatens because no further explanation is required of a primitive.
+
+
+
+Unified Ontological Thesis of CTGP. Reality is fundamentally constituted by a minimal lawful
+
+generative structure consisting of a primitive ordering parameter σ and associated causal relations
+
+C. Classical spacetime geometry, relativistic causal structure, stress-energy descriptions, and
+
+Einsteinian dynamics are emergent effective representations arising when the generated domain
+
+acquires sufficient structure to support stable signal propagation and reproducible dynamical
+
+regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
+
+of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
+
+This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
 
 principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
 
@@ -271,71 +329,3 @@ Proof. Using the symmetry of ∇_μ∂_νσ and n^μ n_μ = −1, one finds n^μ
 n^μ∇_μ n_ν = −∂_ν ln√f − n_ν n^μ∂_μ ln√f = −D_ν ln√f. □
 
 
-
-Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
-
-If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
-
-flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
-
-the effective potential
-
-
-
-        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
-
-
-
-On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/aH)², and
-
-inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
-
-therefore responds to matter density far more strongly than to gravity.
-
-
-
-11.2 Relative Tilt Between the Generation Flow and Matter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Linearize about FLRW in longitudinal gauge, with pressureless matter and λ = 0. Write the covariant
-
-velocities of the two flows as u_i = ∂_{iV}, so that V_σ = −δσ/σ̄̇ for the generation flow, while
-
-matter obeys V̇_m = −Φ. The linearized norm condition gives δσ̇ = Φσ̄̇ + δf/(2σ̄̇).
-
-
-
-Proposition 11.2 (Relative tilt). The relative tilt T ≡ V_σ − V_m is gauge-invariant and obeys
-
-
-
-        Ṫ = −(ḟ/2f̄) T − Δ_f,  Δ_f ≡ δf/(2f̄) + (ḟ/2f̄) V_m,
-
-
-
-with the metric potential Φ cancelling identically. For f = f(σ), Δ_f = −(ḟ/2f̄)T and Ṫ = 0, so the
-
-physical relative velocity v = kT/a decays as 1/a. For f = ρ_c²/ρ_*² in the matter era, the equation
-
-becomes Ṫ − 3HT = −Δ_c, where Δ_c is the comoving density contrast, with solution
-
-
-
-        T = C a³ + 2Δ_c/H,  v = C k a² + 2 (k/aH) Δ_c.
-
-
-
-Two conclusions follow for density weighting. A primordial tilt grows as a² during matter domination
-
-and a³ during radiation domination, a growth factor of order 10²² from nucleosynthesis to the
-
-present alone and vastly larger from the end of inflation; an intrinsic tilt is therefore either
-
-fine-tuned to at least one part in 10²² initially or has already driven the foliation toward null.
-
-And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
-
-so that alignment of the generation flow with matter survives only on scales comparable to or larger

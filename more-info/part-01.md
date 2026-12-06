@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 5 (1,800 words)
+Part 01 of 6 (1,800 words)
 
 MORE INFO
 

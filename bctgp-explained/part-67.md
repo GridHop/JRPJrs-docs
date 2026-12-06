@@ -1,6 +1,106 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 67 of 68 (1,796 words)
+Part 67 of 68 (1,793 words)
+
+def coherent_states(alphas, nc):
+
+    C = np.zeros((len(alphas), nc), complex)
+
+    C[:, 0] = np.exp(-np.abs(alphas)**2 / 2)
+
+    for n in range(1, nc):
+
+        C[:, n] = C[:, n - 1] * alphas / np.sqrt(n)
+
+    return C
+
+
+
+dp, npg = 0.12, 81
+
+pg = (np.arange(npg) - npg // 2) * dp
+
+
+
+def pointer_states(cu, cw, M, sg, chirp):
+
+    """field vector for each pair of pointer momenta after the coupling U, pointers prepared
+
+    in Gaussians of widths sg, pre-chirped by exp(i M_kk p_k^2/2) if chirp"""
+
+    P = np.stack([a.ravel() for a in np.meshgrid(pg, pg, indexing='ij')], 1)
+
+    amp = np.prod((2 * sg**2 / np.pi)**0.25 * np.exp(-sg**2 * P**2), axis=1)
+
+    ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
+
+    alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
+
+    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
+
+
+
+def chi_pointer(F, n1, n2):
+
+    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
+
+    G = F.reshape(npg, npg, -1)
+
+    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
+
+    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
+
+    return np.sum(A.conj() * B) * dp * dp
+
+
+
+def chi_sequential(order, eigs, sg, s):
+
+    def ms(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+
+    return run_order(order, eigs, ms)
+
+
+
+shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
+
+sg = np.array([0.8, 0.9])
+
+res = {}
+
+for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
+
+                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
+
+    R, E = geometry(pts, dl, scale)
+
+    M = Mret(pts, dl, scale)
+
+    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
+
+    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
+
+    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
+
+    r['fol'] = np.abs(T1 - T0[64]).max()
+
+    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
+
+    cu, cw = realize(E)
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+
+    D = np.diag(1 / (4 * sg**2))
+
+    Mo = M - np.diag(np.diag(M))
+
+    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
+
+    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
 
     r['Cord'] = cov_closed([0, 1], E, Sig, sg)
 
@@ -363,73 +463,3 @@ print('   P_phys = %.12f   P_A(2.0) = %.12f   P_A(4.0) = %.12f' % (P_phys, P_A(2
 print('   P_B(%.2f) = %.12f   P_B(3.0) = %.12f' % (1 - Ds.min(), P_B(1 - Ds.min()), P_B(3.0)))
 
 print('   A-time: ' + ', '.join('P_A(%.1f) = %.6f' % (t, P_A(t)) for t in (-0.5, 0.0, 0.5, 1.0)))
-
-print('   B-time: ' + ', '.join('P_B(%.1f) = %.6f' % (t, P_B(t)) for t in (-1.0, -0.4, 0.2, 0.6)))
-
-print('   O is a projector on the sector: max |O^2 - O| = %.1e'
-
-      % max(np.abs(O(O(c)) - O(c)).max() for c in chi))
-
-
-
-print('Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S')
-
-V1, V2 = kron(sy, I2), kron(P1, sx)
-
-g1, g2 = pulse(np.pi / 8), pulse(np.pi / 2)
-
-psi_neg, psi_pos = system_state(), system_state()
-
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi_neg, psi_pos])
-
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
-
-sstar = 1.0 + Ds.max()
-
-P_phys = sum(np.linalg.norm(E @ U[at(sstar)] @ c)**2 for U, c in zip(UD, chi)) * ds
-
-PA = sum(np.linalg.norm(E @ U[at(4.0)] @ c)**2 for U, c in zip(UD, chi)) * ds
-
-taup = sstar - Ds.min()
-
-PB = sum(np.linalg.norm(E @ U[at(taup + D)] @ c)**2 for U, D, c in zip(UD, Ds, chi)) * ds
-
-G1, G2 = expm(-1j * np.pi / 8 * V1), expm(-1j * np.pi / 2 * V2)
-
-mu = [np.sum(np.abs(chi[Ds < 0])**2) * ds, np.sum(np.abs(chi[Ds > 0])**2) * ds]
-
-p_rec_first = np.linalg.norm(E @ G1 @ G2 @ psi_neg)**2
-
-p_rot_first = np.linalg.norm(E @ G2 @ G1 @ psi_pos)**2
-
-print('   P_phys = %.12f   P_A(4.0) = %.12f   P_B(%.2f) = %.12f' % (P_phys, PA, taup, PB))
-
-print('   definite orders: record first %.6f (weight %.4f), rotation first %.6f (weight %.4f)'
-
-      % (p_rec_first, mu[0], p_rot_first, mu[1]))
-
-print('   weighted mixture of the two definite orders = %.12f'
-
-      % (mu[0] * p_rec_first + mu[1] * p_rot_first))
-
-
-
-print('Case 3: the same interactions, an offset-coherent observable (H_S = 0)')
-
-psi0 = system_state()
-
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi0, psi0])
-
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
-
-fplus = bump((Ds + 1.6) / 0.25) + bump((Ds - 1.6) / 0.25)
-
-fplus = fplus / np.sqrt(np.sum(fplus**2) * ds)                # coherent superposition of offsets
-
-amp_phys = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_A = sum(fp * (U[at(4.0)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_B = sum(fp * (U[at(taup + D)] @ c) for fp, U, D, c in zip(fplus, UD, Ds, chi)) * ds
-
-W1, W2 = G1 @ G2, G2 @ G1                       # offset -1.6: record first; +1.6: rotation first

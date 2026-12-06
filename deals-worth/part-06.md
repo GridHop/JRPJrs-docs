@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 06 of 22 (1,691 words)
+Part 06 of 22 (1,724 words)
 
 Which existences it covers: every physical organism in Eric's universe that has no cell wall within it and is larger than half of a 1mm cube.
 
@@ -36,7 +36,7 @@ The Through-Line
 
 
 
-The same principle runs under all of the above. Nothing is inserted into a mind fully formed — not for Eric receiving custom signals through a BCI, and not for an AGI receiving world data through an API. What arrives is signal or interface data; what the mind makes of it is the experience. That is why disorientation has to be built out of contradictory arrivals rather than out of tampering with the mind itself, and it is why an AGI confined to the interface is able to be genuinely confused when the interface disagrees with itself.
+The same principle runs under all of the above. Nothing reaches anyone as finished experience — not Eric receiving custom signals through a BCI, and not an AGI receiving world data through an API. What arrives is signal or interface data, and it has to be interpreted, by Eric's brain or by the AGI's own system, before there is anything to experience. Even the VRC's first words, which seem to Eric to arrive fully formed, seem that way only because his brain has already done the interpreting. That is why disorientation has to be built out of contradictory arrivals rather than out of tampering with the mind itself, and it is why an AGI confined to the interface is able to be genuinely confused when the interface disagrees with itself.
 
 
 

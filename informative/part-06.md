@@ -1,3 +1,7 @@
+Therefore, a thing can remain what it is as long as the characteristics essential to its continued identity are preserved, but that doesn’t mean the thing hasn’t changed in other respects.
+
+For example, a hurricane can be understood as a persisting macroscopic pattern or organized physical system, even while its constituent molecules, location, intensity, and structure change.
+
 Likewise, an organism can remain the same individual while undergoing physical changes.
 
 So I’d distinguish something remaining numerically the same from remaining qualitatively unchanged. Something doesn’t necessarily need to retain every characteristic to remain itself; only whatever conditions are necessary for its continued identity.

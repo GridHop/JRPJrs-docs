@@ -1,6 +1,88 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 35 of 68 (1,787 words)
+Part 35 of 68 (1,789 words)
+
+Other formulations require only that an instrument be covariant as a whole, with the symmetry
+
+permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+
+this kind. In such formulations the averaged channel can preserve the physical sector even though
+
+individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
+
+an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
+
+uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+
+densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+
+whether CSL must be so reformulated depends on the formulation and would require further argument.
+
+What the present construction establishes is sufficiency: invariant relational collapse operators
+
+provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
+
+proved above concerns the action of an operator on physical states; it does not show that every
+
+physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
+
+which is one realization among others.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q8. The Criteria in the Model, With Numerical Checks
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q8.1 Generative Law and Single Outcome
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
+
+‖F_k W Ψ_σ‖² and updates the state. Within a branch domain, the realized history is a single
+
+sequence of events. Sequences not realized in that domain are not facts of it: they have kernel
+
+probabilities before the transition and no Had-properties in that domain afterward. Under Postulate
+
+6, each alternative event is realized in a branch domain of its own, whose present world acquires
+
+its Had-property. This is single-outcome realism (C-d) at the level of the primitive ontology.
+
+Macroscopic outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-
+
+particle model, each flash is already an event.
+
+
+
+Q8.2 Weak Non-Supervenience in the Sharp Regime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
+
+exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
+
+Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
+
+The histories
+
+
+
+        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
+
+
+
+both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
 
 resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
 
@@ -265,77 +347,3 @@ every finite sequence of (hit time, event) pairs, and along every trajectory the
 Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
 
 construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
-
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
-
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
-
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
-
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
-
-exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
-
-state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
-
-over hits gives the state relation, as in Theorem 5.12. □
-
-
-
-Q9.3 Continuous-Time Histories as Marked Point Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In continuous time a history consists of event labels together with their times, and the truth
-
-profile contains a continuum of state propositions. Both must be defined explicitly.
-
-
-
-Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
-
-sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
-
-space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
-
-measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
-
-ω, the state at time s ∈ [0, t] is the normalized vector
-
-
-
-        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
-
-
-
-        for t_j ≤ s < t_{j+1},
-
-
-
-with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
-
-
-
-Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
-
-to the reference measure,
-
-
-
-        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
-
-
-
-The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
-
-
-
-Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
-
-(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
-
-where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is

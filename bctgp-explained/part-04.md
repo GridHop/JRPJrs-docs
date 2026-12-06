@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 68 (1,800 words)
+Part 04 of 68 (1,794 words)
+
+The point can be put more sharply. Einstein’s field equations are local relations between geometry
+
+and matter: wherever there is spacetime, they constrain how its curvature is related to its matter
 
 content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
@@ -301,15 +305,3 @@ by the present configuration, one subset of which functions as a causal record.
 While CTGP holds that earlier states do not persist as independently existing regions of spacetime,
 
 the causal consequences of those states persist within the present state through ongoing temporal
-
-and generative progression. Some of those consequences remain organized as causal encodings and
-
-records accessible in the present. This should not be taken to imply that present encodings exhaust
-
-all truths about the past.
-
-
-
-CTGP distinguishes between:
-
-

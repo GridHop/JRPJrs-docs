@@ -1,6 +1,14 @@
 # Signal-Based Epistemology — Explained
 
-Part 08 of 12 (1,785 words)
+Part 08 of 12 (1,794 words)
+
+• Continuity of organization
+
+
+
+• Persistence of causal structure
+
+
 
 • Ongoing functional coherence
 

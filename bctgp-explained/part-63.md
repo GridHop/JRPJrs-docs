@@ -1,6 +1,98 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 68 (1,798 words)
+Part 63 of 68 (1,794 words)
+
+Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}
+
+Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}
+
+w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))
+
+e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)
+
+tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()
+
+print(f"12b. sharp, fixed initial state: same present ray: "
+
+      f"{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};")
+
+print(f"     next-event total variation = {tv_b:.4f}")
+
+
+
+# ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform
+
+E, nT = (1, 2, 0), 3
+
+def h(psi, m):                                          # Pr(event E at stage nT | psi at m)
+
+    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2
+
+    tot = 0.0
+
+    for k in F:
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
+
+        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
+
+    return tot
+
+cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
+
+Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
+
+def doob(hist):
+
+    psi, p_ = phiA0.copy(), 1.0
+
+    for m, k in enumerate(hist):
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
+
+        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
+
+        p_ *= q*hn/h(psi, m); psi = nxt
+
+    return p_
+
+dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
+
+print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
+
+      f"max diff = {dmax:.1e}")
+
+
+
+# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
+
+rq = np.random.default_rng(2026)
+
+nq = 6
+
+slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
+
+def qubits(x): return {slots[x][1], slots[x][1] + 1}
+
+direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
+
+          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
+
+prec = set(direct)
+
+while True:                                             # transitive closure
+
+    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
+
+    if not new: break
+
+    prec |= new
+
+def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
+
+    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
+
+    return [Q[0:4, :], Q[4:8, :]]
 
 def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
 
@@ -375,83 +467,3 @@ Output:
 7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
 
 8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
-
-9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
-
-   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
-
-10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
-
-    minimum error probability for telling that pair apart (Helstrom) = 0.414
-
-11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
-
-    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
-
-12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
-
-     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
-
-12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
-
-     next-event total variation = 0.1000
-
-13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
-
-14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
-
-    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
-
-    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
-
-    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
-
-    non-commuting 'spacelike' pair: total variation between orders = 0.165
-
-15. same channel: True; joint law of (first event, later X outcome):
-
-    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
-
-    mutual information 0.000 vs 1.000 bits
-
-16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
-
-    P(backward) = 0.104042655, P(no advance) = 0.338161965;
-
-    infinite-lattice Bessel values 0.104042655, 0.338161965
-
-    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
-
-    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
-
-    superposed counter: reading at stage n is n or n+4, each with probability 0.5
-
-17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
-
-    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
-
-    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
-
-    cutoff 40 vs 50: max change = 8.8e-08
-
-18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
-
-    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
-
-18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
-
-    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
-
-Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
-
-Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QC. Verification of the Collapse and Two-Clock Results
-
-----------------------------------------------------------------------------------------------------
-
-

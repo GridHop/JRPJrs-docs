@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 68 (1,799 words)
+Part 07 of 68 (1,797 words)
+
+CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
+
+the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
+
+question for any presentist framework is what grounds physical continuity if earlier states do not
+
+persist. The structure of modern physics provides part of the answer. Conserved quantities arise
+
+from symmetries of physical law rather than from the persistence of particular physical
+
+configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
+
+momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
+
+however, these global conservation laws hold only where the spacetime possesses the corresponding
+
+symmetries; an expanding universe, for example, conserves no global energy in general. What holds
+
+generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
+
+Matter distributions, field configurations, and organizational structures may change, or cease to
+
+exist in their earlier form, while still participating in lawful transformations constrained by
+
+local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
+
+succession but lawful progression constrained by invariant structures inherited from spacetime and
+
+dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
+
+independent physical support for its continuity claims.
+
+
+
+Conservation laws govern physical quantities, not particular arrangements. The continued
+
+conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
+
+persistence of earlier physical organizations; conserved quantities remain embedded within
+
+continuously changing physical processes whose specific configurations change through time. CTGP
+
+therefore interprets conservation as evidence of lawful continuity across temporal and generative
+
+progression rather than as evidence that earlier states remain ontologically present. This refines
+
+item (i) of the conservation/organization/recoverability distinction above: physical existence
+
+continues through temporal and generative progression under symmetry-constrained laws, while what
+
+does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
+
+may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
+
+the persistence of causal influence reflects lawful causal continuity governed by conserved
 
 structure, not the continued existence of earlier states.
 
@@ -263,53 +319,3 @@ level sets are not met by it and are future Cauchy surfaces without being Cauchy
 the geometric condition that generation requires, and the geometry requires nothing more: a system
 
 whose worldline has ended at a singularity before a given stage is not among what exists at that
-
-stage, and every worldline that continues past a level set crosses it exactly once. The future
-
-Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
-
-the data on a level set actually determine their successors, or fix the probabilities of their
-
-successors, is a further, dynamical matter. It holds for general relativity and for relativistic
-
-field theories with well-posed initial-value formulations, given data of suitable regularity on
-
-smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
-
-would require a generalized formulation not established here; for the fundamental laws, including
-
-any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
-
-as a refutable commitment rather than as a consequence of the geometry.
-
-
-
-CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
-
-stated postulates rather than being adopted for convenience, and it matters which postulates deliver
-
-it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
-
-its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
-
-Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
-
-must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
-
-stronger requirement that each stage suffice for its successors, with no input from a boundary, a
-
-naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
-
-cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
-
-these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
-
-classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
-
-not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
-
-carries falsifiable content through what it excludes: a confirmed observation of closed timelike
-
-curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
-
-would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing

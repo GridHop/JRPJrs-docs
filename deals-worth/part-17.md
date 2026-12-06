@@ -1,6 +1,10 @@
 # Deal's Worth
 
-Part 17 of 22 (1,751 words)
+Part 17 of 22 (1,799 words)
+
+From the hallway come the sounds of a boy fighting pajama pants for the first time in his life and losing several early rounds. Jeff pulls a hoodie out of his dresser and tosses it out the door without looking. "And that."
+
+"This smells like you," Biscuit calls.
 
 "It's my hoodie."
 

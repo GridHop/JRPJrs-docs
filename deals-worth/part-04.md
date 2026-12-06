@@ -1,10 +1,6 @@
 # Deal's Worth
 
-Part 04 of 22 (1,687 words)
-
-	•	A wish-granter granter granting more wishes than 3 wishes per each time summoned as temporarily a wish-granter
-
-	•	“One changing/losing any ability to sense” via a way other than ”what is granted via ”a wish granted by a wish-granter””
+Part 04 of 22 (1,721 words)
 
 	•	Non-””gravity-magic”-related” magically manipulating physical biology (except via “”magical “wound-reparation regeneration”” and ”new existence being created/generated/originated/actualized via ”what is granted via ”a wish granted by a wish-granter””””)
 
@@ -58,7 +54,7 @@ Part 04 of 22 (1,687 words)
 
 6. “Use of magic”/Magic is not able to create multi-unit physical existences except via “what is granted via “a wish granted by a wish-granter””, and/or as fire/liquid/air/wind/”light(≤21,500 lumens)”
 
-7. “Mind/mental/emotion/mood/intention/””brain-related”/”mind-related” memory” itself” is not able to trigger/activate magic” except when it comes to any cursed object
+7. “Mind/mental/emotion/mood/intention/””brain-related”/”mind-related” memory” itself” is not able to trigger/activate magic”
 
 8. Any physical existence is able to display a visible “electricity-like”/”flame-like” appearance via magical ability/effect effortlessly, but only subject to the same radius conditions that would apply if such manifestation required effort and magical ability/effect usage
 
@@ -104,9 +100,9 @@ Part 04 of 22 (1,687 words)
 
 “Section 0021:
 
-“This is the state (overriding all that conflicts with such) of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
+“This is the state (utmost extra super overriding all that conflicts with such) of “what is in Eric's Universe” upon Eric's completion of Eric's modifications/creations regarding Eric's Universe:
 
-​​​​​​​​​​​​​​​​”Planet Earth contains 750 million “non-living”/”non-crystal”/”non-crystalline” cursed objects scattered across Earth's surface, distributed across all continents. These objects have very many well-thought-out "magical abilities/attributes/powers/effects"/auto-responses/auto-attacks/auto-defenses—all cherry-picked by "Eric and those who helped him create his universe". These cursed objects are absolutely indestructible; they cannot be damaged nor can any part be separated from them. Whenever any of them instantly appear in physical space, it never occupies an already occupied space nor ever positions itself inside any living existence. Although non-living, some cursed objects are "conscious and thinking". These conscious cursed objects can detect/observe others "via magically invisible, magically invulnerable magical "sensory organs"". When in physical touch-contact with another conscious thinking existence, at times, under specific conditions, these objects can temporarily fully manipulate/control that existence's “simulation-avatar”/”"magical abilities/attributes/powers/effects"/auto-responses/auto-attacks/auto-defenses” as if it were their own, such manipulation/control lasts for any random length of time within 8 hours or until too exhausted. All cursed objects are randomly positioned within a non-physical, invisible radius extending from planets (excluding rogue planets) to a distance of 57 million miles. An additional non-physical radius exists for each additional 57 million miles from these planets. Another 750 million “non-living”/”non-crystal”/”non-crystalline” cursed objects exist between these radiuses. No cursed object exceeds 4 feet in physical size.""”
+​​​​​​​​​​​​​​​​”Planet Earth contains 750 million “non-living”/”non-crystal”/”non-crystalline” cursed objects scattered across Earth's surface, distributed across all continents. These objects have very many well-thought-out "magical abilities/attributes/powers/effects"/auto-responses/auto-attacks/auto-defenses—all cherry-picked by "Eric and those who helped him create his universe". These cursed objects are absolutely indestructible; they cannot be damaged nor can any part be separated from them. Whenever any of them instantly appear in physical space, it never occupies an already occupied space nor ever positions itself inside any living existence. Although non-living, some cursed objects are "conscious and thinking". These conscious cursed objects can detect/observe others "via magically invisible, magically invulnerable magical "sensory organs"". These conscious cursed objects can detect/observe another conscious thinking existence's non-detailed, specific patterns of mental activity while in physical touch-contact with that conscious thinking existence. All conscious aspects aside, some cursed objects may always auto-monitor the "moods and emotions" of the conscious thinking existence that they are in physical touch-contact with, while in physical touch-contact with that existence, to auto-detect such "moods and emotions" to auto-trigger "magical abilities/attributes/powers/effects"/auto-responses/auto-attacks/auto-defenses via whichever particular "mood or emotion" is detected via the auto-detect. When in physical touch-contact with another conscious thinking existence, at times, under specific conditions, these objects can temporarily fully manipulate/control that existence's “simulation-avatar”/”"magical abilities/attributes/powers/effects"/auto-responses/auto-attacks/auto-defenses” as if it were their own, such manipulation/control lasts for any random length of time within 8 hours or until too exhausted. All cursed objects are randomly positioned within a non-physical, invisible radius extending from planets (excluding rogue planets) to a distance of 57 million miles. An additional non-physical radius exists for each additional 57 million miles from these planets. Another 750 million “non-living”/”non-crystal”/”non-crystalline” cursed objects exist between these radiuses. No cursed object exceeds 4 feet in physical size.""”
 
 
 

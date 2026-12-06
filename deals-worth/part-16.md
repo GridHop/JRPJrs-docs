@@ -1,6 +1,12 @@
 # Deal's Worth
 
-Part 16 of 22 (1,799 words)
+Part 16 of 22 (1,797 words)
+
+"Pine sap," Biscuit reports. "Pond water. And a sweater that's been in a closet since before phones."
+
+"Cedar block," Yogi says. "Keeps the moths honest."
+
+Biscuit's nose swings to Jeff, and his ears go flat with disappointment. "And you smell like you were smoking. The usual."
 
 Yogi's eyebrows have climbed so high over his sunglasses they're in danger of leaving. "Your dog talks clearer than my nephew."
 
@@ -187,7 +193,3 @@ In the bedroom, Alicia dives into the closet and comes out with an armful of red
 "They were my good pajamas."
 
 "And now they're his good pajamas."
-
-From the hallway come the sounds of a boy fighting pajama pants for the first time in his life and losing several early rounds. Jeff pulls a hoodie out of his dresser and tosses it out the door without looking. "And that."
-
-"This smells like you," Biscuit calls.

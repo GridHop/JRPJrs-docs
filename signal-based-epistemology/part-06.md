@@ -1,6 +1,18 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 12 (1,798 words)
+Part 06 of 12 (1,795 words)
+
+• Molecular interactions
+
+
+
+• Electrochemical signaling
+
+
+
+• Metabolic processes
+
+
 
 Digital systems operate through:
 
@@ -861,5 +873,3 @@ advancement, focusing on the role of explanation in collective knowledge and soc
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Within the signal-based framework, communication is the deliberate transmission of signals between

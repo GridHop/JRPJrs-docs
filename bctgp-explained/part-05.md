@@ -2,6 +2,18 @@
 
 Part 05 of 68 (1,788 words)
 
+and generative progression. Some of those consequences remain organized as causal encodings and
+
+records accessible in the present. This should not be taken to imply that present encodings exhaust
+
+all truths about the past.
+
+
+
+CTGP distinguishes between:
+
+
+
     (i) ontological persistence, which is limited to present physical structures and their encoded
 
     causal records, and
@@ -214,13 +226,13 @@ past-tensed property of having been, at an earlier stage, such that the system w
 
 nothing has incompatible properties. Under Postulate 6 the same holds of each version within its
 
-branch domain. The versions of a branching whole (§5.2.3) are parts located in different branch
+branch domain (§5.2.3). A version is not a part of anything that spans domains: it is a whole
 
-domains, not temporal parts; because they are co-present at each value of cosmological time
+system, wholly present on its own domain’s stage, and the versions in different domains are
 
-(Definition 17.25), the whole is wholly present on the hypersurface of reality at every such value,
+numerically distinct systems that are co-present at each value of cosmological time (Definition
 
-though after a branching no single branch domain contains all of it.
+17.25) without composing a further system.
 
 
 
@@ -277,7 +289,3 @@ further shapes, and nothing they describe exists anywhere else.
 The analogy has one main limit. Clay changes shape within a time and space that exist independently
 
 of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
-
-generative progression is itself the temporal ordering of what exists, and the time that tracks it
-
-belongs to the universe itself: cosmological time, a global time defined at every event by the

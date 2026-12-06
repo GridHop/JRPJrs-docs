@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 45 of 68 (1,790 words)
+Part 45 of 68 (1,796 words)
+
+Proof. Every region lies in its own causal future, so two overlapping regions each meet the causal
+
+future of the other, and the relation of Definition 13.8 has a cycle. An admissible configuration
+
+therefore has at most one center in each cell. The cell counts are independent Poisson variables
+
+with means μ_i ≥ λv, and Pr(count ≤ 1) = e^{−μ}(1 + μ) is decreasing in μ. For translates, suppose
+
+the support contains a coordinate ball of radius r about some point c. If x and x′ lie in a cube of
+
+side r/2, then |x − x′| < r, so c + x lies in both translated supports. □
+
+
+
+Proposition 13.23 (The order of interfering collapses matters). Let h_1 and h_2 be real test
+
+functions, σ_1, σ_2 > 0, and ρ a state in which φ(h_1) and φ(h_2) have finite variances V_1 and V_2.
+
+Apply Gaussian collapses of φ(h_1) and φ(h_2) to ρ in either order. If collapse 1 is applied first,
+
+the outcomes have variances V_1 + σ_1² and V_2 + σ_2² + E(h_1, h_2)²/(4σ_1²). If collapse 2 is
+
+applied first, the outcomes have variances V_1 + σ_1² + E(h_1, h_2)²/(4σ_2²) and V_2 + σ_2². Hence,
+
+whenever E(h_1, h_2) ≠ 0, the two orders give different joint laws, for every such state.
+
+
+
+Proof. Each outcome is the Born-rule value of the collapsed observable in the state at its collapse,
+
+plus independent Gaussian noise of variance σ_k² (Proposition 13.15(a)). If collapse 1 comes first,
+
+its unread effect on the second outcome is the random kick of Proposition 13.15(b). Since
+
+e^{itφ(h₁)} φ(h_2) e^{−itφ(h₁)} = φ(h_2) − t E(h_1, h_2), the distribution of φ(h_2) after the kick
+
+is that of its value in ρ shifted by −t E(h_1, h_2), with t independent of the state, of mean zero
+
+and of variance 1/(4σ_1²). The mean is unchanged and the variance grows by E(h_1, h_2)²/(4σ_1²). The
+
+other order is symmetric. □
+
+
+
+Proposition 13.24 (No Lorentz-invariant law for random smearings). On four-dimensional Minkowski
+
+space, with a free field of mass m ≥ 0, or in any dimension with m > 0, let x be a point and μ a
+
+Borel probability measure on the set of real test functions h with Eh ≠ 0. Then μ is not invariant
 
 under the Lorentz transformations about x. In particular, no single test function with Eh ≠ 0 is
 
@@ -241,47 +291,3 @@ T(x)| ≤ τ }.
     whose centers differ in cosmological time by more than 2τ.
 
 
-
-    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
-
-    region that is symmetric under time reflection about its center. If O_j meets the causal future
-
-    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
-
-    every admissible configuration, ordering by the times of the centers is a linear extension of
-
-    the causal order.
-
-
-
-Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has T ≤
-
-T(x_i) + τ < T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write vectors as
-
-a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
-
-O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
-
-meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
-
-−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
-
-a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
-
-contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
-
-− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
-
-A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
-
-regions is one-way, and the causal order is the transitive closure of these relations, so it
-
-increases the time of the centers. □
-
-
-
-Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
-
-spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
-
-the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field

@@ -1,6 +1,68 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 68 (1,796 words)
+Part 13 of 68 (1,799 words)
+
+    determine the CMB frame and locate themselves within it.
+
+
+
+    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
+
+    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
+
+
+
+CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
+
+absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
+
+local Lorentz invariance while maintaining a physically motivated global generation parameter. The
+
+resulting “universal tick” is therefore not a universal clock visible identically to every observer
+
+but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
+
+Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
+
+it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
+
+local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
+
+the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
+
+generated and what has not.
+
+
+
+9.4.1 Co-presence, Cosmic Time, and Synchronization
+
+
+
+Co-presence is not a relation added to existence but a consequence of it. Since only the present
+
+exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
+
+belongs to a single generative stage of reality: the present stages of all branch domains at one
+
+value of cosmological time. This is why CTGP requires a global foliation: existence cannot be frame-
+
+relative, so there must be one fact about which events constitute the present. Cosmological time
+
+specifies which surfaces these are (§6.1).
+
+
+
+Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
+
+presence is equality of σ: two co-present events occur at the same cosmological generation stage
+
+because they carry the same value of σ. This is not a correlation between two facts but a single
+
+fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
+
+cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
+
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
 
 time. What does not follow from equality of σ is equality of proper time, which differs between
 
@@ -201,55 +263,3 @@ global time, it sets itself from the local cosmic microwave background temperatu
 rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
 
 are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
-
-never signal each other, and their local times don't agree, but they still belong to the same stage
-
-of the present. Think of a computer’s shared system time, with each program showing its own timer —
-
-except that no clock anywhere keeps the present; the universe’s own structure does.
-
-
-
-9.4.2 Why There Is Always a Present
-
-
-
-Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
-
-is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
-
-not a synchronization procedure — simply that reality has a current state, which is succeeded by
-
-another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
-
-which side of this dispute is the revisionary one. The block universe does not merely add a claim to
-
-ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
-
-ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
-
-assumption, not to motivate the assumption itself.
-
-
-
-The present also need not be postulated as an additional structure laid over spacetime. On this
-
-framework it is constituted. At any generative stage, every physical system in the universe is in
-
-transition from its present state to its next. This is CTGP’s ontological premise and is not
-
-established by general relativity, which describes lawful succession without asserting that later
-
-states are brought into existence; what follows here is what that premise yields, not a derivation
-
-of it. Take the totality of those transitions — one per system, across the whole universe — and that
-
-totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
-
-privileged; it is the present state of the universe as a whole, comprising the present stages of all
-
-branch domains at one value of cosmological time, all currently being generated. Once the generative
-
-ontology is adopted, the universe-wide present is therefore not an additional structure appended to
-
-the physical dynamics; it is constituted by the totality of physically ongoing state transitions.

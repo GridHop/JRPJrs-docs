@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 68 (1,800 words)
+Part 01 of 68 (1,793 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -108,9 +108,11 @@ each domain’s geometry is sourced by its own matter, consistent with the Page�
 
 Lucretian truthmakers, the tense semantics, and the theorem that the past cannot be revised hold per
 
-domain. Persons and other systems persist through branching as branching wholes whose post-branching
+domain. Persons and other systems persist through branching by causal continuity: after a branching,
 
-versions are numerically distinct.
+each domain contains a numerically distinct version of the system, and each version was the one
+
+system on the shared stage.
 
 
 
@@ -327,7 +329,3 @@ CTGP’s core claim is not that relativity is false, but that the ontology sugge
 ‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
 
 generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
-
-lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
-
-hypersurface descriptions in the emergent-geometric limit. More precisely, minimal generative laws

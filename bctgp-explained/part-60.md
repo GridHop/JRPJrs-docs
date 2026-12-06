@@ -1,6 +1,92 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 68 (1,798 words)
+Part 60 of 68 (1,800 words)
+
+permit. Differently constituted systems therefore differ in their participatory capacities — in what
+
+they can receive, register, and enter into — and their experiential ranges, including the scope,
+
+integration, persistence, and contents of awareness, are correspondingly not identical. These
+
+constraints are specifiable in physical terms, whereas experiential range is not; the former
+
+constrains the latter without determining or revealing it. The criterion asserts the non-identity of
+
+ranges; it does not specify the content of any range, and it does not hold that experience is
+
+available only to non-digital substrates. The third concerns realization: within a shared
+
+experiential category, each experiencer instantiates that experience in a way particular to itself —
+
+a point holding between any two experiencers and implying nothing about substrate in particular.
+
+
+
+D.5 Substrate-Sensitivity and the Mapping Problem
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
+
+necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
+
+substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
+
+and causally continues information — shape the character of experience. This is the mapping problem,
+
+explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
+
+instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
+
+quale mapping. That mapping requires additional theoretical work.
+
+
+
+Three bridge principle options are available:
+
+
+
+• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
+
+  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
+
+  CTGP's temporal ontology.
+
+• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
+
+  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
+
+  successor theory provides the specific mapping.
+
+• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
+
+  present-slice structure constrains — into macro-experiential properties. CTGP's physically
+
+  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
+
+  roles.
+
+
+
+CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
+
+mapping from the intrinsic properties of causally continuous, classicalized physical processes at
+
+Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
+
+question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
+
+and protopanpsychist composition — the framework constrains but does not decide between them.
+
+
+
+D.6 The Remaining Mapping Problem
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
 
@@ -345,85 +431,3 @@ Stated carefully, the metaphor says this: the present carries forward organized 
 which earlier stages can be reconstructed, because the transformations were lawful and partially
 
 information-preserving. The universe does not keep books. The universe is the current page, written
-
-by the previous page, with the previous page gone.
-
-
-
-E.5 Co-presence: What Is Entailed and What Is Selected
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
-
-one of which is contested.
-
-
-
-E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
-
-
-
-If the collapse was generated at all, the stage it belonged to was generated — and generation is not
-
-selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
-
-collapse to have been real while our own concurrent existence was somehow in abeyance, which is
-
-incoherent rather than merely unsupported.
-
-
-
-The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
-
-then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
-
-the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
-
-lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
-
-hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
-
-still being carried forward — so its reality is independently attested, not inferred from the
-
-supernova.
-
-
-
-This follows from Postulate 1 together with the reality of the event. It does not require the
-
-supernova’s light, and it is not something the light could have established.
-
-
-
-E.5.2 Which Earth-Stage It Was Requires the Foliation
-
-
-
-What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
-
-cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
-
-pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
-
-subtraction, and the subtraction requires a slicing.
-
-
-
-The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
-
-an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
-
-roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
-
-and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
-
-nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
-
-division drawn above.
-
-
-
-CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:

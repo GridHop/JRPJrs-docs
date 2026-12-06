@@ -1,6 +1,110 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 62 of 68 (1,793 words)
+Part 62 of 68 (1,798 words)
+
+and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
+
+cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
+
+indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
+
+centered at separation d. Analytical results are proved in the text; the script checks them
+
+numerically to double-precision tolerance.
+
+
+
+# Numerical checks for the Z_N three-particle QRF model with
+
+# flash-type stochastic collapse (companion to Parts V–X of
+
+# "Branching Cosmic-Time Generative Presentism").
+
+import itertools
+
+import numpy as np
+
+from scipy.linalg import expm
+
+
+
+N = 5                      # sites on the ring Z_N
+
+lam = 0.6                  # hit probability per stage
+
+s = 0.8                    # flash width (in lattice units)
+
+Jhop, g, tau = 0.7, 0.9, 0.5
+
+rng = np.random.default_rng(7)
+
+
+
+def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
+
+def ridx(x, y): return (x % N) * N + (y % N)
+
+D, d2 = N**3, N**2
+
+
+
+# global translation U_g and projector onto the invariant (physical) sector
+
+def U(gg):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
+
+    return M
+
+Pi = sum(U(gg) for gg in range(N)) / N
+
+
+
+# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
+
+def J(frame):
+
+    M = np.zeros((D, d2))
+
+    for f in range(N):
+
+        for x, y in itertools.product(range(N), repeat=2):
+
+            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
+
+            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
+
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
+
+    return M
+
+JA, JB, JC = J('A'), J('B'), J('C')
+
+for M in (JA, JB, JC):
+
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+
+perm = np.zeros((d2, d2))
+
+for x, y in itertools.product(range(N), repeat=2):
+
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
+
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
+
+
+
+# invariant generators: hopping + relational potential, and relational flashes
 
 def shift(i):
 
@@ -381,95 +485,3 @@ print(f"     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; "
       f"next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})")
 
 # (b) sharp flashes, J = 0, one fixed initial state
-
-Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}
-
-Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}
-
-w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))
-
-e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)
-
-tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()
-
-print(f"12b. sharp, fixed initial state: same present ray: "
-
-      f"{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};")
-
-print(f"     next-event total variation = {tv_b:.4f}")
-
-
-
-# ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform
-
-E, nT = (1, 2, 0), 3
-
-def h(psi, m):                                          # Pr(event E at stage nT | psi at m)
-
-    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2
-
-    tot = 0.0
-
-    for k in F:
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
-
-        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
-
-    return tot
-
-cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
-
-Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
-
-def doob(hist):
-
-    psi, p_ = phiA0.copy(), 1.0
-
-    for m, k in enumerate(hist):
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
-
-        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
-
-        p_ *= q*hn/h(psi, m); psi = nxt
-
-    return p_
-
-dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
-
-print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
-
-      f"max diff = {dmax:.1e}")
-
-
-
-# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
-
-rq = np.random.default_rng(2026)
-
-nq = 6
-
-slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
-
-def qubits(x): return {slots[x][1], slots[x][1] + 1}
-
-direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
-
-          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
-
-prec = set(direct)
-
-while True:                                             # transitive closure
-
-    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
-
-    if not new: break
-
-    prec |= new
-
-def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
-
-    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
-
-    return [Q[0:4, :], Q[4:8, :]]

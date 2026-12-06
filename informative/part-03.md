@@ -180,29 +180,23 @@ A photograph of a fire and a plan to start a fire may represent similar events w
 
 PART IV. Personal Identity
 
-18. Identity as continuity of one’s own mind
+18. Identity as one’s own causal continuity
 
-One candidate account of personal identity emphasizes the continuity of an individual’s mind as an ongoing causal and psychological process.
+One candidate account of personal identity emphasizes the continuity of an individual’s mind. A more basic account locates identity in the individual’s own causal continuity.
 
 This does not require retaining the same atoms, bodily configuration, or mental contents throughout life.
 
-Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual under ordinary identity judgments.
+Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual.
 
 The proposed criterion is:
 
-Personal identity consists in the continuity of one’s own mind as an ongoing causal and psychological process, rather than persistence of a particular material configuration.
+Personal identity consists in one’s own causal continuity, rather than persistence of a particular material configuration or particular psychological contents.
 
-Here, “mind” cannot mean only the thoughts currently experienced. Sleep, anesthesia, temporary unconsciousness, and memory loss need not terminate personal identity.
+Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate personal identity. Neither does amnesia severe enough to leave someone with an entirely new personality: the same individual continues, even though much of what shaped them and made their characteristics recognizably their own may be lost.
 
 The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
 
-Three forms of continuity are relevant:
+Three forms of continuity are relevant, and only the last is what personal identity consists in:
 
 \* Mental continuity: persistence of the individual’s organized psychological capacities and processes.  
 \* Memory continuity: preservation of and access to aspects of accumulated experience.  
-\* Causal continuity: the actual physical and psychological development connecting earlier and later stages.
-
-These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
-
-19. Identity under presentism
-

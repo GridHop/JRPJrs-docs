@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 14 of 22 (1,778 words)
+Part 14 of 22 (1,784 words)
 
 "And you never had anybody wish it fixed?"
 
@@ -182,11 +182,11 @@ Yogi is quiet for a few steps. "You could wish it off."
 
 
 
-What Jeff doesn't say is the part that sometimes keeps him up at night. The book is very clear that some cursed objects can think, and that a thinking one can observe the thoughts of whoever it's touching, for as long as it's touching them.
+What Jeff doesn't say is the part he finds a bit unsettling. The driving, he understands. Some cursed objects, conscious or not, automatically register the moods and emotions of whoever is in physical contact with them, and the right mood automatically sets off their magic, with no effort on the object's part. For his ring, that mood is clearly anger. But according to the book, some cursed objects can also think, and a thinking one can observe the patterns of a mind through the touch of whoever is in physical contact with it, for as long as that contact lasts. Not the details. Just the patterns.
 
 
 
-If this is one of the thinking ones, it has been reading him since the day he put it on. It has been reading everything the VRC ever told him.
+If this is one of the thinking ones, it has been observing his daily activities since the day he put it on. And who knows how much information mind patterns add up to.
 
 
 
@@ -431,13 +431,5 @@ Jeff pulls a pocketknife from his jeans and walks to the pine standing directly 
 
 
 Jeff finds the footprints by the pond.
-
-
-
-They're on a flat shelf of gray rock at the water's edge: a single set of shoe prints, ordinary size, darker than the stone around them. Wet. He crouches and watches the outline of one heel shrink inward as the sun eats it, the edges going pale and dry while the center stays dark.
-
-
-
-Minutes old. Maybe less.
 
 

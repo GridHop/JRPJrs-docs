@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 68 (1,795 words)
+Part 09 of 68 (1,798 words)
+
+thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
+
+from entropy production. Second, in a discrete quantum-gravity setting, σ admits a possible
+
+realization within causal-set approaches, where growth dynamics suggest a natural analogue of
+
+spacetime generation (Rideout and Sorkin 2000): one possible interpretation is that σ corresponds,
+
+in an appropriate continuum approximation, to an averaged measure of generated causal structure.
+
+CTGP does not presently provide a rigorous derivation of this correspondence and therefore treats it
+
+as a motivating analogy rather than a proven result. Importantly, causal-set approaches represent
+
+one possible discrete realization of CTGP’s more general continuous generative-flow ontology; CTGP’s
+
+continuum structure is the generation flow ∇_μσ, and discrete models provide compatible but non-
+
+foundational instantiations. These two independent lines of motivation suggest possible deeper
+
+foundations for σ, but neither presently constitutes a derivation of the CTGP formalism.
+
+
+
+6.3 The Generation Parameter as Cosmological Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The causal-structure results of HKM, Malament, Geroch, and Bernal–Sánchez jointly establish three
+
+facts: that relativistic spacetime possesses an objective causal ordering not reducible to
+
+coordinate choice; that this ordering can be represented by a continuous global time function; and
+
+that in globally hyperbolic spacetimes it can be smoothed into a temporal function whose level sets
+
+are spacelike Cauchy hypersurfaces. Geometry alone determines the existence of admissible temporal
+
+orderings, though not yet their physical interpretation. CTGP resolves that remaining freedom
+
+through cosmological time, which is fixed by the causal and metric structure alone. In FLRW its
+
+level sets are orthogonal to the comoving matter congruence; beyond FLRW the alignment is
+
+approximate (see *Alignment with matter* below). The matter frame is where the present is realized,
+
+not what defines it. These reconstruction results are additionally strengthened by the pre-geometric
+
+ontology of §10.3: since causal structure determines most geometric information up to conformal
+
+factors, CTGP’s commitment to fundamental causal ordering naturally supports the claim that geometry
+
+is emergent from causality rather than prior to it. The HKM and Malament theorems are not merely
+
+mathematical scaffolding for CTGP; under the pre-geometric reading, they become expressions of the
 
 ontological priority of causal ordering over metric structure. The reconstruction direction — from
 
@@ -273,65 +331,3 @@ the set where τ fails to be differentiable has measure zero and includes the ev
 geodesics cross, which is where the level sets acquire corners (§6.1; §11.4). Statements about n^μ,
 
 the unit normal, and the lapse are accordingly almost-everywhere statements. The level sets
-
-themselves, and with them co-presence, are defined everywhere, corners included. The flow lines also
-
-remain defined everywhere: every event lies on at least one maximizing geodesic from the initial
-
-singularity (Theorem 17.4), although at a corner more than one may pass through the same event.
-
-Where a smooth foliation is needed, as in the ADM formalism, the dynamics are computed in one
-
-without changing which events are co-present (§8).
-
-
-
-6.6.1 Propagation of the Generative Field
-
-
-
-Along the generation flow, dσ/dτ = F′(τ); for σ = τ, σ advances at unit rate along every generator.
-
-The propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ), obtained from the action of §9.1, is linear and
-
-homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f is constant: given
-
-σ, it transports the multiplier λ along the flow from its value on an initial surface (§6.9).
-
-
-
-6.7 Constraint-Preserving Selection of the Present Foliation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Identifying the present with a foliation also requires that each leaf be admissible initial data.
-
-This requirement is supplied by the initial-value structure of general relativity. For a spacelike
-
-hypersurface Σ_σ to represent a physically admissible present, the induced metric h_{ij}, extrinsic
-
-curvature K_{ij}, and matter data on that hypersurface must satisfy the Hamiltonian constraint
-
-R^{(3)} + K² − K_{ij}K^{ij} = 16πGρ and the momentum constraints ∇_j(K^j_i − δ^j_i K) = 8πGj_i.
-
-These equations are consistency conditions on any admissible “instant” of the universe; a
-
-hypersurface whose induced data fail to satisfy them cannot serve as valid initial data for the
-
-Einstein–matter dynamics.
-
-
-
-CTGP therefore refines its selection principle: the present hypersurfaces Σ_σ are those members of
-
-the admissible temporal foliation for which the induced data satisfy the ADM constraints and whose
-
-succession is generated by the Einstein–matter dynamical equations without appeal to future boundary
-
-conditions. In this sense, σ labels not merely a monotone scalar ordering but a constraint-
-
-preserving family of generated presents. The parameter is not introduced as a freely chosen cosmic
-
-clock and only afterward tied to matter; rather, it indexes the sequence of hypersurfaces on which

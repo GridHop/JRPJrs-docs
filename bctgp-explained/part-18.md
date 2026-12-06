@@ -1,6 +1,74 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 68 (1,790 words)
+Part 18 of 68 (1,798 words)
+
+Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
+
+If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
+
+flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
+
+the effective potential
+
+
+
+        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
+
+
+
+On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/aH)², and
+
+inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
+
+therefore responds to matter density far more strongly than to gravity.
+
+
+
+11.2 Relative Tilt Between the Generation Flow and Matter
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Linearize about FLRW in longitudinal gauge, with pressureless matter and λ = 0. Write the covariant
+
+velocities of the two flows as u_i = ∂_{iV}, so that V_σ = −δσ/σ̄̇ for the generation flow, while
+
+matter obeys V̇_m = −Φ. The linearized norm condition gives δσ̇ = Φσ̄̇ + δf/(2σ̄̇).
+
+
+
+Proposition 11.2 (Relative tilt). The relative tilt T ≡ V_σ − V_m is gauge-invariant and obeys
+
+
+
+        Ṫ = −(ḟ/2f̄) T − Δ_f,  Δ_f ≡ δf/(2f̄) + (ḟ/2f̄) V_m,
+
+
+
+with the metric potential Φ cancelling identically. For f = f(σ), Δ_f = −(ḟ/2f̄)T and Ṫ = 0, so the
+
+physical relative velocity v = kT/a decays as 1/a. For f = ρ_c²/ρ_*² in the matter era, the equation
+
+becomes Ṫ − 3HT = −Δ_c, where Δ_c is the comoving density contrast, with solution
+
+
+
+        T = C a³ + 2Δ_c/H,  v = C k a² + 2 (k/aH) Δ_c.
+
+
+
+Two conclusions follow for density weighting. A primordial tilt grows as a² during matter domination
+
+and a³ during radiation domination, a growth factor of order 10²² from nucleosynthesis to the
+
+present alone and vastly larger from the end of inflation; an intrinsic tilt is therefore either
+
+fine-tuned to at least one part in 10²² initially or has already driven the foliation toward null.
+
+And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
+
+so that alignment of the generation flow with matter survives only on scales comparable to or larger
 
 than the horizon.
 
@@ -283,61 +351,3 @@ Proof. An observation is a physical process, and its outcome is a function of th
 the stage where it occurs. Both readings assign the same admissible histories and the same measure
 
 μ, and hence the same distribution of present records at every stage, so each observable has the
-
-same distribution — the pushforward of μ — under both. □
-
-
-
-Remark (what is observed). Every observation available to an observer is an observation of present
-
-records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
-
-information about an earlier state, but information about another time is not the existence of that
-
-time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
-
-a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
-
-existing past state is not there to be observed; the notion of observing one is incoherent within
-
-the ontology. The same holds for the future, which a present observer can predict or represent but
-
-cannot observe, because it has not been generated. This does not break the equivalence; it is the
-
-reason the equivalence holds. Eternalism does not permit observation of another time either: its
-
-earlier events exist, but not at the observer’s location, and an observer interacts only with the
-
-records present there. Neither ontology allows an observer to observe another time as present. They
-
-differ only over whether the unobserved earlier events exist, and present records — the same under
-
-both — cannot decide that. A theory that did allow observation of another time as present would be
-
-different physics, with different records, and would fall under §§12.2–12.3 rather than under this
-
-proposition.
-
-
-
-Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
-
-the realized history as one member of the ensemble, weighted by μ; P represents it as generated
-
-stage by stage with the same transition probabilities. The observable statistics coincide.
-
-
-
-Remark (scope). The proposition assumes that every observation, including an observer’s reports
-
-about experience, is a physical record. First-person temporal phenomenology is not observable in
-
-this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
-
-Principle (§4.5), not as experimental evidence.
-
-
-
-Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
-
-bearing on it must come either from constraints the ontology places on which physics is possible

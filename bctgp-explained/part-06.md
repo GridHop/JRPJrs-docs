@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 68 (1,794 words)
+Part 06 of 68 (1,796 words)
+
+generative progression is itself the temporal ordering of what exists, and the time that tracks it
+
+belongs to the universe itself: cosmological time, a global time defined at every event by the
 
 geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
 
@@ -28,49 +32,53 @@ undergone its end. Branching does not end anything by that criterion, because no
 
 any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
 
-branch domain proceed exactly as in single-domain CTGP. What branching changes is how many regions a
+branch domain proceed exactly as in single-domain CTGP. What branching changes is how many systems
 
-persisting system occupies.
+continue from one: a system on the shared stage continues in every branch domain the branching
 
-
-
-A system that exists on the shared stage at a branching therefore persists as a branching whole. Its
-
-post-branching versions are numerically distinct: the version in the continuing domain and the
-
-version in each new domain are two, and each has its own later states. Before the branching there
-
-was one system, not several coinciding ones; the past up to the branching is shared, not duplicated.
-
-After it, the versions are parts of one persisting system located in different branch domains, in
-
-the way that two channels of one river are parts of one river system. Numerical identity is not
-
-strained. Version B is not version C, and neither is claimed to be identical to the other or to the
-
-whole, so the transitivity of identity, which defeats the claim that one person could be identical
-
-to each of two successors, is never invoked.
+generates.
 
 
 
-For persons the consequence is direct. A person who makes a decision at a branching stage persists
+The system that a given domain contains after the branching is the original system’s version in that
 
-in every branch domain the branching generates. Each version’s memories of the shared past are
+domain. The versions are numerically distinct: the version in the continuing domain and the version
 
-accurate, and they are memories of what that very person did, since the person the version belongs
+in each new domain are two, each has its own later states, and none is a part of anything that spans
 
-to did it; no version begins with borrowed records. Persistence across branching is causal
+domains. Yet each version was the system that existed on the shared stage, by the same causal
 
-continuity, not reconstruction: each version’s configuration is the immediate lawful successor of
+continuity that makes a system in single-domain CTGP the system it was at earlier stages. Before the
 
-the person’s configuration on the shared stage, and nothing is rebuilt from records. Properties that
+branching there was one system, not several coinciding ones; the past up to the branching is shared,
 
-differ between domains are had by different versions, as a poker can be hot at one end and cold at
+not duplicated. The identity facts are those of the standard case of a dividing amoeba, though here
 
-the other, so no person has incompatible properties, and no fact is relative to a domain in the
+no process occurs: before the division there is one amoeba, after it there are two, and each of the
 
-sense excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
+two was that amoeba rather than a new one assembled from it.
+
+
+
+For persons the consequence is direct. A person who makes a decision at a branching stage continues
+
+in every branch domain the branching generates: each domain contains a version of that person, each
+
+version is a person in their own right, and each was the person who made the decision. Each
+
+version’s memories of the shared past are accurate, and they are memories of what that very version
+
+did, since it was the person who did it; no version begins with borrowed records. Persistence across
+
+branching is causal continuity, not reconstruction: each version’s configuration is the immediate
+
+lawful successor of the person’s configuration on the shared stage, and nothing is rebuilt from
+
+records. Properties that differ between domains are had by different versions, each in its own
+
+domain, so no person has incompatible properties, and no fact is relative to a domain in the sense
+
+excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
 
 
 
@@ -90,33 +98,69 @@ Branching in BCTGP is transformation. No representation of the person is made an
 
 from one, so a branching is not a duplication in which a copy is produced from stored information.
 
-Every version satisfies the criterion, and BCTGP accordingly locates identity in the persisting
-
-person as a whole, with the versions as its parts. The judgment that two successors are plainly two
-
-people concerns successors who share one world and can meet; versions occupy different branch
-
-domains and never share one. BCTGP thus takes a definite position on whether branching ends personal
-
-identity: it does not.
 
 
+Every version satisfies the criterion, so each version was the original person, and after the
 
-Two clarifications fix what the branching whole is. First, each version has its own experience. The
+branching the versions are two people. BCTGP accepts both conclusions and denies the premise that
 
-person as a whole is not a single experiencer spanning domains, and nothing unifies the experiences
+joins them: that an identity which holds at one stage holds at every later stage. Identity holds at
 
-of different versions, so no mechanism of shared awareness across domains is implied; the locus of
+a stage. On the shared stage, the person who decided, version B, and version C were one person, and
 
-experience remains the present stage of each domain (Appendix D). Second, both the person and each
+every identity among them held at once; after the branching, B is not C, and nothing on any later
 
-version are entities: each is a non-abstract existence, and each version can intentionally act
+stage is identical to both. Transitivity therefore holds at every stage. From “B was the person and
 
-within its domain. A person includes their mind, the ongoing activity of their brain, without being
+C was the person” it follows that B was C, which BCTGP accepts; it does not follow that B is C,
 
-that activity, and after a branching the person includes the minds of all their versions, each mind
+since that would carry an identity from an earlier stage to a later one. This is the occasional
 
-belonging to one version.
+identity view defended by Gallois (1998), on which identity can hold at one time and fail at
+
+another.
+
+
+
+Its cost is the denial that identity is permanent, and critics argue that a relation which holds at
+
+one time and fails at another is not identity, since it is not transitive across times (Bader 2012).
+
+Presentism removes the cross-time relation that objection concerns. The shared stage no longer
+
+exists, so identity across a branching is not a relation that links present things to an earlier
+
+stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
+
+the past-tensed property of having been, on the shared stage, such that each version was that
+
+person, and every identity that holds, holds among things on one stage. The alternatives cost more.
+
+A condition excluding branching would end every person at every branching, and branching is
+
+ubiquitous; a criterion on which neither version was the original has the same result. Both conflict
+
+with Postulate 4, since no system undergoes any process at a branching. BCTGP thus takes a definite
+
+position on whether branching ends personal identity: it does not.
+
+
+
+Two clarifications fix what a version is. First, each version of a person has their own mind and
+
+their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
+
+experiences of different versions, so no mechanism of shared awareness across domains is implied;
+
+the locus of experience remains the present stage of each domain (Appendix D). Second, each version
+
+is an entity: a non-abstract existence, which in the case of a person can intentionally act within
+
+their domain. A person includes their mind, the ongoing activity of their brain, without being that
+
+activity, and after a branching each version of a person is a person with exactly one mind, their
+
+own.
 
 
 
@@ -251,59 +295,3 @@ that the universe’s accessible causal archive is finite and continually changi
 that all past truths are stored or that failure of record formation carries a Landauer cost.
 
 
-
-CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
-
-the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
-
-question for any presentist framework is what grounds physical continuity if earlier states do not
-
-persist. The structure of modern physics provides part of the answer. Conserved quantities arise
-
-from symmetries of physical law rather than from the persistence of particular physical
-
-configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
-
-momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
-
-however, these global conservation laws hold only where the spacetime possesses the corresponding
-
-symmetries; an expanding universe, for example, conserves no global energy in general. What holds
-
-generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
-
-Matter distributions, field configurations, and organizational structures may change, or cease to
-
-exist in their earlier form, while still participating in lawful transformations constrained by
-
-local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
-
-succession but lawful progression constrained by invariant structures inherited from spacetime and
-
-dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
-
-independent physical support for its continuity claims.
-
-
-
-Conservation laws govern physical quantities, not particular arrangements. The continued
-
-conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
-
-persistence of earlier physical organizations; conserved quantities remain embedded within
-
-continuously changing physical processes whose specific configurations change through time. CTGP
-
-therefore interprets conservation as evidence of lawful continuity across temporal and generative
-
-progression rather than as evidence that earlier states remain ontologically present. This refines
-
-item (i) of the conservation/organization/recoverability distinction above: physical existence
-
-continues through temporal and generative progression under symmetry-constrained laws, while what
-
-does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
-
-may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
-
-the persistence of causal influence reflects lawful causal continuity governed by conserved

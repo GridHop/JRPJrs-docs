@@ -1,6 +1,8 @@
 # Signal-Based Epistemology — Explained
 
-Part 07 of 12 (1,797 words)
+Part 07 of 12 (1,800 words)
+
+Within the signal-based framework, communication is the deliberate transmission of signals between
 
 systems, while explanation is a specialized form of communication aimed at making those signals
 
@@ -983,13 +985,5 @@ An individual system:
 
 
 Identity is therefore not based on static sameness, but on:
-
-
-
-• Continuity of organization
-
-
-
-• Persistence of causal structure
 
 

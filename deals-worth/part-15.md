@@ -1,6 +1,14 @@
 # Deal's Worth
 
-Part 15 of 22 (1,787 words)
+Part 15 of 22 (1,799 words)
+
+They're on a flat shelf of gray rock at the water's edge: a single set of shoe prints, ordinary size, darker than the stone around them. Wet. He crouches and watches the outline of one heel shrink inward as the sun eats it, the edges going pale and dry while the center stays dark.
+
+
+
+Minutes old. Maybe less.
+
+
 
 The prints don't come "out" of the pond. They start at the waterline, as though whoever made them stood there a while looking at the water. Then they lead away across the rock, eight steps, nine, ten, straight to a portal about the size of a front door.
 
@@ -427,9 +435,3 @@ Yogi's head comes up. "Who said that?"
 "He's family."
 
 The door swings open. A young yellow Australian shepherd stands in the doorway, not jumping, not wiggling, just leaning a shoulder against the frame with the unbothered posture of a teenager who has been waiting for his ride for eleven minutes and wants that noted. His nose picking up scents.
-
-"Pine sap," Biscuit reports. "Pond water. And a sweater that's been in a closet since before phones."
-
-"Cedar block," Yogi says. "Keeps the moths honest."
-
-Biscuit's nose swings to Jeff, and his ears go flat with disappointment. "And you smell like you were smoking. The usual."

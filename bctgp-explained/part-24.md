@@ -1,6 +1,74 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 68 (1,793 words)
+Part 24 of 68 (1,786 words)
+
+actuality as indexical, each world being actual from inside; BCTGP’s branch domains are all
+
+generated and so all concrete. In the Many Interacting Worlds approach, a large fixed number of
+
+classical worlds interact, and the interaction accounts for quantum effects (Hall, Deckert, and
+
+Wiseman 2014); BCTGP’s domains neither interact nor remain fixed in number.
+
+
+
+Bohmian mechanics marks one branch of an uncollapsed wavefunction by its particle configuration, and
+
+Brown and Wallace (2005) argue that the unoccupied branches contain all the structure of populated
+
+worlds. On that reading Bohmian mechanics already contains a marked main line together with real
+
+alternatives, close to BCTGP’s asymmetry, but its unoccupied branches have no configurations and so
+
+no main lines of their own (§10.5).
+
+
+
+Branching space-times (Belnap 1992) and the debate over a privileged “thin red line” among branching
+
+futures supply the logic of shared pasts and divergent continuations. In that literature the
+
+branches are possibilities, and the question is whether one is privileged as actual. In BCTGP every
+
+generated branch is concrete, and the main line is privileged as the continuation of its domain, not
+
+as the only actual branch. Modal realism holds that possible worlds are concrete and treats
+
+actuality as indexical (Lewis 1986), and Bricker (2006) combines concrete worlds with one absolutely
+
+actual world. BCTGP’s branch domains are not possible worlds in either sense: they are generated
+
+regions of one branching spacetime that share a past.
+
+
+
+Decoherent-histories formalisms assign probabilities to coarse-grained alternatives that branch
+
+(Gell-Mann and Hartle 1994). They supply a recognized formal representation of a tree of
+
+alternatives with probabilities and could serve as a coarse-grained description of BCTGP’s tree, but
+
+they do not by themselves say which alternatives are generated.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+16. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+BCTGP articulates a generative presentist ontology: earlier stages persist only through their
+
+consequences and records, M(σ) is the formal representation of the present’s past-tensed profile
+
+rather than an accumulating region, and the physical configuration instantiated on the present
+
+hypersurface Σ_σ, together with the configurations on the present stages of all other branch domains
+
+at the same value of cosmological time, is the whole of what exists. The framework preserves local
 
 relativistic physics while interpreting GR’s initial-value structure as genuine becoming. It begins
 
@@ -126,17 +194,19 @@ cosmological time; co-presence across domains is equality of cosmological time, 
 
 the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
 
-through branching as branching wholes. The added cost is that the alternative branch domains make no
+through branching as numerically distinct versions, each of which was the person on the shared
 
-difference to any record within any domain, so the branching thesis, like the presentist thesis
+stage. The added cost is that the alternative branch domains make no difference to any record within
 
-itself, can be assessed only on explanatory grounds. Its open problems are those of single-domain
+any domain, so the branching thesis, like the presentist thesis itself, can be assessed only on
 
-CTGP on the collapse route, chiefly a relativistic generative law and the coupling of gravity to
+explanatory grounds. Its open problems are those of single-domain CTGP on the collapse route,
 
-collapse, together with one of its own: a relativistic implementation of slice-wide branching with
+chiefly a relativistic generative law and the coupling of gravity to collapse, together with one of
 
-the sharing condition of Postulate 6(v).
+its own: a relativistic implementation of slice-wide branching with the sharing condition of
+
+Postulate 6(v).
 
 
 
@@ -243,61 +313,3 @@ teleological generation: the future is not consulted.
 Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
 
 past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
-
-along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
-
-a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
-
-every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
-
-(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
-
-geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
-
-is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
-
-
-
-Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
-
-nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
-
-causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
-
-singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
-
-On the geometric side, generation needs only the future Cauchy property; that the data on a level
-
-set fix their successors is the separate dynamical requirement of generability (§12.2).
-
-
-
-Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
-
-then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
-
-surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
-
-cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
-
-alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
-
-(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
-
-of energy conditions.
-
-
-
-Proposition 17.6 (Matter-constrained foliation expansion). Let u^μ be the timelike congruence
-
-aligned with the cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. In
-
-globally hyperbolic, irrotational cosmological spacetimes satisfying the Einstein equations, the
-
-change of θ along the flow is governed by the Raychaudhuri equation: dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν}
-
-+ ω_{μν}ω^{μν} − R_{μν}u^μu^ν + ∇_μa^μ. In the irrotational, geodesic cosmological limit this
-
-reduces to dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} − R_{μν}u^μu^ν. Under standard energy conditions, the
-
-matter content constrains the sign and rate of change of θ, and hence constrains the geometric

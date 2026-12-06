@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 02 of 22 (1,792 words)
+Part 02 of 22 (1,795 words)
 
 1. Only conscious thinking existences requiring biological components to think/be conscious qualify as alive/living conscious thinking existences. Physical forms 1, 2, 3, 4, and/or spirit/soul form are singular, unique, and there is not able to be more than one physical form 1, physical form 2, physical form 3, physical form 4, and/or spirit/soul form. Auras are never biological and/or thinking existences.
 
@@ -180,7 +180,7 @@ Magic is incapable of “use for spying (except that “one's sharing of one's o
 
 	•	Altering magical gravity manipulation abilities (except via voluntary wish through Eric’s Magical Wish-granter System, one wish per summoning)
 
-	•	““Lack of thought/mind/mental/emotion/intention/””brain-related”/”mind-related” memory” privacy” and even indirect lack of such privacy” (except that regarding “conscious thinking cursed objects”, per conscious thinking cursed object, a “conscious thinking cursed object” is able to observe/interpret “extents of thought/mind/mental/emotions” of any “thinking existence” that the “conscious thinking cursed object” is in physical touch-contact with, only while in such physical touch-contact with that “thinking existence”)
+	•	““Lack of thought/mind/mental/emotion/intention/””brain-related”/”mind-related” memory” privacy” and even indirect lack of such privacy”
 
 	•	“Magical gravity manipulation” of living biology beyond self (except living biology that is “400% or less” of caster’s physical body length)
 
@@ -213,3 +213,21 @@ upon being implanted without the implantee's informed consent
 	•	An existence's magical aura not being centered 1 Planck length from that existence's surface without affecting that existence's mobility
 
 	•	Magical auto-responses creating other auto-responses
+
+	•	An existence becoming a spirit/soul form not via Eric’s One's-Still-Existing-After-Own-Death System
+
+	•	A simulated existence able to do a “directly-”to/into”-”mind/brain” conveyance”
+
+	•	A spirit/soul existence ever being able to be in “physical-touch contact” with non-”spirit/soul” existence
+
+	•	A spirit/soul existence ever being able to make a non-”spirit/soul” existence motion-move””
+
+
+
+
+
+
+
+
+
+“Section 0011:

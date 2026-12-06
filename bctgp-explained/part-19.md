@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 19 of 68 (1,788 words)
+Part 19 of 68 (1,795 words)
+
+same distribution — the pushforward of μ — under both. □
+
+
+
+Remark (what is observed). Every observation available to an observer is an observation of present
+
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
+
+information about an earlier state, but information about another time is not the existence of that
+
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
+
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
+
+existing past state is not there to be observed; the notion of observing one is incoherent within
+
+the ontology. The same holds for the future, which a present observer can predict or represent but
+
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
+
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
+
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
+
+records present there. Neither ontology allows an observer to observe another time as present. They
+
+differ only over whether the unobserved earlier events exist, and present records — the same under
+
+both — cannot decide that. A theory that did allow observation of another time as present would be
+
+different physics, with different records, and would fall under §§12.2–12.3 rather than under this
+
+proposition.
+
+
+
+Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
+
+the realized history as one member of the ensemble, weighted by μ; P represents it as generated
+
+stage by stage with the same transition probabilities. The observable statistics coincide.
+
+
+
+Remark (scope). The proposition assumes that every observation, including an observer’s reports
+
+about experience, is a physical record. First-person temporal phenomenology is not observable in
+
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
+
+Principle (§4.5), not as experimental evidence.
+
+
+
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
+
+bearing on it must come either from constraints the ontology places on which physics is possible
 
 (§12.2) or from physical content added to 𝒦, which bears directly on that content and only
 
@@ -255,57 +313,3 @@ hole evaporation through ordinary initial-value dynamics would count as a surviv
 Two kinds of observation would count directly against the ontology: a confirmed physically realized
 
 closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
-
-do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
-
-in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
-
-retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
-
-standard. Either would contradict the requirement that each present be generated from its past alone
-
-(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
-
-ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
-
-delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
-
-among present records, not persisting links across time.
-
-
-
-Other observations would change the cost of holding the ontology without deciding it. A physically
-
-preferred global foliation, whether detected as preferred-frame effects or required by an
-
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
-
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
-
-confirmed to ever deeper levels raises the cost without refuting the view.
-
-
-
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
-
-local physics. Because the generative present is defined by cosmological time and introduces no new
-
-field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
-
-For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
-
-produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
-
-timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
-
-and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
-
-spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
-
-Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
-
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
-
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
-
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3

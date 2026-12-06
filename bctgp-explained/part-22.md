@@ -1,6 +1,74 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 68 (1,800 words)
+Part 22 of 68 (1,799 words)
+
+Reply: The branching is global on the slice, but nothing physical propagates. The Andromedas of two
+
+domains are numerically distinct and qualitatively identical until signals from the branching event
+
+could reach them (Proposition 17.29), so no observer anywhere can detect when or whether a branching
+
+occurred elsewhere, and no signal is sent. The global structure is of the same kind as CTGP’s
+
+cosmological slicing, which relativity permits as a property of solutions (O1, O2), and it is
+
+consistent with the nonlocal correlations that loophole-free Bell tests establish (§12.6).
+
+
+
+A unifying response to the objections above is worth making explicit: CTGP’s ontological thesis does
+
+not modify the dynamical equations of physics; it modifies the ontological interpretation of their
+
+solutions, while its Layer 3 hypotheses are stated separately as testable physics. The Einstein
+
+equations are compatible with both static and generative readings; CTGP argues that the generative
+
+reading is superior because it simultaneously respects relativistic causal structure, accommodates
+
+cosmological foliation, aligns with causal-set growth models, and provides a natural ontological
+
+location for temporal experience. At the level of Layers 1 and 2, the theory therefore functions not
+
+as a competing physical model but as an interpretive completion of relativistic spacetime —
+
+consistent with existing physics while providing an account of an additional observed phenomenon
+
+(the phenomenology of temporal experience) that the block universe ontology leaves unaddressed.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+14. Cosmological Records and the Persistence of Causal Information
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Within the CTGP framework, the physical universe does not merely change over time — it continuously
+
+encodes its own causal history in the structures that persist from one generated hypersurface to the
+
+next. This section examines how major cosmological observables function as precisely this kind of
+
+causal record: present physical structures whose organization carries the consequences of earlier
+
+states represented in M(σ). These records establish physical causal relationships that any ontology
+
+must accommodate, and every fact they encode is equally available on a block-universe reading; they
+
+illustrate CTGP’s account of the past rather than discriminating it from eternalism, a difference
+
+that is tested only through the generability constraint (§12.2).
+
+
+
+14.1 The Cosmic Microwave Background as Causal Record
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 The cosmic microwave background (CMB) is the most precisely characterized causal record in
 
@@ -271,71 +339,3 @@ heterogeneous, reflecting underlying physical conditions rather than any global 
 
 
 The conceptual structure of Cosmic-Time Generative Presentism shares significant similarities with
-
-several existing approaches in the foundations of spacetime physics while also differing from them
-
-in important respects. Understanding these relationships clarifies CTGP’s position within the
-
-broader landscape of temporal ontologies.
-
-
-
-15.1 Growing-Block Universe Models
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Growing block models propose that the past and present exist while the future does not yet exist,
-
-with spacetime expanding as new moments are added to the existing structure. CTGP’s architecture is
-
-broadly continuous with this tradition, particularly with Ellis and Rothman’s crystallizing block
-
-universe (2010). The continuity is architectural rather than ontological: in CTGP, earlier states do
-
-not persist as ontologically existing regions of spacetime — it is precisely through this
-
-ontological absence that the causal records embedded in later physical states become the past’s only
-
-physical trace, while truths about the past are grounded in the present’s past-tensed properties
-
-(§5.2.1). Information about prior events survives only through those physical records. The universe
-
-therefore functions not as an ever-accumulating spacetime block but as a sequence of generated
-
-states whose causal history is encoded in present physical structures. The distinction has formal
-
-consequences for the structure of the action, which is integrated only over M(σ) at each stage
-
-rather than over an accumulating manifold containing all past slices as co-existing regions. CTGP
-
-also goes beyond prior growing-block proposals by identifying the growth parameter with a geometric
-
-invariant, cosmological time, whose level sets remain future Cauchy surfaces in the presence of
-
-collapsed structure.
-
-
-
-15.2 Causal Set Theory
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Causal set theory (Bombelli et al. 1987; Sorkin 2003; Dowker 2005) represents spacetime as a
-
-discrete partially ordered set of causally related events, with spacetime geometry emerging from the
-
-underlying causal network. Classical sequential growth models (Rideout and Sorkin 2000) provide a
-
-dynamical framework in which the causal set grows by sequential addition of new elements. CTGP
-
-shares with causal set approaches the emphasis on causal structure as fundamental to the
-
-organization of spacetime, and the treatment of temporal ordering as arising from causal
-
-connectivity rather than being imposed externally. Both frameworks treat causal ordering as primary
-
-and view spacetime structure as emerging from chains of physical interaction. CTGP can be understood

@@ -804,7 +804,9 @@ Imagination
 
 
 
-• Not constrained by a specific past event
+• Need not be constrained by a specific past event, though it can be, as when someone remembers
+
+  yesterday's daydream and continues it to an ending
 
 
 
@@ -931,13 +933,5 @@ This analysis leads to several implications:
 
 
 1.  Self-perception is mediated
-
-
-
-> Even one's own mental content is accessed through internal signals.
-
-
-
-2.  Memory is not re-experiencing the past
 
 

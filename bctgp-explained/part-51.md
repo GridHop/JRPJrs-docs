@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 51 of 68 (1,796 words)
+Part 51 of 68 (1,792 words)
+
+    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
+
+    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
+
+    localization is an independent obligation of physical adequacy (L2).
+
+
+
+    (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
+
+    superluminal signaling.* A law can be covariant under all isometries while depending on
+
+    background structure such as cosmological time; such structure can produce preferred-frame
+
+    effects, which are measurable only if an operational prediction shows how they reach a record;
+
+    and a theory with preferred-frame effects need not permit superluminal signaling (§13.11). Each
+
+    of the four must be established or excluded separately.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q14. Temporal Quantum Reference Frames
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q14.1 Clock-Neutral Descriptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A temporal quantum reference frame is not merely a coordinate clock. It is a quantum subsystem whose
+
+correlations with the rest define the dynamics of another subsystem. In a constrained system,
+
+physical states satisfy Ĉ Ψ_{phys} = 0, and such a state is clock-neutral: it is not yet a
+
+description relative to any particular clock. Choosing clock A yields a conditional description
+
+ψ^{(A)}(τ_A) of the remaining degrees of freedom; choosing clock B yields ψ^{(B)}(τ_B). Höhn, Smith
+
+and Lock (2021) show, for a class of constrained systems whose constraint is a sum of clock and
+
+system Hamiltonians, that three formulations of relational dynamics are equivalent (clock-neutral
+
+relational observables, Page–Wootters conditional states, and quantum deparametrization), and they
+
+develop transformations between temporal frames.
+
+
+
+The spatial construction of Part VI transfers only in part. Temporal reduction maps R_A and R_B can
+
+be defined, and where their inverses exist on the relevant sectors one can form V_{A→B} = R_B
+
+R_A^{−1}. For realistic clocks, however, these maps involve conditional states, clock POVMs, and
+
+sector restrictions, and they are not in general global unitaries of the kind used in Proposition
+
+3.3. For ideal clocks they are unitary (Proposition 14.5).
+
+
+
+Q14.2 Generation, Clock Readings, and Clock-Conditional Descriptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
+
+
+
+    (i) The generative succession is the order of stages, or of event slots, in which the history is
+
+    generated.
+
+
 
     (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
 
@@ -245,69 +329,3 @@ Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonic
 P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
 
 Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
-
-switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock, c(k) ∈
-
-{A, B}. The constraint is
-
-
-
-        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
-
-
-
-Proposition 14.5 (Two ideal clocks and record events).
-
-
-
-    (a) *Physical states and reductions.* In the representation in which T_A and T_B act by
-
-    multiplication, ĈΨ = 0 is the transport equation i(∂_{tA} + ∂_{tB})Ψ = H_Δ(t_A)Ψ along the lines
-
-    of constant offset Δ = t_A − t_B, where
-
-
-
-        H_Δ(s) = H_S + Σ_{c(k)=A} g_k(s) V_k + Σ_{c(k)=B} g_k(s − Δ) V_k.
-
-
-
-    Its solutions are Ψ(t_A, t_B) = U_Δ(t_A) χ(Δ), with U_Δ(s) the unitary propagator of H_Δ from a
-
-    fixed initial value s_0 and χ: ℝ → K. With the inner product ⟨Ψ, Ψ′⟩ = ∫ ⟨χ(Δ), χ′(Δ)⟩ dΔ, the
-
-    physical Hilbert space is H_{phys} ≅ L²(ℝ, K). The offset T_A − T_B commutes with Ĉ. For every
-
-    pair of readings τ and τ′, the reductions R_A(τ): Ψ ↦ Ψ(τ, ·) and R_B(τ′): Ψ ↦ Ψ(·, τ′) are
-
-    unitary from H_{phys} onto L²(ℝ, K).
-
-
-
-    (b) *Temporal localization.* Relative to clock A, interactions keyed to A act at the definite
-
-    A-times [a_k, b_k], and interactions keyed to B act at the A-times [a_k + Δ, b_k + Δ], which are
-
-    spread according to the distribution of the offset in the state. Relative to clock B the roles
-
-    are exchanged.
-
-
-
-    (c) *Record events.* Let E_1, …, E_n be commuting projections on K, each commuting with H_S. Let
-
-    H_{phys}^I be the subspace of physical states whose offsets lie in a bounded interval I = [δ_−,
-
-    δ_+], and let s* be an A-time after every interaction for every Δ ∈ I, that is, s* ≥ b_k for
-
-    interactions keyed to A and s* ≥ b_k + δ_+ for those keyed to B. Then the operators O_j =
-
-    U_Δ(s*)† E_j U_Δ(s*), acting pointwise in Δ, are commuting projections on H_{phys}^I, and
-
-
-
-        R_A(τ) O_j = E_j R_A(τ)  for τ ≥ s*,     R_B(τ′) O_j = E_j R_B(τ′)  for τ′ ≥ s* − δ_−.
-
-
-
-    Every finite history of record outcomes therefore has the same probability in the clock-neutral

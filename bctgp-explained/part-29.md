@@ -1,6 +1,86 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 29 of 68 (1,789 words)
+Part 29 of 68 (1,783 words)
+
+obstructions to a fully covariant version and a candidate completion using cosmological time that is
+
+developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
+
+which the interventions are part of the constraint. Part IX also states the remaining obligations
+
+and possible obstructions precisely, so that each direction can be pursued as a sequence of
+
+mathematical results.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q2. Background
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In standard quantum mechanics, states are written relative to an external classical reference frame:
+
+positions are measured from a fixed origin. If the universe is treated as closed, there is no
+
+external frame, and only relations between subsystems are physical. The perspective-neutral
+
+framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
+
+implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
+
+The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
+
+(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
+
+These states make no reference to any external frame. Choosing a subsystem as reference frame
+
+defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
+
+subsystems relative to that frame, and changes of quantum reference frame are compositions of one
+
+reduction map with the inverse of another. This construction reproduces the frame changes of
+
+Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
+
+transformations are canonically defined on the invariant sector. Related ideas appear in the
+
+literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
+
+Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
+
+
+
+Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
+
+facts” to consider; they are changes of description of one invariant state, which is the reading
+
+CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
+
+itself, so a law written in absolute, non-relational terms is not well defined on physical states.
+
+This constraint does substantive work in §7.4.
+
+
+
+Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
+
+instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
 
 by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
 
@@ -313,79 +393,3 @@ Proof. Immediate from Proposition 3.3 and Definition 3.4: V_{B→C} V_{A→B} = 
 R_A^{−1} = R_C R_A^{−1}. □
 
 
-
-Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are x_j = g_0^{−1}
-
-g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1} and g_1^{−1} g_j
-
-= x_1^{−1} x_j, so
-
-
-
-        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
-
-
-
-where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
-
-basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
-
-frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
-
-frame-B entangled state (§6.3).
-
-
-
-Q3.3 Invariant Operators and Their Frame Forms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
-
-to itself.
-
-
-
-Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
-
-R_A^{−1}, an operator on H_A.
-
-
-
-Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
-
-Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
-
-
-
-Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
-
-The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
-
-
-
-Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
-
-is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
-
-the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
-
-the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
-
-not restrict what a single frame can say. It restricts the relation between what different frames
-
-say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
-
-the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
-
-laws, and §8 shows numerically that violating it produces a different world.
-
-
-
-Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
-
-any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
-
-Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral

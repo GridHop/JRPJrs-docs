@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 27 of 68 (1,798 words)
+Part 27 of 68 (1,797 words)
+
+this linear order and the accuracy condition, and go through verbatim. □
+
+
+
+Proposition 17.27 (Common zero and cross-domain ordering). (i) If p lies in the shared part of the
+
+lineages of b and b′, then τ_b(p) = τ_{b′}(p). (ii) Co-presence is an equivalence relation on the
+
+events of the tree, and its restriction to any one lineage is the partition of that lineage into
+
+level sets of τ_b. (iii) Assigning each event its value of cosmological time induces a total
+
+preorder on all events of the tree that reduces on each lineage to the order by τ_b.
+
+
+
+Proof. (i) The shared part of two lineages is the past of their last common stage, which is closed
+
+under the causal past; every past-directed causal curve from p therefore remains in it, and the
+
+supremum defining τ is taken over the same curves in both lineages. (ii) and (iii) follow because
+
+co-presence is defined by equality of real numbers. □
+
+
+
+Remark. Proposition 17.27 realizes the outcome “a common ordering exists” of test problem (G3) in
+
+§Q15.5 for domains whose geometries are definite, with every relabeling the identity.
+
+
+
+Proposition 17.28 (Causal isolation of distinct domains). Let p and q lie in different domains,
+
+neither in the shared part of their lineages. Then no causal curve joins p and q.
+
+
+
+Proof. The causal past of any event lies in that event’s own lineage, because domains are joined
+
+only along their shared pasts. Since p is not in the lineage of q, p is not in the causal past of q;
+
+symmetrically, q is not in the causal past of p. □
+
+
+
+Proposition 17.29 (Qualitative agreement outside the future light cone). Let domain b′ be founded by
+
+an alternative event at a transition slot e of domain b. Suppose the generative law is a network of
+
+causally local instruments satisfying the hypotheses of Theorem Q13.4, and the classical fields obey
+
+hyperbolic equations with finite propagation speed. Then, under Postulate 6(v), there is an isometry
+
+between the complements of J⁺(e) in the lineages of b and b′ that restricts to the identity on the
+
+shared past and carries the events realized in one onto the events realized in the other.
+
+
 
 Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
 
@@ -74,11 +134,13 @@ line’s events are sampled by the single-domain kernel. The second follows from
 
 Definition 17.33 (Branching persistence). A system persists through a branching with branching value
 
-σ_b if it exists on the shared stage at σ_b. Its versions are its parts in the successor domains;
+σ_b if it exists on the shared stage at σ_b. Its version in a successor domain is the system in that
 
-the versions are numerically distinct from one another, and all are parts of the one persisting
+domain whose configuration is the immediate lawful successor of its configuration on the shared
 
-system (§5.2.3).
+stage. The versions are numerically distinct from one another, none is a part of a system spanning
+
+domains, and each was the system itself at σ_b; identity holds at a stage (§5.2.3).
 
 
 
@@ -243,73 +305,3 @@ structure.
 
 
 To distinguish formal collapse prescriptions from physical implementations, we compare center-time
-
-ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
-
-yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
-
-orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
-
-records even in spatially infinite universes. Interfering collapse regions, however, produce
-
-different joint outcome laws, showing that this local coupling does not in general reproduce a
-
-prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
-
-postulate, and infinite-volume generation of the physical state remains open. We also give clock-
-
-neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
-
-between alternative clock-dependent interaction orders.
-
-
-
-These results establish a concrete mathematical compatibility framework, not a completed
-
-relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
-
-from the identity of realized events, identify which features of single-outcome dynamics survive
-
-changes of reference frame and foliation, and isolate the additional physical requirements for
-
-relativistic collapse, temporal quantum reference frames, and quantum gravity.
-
-
-
-Every definition and theorem in Parts V–X concerns a single branch domain and holds for each.
-
-Postulate 6 enters at one place, the generative law (§4.1), where the alternatives that the
-
-instrument admits at a transition are generated as branch domains. Commitments (C-a) and (C-d),
-
-Thesis 5.10, and every statement of a single outcome or a single realized history are stated per
-
-domain, and the open future and the absence of relative facts hold across branch domains
-
-(§§10.3–10.4). Within Parts V–X, unprefixed section, result, equation, table, and appendix numbers
-
-refer to Parts V–X, and references to Parts I–IV are marked as such.
-
-
-
-Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
-
-mathematics adopted without modification: the perspective-neutral framework for quantum reference
-
-frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
-
-outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
-
-consists of the definitions proposed here: the complete ontological state, the space of admissible
-
-histories, the determinacy criterion, the cross-frame identification criterion, and the validity
-
-condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the
-
-Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of
-
-material, a research program, whose items are labeled by status: proved theorems and propositions,
-
-definitions offered as proposals, and conjectures or targets that remain open.
-
-

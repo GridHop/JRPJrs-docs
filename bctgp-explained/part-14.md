@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 68 (1,799 words)
+Part 14 of 68 (1,795 words)
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
+
+
+
+9.4.2 Why There Is Always a Present
+
+
+
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
+
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, comprising the present stages of all
+
+branch domains at one value of cosmological time, all currently being generated. Once the generative
+
+ontology is adopted, the universe-wide present is therefore not an additional structure appended to
+
+the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
 
 The posit is the generative ontology itself, not a privileged surface added on top of it. A system
 
@@ -255,83 +307,3 @@ nonetheless select which effective laws govern the system. Consider the followin
 examples:
 
 
-
-Emergent structure               | Effective law selected
-
----------------------------------+-------------------------------
-
-Fluid phase                      | Navier–Stokes equations
-
-Superconductivity (Cooper pairs) | London equations
-
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
-
-
-
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
-
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
-
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
-
-effective structure that constrains physical law at the relevant scale.
-
-
-
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
-
-may produce, through its large-scale dynamics:
-
-
-
-1. the CMB rest frame as the dynamically selected preferred frame;
-
-2. the σ ordering as the physically realized temporal ordering;
-
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
-
-   problem.
-
-
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-9.7 Branch Domains as a Branching Spacetime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
-
-General relativity admits such structures. A manifold in which two regions share a common past and
-
-then separate fails the Hausdorff property: points just above the branching surface in different

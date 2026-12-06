@@ -1,3 +1,9 @@
+\* Causal continuity: the actual physical and psychological development connecting earlier and later stages.
+
+These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
+
+19. Identity under presentism
+
 Under CTGP, a person can persist while their earlier states do not: what no longer exists is the state they were in ten years ago, not necessarily the person. Saying “I am the person I was ten years ago” claims that the presently existing individual is the one who was in that earlier state.
 
 CTGP grounds the relevant past-tense truth in the present world’s primitive past-tensed properties.
@@ -211,6 +217,4 @@ Being part of reality does not mean being identical to all of reality.
 Can “agony from fire-burn” be only via the literal sensory experience, while/and not via a “reasoning, psychological, evaluation-related, emotion-related, mood-related, nor voluntary” thing? Can “agony from fire-burn” be only a “physical pain”-“subjective experience”?
 
 If an entity can undergo subjective experience but doesn’t have “capacity/capability to analyze/evaluate” to even be able to have an opinion about it, is that entity capable of suffering? Can apples/mushrooms undergo subjective experience when eaten?
-
-With “interaction” meaning signals being made available, received, and/or acted upon within “the universe as a whole”, can whole-universe states’ things/entities physically directly interact from distinct states, not just only be causally connected?
 

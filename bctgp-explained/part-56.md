@@ -1,6 +1,112 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 56 of 68 (1,798 words)
+Part 56 of 68 (1,792 words)
+
+Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
+
+    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
+
+    Unspeakable in Quantum Mechanics.
+
+
+
+Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
+
+
+
+Belnap, N. (1992). Branching space-time. Synthese, 92, 385–434.
+
+
+
+Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
+
+    Communications in Mathematical Physics, 243(3), 461–470.
+
+
+
+Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
+
+    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
+
+
+
+Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
+
+
+
+Bild, M., Fadel, M., Yang, Y., von Lüpke, U., Martin, P., Bruno, A., & Chu, Y. (2023). Schrödinger
+
+    cat states of a 16-microgram mechanical oscillator. Science, 380, 274–278.
+
+
+
+Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
+
+    Physical Review, 85, 166–179; 180–193.
+
+
+
+Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
+
+    Review Letters, 59(5), 521–524.
+
+
+
+Bong, K.-W., Utreras-Alarcón, A., Ghafari, F., Liang, Y.-C., Tischler, N., Cavalcanti, E. G., Pryde,
+
+    G. J., & Wiseman, H. M. (2020). A strong no-go theorem on the Wigner’s friend paradox. Nature
+
+    Physics, 16, 1199–1205.
+
+
+
+Bortolotti, N., Piscicchia, K., Laubenstein, M., Manti, S., Marcianò, A., Nola, F., & Curceanu, C.
+
+    (2026). Experimental exclusion of a generalized Károlyházy gravity-induced decoherence model.
+
+    arXiv:2601.00651.
+
+
+
+Bose, S., Mazumdar, A., Morley, G. W., Ulbricht, H., Toroš, M., Paternostro, M., Geraci, A. A.,
+
+    Barker, P. F., Kim, M. S., & Milburn, G. (2017). Spin entanglement witness for quantum gravity.
+
+    Physical Review Letters, 119, 240401.
+
+
+
+Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
+
+    apparatus. Physical Review D, 103, 025017.
+
+
+
+Bourne, C. (2006). A Future for Presentism. Oxford University Press.
+
+
+
+Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
+
+    Press.
+
+
+
+Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
+
+    41–76.
+
+
+
+Broad, C. D. (1923). Scientific Thought. Routledge.
+
+
+
+Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
+
+    University Press.
+
+
 
 Brown, H. R., & Wallace, D. (2005). Solving the measurement problem: De Broglie–Bohm loses out to
 
@@ -214,6 +320,12 @@ Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Re
 
 
 
+Gallois, A. (1998). Occasions of Identity: A Study in the Metaphysics of Persistence, Change, and
+
+    Sameness. Clarendon Press.
+
+
+
 Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
 
     219–225.
@@ -423,119 +535,5 @@ Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communic
 Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
 
     quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
-
-
-
-Luc, J., & Placek, T. (2020). Interpreting non-Hausdorff (generalized) manifolds in general
-
-    relativity. Philosophy of Science, 87, 21–42.
-
-
-
-Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
-
-    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
-
-
-
-Marletto, C., & Vedral, V. (2017). Gravitationally induced entanglement between two massive
-
-    particles is sufficient evidence of quantum effects in gravity. Physical Review Letters, 119,
-
-    240402.
-
-
-
-Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
-
-
-
-Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
-
-
-
-Merricks, T. (2007). Truth and Ontology. Oxford University Press.
-
-
-
-Minev, Z. K., Mundhada, S. O., Shankar, S., Reinhold, P., Gutiérrez-Jáuregui, R., Schoelkopf, R. J.,
-
-    Mirrahimi, M., Carmichael, H. J., & Devoret, M. H. (2019). To catch and reverse a quantum jump
-
-    mid-flight. Nature, 570, 200–204.
-
-
-
-Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
-
-
-
-Müller, T. (2013). A generalized manifold topology for branching space-times. Philosophy of Science,
-
-    80(5).
-
-
-
-Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
-
-
-
-Page, D. N., & Geilker, C. D. (1981). Indirect evidence for quantum gravity. Physical Review
-
-    Letters, 47, 979–982.
-
-
-
-Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
-
-    observables. Physical Review D, 27(12), 2885–2892.
-
-
-
-Palin, J. R., Jr. (2026a). A Signal-Based Epistemology. Preprint, PhilArchive.
-
-
-
-Palin, J. R., Jr. (2026b). Free Will, Volition, and Self-Agency as Emergent Control Processes: A
-
-    Compatibilist Account. Preprint, PhilArchive.
-
-
-
-Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
-
-    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
-
-
-
-Parfit, D. (1984). Reasons and Persons. Oxford University Press.
-
-
-
-Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
-
-    localization. Physical Review A, 39, 2277–2289.
-
-
-
-Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
-
-
-
-Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
-
-    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
-
-
-
-Placek, T., & Belnap, N. (2012). Indeterminism is a modal notion: Branching spacetimes and Earman’s
-
-    pruning. Synthese, 187.
-
-
-
-Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
-
-    Astronomy & Astrophysics, 641, A1.
 
 

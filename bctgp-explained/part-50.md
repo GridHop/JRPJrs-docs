@@ -1,6 +1,80 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 50 of 68 (1,795 words)
+Part 50 of 68 (1,800 words)
+
+Which properties survive. Measured against the six parts of Proposition 13.28, the three
+
+implementations compare as follows.
+
+
+
+    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
+
+    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
+
+    (Proposition 13.31(a)–(b)), and needs no ordering rule.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
+
+    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
+
+    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
+
+    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
+
+    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
+
+    13.31(b).
+
+
+
+    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
+
+    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
+
+    region does not meet the causal past of the targets, on every configuration (Proposition
+
+    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
+
+    arise for such operations, since no rule orders them.
+
+
+
+    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
+
+    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
+
+    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
+
+    configurations and given postulate (R), by forward generation through a local coupling, each
+
+    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
+
+    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
+
+    constructed.
+
+
+
+    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
+
+    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
+
+    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
+
+    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
+
+    correlations depend on the cosmic frame only through the smearings.
+
+
+
+    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
+
+    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
+
+    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
 
     with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
 
@@ -259,89 +333,5 @@ Q13.13 Eight Distinctions Any Extension Must Respect
     13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
 
     experimenter are spontaneous whether or not their locations have a covariant law.
-
-
-
-    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
-
-    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
-
-    localization is an independent obligation of physical adequacy (L2).
-
-
-
-    (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
-
-    superluminal signaling.* A law can be covariant under all isometries while depending on
-
-    background structure such as cosmological time; such structure can produce preferred-frame
-
-    effects, which are measurable only if an operational prediction shows how they reach a record;
-
-    and a theory with preferred-frame effects need not permit superluminal signaling (§13.11). Each
-
-    of the four must be established or excluded separately.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q14. Temporal Quantum Reference Frames
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q14.1 Clock-Neutral Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A temporal quantum reference frame is not merely a coordinate clock. It is a quantum subsystem whose
-
-correlations with the rest define the dynamics of another subsystem. In a constrained system,
-
-physical states satisfy Ĉ Ψ_{phys} = 0, and such a state is clock-neutral: it is not yet a
-
-description relative to any particular clock. Choosing clock A yields a conditional description
-
-ψ^{(A)}(τ_A) of the remaining degrees of freedom; choosing clock B yields ψ^{(B)}(τ_B). Höhn, Smith
-
-and Lock (2021) show, for a class of constrained systems whose constraint is a sum of clock and
-
-system Hamiltonians, that three formulations of relational dynamics are equivalent (clock-neutral
-
-relational observables, Page–Wootters conditional states, and quantum deparametrization), and they
-
-develop transformations between temporal frames.
-
-
-
-The spatial construction of Part VI transfers only in part. Temporal reduction maps R_A and R_B can
-
-be defined, and where their inverses exist on the relevant sectors one can form V_{A→B} = R_B
-
-R_A^{−1}. For realistic clocks, however, these maps involve conditional states, clock POVMs, and
-
-sector restrictions, and they are not in general global unitaries of the kind used in Proposition
-
-3.3. For ideal clocks they are unitary (Proposition 14.5).
-
-
-
-Q14.2 Generation, Clock Readings, and Clock-Conditional Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
-
-
-
-    (i) The generative succession is the order of stages, or of event slots, in which the history is
-
-    generated.
 
 

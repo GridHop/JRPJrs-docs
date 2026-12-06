@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 46 of 68 (1,790 words)
+Part 46 of 68 (1,800 words)
+
+    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
+
+    region that is symmetric under time reflection about its center. If O_j meets the causal future
+
+    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
+
+    every admissible configuration, ordering by the times of the centers is a linear extension of
+
+    the causal order.
+
+
+
+Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has T ≤
+
+T(x_i) + τ < T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write vectors as
+
+a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
+
+O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
+
+meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
+
+−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
+
+a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
+
+contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
+
+− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
+
+A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
+
+regions is one-way, and the causal order is the transitive closure of these relations, so it
+
+increases the time of the centers. □
+
+
+
+Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
+
+spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
+
+the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
 
 of §13.6. The candidate is stated for this class only. For other spacetimes with regular
 
@@ -223,53 +267,3 @@ points there almost surely. □
 In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
 
 is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
-
-Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
-
-law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
-
-the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
-
-unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated
-
-from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
-
-shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
-
-rule produces no signaling for the specified interventions. The Lüders control shows that this
-
-conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
-
-channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
-
-although the joint laws of their outcomes differ.
-
-
-
-Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
-
-present Cauchy data, not physical causal locality. A smeared free-field observable can always be
-
-rewritten through the causal propagator as an observable on a single Cauchy surface, but the
-
-collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time T(x) +
-
-τ, so its physical localization is extended in time, and a fully local dynamical implementation of
-
-the center-time rule, for instance through a coupled field, has not been given; Propositions 13.29
-
-and 13.31 below examine two alternatives. Second, part (c) covers the stated class of operations. It
-
-does not show that arbitrary physically implementable interventions can be inserted without
-
-detectable effects of the ordering rule: an intervention whose region interferes, within 2τ in
-
-cosmological time, with a law collapse is ordered relative to it by the rule, and the joint
-
-statistics can then depend on that order, as in Proposition 13.23. In the realization of Proposition
-
-13.31, where the law’s collapses and the interventions are all realized by gapless pointers, no rule
-
-orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
-
-statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the

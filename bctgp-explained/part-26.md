@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 26 of 68 (1,794 words)
+Part 26 of 68 (1,797 words)
+
+as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
+
+ontologically open future is compatible with at least one well-defined approach to quantum gravity.
+
+The claim that quantum gravity necessarily violates causality is accordingly a contingent
+
+interpretive claim, not a result established by any current quantum-gravity framework with empirical
+
+support. Remark: This result is stated as a compatibility proposition rather than a theorem because
+
+it depends on the unestablished identification of causal set theory as the correct theory of quantum
+
+gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
+
+gravity considerations in at least one well-developed approach.
+
+
+
+Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
+
+physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
+
+not the identification of a global present, which CTGP supplies separately through cosmological time
+
+(§15.2).
+
+
+
+Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
+
+denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
+
+dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
+
+(ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U). For
+
+Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0, ‖C(t)‖_{Hs-1} ≤ ε e^{Kt} ∫_0^t
+
+‖S(U(τ))‖_{Hs-1} dτ. Constraint violation therefore remains O(ε) in Sobolev norm on finite time
+
+intervals. If the source term S(U) lies within the standard gauge sector, the violation is
+
+absorbable by lapse and shift adjustment. The appropriate statement is a Sobolev-norm control bound
+
+rather than a fixed numerical tolerance: CTGP-compatible perturbations preserve constraint structure
+
+to leading order. □
+
+
+
+Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
+
+Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
+
+V_1, V_2 whose initial data agree on the overlap up to order s. Let χ_1, χ_2 be a partition of unity
+
+subordinate to V_1, V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. After
+
+projection onto the constraint manifold via the conformal method, provided the constraint mismatch
 
 on the overlap is sufficiently small in H^{s-1}, there exists T > 0 and a unique local solution U ∈
 
@@ -241,63 +301,3 @@ for M(σ, b).
 Proof. The stages Σ_{σ′,b}, σ′ < σ, form a chain linearly ordered by σ′, because b’s lineage
 
 contains exactly one stage at each σ′. The proofs of Corollary 17.21 and Proposition 17.22 use only
-
-this linear order and the accuracy condition, and go through verbatim. □
-
-
-
-Proposition 17.27 (Common zero and cross-domain ordering). (i) If p lies in the shared part of the
-
-lineages of b and b′, then τ_b(p) = τ_{b′}(p). (ii) Co-presence is an equivalence relation on the
-
-events of the tree, and its restriction to any one lineage is the partition of that lineage into
-
-level sets of τ_b. (iii) Assigning each event its value of cosmological time induces a total
-
-preorder on all events of the tree that reduces on each lineage to the order by τ_b.
-
-
-
-Proof. (i) The shared part of two lineages is the past of their last common stage, which is closed
-
-under the causal past; every past-directed causal curve from p therefore remains in it, and the
-
-supremum defining τ is taken over the same curves in both lineages. (ii) and (iii) follow because
-
-co-presence is defined by equality of real numbers. □
-
-
-
-Remark. Proposition 17.27 realizes the outcome “a common ordering exists” of test problem (G3) in
-
-§Q15.5 for domains whose geometries are definite, with every relabeling the identity.
-
-
-
-Proposition 17.28 (Causal isolation of distinct domains). Let p and q lie in different domains,
-
-neither in the shared part of their lineages. Then no causal curve joins p and q.
-
-
-
-Proof. The causal past of any event lies in that event’s own lineage, because domains are joined
-
-only along their shared pasts. Since p is not in the lineage of q, p is not in the causal past of q;
-
-symmetrically, q is not in the causal past of p. □
-
-
-
-Proposition 17.29 (Qualitative agreement outside the future light cone). Let domain b′ be founded by
-
-an alternative event at a transition slot e of domain b. Suppose the generative law is a network of
-
-causally local instruments satisfying the hypotheses of Theorem Q13.4, and the classical fields obey
-
-hyperbolic equations with finite propagation speed. Then, under Postulate 6(v), there is an isometry
-
-between the complements of J⁺(e) in the lineages of b and b′ that restricts to the identity on the
-
-shared past and carries the events realized in one onto the events realized in the other.
-
-

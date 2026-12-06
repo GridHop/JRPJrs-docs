@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 28 of 68 (1,793 words)
+Part 28 of 68 (1,788 words)
+
+ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
+
+yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
+
+orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
+
+records even in spatially infinite universes. Interfering collapse regions, however, produce
+
+different joint outcome laws, showing that this local coupling does not in general reproduce a
+
+prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
+
+postulate, and infinite-volume generation of the physical state remains open. We also give clock-
+
+neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
+
+between alternative clock-dependent interaction orders.
+
+
+
+These results establish a concrete mathematical compatibility framework, not a completed
+
+relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
+
+from the identity of realized events, identify which features of single-outcome dynamics survive
+
+changes of reference frame and foliation, and isolate the additional physical requirements for
+
+relativistic collapse, temporal quantum reference frames, and quantum gravity.
+
+
+
+Every definition and theorem in Parts V–X concerns a single branch domain and holds for each.
+
+Postulate 6 enters at one place, the generative law (§4.1), where the alternatives that the
+
+instrument admits at a transition are generated as branch domains. Commitments (C-a) and (C-d),
+
+Thesis 5.10, and every statement of a single outcome or a single realized history are stated per
+
+domain, and the open future and the absence of relative facts hold across branch domains
+
+(§§10.3–10.4). Within Parts V–X, unprefixed section, result, equation, table, and appendix numbers
+
+refer to Parts V–X, and references to Parts I–IV are marked as such.
+
+
+
+Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
+
+mathematics adopted without modification: the perspective-neutral framework for quantum reference
+
+frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
+
+outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
+
+consists of the definitions proposed here: the complete ontological state, the space of admissible
+
+histories, the determinacy criterion, the cross-frame identification criterion, and the validity
+
+condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the
+
+Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of
+
+material, a research program, whose items are labeled by status: proved theorems and propositions,
+
+definitions offered as proposals, and conjectures or targets that remain open.
+
+
 
 Three kinds of result should likewise be kept apart. An existence result says that at least one
 
@@ -255,83 +325,3 @@ collapse network built from Gaussian collapses of smeared fields together with t
 of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
 
 Poisson-distributed locations, conditionally on causally orderable configurations, together with the
-
-obstructions to a fully covariant version and a candidate completion using cosmological time that is
-
-developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
-
-which the interventions are part of the constraint. Part IX also states the remaining obligations
-
-and possible obstructions precisely, so that each direction can be pursued as a sequence of
-
-mathematical results.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q2. Background
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In standard quantum mechanics, states are written relative to an external classical reference frame:
-
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
-
-external frame, and only relations between subsystems are physical. The perspective-neutral
-
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
-
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
-
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
-
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
-
-These states make no reference to any external frame. Choosing a subsystem as reference frame
-
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
-
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
-
-reduction map with the inverse of another. This construction reproduces the frame changes of
-
-Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
-
-transformations are canonically defined on the invariant sector. Related ideas appear in the
-
-literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
-
-Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
-
-
-
-Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
-
-facts” to consider; they are changes of description of one invariant state, which is the reading
-
-CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
-
-itself, so a law written in absolute, non-relational terms is not well defined on physical states.
-
-This constraint does substantive work in §7.4.
-
-
-
-Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
-
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed

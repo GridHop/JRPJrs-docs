@@ -1,6 +1,88 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 68 (1,800 words)
+Part 61 of 68 (1,792 words)
+
+by the previous page, with the previous page gone.
+
+
+
+E.5 Co-presence: What Is Entailed and What Is Selected
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+
+one of which is contested.
+
+
+
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+
+
+
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+
+incoherent rather than merely unsupported.
+
+
+
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
+
+lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
+
+hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
+
+still being carried forward — so its reality is independently attested, not inferred from the
+
+supernova.
+
+
+
+This follows from Postulate 1 together with the reality of the event. It does not require the
+
+supernova’s light, and it is not something the light could have established.
+
+
+
+E.5.2 Which Earth-Stage It Was Requires the Foliation
+
+
+
+What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
+
+cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
+
+pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
+
+subtraction, and the subtraction requires a slicing.
+
+
+
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+
+and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
+
+nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
+
+division drawn above.
+
+
+
+CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
 
 cosmological time fixes which stages are co-present, and in our universe it approximately coincides
 
@@ -277,107 +359,3 @@ instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 
 clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
 
 p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
-
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
-
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
-
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
-
-centered at separation d. Analytical results are proved in the text; the script checks them
-
-numerically to double-precision tolerance.
-
-
-
-# Numerical checks for the Z_N three-particle QRF model with
-
-# flash-type stochastic collapse (companion to Parts V–X of
-
-# "Branching Cosmic-Time Generative Presentism").
-
-import itertools
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-N = 5                      # sites on the ring Z_N
-
-lam = 0.6                  # hit probability per stage
-
-s = 0.8                    # flash width (in lattice units)
-
-Jhop, g, tau = 0.7, 0.9, 0.5
-
-rng = np.random.default_rng(7)
-
-
-
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
-
-def ridx(x, y): return (x % N) * N + (y % N)
-
-D, d2 = N**3, N**2
-
-
-
-# global translation U_g and projector onto the invariant (physical) sector
-
-def U(gg):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
-
-    return M
-
-Pi = sum(U(gg) for gg in range(N)) / N
-
-
-
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
-
-def J(frame):
-
-    M = np.zeros((D, d2))
-
-    for f in range(N):
-
-        for x, y in itertools.product(range(N), repeat=2):
-
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
-
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
-
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
-
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
-
-    return M
-
-JA, JB, JC = J('A'), J('B'), J('C')
-
-for M in (JA, JB, JC):
-
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
-
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
-
-perm = np.zeros((d2, d2))
-
-for x, y in itertools.product(range(N), repeat=2):
-
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
-
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
-
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
-
-
-
-# invariant generators: hopping + relational potential, and relational flashes

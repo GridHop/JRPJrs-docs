@@ -1,6 +1,14 @@
 # Signal-Based Epistemology — Explained
 
-Part 11 of 12 (1,799 words)
+Part 11 of 12 (1,798 words)
+
+> Even one's own mental content is accessed through internal signals.
+
+
+
+2.  Memory is not re-experiencing the past
+
+
 
 > It is reconstruction based on present neural activity.
 
@@ -955,9 +963,3 @@ Johnson, M. H., Dziurawiec, S., Ellis, H., & Morton, J. (1991). Newborns' prefer
 
 
 Koch, C., & Tsuchiya, N. (2007). Attention and consciousness: Two distinct brain processes. Trends
-
-    in Cognitive Sciences, 11(1), 16–22.
-
-
-
-Moray, N. (1959). Attention in dichotic listening: Affective cues and the influence of instructions.

@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 31 of 68 (1,797 words)
+Part 31 of 68 (1,788 words)
+
+history at a stage consists of the states and events that have occurred and are now past. Past
+
+stages do not continue to exist; truths about them are grounded in the present world’s Lucretian
+
+profile. The actual history through the present, where that phrase is needed, adds the presently
+
+existing state to its past; it does not mean that the present has already become past. An admissible
+
+history, by contrast, is a mathematical object: a possible sequence of events permitted by the law,
+
+an element of the probability space defined below. The set of admissible histories lists the
+
+alternatives the law permits. It does not represent alternative histories that exist side by side,
+
+and a probability measure on future trajectories describes possible continuations of the present,
+
+not an existing future.
+
+
+
+Within CTGP no state or event exists as future. Each state first exists as the present, and each
+
+realized transition becomes part of the actual past only after it has occurred. The actual past is
+
+therefore not a completed structure containing future events: it grows as successive presents are
+
+generated, without revision of what has occurred. What has occurred cannot later become something
+
+else (C-b), although records, memories, and evidence about it can change, which is the distinction
+
+between truth and recoverability (C-i). In each branch domain only one history is ever realized. At
+
+each stage its actual past consists exclusively of events that have already occurred, and the other
+
+admissible histories are either possibilities represented by the law or, under Postulate 6, the
+
+pasts of other branch domains; none is an additional existing history. When the text speaks of a
+
+complete history, completeness is relative to a specified finite stage, or to a trajectory used in
+
+probabilistic analysis; it never means that the future has occurred or exists tenselessly.
+
+
+
+Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state Ψ_{σ₀}.
+
+Let
+
+
+
+        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ₀}) > 0 }
+
+
+
+be the set of admissible histories of length n, the possible event sequences of nonzero probability.
+
+For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ₀}), and define its
+
+truth profile
+
+
+
+        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
+
+
+
+The admissible truth profiles and admissible complete states at stage σ_n are
+
+
 
         ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
 
@@ -249,89 +319,3 @@ not fixed by the present state, in the strong sense. Weak non-supervenience is e
 special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
 
 numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
-
-(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
-
-condition is one more fact about the past.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q5. The Criteria
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q5.1 The Determinacy Criterion (Task T1)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
-
-determinate propositions fall into three tiers.
-
-
-
-    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
-
-    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴, k) ∈
-
-    L_σ. Boolean combinations of Tier 1 propositions are determinate.
-
-
-
-    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
-
-    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
-
-
-
-    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
-
-    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
-
-    otherwise has no determinate truth value.
-
-
-
-No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
-
-probabilities assigned by the kernel.
-
-
-
-Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
-
-events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
-
-fact about the wave function. This avoids the tails problem of collapse models: collapse never
-
-produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position
-
-determinate, but Tier 1 does not depend on exact eigenstates (Proposition 4.4). Tier 3 is included
-
-because sharp-property talk is common and because, in the sharp-flash limit, events do produce sharp
-
-values (§8.2).
-
-
-
-Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
-
-propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
-
-is determinate in the frame-A description, with the same truth value, for every frame A.
-
-
-
-Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
-
-preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
-
-iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
-
-

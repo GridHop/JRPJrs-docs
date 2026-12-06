@@ -1,6 +1,6 @@
 # More Info
 
-Part 03 of 5 (1,799 words)
+Part 03 of 6 (1,794 words)
 
 CTGP describes conscious agency, where it exists, as an emergent causal process within lawful
 
@@ -172,39 +172,41 @@ PART IV. Personal Identity
 
 ----------------------------------------------------------------------------------------------------
 
-18. Identity as the continuity of one’s own mind
+18. Identity as one’s own causal continuity
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-A natural criterion of personal identity is the continuity of the individual’s own mind. This is
+A natural first criterion of personal identity is the continuity of the individual’s own mind. It is
 
 stronger and more precise than requiring the same body, atoms, or physical configuration, all of
 
 which change over a lifetime: molecules are replaced, appearance changes, neural configuration
 
-shifts from moment to moment, and memories are formed and lost. The relevant continuity is
+shifts from moment to moment, and memories are formed and lost. But the mind’s activity can be
 
-continuity of the mind as an ongoing process, which makes identity fundamentally diachronic rather
+interrupted, and its contents can be lost, without anyone becoming numerically different. What
 
-than configurational. A snapshot of a person at 10:00 and another at 20:00 can be different physical
+carries a person through all of these changes is their own causal continuity, which makes identity
 
-configurations while belonging to the same continuing individual.
+fundamentally diachronic rather than configurational. A snapshot of a person at 10:00 and another at
 
-
-
-“Mind” must mean more than the mental contents present at a given moment; otherwise sleep,
-
-anesthesia, unconsciousness, or memory loss would seem to create a new person. A more robust
-
-formulation is:
+20:00 can be different physical configurations while belonging to the same continuing individual.
 
 
 
-    Personal identity consists in the continuity of one’s own mind as an ongoing causal and
+Sleep, anesthesia, unconsciousness, and memory loss do not create a new person, because none of them
 
-    psychological process, rather than in the persistence of any particular material configuration.
+breaks that continuity. The criterion is therefore:
+
+
+
+    Personal identity consists in one’s own causal continuity: the actual, uninterrupted chain
+
+    through which a person’s later states are produced from their earlier states, rather than the
+
+    persistence of any particular material configuration or psychological content.
 
 
 
@@ -214,35 +216,51 @@ changing physical configurations and activities, which result in thinking, imagi
 
 and other mental occurrences. The mind is therefore an ongoing process that belongs to the person
 
-rather than something separate from the person, and its continuity does not require uninterrupted
+rather than something separate from the person, and the person’s causal continuity does not require
 
-activity. When brain activity falls silent, as in the cases discussed in section 23, the person
+uninterrupted mental activity. When brain activity falls silent, as in the cases discussed in
 
-persists through the brain’s organized physical structure, and later mental activity is causally
+section 23, the person persists through the brain’s organized physical structure, and later mental
 
-continuous with earlier activity through that structure.
-
-
-
-Memory is a central component of that continuity because it carries much of a person’s accumulated
-
-history: experiences, relationships, knowledge, commitments, preferences, beliefs, decisions, and
-
-self-understanding. Memory is nonetheless not everything. A person can temporarily lack access to
-
-memories without becoming numerically different, and losing a memory does not make the remembered
-
-event cease to have happened or cease to have been part of that person’s history. What changes is
-
-present access to part of that history. The view therefore has three interconnected layers:
+activity is causally continuous with earlier activity through that structure.
 
 
 
-• Mind continuity: the continuing individual mental process.
+Memory carries much of a person’s accumulated history: experiences, relationships, knowledge,
 
-• Memory continuity: preservation of, and access to, much of the individual’s accumulated history.
+commitments, preferences, beliefs, decisions, and self-understanding. It is nonetheless not what
 
-• Causal continuity: the actual chain connecting earlier states of that mind to later ones.
+identity consists in. A person can lack access to memories, temporarily or permanently, without
+
+becoming numerically different, and losing a memory does not make the remembered event cease to have
+
+happened or cease to have been part of that person’s history. What changes is present access to part
+
+of that history.
+
+
+
+The criterion has a hard consequence. Amnesia severe enough to leave someone with an entirely new
+
+personality does not end the person, since their causal continuity is unbroken: the same individual
+
+continues. What may be lost is much of what shaped them and made their behaviors and characteristics
+
+recognizably their own. Identity survives that loss, but the loss is real, and the criterion does
+
+not make it any less grave.
+
+
+
+Three continuities are therefore involved, and only the last is what personal identity consists in:
+
+
+
+• Mind continuity: the continuing individual mental process, which can be interrupted.
+
+• Memory continuity: access to much of the individual’s accumulated history, which can be lost.
+
+• Causal continuity: the actual chain connecting the person’s earlier states to later ones.
 
 
 
@@ -357,25 +375,3 @@ A child is causally descended from a parent without being the parent, and a dupl
 descended from a brain state is not, by that fact alone, the person whose brain it was. Causal
 
 dependence explains why something exists and how it arose; it does not by itself say whether the
-
-result is the same thing as its cause. An identity criterion must specify which kinds of causal
-
-pathway constitute continuation of an individual rather than production of a new one.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-22. Branching shows that psychological continuity is not enough
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Suppose one person becomes two successors, each with the same memories, personality, and causal
-
-ancestry up to the branching point. If psychological continuity were sufficient for identity, each
-
-successor would be the original. But numerical identity is transitive: if A = B and A = C, then B =
-
-C, and B and C are plainly two people. Therefore whatever relation preserves personal identity

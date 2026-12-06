@@ -1,6 +1,28 @@
 # More Info
 
-Part 04 of 5 (1,795 words)
+Part 04 of 6 (1,796 words)
+
+result is the same thing as its cause. An identity criterion must specify which kinds of causal
+
+pathway constitute continuation of an individual rather than production of a new one.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+22. Branching shows that psychological continuity is not enough
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Suppose one person becomes two successors, each with the same memories, personality, and causal
+
+ancestry up to the branching point. If psychological continuity were sufficient for identity, each
+
+successor would be the original. But numerical identity is transitive: if A = B and A = C, then B =
+
+C, and B and C are plainly two people. Therefore whatever relation preserves personal identity
 
 cannot be unrestricted psychological continuity. This is the fission problem familiar from Derek
 
@@ -365,29 +387,3 @@ would diverge immediately (A₁ ≠ B₁), because they are two separate causal 
 copying would therefore not settle whether the copy is numerically the same person. The engineering
 
 question asks whether the relevant physical organization can be reproduced. The identity question
-
-asks whether reproducing that organization continues the original individual or produces a new one
-
-carrying the original’s information. Science could answer the first very well while leaving the
-
-second philosophical.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-28. What would need to be copied
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A functional duplicate would probably not require copying every electromagnetic detail. Reproducing
-
-someone’s face does not require reproducing the photons that bounced off it yesterday, and
-
-reproducing someone’s cognitive organization presumably does not require reproducing the radiation
-
-their body emitted at a particular instant. The target is the physical organization causally
-
-necessary for the relevant biological and cognitive processes, which is far smaller than every

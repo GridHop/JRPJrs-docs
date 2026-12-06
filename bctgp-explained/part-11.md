@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 68 (1,795 words)
+Part 11 of 68 (1,787 words)
+
+formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
+
+finite proper time, and past-eternal, bouncing, cyclic, and emergent cosmologies lie outside its
+
+scope. §6.10.1 extends the construction to universes with a single uniform bounce; the remaining
+
+cases would require a further generalization. This limitation concerns the continuum representative,
+
+not the ontology. Cosmological time is CTGP’s realization of the primitive generative ordering in
+
+the emergent geometric regime (§10.3), not the ultimate source of that ordering; a generalized
+
+construction would replace it while leaving the ordering itself intact.
+
+
+
+6.10.1 Extension Through a Bounce
+
+
+
+Cosmological time fails in a bouncing universe without a beginning for a precise reason. (A bounce
+
+whose contracting phase itself began at an earlier singularity still has regular cosmological time,
+
+measured from that singularity.) If the contracting phase extends indefinitely into the past, causal
+
+curves continue through the bounce instead of ending at a past boundary, so τ is infinite everywhere
+
+and both regularity conditions of Theorem 17.4 fail. The construction can nevertheless be extended
+
+when the spacetime supplies a distinguished Cauchy surface to play the role of the initial
+
+singularity.
+
+
+
+Definition (Surface-relative time). Let S be a spacelike Cauchy surface. For an event p, let
+
+
+
+        τ_S(p) = ± sup { L(γ) : γ a causal curve between S and p },  τ_S = 0 on S,
+
+
+
+with the positive sign when p lies to the future of S and the negative sign when it lies to the
+
+past. The sign is fixed by the spacetime’s time orientation, not by an additional convention. On
+
+each side of S, τ_S is cosmological time with S in place of the initial singularity. The one-sided
+
+analogues of the regularity conditions of Theorem 17.4 — τ_S finite, and τ_S → 0 along every causal
+
+curve approaching S — are not additional physical assumptions: in a globally hyperbolic spacetime
+
+they follow from S being a Cauchy surface, since every past-inextendible causal curve on the future
+
+side reaches S and the region between S and any event is compact. The argument of Andersson,
 
 Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
 
@@ -285,77 +343,3 @@ cosmological foliation is smooth wherever its maximizing geodesics form a single
 where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
 
 instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
-
-Because the field equations are covariant, the development they determine does not depend on the
-
-slicing used to compute it, so this changes nothing about which events are co-present: the level
-
-sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
-
-computing the development. The stronger claim that the data on a cornered level set by themselves
-
-determine what comes after it would require an initial-value formulation for nonsmooth
-
-hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
-
-
-
-The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
-
-consistent with the field equations. These constraints are not boundary conditions from the future
-
-but internal consistency requirements on the present slice, further supporting the generative
-
-interpretation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-9. Action Principle on Generated Domains and Cosmological Foliation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-9.1 Action Principle
-
-~~~~~~~~~~~~~~~~~~~~
-
-
-
-The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
-
-principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
-
-stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
-
-the stationary-action condition δS = 0, where the action is taken to be:
-
-
-
-        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-where L_{GR} = (R − 2Λ)/16πG + L_{matter} is the Einstein–Hilbert Lagrangian density with matter, λ
-
-is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice σ =
-
-τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
-
-future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
-
-Variation with respect to the fields yields the constraint and propagation relations below.
-
-
-
-This action and all subsequent variational results are valid within the emergent geometric regime (ρ
-
-≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
-
-pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
-
-crossover via the suppression function α(ρ) is developed in §9.2.
-
-

@@ -2,6 +2,10 @@
 
 Part 02 of 68 (1,796 words)
 
+lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
+
+hypersurface descriptions in the emergent-geometric limit. More precisely, minimal generative laws
+
 govern the continuous propagation of the present boundary Σ_σ along the generation flow vector n^μ,
 
 while effective low-energy laws (GR, QFT) govern the detailed dynamics realized upon generated
@@ -333,9 +337,3 @@ their situation from inside the block — and at worst an inexplicable brute fac
 classes of mathematical structures. The eternalist can reply that thermodynamics, memory formation,
 
 and the architecture of cognition explain why observers have this phenomenology; CTGP’s counter is
-
-that such mechanisms explain why an observer has the experience of passage, not whether passage is
-
-ontologically real. That is the philosophical disagreement at issue.
-
-

@@ -1,6 +1,6 @@
 # More Info
 
-Part 02 of 5 (1,798 words)
+Part 02 of 6 (1,798 words)
 
 Different observers possess different information because they differ in location, sensors, history,
 

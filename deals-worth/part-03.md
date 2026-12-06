@@ -1,24 +1,6 @@
 # Deal's Worth
 
-Part 03 of 22 (1,796 words)
-
-	•	An existence becoming a spirit/soul form not via Eric’s One's-Still-Existing-After-Own-Death System
-
-	•	A simulated existence able to do a “directly-”to/into”-”mind/brain” conveyance”
-
-	•	A spirit/soul existence ever being able to be in “physical-touch contact” with non-”spirit/soul” existence
-
-	•	A spirit/soul existence ever being able to make a non-”spirit/soul” existence motion-move””
-
-
-
-
-
-
-
-
-
-“Section 0011:
+Part 03 of 22 (1,784 words)
 
 “These permanent “universe laws/rules” “apply and are in effect” from now on:
 
@@ -165,3 +147,7 @@ The biological conscious “thinking existence” who was last touching the obje
 	•	“Use of magic”/Magic actualizing/originating an instinct (except via “”what is granted via ”a wish granted by a wish-granter”” or “Eric’s One's-Still-Existing-After-Own-Death System””)
 
 	•	”what is granted via ”a wish granted by a wish-granter”” actualizing more auto-responses than 5 auto-responses (that don’t affect physical forms’ automatic functions) between each wish granted by that wish-granter
+
+	•	A wish-granter granter granting more wishes than 3 wishes per each time summoned as temporarily a wish-granter
+
+	•	“One changing/losing any ability to sense” via a way other than ”what is granted via ”a wish granted by a wish-granter””

@@ -1,6 +1,32 @@
 # More Info
 
-Part 05 of 5 (1,777 words)
+Part 05 of 6 (1,792 words)
+
+asks whether reproducing that organization continues the original individual or produces a new one
+
+carrying the original’s information. Science could answer the first very well while leaving the
+
+second philosophical.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+28. What would need to be copied
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A functional duplicate would probably not require copying every electromagnetic detail. Reproducing
+
+someone’s face does not require reproducing the photons that bounced off it yesterday, and
+
+reproducing someone’s cognitive organization presumably does not require reproducing the radiation
+
+their body emitted at a particular instant. The target is the physical organization causally
+
+necessary for the relevant biological and cognitive processes, which is far smaller than every
 
 field, photon, thermal fluctuation, atomic position, and quantum state associated with the person.
 
@@ -361,21 +387,3 @@ observation, memory, discovery, and creativity possible.
 
 
     Reality does not need to contain a complete description of itself in order to be real, lawful,
-
-    causal, and intelligible. Reality can exceed its descriptions, causality can precede prediction,
-
-    and becoming can precede knowledge.
-
-
-
-None of this establishes, as an empirical theorem, that CTGP or any particular theory of personal
-
-identity is correct; CTGP is observationally underdetermined relative to eternalism at fixed
-
-physics, and the identity criteria above remain philosophical proposals. As a synthesis, however, it
-
-identifies the questions on which the remaining disagreements turn, above all: what kind of causal
-
-continuation, if any, constitutes the continued existence of the thing whose information has been
-
-copied?

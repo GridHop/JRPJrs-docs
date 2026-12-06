@@ -1,6 +1,94 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 58 of 68 (1,794 words)
+Part 58 of 68 (1,797 words)
+
+provides the GR-native local measure of how the present hypersurface is extending relative to
+
+neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
+
+Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
+
+through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix B. Causal Structure Theorems and Their Application to CTGP
+
+----------------------------------------------------------------------------------------------------
+
+
+
+B.1 Global Hyperbolicity and Causal Order
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
+
+intersected exactly once by every inextendible causal curve. This property is widely believed to
+
+hold for our universe on cosmological scales (Hawking and Ellis 1973).
+
+
+
+Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
+
+chronological relation I⁺(p) — the set of events reachable from p by future-directed timelike curves
+
+— determines the conformal structure of the spacetime metric. The topology and light-cone structure
+
+can be reconstructed uniquely up to an overall conformal factor from knowledge of the chronological
+
+order alone.
+
+
+
+Theorem B.2 (Malament, 1977). The causal ordering relation alone suffices to determine the conformal
+
+metric structure of relativistic spacetime under mild conditions. Temporal precedence is not a
+
+coordinate convention but a geometric fact encoded in causal relations.
+
+
+
+Theorem B.3 (Geroch, 1970). In a globally hyperbolic spacetime there exists a continuous time
+
+function — a function that strictly increases along every future-directed causal curve. Moreover, M
+
+≅ ℝ × Σ, where each slice is a Cauchy hypersurface. This splitting is not imposed but follows from
+
+the causal structure.
+
+
+
+Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacetime, there exists a
+
+smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
+
+spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
+
+two smooth Cauchy foliations can be smoothly deformed into each other.
+
+
+
+B.2 Application to CTGP
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
+
+present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
+
+This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
+
+reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
+
+ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
 
 progressive generation of spacetime structure: at stage σ, only the present slice exists; the
 
@@ -265,103 +353,3 @@ deterministic or stochastic lawful generation — ensures that experiential stat
 continuous causal history, not isolated events.
 
 
-
-These three stages together produce the physical conditions under which determinate experiential
-
-states are possible. CTGP does not claim that classicalization provides an account of why there is
-
-experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
-
-architecture necessary for the qualia-capable processes that CTGP posits.
-
-
-
-D.3 Necessary Conditions for Qualia on Σσ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
-
-vehicle of qualia:
-
-
-
-• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
-
-  negligible at the relevant scale.
-
-• Organized integration: the process must integrate information across multiple degrees of freedom
-
-  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
-
-  below.)
-
-• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
-
-  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
-
-• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
-
-  not the structure that a description or simulation represents. This condition excludes represented
-
-  structure as a locus of experience; it does not by itself exclude any physical system, including
-
-  the physical system carrying out a simulation. See §D.4.
-
-
-
-D.4 Domain-Relative Instantiation Criterion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-D.4.1 Operational Clarification of the Physically Instantiated Criterion
-
-
-
-The physically instantiated criterion should not be interpreted as a presently established empirical
-
-discriminator between conscious and non-conscious systems. Rather, it functions as a research
-
-hypothesis concerning the relationship between phenomenal experience and physical realization.
-
-
-
-Formally, CTGP distinguishes three claims:
-
-
-
-    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
-
-    implement isomorphic computational structures.
-
-
-
-    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
-
-    realized causal dynamics.
-
-
-
-    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
-
-    physical properties rather than solely upon abstract functional organization, then structurally
-
-    equivalent systems may differ phenomenally despite computational equivalence.
-
-
-
-CTGP does not presently provide an experimentally validated criterion capable of determining whether
-
-a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
-
-framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
-
-motivates empirical investigation rather than as a demonstrated result.
-
-
-
-Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
