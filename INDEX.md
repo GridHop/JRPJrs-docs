@@ -5,20 +5,21 @@ Public site: https://gridhop.github.io/JRPJrs-docs/
 Eight works. Each reading page has an HTML and a Markdown version. Part boundaries are chosen at paragraph boundaries.
 
 ## Signal-Based Epistemology — Explained
-- [Contents](signal-based-epistemology/index.html) — 12 parts
+- [Contents](signal-based-epistemology/index.html) — 13 parts
 
-- [Part 01 HTML](signal-based-epistemology/part-01.html) · [Markdown](signal-based-epistemology/part-01.md) — 1,796 words
-- [Part 02 HTML](signal-based-epistemology/part-02.html) · [Markdown](signal-based-epistemology/part-02.md) — 1,794 words
-- [Part 03 HTML](signal-based-epistemology/part-03.html) · [Markdown](signal-based-epistemology/part-03.md) — 1,799 words
-- [Part 04 HTML](signal-based-epistemology/part-04.html) · [Markdown](signal-based-epistemology/part-04.md) — 1,799 words
-- [Part 05 HTML](signal-based-epistemology/part-05.html) · [Markdown](signal-based-epistemology/part-05.md) — 1,798 words
-- [Part 06 HTML](signal-based-epistemology/part-06.html) · [Markdown](signal-based-epistemology/part-06.md) — 1,795 words
-- [Part 07 HTML](signal-based-epistemology/part-07.html) · [Markdown](signal-based-epistemology/part-07.md) — 1,800 words
-- [Part 08 HTML](signal-based-epistemology/part-08.html) · [Markdown](signal-based-epistemology/part-08.md) — 1,794 words
-- [Part 09 HTML](signal-based-epistemology/part-09.html) · [Markdown](signal-based-epistemology/part-09.md) — 1,798 words
-- [Part 10 HTML](signal-based-epistemology/part-10.html) · [Markdown](signal-based-epistemology/part-10.md) — 1,800 words
-- [Part 11 HTML](signal-based-epistemology/part-11.html) · [Markdown](signal-based-epistemology/part-11.md) — 1,798 words
-- [Part 12 HTML](signal-based-epistemology/part-12.html) · [Markdown](signal-based-epistemology/part-12.md) — 229 words
+- [Part 01 HTML](signal-based-epistemology/part-01.html) · [Markdown](signal-based-epistemology/part-01.md) — 1,798 words
+- [Part 02 HTML](signal-based-epistemology/part-02.html) · [Markdown](signal-based-epistemology/part-02.md) — 1,796 words
+- [Part 03 HTML](signal-based-epistemology/part-03.html) · [Markdown](signal-based-epistemology/part-03.md) — 1,798 words
+- [Part 04 HTML](signal-based-epistemology/part-04.html) · [Markdown](signal-based-epistemology/part-04.md) — 1,798 words
+- [Part 05 HTML](signal-based-epistemology/part-05.html) · [Markdown](signal-based-epistemology/part-05.md) — 1,789 words
+- [Part 06 HTML](signal-based-epistemology/part-06.html) · [Markdown](signal-based-epistemology/part-06.md) — 1,797 words
+- [Part 07 HTML](signal-based-epistemology/part-07.html) · [Markdown](signal-based-epistemology/part-07.md) — 1,799 words
+- [Part 08 HTML](signal-based-epistemology/part-08.html) · [Markdown](signal-based-epistemology/part-08.md) — 1,799 words
+- [Part 09 HTML](signal-based-epistemology/part-09.html) · [Markdown](signal-based-epistemology/part-09.md) — 1,791 words
+- [Part 10 HTML](signal-based-epistemology/part-10.html) · [Markdown](signal-based-epistemology/part-10.md) — 1,790 words
+- [Part 11 HTML](signal-based-epistemology/part-11.html) · [Markdown](signal-based-epistemology/part-11.md) — 1,800 words
+- [Part 12 HTML](signal-based-epistemology/part-12.html) · [Markdown](signal-based-epistemology/part-12.md) — 1,796 words
+- [Part 13 HTML](signal-based-epistemology/part-13.html) · [Markdown](signal-based-epistemology/part-13.md) — 224 words
 
 ## Cosmic-Time Generative Presentism (CTGP) — Explained
 - [Contents](ctgp-explained/index.html) — 62 parts

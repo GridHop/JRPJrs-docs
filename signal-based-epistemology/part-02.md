@@ -1,6 +1,10 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 12 (1,794 words)
+Part 02 of 13 (1,796 words)
+
+• Knowledge consists of well-supported, iteratively refined interpretations of signals
+
+
 
 • Reliability emerges from structured interaction with signals, not from a foundational guarantee
 
@@ -717,11 +721,5 @@ rather than interpretation, and they determine which variations can count as sig
 before any interpretation takes place (Section 3.6). Signal and interpretation are co-defined within
 
 a system's activity; the structure that makes that activity possible underlies both.
-
-
-
-3.2 Detection as the Only Access Mechanism
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

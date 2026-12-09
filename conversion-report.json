@@ -6,10 +6,10 @@
       "title": "Signal-Based Epistemology — Explained",
       "slug": "signal-based-epistemology",
       "source_filename": "Signal-Based_Epistemology_-_SBE_-_Explained.docx",
-      "source_paragraphs": 4400,
-      "published_paragraphs": 4400,
-      "words": 20000,
-      "parts": 12
+      "source_paragraphs": 4550,
+      "published_paragraphs": 4550,
+      "words": 21775,
+      "parts": 13
     },
     {
       "title": "Cosmic-Time Generative Presentism (CTGP) — Explained",
@@ -82,107 +82,116 @@
       "source_paragraph_start": 0,
       "source_paragraph_end_exclusive": 243,
       "paragraphs": 243,
-      "words": 1796,
-      "sha256_paragraph_sequence": "f0d274c02ccc96f924e04acb859ac1d368ca02008d8219c2b535a4074e639023"
+      "words": 1798,
+      "sha256_paragraph_sequence": "245b80bd4f17acc68ff1d4ec9b2a90cc632be201db005f9b10df5cba45956d6f"
     },
     {
       "work": "signal-based-epistemology",
       "part": 2,
       "source_paragraph_start": 243,
-      "source_paragraph_end_exclusive": 605,
-      "paragraphs": 362,
-      "words": 1794,
-      "sha256_paragraph_sequence": "0c5526711bc65b792188c6b5fea9a29816e226c23e3453df31023e269ca5d0dd"
+      "source_paragraph_end_exclusive": 604,
+      "paragraphs": 361,
+      "words": 1796,
+      "sha256_paragraph_sequence": "1c9822cf9fa5c65837008dba157476d9401bcdff542134f5e865b89c97b58e6b"
     },
     {
       "work": "signal-based-epistemology",
       "part": 3,
-      "source_paragraph_start": 605,
-      "source_paragraph_end_exclusive": 851,
-      "paragraphs": 246,
-      "words": 1799,
-      "sha256_paragraph_sequence": "1c96f398ecdf2121a72ed1454f73a787bf36a95d5bf308b29998efd0ca8a9d1f"
+      "source_paragraph_start": 604,
+      "source_paragraph_end_exclusive": 839,
+      "paragraphs": 235,
+      "words": 1798,
+      "sha256_paragraph_sequence": "0c3fe78e37d2757aaa130520d15692646cc26794548f16f1c52a568e967b74aa"
     },
     {
       "work": "signal-based-epistemology",
       "part": 4,
-      "source_paragraph_start": 851,
-      "source_paragraph_end_exclusive": 1199,
-      "paragraphs": 348,
-      "words": 1799,
-      "sha256_paragraph_sequence": "959398c5df1fde922a1fa44df32e72504c24b815e37c81758ee54fe3f3606667"
+      "source_paragraph_start": 839,
+      "source_paragraph_end_exclusive": 1009,
+      "paragraphs": 170,
+      "words": 1798,
+      "sha256_paragraph_sequence": "c6d8efbda0e7df1960d74b423c6b4364983941003df25e9caa6660f4d7755e80"
     },
     {
       "work": "signal-based-epistemology",
       "part": 5,
-      "source_paragraph_start": 1199,
-      "source_paragraph_end_exclusive": 1623,
-      "paragraphs": 424,
-      "words": 1798,
-      "sha256_paragraph_sequence": "61f9b1c8f5f31fcea7fbc8bfe32b2700fa5d46e00c803fce0e71dbae475d3953"
+      "source_paragraph_start": 1009,
+      "source_paragraph_end_exclusive": 1367,
+      "paragraphs": 358,
+      "words": 1789,
+      "sha256_paragraph_sequence": "3c52abbf45d2e6b5f2c6e874150ce6335c7060b0deed6beb65ed15e6e70ca1be"
     },
     {
       "work": "signal-based-epistemology",
       "part": 6,
-      "source_paragraph_start": 1623,
-      "source_paragraph_end_exclusive": 2059,
-      "paragraphs": 436,
-      "words": 1795,
-      "sha256_paragraph_sequence": "b953a9afad7295e975a6d84135dbbe4f10624742e900dd19bc4a7725970efab1"
+      "source_paragraph_start": 1367,
+      "source_paragraph_end_exclusive": 1798,
+      "paragraphs": 431,
+      "words": 1797,
+      "sha256_paragraph_sequence": "d3a640479748777250467dc0d9e983dac20cd5cedf7367aff33f48b61fb79a12"
     },
     {
       "work": "signal-based-epistemology",
       "part": 7,
-      "source_paragraph_start": 2059,
-      "source_paragraph_end_exclusive": 2552,
-      "paragraphs": 493,
-      "words": 1800,
-      "sha256_paragraph_sequence": "3f05b213029d93995af54a3a5ca4d65c7cc52f89d638949b9db80bb954b6f1fc"
+      "source_paragraph_start": 1798,
+      "source_paragraph_end_exclusive": 2224,
+      "paragraphs": 426,
+      "words": 1799,
+      "sha256_paragraph_sequence": "c4e048979d8aee517bd87241f355ce27d587090b3047a10f1d26539643282b1f"
     },
     {
       "work": "signal-based-epistemology",
       "part": 8,
-      "source_paragraph_start": 2552,
-      "source_paragraph_end_exclusive": 3015,
-      "paragraphs": 463,
-      "words": 1794,
-      "sha256_paragraph_sequence": "343eb50933c7e9dcb57bb91887f2604a09903b779268b8fc19d014f924ad7766"
+      "source_paragraph_start": 2224,
+      "source_paragraph_end_exclusive": 2716,
+      "paragraphs": 492,
+      "words": 1799,
+      "sha256_paragraph_sequence": "30fded299cc2a03d0556b0a1b7a8206de8e65ab80a9b7400c33a36be8d4cceca"
     },
     {
       "work": "signal-based-epistemology",
       "part": 9,
-      "source_paragraph_start": 3015,
-      "source_paragraph_end_exclusive": 3426,
-      "paragraphs": 411,
-      "words": 1798,
-      "sha256_paragraph_sequence": "b9fdbd9d8679d53b0c717709e36951ce77075234bb220a5a7d7527d41f329ab4"
+      "source_paragraph_start": 2716,
+      "source_paragraph_end_exclusive": 3173,
+      "paragraphs": 457,
+      "words": 1791,
+      "sha256_paragraph_sequence": "6c88f1941f4b8dacb74c2fe672d49cd925f4c57915becca30e007979b92e3d69"
     },
     {
       "work": "signal-based-epistemology",
       "part": 10,
-      "source_paragraph_start": 3426,
-      "source_paragraph_end_exclusive": 3893,
-      "paragraphs": 467,
-      "words": 1800,
-      "sha256_paragraph_sequence": "d97528595b7fa9f2ce6de446f828bc305f7a8c472a42c5b0bd21e8acbdb00f4f"
+      "source_paragraph_start": 3173,
+      "source_paragraph_end_exclusive": 3578,
+      "paragraphs": 405,
+      "words": 1790,
+      "sha256_paragraph_sequence": "76321368db12c0c674bec098e03a51e5ddad4d9d3af63a9858161171934113b1"
     },
     {
       "work": "signal-based-epistemology",
       "part": 11,
-      "source_paragraph_start": 3893,
-      "source_paragraph_end_exclusive": 4374,
-      "paragraphs": 481,
-      "words": 1798,
-      "sha256_paragraph_sequence": "bc4f5ed8e3213c7821a0e59af9538eff74d84ad93183288d3fdc2f2ea19247b4"
+      "source_paragraph_start": 3578,
+      "source_paragraph_end_exclusive": 4052,
+      "paragraphs": 474,
+      "words": 1800,
+      "sha256_paragraph_sequence": "ef9c5aaee495163b947980418cf2f0f3100f9291deeda17f96116c4f909240c7"
     },
     {
       "work": "signal-based-epistemology",
       "part": 12,
-      "source_paragraph_start": 4374,
-      "source_paragraph_end_exclusive": 4400,
-      "paragraphs": 26,
-      "words": 229,
-      "sha256_paragraph_sequence": "c5a9d504660493d05aa284999d7b4c061e3339d9b64e1a89f0643abdaf0e43c1"
+      "source_paragraph_start": 4052,
+      "source_paragraph_end_exclusive": 4526,
+      "paragraphs": 474,
+      "words": 1796,
+      "sha256_paragraph_sequence": "588071470656cfb10346ac9ae6ac560386f94816cc56ce8b150c19520f84a8f6"
+    },
+    {
+      "work": "signal-based-epistemology",
+      "part": 13,
+      "source_paragraph_start": 4526,
+      "source_paragraph_end_exclusive": 4550,
+      "paragraphs": 24,
+      "words": 224,
+      "sha256_paragraph_sequence": "0b12181f2efaddf6ba8985e38f9529e18b5efc9850cf86dfbaa5d9ecd596fc76"
     },
     {
       "work": "ctgp-explained",

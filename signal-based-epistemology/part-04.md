@@ -1,10 +1,160 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 12 (1,799 words)
+Part 04 of 13 (1,798 words)
 
-thing from another, or establish what a comparison reveals. Confirmation is therefore not only a
+timed to the infant's own actions make certain signals more likely to gain attention and teach which
 
-requirement for knowledge but a foundational condition of epistemically meaningful cognition.
+signals matter. A newborn's preference for its mother's voice, acquired through sound registered
+
+before birth, shows that registering and the learning of held patterns begin before birth (DeCasper
+
+& Fifer, 1980).
+
+
+
+Attention can be drawn to signals that never reach awareness, a point accepted even by researchers
+
+who dispute how fully the two processes can be separated (Koch & Tsuchiya, 2007; Cohen et al.,
+
+2012). Awareness usually results from attention. Whether awareness can occur without any attention
+
+at all remains disputed; the chain does not depend on the answer.
+
+
+
+6. Focused registering, observing, and recognition
+
+
+
+Observing is directed awareness: awareness turned toward something. Once awareness is directed,
+
+focus sharpens further registering of that source, picking up finer detail and fainter signals, and
+
+the sharpened registering in turn shapes what is observed. Observing always yields at least one
+
+observation, even if only of absence ("nothing appeared there"), of no change, or of unclear content
+
+("something moved, but it was unclear what"). Every observation therefore comes with recognition of
+
+at least a basic kind, since sorting a signal as something—motion, sound, brightness, absence—is
+
+recognition at its most basic.
+
+
+
+Recognition is pattern matching that reaches awareness: being aware of a signal as matching a held
+
+pattern. Recognition is graded, from recognition of a kind to full identification of what something
+
+is, and full identification may come later or not at all.
+
+
+
+A first encounter with something new does not involve recognition of the thing itself, since no held
+
+pattern yet matches it. Instead, its parts or kind are recognized; its novelty is detected as a
+
+failed match against held patterns, novelty being among the strongest attention-gaining properties;
+
+and the encounter lays down a pattern that makes later matching, and so later recognition, possible.
+
+Recognition, literally, is knowing again.
+
+
+
+Recognition requires awareness but not reflection. What operates below awareness is pattern
+
+matching: one's own name in unattended speech is matched before it stands out, and recognized once
+
+it has. Recognition appears in the chain alongside observing because every observation carries at
+
+least basic recognition.
+
+
+
+7. Reflection
+
+
+
+Reflection is being aware of one's own states or results as states or results, taking them up as
+
+objects. It requires awareness, and because being aware of something as a particular kind of thing
+
+already involves recognition, it requires recognition as well. Reflection presupposes the
+
+registering of the states it reflects on, and that registering is implicit rather than reflective,
+
+which is why reflection does not need to be preceded by a further reflection (Section 2.2).
+
+
+
+8. Reflective confirmation
+
+
+
+Reflective confirmation is comparing one's own result against further signals: checking whether a
+
+recognition, interpretation, or belief holds up. It yields confirmed identification, as distinct
+
+from recognition alone, and its success is knowledge in the sense defined in Section 2.1.
+
+
+
+Several structural features of the chain are central to the framework.
+
+
+
+First, dependence runs one way. Each link depends on those below it, but the lower links do not
+
+depend on the higher ones: reception, pattern processing, pattern matching, and registering occur
+
+without awareness, awareness occurs without observing (background awareness of a room's general
+
+layout, for instance, does not require directing awareness at it), and recognition occurs without
+
+reflection. These are relations of logical dependence, not stages that complete one after another.
+
+In a functioning system, all of the links operate together and continuously, consistent with the
+
+iterative account of confirmation in Section 2.2.1.
+
+
+
+Second, comparison operates at every level. Reception compares a signal with a baseline; pattern
+
+processing compares signals with one another; pattern matching compares a processed signal with a
+
+held pattern, and recognition is such a match reaching awareness; attention is drawn partly by
+
+comparing a signal with a prediction; and reflective confirmation compares one's own result with
+
+further signals. Each of these comparisons returns either a contrast, which finds a difference, or a
+
+match, which finds a sameness. Comparison is therefore not a final step before knowledge but the
+
+operation of which every step consists, at increasing levels of sophistication: physical contrast,
+
+then pattern matching, then checking.
+
+
+
+Third, confirmation operates at two levels. Implicit, operational confirmation is the discrimination
+
+performed in reception, pattern processing, pattern matching, and registering; it occurs without any
+
+knowing, as when an electronic comparator settles which of two voltages is higher. Reflective
+
+confirmation is knowingly checking a result. Knowledge requires the second, and the second rests on
+
+the first. If all forms of confirmation, implicit ones included, were impossible, no system could
+
+knowingly establish that anything is present; and without that, it could not identify what it
+
+encounters, distinguish one thing from another, or establish what a comparison reveals. Confirmation
+
+is therefore not only a requirement for knowledge but a foundational condition of epistemically
+
+meaningful cognition.
 
 
 
@@ -14,17 +164,19 @@ and discriminates without awareness. A dust mite locates and consumes food throu
 
 tactile, and humidity sensing integrated by a small central nervous system, which involves
 
-registering, automatic interpretation, and recognition in the receptor sense, with no evidence of
+reception, pattern processing, pattern matching, registering, and automatic interpretation, with no
 
-reflection; whether it has any awareness cannot currently be confirmed either way, which makes it an
+evidence of reflection; whether it has any awareness, and so any recognition, cannot currently be
 
-instance of the boundary described in Section 2.2. A human newborn has the lower links in place and
+confirmed either way, which makes it an instance of the boundary described in Section 2.2. A human
 
-develops the higher ones over time. An adult human exercises the whole chain. In artificial systems,
+newborn has the lower links in place and develops the higher ones over time. An adult human
 
-reception, registering, and recognition in the form of pattern matching are clearly present, while
+exercises the whole chain. In artificial systems, reception, pattern processing, pattern matching,
 
-the presence of awareness is unsettled (Section 13.1).
+and registering are clearly present, while the presence of awareness, and therefore of recognition,
+
+is unsettled (Section 13.1).
 
 
 
@@ -34,7 +186,17 @@ instruments, whereas "observing," as a link in the chain, denotes directed aware
 
 is therefore an observer in the first sense without observing in the second. "Detection" and
 
-"registering" are used interchangeably, while "reception" denotes only a signal's reaching a system.
+"registering" are used interchangeably. "Reception" denotes a signal's changing the system's state
+
+relative to its baseline enough to affect further processing; a signal can reach a system without
+
+being received. Registering does not require awareness; a registered signal "stands out" to a system
+
+when it registers with awareness. "Pattern matching" denotes the comparison of a processed signal
+
+with a held pattern, with or without awareness, and "recognition" denotes pattern matching that
+
+reaches awareness.
 
 
 
@@ -48,652 +210,134 @@ link beneath that comparison is itself a comparison.
 
 
 
-3.7 Summary of the Signal-Based Model
+3.6.1 Interpretation and Experience
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-The signal-based model of reality access can be summarized as follows:
+The layered chain also clarifies where experience comes from. A signal is not the experience it
 
+gives rise to. What travels from the ear to the brain is a pattern of electrical impulses along the
 
+auditory nerve, not sound; the sound that is heard—its pitch, loudness, and timbre—is the brain's
 
-1.  All information about reality is conveyed through signals
+interpretation of those impulses. The same holds for every sense. Light does not travel into the
 
+brain, and neither does warmth, pressure, or any other experienced quality. What arrives is signal,
 
+and what is experienced is the system's interpretation of it.
 
-2.  Detection is required for any form of knowledge
 
 
+The clearest evidence is that the kind of experience depends on which part of the system interprets
 
-3.  The past is accessible only through present traces
+a signal, not on what produced the signal. Pressure on a closed eye is experienced as light, because
 
+the signals it produces are interpreted by the visual system, and the electrical pulses of a
 
+cochlear implant are experienced as sound, because they are interpreted by the auditory system. This
 
-4.  Detection is limited by biological, technological, and physical constraints
+regularity has been recognized since the first half of the nineteenth century, when Johannes Müller
 
+formulated it as the law of specific nerve energies.
 
 
-5.  Knowledge is conditioned by the observer's capacity to detect and interpret signals
 
+The word "experience" has two senses, and the chain keeps them apart. In the broad sense, whatever a
 
+system undergoes is experienced by it, whether or not it is aware of it: every act of interpreting
 
-This model establishes the structural foundation for the remainder of the paper. If all access to
+is undergone, as is a surgery performed under general anesthesia. In the narrower sense, subjective
 
-reality is mediated through signals, then both external observation and internal cognition must
+experience arises when interpreting registers with awareness. A signal from the ear that is
 
-operate within this constraint. The next section applies this framework to internal mental states,
+received, processed, matched, and registered with awareness is heard. Much interpreting never
 
-examining how intentions, desires, and emotions are known.
+reaches awareness: signals from pressure sensors in the arteries are continually received and
 
+interpreted by the brainstem, which adjusts the heart rate accordingly, without ever being
 
+subjectively experienced. Every subjective experience of a signal therefore comes from the system's
 
-—----------------------------------------------------------------------------------------------—
+interpreting of it, but not every act of interpreting is subjectively experienced.
 
-4. Mind and Internal States: Inference, Not Direct Access
 
-—----------------------------------------------------------------------------------------------—
 
+The same account covers experience with no outside signal behind it. In dreaming, imagining, and
 
+hallucinating, the signals the system interprets are ones it has generated itself (Section X.1), and
 
-4.1 Intentions, Desires, and Feelings
+the result is experienced in the same way, which is why such experiences can be vivid enough to be
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mistaken for perception.
 
 
 
-Internal mental states—such as intentions, desires, and emotions—are often treated as though
+Because pattern processing and pattern matching do not require awareness, what reaches awareness
 
-they are directly accessible, especially in everyday reasoning. However, under the signal-based
+has usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems
 
-framework, these states are not directly observable, even to the individual experiencing them in a
+simply to be heard, already meaningful, rather than assembled; the assembling took place below
 
-fully transparent or infallible way.
+awareness. This is the immediacy of first-person access described in Section 4.4: immediate, but not
 
+a view of the signals themselves.
 
 
-Instead, they are:
 
+This account says where subjective experience comes from and what it depends on: signals, and a
 
+system's interpreting of them. It does not explain why interpreting that registers with awareness is
 
-• Internally generated processes within a system (e.g., a brain)
+subjectively experienced at all; that question remains open, consistent with the scope of this
 
+framework.
 
 
-• Expressed outwardly only through signals (speech, behavior, physiological responses)
 
+3.6.2 Diminished Signals and Diminished Interpreting
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-• Interpreted through inference, not direct detection
 
 
+Because experience depends both on the signals a system receives and on its interpreting of them, it
 
-This leads to a key principle:
+can be diminished from either side. The two sources are distinct from each other, and both are
 
+distinct from interpreting that is working normally but does not reach awareness (Section 3.6.1), in
 
+which nothing is diminished.
 
-> Internal states are not directly observed--- they are accessed
 
-through signal-mediated processes that involve both interpretation and active generation.
 
+On the side of the signals, damage to or defects in a system's sensory components reduce what the
 
+received signals carry, even when the system's interpreting is intact, because interpreting can work
 
-Even in first-person experience, what one calls an "intention" or "feeling" is the result of
+only with what arrives. A cataract clouds the lens of the eye, so the signals the eye sends carry
 
-interpreting internal signals (neural activity, bodily states, cognitive patterns), not of direct
+less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
 
-observation.
+at its edges; hearing loss removes ranges of frequency. In each case the brain's interpreting may be
 
+working normally on signals that are lacking.
 
 
-Internal states are not epistemically uniform. Some experiences arise primarily from the detection
 
-of physiological signals generated by ongoing bodily processes (e.g., hunger, thirst, fatigue,
+On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
 
-pain), while others depend substantially upon cognitive appraisal, interpretation, evaluation, or
+pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
 
-meaning-attribution (e.g., anxiety, worry, anticipation, regret). In many cases both components
+seen clearly but not recognized: the signals arrive and are processed, but matching them against
 
-interact. Thus, access to internal states may involve bodily-signal detection, interpretive
+held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
 
-processing, or a combination of both.
+the brain, signals from the opposite side of space are received but do not register with awareness.
 
+Interpreting can also be diminished temporarily without any damage: fatigue, intoxication, and
 
-
-4.2 Methods of Access
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because internal states are not directly accessible, all knowledge of them—whether one's own or
-
-another's—depends on a shared set of inferential tools.
-
-
-
-These include:
-
-
-
-• Direct communication (verbal or symbolic expression)
-
-
-
-• Behavioral observation (actions, choices, patterns)
-
-
-
-• Physiological cues (facial expressions, tone, posture)
-
-
-
-• Contextual reasoning (situational interpretation)
-
-
-
-• Logical inference (drawing conclusions from available evidence)
-
-
-
-Importantly, these methods are not specialized by state type. The same tools used to infer:
-
-
-
-• what someone wants (desire),
-
-
-
-• what someone plans to do (intention), and
-
-
-
-• how someone feels (emotion)
-
-
-
-are fundamentally identical.
-
-
-
-This yields a structural symmetry:
-
-
-
-> There is no distinct method for detecting intention, desire, or emotion—only a shared set of
-
-inferential processes applied to different interpretations.
-
-
-
-4.3 No Direct Internal-State Detector
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-There is no known mechanism—biological or technological—that can directly access internal mental
-
-states independent of interpretation.
-
-
-
-Even advanced systems such as:
-
-
-
-• Brain–computer interfaces (BCIs)
-
-
-
-• Neural imaging technologies (e.g., EEG, fMRI)
-
-
-
-• Machine learning models analyzing behavior
-
-
-
-operate by detecting patterns of signals, not by accessing "intentions" or "feelings" themselves.
-
-
-
-For example:
-
-
-
-• A neural system may detect activity associated with recalling a memory
-
-
-
-• A model may predict that a person is likely to act in a certain way
-
-
-
-• A device may identify patterns correlated with emotional states
-
-
-
-But none of these constitute direct access to the truth content of those states. They provide
-
-probabilistic interpretations, not definitive readings.
-
-
-
-Thus:
-
-
-
-> There is no internal-state "readout" that bypasses inference.
-
-
-
-4.4 First-Person and Third-Person Access: Structural Similarity, Experiential Difference
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-It may initially appear that individuals have direct and fundamentally different access to their own
-
-mental states compared to the access they have to the mental states of others. This intuition is
-
-grounded in the immediacy and qualitative character of first-person experience. However, within the
-
-signal-based framework, this distinction requires careful clarification.
-
-
-
-Both first-person and third-person access operate within a shared structural constraint:
-
-
-
-Knowledge arises through processes involving signal generation, detection, and interpretation.
-
-
-
-In third-person cases:
-
-
-
-Observers interpret external signals (e.g., behavior, speech, physiological cues)
-
-
-
-Knowledge of another's internal state is inferential and indirect
-
-
-
-In first-person cases:
-
-
-
-The system participates in the generation of internal signals (e.g., neural activity, affective
-
-states, cognitive processes)
-
-
-
-These internally generated signals are immediately available within the system's ongoing activity
-
-
-
-This yields an important distinction:
-
-
-
-First-person access is immediate but not infallible
-
-
-
-Third-person access is indirect and inferential
-
-
-
-The immediacy of first-person experience arises not from fully transparent access to internal
-
-states, but from the fact that the system is directly involved in the generation and ongoing
-
-activity of the signals it interprets. In this sense, first-person awareness is not a detached
-
-observation, but a form of participatory access.
-
-
-
-However, this does not imply certainty or complete transparency. Even in first-person cognition:
-
-
-
-Motives may be misidentified
-
-
-
-Emotions may be ambiguous or misinterpreted
-
-
-
-Intentions may conflict or remain unclear
-
-
-
-Cognitive biases may distort interpretation
-
-
-
-Thus:
-
-
-
-First-person access provides immediacy without guaranteeing accuracy
-
-
-
-This preserves a crucial distinction:
-
-
-
-First-person experience retains its phenomenological character (it feels direct and immediate)
-
-
-
-But it remains epistemically constrained (it is subject to interpretation, limitation, and error)
-
-
-
-Accordingly, the framework does not treat first-person and third-person knowledge as identical.
-
-Rather, it holds that:
-
-
-
-They share a common underlying structure (signal mediation and interpretation)
-
-
-
-But differ in mode of access (participatory immediacy vs external inference)
-
-
-
-This refined view preserves both:
-
-
-
-The signal-based account of knowledge
-
-
-
-The distinctive character of conscious experience
-
-
-
-4.4.1 Distributed Interpretation and the Absence of a Central Interpreter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A potential concern arises from the claim that systems interpret their own internally generated
-
-signals:
-
-
-
-If interpretation is required, what performs the interpretation?
-
-
-
-If treated improperly, this could suggest a homunculus—a separate internal agent responsible for
-
-interpreting signals within the system.
-
-
-
-The framework explicitly rejects this implication.
-
-
-
-Interpretation is not performed by a centralized observer within the system. Instead:
-
-
-
-Interpretation is a distributed process arising from the interaction of system components
-
-
-
-In biological systems, this involves:
-
-
-
-Networks of neurons interacting dynamically
-
-
-
-Parallel processing across multiple regions
-
-
-
-Feedback loops integrating sensory, cognitive, and affective signals
-
-
-
-No single location or entity within the system performs "the interpretation." Rather:
-
-
-
-Interpretation emerges from coordinated activity across the system as a whole
-
-
-
-Similarly, in artificial systems:
-
-
-
-Signal processing occurs across distributed computational structures
-
-
-
-Outputs arise from layered transformations rather than centralized awareness
-
-
-
-Thus:
-
-
-
-The system does not contain an inner observer
-
-
-
-The system itself is the process of interpretation
-
-
-
-First-person awareness, in this view, is not the result of a hidden interpreter observing internal
-
-states. Instead, it is:
-
-
-
-The emergent condition of a system actively generating, processing, and integrating its own signals
-
-
-
-This resolves the apparent regress:
-
-
-
-There is no need for an interpreter behind the interpreter
-
-
-
-Interpretation is identical with the system's ongoing activity
-
-
-
-Accordingly:
-
-
-
-The framework avoids the homunculus problem by treating interpretation as distributed, non-
-
-centralized, and emergent
-
-
-
-This account of first-person awareness corresponds to the awareness link in the layered chain of
-
-Section 3.6. Awareness depends on registering, is usually reached through attention, and is the
-
-condition under which observing and reflection become possible.
-
-
-
-4.5 Implications for Understanding Minds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From this analysis, several implications follow:
-
-
-
-1.  Internal states are epistemically mediated, but not purely indirect in a passive sense. In
-
-   first-person cognition, access involves both interpretation of signals and active participation
-
-   in their generation. Thus, while internal states are not directly accessed,
-
-   they are not merely inferred in the same way as external states --- they are co-constructed
-
-   within the process of awareness.
-
-
-
-2.  All agents share the same epistemic tools
-
-
-
-> There is no privileged method for detecting intention versus desire versus emotion.
-
-
-
-3.  Interpretation is unavoidable
-
-
-
-> Even with advanced measurement, internal states must be inferred from patterns.
-
-
-
-4.  Uncertainty is intrinsic
-
-
-
-> Complete certainty about internal states—especially those of others—is unattainable.
-
-
-
-5.  Mental transparency is limited
-
-
-
-> Neither self-knowledge nor knowledge of others is absolute.
-
-
-
-4.6 Summary
-
-~~~~~~~~~~~
-
-
-
-The signal-based framework extends naturally from external observation to internal cognition:
-
-
-
-• Just as external reality is accessed through signals,
-
-
-
-• internal mental states are accessed through processes that involve both active generation and
-
-  interpretation of internal and external signals.
-
-
-
-There is no direct window into intention, desire, or emotion—as with external reality, knowledge
-
-of these arises from signal-mediated generation and interpretation rather than unmediated access.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All knowledge, whether of the external world or internal experience, is mediated through signals
-
-and constructed through processes of generation, detection, and interpretation.
-
-
-
-The next section builds on this foundation by examining memory, where the distinction between past
-
-reality and present reconstruction becomes especially significant.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-5. Memory: Reconstruction, Not Recording
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-5.1 Biological Storage Mechanisms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Human memory is often intuitively treated as a form of recording—a stored replay of past events.
-
-However, neuroscientific evidence indicates that memory operates through a fundamentally different
-
-mechanism: distributed physical changes within neural networks.
-
-
-
-At the biological level, memories are encoded through processes collectively referred to as synaptic
-
-plasticity, including:
-
-
-
-• Long-Term Potentiation (LTP): strengthening of synaptic connections through repeated activation
-
-
-
-• Long-Term Depression (LTD): weakening of synaptic connections through reduced activation
-
-
-
-• Structural changes such as dendritic spine remodeling
-
-
-
-• Gene expression and protein-level modifications affecting neural responsiveness
-
-
-
-These changes do not store complete, self-contained representations of events. Instead, they encode
-
-patterns of relationships across vast networks of neurons.
-
-
-
-This leads to a crucial clarification:
+anesthesia each reduce it for as long as they last.
 
 

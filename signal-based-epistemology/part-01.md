@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 12 (1,796 words)
+Part 01 of 13 (1,798 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -48,17 +48,19 @@ inquiry are understood as structured methods of extracting and interpreting sign
 
 layered structure through which a signal becomes knowledge—from a system's built-in capacity and
 
-signal reception, through registering, awareness, observing, and recognition, to reflection and
+signal reception, through pattern processing, pattern matching, registering, awareness, observing,
 
-reflective confirmation—and identifies comparison as the operation at work at every level of that
+and recognition, to reflection and reflective confirmation—and identifies comparison as the
 
-structure. Within this framework, memory is not treated as a literal recording of past events, but
+operation at work at every level of that structure. Within this framework, memory is not treated as
 
-as a reconstructive process grounded in present neural states, and internal mental phenomena—such as
+a literal recording of past events, but as a reconstructive process grounded in present neural
 
-intentions, desires, and emotions—are accessed through signal-mediated processes that involve both
+states, and internal mental phenomena—such as intentions, desires, and emotions—are accessed
 
-interpretation and active generation, rather than direct observation.
+through signal-mediated processes that involve both interpretation and active generation, rather
+
+than direct observation.
 
 
 
@@ -304,11 +306,11 @@ The confirmation that knowledge requires is reflective confirmation: knowingly c
 
 against further signals. Beneath it operates implicit confirmation—the discrimination performed
 
-whenever a system registers or recognizes a signal—which occurs without any knowing. Reflective
+whenever a system receives, processes, matches, or registers a signal—which occurs without any
 
-confirmation rests on implicit confirmation, and Section 3.6 sets out the structure through which
+knowing. Reflective confirmation rests on implicit confirmation, and Section 3.6 sets out the
 
-the one builds on the other.
+structure through which the one builds on the other.
 
 
 
@@ -368,9 +370,11 @@ and reflection takes those already-registered states as its objects. Reflective 
 
 therefore presupposes implicit registering rather than a prior act of reflective confirmation, and
 
-no paradox arises. Not all forms of awareness depend on explicit confirmation; foundational aspects
+no paradox arises. Not all forms of awareness depend on reflective confirmation; foundational
 
-of cognition operate prior to and independently of reflective verification (Section 3.6).
+aspects of cognition, though they rest on implicit confirmation, operate prior to and independently
+
+of reflective confirmation (Section 3.6).
 
 
 
@@ -481,9 +485,5 @@ This leads to a revised understanding of knowledge:
 
 
 • Knowledge does not require absolute certainty
-
-
-
-• Knowledge consists of well-supported, iteratively refined interpretations of signals
 
 
