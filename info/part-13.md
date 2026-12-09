@@ -1,6 +1,14 @@
 # Info
 
-Part 13 of 24 (1,795 words)
+Part 13 of 24 (1,788 words)
+
+1. One last reframing (the satisfying one)
+
+
+
+If the universe stayed quantum-coherent at every scale:
+
+
 
 • there would be no stable records or observers as we know them
 
@@ -597,15 +605,5 @@ Words like disgust, revulsion, moral rejection, protective fury, or absolute ref
 • the boundary is non-negotiable
 
 • forgiveness is not currently on the table
-
-
-
-So the term “hate” often signals strength, not malice—even though it can slide into malice if
-
-unchecked.
-
-
-
-1. A useful diagnostic question
 
 

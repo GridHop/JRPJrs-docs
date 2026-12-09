@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 13 (1,796 words)
+Part 02 of 13 (1,793 words)
 
 • Knowledge consists of well-supported, iteratively refined interpretations of signals
 
@@ -125,6 +125,120 @@ built-in capacity and its registering of signals are physical events that occur 
 be justified (Section 3.6). The regress of justification remains, but it rests on processes that do
 
 not themselves require justification in order to occur.
+
+
+
+2.2.3 Finite Confirmation and Delegated Trust
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Knowledge, within this framework, requires reflective confirmation (Section 2.1), yet no finite
+
+system can confirm everything it relies on. A passenger on an aircraft cannot personally confirm
+
+that the airframe was built soundly, that no component was left loose or missing and overlooked
+
+during assembly, that the engines meet their tolerances, that the maintenance records are accurate,
+
+that the pilots are trained, or that the flight-control software works as intended. Each of these
+
+can be confirmed in principle, and many are confirmed by others, but confirming all of them would
+
+exceed the time, attention, expertise, and access available to the passenger.
+
+
+
+The limits described in Section 2.2 concern signals that are absent, lost, undetectable, or
+
+uninterpretable. The aircraft case involves a further kind of limit:
+
+
+
+• Practical limits: the relevant signals and the means of interpreting them are available, but
+
+  confirming them would cost more than a given system can spend
+
+
+
+Practical limits depend on the system as well as on what is to be confirmed. They are neither
+
+temporary limits of current technology or theory nor structural limits of logic, physics, or
+
+computation (Section 6.5): what lies beyond them remains knowable, and is often known by others.
+
+
+
+Selective confirmation is therefore unavoidable. Much of what a finite system relies on rests on
+
+delegated trust: trusting others to have confirmed what it has not confirmed itself. What separates
+
+the forms of such trust from one another, and from knowledge, is what has been confirmed:
+
+
+
+• Blind trust: trusting a claim with no confirmation of either the claim or its source
+
+
+
+• Informed trust: trusting a source on signs of its reliability, such as reputation, that one has
+
+  not confirmed
+
+
+
+• Trust in a source whose reliability one has confirmed: having confirmed the source's track record,
+
+  oversight, and error correction, but not the claim itself
+
+
+
+• Confirmation of the claim itself: knowledge in the sense defined in Section 2.1
+
+
+
+Only the last is knowledge of the claim. Trust in a source whose reliability one has confirmed rests
+
+on knowledge about the source: confirming that an airline is licensed and that commercial aviation
+
+has a strong safety record establishes the reliability of those the passenger depends on, not the
+
+soundness of the particular aircraft being boarded.
+
+
+
+Practical reliance is distinct from all of these. It is acting as though a system works, without
+
+having confirmed that it does, and it concerns action rather than belief: a person relies on the
+
+electrical grid, the water supply, and building codes when flipping a switch, drinking from a tap,
+
+or entering a building, whether or not any belief about those systems is held at the time.
+
+
+
+Accordingly:
+
+
+
+> Knowledge requires reflective confirmation, yet no finite system can confirm all it relies on.
+
+
+
+Much of practical life therefore rests on delegated trust and practical reliance rather than on
+
+knowledge in the sense defined in Section 2.1. This is a structural consequence of finite detection,
+
+finite processing, and finite time, not a failing of the one who trusts. The framework separates
+
+knowledge from trust not to diminish trust, but to keep clear what has been confirmed and what has
+
+not. Confirming an aircraft's safety does not make the aircraft safe; its safety becomes known to
+
+the passenger only if the passenger confirms it. Until then, the passenger trusts, as every finite
+
+system must for most of what it relies on.
 
 
 
@@ -541,185 +655,3 @@ Signals take many forms, including:
 
 
 Crucially, signals are not the things themselves—they are carriers of information about things.
-
-What we perceive or measure is never the object directly, but the interaction between that object
-
-and a medium that produces a detectable signal.
-
-
-
-3.1.1 Formal Clarification: Signal, Noise, and Information
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-While the concept of a signal has thus far been defined functionally as any detectable physical or
-
-informational change, greater precision is required to distinguish signals from undifferentiated
-
-background variation.
-
-
-
-A signal, within this framework, can be more precisely characterized as:
-
-
-
-> A detectable variation in a physical or informational medium that carries structured differences
-
-capable of supporting reliable inference about a system or event.
-
-
-
-This definition introduces three key components:
-
-
-
-• Detectability: The variation must be accessible to a detection system within its operational
-
-  limits.
-
-
-
-• Structure: The variation must exhibit patterns or regularities that are not purely random.
-
-
-
-• Inferential relevance: The variation must be usable, in principle, to support distinctions,
-
-  predictions, or identification.
-
-
-
-This allows a principled distinction between signal and noise:
-
-
-
-• Signal: variation that is structured and inferentially usable
-
-
-
-• Noise: variation that is either random, unstructured, or not interpretable within the system's
-
-  current framework
-
-
-
-Importantly, this distinction is not absolute, but observer-relative. A pattern that is noise for
-
-one system may constitute a signal for another with greater sensitivity or a different interpretive
-
-model.
-
-
-
-This clarification aligns the present framework with established principles in information theory.
-
-In particular, signals can be understood as carriers of information, where information corresponds
-
-to the reduction of uncertainty for a given observer. However, the framework remains neutral with
-
-respect to specific mathematical formalisms (e.g., Shannon entropy), as its primary aim is
-
-structural rather than quantitative.
-
-
-
-Thus, signals are not merely changes—they are detectable, structured differences that can, in
-
-principle, be interpreted.
-
-
-
-3.1.2 On the Co-Definition of Signal and Interpretation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The definition of a signal as a structured, detectable variation capable of supporting inference may
-
-appear to introduce a form of circularity: signals are defined in terms of their interpretability,
-
-while interpretation operates on signals.
-
-
-
-This circularity is not accidental, but reflects a fundamental feature of epistemic systems.
-
-
-
-Within this framework:
-
-
-
-Signals and interpretation are co-defined
-
-
-
-A signal is not a purely intrinsic property of a physical change independent of any system. Rather,
-
-it is:
-
-
-
-A relational property between a variation in a medium and a system capable of detecting and
-
-differentiating that variation
-
-
-
-Similarly, interpretation is not the imposition of arbitrary meaning, but:
-
-
-
-A structured process through which detected variations are organized into distinctions, patterns,
-
-and inferences
-
-
-
-Thus:
-
-
-
-A variation becomes a signal relative to a system that can detect and utilize it
-
-
-
-Interpretation operates on signals that are already defined within that relational context
-
-
-
-This does not collapse the distinction between signal and interpretation. Instead, it establishes
-
-that:
-
-
-
-The identification of signals and the process of interpretation are mutually dependent aspects of a
-
-single epistemic structure
-
-
-
-Such mutual dependence is characteristic of foundational concepts in epistemology and cognition. The
-
-framework therefore treats this not as a flaw, but as an inherent feature of how systems relate to
-
-information.
-
-
-
-This mutual dependence rests on something that is neither signal nor interpretation: the system's
-
-built-in capacity. The tuning of a system's receptors and its innate biases are physical structure
-
-rather than interpretation, and they determine which variations can count as signals for that system
-
-before any interpretation takes place (Section 3.6). Signal and interpretation are co-defined within
-
-a system's activity; the structure that makes that activity possible underlies both.
-
-

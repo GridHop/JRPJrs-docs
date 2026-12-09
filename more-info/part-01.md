@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 6 (1,800 words)
+Part 01 of 6 (1,788 words)
 
 MORE INFO
 
@@ -12,7 +12,7 @@ Causation, Information, Identity, and Becoming
 
 Philosophical consequences of Cosmic-Time Generative Presentism, a signal-based epistemology, and
 
-the world rules of a literary fiction work
+the rules of a fictional world
 
 
 
@@ -26,21 +26,21 @@ OVERVIEW
 
 
 
-This document draws out the philosophical consequences that follow when three bodies of work are
+This document draws out the philosophical consequences that follow when three sets of ideas are
 
-read together. The first is Cosmic-Time Generative Presentism (CTGP), an ontology of spacetime in
+considered together. The first is Cosmic-Time Generative Presentism (CTGP), an ontology of spacetime
 
-which only the present exists, each present state arises from the preceding one through lawful
+in which only the present exists, each present state arises from the preceding one through lawful
 
 temporal and generative progression, and earlier states leave consequences but do not themselves
 
-survive. The second is A Signal-Based Epistemology, a framework holding that all access to reality
+survive. The second is a signal-based epistemology, a framework holding that all access to reality
 
 is mediated by detectable signals and constructed through processes of signal generation, detection,
 
-and interpretation. The third is a literary fiction work whose fictional universe has world rules
+and interpretation. The third is a fictional world whose rules turn questions about consciousness,
 
-that turn questions about consciousness, identity, and justice into fixed features of the setting.
+identity, and justice into fixed features of the setting.
 
 
 
@@ -66,9 +66,9 @@ physics; it remains empirically exposed only through its requirement that the fu
 
 generable from the present state: under them, the present state alone must suffice to generate its
 
-successor. Second, conclusions drawn from the literary fiction work concern a fictional world. They
+successor. Second, conclusions drawn from the fictional world concern that world alone. They are
 
-are useful as thought experiments, not as evidence about how actual persons or minds work.
+useful as thought experiments, not as evidence about how actual persons or minds work.
 
 
 
@@ -288,7 +288,9 @@ Five matters can therefore be assessed independently, and each requires its own 
 
 • Sincerity: whether the speaker expressed what they actually believed.
 
-• Intent: whether the conduct was deliberately deceptive.
+• Intent: what the speaker was trying to accomplish, including whether the conduct was deliberately
+
+  deceptive.
 
 • Accountability: whether the conduct and its associated intent warrant responsibility.
 
@@ -382,9 +384,11 @@ be distinguished:
 
 
 
-• Known: sufficient accessible evidence exists.
+• Known: the observer or system has confirmed the matter with sufficient evidence.
 
-• Currently unknown: the evidence might become available.
+• Currently unknown: the matter has not been confirmed, though the evidence is or may become
+
+  available.
 
 • Structurally unknowable: the necessary information can never reach the relevant observer or
 
@@ -393,17 +397,3 @@ be distinguished:
 
 
 A person who does not know something because they have not looked is in a different condition from a
-
-person who cannot know it because no possible signal could reach them. Ignorance can be temporary,
-
-permanent, or principled.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. One reality, many information channels
-
-----------------------------------------------------------------------------------------------------
-
-

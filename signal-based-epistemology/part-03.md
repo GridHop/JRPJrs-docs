@@ -1,6 +1,188 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 13 (1,798 words)
+Part 03 of 13 (1,793 words)
+
+What we perceive or measure is never the object directly, but the interaction between that object
+
+and a medium that produces a detectable signal.
+
+
+
+3.1.1 Formal Clarification: Signal, Noise, and Information
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+While the concept of a signal has thus far been defined functionally as any detectable physical or
+
+informational change, greater precision is required to distinguish signals from undifferentiated
+
+background variation.
+
+
+
+A signal, within this framework, can be more precisely characterized as:
+
+
+
+> A detectable variation in a physical or informational medium that carries structured differences
+
+capable of supporting reliable inference about a system or event.
+
+
+
+This definition introduces three key components:
+
+
+
+• Detectability: The variation must be accessible to a detection system within its operational
+
+  limits.
+
+
+
+• Structure: The variation must exhibit patterns or regularities that are not purely random.
+
+
+
+• Inferential relevance: The variation must be usable, in principle, to support distinctions,
+
+  predictions, or identification.
+
+
+
+This allows a principled distinction between signal and noise:
+
+
+
+• Signal: variation that is structured and inferentially usable
+
+
+
+• Noise: variation that is either random, unstructured, or not interpretable within the system's
+
+  current framework
+
+
+
+Importantly, this distinction is not absolute, but observer-relative. A pattern that is noise for
+
+one system may constitute a signal for another with greater sensitivity or a different interpretive
+
+model.
+
+
+
+This clarification aligns the present framework with established principles in information theory.
+
+In particular, signals can be understood as carriers of information, where information corresponds
+
+to the reduction of uncertainty for a given observer. However, the framework remains neutral with
+
+respect to specific mathematical formalisms (e.g., Shannon entropy), as its primary aim is
+
+structural rather than quantitative.
+
+
+
+Thus, signals are not merely changes—they are detectable, structured differences that can, in
+
+principle, be interpreted.
+
+
+
+3.1.2 On the Co-Definition of Signal and Interpretation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The definition of a signal as a structured, detectable variation capable of supporting inference may
+
+appear to introduce a form of circularity: signals are defined in terms of their interpretability,
+
+while interpretation operates on signals.
+
+
+
+This circularity is not accidental, but reflects a fundamental feature of epistemic systems.
+
+
+
+Within this framework:
+
+
+
+Signals and interpretation are co-defined
+
+
+
+A signal is not a purely intrinsic property of a physical change independent of any system. Rather,
+
+it is:
+
+
+
+A relational property between a variation in a medium and a system capable of detecting and
+
+differentiating that variation
+
+
+
+Similarly, interpretation is not the imposition of arbitrary meaning, but:
+
+
+
+A structured process through which detected variations are organized into distinctions, patterns,
+
+and inferences
+
+
+
+Thus:
+
+
+
+A variation becomes a signal relative to a system that can detect and utilize it
+
+
+
+Interpretation operates on signals that are already defined within that relational context
+
+
+
+This does not collapse the distinction between signal and interpretation. Instead, it establishes
+
+that:
+
+
+
+The identification of signals and the process of interpretation are mutually dependent aspects of a
+
+single epistemic structure
+
+
+
+Such mutual dependence is characteristic of foundational concepts in epistemology and cognition. The
+
+framework therefore treats this not as a flaw, but as an inherent feature of how systems relate to
+
+information.
+
+
+
+This mutual dependence rests on something that is neither signal nor interpretation: the system's
+
+built-in capacity. The tuning of a system's receptors and its innate biases are physical structure
+
+rather than interpretation, and they determine which variations can count as signals for that system
+
+before any interpretation takes place (Section 3.6). Signal and interpretation are co-defined within
+
+a system's activity; the structure that makes that activity possible underlies both.
+
+
 
 3.2 Detection as the Only Access Mechanism
 
@@ -373,101 +555,3 @@ consistent with the iterative interplay of internal generation and detection des
 Pattern matching is the comparison of a processed signal with a held pattern: a held pattern, the
 
 currently processed signal, and a match between them. Where reception and pattern processing find
-
-differences, pattern matching finds a sameness. The held pattern may be learned from earlier
-
-encounters or built into the system's structure, as with receptor tuning and the innate biases
-
-toward face-like arrangements and human voices. Pattern matching does not require awareness.
-
-
-
-Contrast and matching are the two results a comparison can return, and they work together: a failed
-
-match is itself a contrast. Something new is detected as a mismatch against held patterns, and an
-
-unexpected signal as a mismatch against what the system predicted.
-
-
-
-Pattern matching varies in three respects. Matching sensitivity is how readily a match occurs: how
-
-weak, brief, or unattended a signal can be and still match a held pattern. Matching acuity is how
-
-finely matching discriminates: whether a held pattern matches only its own target or also signals
-
-that merely resemble it, such as similar-sounding words. Matching invariance is how broadly a match
-
-holds across variation in the signal, as when the same word matches whether it is shouted or
-
-whispered, or spoken in an unfamiliar voice. Acuity and invariance pull against each other: greater
-
-invariance broadens what counts as a match, and greater acuity narrows it, so a functioning system
-
-needs both. Sensitivity is shaped by built-in biases and by learned significance, which is why it
-
-differs from one held pattern to another.
-
-
-
-A person's own name, spoken in a conversation they were not following, can capture their attention
-
-(Moray, 1959). On the usual account, the unattended speech had already been received, processed, and
-
-matched against held patterns, and the name had registered, before the person was aware of it; the
-
-name, rather than the surrounding words, gained attention because matching sensitivity to one's own
-
-name is unusually high. How fully unattended the speech is in such cases remains debated: people
-
-with lower working-memory capacity, who are less able to block out distracting input, notice their
-
-name more often (Conway, Cowan, & Bunting, 2001). The blindsight evidence for registering without
-
-awareness, described below, does not depend on that question.
-
-
-
-5. Registering and awareness
-
-
-
-Registering is detection in the sense used throughout this framework. A processed and matched signal
-
-registers with the system much as a current registers on a meter: it shows up in the system's state
-
-as something present, distinct from baseline and noise, and can then guide further processing and
-
-behavior. Registering does not require awareness. When a signal registers with awareness, it
-
-registers in the everyday sense of being noticed: it stands out to the system. Registering together
-
-with awareness is conscious detection; awareness depends on registering, but registering does not
-
-depend on awareness.
-
-
-
-A great deal registers without awareness. In blindsight, damage to the visual cortex leaves people
-
-able to point to or discriminate objects they report not seeing (Weiskrantz, 1986): the objects
-
-register, but without awareness.
-
-
-
-Which registered signals gain attention, and thereby reach awareness, depends on two kinds of
-
-factors. On the side of the signal, sudden change, onset, or motion, strong contrast or intensity,
-
-and unexpectedness—a mismatch with what the system predicted—all increase the likelihood of
-
-gaining attention. On the side of the system, current goals, learned significance, matching
-
-sensitivity, bodily state, and emotional relevance weight the competition among registered signals,
-
-much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and
-
-learned significance are still minimal, this weighting comes mostly from built-in biases and bodily
-
-state. Caregivers supplement it from outside: exaggerated faces, sing-song speech, and responses

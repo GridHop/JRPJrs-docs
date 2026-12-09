@@ -1,6 +1,22 @@
 # More Info
 
-Part 04 of 6 (1,796 words)
+Part 04 of 6 (1,800 words)
+
+Care is needed about why the copy differs, because the copy’s memories are not causally disconnected
+
+from the original events. The duplicate’s causal chain runs past event → original brain → scan →
+
+construction → duplicate’s memory. Both chains are causal and both reach back to the event; what
+
+differs is the route. One stays inside a continuously living organism; the other passes through
+
+measurement, encoding, and reconstruction. Causal ancestry alone therefore does not settle identity.
+
+A child is causally descended from a parent without being the parent, and a duplicate causally
+
+descended from a brain state is not, by that fact alone, the person whose brain it was. Causal
+
+dependence explains why something exists and how it arose; it does not by itself say whether the
 
 result is the same thing as its cause. An identity criterion must specify which kinds of causal
 
@@ -32,21 +48,21 @@ psychologically while failing to preserve numerical identity.
 
 
 
-The literary fiction work confronts this directly. In its fictional universe, a single continuing
+A fictional world can confront this directly. In such a world, a single continuing existence can
 
-existence can transition between different forms without being duplicated; non-duplication is a
+transition between different forms without being duplicated, with non-duplication as a world rule.
 
-world rule. That rule does real metaphysical work. It answers a question that psychological
+That rule does real metaphysical work. It answers a question that psychological continuity alone
 
-continuity alone leaves open, namely what happens when continuity branches. In the actual world,
+leaves open, namely what happens when continuity branches. In the actual world, known physics does
 
-known physics does not rule out producing two successors that are alike in every physical and
+not rule out producing two successors that are alike in every physical and psychological respect
 
-psychological respect that plausibly matters (the no-cloning theorem forbids exact copies of unknown
+that plausibly matters (the no-cloning theorem forbids exact copies of unknown quantum states, not
 
-quantum states, not copies at that level of detail), so a real-world continuity view needs an
+copies at that level of detail), so a real-world continuity view needs an explicit non-branching
 
-explicit non-branching condition or an alternative criterion.
+condition or an alternative criterion.
 
 
 
@@ -220,9 +236,9 @@ only the frame for one. It distinguishes a state from what it is a state of: an 
 
 to exist, while the system whose state it was persists for as long as its conditions of persistence
 
-are satisfied, and those conditions depend on the kind of system it is (CTGP – explained, §5.2.2).
+are satisfied, and those conditions depend on the kind of system it is. What the conditions are for
 
-What the conditions are for a person is the question at issue. The best summary is therefore:
+a person is the question at issue. The best summary is therefore:
 
 
 
@@ -363,27 +379,3 @@ Whole-brain emulation          | A serious but highly     | Studied by researche
 -------------------------------+--------------------------+-----------------------------------------
 
 Exact instantaneous physical   | Not known to be          | Measurement and reconstruction at that
-
-state, including quantum state | achievable               | level would be extraordinarily demanding
-
-                               |                          | and may be limited by quantum mechanics.
-
--------------------------------+--------------------------+-----------------------------------------
-
-The original person’s          | Not a testable           | Partly a metaphysical question about
-
-numerical identity             | technological concept    | identity rather than an engineering
-
-                               |                          | specification.
-
-
-
-If a person were scanned and a physically and psychologically indistinguishable second person
-
-produced, the two would be approximately identical at the moment of reconstruction (A₀ ≈ B₀) but
-
-would diverge immediately (A₁ ≠ B₁), because they are two separate causal processes. Successful
-
-copying would therefore not settle whether the copy is numerically the same person. The engineering
-
-question asks whether the relevant physical organization can be reproduced. The identity question

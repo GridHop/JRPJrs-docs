@@ -2,6 +2,28 @@
 
 Part 03 of 6 (1,794 words)
 
+Being part of reality is itself an epistemic condition. In a phrase, reality can be fully
+
+determinate while having thrown away the receipt.
+
+
+
+====================================================================================================
+
+PART III. Agency and the Representation of the Future
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+15. Agency does not require exemption from physics
+
+----------------------------------------------------------------------------------------------------
+
+
+
 CTGP describes conscious agency, where it exists, as an emergent causal process within lawful
 
 physical dynamics rather than as an extra-physical selector of outcomes. This separates two ideas
@@ -106,7 +128,7 @@ possible future affecting the present.
 
 ----------------------------------------------------------------------------------------------------
 
-17. Possibilities can matter causally without existing
+17. Representations of possibilities can matter causally without the possibilities existing
 
 ----------------------------------------------------------------------------------------------------
 
@@ -118,7 +140,7 @@ B, probably D.” Neither imagined future needs to exist, but their present phys
 
 do, and comparing them changes what happens next. Physically existing alternative futures are
 
-therefore not required for alternatives to matter causally.
+therefore not required for representations of alternatives to matter causally.
 
 
 
@@ -198,7 +220,7 @@ fundamentally diachronic rather than configurational. A snapshot of a person at 
 
 Sleep, anesthesia, unconsciousness, and memory loss do not create a new person, because none of them
 
-breaks that continuity. The criterion is therefore:
+breaks that continuity. The criterion proposed here is therefore:
 
 
 
@@ -207,6 +229,12 @@ breaks that continuity. The criterion is therefore:
     through which a person’s later states are produced from their earlier states, rather than the
 
     persistence of any particular material configuration or psychological content.
+
+
+
+Which causal pathways count as a person’s own continuation, rather than the production of a new
+
+individual, is taken up in sections 21 to 24.
 
 
 
@@ -256,11 +284,21 @@ Three continuities are therefore involved, and only the last is what personal id
 
 
 
-• Mind continuity: the continuing individual mental process, which can be interrupted.
+• Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general
 
-• Memory continuity: access to much of the individual’s accumulated history, which can be lost.
+  anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new
 
-• Causal continuity: the actual chain connecting the person’s earlier states to later ones.
+  personality, without stopping it.
+
+• Memory continuity: the storage of, and access to, the person’s accumulated history. Amnesia can
+
+  affect either: some memories become inaccessible and later return as the person recovers, others
+
+  are lost, and some forms of amnesia prevent new memories from forming at all.
+
+• Causal continuity: the actual chain connecting the person’s earlier states to later ones, which
+
+  none of these breaks.
 
 
 
@@ -274,9 +312,21 @@ Three continuities are therefore involved, and only the last is what personal id
 
 
 
-Under CTGP only the present exists, but what has ceased to exist is the person’s earlier state, not the person. A person persists for as long as the conditions of persistence for persons are satisfied, while each earlier state ceases (CTGP – explained, §5.2.2). The claim “I am the same
+Under CTGP only the present exists, but what has ceased to exist is the person’s earlier state, not
 
-person I was ten years ago” therefore says that the presently existing individual is the one who was in that earlier state. The same resources that answer the general question about past truths answer this one: that this individual was in that state is grounded in the present world’s past-tensed properties. The person’s history is also physically written into the person now, as memory, neural structure, habits, dispositions, and commitments.
+the person. A person persists for as long as the conditions of persistence for persons are
+
+satisfied, while each earlier state ceases. The claim “I am the same person I was ten years ago”
+
+therefore says that the presently existing individual is the one who was in that earlier state. The
+
+same resources that answer the general question about past truths answer this one: that this
+
+individual was in that state is grounded in the present world’s past-tensed properties. The person’s
+
+history is also physically written into the person now, as memory, neural structure, habits,
+
+dispositions, and commitments.
 
 
 
@@ -359,19 +409,3 @@ present state happens to encode another person’s history. Its sincere belief t
 living that history is mistaken, which shows that sincerity does not establish accuracy.
 
 
-
-Care is needed about why the copy differs, because the copy’s memories are not causally disconnected
-
-from the original events. The duplicate’s causal chain runs past event → original brain → scan →
-
-construction → duplicate’s memory. Both chains are causal and both reach back to the event; what
-
-differs is the route. One stays inside a continuously living organism; the other passes through
-
-measurement, encoding, and reconstruction. Causal ancestry alone therefore does not settle identity.
-
-A child is causally descended from a parent without being the parent, and a duplicate causally
-
-descended from a brain state is not, by that fact alone, the person whose brain it was. Causal
-
-dependence explains why something exists and how it arose; it does not by itself say whether the

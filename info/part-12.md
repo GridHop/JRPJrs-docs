@@ -1,6 +1,16 @@
 # Info
 
-Part 12 of 24 (1,792 words)
+Part 12 of 24 (1,799 words)
+
+3. The “interaction” requirement might rule out things we’d want to count
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The framework requires *continuous internal interaction* among subsystems. But:
+
+
 
 • What about extremely simple conscious experiences? Pure pain with no self-model, no memory access,
 
@@ -769,13 +779,5 @@ It helps bridge:
 • micro → macro
 
 • math → meaning
-
-
-
-1. One last reframing (the satisfying one)
-
-
-
-If the universe stayed quantum-coherent at every scale:
 
 

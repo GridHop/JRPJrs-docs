@@ -1,3 +1,13 @@
+far longer than the age of the universe, about 4 × 10¹⁷ s. But a molecule like that is far too light to shift any clock's timing appreciably. The contrast illustrates the difficulty. Larger objects can produce more substantial gravitational effects, but they also tend to become entangled with their environments more readily. Smaller systems may preserve spatial coherence much longer, but their gravitational effects are correspondingly weaker. These particular estimates don’t establish a universal limit, and they don’t rule out more sophisticated gravitational quantum experiments or naturally occurring coherent processes. These are order-of-magnitude estimates, valid when Δx is much smaller than the radiation's wavelength (about a millimeter for the microwave background), which holds in both cases.
+There’s also research showing that decoherence isn’t confined to ordinary laboratory environments. Danielson, Satishchandran and Wald investigated decoherence associated with Killing horizons, including effects relevant to black holes and certain other spacetime settings.
+These results show that maintaining quantum coherence in gravitational settings can be difficult for reasons extending beyond familiar laboratory noise.
+But none of this proves that spontaneous indefinite causal order cannot occur in nature.
+It would be a mistake to argue that because the laboratory arrangements are delicate, the universe must never produce anything analogous. Nature is not limited to the apparatuses we know how to construct. At the same time, one cannot infer natural ICO simply because quantum gravity might permit it.
+As far as established observations go, we have laboratory evidence for operational indefinite causal order, but no confirmed observation of its spontaneous occurrence in nature, whether since the Solar System formed or earlier.
+The deeper possibility involves quantum superpositions of spacetime geometry.
+Suppose the gravitational field can occupy a coherent superposition of configurations represented schematically by
+|Ψ⟩ = α|g₁⟩ + β|g₂⟩.
+If the two geometries produce different causal relationships between relevant interventions, the combined process might not admit a single definite causal order of those interventions.
 The proposal sometimes called a gravitational quantum switch investigates this possibility. Zych, Costa, Pikovski and Brukner studied a gravitational approach to testing temporal order, and Castro-Ruiz and colleagues examined quantum clocks and the temporal localization of events in the presence of gravitating quantum systems.
 The idea is that the gravitational field itself could participate in coherently controlling which operation precedes another.
 Unlike an ordinary photonic switch built in a fixed classical spacetime, such a proposal raises the possibility that the relevant causal structure is associated with quantum geometry rather than merely the paths of a target system through a fixed apparatus.
@@ -46,12 +56,3 @@ I’m interpreting the question as referring to the relativity of simultaneity: 
 In special relativity, the Lorentz transformation gives:
 Δt′ = γ(Δt − vΔx/c²)
 where γ = 1/√(1 − v²/c²).
-If two spatially separated events are simultaneous in one inertial frame, Δt = 0, then another inertial frame moving relative to it generally assigns them different times:
-Δt′ = −γvΔx/c²
-That is an experimentally supported feature of relativistic spacetime. But it doesn’t mean simultaneity is meaningless, nor does it allow observers to disagree about the causal order of timelike- or lightlike-related events. It means distant simultaneity depends on the reference frame.
-The argument that this favors the block universe is more interesting than simply saying that different observers disagree about “now.”
-In the Rietdijk–Putnam argument, associated with Rietdijk (1966), Putnam (1967), and Penrose’s Andromeda example, the concern is that if every event simultaneous with me is equally real, and every inertial observer’s simultaneity relation has equal authority in determining what exists, then the differing simultaneity relations can be used to argue that events ordinarily classified as past or future must also be real.
-Imagine two people walking past one another. Their relative motion gives them slightly different planes of distant simultaneity. At the distance of the Andromeda galaxy, even a small relative velocity can produce a substantial difference between which distant events each observer assigns to the same time as their encounter.
-The disagreement is physical in the sense that the coordinate assignments follow from the Lorentz transformations. But the further claim that everything simultaneous with an observer must exist in the same ontological sense is not itself a Lorentz transformation or an experimentally established law.
-The argument for eternalism therefore requires additional assumptions connecting simultaneity with existence. Those assumptions deserve consideration, but they aren’t automatically established by relativity.
-There are several alternatives, although they don’t all preserve the same notion of a global present.

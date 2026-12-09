@@ -1,6 +1,20 @@
 # Info
 
-Part 10 of 24 (1,794 words)
+Part 10 of 24 (1,791 words)
+
+economy is not confirmation: the rule earns its keep only where it yields predictions or
+
+distinctions that could turn out wrong.
+
+
+
+8) Where it needs care (important tension)
+
+
+
+One subtle pressure point:
+
+
 
 If everything is defined in terms of loop closure, we must be careful not to reduce all epistemic
 
@@ -192,7 +206,7 @@ updating control-and-modeling loop.
 
 
 
-My main claim/hypothesis (pulled straight from the documents’ core idea and then stated cleanly) is:
+My main claim/hypothesis, stated cleanly, is:
 
 
 
@@ -222,9 +236,7 @@ process, not the container’s label.*
 
 
 
-The documents also tackle a common confusion: “If you’re a system, are you not an independent
-
-existence?”
+A common confusion also comes up: “If you’re a system, are you not an independent existence?”
 
 
 
@@ -254,7 +266,7 @@ My “consciousness hypothesis” (if I must state one)
 
 
 
-Here’s my own hypothesis in a tight form, consistent with the documents:
+Here’s my own hypothesis in a tight form:
 
 
 
@@ -274,11 +286,13 @@ The Anchored, Integrated Control Hypothesis
 
    right now”).
 
-3. Its persistence/identity is anchored to the continued functional operation of the specific
+3. Its persistence is anchored to the continued functional operation of the specific physical
 
-   physical process doing that integration and control in the current form. If that process ceases
+   process doing that integration and control in the current form; this concerns where consciousness
 
-   to be functional for that form, the consciousness is no longer anchored there.
+   occurs, not what makes someone the same person. If that process ceases to be functional for that
+
+   form, the consciousness is no longer anchored there.
 
 4. This classification is structural, not metaphysical: calling a conscious individual a “system”
 
@@ -362,11 +376,9 @@ Conscious thought depends much more on the second than the first.
 
 
 
-From the documents’ framing, consciousness is tied to a *physical process associated with the form*
+On this framing, consciousness is tied to a *physical process associated with the form* and
 
-and continues until that process is no longer functional “regarding that physical form” (doc_1). In
-
-plain terms:
+continues until that process is no longer functional “regarding that physical form.” In plain terms:
 
 
 
@@ -390,13 +402,11 @@ just switch off because communication is gone.
 
 
 
-Doc_4 gives a very relevant pattern: Eric *appeared comatose* and couldn’t consent or outwardly
+A very relevant pattern: a patient can *appear comatose* and be unable to consent or outwardly
 
-respond normally, yet clinicians found intentional responses (moving a middle finger a requested
+respond normally, yet clinicians can find intentional responses (such as moving a finger a requested
 
-number of times) and other markers (REM beneath eyelids). They also found preserved tactile/pain
-
-sensation.
+number of times), and touch and pain sensation can be preserved.
 
 
 
@@ -442,9 +452,7 @@ If they truly have:
 
 • emotional states
 
-• pain/touch (sometimes preserved; doc_4 shows sensory preservation can happen even when
-
-  responsiveness is low)
+• pain/touch (sometimes preserved; sensation can remain even when responsiveness is low)
 
 • sense of time and anticipation
 
@@ -462,11 +470,11 @@ intrusive thoughts), and if pain is present, pain may become an overwhelming anc
 
 
 
-Doc_2 ends with a version of “if no one can hear your inner voice, does it still exist?” The
+A related question: “if no one can hear your inner voice, does it still exist?” The unsettling part
 
-unsettling part works because the answer is: it can still exist even if it can’t be expressed.
+works because the answer is: it can still exist even if it can’t be expressed. Consciousness doesn’t
 
-Consciousness doesn’t require broadcasting. It requires the ongoing internal process.
+require broadcasting. It requires the ongoing internal process.
 
 
 
@@ -627,9 +635,3 @@ Loss of:
 
 
 People collapse “interaction” into “communication,” and you explicitly refuse to do that. This is
-
-clinically relevant: brain-imaging studies (fMRI and EEG) have found command-following brain
-
-activity in some patients who show no outward response, as your locked-in examples suggest.
-
-

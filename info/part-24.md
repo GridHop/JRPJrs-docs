@@ -1,6 +1,20 @@
 # Info
 
-Part 24 of 24 (366 words)
+Part 24 of 24 (435 words)
+
+So the two cases differ in kind, not just in degree. A belief whose content one has confirmed is held in place by the confirming; a belief whose content one hasn’t confirmed has only its plausibility percentage to hold it in place, and it should move whenever that percentage moves.
+
+
+
+
+
+
+
+When was "the 'most similar to ChatGPT' ai" first available to the average retail consumer and on what devices?
+
+
+
+
 
 Does current physics provide an example of a non-abstract physical existence known to be "'absolutely static' from any one instant to the next instant" in the strongest possible sense? Has physics proven such logically or metaphysically impossible?
 

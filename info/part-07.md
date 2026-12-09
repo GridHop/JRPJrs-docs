@@ -1,6 +1,6 @@
 # Info
 
-Part 07 of 24 (1,788 words)
+Part 07 of 24 (1,787 words)
 
 So “system” here is structural, not metaphysical.
 
@@ -256,9 +256,9 @@ is well-defined, testable, and defensible, once the term is properly constrained
 
 
 
-Doc_1’s core point is brutal but useful: if you can’t confirm something, you can’t honestly say you
+The confirmation principle’s core point is brutal but useful: if you can’t confirm something, you
 
-know it—and in the extreme you can’t even confirm you “thought” a thought.
+can’t honestly say you know it—and in the extreme you can’t even confirm you “thought” a thought.
 
 
 
@@ -280,7 +280,7 @@ sharing compatible confirmation methods.
 
 
 
-Doc_1 draws the line: a credible source can persuade you, but persuasion isn’t verification.
+The line to draw: a credible source can persuade you, but persuasion isn’t verification.
 
 
 
@@ -308,7 +308,7 @@ works.”
 
 
 
-Doc_1 asks: what if everyone absolutely refused to explain anything?
+The question: what if everyone absolutely refused to explain anything?
 
 
 
@@ -342,9 +342,7 @@ another brain doesn’t have to rediscover it from scratch.
 
 
 
-Doc_2 points out how people learn definitions: hearing words used in context, inferring meaning,
-
-then testing usage.
+People learn definitions by hearing words used in context, inferring meaning, then testing usage.
 
 
 
@@ -384,7 +382,7 @@ loop rewards them.
 
 
 
-Doc_5 frames wisdom as “understanding in motion” and “learning from doing and refining.”
+Wisdom can be framed as “understanding in motion” and “learning from doing and refining.”
 
 
 
@@ -444,9 +442,9 @@ So one interesting combined conclusion is:
 
 
 
-Doc_4 gestures at thinking being part of a physical process tied to a form, until that process is no
+The idea: thinking is part of a physical process tied to a form, until that process is no longer
 
-longer functional.
+functional.
 
 
 
@@ -458,9 +456,9 @@ assume the same thinking continues in any confirmable way.
 
 
 
-This links back to Doc_1: without confirmable signals, claims about continued experience become non-
+This links back to the confirmation principle: without confirmable signals, claims about continued
 
-knowledge (belief, hope, doctrine—whatever, but not verified knowledge).
+experience become non-knowledge (belief, hope, doctrine—whatever, but not verified knowledge).
 
 
 
@@ -468,7 +466,7 @@ knowledge (belief, hope, doctrine—whatever, but not verified knowledge).
 
 
 
-Doc_6 stacks questions like:
+Consider questions like:
 
 
 
@@ -508,7 +506,7 @@ You can explore it, imagine it, even organize values around it—but admit what 
 
 
 
-Doc_6’s line: language isn’t an entity; mood isn’t an entity; a rock is an entity; a soul (if it
+The distinction: language isn’t an entity; mood isn’t an entity; a rock is an entity; a soul (if it
 
 exists) would be an entity.
 
@@ -542,7 +540,7 @@ Wisdom requires putting responsibility where causality actually is.
 
 
 
-Doc_6 suggests: if all were one, with no “other,” traits like personality/perspective/attractiveness
+The suggestion: if all were one, with no “other,” traits like personality/perspective/attractiveness
 
 lose meaning because there’s nothing to compare to.
 

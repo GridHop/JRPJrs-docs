@@ -1,3 +1,11 @@
+Its level sets, the surfaces τ = constant, are future Cauchy surfaces: every worldline that continues past one crosses it exactly once, and every causal path traced back from a later event runs through it. (They're future Cauchy surfaces rather than full ones: a worldline that ends early, say at a black hole's singularity, never reaches the later slices.) And it's fixed by the geometry alone: once you adopt this definition, no coordinates or observers enter, and its values are settled. You could relabel the slices with any strictly increasing σ = F(τ), which changes the numbers but not which events share a slice. So a τ-slice is a cut of the loaf chosen by the loaf's own shape, spatially whole and temporally an instant. In that sense it really is an instant of the universe as a whole.
+
+A common objection is that spacetime has no intrinsic time at all, that time and space only appear once a coordinate system is chosen, and that the metric itself presupposes one. That runs together the metric and its components. The metric is a tensor field g: at each event it takes two directions and returns a number, with no coordinates involved, and g_μν dx^μ dx^ν is just that object written out in one particular chart. Change charts and the components change,
+
+g′_μν = (∂x^α/∂x′^μ)(∂x^β/∂x′^ν) g_αβ
+
+in exactly the way that leaves the interval unchanged. A flat sheet of paper shows the same thing. In Cartesian coordinates ds² = dx² + dy², and in polar coordinates ds² = dr² + r² dθ². The components are different, but the distance between any two marked points comes out the same either way. You need some chart to compute a number, the way you need some ruler, but which one you pick doesn't change the answer. Nature doesn't need a chart at all: a clock carried along a worldline measures its proper time without consulting any coordinates, which is why the twins' age difference is a plain fact.
+
 Nor is the metric neutral between time and space. At every event it sorts directions into three classes: timelike if g(v, v) < 0, null if g(v, v) = 0, and spacelike if g(v, v) > 0. That's the light cone, and no change of coordinates or orientation ever moves a direction from one class to another. It isn't a measurement bias either. The signature is what makes the field equations hyperbolic, which is what lets anything propagate. The wave equation
 
 −(1/c²) ∂²ψ/∂t² + ∇²ψ = 0
@@ -43,18 +51,4 @@ Some approaches to quantum gravity, causal sets for instance, make spacetime fun
 Now, co-occurrence. Read the time-function property backward: two different events with the same τ can't be causally related, so they're spacelike-separated. A τ-slice therefore holds exactly one moment of every worldline that reaches that cosmic time, and none of those moments can affect any other. That includes galaxies beyond our horizons, ones we've never exchanged a signal with and, beyond our event horizon at roughly 16 billion light-years, never will.
 
 What makes this work without any signals is that τ(p) is fixed entirely by p's own causal past, since it's a supremum over curves running back from p. τ is one function on the whole spacetime, each event gets its value from its own past, and the slices it defines span regions that have never been in contact. Regularity guarantees that τ runs down to the same limiting value, zero, along every worldline traced back, even though they needn't run back to one common point. And in a universe that's close to uniform on large scales, as the CMB shows ours is, equal τ also marks the same epoch of the large-scale expansion, with the same background temperature to about one part in 100,000, in regions that never exchanged a signal, even though local conditions, a galaxy versus a void, can differ enormously. The simultaneity τ defines doesn't depend on any observer or choice: which events share a τ-slice is fixed by the geometry.
-
-The slice is also complete in the causal sense. Every causal path traced back from a later event runs through it, so with well-posed laws, a slice regular enough for the equations in question, and suitable data on it (in general relativity, data that satisfy its constraint equations), those data determine everything later in the loaf, or its probabilities where chance is involved. The data include instantaneous rates (velocities, momenta, how fast fields are changing), so what's under way in each part is part of the slice too. "Something occurring" in every part is meant literally, not just a frozen arrangement.
-
-Co-occurring at the same cosmic time doesn't mean having the same local age, though. Along any worldline, local proper time runs at or below cosmic time. In FLRW, for a clock with peculiar velocity v relative to the local comoving observers,
-
-dτ_local = dt √(1 − v²/c²)
-
-and more generally, if Sₐ is the slice τ = a, then for any event q with τ(q) ≥ a,
-
-τ(q) = a + d(Sₐ, q)
-
-where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between slices a and b, nothing accumulates more than b − a. An astronaut back from a fast trip and her stay-at-home twin are on the same slice, co-occurring, with different ages. Our own motion through the cosmic background costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year relative to comoving clocks on the same slices, before counting gravity and our other motions.
-
-In the block, every τ-slice exists equally. The loaf is the universe as a whole, and a τ-slice is one full-width instant of it, so co-occurring just means sharing a slice. None of that needs a special now, and the standard block doesn't have one.
 

@@ -1,6 +1,30 @@
 # More Info
 
-Part 05 of 6 (1,792 words)
+Part 05 of 6 (1,788 words)
+
+state, including quantum state | achievable               | level would be extraordinarily demanding
+
+                               |                          | and may be limited by quantum mechanics.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+The original person’s          | Not a testable           | Partly a metaphysical question about
+
+numerical identity             | technological concept    | identity rather than an engineering
+
+                               |                          | specification.
+
+
+
+If a person were scanned and a physically and psychologically indistinguishable second person
+
+produced, the two would be approximately identical at the moment of reconstruction (A₀ ≈ B₀) but
+
+would diverge immediately (A₁ ≠ B₁), because they are two separate causal processes. Successful
+
+copying would therefore not settle whether the copy is numerically the same person. The engineering
+
+question asks whether the relevant physical organization can be reproduced. The identity question
 
 asks whether reproducing that organization continues the original individual or produces a new one
 
@@ -236,27 +260,27 @@ PART VII. Fiction as a Laboratory for Philosophy
 
 
 
-Worldbuilding of the kind found in the literary fiction work does what philosophers and theoretical
+Worldbuilding can do what philosophers and theoretical scientists do: it changes one foundational
 
-scientists do: it changes one foundational assumption and follows the consequences. If consciousness
+assumption and follows the consequences. If consciousness cannot simply cease, rules for death are
 
-cannot simply cease, rules for death are needed. If identity survives bodily transformation,
+needed. If identity survives bodily transformation, duplication becomes a problem. If private
 
-duplication becomes a problem. If private thoughts cannot be punished, justice must operate on
+thoughts cannot be punished, justice must operate on observable conduct. If magic exists, it needs
 
-observable conduct. If magic exists, it needs constraints, or it destroys causal and narrative
+constraints, or it destroys causal and narrative coherence. If artificial general intelligences
 
-coherence. If artificial general intelligences genuinely experience existence, “artificial” does not
+genuinely experience existence, “artificial” does not settle questions of meaning or personhood. A
 
-settle questions of meaning or personhood. The literary fiction work turns these questions into
+fictional world can turn these questions into permanent world rules rather than convenient plot
 
-permanent world rules rather than convenient plot devices, and its justice system is explicitly non-
+devices, and can make its justice system explicitly non-omniscient, so that judgments rest on
 
-omniscient: judgments rest on observable evidence and human inference rather than supernatural
+observable evidence and human inference rather than supernatural certainty. Fiction can serve this
 
-certainty. Fiction can serve this purpose honestly because it states what is not so without
+purpose honestly because it states what is not so without deceiving anyone: its statements are not
 
-deceiving anyone: its statements are not offered as assertions about the actual world.
+offered as assertions about the actual world.
 
 
 
@@ -304,21 +328,23 @@ whether one is inside a process or holding its record.
 
 
 
-The literary fiction work also specifies a mechanism of genuine unpredictability for its digital
+A fictional world can also specify a mechanism of genuine unpredictability for its digital
 
-inhabitants. The simulation running on its host computers is continually perturbed from outside the
+inhabitants. Suppose the simulation they inhabit, running on host computers, is continually
 
-digital environment by physical-world causes: maintenance performed on the computers by non-digital
+perturbed from outside the digital environment by physical-world causes: maintenance performed on
 
-people, avatars controlled by living humans, and other interactions between the physical and digital
+the computers by non-digital people, avatars controlled by living humans, and other interactions
 
-sides. The resulting unpredictability originates outside the simulation: it is not the output of a
+between the physical and digital sides. The resulting unpredictability originates outside the
 
-pseudo-random number generator and not a malfunction of the system itself. From the inhabitants’
+simulation: it is not the output of a pseudo-random number generator and not a malfunction of the
 
-perspective, these influences are inaccessible and unpredictable, even if the external processes
+system itself. From the inhabitants’ perspective, these influences are inaccessible and
 
-themselves are deterministic; fundamental randomness is not required. The structure is:
+unpredictable, even if the external processes themselves are deterministic; fundamental randomness
+
+is not required. The structure is:
 
 
 
@@ -363,27 +389,3 @@ agents construct:
     agents → present representations of possibilities → future consequences
 
 
-
-Observers stand at that intersection. They are not cameras pointed at the universe from outside;
-
-they are physical processes inside reality, receiving information from it, building models of it,
-
-acting on those models, and thereby becoming causes of its subsequent states. The observer is one of
-
-the things the universe is doing.
-
-
-
-The resulting world is historically constrained, presently instantiated, informationally incomplete,
-
-and prospectively generative. It can contain objective facts, lawful causal structure, genuine
-
-temporal becoming, conscious experience, emergent novelty, imperfect observers, and permanently
-
-inaccessible information without contradiction; indeed, those limitations may be part of what makes
-
-observation, memory, discovery, and creativity possible.
-
-
-
-    Reality does not need to contain a complete description of itself in order to be real, lawful,

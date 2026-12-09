@@ -1,6 +1,30 @@
 # More Info
 
-Part 06 of 6 (89 words)
+Part 06 of 6 (209 words)
+
+Observers stand at that intersection. They are not cameras pointed at the universe from outside;
+
+they are physical processes inside reality, receiving information from it, building models of it,
+
+acting on those models, and thereby becoming causes of its subsequent states. The observer is one of
+
+the things the universe is doing.
+
+
+
+The resulting world is historically constrained, presently instantiated, informationally incomplete,
+
+and prospectively generative. It can contain objective facts, lawful causal structure, genuine
+
+temporal becoming, conscious experience, emergent novelty, imperfect observers, and permanently
+
+inaccessible information without contradiction; indeed, those limitations may be part of what makes
+
+observation, memory, discovery, and creativity possible.
+
+
+
+    Reality does not need to contain a complete description of itself in order to be real, lawful,
 
     causal, and intelligible. Reality can exceed its descriptions, causality can precede prediction,
 

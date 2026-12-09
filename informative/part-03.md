@@ -1,3 +1,5 @@
+Detecting a star does not mean describing it completely. Describing something does not mean physically reproducing it. Reproducing information about a person does not, by itself, establish that the person has been reproduced as the same individual.
+
 The distinction between representation and instantiation is essential.
 
 PART II. Causation, Time, and Becoming
@@ -196,7 +198,3 @@ Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate p
 
 The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
 
-Three forms of continuity are relevant, and only the last is what personal identity consists in:
-
-\* Mental continuity: persistence of the individual’s organized psychological capacities and processes.  
-\* Memory continuity: preservation of and access to aspects of accumulated experience.  

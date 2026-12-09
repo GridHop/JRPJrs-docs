@@ -1,6 +1,6 @@
 # Info
 
-Part 08 of 24 (1,798 words)
+Part 08 of 24 (1,792 words)
 
 That is close to usage-based accounts of how children learn language (for example, Michael
 
@@ -266,7 +266,9 @@ The “brutal but useful” description fits its tone and aim.
 
 
 
-Used as intended, it is meant to keep people from labeling unconfirmed beliefs as knowledge.
+Used as intended, it is meant to keep people from labeling a belief as knowledge when its content
+
+hasn’t been confirmed.
 
 
 
@@ -615,7 +617,3 @@ A) Most “deep disagreements” are really interface disagreements
 
 
 If knowledge requires loop closure (claim → check → feedback → update), then two people can be
-
-“arguing about truth” while actually arguing about acceptable interfaces for closing loops:
-
-

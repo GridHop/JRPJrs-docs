@@ -2,6 +2,14 @@
 
 Part 19 of 24 (1,793 words)
 
+insofar as they are “evidenced by or inferred from” observable conduct and circumstances, rather
+
+than treated as independently punishable things.
+
+
+
+I think the world is a safer and more pleasant place when justice systems focus on what people
+
 actually externalize into the shared world rather than what exists solely within their minds. A
 
 system that punishes thoughts creates incentives for surveillance, mind-reading, fear of one’s own
@@ -188,17 +196,17 @@ requires its own confirmation: its accuracy (whether it corresponds to reality),
 
 speaker conveyed what they actually believed), and its intent (what the speaker was attempting to
 
-accomplish by conveying it). Confirming one does not confirm the others. The later finding confirmed
+accomplish by conveying it, including whether they meant to deceive). Confirming one does not
 
-the accusation’s accuracy, but it did not supply the accuser with grounds they lacked when making
+confirm the others. The later finding confirmed the accusation’s accuracy, but it did not supply the
 
-the accusation, and it did nothing to establish their sincerity. The truth of information is
+accuser with grounds they lacked when making the accusation, and it did nothing to establish their
 
-independent of the sincerity of its conveyer, but the truthfulness of one’s conduct is not
+sincerity. The truth of information is independent of the sincerity of its conveyer, but the
 
-independent of one’s sincerity. A person can convey a truth while attempting to deceive, just as a
+truthfulness of one’s conduct is not independent of one’s sincerity. A person can convey a truth
 
-person can convey a falsehood without attempting to deceive.
+while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
 
 
 
@@ -329,17 +337,5 @@ consequences persist as causal records in present neural structure, but they do 
 qualia. The qualia associated with a past experience are not still ‘present’ in any ontologically
 
 loaded sense.
-
-
-
-Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
-
-neural patterns are re-activated in the present, producing a current experience that represents the
-
-“past or etc.”. This maps onto empirical findings about memory reconsolidation.
-
-
-
-D.2 Classicalization as the Bridge Mechanism
 
 

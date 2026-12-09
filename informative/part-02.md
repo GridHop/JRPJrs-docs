@@ -69,7 +69,7 @@ Five matters can therefore be assessed independently, and each requires its own 
 \* Accuracy: whether the asserted event actually occurred.
 \* Justification: whether the speaker had sufficient evidence for the assertion when making it.
 \* Sincerity: whether the speaker expressed what they actually believed.
-\* Intent: whether the conduct was deliberately deceptive.
+\* Intent: what the speaker was trying to accomplish, including whether the conduct was deliberately deceptive.
 \* Accountability: whether the conduct and its associated intent warrant responsibility.
 
 Confirming one of these does not confirm the others. Justification in particular depends on the evidence available when the assertion was made: a later confirmation that the assertion was accurate does not supply grounds the speaker lacked.
@@ -94,8 +94,8 @@ This works both ways: inability to detect X does not establish that X does not e
 
 Three epistemic conditions are worth distinguishing:
 
-\* Known: sufficient confirming evidence is available.  
-\* Currently unknown: evidence might become available.  
+\* Known: the observer or system has confirmed the matter with sufficient evidence.  
+\* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
 \* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
 
 Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
@@ -129,6 +129,4 @@ Consider the progression:
 causal access → information → representation → reconstruction → identity
 
 None of these transitions is automatic.
-
-Detecting a star does not mean describing it completely. Describing something does not mean physically reproducing it. Reproducing information about a person does not, by itself, establish that the person has been reproduced as the same individual.
 

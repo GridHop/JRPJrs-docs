@@ -1,6 +1,16 @@
 # Info
 
-Part 22 of 24 (1,798 words)
+Part 22 of 24 (1,792 words)
+
+support within our current framework.
+
+
+
+At the same time, a lack of observation alone does not imply a violation of natural laws. Black
+
+holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
+
+mathematically before they were observed. Something unobserved today may be impossible,
 
 technologically inaccessible, extraordinarily rare, hidden behind observational limits, or simply
 
@@ -361,15 +371,3 @@ templates, would that enable various “AIs and ai styles”?
 For conceptual/technical analysis on AI style control — dynamic, context-based, non-random selection
 
 and combination of predefined style templates/parts. It touches on prompting techniques, system
-
-design, style consistency in LLMs/generative AI, and enabling diverse “AI personalities” or outputs.
-
-
-
-I think that such would create stylistic variation. Two AIs using different template libraries,
-
-different weighting rules, or different selection criteria could appear to have noticeably different
-
-personalities or communication styles even if their underlying reasoning system were identical.
-
-

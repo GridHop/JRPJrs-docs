@@ -1,6 +1,14 @@
 # Info
 
-Part 15 of 24 (1,786 words)
+Part 15 of 24 (1,791 words)
+
+one is a separate metaphysical question that science has not settled)
+
+
+
+Why language keeps tripping over this
+
+
 
 Everyday speech uses “unconscious” to mean “not awake and not responding”.
 
@@ -569,9 +577,5 @@ Independence is compatible with complexity, plurality, and even shared realities
 usable starting point for ethics, AI design, and personal growth; how well it serves each is
 
 something to check in that application.
-
-
-
-Highlights how autonomy isn’t a fragile ideal but a dynamic, relational strength.
 
 

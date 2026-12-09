@@ -1,6 +1,12 @@
 # Info
 
-Part 21 of 24 (1,800 words)
+Part 21 of 24 (1,797 words)
+
+So your analogy can be read as supporting the nondigital criterion: the digital AI’s wetness does
+
+not “cross over” to the nondigital world precisely because it is a different ontological
+
+kind—representational rather than intrinsically physical. If we accept that, then the claim that
 
 substrate matters is supported.
 
@@ -367,13 +373,3 @@ mathematical solutions of gravitational theories and remains a topic of speculat
 but no confirmed physical examples are known. These cases are not merely “forbidden by physics” in
 
 an arbitrary sense; rather, they conflict with specific theoretical principles or lack empirical
-
-support within our current framework.
-
-
-
-At the same time, a lack of observation alone does not imply a violation of natural laws. Black
-
-holes, antimatter, gravitational waves, and the expansion of spacetime were all predicted
-
-mathematically before they were observed. Something unobserved today may be impossible,

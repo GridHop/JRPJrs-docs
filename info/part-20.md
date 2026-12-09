@@ -1,6 +1,18 @@
 # Info
 
-Part 20 of 24 (1,797 words)
+Part 20 of 24 (1,798 words)
+
+Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+neural patterns are re-activated in the present, producing a current experience that represents the
+
+“past or etc.”. This maps onto empirical findings about memory reconsolidation.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+
 
 Classicalization — the combination of decoherence, amplification, and causal continuity — is
 
@@ -347,9 +359,3 @@ this; two considerations bear on it:
    has the qualitative character, not that it stands for something else.
 
 
-
-So your analogy can be read as supporting the nondigital criterion: the digital AI’s wetness does
-
-not “cross over” to the nondigital world precisely because it is a different ontological
-
-kind—representational rather than intrinsically physical. If we accept that, then the claim that

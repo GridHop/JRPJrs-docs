@@ -1,10 +1,14 @@
 # Info
 
-Part 17 of 24 (1,787 words)
+Part 17 of 24 (1,800 words)
 
-for someone moving differently. The math treats time as a dimension similar to space, where all
+simultaneity, as defined by synchronizing clocks, is relative to your reference frame, and
 
-events just... are, laid out in spacetime.
+eternalists read this as meaning that what’s “now” for you might be “past” or “future” for someone
+
+moving differently. The math treats time as a dimension similar to space, and eternalists take every
+
+event in spacetime to simply exist, though the equations themselves don’t say which events exist.
 
 
 
@@ -22,9 +26,9 @@ with physics as we know it.
 
 ∙ Can’t be directly tested (in a certain sense): You can’t experience the future as existing “right
 
-now” because your consciousness moves through time (or perceives it that way). You’re stuck in your
+now” because your consciousness moves through time (or perceives it that way). You only ever
 
-local “present” slice. So you can’t exactly verify that tomorrow is “already out there” the way you
+experience the present. So you can’t exactly verify that tomorrow is “already out there” the way you
 
 can verify that a building across town exists even when you’re not looking at it.
 
@@ -46,9 +50,9 @@ But it’s still speculative since:
 
 
 
-∙ We experience time as flowing, and nobody’s fully explained why (that’s the “arrow of time”
+∙ The block view has no settled explanation of why we experience time as flowing (that’s part of the
 
-problem)
+“arrow of time” problem)
 
 
 
@@ -126,9 +130,9 @@ Humans may possibly have will, volition, and self-agency as emergent, physically
 
 processes arising from brain activity that integrates information, evaluates possibilities, and
 
-generates actions. This can be understood in several distinct but connected ways. Will is the
+generates actions. This can be understood in several distinct but connected ways. Will is a person’s
 
-capacity of a system—the brain—to form intentions that are not the result of direct, immediate
+forming, through the brain’s processes, of intentions that are not the result of direct, immediate
 
 external compulsion. The brain continuously processes sensory input, memories, goals, and emotional
 
@@ -351,7 +355,3 @@ structure that is not well described by isolating individual neurons, because th
 organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
 
 the emergent layer is doing - no mystery spark required. So, self-agency can work as an emergent
-
-layer in thought formation - it arises from earlier causes but then operates as a causal factor at
-
-its own level, influencing what comes next. Volition acts as a selection-and-initiation process

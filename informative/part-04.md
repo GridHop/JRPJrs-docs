@@ -1,4 +1,8 @@
-\* Causal continuity: the actual physical and psychological development connecting earlier and later stages.
+Three forms of continuity are relevant, and only the last is what personal identity consists in:
+
+\* Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new personality, without stopping it.  
+\* Memory continuity: the storage of, and access to, the person’s accumulated history. Amnesia can affect either: some memories become inaccessible and later return as the person recovers, others are lost, and some forms of amnesia prevent new memories from forming at all.  
+\* Causal continuity: the actual chain connecting the person’s earlier states to later ones, which none of these breaks.
 
 These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
 
@@ -211,10 +215,4 @@ A teapot in a kitchen occupies part of a house and interacts with its surroundin
 Likewise, humans are physically constituted within the universe, depend on its processes, and interact with other parts of it.
 
 That does not make any individual human numerically identical to the universe as a whole.
-
-Being part of reality does not mean being identical to all of reality.
-
-Can “agony from fire-burn” be only via the literal sensory experience, while/and not via a “reasoning, psychological, evaluation-related, emotion-related, mood-related, nor voluntary” thing? Can “agony from fire-burn” be only a “physical pain”-“subjective experience”?
-
-If an entity can undergo subjective experience but doesn’t have “capacity/capability to analyze/evaluate” to even be able to have an opinion about it, is that entity capable of suffering? Can apples/mushrooms undergo subjective experience when eaten?
 

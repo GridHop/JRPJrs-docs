@@ -1,6 +1,20 @@
 # More Info
 
-Part 02 of 6 (1,798 words)
+Part 02 of 6 (1,790 words)
+
+person who cannot know it because no possible signal could reach them. Ignorance can be temporary,
+
+permanent, or principled.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. One reality, many information channels
+
+----------------------------------------------------------------------------------------------------
+
+
 
 Different observers possess different information because they differ in location, sensors, history,
 
@@ -42,11 +56,13 @@ prediction and intervention.
 
 On this view, knowing is not the possession of a complete picture of reality. It is the possession
 
-of a representation that participates successfully in reality-directed loops of inference,
+of a representation whose content has been sufficiently confirmed and that participates successfully
 
-prediction, and action. Science is accordingly less like collecting photographs of the world and
+in reality-directed loops of inference, prediction, and action. Science is accordingly less like
 
-more like building increasingly effective interfaces with it.
+collecting photographs of the world and more like building increasingly effective interfaces with
+
+it.
 
 
 
@@ -226,7 +242,7 @@ its past-tensed properties, without being representation-bearing.
 
 ----------------------------------------------------------------------------------------------------
 
-12. Everything causally active from the past is present now
+12. What can still affect the future is instantiated in the present
 
 ----------------------------------------------------------------------------------------------------
 
@@ -399,25 +415,3 @@ model the whole universe is itself part of the universe, so a complete model wou
 the modeler and its own modeling activity, which raises problems of resources and self-reference.
 
 The “view from nowhere” may therefore be structurally unavailable to any proper part of reality.
-
-Being part of reality is itself an epistemic condition. In a phrase, reality can be fully
-
-determinate while having thrown away the receipt.
-
-
-
-====================================================================================================
-
-PART III. Agency and the Representation of the Future
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-15. Agency does not require exemption from physics
-
-----------------------------------------------------------------------------------------------------
-
-

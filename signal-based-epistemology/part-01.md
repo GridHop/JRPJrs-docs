@@ -260,11 +260,11 @@ This distinction can be stated simply:
 
 
 
-• Belief: accepting that something is the case
+• Belief: holding that something is the case
 
 
 
-• Knowledge: accepting that something is the case with sufficient confirmation
+• Knowledge: holding that something is the case, with sufficient confirmation
 
 
 
@@ -286,13 +286,13 @@ This has a critical implication:
 
 
 
-A belief can also be true and still not be known. If it was accepted without sufficient
+A belief can also be true and still not be known. If it was formed without sufficient confirmation,
 
-confirmation, its turning out to be accurate does not make that acceptance knowledge; it becomes
+its turning out to be accurate does not make it knowledge; it becomes knowledge only once its
 
-knowledge only once it is confirmed. Knowing that one holds a belief is a separate matter: it is
+content is confirmed. Knowing that one holds a belief is a separate matter: it is knowledge about
 
-knowledge about one's own state, and it can be had whether or not the belief itself is accurate.
+one's own state, and it can be had whether or not the belief itself is accurate.
 
 
 

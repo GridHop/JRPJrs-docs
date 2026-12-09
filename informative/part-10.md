@@ -1,3 +1,12 @@
+If two spatially separated events are simultaneous in one inertial frame, Δt = 0, then another inertial frame moving relative to it generally assigns them different times:
+Δt′ = −γvΔx/c²
+That is an experimentally supported feature of relativistic spacetime. But it doesn’t mean simultaneity is meaningless, nor does it allow observers to disagree about the causal order of timelike- or lightlike-related events. It means distant simultaneity depends on the reference frame.
+The argument that this favors the block universe is more interesting than simply saying that different observers disagree about “now.”
+In the Rietdijk–Putnam argument, associated with Rietdijk (1966), Putnam (1967), and Penrose’s Andromeda example, the concern is that if every event simultaneous with me is equally real, and every inertial observer’s simultaneity relation has equal authority in determining what exists, then the differing simultaneity relations can be used to argue that events ordinarily classified as past or future must also be real.
+Imagine two people walking past one another. Their relative motion gives them slightly different planes of distant simultaneity. At the distance of the Andromeda galaxy, even a small relative velocity can produce a substantial difference between which distant events each observer assigns to the same time as their encounter.
+The disagreement is physical in the sense that the coordinate assignments follow from the Lorentz transformations. But the further claim that everything simultaneous with an observer must exist in the same ontological sense is not itself a Lorentz transformation or an experimentally established law.
+The argument for eternalism therefore requires additional assumptions connecting simultaneity with existence. Those assumptions deserve consideration, but they aren’t automatically established by relativity.
+There are several alternatives, although they don’t all preserve the same notion of a global present.
 Howard Stein’s work on becoming in Minkowski spacetime offers one approach. Instead of requiring a universal simultaneity plane, becoming can be understood relative to individual spacetime events and their causal pasts. What has already become relative to an event is associated with its past light cone, including the event itself. This avoids requiring a global present shared by spatially separated events, although it also gives up the ordinary idea of a universal “now.”
 Growing-block theories take another approach. They hold that past and present events exist while future events do not yet exist. C. D. Broad developed an influential version, while later proposals, including work by George Ellis and Tony Rothman, explore forms of relativistic or crystallizing becoming. Such approaches still need to explain how the boundary between what exists and what has not yet become is defined consistently with relativity.
 Causal-set theory offers a different possibility. In the classical sequential-growth models developed by Rideout and Sorkin, a causal set grows by acquiring new elements. The auxiliary order in which causally unrelated elements are introduced has no independent physical significance; the causal structure is what matters. This provides a mathematical model of growth without requiring a physically preferred simultaneity slicing of continuous spacetime. It remains a research framework rather than an experimentally established account of fundamental spacetime.
@@ -39,20 +48,3 @@ These differences matter because a theory can accommodate relativity’s mathema
 So I think the answer depends on what the questioner wants an alternative to accomplish.
 If the question is simply whether simultaneity can be described without accepting the block universe, the answer is yes. Special and general relativity already provide mathematical descriptions of simultaneity without requiring an additional assertion that every represented time physically exists.
 If the question is whether an alternative can preserve a meaningful concept of objective temporal becoming, then local becoming, growing-block approaches, causal-set growth, and various forms of presentism offer different possibilities, although they don’t all provide a global simultaneity relation.
-And if the question specifically asks whether there can be an objectively distinguished global present without abandoning relativistic physics, cosmological time supplies a mathematically serious candidate under suitable conditions, while CTGP proposes one ontological interpretation of that structure.
-The distinction I’d emphasize is that relativity determines how simultaneity, proper time, and causal relationships are mathematically and experimentally described. It does not, by those results alone, establish whether past, present, and future all physically coexist.
-The block universe is one interpretation of relativistic spacetime. CTGP is a proposed alternative that treats the global present as the currently generated cosmological-time state, with earlier states having genuinely existed but no longer existing as those states.
-Whether that interpretation is ultimately correct remains open. But accounting for simultaneity does not, by itself, require adopting eternalism.
-
-Regarding substrate-dependence, per conscious existence, does a conscious existence's substrate always non-stop constrain "'what is possible' experience-wise" for that conscious existence to be able to possibly potentially experience?
-
-Do brain-computer interfaces (BCIs) do any detecting of "'audio' itself" and/or sound waves? Does neural activity produce audio/sound?
-
-How do brain-computer interfaces (BCIs) analyze/interpret tinnitus & translate/convey info about it? What is subjective tinnitus vs objective tinnitus? Are sound waves ever non-physical? Do BCIs detect sound waves? Is neural activity sound waves?
-
-“Regarding “you & ‘a digital representation of you’” exist independently regarding each other, is it possible for both to be at the same exact most precise coordinate, not numerically different, &/or for a “device that houses digital” to be no factor?
-
-Is “to digitize” a form of “converting” or is it “transforming an information-bearing representation but the digitization does nothing to the original, and 'all that is digitized is numerically different than the original and exists independently’”?
-
-Is “to digitize” more like “copy then paste” or more like “cut then paste”?”
-

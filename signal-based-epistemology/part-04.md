@@ -1,6 +1,104 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 13 (1,798 words)
+Part 04 of 13 (1,786 words)
+
+differences, pattern matching finds a sameness. The held pattern may be learned from earlier
+
+encounters or built into the system's structure, as with receptor tuning and the innate biases
+
+toward face-like arrangements and human voices. Pattern matching does not require awareness.
+
+
+
+Contrast and matching are the two results a comparison can return, and they work together: a failed
+
+match is itself a contrast. Something new is detected as a mismatch against held patterns, and an
+
+unexpected signal as a mismatch against what the system predicted.
+
+
+
+Pattern matching varies in three respects. Matching sensitivity is how readily a match occurs: how
+
+weak, brief, or unattended a signal can be and still match a held pattern. Matching acuity is how
+
+finely matching discriminates: whether a held pattern matches only its own target or also signals
+
+that merely resemble it, such as similar-sounding words. Matching invariance is how broadly a match
+
+holds across variation in the signal, as when the same word matches whether it is shouted or
+
+whispered, or spoken in an unfamiliar voice. Acuity and invariance pull against each other: greater
+
+invariance broadens what counts as a match, and greater acuity narrows it, so a functioning system
+
+needs both. Sensitivity is shaped by built-in biases and by learned significance, which is why it
+
+differs from one held pattern to another.
+
+
+
+A person's own name, spoken in a conversation they were not following, can capture their attention
+
+(Moray, 1959). On the usual account, the unattended speech had already been received, processed, and
+
+matched against held patterns, and the name had registered, before the person was aware of it; the
+
+name, rather than the surrounding words, gained attention because matching sensitivity to one's own
+
+name is unusually high. How fully unattended the speech is in such cases remains debated: people
+
+with lower working-memory capacity, who are less able to block out distracting input, notice their
+
+name more often (Conway, Cowan, & Bunting, 2001). The blindsight evidence for registering without
+
+awareness, described below, does not depend on that question.
+
+
+
+5. Registering and awareness
+
+
+
+Registering is detection in the sense used throughout this framework. A processed and matched signal
+
+registers with the system much as a current registers on a meter: it shows up in the system's state
+
+as something present, distinct from baseline and noise, and can then guide further processing and
+
+behavior. Registering does not require awareness. When a signal registers with awareness, it
+
+registers in the everyday sense of being noticed: it stands out to the system. Registering together
+
+with awareness is conscious detection; awareness depends on registering, but registering does not
+
+depend on awareness.
+
+
+
+A great deal registers without awareness. In blindsight, damage to the visual cortex leaves people
+
+able to point to or discriminate objects they report not seeing (Weiskrantz, 1986): the objects
+
+register, but without awareness.
+
+
+
+Which registered signals gain attention, and thereby reach awareness, depends on two kinds of
+
+factors. On the side of the signal, sudden change, onset, or motion, strong contrast or intensity,
+
+and unexpectedness—a mismatch with what the system predicted—all increase the likelihood of
+
+gaining attention. On the side of the system, current goals, learned significance, matching
+
+sensitivity, bodily state, and emotional relevance weight the competition among registered signals,
+
+much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and
+
+learned significance are still minimal, this weighting comes mostly from built-in biases and bodily
+
+state. Caregivers supplement it from outside: exaggerated faces, sing-song speech, and responses
 
 timed to the infant's own actions make certain signals more likely to gain attention and teach which
 
@@ -94,9 +192,11 @@ which is why reflection does not need to be preceded by a further reflection (Se
 
 Reflective confirmation is comparing one's own result against further signals: checking whether a
 
-recognition, interpretation, or belief holds up. It yields confirmed identification, as distinct
+recognition, interpretation, or belief holds up. It yields identification that has been checked and
 
-from recognition alone, and its success is knowledge in the sense defined in Section 2.1.
+holds up, as distinct from recognition alone, and its success is knowledge in the sense defined in
+
+Section 2.1.
 
 
 
@@ -233,111 +333,3 @@ and what is experienced is the system's interpretation of it.
 The clearest evidence is that the kind of experience depends on which part of the system interprets
 
 a signal, not on what produced the signal. Pressure on a closed eye is experienced as light, because
-
-the signals it produces are interpreted by the visual system, and the electrical pulses of a
-
-cochlear implant are experienced as sound, because they are interpreted by the auditory system. This
-
-regularity has been recognized since the first half of the nineteenth century, when Johannes Müller
-
-formulated it as the law of specific nerve energies.
-
-
-
-The word "experience" has two senses, and the chain keeps them apart. In the broad sense, whatever a
-
-system undergoes is experienced by it, whether or not it is aware of it: every act of interpreting
-
-is undergone, as is a surgery performed under general anesthesia. In the narrower sense, subjective
-
-experience arises when interpreting registers with awareness. A signal from the ear that is
-
-received, processed, matched, and registered with awareness is heard. Much interpreting never
-
-reaches awareness: signals from pressure sensors in the arteries are continually received and
-
-interpreted by the brainstem, which adjusts the heart rate accordingly, without ever being
-
-subjectively experienced. Every subjective experience of a signal therefore comes from the system's
-
-interpreting of it, but not every act of interpreting is subjectively experienced.
-
-
-
-The same account covers experience with no outside signal behind it. In dreaming, imagining, and
-
-hallucinating, the signals the system interprets are ones it has generated itself (Section X.1), and
-
-the result is experienced in the same way, which is why such experiences can be vivid enough to be
-
-mistaken for perception.
-
-
-
-Because pattern processing and pattern matching do not require awareness, what reaches awareness
-
-has usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems
-
-simply to be heard, already meaningful, rather than assembled; the assembling took place below
-
-awareness. This is the immediacy of first-person access described in Section 4.4: immediate, but not
-
-a view of the signals themselves.
-
-
-
-This account says where subjective experience comes from and what it depends on: signals, and a
-
-system's interpreting of them. It does not explain why interpreting that registers with awareness is
-
-subjectively experienced at all; that question remains open, consistent with the scope of this
-
-framework.
-
-
-
-3.6.2 Diminished Signals and Diminished Interpreting
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because experience depends both on the signals a system receives and on its interpreting of them, it
-
-can be diminished from either side. The two sources are distinct from each other, and both are
-
-distinct from interpreting that is working normally but does not reach awareness (Section 3.6.1), in
-
-which nothing is diminished.
-
-
-
-On the side of the signals, damage to or defects in a system's sensory components reduce what the
-
-received signals carry, even when the system's interpreting is intact, because interpreting can work
-
-only with what arrives. A cataract clouds the lens of the eye, so the signals the eye sends carry
-
-less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
-
-at its edges; hearing loss removes ranges of frequency. In each case the brain's interpreting may be
-
-working normally on signals that are lacking.
-
-
-
-On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
-
-pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
-
-seen clearly but not recognized: the signals arrive and are processed, but matching them against
-
-held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
-
-the brain, signals from the opposite side of space are received but do not register with awareness.
-
-Interpreting can also be diminished temporarily without any damage: fatigue, intoxication, and
-
-anesthesia each reduce it for as long as they last.
-
-

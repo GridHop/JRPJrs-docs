@@ -1,6 +1,10 @@
 # Info
 
-Part 16 of 24 (1,796 words)
+Part 16 of 24 (1,792 words)
+
+Highlights how autonomy isn’t a fragile ideal but a dynamic, relational strength.
+
+
 
 Regarding digital universe layers occupying the same coordinates, such a setup can be configured to
 
@@ -623,5 +627,3 @@ we’ve never actually caught a black hole evaporating
 
 
 ∙ Eternalism (or the “block universe” view) — Fits the math: Einstein’s relativity shows that
-
-“simultaneous” is relative to your reference frame. What’s “now” for you might be “past” or “future”

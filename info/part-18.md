@@ -1,6 +1,10 @@
 # Info
 
-Part 18 of 24 (1,794 words)
+Part 18 of 24 (1,787 words)
+
+layer in thought formation - it arises from earlier causes but then operates as a causal factor at
+
+its own level, influencing what comes next. Volition acts as a selection-and-initiation process
 
 embedded right in the causal chain, volition being both an effect of what came before and a cause
 
@@ -661,11 +665,3 @@ world and the effects their conduct has on other people.
 This does not mean intent is irrelevant. Intent, motive, knowledge, recklessness, fear, and similar
 
 mental states can still matter when evaluating conduct. However, they should be considered only
-
-insofar as they are “evidenced by or inferred from” observable conduct and circumstances, rather
-
-than treated as independently punishable things.
-
-
-
-I think the world is a safer and more pleasant place when justice systems focus on what people

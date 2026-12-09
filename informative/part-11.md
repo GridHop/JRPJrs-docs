@@ -1,3 +1,20 @@
+And if the question specifically asks whether there can be an objectively distinguished global present without abandoning relativistic physics, cosmological time supplies a mathematically serious candidate under suitable conditions, while CTGP proposes one ontological interpretation of that structure.
+The distinction I’d emphasize is that relativity determines how simultaneity, proper time, and causal relationships are mathematically and experimentally described. It does not, by those results alone, establish whether past, present, and future all physically coexist.
+The block universe is one interpretation of relativistic spacetime. CTGP is a proposed alternative that treats the global present as the currently generated cosmological-time state, with earlier states having genuinely existed but no longer existing as those states.
+Whether that interpretation is ultimately correct remains open. But accounting for simultaneity does not, by itself, require adopting eternalism.
+
+Regarding substrate-dependence, per conscious existence, does a conscious existence's substrate always non-stop constrain "'what is possible' experience-wise" for that conscious existence to be able to possibly potentially experience?
+
+Do brain-computer interfaces (BCIs) do any detecting of "'audio' itself" and/or sound waves? Does neural activity produce audio/sound?
+
+How do brain-computer interfaces (BCIs) analyze/interpret tinnitus & translate/convey info about it? What is subjective tinnitus vs objective tinnitus? Are sound waves ever non-physical? Do BCIs detect sound waves? Is neural activity sound waves?
+
+“Regarding “you & ‘a digital representation of you’” exist independently regarding each other, is it possible for both to be at the same exact most precise coordinate, not numerically different, &/or for a “device that houses digital” to be no factor?
+
+Is “to digitize” a form of “converting” or is it “transforming an information-bearing representation but the digitization does nothing to the original, and 'all that is digitized is numerically different than the original and exists independently’”?
+
+Is “to digitize” more like “copy then paste” or more like “cut then paste”?”
+
 Each of an individual's structured emotions originates as one of that individual's reactions to their own evaluation (conscious or not, rapid or deliberate) of the significance of something, whether external, bodily, remembered, or imagined. That evaluation is part of what causes the emotion but is not part of the emotion itself.
 
 Are "BCI that have 'AI &/or auditory neurofeedback system'" the only confirmed ways that "'sentence-level communication' via solely 'thought'" was accomplished by a severely paralyzed person? Did that first happen in 2021 or in 2022?
@@ -37,14 +54,4 @@ Some proposals push in this direction. Hartle and Hawking's no-boundary proposal
 More generally, even a theory with a single solution would still need observation to confirm it describes our world rather than just a consistent mathematical one, because a uniqueness proof says nothing about which model reality matches. And bare math doesn't even say what its symbols stand for. It takes rules linking them to observables to turn equations into a physical theory at all.
 
 There's also the "per given time" aspect of the question. In all of these equations, t is just a parameter. Nothing in x(t) = x₀ + v₀t marks any particular value of t as now. That's true even in Newtonian physics with absolute time: absolute time gives you a single ordering of instants, but the equations don't say which instant is present. Einstein reportedly told Carnap that this bothered him, that physics has no place for the Now. So the math can't, on its own, even sort events into past, present, and future. That sorting has to come from outside the equations. Whether only the present exists is a question the equations stay silent on either way.
-
-So the second description is the accurate one, for past, present, and future alike, as long as "math alone" means the laws without empirical input. The laws reveal constraints on possible existence, sometimes drastic ones. But no current established theory's laws supply the conditions and parameters needed to single out our universe's actual course of events. On their own, they leave many possibilities open at every time, including the present.
-
-Supply complete data at one time, and a deterministic theory with well-behaved equations can narrow things to one in both directions, subject to Laplace's demon's limitations. Even then, the specifics at the time you supplied data for come from the data, not the math. Uniqueness can fail toward the future or the past, chaos limits prediction and retrodiction alike, and a unique mathematical solution still has to be checked against reality. In indeterministic theories, even complete data leaves a spread of possibilities.
-
-In short, the laws constrain what can be the case at any time, past, present, or future, often severely, but they don't by themselves determine which events were, are, or will be the case.
-
-Is "numerical identity" via "'measure of time' plus 'persistence conditions'"?
-
-Yes, as long as "measure of time" means what it should mean, which is time's order and its magnitude, and not the act of reading a clock. Numerical identity across times comes from the order of time plus the persistence conditions of whatever kind of thing you're talking about. Magnitude comes in only when those conditions say something about duration. Clock readings and records are how we find out about identity, not what makes it the case. Each piece of that needs unpacking, so here's the longer version.
 

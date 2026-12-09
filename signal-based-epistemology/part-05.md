@@ -1,6 +1,114 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 13 (1,789 words)
+Part 05 of 13 (1,793 words)
+
+the signals it produces are interpreted by the visual system, and the electrical pulses of a
+
+cochlear implant are experienced as sound, because they are interpreted by the auditory system. This
+
+regularity has been recognized since the first half of the nineteenth century, when Johannes Müller
+
+formulated it as the law of specific nerve energies.
+
+
+
+The word "experience" has two senses, and the chain keeps them apart. In the broad sense, whatever a
+
+system undergoes is experienced by it, whether or not it is aware of it: every act of interpreting
+
+is undergone, as is a surgery performed under general anesthesia. In the narrower sense, subjective
+
+experience arises when interpreting registers with awareness. A signal from the ear that is
+
+received, processed, matched, and registered with awareness is heard. Much interpreting never
+
+reaches awareness: signals from pressure sensors in the arteries are continually received and
+
+interpreted by the brainstem, which adjusts the heart rate accordingly, without ever being
+
+subjectively experienced. Every subjective experience of a signal therefore comes from the system's
+
+interpreting of it, but not every act of interpreting is subjectively experienced.
+
+
+
+The same account covers experience with no outside signal behind it. In dreaming, imagining, and
+
+hallucinating, the signals the system interprets are ones it has generated itself (Section X.1), and
+
+the result is experienced in the same way, which is why such experiences can be vivid enough to be
+
+mistaken for perception.
+
+
+
+Because pattern processing and pattern matching do not require awareness, what reaches awareness
+
+has usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems
+
+simply to be heard, already meaningful, rather than assembled; the assembling took place below
+
+awareness. This is the immediacy of first-person access described in Section 4.4: immediate, but not
+
+a view of the signals themselves.
+
+
+
+This account says where subjective experience comes from and what it depends on: signals, and a
+
+system's interpreting of them. It does not explain why interpreting that registers with awareness is
+
+subjectively experienced at all; that question remains open, consistent with the scope of this
+
+framework.
+
+
+
+3.6.2 Diminished Signals and Diminished Interpreting
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Because experience depends both on the signals a system receives and on its interpreting of them, it
+
+can be diminished from either side. The two sources are distinct from each other, and both are
+
+distinct from interpreting that is working normally but does not reach awareness (Section 3.6.1), in
+
+which nothing is diminished.
+
+
+
+On the side of the signals, damage to or defects in a system's sensory components reduce what the
+
+received signals carry, even when the system's interpreting is intact, because interpreting can work
+
+only with what arrives. A cataract clouds the lens of the eye, so the signals the eye sends carry
+
+less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
+
+at its edges; hearing loss removes ranges of frequency. In each case the brain's interpreting may be
+
+working normally on signals that are lacking.
+
+
+
+On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
+
+pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
+
+seen clearly but not recognized: the signals arrive and are processed, but matching them against
+
+held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
+
+the brain, signals from the opposite side of space are received but do not register with awareness.
+
+Interpreting can also be diminished temporarily without any damage: fatigue, intoxication, and
+
+anesthesia each reduce it for as long as they last.
+
+
 
 From the inside, the two sources can be indistinguishable, and a diminishment can go unnoticed
 
@@ -479,241 +587,5 @@ The system does not contain an inner observer
 
 
 The system itself is the process of interpretation
-
-
-
-First-person awareness, in this view, is not the result of a hidden interpreter observing internal
-
-states. Instead, it is:
-
-
-
-The emergent condition of a system actively generating, processing, and integrating its own signals
-
-
-
-This resolves the apparent regress:
-
-
-
-There is no need for an interpreter behind the interpreter
-
-
-
-Interpretation is identical with the system's ongoing activity
-
-
-
-Accordingly:
-
-
-
-The framework avoids the homunculus problem by treating interpretation as distributed, non-
-
-centralized, and emergent
-
-
-
-This account of first-person awareness corresponds to the awareness link in the layered chain of
-
-Section 3.6. Awareness depends on registering, is usually reached through attention, and is the
-
-condition under which observing and reflection become possible.
-
-
-
-4.5 Implications for Understanding Minds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From this analysis, several implications follow:
-
-
-
-1.  Internal states are epistemically mediated, but not purely indirect in a passive sense. In
-
-   first-person cognition, access involves both interpretation of signals and active participation
-
-   in their generation. Thus, while internal states are not directly accessed,
-
-   they are not merely inferred in the same way as external states --- they are co-constructed
-
-   within the process of awareness.
-
-
-
-2.  All agents share the same epistemic tools
-
-
-
-> There is no privileged method for detecting intention versus desire versus emotion.
-
-
-
-3.  Interpretation is unavoidable
-
-
-
-> Even with advanced measurement, internal states must be inferred from patterns.
-
-
-
-4.  Uncertainty is intrinsic
-
-
-
-> Complete certainty about internal states—especially those of others—is unattainable.
-
-
-
-5.  Mental transparency is limited
-
-
-
-> Neither self-knowledge nor knowledge of others is absolute.
-
-
-
-4.6 Summary
-
-~~~~~~~~~~~
-
-
-
-The signal-based framework extends naturally from external observation to internal cognition:
-
-
-
-• Just as external reality is accessed through signals,
-
-
-
-• internal mental states are accessed through processes that involve both active generation and
-
-  interpretation of internal and external signals.
-
-
-
-There is no direct window into intention, desire, or emotion—as with external reality, knowledge
-
-of these arises from signal-mediated generation and interpretation rather than unmediated access.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All knowledge, whether of the external world or internal experience, is mediated through signals
-
-and constructed through processes of generation, detection, and interpretation.
-
-
-
-The next section builds on this foundation by examining memory, where the distinction between past
-
-reality and present reconstruction becomes especially significant.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-5. Memory: Reconstruction, Not Recording
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-5.1 Biological Storage Mechanisms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Human memory is often intuitively treated as a form of recording—a stored replay of past events.
-
-However, neuroscientific evidence indicates that memory operates through a fundamentally different
-
-mechanism: distributed physical changes within neural networks.
-
-
-
-At the biological level, memories are encoded through processes collectively referred to as synaptic
-
-plasticity, including:
-
-
-
-• Long-Term Potentiation (LTP): strengthening of synaptic connections through repeated activation
-
-
-
-• Long-Term Depression (LTD): weakening of synaptic connections through reduced activation
-
-
-
-• Structural changes such as dendritic spine remodeling
-
-
-
-• Gene expression and protein-level modifications affecting neural responsiveness
-
-
-
-These changes do not store complete, self-contained representations of events. Instead, they encode
-
-patterns of relationships across vast networks of neurons.
-
-
-
-This leads to a crucial clarification:
-
-
-
-> Memory is not stored as a discrete "file," but as a distributed configuration of physical and
-
-electrochemical states.
-
-
-
-5.2 Reconstruction and Reconsolidation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because memory is stored as distributed patterns rather than complete recordings, recall is not
-
-playback—it is reconstruction.
-
-
-
-When a memory is retrieved:
-
-
-
-1.  Relevant neural networks are reactivated
-
-
-
-2.  Partial information is assembled into a coherent experience
-
-
-
-3.  The reconstructed memory is then re-encoded, potentially with modifications
-
-
-
-This process is known as reconsolidation, and it implies that:
-
-
-
-• Each recall event can alter the memory
-
-
-
-• Memories are dynamically updated, not statically preserved
 
 

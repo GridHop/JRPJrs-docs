@@ -1,6 +1,16 @@
 # Info
 
-Part 14 of 24 (1,790 words)
+Part 14 of 24 (1,795 words)
+
+So the term “hate” often signals strength, not malice—even though it can slide into malice if
+
+unchecked.
+
+
+
+1. A useful diagnostic question
+
+
 
 If you want to know whether a form of hate is malevolent or not, ask:
 
@@ -533,11 +543,3 @@ No conscious experience now, but capacity remains in principle
 No experience and no capacity for experience in the organism (ordinary human consciousness is well
 
 established to depend on a functioning brain; whether any form of consciousness could exist without
-
-one is a separate metaphysical question that science has not settled)
-
-
-
-Why language keeps tripping over this
-
-

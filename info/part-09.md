@@ -1,6 +1,10 @@
 # Info
 
-Part 09 of 24 (1,786 words)
+Part 09 of 24 (1,793 words)
+
+“arguing about truth” while actually arguing about acceptable interfaces for closing loops:
+
+
 
 • Direct-loop standard: “I only count it if *I* can personally test it.”
 
@@ -36,9 +40,7 @@ B) “Identity continuity” and “knowledge continuity” are the same kind of
 
 
 
-Your section 1 (identity as causally maintained pattern) and section 2 (knowing as closed loop) are
-
-isomorphic:
+Identity as a causally maintained pattern and knowing as a closed loop are isomorphic:
 
 
 
@@ -224,9 +226,13 @@ Both are just “modeling under constraints,” with different data availability
 
 
 
-Conclusion: certainty is just “high loop-closure density.” Strong traces and repeated confirmations
+Conclusion: certainty, or confidence, is a psychological state, not loop closure itself. Strong
 
-produce the *feeling* of inevitability, but it’s still loop closure, not trophy possession.
+traces and repeated confirmations can produce it, along with the *feeling* of inevitability, but
+
+that’s still loop closure, not trophy possession. It can also rest on things one hasn’t confirmed
+
+oneself, or on beliefs that don’t follow from what one has confirmed.
 
 
 
@@ -645,17 +651,3 @@ It aims at:
 
 
 Using one structural rule for identity, knowledge, meaning, and digital causality is economical, but
-
-economy is not confirmation: the rule earns its keep only where it yields predictions or
-
-distinctions that could turn out wrong.
-
-
-
-8) Where it needs care (important tension)
-
-
-
-One subtle pressure point:
-
-

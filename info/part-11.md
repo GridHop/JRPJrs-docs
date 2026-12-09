@@ -1,6 +1,12 @@
 # Info
 
-Part 11 of 24 (1,787 words)
+Part 11 of 24 (1,790 words)
+
+clinically relevant: brain-imaging studies (fMRI and EEG) have found command-following brain
+
+activity in some patients who show no outward response, as your locked-in examples suggest.
+
+
 
 This also quietly protects against a really nasty moral error: assuming unresponsiveness equals
 
@@ -777,13 +783,3 @@ see it as incomplete.
 
 
 ----------------------------------------------------------------------------------------------------
-
-3. The “interaction” requirement might rule out things we’d want to count
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The framework requires *continuous internal interaction* among subsystems. But:
-
-
