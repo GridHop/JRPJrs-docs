@@ -1,6 +1,152 @@
 # Info
 
-Part 22 of 24 (1,792 words)
+Part 22 of 24 (1,793 words)
+
+Your point that the AI can be made unaware of the pause is important: it shows that phenomenal
+
+continuity is not a reliable indicator of ontological continuity. A system can be designed to have a
+
+subjective experience of uninterrupted flow while the underlying process is gapped. This is
+
+precisely why we cannot identify qualia with the representational content of a system. The real
+
+physical process of the universe’s present edge is never paused; it is always advancing. Humans,
+
+too, can have experience interrupted without noticing the gap (dreamless sleep, general anesthesia),
+
+although in those cases the brain’s physical processes continue, whereas a paused computation halts
+
+the computational process. So an unnoticed interruption, by itself, shows neither that experience is
+
+absent nor that identity is lost; neither analogy settles whether a paused-and-resumed system has
+
+experience.
+
+
+
+—
+
+
+
+1. Conclusion
+
+
+
+Your scenario does not undermine the nondigital criterion, but it does not prove it either. It shows
+
+that felt continuity does not guarantee an uninterrupted underlying process. The ontology locates
+
+qualia in the actual, irreversible, law-governed generation of the present hypersurface—a process
+
+that knows no pause—yet whether a paused-and-resumed system has experience remains open. Whether a
+
+digital system could someday instantiate the relevant process depends on whether its physical
+
+substrate has the right kind of dynamics, not on whether it can simulate the appearance of
+
+continuity.
+
+
+
+This remains an open area, and the scenario is useful mainly because it separates felt continuity
+
+from physical continuity.
+
+
+
+Is “any ‘math conveyance’ that doesn’t correspond with anything we’ve ever observed” abiding by our
+
+universe’s natural laws?
+
+
+
+The question’s term “math conveyance” is not referring to “‘the formal system known as math (symbols
+
+and relations bound by logical consistency)’ itself” but the question’s term “math conveyance” is
+
+referring to the “what” is (being) conveyed via such math. “Our universe’s natural laws” entail
+
+things such as Conservation of Energy/Momentum/“Angular Momentum”/“Electric Charge”, Gravity,
+
+Electromagnetism, Thermodynamics, “Wave Function”/“Schrödinger Equation”, Heisenberg Uncertainty
+
+Principle, Pauli Exclusion Principle, Special Relativity, etc.
+
+
+
+A mathematical structure can be internally consistent and logically coherent yet still fail to
+
+correspond to anything we have observed in our universe. However, whether such a structure is
+
+“abiding by our universe’s natural laws” is not always straightforward. It depends not only on
+
+mathematical consistency but also on compatibility with our best empirical theories, observational
+
+evidence, and experimentally tested constraints.
+
+
+
+Importantly, our understanding of natural laws is itself based on mathematical models inferred from
+
+observation. The distinction between “mathematics that describes our universe” and “mathematics that
+
+does not” is therefore not fixed once and for all. Throughout the history of science, ideas once
+
+thought incompatible with nature later became accepted parts of physical theory. As a result,
+
+judgments about what does or does not accord with natural law are often provisional and subject to
+
+revision as evidence and theory develop.
+
+
+
+This highlights three distinct but related layers:
+
+
+
+1. Pure mathematical consistency.
+
+2. Physical possibility according to our current best theories.
+
+3. Actual realization or observation in nature.
+
+
+
+These categories overlap but are not identical. A mathematical structure may be logically consistent
+
+without corresponding to any known physical reality. Conversely, a mathematically motivated idea may
+
+initially lack observational support yet later prove physically real.
+
+
+
+The relationship between mathematics and physics is also more intertwined than a simple “language
+
+versus filter” analogy suggests. Mathematics does not merely describe candidate physical theories;
+
+it often constrains them. In modern physics, requirements such as symmetry principles, anomaly
+
+cancellation, internal consistency, and mathematical well-posedness can eliminate theoretical
+
+possibilities before experimental testing occurs. In this sense, mathematics serves not only as a
+
+descriptive tool but also as a source of constraints on what may count as a viable physical theory.
+
+
+
+Examples often cited as mathematically conceivable but physically problematic illustrate this
+
+complexity. Perfectly rigid bodies conflict with relativity because they would permit instantaneous
+
+transmission of information. Faster-than-light signaling is generally regarded as impossible within
+
+relativistic physics because it would enable causal paradoxes. Negative mass appears in certain
+
+mathematical solutions of gravitational theories and remains a topic of speculative investigation,
+
+but no confirmed physical examples are known. These cases are not merely “forbidden by physics” in
+
+an arbitrary sense; rather, they conflict with specific theoretical principles or lack empirical
 
 support within our current framework.
 
@@ -251,123 +397,3 @@ would encounter informational states that are already present in the brain state
 
 
 However, saying that the experiencer is “observing already-present-in-own-brain information” may be
-
-too strong. Observation, evaluation, interpretation, deduction, and judgment are themselves
-
-cognitive processes. Under a strict reversal, those processes would not be experienced as
-
-constructive activities. The subject would not first receive information and then actively work on
-
-it. Rather, each instant would simply contain whatever conscious (if the “experiencing backwards
-
-(T1→T0)” setup even enables being conscious) content belongs to that instant’s brain state.
-
-
-
-Likewise, saying that the outcome arrives before the prediction is broadly correct, but the reverse
-
-experiencer may not even experience these as an “outcome” and a “prediction.” Those labels arise
-
-from relating multiple states across time. The reverse experiencer may lack access to the temporal
-
-organization needed to identify one state as the result of another.
-
-
-
-For the same reason, authorship would not merely become difficult; the ordinary experience of
-
-authorship could disappear altogether. Authorship normally involves experiencing oneself as
-
-contributing to the production of later states. In a reversed experiential sequence, later states
-
-are encountered first. The subject would not experience themselves as bringing them about.
-
-
-
-The same applies to evaluation. Evaluation is not simply hidden behind the outcome; evaluation
-
-itself is one of the states being traversed. The reverse experiencer would not necessarily
-
-experience evaluation as an activity occurring. They would merely pass through states that, from a
-
-forward-time description, correspond to stages of an evaluation process.
-
-
-
-Thus, a strict T1→T0 experiential stream would not merely make authorship and evaluation impossible
-
-in the ordinary sense. It would undermine the very appearance of cognitive activity as activity. The
-
-experiencer would not primarily be a thinker who receives outcomes before predictions. Rather, they
-
-would be a conscious (if the “experiencing backwards (T1→T0)” setup even enables being conscious)
-
-succession of already-formed experiential states, lacking the temporal structure required for
-
-learning, inference, evaluation, authorship, or even the recognition that such processes are absent.
-
-The notions of “outcome,” “prediction,” “knowledge gain,” “knowledge loss,” “evaluation,” and
-
-“authorship” would largely belong to an external description of the sequence rather than to what the
-
-experiencer could identify from within it.
-
-
-
-A computer embedded within the universe is generally not thought capable of perfectly simulating the
-
-complete state of the entire universe in order to predict the next instant. If the universe contains
-
-a finite amount of information, then any computer inside it is itself part of that information
-
-content and is constrained by the universe’s available resources. To store a complete copy of the
-
-universe’s state, the computer would need to represent every galaxy, star, particle, field
-
-configuration, and also itself. This creates a self-reference problem: the simulation would need to
-
-contain a simulated computer that contains a simulated simulation, and so on. Even if the self-
-
-reference issue is ignored, a computer occupying only a portion of the universe would generally have
-
-access to fewer informational resources than the universe as a whole, making it difficult or
-
-impossible to hold a perfect, full-fidelity copy of the entire universe’s state.
-
-
-
-Moreover, prediction is not the same thing as simulation. Physical laws can often be expressed
-
-compactly and used to predict aspects of future behavior without storing every detail of the current
-
-state, but a perfect prediction of the entire universe would still require complete state
-
-information, knowledge of the governing laws, and sufficient computational capacity. Even in a
-
-deterministic universe, this does not guarantee practical predictability. A perfect simulator would
-
-face the additional challenge of computing the future faster than the universe itself is already
-
-generating it, since the universe is effectively “performing” its own state transitions in real
-
-time. For these reasons—finite information capacity, self-reference, resource limitations,
-
-computational limits, and the possibility of chaotic sensitivity to initial conditions—many
-
-researchers conclude that a computer within the universe is unlikely to be capable of perfectly
-
-simulating the entire universe in order to infallibly predict every subsequent instant.
-
-
-
-If an ai is configured to have to always have/choose style via having to non-randomly select, on the
-
-fly and based on circumstances/context, any combination of any parts of any various predefined style
-
-templates, would that enable various “AIs and ai styles”?
-
-
-
-For conceptual/technical analysis on AI style control — dynamic, context-based, non-random selection
-
-and combination of predefined style templates/parts. It touches on prompting techniques, system

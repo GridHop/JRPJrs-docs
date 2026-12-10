@@ -1,6 +1,6 @@
 # Info
 
-Part 17 of 24 (1,800 words)
+Part 17 of 24 (1,797 words)
 
 simultaneity, as defined by synchronizing clocks, is relative to your reference frame, and
 
@@ -40,9 +40,13 @@ The deal:
 
 Eternalism (or the “block universe” view) treats past, present, and future as equally real — just
 
-different locations in the four-dimensional spacetime block. Your “now” is like your “here” — it’s
+different locations in the four-dimensional spacetime block. Equally real doesn’t mean simultaneous:
 
-just where you are, not something special about reality itself.
+each time exists tenselessly, at its own location in time, just as each place exists at its own
+
+location in space. Your “now” is like your “here” — it’s just where you are, not something special
+
+about reality itself.
 
 
 
@@ -351,7 +355,3 @@ it’s the integrative architecture itself acting as a real causal handle. On an
 reading of higher-level causation, interventions at the level of intentions can track organizational
 
 structure that is not well described by isolating individual neurons, because the higher-level
-
-organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
-
-the emergent layer is doing - no mystery spark required. So, self-agency can work as an emergent

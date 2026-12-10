@@ -1,6 +1,14 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 62 (1,799 words)
+Part 06 of 63 (1,792 words)
+
+time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
+
+structure required for the existence of physical succession is the σ field and its constraint
+
+equations. All additional physical laws are effective or emergent within this hierarchy.
+
+
 
 5.4 Continuous Causal Becoming and Conservation
 
@@ -311,9 +319,3 @@ Whether an event lies on Σ_σ is therefore fixed by its past alone, and no futu
 makes the lengths of those past curves well defined, although the past does not exist, is what
 
 grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the present, fixed by the
-
-present’s having been preceded by causal histories of those lengths. Global statements about the
-
-full manifold belong to the mathematical representation of spacetime as it would be generated; they
-
-show that the construction is well behaved, and they do not ground which slice is present. Nor does

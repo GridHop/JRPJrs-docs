@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 62 (1,792 words)
+Part 11 of 63 (1,787 words)
+
+the formal representation of the history generated up to the present stage, and the field equations
+
+are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
+
+not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
+
+over which the laws are defined, not their local form. A completed block would serve as the domain
+
+for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
+
+formalized in Theorem 17.9 (§17).
+
+
+
+9.2 Domain of Validity and the Extended Action
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
+
+geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
+
+is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
+
+where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
+
+are themselves emergent structures that cannot be taken as primitive inputs to the variational
+
+principle. The two regimes and their respective formal machinery are distinguished as follows:
+
+
+
+• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
+
+  causal ordering is the operative structure.
+
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
+
+  applies.
+
+
+
+The transition between regimes is not a discontinuity but a crossover parameterized by the
 
 dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
 
@@ -285,37 +331,3 @@ the geodesics passing through it. Systems co-present at Σ_σ therefore accumula
 of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
 
 other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
-
-Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
-
-the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
-
-generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
-
-privileged one. It claims that the generative ordering is settled by a foliation that neither
-
-observer’s rest frame defines, even though both observers lie on its current slice.
-
-
-
-Both facts hold at once, and neither displaces the other. The value co-present events share is
-
-itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
-
-accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
-
-proper time of comoving observers; beyond FLRW the identification holds only approximately, under
-
-the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
-
-general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
-
-and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
-
-accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
-
-carry non-identical local times simultaneously. More generally, global time and local time are
-
-always co-present. Global time is universal cosmological time; local time is the proper time each
-
-system carries; and while a system’s local time continues, every event on its worldline lies on a

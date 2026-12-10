@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 68 (1,794 words)
+Part 04 of 69 (1,798 words)
+
+static one.
+
+
 
 The point can be put more sharply. Einstein’s field equations are local relations between geometry
 
@@ -28,7 +32,11 @@ same holds for branching: whether one region or several exist beyond a given lev
 
 cosmological time is likewise not something the field equations decide, and Postulate 6 answers it
 
-in the same ontological layer (§9.7).
+in the same ontological layer (§9.7). The same neutrality holds for time itself: defined as the
+
+length of a chain of events ordered by causality (§9.4.1), time is compatible with block-universe,
+
+growing-block, CTGP, and BCTGP readings alike.
 
 
 
@@ -46,17 +54,17 @@ routinely faces this situation: quantum mechanics is compatible with Everettian,
 
 collapse interpretations of the same Schrödinger equation; statistical mechanics admits both
 
-Boltzmann and Gibbs readings of the Liouville equation; and GR admits both block and growing-
+Boltzmann and Gibbs readings of the Liouville equation; and GR admits block-universe, growing-block,
 
-spacetime readings of the Einstein equation. Empirical equivalence does not imply ontological
+and presentist readings of the Einstein equation, among them the generative presentism of CTGP and
 
-parity. The standard philosophical move is to apply explanatory criteria: among empirically
+BCTGP. Empirical equivalence does not imply ontological parity. The standard philosophical move is
 
-equivalent ontologies, preference should be given to the one that provides an account of an
+to apply explanatory criteria: among empirically equivalent ontologies, preference should be given
 
-additional observed phenomenon without introducing new physical laws (see, e.g., Maudlin 2012;
+to the one that provides an account of an additional observed phenomenon without introducing new
 
-Rickles 2016).
+physical laws (see, e.g., Maudlin 2012; Rickles 2016).
 
 
 
@@ -297,11 +305,3 @@ longer exists. What remains is not the earlier organization but its physical con
 by the present configuration, one subset of which functions as a causal record.
 
 
-
-5.2.1 Persistence and the Truth of the Past
-
-
-
-While CTGP holds that earlier states do not persist as independently existing regions of spacetime,
-
-the causal consequences of those states persist within the present state through ongoing temporal

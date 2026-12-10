@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 68 (1,796 words)
+Part 06 of 69 (1,794 words)
+
+The analogy has one main limit. Clay changes shape within a time and space that exist independently
+
+of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
 
 generative progression is itself the temporal ordering of what exists, and the time that tracks it
 
@@ -287,11 +291,3 @@ entropy production, decoherence, noise, and storage limitations. Record formatio
 amplification and stabilization of correlations; record persistence depends on resistance to
 
 thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
-
-incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
-
-that the universe’s accessible causal archive is finite and continually changing, without implying
-
-that all past truths are stored or that failure of record formation carries a Landauer cost.
-
-

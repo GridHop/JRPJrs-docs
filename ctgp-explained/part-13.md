@@ -1,6 +1,160 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 62 (1,800 words)
+Part 13 of 63 (1,788 words)
+
+cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
+
+which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
+
+
+
+9.4.2 Why There Is Always a Present
+
+
+
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
+
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, the single state currently being
+
+generated. Once the generative ontology is adopted, the universe-wide present is therefore not an
+
+additional structure appended to the physical dynamics; it is constituted by the totality of
+
+physically ongoing state transitions. The posit is the generative ontology itself, not a privileged
+
+surface added on top of it. A system undergoing no change is included on the same terms, its
+
+transition being to a qualitatively identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
+
+whether or not any observer selects a slicing. It does not by itself establish either that those
+
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+
+the conditions under which local generative transitions are consistent with those in neighboring
+
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
+
+advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
+
+admit many-fingered time: different choices of lapse and shift foliate the same spacetime
+
+differently while describing identical physics. What selects one foliation among these is
+
+cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
+
+constitutive argument therefore answers why there is a cosmic present; cosmological time answers
+
+which one it is. Presenting either as discharging both burdens would overstate the case.
+
+
+
+The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
+
+CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
+
+unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
+
+and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
+
+no time function of the required kind exists on them. The solution space of GR is a space of
+
+mathematical objects, most of which are not realized. What CTGP holds is that physically realized
+
+spacetime — the actual history that is generated — possesses such a present, and that the solutions
+
+lacking one are for that reason not candidate histories.
+
+
+
+The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
+
+ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
+
+spacetime structure rather than a feature added to a spacetime already given. A solution with closed
+
+timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
+
+sequence of generative stages could produce, since producing it would require an event to be among
+
+the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
+
+drawn around the theory to protect it; it is what the theory says about which geometries can be
+
+real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
+
+also uses the requirement that each stage suffice for its successors and the ordering by regular
+
+cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
+
+requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
+
+(§13).
+
+
+
+This also disposes of a question sometimes raised as though it bore on the matter: whether current
+
+physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
+
+next, and whether such absolute stasis has been shown impossible. Neither has been established, and
+
+neither needs to be. An absence of known examples together with an absence of a proof of
+
+impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
+
+in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
 
 not to be regenerated, and nothing that persists is exempt from generation. An unchanging
 
@@ -133,241 +287,3 @@ weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Lu
 perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
 
 therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
-
-beyond the inner horizon is physically realized, although it does not by itself establish that no
-
-continuation is possible. These three anchors ground the three-option framework in established GR
-
-results.
-
-
-
-9.6 Emergent but Law-Selecting Structures
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
-
-activate effective physical constraints. This framing positions CTGP within emergent-law physics
-
-rather than metaphysics.
-
-
-
-The key idea is that certain large-scale physical structures — while not themselves fundamental —
-
-nonetheless select which effective laws govern the system. Consider the following canonical
-
-examples:
-
-
-
-Emergent structure               | Effective law selected
-
----------------------------------+-------------------------------
-
-Fluid phase                      | Navier–Stokes equations
-
-Superconductivity (Cooper pairs) | London equations
-
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
-
-
-
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
-
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
-
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
-
-effective structure that constrains physical law at the relevant scale.
-
-
-
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
-
-may produce, through its large-scale dynamics:
-
-
-
-1. the CMB rest frame as the dynamically selected preferred frame;
-
-2. the σ ordering as the physically realized temporal ordering;
-
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
-
-   problem.
-
-
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10. Quantum Compatibility and Pre-Geometric Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
-
-causal structure and (ii) the open-future ontology at the global level. The layered structure of
-
-causality that makes this possible is stated in the Layered Causality Principle (§10.4).
-
-
-
-10.1 Interpretive Routes
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
-
-observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
-
-one. Decoherence provides an account of why interference between macroscopically distinct states
-
-becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
-
-not select an outcome, however, so this route inherits the measurement problem rather than solving
-
-it, and it secures CTGP’s unique factual past only by assumption. CTGP treats the realized
-
-quasiclassical trajectory as generated stage by stage along n^μ.
-
-
-
-(Q2) Objective collapse models (e.g., CSL): Collapse provides a physically real stochastic
-
-actualization mechanism aligned with CTGP's ontological edge. σ can be treated as indexing collapse-
-
-updated hypersurfaces. This route has the virtue of providing an explicit physical mechanism for
-
-'selection' as generation proceeds.
-
-
-
-        dρ/dt = −(i/ħ)[H, ρ] − (λ_{CSL}/2) ∫ d³x [A(x), [A(x), ρ]]
-
-
-
-Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
-
-collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
-
-with the growth of M(σ).
-
-
-
-(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
-
-ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
-
-epistemic facts about the actual generated structure, not additional ontological elements. Like
-
-decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
-
-unique factual past only by assumption; collapse models and foliation-dependent hidden-variable
-
-theories supply that uniqueness through their dynamics. Relational interpretations, which make facts
-
-relative to observers, conflict with a unique factual past and are not among CTGP’s available
-
-routes.
-
-
-
-CTGP does not require a specific quantum interpretation, but it is most naturally aligned with
-
-approaches that provide definite macroscopic outcomes at the present edge — collapse models and
-
-foliation-dependent hidden-variable theories, such as relativistic Bohmian mechanics with a
-
-covariantly fixed foliation, being the primary candidates. CTGP thus requires single-outcome
-
-realism: at each stage, each measurement has exactly one realized macroscopic outcome. The standard
-
-Everettian ontology, on which all branches are physically real, conflicts with this requirement,
-
-although not with the cosmological foliation itself: an Everettian could accept the foliation and a
-
-unique universal state on each level set while denying that each stage has a unique macroscopic
-
-outcome. The claim is specific to CTGP; it is not the claim that no-collapse quantum theories are
-
-incompatible with presentism in general.
-
-
-
-Scope of quantum-compatibility claims. CTGP’s quantum-compatibility claims are conditional rather
-
-than unconditional. Relativistic hypersurface-path independence is asserted only for admissible
-
-local update generators whose spacelike-separated densities commute on a common invariant domain and
-
-satisfy standard energy-bound and closability conditions (formalized in Proposition 17.16).
-
-Likewise, continuum completely positive dynamics are claimed only as limits of UV-regularized local
-
-semigroups under trace-norm convergence assumptions (Theorem 17.17). On the classical side, any
-
-CTGP-induced correction terms are required to be perturbatively small relative to the
-
-Einstein–matter principal part, so that ADM constraint violation remains O(ε) in Sobolev norm on
-
-local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
-
-emergent continuum representative of a more primitive causal growth ordering rather than as a
-
-globally valid classical scalar (Proposition 17.18).
-
-
-
-Corollary: CTGP entails a unique factual past. M(σ) contains exactly one realized causal history.
-
-Any quantum interpretation incompatible with this consequence — including any that treats past
-
-branches as ontologically real — falls outside CTGP’s scope regardless of its empirical status.
-
-
-
-Parts V–X develop the single-outcome route in detail. They construct an explicit QRF-covariant,
-
-single-outcome model with relational GRW-type events and a Lucretian truth profile, establish frame-
-
-independent determinacy and cross-frame identification of realized histories, and set out a
-
-compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity,

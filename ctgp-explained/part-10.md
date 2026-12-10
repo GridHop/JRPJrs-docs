@@ -1,6 +1,42 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 62 (1,790 words)
+Part 10 of 63 (1,797 words)
+
+side reaches S and the region between S and any event is compact. The argument of Andersson,
+
+Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
+
+(respectively past) Cauchy surfaces (Proposition 17.23).
+
+
+
+The settled case. In an exact FLRW universe with a single bounce, the surface at the moment of the
+
+bounce — where the scale factor stops decreasing and begins increasing, ȧ = 0 — has zero mean
+
+curvature, is unique, and is a Cauchy surface. Taking S to be this surface, τ_S is cosmic time
+
+measured from the bounce, and the generative present is well defined through the bounce with no
+
+averaging prescription. The stages before the bounce are simply earlier stages, generated and ceased
+
+like any past stage. Such a universe has no first stage; CTGP’s ontology and its tense semantics
+
+(Definition 17.20) do not require the sequence of past stages to be finite.
+
+
+
+Scope. Three limits fix the scope of the extension. First, S is an input rather than an output: the
+
+construction presupposes a distinguished Cauchy surface instead of deriving one from the causal
+
+structure alone, as cosmological time does in the big-bang case. Second, in a non-uniform bounce the
+
+regions of zero mean curvature need not join into a single surface, and whether a unique maximal
+
+Cauchy surface exists is open; the existence and uniqueness theorems for such surfaces assume
+
+conditions — compact Cauchy surfaces, symmetries, or energy conditions — that a bounce typically
 
 violates. Third, a cyclic universe has many surfaces of zero mean curvature, and an emergent
 
@@ -313,49 +349,3 @@ implements the norm condition and the field equations within a domain that is al
 does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
 
 advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
-
-the formal representation of the history generated up to the present stage, and the field equations
-
-are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
-
-not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
-
-over which the laws are defined, not their local form. A completed block would serve as the domain
-
-for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
-
-formalized in Theorem 17.9 (§17).
-
-
-
-9.2 Domain of Validity and the Extended Action
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
-
-geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
-
-is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
-
-where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
-
-are themselves emergent structures that cannot be taken as primitive inputs to the variational
-
-principle. The two regimes and their respective formal machinery are distinguished as follows:
-
-
-
-• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
-
-  causal ordering is the operative structure.
-
-• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
-
-  applies.
-
-
-
-The transition between regimes is not a discontinuity but a crossover parameterized by the

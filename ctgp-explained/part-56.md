@@ -1,6 +1,244 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 62 (1,797 words)
+Part 56 of 63 (1,796 words)
+
+exists. Some consequences stay organized as records; others become distributed and effectively
+
+unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
+
+
+
+Stated carefully, the metaphor says this: the present carries forward organized consequences from
+
+which earlier stages can be reconstructed, because the transformations were lawful and partially
+
+information-preserving. The universe does not keep books. The universe is the current page, written
+
+by the previous page, with the previous page gone.
+
+
+
+E.5 Co-presence: What Is Entailed and What Is Selected
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+
+one of which is contested.
+
+
+
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+
+
+
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+
+incoherent rather than merely unsupported.
+
+
+
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
+
+lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
+
+hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
+
+still being carried forward — so its reality is independently attested, not inferred from the
+
+supernova.
+
+
+
+This follows from Postulate 1 together with the reality of the event. It does not require the
+
+supernova’s light, and it is not something the light could have established.
+
+
+
+E.5.2 Which Earth-Stage It Was Requires the Foliation
+
+
+
+What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
+
+cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
+
+pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
+
+subtraction, and the subtraction requires a slicing.
+
+
+
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+
+and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
+
+nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
+
+division drawn above.
+
+
+
+CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
+
+cosmological time fixes which stages are co-present, and in our universe it approximately coincides
+
+with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
+
+does not select the foliation, and it could not. Presenting it as doing so would invite a
+
+circularity objection against something the framework already supplies independently.
+
+
+
+E.5.3 The Placement
+
+
+
+The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
+
+approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
+
+peculiar velocity and the relevant gravitational potential differences are small; cosmological time
+
+is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
+
+
+
+One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
+
+a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
+
+is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
+
+asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
+
+to, and that is a claim about the foliation. The figure also carries an observational spread of a
+
+few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova (Panagia
+
+1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc (Pietrzyński et al.
+
+2019), corresponds to about 162,000 light-years. None of the argument turns on which value is
+
+correct.
+
+
+
+The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
+
+relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
+
+subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
+
+and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
+
+which CTGP points, not a coincidence.
+
+
+
+It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
+
+terrestrial history falling well within the span of anatomically modern humans in Africa. This is
+
+co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
+
+synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+
+generative stage.
+
+
+
+E.6 Against Retrofitting
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+
+detection was constrained by conditions at the source stage, whose consequences propagated through
+
+an unbroken chain of lawful transformations, with no point at which the chain could have been
+
+inserted after the fact. The present inherited the causal consequences of the past; it did not
+
+author them.
+
+
+
+E.7 What SN1987A Bears On
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Claim                                        | Does SN1987A bear on it?
+
+---------------------------------------------+------------------------------------------------------
+
+“Only the local now is real”                 | Yes. A reconstructible distant event with a
+
+                                             | determinate σ-placement is incompatible with a purely
+
+                                             | local-bubble ontology.
+
+
+
+“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+
+
+
+“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
+
+                                             | low value.
+
+
+
+“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
+
+                                             | cross-validating given a foliation; the case cannot
+
+                                             | select the foliation.
+
+
+
+“The block universe is false”                | No. Nothing here discriminates between CTGP and
+
+                                             | eternalism.
+
+
+
+Table E.2. The bearing of SN1987A on claims about time and co-presence.
+
+
+
+E.8 Summary
+
+~~~~~~~~~~~
+
+
+
+Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
+
+fact constituted by its detection. It emitted multiple messengers according to local physics at that
+
+stage; those messengers propagated as present-state configurations through every intervening stage;
 
 and their present organization is structured enough that the source stage can be reconstructed from
 
@@ -127,289 +365,3 @@ state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s =
 in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
 
 0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
-
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
-
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
-
-p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
-
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
-
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
-
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
-
-centered at separation d. Analytical results are proved in the text; the script checks them
-
-numerically to double-precision tolerance.
-
-
-
-# Numerical checks for the Z_N three-particle QRF model with
-
-# flash-type stochastic collapse (companion to Parts V–X of
-
-# "Cosmic-Time Generative Presentism").
-
-import itertools
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-N = 5                      # sites on the ring Z_N
-
-lam = 0.6                  # hit probability per stage
-
-s = 0.8                    # flash width (in lattice units)
-
-Jhop, g, tau = 0.7, 0.9, 0.5
-
-rng = np.random.default_rng(7)
-
-
-
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
-
-def ridx(x, y): return (x % N) * N + (y % N)
-
-D, d2 = N**3, N**2
-
-
-
-# global translation U_g and projector onto the invariant (physical) sector
-
-def U(gg):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
-
-    return M
-
-Pi = sum(U(gg) for gg in range(N)) / N
-
-
-
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
-
-def J(frame):
-
-    M = np.zeros((D, d2))
-
-    for f in range(N):
-
-        for x, y in itertools.product(range(N), repeat=2):
-
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
-
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
-
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
-
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
-
-    return M
-
-JA, JB, JC = J('A'), J('B'), J('C')
-
-for M in (JA, JB, JC):
-
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
-
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
-
-perm = np.zeros((d2, d2))
-
-for x, y in itertools.product(range(N), repeat=2):
-
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
-
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
-
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
-
-
-
-# invariant generators: hopping + relational potential, and relational flashes
-
-def shift(i):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        t = [a, b, c]; t2 = list(t); t2[i] += 1
-
-        M[idx(*t2), idx(*t)] = 1
-
-    return M
-
-def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
-
-    M = np.zeros((D, D))
-
-    for t in itertools.product(range(N), repeat=3):
-
-        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
-
-    return M
-
-pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
-
-H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
-
-    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
-
-W = expm(-1j*tau*H)
-
-def wfun(r, width):
-
-    dist = np.minimum(r % N, (-r) % N)
-
-    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
-
-def kraus(width, lam_=lam):
-
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
-
-    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
-
-    for (i, j) in pairs:
-
-        for dd in range(N):
-
-            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
-
-                                                for r in range(N))
-
-    return F
-
-F = kraus(s)
-
-comp = sum(K.conj().T @ K for K in F.values())
-
-inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
-
-print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
-
-
-
-red = lambda O, JF: JF.T @ O @ JF
-
-WA, WB = red(W, JA), red(W, JB)
-
-FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
-
-ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
-
-     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
-
-print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
-
-
-
-# exhaustive record distribution over n stages, frame A vs frame B vs neutral
-
-def record_dist(psi0, Wm, Fm, n):
-
-    out = {}
-
-    def rec(psi, hist, p):
-
-        if len(hist) == n: out[hist] = (p, psi); return
-
-        phi = Wm @ psi
-
-        for k, K in Fm.items():
-
-            v = K @ phi; q = np.vdot(v, v).real
-
-            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
-
-    rec(psi0, (), 1.0); return out
-
-phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
-
-n = 3
-
-dA = record_dist(phiA0, WA, FA, n)
-
-dB = record_dist(V_AB @ phiA0, WB, FB, n)
-
-dN = record_dist(JA @ phiA0, W, F, n)
-
-maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
-
-maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
-
-maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
-
-print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
-
-      f"max |p_A-p_neutral| = {maxdpN:.2e}")
-
-print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
-
-      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
-
-
-
-# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
-
-dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
-
-tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
-
-print(f"5. naive same-form frame-B rule: total-variation distance "
-
-      f"from correct record measure = {tv:.3f}")
-
-
-
-# non-injectivity: same present state, different histories (sharp flashes, no hopping)
-
-Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
-
-Wd = red(expm(-1j*tau*Hd), JA)
-
-Fs = {k: red(K, JA) for k, K in kraus(0).items()}
-
-def run(psi, hist):
-
-    for k in hist:
-
-        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
-
-    return psi
-
-h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
-
-s1, s2 = run(phiA0, h1), run(phiA0, h2)
-
-print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
-
-
-
-# frame-relative product state becomes entangled in the other frame
-
-def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
-
-prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
-
-def ent(v):
-
-    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
-
-    return -(sv*np.log2(sv)).sum()
-
-print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
-
-      f"frame B {ent(V_AB @ prodA):.3f} bits")
-
-

@@ -1,6 +1,184 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 68 (1,797 words)
+Part 37 of 69 (1,790 words)
+
+almost surely has no point at t. Such records are admitted so that the profile at time t is defined
+
+for every record, with right-continuous states, and so that the profiles of a single trajectory are
+
+nested at all times; no probabilistic statement depends on them. Since every result in this section
+
+is proved pointwise for all admissible records, it holds in particular almost surely. The
+
+conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
+
+record, which is a version of the conditional distribution; any other version agrees with it almost
+
+surely.
+
+
+
+Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) : ω ∈
+
+𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
+
+event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
+
+times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
+
+none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
+
+record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
+
+proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t
+
+≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then
+
+ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
+
+
+
+Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
+
+admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
+
+anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =
+
+p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t. Restriction preserves
+
+the event propositions with times up to t and the states at all times before t, so every element of
+
+L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the state proposition at
+
+time t, which is why the inclusion can be strict. □
+
+
+
+Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
+
+S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
+
+in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
+
+events and the corresponding jump operators.
+
+
+
+Proof. Definition 9.3, applied from time s rather than time 0. □
+
+
+
+Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous
+
+time: any earlier time s, together with the events since s, suffices.
+
+
+
+Proposition 9.9 (Dynamical idleness in continuous time). For t < t′, the conditional law of the
+
+record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is e^{−Λ(t′
+
+− t)} ‖J_{kᵣ} e^{−iH(tᵣ − tᵣ₋₁)} ⋯ J_{kₘ₊₁} e^{−iH(tₘ₊₁ − t)} Ψ_t‖², where (t_{m+1}, k_{m+1}), …,
+
+(t_r, k_r) are the events in (t, t′].
+
+
+
+Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0
+
+to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B Ψ_0‖² = ‖A Ψ_t‖²
+
+‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The density on [0, t′]
+
+therefore factorizes into the density on [0, t] and the stated factor, which depends on the past
+
+only through Ψ_t. □
+
+
+
+Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,
+
+let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps Had(s,
+
+[Ψ]) to Had(s, [R_A Ψ]) and Had(s, k) to Had(s, k, E^A_k). Then:
+
+
+
+    (a) For every record ω, the densities computed in frame A, in frame B, and in the neutral
+
+    description coincide, so the sets 𝒜_t of admissible records coincide in all frames.
+
+
+
+    (b) Along every ω ∈ 𝒜_t, the frame states satisfy [R_B Ψ_s(ω)] = [V_{A→B} R_A Ψ_s(ω)] for all s
+
+    ∈ [0, t].
+
+
+
+    (c) Criterion 5.5, with stage replaced by time, Theorem 5.6, and Proposition 5.8 hold for
+
+    continuous-time descriptions, and if the descriptions of two frames correspond at time 0, the
+
+    descriptions generated from them correspond at every later time along every admissible record.
+
+
+
+    (d) Truth preservation (Theorem 5.16) and no revision across frames (Proposition 5.17) hold at
+
+    every time.
+
+
+
+Proof. (a) By Lemma 3.7, R_A J_k = J^A_k R_A and R_A e^{−iHs} = e^{−iHᴬ s} R_A on H_{phys}. Hence
+
+the frame-A unnormalized vector of Proposition 9.4, applied to R_A Ψ_0, equals R_A applied to the
+
+neutral one, and its norm is the same because R_A is unitary; likewise for frame B. (b) The same
+
+identities show that the frame-A state at time s is proportional to R_A Ψ_s(ω), and R_B = V_{A→B}
+
+R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the unitarity of the
+
+reductions and the bijectivity of the translations, both of which hold here; preservation of
+
+correspondence follows from (a) and (b), because both frames add, at each time, the translations of
+
+the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17 carry over
+
+verbatim, using (c) and the nesting in Theorem 9.7. □
+
+
+
+The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B
+
+with common random numbers: the 1,158 events, and their times, were identical in the two frames, and
+
+the final states were related by V_{A→B} to machine precision.
+
+
+
+The resulting picture matches CTGP’s description of generation: continuous generative progression of
+
+the present state, punctuated by discrete primitive events, with each moment’s state and each event
+
+becoming part of the past-tensed profile.
+
+
+
+Q9.4 What Is Postulated: The Identification of t With Cosmic Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The continuous parameter t in Definition 9.1 is the time variable of a non-relativistic dynamics.
+
+Identifying it with CTGP’s generation parameter σ, which in the emergent geometric regime is the
+
+cosmological time function (Parts I–IV, §6), is a postulate of the application, not a result.
+
+Nothing in the model derives cosmic time. What the model shows is conditional: if the generation
 
 parameter is a global time with respect to which the present state is generated by a law of this
 
@@ -135,245 +313,3 @@ probabilities over possible events; after it there is one realized event and its
 matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
 
 than merely unknown. Under Postulate 6 the same holds: the branch domains for the alternatives of a
-
-transition are generated only when that transition is generated, so no later stage of any domain
-
-exists before it is generated.
-
-
-
-Q10.4 No Relative Facts
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem
-
-5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and
-
-relational quantities, which CTGP does not reject (§2.3). Under Postulate 6, a fact that holds in
-
-one branch domain and fails in another is not a relative fact either: it is an absolute fact about
-
-each of two numerically distinct regions of the branching spacetime (Parts I–IV, §10.5).
-
-
-
-====================================================================================================
-
-PART VIII. Evaluation
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q11. What CTGP Adds Beyond QRF Covariance
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive
-
-constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached
-
-historical truth profile. It does. The test of whether a commitment adds content is whether it
-
-excludes some model that satisfies everything else. Each of the following commitments passes that
-
-test.
-
-
-
-CTGP commitment                 | Formal content in this          | Excludes
-
-                                | framework                       |
-
---------------------------------+---------------------------------+---------------------------------
-
-Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not
-
-                                | present physical states; Cor.   | carried by the present state
-
-                                | 4.10, Cor. 5.14                 | (Example 11.3)
-
-
-
-Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all
-
-                                | transition within each branch   | outcomes are realized in one
-
-                                | domain; Theorem 4.8(a)          | state on a single stage
-
-
-
-Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
-
-(C-d)                           | under all frame changes; Prop.  | frame-relative facts
-
-                                | 5.2, Thm 5.16                   |
-
-
-
-No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
-
-                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
-
-
-
-Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
-
-                                | invariant under frame changes;  | order at the level of stages
-
-                                | Prop. 10.1                      |
-
-
-
-Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
-
-                                | accurate; Theorem 4.8, Prop.    | the law
-
-                                | 4.11                            |
-
-
-
-Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
-
-
-
-Generability needs the most care, because a law that looks future-dependent may have an equivalent
-
-forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
-
-against generability only if no empirically equivalent generable formulation exists. Three cases
-
-must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
-
-boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
-
-admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
-
-the third by Example 11.3.
-
-
-
-Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and n ≥
-
-1 a stage with Pr(k_n = E | Ψ_{σ₀}) > 0. For m < n define h_m(Ψ) as the probability that k_n = E
-
-given state Ψ at stage σ_m, computed from the kernel K. The measure over histories conditioned on
-
-k_n = E is generated forward by the stage-dependent kernel
-
-
-
-        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m < n−1,
-
-
-
-        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),
-
-
-
-where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in
-
-the present state at each stage, and it is frame-covariant.
-
-
-
-Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to
-
-Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ₀}), which is the conditioned probability of the
-
-history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame
-
-covariance holds because K and the h_m are computed from frame-independent probabilities (Theorem
-
-5.12). □
-
-
-
-The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the
-
-conditioned measure over all three-stage histories.
-
-
-
-Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and
-
-the event E = (B, C, 0) at stage σ_n.
-
-
-
-    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical
-
-    later event. It imposes nothing on the world and is not excluded.
-
-
-
-    (ii) As a fundamental final-boundary requirement, the theory would consist of the ring dynamics
-
-    together with the stipulation that E occurs at σ_n, imposed as an independent input. The forward
-
-    kernel K^h of Proposition 11.1 exists, but its definition refers to E and n, which are data
-
-    about a later stage. A law of this kind is precisely a final condition imposed as an independent
-
-    input to fix earlier states, which Parts I–IV (§12.2) identifies as incompatible with
-
-    presentism.
-
-
-
-    (iii) If K^h_m is instead posited directly as a stage-dependent law, with no reference to E, it
-
-    is generable, and CTGP does not exclude it.
-
-
-
-Since (ii) and (iii) are empirically equivalent, CTGP’s own criterion does not count finite-stage
-
-future conditioning in this model as a genuine failure of generability: an equivalent forward
-
-formulation exists. What CTGP rejects in case (ii) is the claim that the boundary condition is a
-
-fundamental input, not the probability measure that results. Conditioning is therefore not the right
-
-test case. A genuine failure must be one for which no forward formulation on the admissible present
-
-physical states exists.
-
-
-
-Example 11.3 (A QRF-covariant, history-dependent law). Fix the physical state space H_{phys} of Part
-
-VII and a width s ≥ 0, where s = 0 denotes the sharp limit. Besides the flash instrument {F_k} of
-
-§7.2, which chooses each pair with weight 1/3, let {F″_k} be the instrument with the same flashes
-
-but pair weights q_{AB} = 1/2, q_{AC} = q_{BC} = 1/4:
-
-
-
-        F″_∅ = √(1−λ) · 1,     F″_{(i,j,d)} = √(λ q_{ij}) · Σ_r √(w(r−d)) P_{ij}(r).
-
-
-
-Completeness holds because the weights sum to 1. Define a law that applies {F_k} at the first
-
-transition and, at every later transition, applies {F_k} if the first event was a flash on the pair
-
-(A, B), and {F″_k} otherwise. Both instruments are invariant and the rule consults only an invariant
-
-event label, so the law is QRF-covariant; it is single-outcome; and each history carries a well-
-
-defined truth profile.
-
-
-
-The law is not generable on H_{phys} if two histories of the same length reach the same present ray
-
-while calling for different next-event distributions. Two versions of this claim should be

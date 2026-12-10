@@ -1,6 +1,290 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 58 of 62 (1,798 words)
+Part 58 of 63 (1,794 words)
+
+    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
+
+tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)
+
+                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()
+
+print(f"12a. finite width: both branches end at the same ray "
+
+      f"(|<end|Phi>| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),")
+
+print(f"     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; "
+
+      f"next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})")
+
+# (b) sharp flashes, J = 0, one fixed initial state
+
+Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}
+
+Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}
+
+w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))
+
+e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)
+
+tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()
+
+print(f"12b. sharp, fixed initial state: same present ray: "
+
+      f"{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};")
+
+print(f"     next-event total variation = {tv_b:.4f}")
+
+
+
+# ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform
+
+E, nT = (1, 2, 0), 3
+
+def h(psi, m):                                          # Pr(event E at stage nT | psi at m)
+
+    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2
+
+    tot = 0.0
+
+    for k in F:
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
+
+        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
+
+    return tot
+
+cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
+
+Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
+
+def doob(hist):
+
+    psi, p_ = phiA0.copy(), 1.0
+
+    for m, k in enumerate(hist):
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
+
+        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
+
+        p_ *= q*hn/h(psi, m); psi = nxt
+
+    return p_
+
+dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
+
+print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
+
+      f"max diff = {dmax:.1e}")
+
+
+
+# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
+
+rq = np.random.default_rng(2026)
+
+nq = 6
+
+slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
+
+def qubits(x): return {slots[x][1], slots[x][1] + 1}
+
+direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
+
+          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
+
+prec = set(direct)
+
+while True:                                             # transitive closure
+
+    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
+
+    if not new: break
+
+    prec |= new
+
+def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
+
+    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
+
+    return [Q[0:4, :], Q[4:8, :]]
+
+def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
+
+instr = {x: rand_instr(rq) for x in range(len(slots))}
+
+psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)
+
+def lin_ext(r):
+
+    left, order = set(range(len(slots))), []
+
+    while left:
+
+        ready = [x for x in left if not any((y, x) in prec for y in left)]
+
+        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
+
+    return tuple(order)
+
+def joint(order, ins, where=None):
+
+    where = where or {x: slots[x][1] for x in range(len(slots))}
+
+    out = {}
+
+    for outs in itertools.product((0, 1), repeat=len(slots)):
+
+        v = psi_c.copy()
+
+        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
+
+        out[outs] = v
+
+    return out
+
+def all_ext(left, prefix):
+
+    if not left: yield tuple(prefix); return
+
+    for x in sorted(left):
+
+        if not any((y, x) in prec for y in left):
+
+            yield from all_ext(left - {x}, prefix + [x])
+
+exts = set(all_ext(set(range(len(slots))), []))
+
+ref = joint(next(iter(exts)), instr)
+
+dp, ds = 0.0, 0.0
+
+for e in exts:
+
+    jj = joint(e, instr)
+
+    for o in ref:
+
+        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
+
+        dp = max(dp, abs(pa - pb))
+
+        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))
+
+print(f"14. causally local instruments: all {len(exts)} foliations (linear extensions), "
+
+      f"{len(ref)} outcome histories;")
+
+print(f"    max |p - p'| = {dp:.1e}, max state deviation = {ds:.1e}")
+
+# no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change
+
+X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}
+
+def marg(ins):
+
+    jj = joint(next(iter(exts)), ins); m = np.zeros(2)
+
+    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real
+
+    return m
+
+m0 = marg(instr); worst = 0.0
+
+for y in set(range(len(slots))) - past:
+
+    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())
+
+print(f"    instruments changed outside the predecessor set of slot {X}: "
+
+      f"max change = {worst:.1e}")
+
+# consistency on nested order ideals: law on I computed from instruments in I alone
+
+I_ideal = sorted(past)
+
+devI = 0.0
+
+full = joint(next(iter(exts)), instr)
+
+for oI in itertools.product((0, 1), repeat=len(I_ideal)):
+
+    v = psi_c.copy()
+
+    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v
+
+    pI = np.vdot(v, v).real
+
+    pm = sum(np.vdot(w, w).real for o, w in full.items()
+
+             if tuple(o[x] for x in I_ideal) == oI)
+
+    devI = max(devI, abs(pI - pm))
+
+print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
+
+      f"max diff = {devI:.1e}")
+
+# counterexample: two 'spacelike' slots acting on overlapping qubits
+
+where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
+
+o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
+
+j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
+
+tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
+
+print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
+
+
+
+# ---- 15. equal ensembles, different realized-history measures (two unravellings)
+
+plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
+
+I1 = [np.diag([1, 0]), np.diag([0, 1])]
+
+I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
+
+Xm = [np.outer(plus, plus), np.outer(minus, minus)]
+
+rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
+
+rho = rho @ rho.conj().T; rho /= np.trace(rho)
+
+ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
+
+same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
+
+def jd(I):
+
+    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
+
+J1, J2 = jd(I1), jd(I2)
+
+def mi(Jm):
+
+    pa, pb = Jm.sum(1), Jm.sum(0)
+
+    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
+
+               if Jm[i, j] > 1e-15)
+
+print(f"15. same channel: {same_channel}; joint law of (first event, later X outcome):")
+
+print(f"    {J1.round(3).tolist()} vs {J2.round(3).tolist()};")
+
+print(f"    mutual information {mi(J1):.3f} vs {mi(J2):.3f} bits")
+
+
+
+# ---- 16. imperfect quantum clocks: identity of events vs clock-relative timing
+
+Mc, th = 32, 0.9
+
+Sc = np.roll(np.eye(Mc), 1, axis=0)
 
 Uc = Sc @ expm(-1j*th*(Sc + Sc.T))
 
@@ -189,251 +473,3 @@ Output:
 3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
 
 4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17
-
-   max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
-
-5. naive same-form frame-B rule: total-variation distance from correct record measure = 0.180
-
-6. records [(0, 1, 1), (0, 2, 3)] vs [(0, 2, 3), (0, 1, 1)] -> same present ray: True
-
-7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
-
-8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
-
-9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
-
-   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
-
-10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
-
-    minimum error probability for telling that pair apart (Helstrom) = 0.414
-
-11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
-
-    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
-
-12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
-
-     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
-
-12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
-
-     next-event total variation = 0.1000
-
-13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
-
-14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
-
-    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
-
-    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
-
-    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
-
-    non-commuting 'spacelike' pair: total variation between orders = 0.165
-
-15. same channel: True; joint law of (first event, later X outcome):
-
-    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
-
-    mutual information 0.000 vs 1.000 bits
-
-16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
-
-    P(backward) = 0.104042655, P(no advance) = 0.338161965;
-
-    infinite-lattice Bessel values 0.104042655, 0.338161965
-
-    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
-
-    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
-
-    superposed counter: reading at stage n is n or n+4, each with probability 0.5
-
-17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
-
-    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
-
-    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
-
-    cutoff 40 vs 50: max change = 8.8e-08
-
-18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
-
-    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
-
-18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
-
-    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
-
-Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
-
-Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QC. Verification of the Collapse and Two-Clock Results
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
-
-the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
-
-confirm the analytical results in specific instances and guard against sign and ordering errors.
-
-They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
-
-for each check, the quantity computed, the identity tested, the result, and the analytical argument
-
-that establishes the identity.
-
-
-
-Item  | Quantity and identity tested     | Result                            | Proved in
-
-------+----------------------------------+-----------------------------------+----------------------
-
-C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
-
-      | integral and kick mixture vs     | 10⁻¹⁶                             |
-
-      | exp(−(a − a′)²/(8σ²))            |                                   |
-
-
-
-C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
-
-      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
-
-      | ground state and in a random     |                                   |
-
-      | state                            |                                   |
-
-
-
-C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
-
-      | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
-
-      | and in a random state            |                                   |
-
-
-
-C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
-
-      | vs Fourier formula               |                                   |
-
-
-
-C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
-
-      | ΔP timelike                      |                                   |
-
-
-
-C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
-
-      | and variance both equal to λ ×   |                                   |
-
-      | area = 96                        |                                   |
-
-
-
-C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
-
-      | against the cell bound           |                                   |
-
-
-
-C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
-
-      | extensions, 300 admissible       |                                   |
-
-      | configurations                   |                                   |
-
-
-
-C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
-
-      | laws: across linear extensions;  |                                   |
-
-      | vs closed-form characteristic    |                                   |
-
-      | function                         |                                   |
-
-
-
-C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
-
-      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
-
-      | two orders; unread channels in   |                                   |
-
-      | either order give the same state |                                   |
-
-
-
-C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
-
-      | ordered by center time in two    |                                   |
-
-      | frames                           |                                   |
-
-
-
-C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
-
-      | extension of the causal order,   |                                   |
-
-      | 300 admissible configurations    |                                   |
-
-
-
-C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
-
-      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
-
-      | configuration: target law with   |                                   |
-
-      | and without a causally separated |                                   |
-
-      | kick, collapse, or Lüders        |                                   |
-
-      | instrument; Lüders negative      |                                   |
-
-      | control                          |                                   |
-
-
-
-C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
-
-      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
-
-      | coupling along two foliations,   |                                   |
-
-      | and its approach to Γ            |                                   |
-
-
-
-C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
-
-      | pair: characteristic function vs |                                   |
-
-      | closed form, with and without    |                                   |
-
-      | the pre-chirp                    |                                   |
-
-
-
-C4(c) | Unread field channel vs two      | 1.7 × 10⁻¹⁴                       | Prop. 13.31(c)
-
-      | unread Gaussian collapses        |                                   |
-
-
-
-C4(d) | One-way pair: pointers vs        | 1.8 × 10⁻¹³; variances differ by  | Prop. 13.31(d)

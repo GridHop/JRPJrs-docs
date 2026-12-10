@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 68 (1,792 words)
+Part 12 of 69 (1,788 words)
+
+one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
+
+what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
+
+presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
+
+successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
+
+
+
+[FIGURE: Figure 4]
+
+  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
+
+  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
+
+  generation.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+8. ADM Decomposition and Hypersurface Dynamics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
+
+h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
+
+
+
+        g_{μν} → (h_{ij}, N, N^i)
+
+
+
+        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
+
+The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
+
+an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
+
+to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
+
+cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
+
+where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
+
+instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
 
 Because the field equations are covariant, the development they determine does not depend on the
 
@@ -299,53 +353,3 @@ The logical chain that establishes this is as follows:
 
 
 CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
-
-cosmological foliation as an emergent feature of the geometry that the large-scale matter
-
-distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
-
-physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
-
-ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
-
-physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
-
-analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
-
-filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
-
-large scales, the CMB rest frame.
-
-
-
-9.4 Cosmological Simultaneity and Relativistic Locality
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP distinguishes three senses of “present” that are often conflated in objections to the
-
-framework.
-
-
-
-    Local physical present: what an observer experiences at their worldline. This is the
-
-    phenomenological present, dependent on local physical processes and subject to the usual
-
-    relativistic effects of time dilation and gravitational redshift. The local present is the
-
-    observer’s own portion of the ontological present, not a separate present.
-
-
-
-    Cosmological present: the current level set of cosmological time τ. The foliation by these level
-
-    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
-
-    shapes that geometry through the Einstein equations, and so shapes the foliation without
-
-    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
-
-    is a physically grounded quantity, not an observer-dependent one: any observer can in principle

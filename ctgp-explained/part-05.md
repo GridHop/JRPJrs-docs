@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 62 (1,796 words)
+Part 05 of 63 (1,790 words)
+
+universe has the property *having been, at stage σ′, such that p*. These properties are primitive.
+
+They are not grounded in any further fact, whether a present record or an existing past stage, since
 
 no past stage exists to ground them. Nor are they records. Records are categorical physical
 
@@ -281,11 +285,3 @@ yet exist as a continuum approximation.
 Together these postulates define a model in which spacetime is not a static four-dimensional block
 
 but a dynamically generated causal structure whose present boundary advances through cosmological
-
-time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
-
-structure required for the existence of physical succession is the σ field and its constraint
-
-equations. All additional physical laws are effective or emergent within this hierarchy.
-
-

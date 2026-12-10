@@ -1,6 +1,234 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 62 (1,787 words)
+Part 30 of 63 (1,788 words)
+
+Q6.2 Frames and Frame Changes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
+
+uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
+
+
+
+        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
+
+
+
+        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
+
+
+
+By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
+
+
+
+        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
+
+
+
+The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
+
+−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
+
+
+
+Q6.3 A Worked Example of Frame-Relative Form
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let the frame-A description be
+
+
+
+        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
+
+
+
+Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
+
+separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
+
+Applying V_{A→B} gives
+
+
+
+        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
+
+
+
+so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
+
+one bit of entanglement.
+
+
+
+Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
+
+0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
+
+determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
+
+correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
+
+it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
+
+determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
+
+from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
+
+Proposition 5.2 requires, even though one frame represents the situation as a product state and the
+
+other as an entangled state.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q7. Dynamics: Relational Flashes
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q7.1 Deterministic Part
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
+
+configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
+
+Define
+
+
+
+        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
+
+
+
+        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
+
+
+
+Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
+
+P_{ij}(r) depends only on a separation. So H and W are invariant.
+
+
+
+Q7.2 The Flash Instrument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
+
+
+
+        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
+
+
+
+where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
+
+stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
+
+with Kraus operators
+
+
+
+        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
+
+
+
+Event (i, j, d) is a relational flash: an objective event centered on the separation d between
+
+particles i and j. Completeness holds because Σ_d w(r−d) = 1 for every r, so Σ_d F_{(i,j,d)}†
+
+F_{(i,j,d)} = (λ/3) · 1 for each pair, and the three pairs together with F_∅ sum to the identity.
+
+Every F_k is invariant, since it is a function of separations. Because w(r) > 0 for every r and λ <
+
+1, every F_k is invertible, so Proposition 4.12 applies. The sharp limit s → 0 gives w(r) = δ_{r,0},
+
+in which a flash projects exactly onto separation d and is no longer invertible.
+
+
+
+Q7.3 Frame Forms
+
+~~~~~~~~~~~~~~~~
+
+
+
+In frame A the relational projectors take the forms P_{AB}(r) → [x = r], P_{AC}(r) → [y = r],
+
+P_{BC}(r) → [y − x = r]; in frame B they become [u = −r], [v − u = r], [v = r]. Appendix A lists all
+
+three frames. Hopping of the frame particle itself appears as a joint shift of all relative
+
+coordinates: in frame A, moving A one site to the right lowers both x and y by one. This is how
+
+“motion of the reference frame” appears inside the frame’s own description. By Lemma 3.7, each of
+
+these forms is the conjugate of the others by the appropriate V, so the frame-relative laws satisfy
+
+Definition 5.11.
+
+
+
+Q7.4 Why the Flashes Must Be Relational
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Suppose one tried to use an absolute collapse operator, for example the projector P_{abs} onto “C is
+
+at site 0”. P_{abs} is not invariant. Applied to any Ψ ∈ H_{phys}, it produces a vector supported on
+
+configurations with c = 0, and its translation-averaged part has squared norm only 1/N of the total,
+
+because the N translates of that support are mutually orthogonal and only the untranslated term
+
+contributes. Hence
+
+
+
+        ‖(1 − Π) P_{abs} Ψ‖ / ‖P_{abs} Ψ‖ = √(1 − 1/N)
+
+
+
+for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
+
+state lies outside the physical space, so an absolute collapse operator does not carry physical
+
+states to physical states.
+
+
+
+The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
+
+into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
+
+with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
+
+physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
+
+be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
+
+invariant, relational operator does.
+
+
 
 Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
 
@@ -165,185 +393,3 @@ Q8.4 Numerical Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-The claims above were checked numerically with N = 5, λ = 0.6, s = 0.8, J = 0.7, g = 0.9, and τ =
-
-0.5 (and, for the continuous-time model of §9, hit rate Λ = 1.2 and total time T = 5), using a
-
-random initial frame-A state; the checks of Theorem 13.4, Proposition 13.2, and Proposition 14.2 use
-
-the separate settings stated in Appendix B. The checks of §§13.8–13.11 and §14.5 are reported
-
-separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
-
-specific instance and guard against sign and ordering errors; they are not independent proofs.
-
-Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
-
-precision arithmetic. The script, its output, the software versions, and the random seeds are in
-
-Appendix B.
-
-
-
-Check                                          | Status      | Result
-
------------------------------------------------+-------------+--------------------------------------
-
-R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
-
-V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
-
-Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
-
-Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
-
-V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
-
-Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
-
-Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
-
-States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
-
-Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
-
-Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
-
-Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
-
-Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
-
-Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
-
-Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
-
-Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
-
-History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
-
-History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
-
-Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
-
-Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
-
-No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
-
-Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
-
-Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
-
-Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
-
-Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
-
-Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
-
-Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
-
-Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
-
-
-
-Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
-
-result that each check instantiates.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q9. Continuous-Time Embedding and the Status of Generative Stages
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q9.1 The Question
-
-~~~~~~~~~~~~~~~~~
-
-
-
-CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
-
-stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
-
-selected stages of a continuous process, but it does not by itself establish compatibility with a
-
-continuous generative ontology. This section gives a continuous-time version of the model, proves
-
-that it has the properties of Part VI, and states precisely what remains a postulate.
-
-
-
-Q9.2 A Relational Jump Process
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
-
-§7.1, let Λ > 0 be a hit rate, and define jump operators
-
-
-
-        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
-
-
-
-The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
-
-the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability ‖J_k
-
-ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
-
-
-
-This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
-
-proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2) Σ_k J_k†
-
-J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
-
-a uniform decay of norm, and the hit times are independent of the state. This is precisely the
-
-structure of the original GRW model, here with relational jump operators.
-
-
-
-Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
-
-a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
-
-surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
-
-(iii) Its ensemble average ρ(t) obeys the Lindblad equation
-
-
-
-        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
-
-
-
-which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
-
-processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
-
-every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
-
-ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
-
-
-
-Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
-
-construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
-
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k

@@ -1,6 +1,10 @@
 # Info
 
-Part 19 of 24 (1,793 words)
+Part 19 of 24 (1,796 words)
+
+This does not mean intent is irrelevant. Intent, motive, knowledge, recklessness, fear, and similar
+
+mental states can still matter when evaluating conduct. However, they should be considered only
 
 insofar as they are “evidenced by or inferred from” observable conduct and circumstances, rather
 
@@ -262,80 +266,48 @@ accountable for what they are responsible for.
 
 
 
-“Experience is dynamic/‘non-stop temporally unfolding flow’. Staticness can’t produce/constitute
+“Eternalism (the block-universe view) sounds paradoxical when it’s described as claiming that past,
 
-something dynamic. A continuous geometric curve isn’t the same as lived flow”, correct? Can block
+present, and future all exist simultaneously. ‘Simultaneously’ means ‘at the same time,’ but past,
 
-universe’s 4D static block produce dynamic experience?
+present, and future are different times, so that description makes eternalism sound like it’s saying
 
-
-
-“Staticness = paused (e.g., paused movie/flow). Paused doesn’t = activity. ‘A portfolio of static
-
-snapshots of mid-activity’ isn’t activity. ‘Related-to-each-other static snapshots’ doesn’t = being
-
-actual activity”, correct?
+all different times are the same exact time.” Isn’t that contradictory?
 
 
 
-Is a static pattern able to “do or be” functioning?
+Yes, that description would be contradictory, but it isn’t what eternalism claims. Eternalism (or
+
+the “block universe” view) holds that all times exist tenselessly; it does not claim that past,
+
+present, and future exist simultaneously.
 
 
 
-Does the block universe explain why we experience temporal passage if it’s an illusion, and why that
+Eternalists such as Quine, Smart, Mellor, and Sider hold that all times exist tenselessly. The
 
-illusion has the specific character it does?
+“exists” in “the year 1800 exists” isn’t “exists now” or “exists at some shared moment.” It works
 
+like the “exists” in “there exists a prime between 10 and 12,” or like “Paris exists” said by
 
+someone in London: Paris isn’t here, but it’s still part of the world. On this view, 1800 isn’t now,
 
-Does the block universe explain “If all of a person’s brain states exist equally (as in the block
+but it’s still part of reality, located at its own time just as Paris is located at its own place.
 
-universe), why is one particular state the one currently experienced, instead of another—or instead
+The analogy doesn’t establish that time and space are metaphysically identical; it illustrates a
 
-of ‘multiple or all’ of them simultaneously?”?
+structural similarity between spatial and temporal relations. Likewise, the prime-number example
 
+illustrates an unrestricted “there exists,” but mathematical existence and concrete existence in
 
+space and time are philosophically distinguishable. So an argument that eternalism says “different
 
-Appendix D.
-
-
-
-Two analytically distinct levels are kept separate here. Appendix D extends temporal ontology into
-
-the domain of mind and experience. This extension is motivated by the core hypothesis — Qualia is
-
-naturally located in the Present — but it is not a prerequisite for the core temporal ontology, and
-
-its conclusions do not feed back into it. The discussion of conscious temporal experience throughout
-
-this appendix is intended as phenomenological motivation for the framework rather than as empirical
-
-evidence for it.
+times are the same time” misses the view, and eternalists will simply say that isn’t their position.
 
 
 
-D.1 Qualia Ontology:
+Physics agrees on this point. In relativity, events along a single history, such as a person’s birth
 
+and that person’s death, are never simultaneous in any reference frame, because one lies in the
 
-
-Qualia— the intrinsic, subjective character of experience — is located in the Present. The claim is
-
-that qualia are intrinsic to ongoing, physically instantiated processes in the present.
-
-
-
-Qualia are features of the present moment. They exist only as properties of processes that are
-
-actively unfolding in the present.
-
-
-
-Past brain states belong to the formal history M(σ). They were fully real when present, and their
-
-consequences persist as causal records in present neural structure, but they do not persist as
-
-qualia. The qualia associated with a past experience are not still ‘present’ in any ontologically
-
-loaded sense.
-
-
+other’s causal future. Relativity makes simultaneity depend on the reference frame only for events

@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 68 (1,794 words)
+Part 03 of 69 (1,800 words)
 
 that such mechanisms explain why an observer has the experience of passage, not whether passage is
 
@@ -318,16 +318,14 @@ generated present state together with its inherited causal structure, formally r
 
 
 
-An important clarification: the four-dimensional mathematical formalism of GR is neutral between the
+An important clarification: the four-dimensional mathematical formalism of GR is neutral among
 
-block universe and growing-block interpretations. The field equations G_{μν} = 8πG T_{μν} do not, by
+block-universe, growing-block, and presentist interpretations, including the generative presentism
 
-themselves, determine whether the solution represents a pre-existing structure or a generated one.
+of CTGP and BCTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether
 
-CTGP's claim is interpretive, not that the mathematics is wrong. What CTGP adds is a principled
+the solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive,
 
-reason — grounded in the initial-value structure and the phenomenological constraint — to prefer the
+not that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-
 
-generative reading over the static one.
-
-
+value structure and the phenomenological constraint — to prefer its generative reading over the

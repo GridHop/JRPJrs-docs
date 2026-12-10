@@ -1,6 +1,126 @@
 # Info
 
-Part 23 of 24 (1,793 words)
+Part 23 of 24 (1,785 words)
+
+too strong. Observation, evaluation, interpretation, deduction, and judgment are themselves
+
+cognitive processes. Under a strict reversal, those processes would not be experienced as
+
+constructive activities. The subject would not first receive information and then actively work on
+
+it. Rather, each instant would simply contain whatever conscious (if the “experiencing backwards
+
+(T1→T0)” setup even enables being conscious) content belongs to that instant’s brain state.
+
+
+
+Likewise, saying that the outcome arrives before the prediction is broadly correct, but the reverse
+
+experiencer may not even experience these as an “outcome” and a “prediction.” Those labels arise
+
+from relating multiple states across time. The reverse experiencer may lack access to the temporal
+
+organization needed to identify one state as the result of another.
+
+
+
+For the same reason, authorship would not merely become difficult; the ordinary experience of
+
+authorship could disappear altogether. Authorship normally involves experiencing oneself as
+
+contributing to the production of later states. In a reversed experiential sequence, later states
+
+are encountered first. The subject would not experience themselves as bringing them about.
+
+
+
+The same applies to evaluation. Evaluation is not simply hidden behind the outcome; evaluation
+
+itself is one of the states being traversed. The reverse experiencer would not necessarily
+
+experience evaluation as an activity occurring. They would merely pass through states that, from a
+
+forward-time description, correspond to stages of an evaluation process.
+
+
+
+Thus, a strict T1→T0 experiential stream would not merely make authorship and evaluation impossible
+
+in the ordinary sense. It would undermine the very appearance of cognitive activity as activity. The
+
+experiencer would not primarily be a thinker who receives outcomes before predictions. Rather, they
+
+would be a conscious (if the “experiencing backwards (T1→T0)” setup even enables being conscious)
+
+succession of already-formed experiential states, lacking the temporal structure required for
+
+learning, inference, evaluation, authorship, or even the recognition that such processes are absent.
+
+The notions of “outcome,” “prediction,” “knowledge gain,” “knowledge loss,” “evaluation,” and
+
+“authorship” would largely belong to an external description of the sequence rather than to what the
+
+experiencer could identify from within it.
+
+
+
+A computer embedded within the universe is generally not thought capable of perfectly simulating the
+
+complete state of the entire universe in order to predict the next instant. If the universe contains
+
+a finite amount of information, then any computer inside it is itself part of that information
+
+content and is constrained by the universe’s available resources. To store a complete copy of the
+
+universe’s state, the computer would need to represent every galaxy, star, particle, field
+
+configuration, and also itself. This creates a self-reference problem: the simulation would need to
+
+contain a simulated computer that contains a simulated simulation, and so on. Even if the self-
+
+reference issue is ignored, a computer occupying only a portion of the universe would generally have
+
+access to fewer informational resources than the universe as a whole, making it difficult or
+
+impossible to hold a perfect, full-fidelity copy of the entire universe’s state.
+
+
+
+Moreover, prediction is not the same thing as simulation. Physical laws can often be expressed
+
+compactly and used to predict aspects of future behavior without storing every detail of the current
+
+state, but a perfect prediction of the entire universe would still require complete state
+
+information, knowledge of the governing laws, and sufficient computational capacity. Even in a
+
+deterministic universe, this does not guarantee practical predictability. A perfect simulator would
+
+face the additional challenge of computing the future faster than the universe itself is already
+
+generating it, since the universe is effectively “performing” its own state transitions in real
+
+time. For these reasons—finite information capacity, self-reference, resource limitations,
+
+computational limits, and the possibility of chaotic sensitivity to initial conditions—many
+
+researchers conclude that a computer within the universe is unlikely to be capable of perfectly
+
+simulating the entire universe in order to infallibly predict every subsequent instant.
+
+
+
+If an ai is configured to have to always have/choose style via having to non-randomly select, on the
+
+fly and based on circumstances/context, any combination of any parts of any various predefined style
+
+templates, would that enable various “AIs and ai styles”?
+
+
+
+For conceptual/technical analysis on AI style control — dynamic, context-based, non-random selection
+
+and combination of predefined style templates/parts. It touches on prompting techniques, system
 
 design, style consistency in LLMs/generative AI, and enabling diverse “AI personalities” or outputs.
 
@@ -229,109 +349,3 @@ perspective, who-you-are, the seat of personality and memory. And there’s the 
 embodied person, mind and living body as one acting whole. Everyday language picks between them
 
 based on what kind of relation is being described. Relations of regard and identity often point at
-
-the narrow self. Relations of physical harm or location point at the wide self. Same word, selected
-
-by context.
-
-
-
-“If your severed left arm got pointed at, did you get pointed at?” No. Once detached, the arm is a
-
-former part of your body, not you. Nobody addresses a severed limb as the person. This shows the
-
-body is a part-having system - parts can leave - and losing one subtracts tissue, not self. You
-
-could lose the arm and lose zero self, which tells you “body” and “self” don’t share identity
-
-conditions.
-
-
-
-“If your right arm got stung by a bee, did you get stung?” Yes. Here the arm is still part of the
-
-embodied “me,” so the wide self is what’s referred to - the bee didn’t sting your perspective, it
-
-stung the embodied you, and that counts as you getting stung. Note the contrast with the severed
-
-arm: attachment and being part of the live whole is what makes the difference between “that’s me”
-
-and “that’s a former part of me.”
-
-
-
-“If you claim fondness of someone, is just their mind referred to?” It can depend - when you’re fond
-
-of someone, you can be, but aren’t limited to being, fond of who they are: their mind, character,
-
-perspective even able to be excluding being fond of their tissue. That’s why fondness survives them
-
-cutting their hair, aging, or losing a limb. The body isn’t always the target of the regard; the
-
-person-as-subject often is.
-
-
-
-“If 1 of your cells convulsed or died, did you convulse or die?” No - and this is the sharpest of
-
-the four, because it’s testing something different from the first three. A single cell is a sub-
-
-personal constituent. Its activity doesn’t automatically become true of the whole person. Cells die
-
-in you constantly and “you” don’t die; one cell convulsing doesn’t make “you” convulse. This reveals
-
-that being part of the body isn’t enough for something to be predicated of you - some part-events
-
-scale up to the person (the bee sting → “I got stung”) and some don’t (one cell dying → not “I
-
-died”). The difference is whether the event registers as a unified, whole-system event or stays
-
-isolated at the sub-personal level.
-
-
-
-Putting the four together, you get a gradient, not a single rule. The severed arm is no longer part
-
-of the self at all. The stung arm is part of the wide embodied self, and the harm scales to the
-
-whole. Fondness, at times, is the being fond of another’s narrow self, their mind. The dying cell is
-
-part of the body but too sub-personal to scale to “you” at all. So “self” isn’t ambiguous by
-
-accident - it tracks the relation, and predication about the self is sensitive to both which self
-
-(mind vs. embodied person) and what scale (whole-system vs. sub-personal constituent) the event
-
-lives at.
-
-
-
-One underlying point ties it together: your self is not something shared out among your parts.
-
-Whatever a single cell is or does, it isn’t a co-owner of your perspective - there’s one experiencer
-
-here, not a federation of cell-selves. That’s why the cell can die without you dying, and why the
-
-body can count as part of “you” (wide self) without any individual part of the body being a self in
-
-its own right. Being part of the self and being a self are different things. The body is the shared
-
-physical system with parts; the self is the unshared experiencer those parts don’t get a vote in.
-
-
-
-
-
-
-
-Belief tracks two different things depending on whether confirmation occurred.
-
-
-
-For something one has confirmed, belief is no longer mere belief: it is knowledge. Once one has confirmed something oneself, it is settled for that person, because confirming is what closed the gap, though new evidence can still show that the confirmation itself was mistaken (perception, memory, and instruments can err). There is nothing left for belief to bridge. The strength of the position comes from the act of confirming, not from an estimate.
-
-
-
-For something one hasn’t confirmed, belief has no such anchor, so the only thing that can support its strength is plausibility: how plausible the thing is, given what one actually has.
-
-

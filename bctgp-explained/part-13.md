@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 68 (1,799 words)
+Part 13 of 69 (1,790 words)
+
+cosmological foliation as an emergent feature of the geometry that the large-scale matter
+
+distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
+
+physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
+
+ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
+
+physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
+
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
+
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
+
+large scales, the CMB rest frame.
+
+
+
+9.4 Cosmological Simultaneity and Relativistic Locality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
+
+framework.
+
+
+
+    Local physical present: what an observer experiences at their worldline. This is the
+
+    phenomenological present, dependent on local physical processes and subject to the usual
+
+    relativistic effects of time dilation and gravitational redshift. The local present is the
+
+    observer’s own portion of the ontological present, not a separate present.
+
+
+
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
+
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
+
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
+
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
+
+    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
 
     determine the CMB frame and locate themselves within it.
 
@@ -228,38 +278,8 @@ time continues, so an end of local time does not imply an end of cosmological ti
 
 
 
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
+Time as the length of a causal chain. Time can be defined as “the length of a chain of events
 
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
+ordered by causality.” This is a valid working definition of time, compatible with block-universe,
 
-agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
-
-to the same generative stage of reality, the same instant in the present's continuous unfolding. The
-
-dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
-
-produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
-
-Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
-
-local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
-
-tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
-
-end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
-
-time are always co-present: global time is universal cosmological time, and any local time, for as
-
-long as it exists, belongs to the same stage of the present as global time. Both are time, and
-
-equally valid as time: global time settles which events are co-present, and local time is the time
-
-each system's own physical processes run on. Clocks aren't tied to either one. A clock built
-
-anywhere can be designed to track local time, global time, or both, wherever it is located: to track
-
-global time, it sets itself from the local cosmic microwave background temperature and corrects its
-
-rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
-
-are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+growing-block, CTGP, and BCTGP readings alike, because it states what time measures, not which

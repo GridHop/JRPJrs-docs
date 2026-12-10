@@ -1,6 +1,10 @@
 # Info
 
-Part 18 of 24 (1,787 words)
+Part 18 of 24 (1,788 words)
+
+organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
+
+the emergent layer is doing - no mystery spark required. So, self-agency can work as an emergent
 
 layer in thought formation - it arises from earlier causes but then operates as a causal factor at
 
@@ -661,7 +665,3 @@ punishment or accountability. Accountability should arise from what a person act
 world and the effects their conduct has on other people.
 
 
-
-This does not mean intent is irrelevant. Intent, motive, knowledge, recklessness, fear, and similar
-
-mental states can still matter when evaluating conduct. However, they should be considered only

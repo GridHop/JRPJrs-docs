@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 68 (1,796 words)
+Part 02 of 69 (1,796 words)
 
 lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
 

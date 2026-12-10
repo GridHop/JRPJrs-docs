@@ -1,6 +1,180 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 45 of 62 (1,798 words)
+Part 45 of 63 (1,796 words)
+
+a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
+
+13.21(e)). On a spatially closed FLRW spacetime, the centers with T(x) − τ below a given value lie
+
+in a set of finite four-volume, because the level sets are compact, so there are finitely many of
+
+them almost surely. □
+
+
+
+Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
+
+commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
+
+overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
+
+Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
+
+sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
+
+rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
+
+10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
+
+function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
+
+regions in which one meets the causal future of the other but not conversely, the pointer law equals
+
+that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
+
+the pointer law differs from the law of collapses in center-time order: the variances of the two
+
+readings are larger by 0.0011 and 0.0537.
+
+
+
+Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
+
+local coupling densities. It does not derive that the readings have definite values. The coupled
+
+propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
+
+pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
+
+collapse reading of the construction therefore needs, in addition, a primitive single-outcome
+
+postulate for the pointers.
+
+
+
+    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
+
+    y has the Born-rule probability density of q_k in the present state of the field and the
+
+    pointers, conditioned on the readings already made, and the event replaces that state by the
+
+    normalized conditional state, given y, of the field and the other pointers, together with the
+
+    record y.
+
+
+
+The state after a reading can be stated exactly. Write the present state as a density operator ρ on
+
+L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
+
+and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
+
+weights w_i ≥ 0 summing to 1 and unit vectors Φ_i ∈ L²(ℝ, H_r), and for almost every y the operator
+
+ρ(y) = Σ_i w_i |Φ_i(y)⟩⟨Φ_i(y)| on H_r is positive and trace-class, with trace p(y), the Born-rule
+
+density of the reading, since Σ_i w_i ∫ ‖Φ_i(y)‖² dy = 1. For every such y with p(y) > 0, the post-
+
+reading state is the normalized density operator ρ(y)/p(y) on H_r together with the record y. The
+
+pointer that has been read does not enter this state as a quantum system: it takes no further part
+
+in the dynamics, and its idealized position eigenvector, which is not normalizable, is not needed.
+
+The present physical state after a reading is therefore well defined, as generability requires, for
+
+every reading outside a set of probability zero.
+
+
+
+Three achievements should be kept apart.
+
+
+
+    (i) Deriving the Gaussian measurement statistics, the effective field instruments, and their
+
+    causal properties from local coupling densities: established in the stated free-field model
+
+    (Proposition 13.31(a)–(e)).
+
+
+
+    (ii) Constructing a consistent probability law for the pointer records, including infinitely
+
+    many centers: established under the stated assumptions (Lemma 13.30, Proposition 13.31(f)), as a
+
+    law of records rather than a global present state; it does not establish infinite-volume
+
+    generability.
+
+
+
+    (iii) Deriving objectively definite, spontaneous pointer outcomes without a further postulate:
+
+    not established. The local unitary coupling does not select a single outcome, and the
+
+    construction relies on postulate (R) instead.
+
+
+
+Postulate (R) is of the same kind as the event law of the finite model (Definition 4.1) and as the
+
+collapse law of Candidate extension 13.27: in each, the occurrence of a definite event, with
+
+probabilities fixed by the law, is primitive. What the pointer variant changes is where the
+
+postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
+
+postulates readings of pointers and derives the instrument on the field. It thus relocates the
+
+collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
+
+three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
+
+labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
+
+in the dynamics and serves afterwards as the record of y, and the present physical state after the
+
+reading is the normalized conditional state of the field and the other pointers together with that
+
+record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
+
+belong to the present physical state: during its coupling a pointer is part of that state, and the
+
+law of its reading depends only on that state, so the variant is generable for finite configurations
+
+(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
+
+pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
+
+pre-chirped state, and what physical system carries its record. Without such an account, the pointer
+
+variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
+
+from the field to the pointers rather than solving it.
+
+
+
+Which properties survive. Measured against the six parts of Proposition 13.28, the three
+
+implementations compare as follows.
+
+
+
+    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
+
+    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
+
+    (Proposition 13.31(a)–(b)), and needs no ordering rule.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
+
+    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
+
+    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
 
     any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
 
@@ -129,205 +303,3 @@ cosmological time in its free-field representation (Proposition 13.28(d)), and i
 pointer form, for finite configurations and given its reading postulate, through a local coupling
 
 (Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
-
-be physically instantiated in the present state, which is open (§13.12). In phenomenology, the
-
-candidate predicts, as theoretical consequences of the free-field model, energy injected at rest in
-
-the cosmic frame and, at the scales τ and ℓ, order effects for interfering interventions and cosmic-
-
-frame-dependent correlations among collapse outcomes. The last two arise from the ordering rule and
-
-are absent in the gapless-pointer form, whose outcome correlations depend on the cosmic frame only
-
-through the smearings. None of these effects has yet been turned into an operational prediction for
-
-an apparatus; any that become observable must respect the experimental bounds on collapse effects
-
-(Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell 2011), whereas a fully
-
-covariant model predicts no such frame dependence. In localization, both leave open how matter,
-
-rather than a field amplitude, is localized (L2, D7).
-
-
-
-Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
-
-collapse law, and the generative foliation would become empirically accessible in principle. In the
-
-gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
-
-whose consequences become testable once its predicted preferred-frame effects are turned into
-
-operational predictions. It is recorded here as a candidate, with its law, its variants, and its
-
-predicted signatures stated, and it is not adopted.
-
-
-
-Q13.12 Candidate Relativistic Realizations
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
-
-as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
-
-fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
-
-hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
-
-frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
-
-continuous generative present can contain a locally finite set of discrete flash events, so discrete
-
-flashes do not imply discrete ontological time. The open questions are whether the flash law can be
-
-represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
-
-instantiated present state on each, and whether the construction extends to interacting fields,
-
-particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
-
-quantum field theory is a much harder target than a non-interacting model.
-
-
-
-Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
-
-triggered by specified couplings. A spontaneous relativistic model would replace them by events
-
-prescribed by the law itself, with a conditional intensity λ(x | S_Σ) defined from the present
-
-state, together with the state update associated with each event. Such a law must be covariant
-
-across admissible hypersurface descriptions, well defined on a regulated field state space, causally
-
-admissible in the sense of (E3), normalized and free of pathological accumulation of events, and
-
-generable from the physically instantiated present state. This is the relativistic objective-
-
-collapse realization that CTGP contemplates. Section 13.7 constructs a regulated version, Gaussian
-
-collapse of smeared fields on a fixed family of regions (Corollary 13.14), and §13.10 lets a
-
-covariant Poisson law choose the locations (Theorem 13.21) and identifies the obstructions to a
-
-fully covariant version (Propositions 13.22–13.24). A covariant version that localizes matter,
-
-rather than linear field observables, remains open.
-
-
-
-Bohmian dynamics. A second route keeps a definite configuration rather than collapsing the quantum
-
-state: the present state is S_Σ = (Ψ_Σ, Q_Σ), with Q_Σ a particle or field configuration on the
-
-hypersurface, and the dynamics is a guidance law. Such a theory already contains one actual
-
-configuration and therefore one realized history. Relativistic Bohmian theories typically require a
-
-distinguished foliation (Dürr, Goldstein, Münch-Berndl & Zanghì 1999), and the foliation may itself
-
-be determined covariantly, for instance by the wave function (Dürr, Goldstein, Norsen, Struyve &
-
-Zanghì 2014). CTGP’s cosmological-time foliation is a natural candidate. It must be shown that the
-
-resulting predictions remain compatible with relativistic observations.
-
-
-
-Success in either route would mean that at least one mathematically consistent single-outcome
-
-relativistic quantum model can be equipped with CTGP’s ontology and its generability requirement
-
-without unacceptable observational effects. It would not mean that every relativistic quantum field
-
-theory or every interpretation is compatible with CTGP.
-
-
-
-Q13.13 Eight Distinctions Any Extension Must Respect
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    (D1) *Geometric covariance versus physical foliation independence.* A foliation defined
-
-    covariantly from the metric is not arbitrary, but a quantum dynamics built around it may still
-
-    produce physically detectable preferred-frame effects. Theorem 13.4 identifies, for finite event
-
-    structures, one sufficient condition under which it does not: causal locality of the realized-
-
-    event dynamics, relative to an order that must itself be shown to be the operationally relevant
-
-    causal order.
-
-
-
-    (D2) *Ensemble consistency versus realized-history consistency.* A covariant master equation
-
-    does not by itself supply a covariant stochastic ontology (Proposition 13.2).
-
-
-
-    (D3) *Clock neutrality versus absence of ontological ordering.* A constrained quantum theory can
-
-    lack a preferred clock variable while still admitting an additional generative interpretation;
-
-    whether that interpretation is consistent must be proved (§14).
-
-
-
-    (D4) *Conditional compatibility propositions versus completed existence theorems.* The
-
-    Tomonaga–Schwinger and continuum-limit results of Parts I–IV (Proposition 17.16 and Theorem
-
-    17.17) are conditional, and their operator-theoretic and stochastic assumptions require further
-
-    justification before they can count as existence theorems.
-
-
-
-    (D5) *Selective versus unread updates.* Operational no-signaling concerns the unconditioned
-
-    statistics of target outcomes, with the outcomes of all other operations summed over.
-
-    Conditioning on an intermediate outcome is a different question, and Theorem 13.17 does not
-
-    address it.
-
-
-
-    (D6) *Covariance of a law versus invariance of a realization.* A Poisson law for collapse
-
-    centers can be covariant under every isometry, although no realized configuration is invariant,
-
-    and a covariant law for locations does not by itself supply covariant extended events (Theorem
-
-    13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
-
-    experimenter are spontaneous whether or not their locations have a covariant law.
-
-
-
-    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
-
-    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
-
-    localization is an independent obligation of physical adequacy (L2).
-
-
-
-    (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
-
-    superluminal signaling.* A law can be covariant under all isometries while depending on
-
-    background structure such as cosmological time; such structure can produce preferred-frame
-
-    effects, which are measurable only if an operational prediction shows how they reach a record;

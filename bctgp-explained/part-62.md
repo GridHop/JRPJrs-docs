@@ -1,6 +1,250 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 62 of 68 (1,798 words)
+Part 62 of 69 (1,792 words)
+
+to, and that is a claim about the foliation. The figure also carries an observational spread of a
+
+few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova (Panagia
+
+1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc (Pietrzyński et al.
+
+2019), corresponds to about 162,000 light-years. None of the argument turns on which value is
+
+correct.
+
+
+
+The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
+
+relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
+
+subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
+
+and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
+
+which CTGP points, not a coincidence.
+
+
+
+It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
+
+terrestrial history falling well within the span of anatomically modern humans in Africa. This is
+
+co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
+
+synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+
+generative stage.
+
+
+
+E.6 Against Retrofitting
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+
+detection was constrained by conditions at the source stage, whose consequences propagated through
+
+an unbroken chain of lawful transformations, with no point at which the chain could have been
+
+inserted after the fact. The present inherited the causal consequences of the past; it did not
+
+author them.
+
+
+
+E.7 What SN1987A Bears On
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Claim                                        | Does SN1987A bear on it?
+
+---------------------------------------------+------------------------------------------------------
+
+“Only the local now is real”                 | Yes. A reconstructible distant event with a
+
+                                             | determinate σ-placement is incompatible with a purely
+
+                                             | local-bubble ontology.
+
+
+
+“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+
+
+
+“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
+
+                                             | low value.
+
+
+
+“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
+
+                                             | cross-validating given a foliation; the case cannot
+
+                                             | select the foliation.
+
+
+
+“The block universe is false”                | No. Nothing here discriminates between CTGP and
+
+                                             | eternalism.
+
+
+
+Table E.2. The bearing of SN1987A on claims about time and co-presence.
+
+
+
+E.8 Summary
+
+~~~~~~~~~~~
+
+
+
+Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
+
+fact constituted by its detection. It emitted multiple messengers according to local physics at that
+
+stage; those messengers propagated as present-state configurations through every intervening stage;
+
+and their present organization is structured enough that the source stage can be reconstructed from
+
+it, consistently across independent channels. That a co-present terrestrial stage existed follows
+
+from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
+
+time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
+
+supernova does not.
+
+
+
+The past is gone. Its consequences are here, organized well enough to read — and the reading is
+
+nearly independent of reference frame, because we are nearly comoving.
+
+
+
+The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
+
+SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
+
+establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
+
+the objection that the framework reads its own ontology into evidence that does not select for it.
+
+Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
+
+harder to dislodge.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QA. Frame-Relative Forms in the Ring Model
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
+
+(p, q) = (a−c, b−c).
+
+
+
+Invariant operator   | Frame A form        | Frame B form        | Frame C form
+
+---------------------+---------------------+---------------------+--------------------
+
+P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
+
+P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
+
+P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
+
+S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
+
+S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
+
+S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
+
+
+
+Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
+
+invariant operator; the three entries are its conjugates under the frame changes of §6.2.
+
+
+
+Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
+
+V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QB. Verification Script and Output
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The following Python script builds the model of Part VII in the kinematical space, constructs the
+
+reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
+
+represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
+
+concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
+
+non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
+
+constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
+
+representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
+
+causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
+
+(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
+
+16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
+
+32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
+
+region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
+
+collapse at C (Proposition 13.12, Corollary 13.14).
+
+
+
+Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
+
+with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
+
+generator, with seed 7 for the initial state and for the present state used in item 11, seeds
+
+1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
+
+state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
+
+in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
+
+0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
+
+instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
+
+clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
+
+p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
 
 and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
 
@@ -161,327 +405,3 @@ def kraus(width, lam_=lam):
 F = kraus(s)
 
 comp = sum(K.conj().T @ K for K in F.values())
-
-inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
-
-print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
-
-
-
-red = lambda O, JF: JF.T @ O @ JF
-
-WA, WB = red(W, JA), red(W, JB)
-
-FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
-
-ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
-
-     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
-
-print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
-
-
-
-# exhaustive record distribution over n stages, frame A vs frame B vs neutral
-
-def record_dist(psi0, Wm, Fm, n):
-
-    out = {}
-
-    def rec(psi, hist, p):
-
-        if len(hist) == n: out[hist] = (p, psi); return
-
-        phi = Wm @ psi
-
-        for k, K in Fm.items():
-
-            v = K @ phi; q = np.vdot(v, v).real
-
-            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
-
-    rec(psi0, (), 1.0); return out
-
-phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
-
-n = 3
-
-dA = record_dist(phiA0, WA, FA, n)
-
-dB = record_dist(V_AB @ phiA0, WB, FB, n)
-
-dN = record_dist(JA @ phiA0, W, F, n)
-
-maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
-
-maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
-
-maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
-
-print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
-
-      f"max |p_A-p_neutral| = {maxdpN:.2e}")
-
-print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
-
-      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
-
-
-
-# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
-
-dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
-
-tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
-
-print(f"5. naive same-form frame-B rule: total-variation distance "
-
-      f"from correct record measure = {tv:.3f}")
-
-
-
-# non-injectivity: same present state, different histories (sharp flashes, no hopping)
-
-Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
-
-Wd = red(expm(-1j*tau*Hd), JA)
-
-Fs = {k: red(K, JA) for k, K in kraus(0).items()}
-
-def run(psi, hist):
-
-    for k in hist:
-
-        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
-
-    return psi
-
-h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
-
-s1, s2 = run(phiA0, h1), run(phiA0, h2)
-
-print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
-
-
-
-# frame-relative product state becomes entangled in the other frame
-
-def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
-
-prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
-
-def ent(v):
-
-    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
-
-    return -(sv*np.log2(sv)).sum()
-
-print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
-
-      f"frame B {ent(V_AB @ prodA):.3f} bits")
-
-
-
-# an absolute (non-invariant) collapse operator leaves the physical sector
-
-Pabs = np.zeros((D, D))
-
-for t in itertools.product(range(N), repeat=3):
-
-    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1
-
-v = Pabs @ (JA @ phiA0)
-
-leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)
-
-print(f"8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}")
-
-
-
-# ---- 9. continuous-time relational jump process (GRW-type), frames A and B
-
-Lam, T = 1.2, 5.0
-
-JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != 'none'}
-
-JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms
-
-HA, HB = red(H, JA), red(H, JB)
-
-assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))
-
-def trajectory(psi, Hm, ops, r):
-
-    t, events = 0.0, []
-
-    while True:
-
-        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam
-
-        if t + dt > T:
-
-            psi = expm(-1j*Hm*(T-t)) @ psi; break
-
-        t += dt; psi = expm(-1j*Hm*dt) @ psi
-
-        keys = list(ops)
-
-        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])
-
-        k = keys[r.choice(len(keys), p=p/p.sum())]
-
-        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)
-
-        events.append((round(t, 12), k))
-
-    return psi, events
-
-same, worst, nev = True, 0.0, 0
-
-for trial in range(200):
-
-    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))
-
-    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))
-
-    same &= (ea == eb); nev += len(ea)
-
-    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))
-
-print(f"9. continuous time: 200 trajectories, {nev} events; "
-
-      f"identical event records in A and B: {same}")
-
-print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
-
-
-
-# ---- 10. generic parameters: do distinct histories reach the same present ray?
-
-fin = [(h, v[1]) for h, v in dA.items()]
-
-G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
-
-np.fill_diagonal(ov, 0); best = ov.max()
-
-ncoinc = int((ov > 1 - 1e-10).sum() // 2)
-
-F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
-
-print(f"10. generic parameters, {len(fin)} three-stage histories: "
-
-      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
-
-print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
-
-
-
-# ---- 11. finite-width flashes: every present state is reachable by every history
-
-Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
-
-hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
-
-res = []
-
-for h in hists:
-
-    psi = Phi.copy()
-
-    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
-
-        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
-
-    psi0, pr = psi.copy(), 1.0
-
-    for k in h:                               # forward run from the reconstructed start
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
-
-    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
-
-print(f"11. two different 3-stage histories, same present ray: "
-
-      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
-
-print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
-
-      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
-
-
-
-# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
-
-# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
-
-def kraus_q(width, q):
-
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
-
-    out = {'none': np.sqrt(1-lam)*np.eye(D)}
-
-    for (i, j), qq in zip(pairs, q):
-
-        for dd in range(N):
-
-            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
-
-                                                  for r in range(N))
-
-    return out
-
-def law(Fa, Fb):                    # instrument for transitions after the first
-
-    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
-
-def run_law(psi, hist, Fa, Fb, Wm):
-
-    pr = 1.0
-
-    for m, k in enumerate(hist):
-
-        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
-
-        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
-
-    return psi, pr
-
-def next_law(psi, first, Fa, Fb, Wm):
-
-    Fm = law(Fa, Fb)(first)
-
-    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
-
-# (a) finite width, across initial conditions: invert the two branch products
-
-FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
-
-Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
-
-br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
-
-starts = []
-
-for hb in br1, br2:
-
-    Fsecond = law(FA, FA_q)(hb[0])
-
-    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA
-
-    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)
-
-    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
-
-tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)
-
-                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()
-
-print(f"12a. finite width: both branches end at the same ray "
-
-      f"(|<end|Phi>| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),")
-
-print(f"     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; "
-
-      f"next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})")
-
-# (b) sharp flashes, J = 0, one fixed initial state

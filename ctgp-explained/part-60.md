@@ -1,6 +1,256 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 60 of 62 (1,796 words)
+Part 60 of 63 (1,791 words)
+
+(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
+
+0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
+
+Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
+
+on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
+
+same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
+
+centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
+
+momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
+
+and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
+
+σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
+
+and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
+
+with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
+
+In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
+
+smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
+
+Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
+
+
+
+QC.1 Collapse Networks
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
+
+# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
+
+# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
+
+# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
+
+#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
+
+# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
+
+import numpy as np
+
+from scipy.linalg import eigh, schur, expm
+
+from scipy.special import erf
+
+
+
+Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
+
+bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+
+
+
+def ladder(nc):
+
+    return np.diag(np.sqrt(np.arange(1, nc)), 1)
+
+
+
+def modes(nc, m):
+
+    """annihilation operators of m modes, each truncated at nc quanta"""
+
+    a1, I = ladder(nc), np.eye(nc)
+
+    out = []
+
+    for k in range(m):
+
+        A = np.array([[1.0]])
+
+        for j in range(m):
+
+            A = np.kron(A, a1 if j == k else I)
+
+        out.append(A)
+
+    return out
+
+
+
+def dephase(rho, A, sig):
+
+    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
+
+    w, V = eigh(A)
+
+    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
+
+    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
+
+
+
+print('C1. Random-kick form of the unread Gaussian collapse channel')
+
+nc, sig = 24, 0.8
+
+a1, a2 = modes(nc, 2)
+
+q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+
+p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+
+A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
+
+w, V = eigh(A)
+
+d = w[:, None] - w[None, :]
+
+Mex = np.exp(-d**2 / (8 * sig**2))
+
+dy = 0.01
+
+ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
+
+kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
+
+Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
+
+tq, wq = np.polynomial.hermite.hermgauss(80)
+
+st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
+
+Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
+
+Mru = Mru / np.sqrt(np.pi)
+
+print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
+
+print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
+
+
+
+print('C2. Energy-momentum cost')
+
+# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
+
+mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
+
+for nc in (140, 180):
+
+    a = ladder(nc + 8)
+
+    Q = (a + a.T) / np.sqrt(2 * mass * om)
+
+    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
+
+    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
+
+    H, Qt = H[:nc, :nc], Q[:nc, :nc]
+
+    e0, U0 = eigh(H)
+
+    rng = np.random.default_rng(31)
+
+    c = rng.normal(size=8) + 1j * rng.normal(size=8)
+
+    psi = np.zeros(nc, complex)
+
+    psi[:8] = c / np.linalg.norm(c)
+
+    dE = []
+
+    for vec in (U0[:, 0], psi):
+
+        rho = np.outer(vec, vec.conj())
+
+        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
+
+    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
+
+          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
+
+# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
+
+nc, sig = 24, 0.8
+
+Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+
+H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+
+H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+
+av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+
+A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+
+rng = np.random.default_rng(32)
+
+psi = np.zeros(nc * nc, complex)
+
+for n1 in range(3):
+
+    for n2 in range(3):
+
+        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+
+psi /= np.linalg.norm(psi)
+
+vac = np.zeros(nc * nc)
+
+vac[0] = 1
+
+pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
+
+res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
+
+       for v in (vac, psi)]
+
+print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
+
+# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
+
+Nl, mf, sig = 48, 0.6, 0.9
+
+Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
+
+Kl = mf**2 * np.eye(Nl) + Lap
+
+ev, Ev = eigh(Kl)
+
+Om = np.sqrt(ev)
+
+tn, tw = np.polynomial.legendre.leggauss(200)
+
+T0 = 2.5
+
+ts, tw = T0 * tn, T0 * tw
+
+xs = np.arange(Nl)
+
+hx = bump((xs - 24) / 3.0)
+
+avec, bvec = np.zeros(Nl), np.zeros(Nl)
+
+for t, wt in zip(ts, tw):
+
+    ht = bump(t / T0) * hx
+
+    avec += wt * Ev @ (np.cos(Om * t) * (Ev.T @ ht))
 
     bvec += wt * Ev @ (np.sin(Om * t) / Om * (Ev.T @ ht))
 
@@ -199,307 +449,3 @@ def cov_closed(order, E, Sig, sg):
         for m2 in order[pos + 1:]:
 
             e[m2] = E[m2, m]
-
-        C = C + np.outer(e, e) / (4 * sg[m]**2)
-
-    return C
-
-
-
-def absE(E):
-
-    w_, V_ = eigh(1j * E)
-
-    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
-
-
-
-rng = np.random.default_rng(2027)
-
-dl, scale = 0.5, 4.0
-
-cnt = rng.poisson(6.0 * 16.0, size=20000)
-
-print('   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)'
-
-      % (cnt.mean(), cnt.var()))
-
-lam_b = 1.5
-
-print('   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22')
-
-for side in (1.0, 1.5, 2.0, 2.5):
-
-    ok = 0
-
-    for _ in range(40000):
-
-        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))
-
-        ok += topo(relation(pts, dl)) is not None
-
-    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2
-
-    print('                                              %.1f   %.5f       %.5f'
-
-          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))
-
-lam_c, side = 0.4, 4.0
-
-nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0
-
-while nconf < 300:
-
-    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))
-
-    if len(pts) < 2 or topo(relation(pts, dl)) is None:
-
-        continue
-
-    n = len(pts)
-
-    R, E = geometry(pts, dl, scale)
-
-    sg = rng.uniform(0.5, 1.2, size=n)
-
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
-
-    orders = {tuple(topo(R, rng)) for _ in range(40)}
-
-    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
-
-    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
-
-    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
-
-    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
-
-print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
-
-      % (nconf, nev, next_))
-
-print('       max covariance difference between linear extensions %.1e' % worst)
-
-
-
-def realize(E):
-
-    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
-
-    T, Z = schur(E, output='real')
-
-    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
-
-    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
-
-    if b < 0:
-
-        b, uu, ww = -b, ww, uu
-
-    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
-
-    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
-
-    return cu, cw
-
-
-
-ncut = 140
-
-a = ladder(ncut)
-
-qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
-
-edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
-
-
-
-def run_order(order, eigs, mult):
-
-    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
-
-    rho = np.zeros((ncut, ncut), complex)
-
-    rho[0, 0] = 1
-
-    for m in order:
-
-        w_, V_ = eigs[m]
-
-        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
-
-    return np.trace(rho)
-
-
-
-def bin_mult(bins, sg):
-
-    def mb(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        lo, hi = edges[bins[m]], edges[bins[m] + 1]
-
-        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
-
-        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
-
-    return mb
-
-
-
-def bin_probability(rho, eig, b, sgy):
-
-    """probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)"""
-
-    w_, V_ = eig
-
-    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
-
-    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
-
-    return np.trace((V_.conj().T @ rho @ V_) * M).real
-
-
-
-def binned_law(order, eigs, sg, k):
-
-    law = np.zeros((4,) * k)
-
-    for bins in np.ndindex(*law.shape):
-
-        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
-
-    return law
-
-
-
-found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
-
-while found < 4:
-
-    pts = rng.uniform(0, 1.6, size=(3, 2))
-
-    if topo(relation(pts, dl)) is None:
-
-        continue
-
-    R, E = geometry(pts, dl, scale)
-
-    orders = list({tuple(topo(R, rng)) for _ in range(30)})
-
-    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
-
-        continue
-
-    found += 1
-
-    cu, cw = realize(E)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    sg = np.array([0.8, 0.9, 1.0])
-
-    for s in rng.normal(size=(4, 3)):
-
-        def ms(m, w_, s=s):
-
-            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-        for o in orders:
-
-            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
-
-            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
-
-    laws = [binned_law(o, eigs, sg, 3) for o in orders]
-
-    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
-
-    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
-
-print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
-
-print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
-
-print('       64-cell binned history laws: max difference between linear extensions %.1e,'
-
-      % ord_dev)
-
-print('       normalization error %.1e' % norm_dev)
-
-pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
-
-R, E = geometry(pts, dl, scale)
-
-cu, cw = realize(E)
-
-eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-sg = np.array([0.8, 0.9])
-
-rho = np.zeros((ncut, ncut), complex)
-
-rho[0, 0] = 1
-
-A2 = cu[1] * qo + cw[1] * po
-
-rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
-
-var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
-
-var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
-
-print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
-
-print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
-
-      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
-
-l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
-
-print('       binned joint laws for the two orders: total-variation distance %.4f'
-
-      % (0.5 * np.abs(l12 - l21).sum()))
-
-A1 = cu[0] * qo + cw[0] * po
-
-r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
-
-r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
-
-print('       unread channels in the two orders: max difference of the final states %.1e'
-
-      % np.abs(r12 - r21).max())
-
-eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
-
-while nbad < 300:
-
-    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
-
-    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
-
-        continue
-
-    n = len(pts)
-
-    R, E = geometry(pts, dl, scale)
-
-    sg = np.full(n, 0.8)
-
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
-
-    o1 = list(np.argsort(pts[:, 0]))
-
-    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
-
-    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
-
-    nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)

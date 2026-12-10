@@ -1,6 +1,156 @@
 # Info
 
-Part 20 of 24 (1,798 words)
+Part 20 of 24 (1,793 words)
+
+that no causal signal connects; it never makes different times of one history simultaneous.
+
+
+
+These eternalists don’t share identical accounts of temporal ontology, though. Quine accepted a
+
+four-dimensional conception of physical objects, including temporal parts, which puts his position
+
+closer to Sider’s than a simple contrast might suggest. Still, Quine developed his account within a
+
+broader philosophical program concerning ontology and the regimentation of scientific discourse,
+
+whereas Sider developed detailed theories of persistence, including stage theory, which treats
+
+ordinary objects as temporal stages connected to other stages by temporal counterpart relations.
+
+Mellor, by contrast, held that things endure, being wholly present at each time they exist, rather
+
+than having temporal parts.
+
+
+
+It also helps to keep three questions apart. Eternalism concerns the ontological status of different
+
+times and of the entities and events located at them. The A-theory and the B-theory concern whether
+
+objective tense, a privileged present, or temporal becoming is a fundamental feature of reality.
+
+Theories of persistence, including endurantism, perdurantism, and stage theory, concern how objects
+
+exist and maintain their identity across time.
+
+
+
+These positions are related, but they are not logically equivalent. Smart and Mellor are especially
+
+associated with B-theoretic accounts that reject objective temporal passage, yet eternalism by
+
+itself doesn’t require rejecting objective becoming, and it doesn’t settle how objects persist
+
+either, as Mellor’s view of enduring things shows. Moving-spotlight theories, for example, combine
+
+the reality of past, present, and future with an objectively privileged present. Bradford Skow
+
+developed such a theory in detail, although he ultimately favors the block universe without a moving
+
+present, and Ross Cameron defends a version of it.
+
+
+
+Where eternalism and presentism actually disagree is over the scope of “exists.” Presentists hold
+
+that whatever exists, in the broadest sense of “exists,” exists presently. Eternalists hold that the
+
+broadest sense is tenseless and covers every time. The disagreement is about what exists, not about
+
+whether different times are simultaneous.
+
+
+
+Consequently, the literal claim that all distinct times occur simultaneously would be contradictory
+
+if simultaneity means occupying the same temporal location within the same temporal framework. But
+
+eternalism doesn’t require that claim. Different times can be equally real without being identical
+
+or simultaneous, whether or not a particular eternalist also accepts the B-theory or an A-theoretic
+
+account involving objective becoming.
+
+
+
+“Experience is dynamic/‘non-stop temporally unfolding flow’. Staticness can’t produce/constitute
+
+something dynamic. A continuous geometric curve isn’t the same as lived flow”, correct? Can block
+
+universe’s 4D static block produce dynamic experience?
+
+
+
+“Staticness = paused (e.g., paused movie/flow). Paused doesn’t = activity. ‘A portfolio of static
+
+snapshots of mid-activity’ isn’t activity. ‘Related-to-each-other static snapshots’ doesn’t = being
+
+actual activity”, correct?
+
+
+
+Is a static pattern able to “do or be” functioning?
+
+
+
+Does the block universe explain why we experience temporal passage if it’s an illusion, and why that
+
+illusion has the specific character it does?
+
+
+
+Does the block universe explain “If all of a person’s brain states exist equally (as in the block
+
+universe), why is one particular state the one currently experienced, instead of another—or instead
+
+of ‘multiple or all’ of them simultaneously?”?
+
+
+
+Appendix D.
+
+
+
+Two analytically distinct levels are kept separate here. Appendix D extends temporal ontology into
+
+the domain of mind and experience. This extension is motivated by the core hypothesis — Qualia is
+
+naturally located in the Present — but it is not a prerequisite for the core temporal ontology, and
+
+its conclusions do not feed back into it. The discussion of conscious temporal experience throughout
+
+this appendix is intended as phenomenological motivation for the framework rather than as empirical
+
+evidence for it.
+
+
+
+D.1 Qualia Ontology:
+
+
+
+Qualia— the intrinsic, subjective character of experience — is located in the Present. The claim is
+
+that qualia are intrinsic to ongoing, physically instantiated processes in the present.
+
+
+
+Qualia are features of the present moment. They exist only as properties of processes that are
+
+actively unfolding in the present.
+
+
+
+Past brain states belong to the formal history M(σ). They were fully real when present, and their
+
+consequences persist as causal records in present neural structure, but they do not persist as
+
+qualia. The qualia associated with a past experience are not still ‘present’ in any ontologically
+
+loaded sense.
+
+
 
 Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
 
@@ -213,149 +363,3 @@ Clarification of Intrinsic Physical Properties. The distinction between digital 
 ontological physical process requires clarification. The physically instantiated criterion does not
 
 deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
-
-quantum gravity). Rather, the claim concerns the difference between representation and
-
-instantiation.
-
-
-
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
-
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
-
-properties determined by its participation in causal interactions. These properties are not merely
-
-structural relations but include the local physical character of the event itself.
-
-
-
-This position aligns with Russellian monism, which holds that physics describes relational structure
-
-while leaving the intrinsic nature of physical properties underdetermined. Claim: physical events
-
-possess intrinsic properties that ground both causal powers and qualitative character. Physics
-
-describes the structural relations between these events, while the intrinsic properties provide the
-
-ontological substrate of experience.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-“Regarding the non-digital criterion, I believe that substrate matters in a way whereby although
-
-digital rain is not able to wet non-digital entities, but I think that with the right digital
-
-configuration, digital ai can experience getting wet but ‘what wets those digital ai’ is not able to
-
-wet non-digital entities. ‘What is wet for digital ai’ is not wet for non-digital entities” due to
-
-physics. Digital’s wetness is not able to “cross over and wet” non-digital.
-
-
-
-Your refinement of the nondigital criterion separates two questions: whether a digital AI can have
-
-something like an experience of wetness, and whether that wetness can affect nondigital entities.
-
-Let me unpack the layers.
-
-
-
-The Analogy Clarifies Representation vs. Instantiation
-
-
-
-Your “digital rain” analogy maps onto the Representation–Instantiation Distinction used to ground
-
-its nondigital criterion.
-
-
-
-· A digital simulation of rain encodes structural information about rain—its drop sizes, velocities,
-
-patterns. It can even trigger, within the simulation, a representation of “getting wet” (e.g., a
-
-variable labeled wetness=1 that influences subsequent simulated states).
-
-
-
-· But that simulation does not instantiate the physical property of wetness. No actual water
-
-molecules are transferred, no skin receptors are activated, no thermodynamic wetting occurs. The
-
-“wetness” in the simulation is a symbolic state, not a physical process.
-
-
-
-Qualia require instantiation, not mere representation. The present hypersurface Σ_σ is the locus
-
-where actual, nonrepresentational physical dynamics unfold. A digital system running a perfect
-
-simulation of a brain is still operating at the level of representational states; its underlying
-
-physical process (transistor switching, electron flow) is not the same as the process it simulates.
-
-Hence, on ontology, the digital system does not inherit the qualia of the simulated brain, because
-
-qualia are properties of the instantiating process, not the represented structure.
-
-
-
-What About a Digital AI That Genuinely Experiences “Wetness”?
-
-
-
-Your point that a digital AI could experience wetness within its own digital world raises the
-
-crucial question: would that experience count as qualia?
-
-
-
-Would need to answer this by looking at the physical substrate of the AI. If the AI is implemented
-
-on conventional digital hardware, its “experience of wetness” would consist of electrical signals
-
-representing wetness. Those signals are real physical processes—they instantiate something. But do
-
-they instantiate the kind of physical becoming identified with qualia? The criterion does not settle
-
-this; two considerations bear on it:
-
-
-
-1. Causal continuity – The program’s states are discrete logic states updated by a clock, although
-
-   the hardware itself is a physical system that takes part in the continuous, law-governed
-
-   generation of the present hypersurface. Whether that hardware’s intrinsic dynamics (silicon,
-
-   electrons, clock cycles) have the integrated, classicalized character associated with
-
-   consciousness is an open question.
-
-2. Representational mediation – In the digital AI, the “wetness” is a representation used by the
-
-   program. The physical substrate does not become wet; it only implements the rules for
-
-   representing wetness. The criterion demands that the physical process itself be the thing that
-
-   has the qualitative character, not that it stands for something else.
-
-

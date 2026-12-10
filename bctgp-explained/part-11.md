@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 68 (1,787 words)
+Part 11 of 69 (1,788 words)
+
+resemblance is structural only, and it is confined to the form of the constraint.
+
+
+
+6.10 Non-Arbitrariness of the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Theorem (Uniqueness of the Cosmological-Time Foliation). Let (M, g) be a spacetime with regular
+
+cosmological time τ. Then the foliation by the level sets of τ is uniquely determined: its leaves
+
+are the level sets of τ, which are future Cauchy surfaces (Theorem 17.4), and every admissible
+
+generation parameter has the form σ = F(τ) with F strictly increasing. No choice of coordinates,
+
+observers, or matter calibration enters, because τ is defined from the causal and metric structure
+
+alone and is preserved by isometries (Proposition 17.8).
+
+
+
+The “arbitrary scalar” objection therefore does not apply. Of the many time functions that a
+
+globally hyperbolic spacetime admits, the generative present is the unique one defined by maximal
+
+elapsed proper time, up to relabeling of its values. The logical chain is: causal geometry →
+
+cosmological time → a distinguished foliation → CTGP’s interpretation of that foliation as
+
+ontological co-presence. The first three links are results of general relativity; the last is CTGP’s
+
+interpretive thesis, not a theorem. Geometric naturalness does not by itself confer ontological
+
+privilege: the geometry makes the identification non-arbitrary, sparing the presentist a choice
+
+among admissible foliations by fiat, but the identification itself is a primitive posit of the
+
+ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
 
 formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
 
@@ -289,57 +331,3 @@ initial data rather than boundary data in the future — supports this reading s
 Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
 
 Predecessor and successor are never present together, so there is no stage at which both exist and
-
-one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
-
-what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
-
-presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
-
-successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
-
-
-
-[FIGURE: Figure 4]
-
-  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
-
-  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
-
-  generation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-8. ADM Decomposition and Hypersurface Dynamics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
-
-h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
-
-
-
-        g_{μν} → (h_{ij}, N, N^i)
-
-
-
-        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-
-
-The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
-
-an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
-
-to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
-
-cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
-
-where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
-
-instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).

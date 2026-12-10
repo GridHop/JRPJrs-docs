@@ -1,6 +1,254 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 59 of 62 (1,786 words)
+Part 59 of 63 (1,784 words)
+
+   max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
+
+5. naive same-form frame-B rule: total-variation distance from correct record measure = 0.180
+
+6. records [(0, 1, 1), (0, 2, 3)] vs [(0, 2, 3), (0, 1, 1)] -> same present ray: True
+
+7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
+
+8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
+
+9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
+
+   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
+
+10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
+
+    minimum error probability for telling that pair apart (Helstrom) = 0.414
+
+11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
+
+    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
+
+12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
+
+     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
+
+12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
+
+     next-event total variation = 0.1000
+
+13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
+
+14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
+
+    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
+
+    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
+
+    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
+
+    non-commuting 'spacelike' pair: total variation between orders = 0.165
+
+15. same channel: True; joint law of (first event, later X outcome):
+
+    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
+
+    mutual information 0.000 vs 1.000 bits
+
+16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
+
+    P(backward) = 0.104042655, P(no advance) = 0.338161965;
+
+    infinite-lattice Bessel values 0.104042655, 0.338161965
+
+    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
+
+    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
+
+    superposed counter: reading at stage n is n or n+4, each with probability 0.5
+
+17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
+
+    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
+
+    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
+
+    cutoff 40 vs 50: max change = 8.8e-08
+
+18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
+
+    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
+
+18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
+
+    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
+
+Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
+
+Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QC. Verification of the Collapse and Two-Clock Results
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
+
+the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
+
+confirm the analytical results in specific instances and guard against sign and ordering errors.
+
+They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
+
+for each check, the quantity computed, the identity tested, the result, and the analytical argument
+
+that establishes the identity.
+
+
+
+Item  | Quantity and identity tested     | Result                            | Proved in
+
+------+----------------------------------+-----------------------------------+----------------------
+
+C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
+
+      | integral and kick mixture vs     | 10⁻¹⁶                             |
+
+      | exp(−(a − a′)²/(8σ²))            |                                   |
+
+
+
+C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
+
+      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
+
+      | ground state and in a random     |                                   |
+
+      | state                            |                                   |
+
+
+
+C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
+
+      | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
+
+      | and in a random state            |                                   |
+
+
+
+C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
+
+      | vs Fourier formula               |                                   |
+
+
+
+C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
+
+      | ΔP timelike                      |                                   |
+
+
+
+C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
+
+      | and variance both equal to λ ×   |                                   |
+
+      | area = 96                        |                                   |
+
+
+
+C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
+
+      | against the cell bound           |                                   |
+
+
+
+C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
+
+      | extensions, 300 admissible       |                                   |
+
+      | configurations                   |                                   |
+
+
+
+C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
+
+      | laws: across linear extensions;  |                                   |
+
+      | vs closed-form characteristic    |                                   |
+
+      | function                         |                                   |
+
+
+
+C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
+
+      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
+
+      | two orders; unread channels in   |                                   |
+
+      | either order give the same state |                                   |
+
+
+
+C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
+
+      | ordered by center time in two    |                                   |
+
+      | frames                           |                                   |
+
+
+
+C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
+
+      | extension of the causal order,   |                                   |
+
+      | 300 admissible configurations    |                                   |
+
+
+
+C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
+
+      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
+
+      | configuration: target law with   |                                   |
+
+      | and without a causally separated |                                   |
+
+      | kick, collapse, or Lüders        |                                   |
+
+      | instrument; Lüders negative      |                                   |
+
+      | control                          |                                   |
+
+
+
+C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
+
+      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
+
+      | coupling along two foliations,   |                                   |
+
+      | and its approach to Γ            |                                   |
+
+
+
+C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
+
+      | pair: characteristic function vs |                                   |
+
+      | closed form, with and without    |                                   |
+
+      | the pre-chirp                    |                                   |
+
+
+
+C4(c) | Unread field channel vs two      | 1.7 × 10⁻¹⁴                       | Prop. 13.31(c)
+
+      | unread Gaussian collapses        |                                   |
+
+
+
+C4(d) | One-way pair: pointers vs        | 1.8 × 10⁻¹³; variances differ by  | Prop. 13.31(d)
 
       | sequential collapse in causal    | 0.0011 and 0.0537                 |
 
@@ -113,253 +361,3 @@ scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in 
 boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
 
 uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
-
-(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
-
-0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
-
-Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
-
-on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
-
-same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
-
-centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
-
-momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
-
-and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
-
-σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
-
-and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
-
-with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
-
-In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
-
-smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
-
-Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
-
-
-
-QC.1 Collapse Networks
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
-
-# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
-
-# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
-
-# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
-
-#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
-
-# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
-
-import numpy as np
-
-from scipy.linalg import eigh, schur, expm
-
-from scipy.special import erf
-
-
-
-Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-def ladder(nc):
-
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
-
-
-
-def modes(nc, m):
-
-    """annihilation operators of m modes, each truncated at nc quanta"""
-
-    a1, I = ladder(nc), np.eye(nc)
-
-    out = []
-
-    for k in range(m):
-
-        A = np.array([[1.0]])
-
-        for j in range(m):
-
-            A = np.kron(A, a1 if j == k else I)
-
-        out.append(A)
-
-    return out
-
-
-
-def dephase(rho, A, sig):
-
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
-
-    w, V = eigh(A)
-
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
-
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
-
-
-
-print('C1. Random-kick form of the unread Gaussian collapse channel')
-
-nc, sig = 24, 0.8
-
-a1, a2 = modes(nc, 2)
-
-q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
-
-p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
-
-A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
-
-w, V = eigh(A)
-
-d = w[:, None] - w[None, :]
-
-Mex = np.exp(-d**2 / (8 * sig**2))
-
-dy = 0.01
-
-ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
-
-kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
-
-Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
-
-tq, wq = np.polynomial.hermite.hermgauss(80)
-
-st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
-
-Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
-
-Mru = Mru / np.sqrt(np.pi)
-
-print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
-
-print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
-
-
-
-print('C2. Energy-momentum cost')
-
-# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
-
-mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
-
-for nc in (140, 180):
-
-    a = ladder(nc + 8)
-
-    Q = (a + a.T) / np.sqrt(2 * mass * om)
-
-    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
-
-    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
-
-    H, Qt = H[:nc, :nc], Q[:nc, :nc]
-
-    e0, U0 = eigh(H)
-
-    rng = np.random.default_rng(31)
-
-    c = rng.normal(size=8) + 1j * rng.normal(size=8)
-
-    psi = np.zeros(nc, complex)
-
-    psi[:8] = c / np.linalg.norm(c)
-
-    dE = []
-
-    for vec in (U0[:, 0], psi):
-
-        rho = np.outer(vec, vec.conj())
-
-        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
-
-    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
-
-          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
-
-# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
-
-nc, sig = 24, 0.8
-
-Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
-
-H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
-
-H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
-
-av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
-
-A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
-
-rng = np.random.default_rng(32)
-
-psi = np.zeros(nc * nc, complex)
-
-for n1 in range(3):
-
-    for n2 in range(3):
-
-        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
-
-psi /= np.linalg.norm(psi)
-
-vac = np.zeros(nc * nc)
-
-vac[0] = 1
-
-pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
-
-res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
-
-       for v in (vac, psi)]
-
-print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
-
-# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
-
-Nl, mf, sig = 48, 0.6, 0.9
-
-Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
-
-Kl = mf**2 * np.eye(Nl) + Lap
-
-ev, Ev = eigh(Kl)
-
-Om = np.sqrt(ev)
-
-tn, tw = np.polynomial.legendre.leggauss(200)
-
-T0 = 2.5
-
-ts, tw = T0 * tn, T0 * tw
-
-xs = np.arange(Nl)
-
-hx = bump((xs - 24) / 3.0)
-
-avec, bvec = np.zeros(Nl), np.zeros(Nl)
-
-for t, wt in zip(ts, tw):
-
-    ht = bump(t / T0) * hx
-
-    avec += wt * Ev @ (np.cos(Om * t) * (Ev.T @ ht))

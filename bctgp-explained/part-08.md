@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 68 (1,787 words)
+Part 08 of 69 (1,787 words)
+
+level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
+
+the geometric condition that generation requires, and the geometry requires nothing more: a system
+
+whose worldline has ended at a singularity before a given stage is not among what exists at that
 
 stage, and every worldline that continues past a level set crosses it exactly once. The future
 
@@ -101,6 +107,32 @@ level set, fixed by the geometry of its future domain of dependence. The past en
 the value a, and since only the level sets are physical, that value is a labeling convention
 
 (Appendix A.3.1).
+
+
+
+Among such global statements is the event horizon of a black hole. General relativity defines it as
+
+the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
+
+where it lies on a given slice depends on all that is generated after that slice. The event horizon
+
+therefore belongs to the mathematical representation of spacetime as it would be generated, not to
+
+what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
+
+apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
+
+fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
+
+carry the physics of black-hole growth, including the increase of horizon area and its balance
+
+against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
+
+Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
+
+the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
+
+black-hole boundary that exists when that stage is present.
 
 
 
@@ -249,41 +281,3 @@ of any interpretive choice.
 However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
 
 formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
-
-Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
-
-function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth
-
-spacelike Cauchy hypersurfaces, with M ≅ ℝ × Σ globally (Bernal and Sánchez 2003, 2005). The
-
-existence of time functions of this kind is therefore not an additional physical postulate but a
-
-consequence of the causal geometry of globally hyperbolic spacetimes. The logical structure is:
-
-causal ordering exists (HKM, Malament) → a continuous time function exists (Geroch) → a smooth
-
-Cauchy temporal function exists (Bernal–Sánchez) → CTGP selects, within the class of time functions,
-
-the one fixed by cosmological time (§6.3), which is smooth wherever τ is differentiable (§6.1).
-
-Where it is not, the two results divide the labor: the level sets of τ fix which events are co-
-
-present, and a smooth Cauchy temporal function of the kind Bernal and Sánchez guarantee supplies
-
-hypersurfaces on which the dynamics can be computed (§8).
-
-
-
-In the pre-geometric regime, Σ_σ denotes a generation stage within the causal ordering induced by σ.
-
-Only in the emergent geometric regime does Σ_σ admit representation as a smooth spacelike
-
-hypersurface.
-
-
-
-Two further lines of motivation indicate that the cosmological-time foliation is not an arbitrary
-
-representative of this class. First, in FLRW cosmologies the level sets of cosmological time
-
-coincide with the rest frame of the matter flow, along which entropy production supplies a natural

@@ -1,6 +1,18 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 62 (1,791 words)
+Part 04 of 63 (1,796 words)
+
+causality (§9.4.1), time is compatible with block-universe, growing-block, and CTGP readings alike.
+
+
+
+4.5 Ontological Underdetermination and Explanatory Preference
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The observation that GR is interpretation-neutral (§4.4) raises the question of how to adjudicate
 
 between ontologies that are empirically equivalent at the level of local predictions. Physics
 
@@ -8,17 +20,17 @@ routinely faces this situation: quantum mechanics is compatible with Everettian,
 
 collapse interpretations of the same Schrödinger equation; statistical mechanics admits both
 
-Boltzmann and Gibbs readings of the Liouville equation; and GR admits both block and growing-
+Boltzmann and Gibbs readings of the Liouville equation; and GR admits block-universe, growing-block,
 
-spacetime readings of the Einstein equation. Empirical equivalence does not imply ontological
+and presentist readings of the Einstein equation, among them the generative presentism of CTGP.
 
-parity. The standard philosophical move is to apply explanatory criteria: among empirically
+Empirical equivalence does not imply ontological parity. The standard philosophical move is to apply
 
-equivalent ontologies, preference should be given to the one that provides an account of an
+explanatory criteria: among empirically equivalent ontologies, preference should be given to the one
 
-additional observed phenomenon without introducing new physical laws (see, e.g., Maudlin 2012;
+that provides an account of an additional observed phenomenon without introducing new physical laws
 
-Rickles 2016).
+(see, e.g., Maudlin 2012; Rickles 2016).
 
 
 
@@ -309,7 +321,3 @@ The grounding objection. A standard objection to presentism asks what makes past
 true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
 
 past-tense truth is the present world itself, which instantiates past-tensed properties: the present
-
-universe has the property *having been, at stage σ′, such that p*. These properties are primitive.
-
-They are not grounded in any further fact, whether a present record or an existing past stage, since

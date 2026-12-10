@@ -1,6 +1,14 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 68 (1,797 words)
+Part 07 of 69 (1,789 words)
+
+incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
+
+that the universe’s accessible causal archive is finite and continually changing, without implying
+
+that all past truths are stored or that failure of record formation carries a Landauer cost.
+
+
 
 CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
 
@@ -313,9 +321,3 @@ hole, whose causal past contains the entire exterior, meets every later level se
 proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
 
 Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
-
-level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
-
-the geometric condition that generation requires, and the geometry requires nothing more: a system
-
-whose worldline has ended at a singularity before a given stage is not among what exists at that

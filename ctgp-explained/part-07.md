@@ -1,6 +1,12 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 62 (1,795 words)
+Part 07 of 63 (1,790 words)
+
+present’s having been preceded by causal histories of those lengths. Global statements about the
+
+full manifold belong to the mathematical representation of spacetime as it would be generated; they
+
+show that the construction is well behaved, and they do not ground which slice is present. Nor does
 
 locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
 
@@ -19,6 +25,32 @@ level set, fixed by the geometry of its future domain of dependence. The past en
 the value a, and since only the level sets are physical, that value is a labeling convention
 
 (Appendix A.3.1).
+
+
+
+Among such global statements is the event horizon of a black hole. General relativity defines it as
+
+the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
+
+where it lies on a given slice depends on all that is generated after that slice. The event horizon
+
+therefore belongs to the mathematical representation of spacetime as it would be generated, not to
+
+what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
+
+apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
+
+fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
+
+carry the physics of black-hole growth, including the increase of horizon area and its balance
+
+against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
+
+Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
+
+the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
+
+black-hole boundary that exists when that stage is present.
 
 
 
@@ -261,45 +293,3 @@ ontology of §10.3: since causal structure determines most geometric information
 factors, CTGP’s commitment to fundamental causal ordering naturally supports the claim that geometry
 
 is emergent from causality rather than prior to it. The HKM and Malament theorems are not merely
-
-mathematical scaffolding for CTGP; under the pre-geometric reading, they become expressions of the
-
-ontological priority of causal ordering over metric structure. The reconstruction direction — from
-
-causal order to geometry, never the reverse — is precisely the direction CTGP’s Causal
-
-Reconstruction Principle requires.
-
-
-
-In the emergent regime the continuum generation parameter is σ = F(τ) with F smooth and F′ > 0.
-
-Wherever τ is differentiable, ∇_μσ = F′(τ)∇_μτ, and σ satisfies the norm condition
-
-
-
-        ∇_μσ ∇^μσ = −f(σ),  f(σ) ≡ F′(F⁻¹(σ))² > 0.
-
-
-
-The canonical choice F = identity gives σ = τ and f = 1: σ is cosmological proper time, as Postulate
-
-3 states. Other choices relabel the stages without changing them. In FLRW, for example, σ(t) =
-
-∫ρ̄(t′) dt′ labels each stage by the cumulative mean energy density of the background; because ρ̄
-
-depends only on cosmic time, this is a relabeling, not a new physical structure.
-
-
-
-Alignment with matter. In cosmological spacetimes the maximizing geodesics that define τ are the
-
-comoving free-fall worldlines. In FLRW they coincide exactly with the matter congruence, whose four-
-
-velocity u^μ is the timelike eigenvector of T_{μν}, so that ∇_μσ ∝ u_μ. Beyond FLRW, alignment holds
-
-with the free-fall congruence of pressureless matter in single-stream regions at linear order. It is
-
-not claimed for pressure-supported components — the baryon–photon plasma and radiation do not follow
-
-the same geodesics — or within multistream regions of collapsed structure, where τ remains well

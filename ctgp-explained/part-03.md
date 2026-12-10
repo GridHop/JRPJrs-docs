@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 62 (1,791 words)
+Part 03 of 63 (1,793 words)
 
 of discrete snapshots, but a river whose front perpetually advances.
 
@@ -282,17 +282,19 @@ generated present state together with its inherited causal structure, formally r
 
 
 
-An important clarification: the four-dimensional mathematical formalism of GR is neutral between the
+An important clarification: the four-dimensional mathematical formalism of GR is neutral among
 
-block universe and growing-block interpretations. The field equations G_{μν} = 8πG T_{μν} do not, by
+block-universe, growing-block, and presentist interpretations, including the generative presentism
 
-themselves, determine whether the solution represents a pre-existing structure or a generated one.
+of CTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether the
 
-CTGP's claim is interpretive, not that the mathematics is wrong. What CTGP adds is a principled
+solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive, not
 
-reason — grounded in the initial-value structure and the phenomenological constraint — to prefer the
+that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-value
 
-generative reading over the static one.
+structure and the phenomenological constraint — to prefer its generative reading over the static
+
+one.
 
 
 
@@ -316,14 +318,6 @@ stage exists, earlier stages have ceased to exist, and later stages come into ex
 
 generated. Either answer is added to the equations rather than read off from them, which is why the
 
-choice between them is interpretive and why CTGP can adopt the equations without modification.
+choice between them is interpretive and why CTGP can adopt the equations without modification. The
 
-
-
-4.5 Ontological Underdetermination and Explanatory Preference
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The observation that GR is interpretation-neutral (§4.4) raises the question of how to adjudicate
+same neutrality holds for time itself: defined as the length of a chain of events ordered by

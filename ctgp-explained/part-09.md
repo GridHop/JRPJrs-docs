@@ -1,6 +1,54 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 62 (1,790 words)
+Part 09 of 63 (1,792 words)
+
+clock and only afterward tied to matter; rather, it indexes the sequence of hypersurfaces on which
+
+the relativistic initial-value problem is well posed. Cosmological time then selects one member of
+
+this class without further choice. Because its level sets are hypersurfaces in a solution of the
+
+Einstein–matter equations, their induced data satisfy the constraints automatically.
+
+
+
+This three-stage structure — causal ordering, Cauchy foliation, and constraint-preserving selection
+
+— grounds σ at three independent levels. The three most common objections are thereby answered: (i)
+
+“σ is arbitrary” fails because σ’s existence is guaranteed by GR causal theorems, and cosmological
+
+time fixes it uniquely up to relabeling; (ii) “why not any scalar” fails because most scalars are
+
+not monotone on all future-directed causal curves and do not define Cauchy foliations; (iii) “growth
+
+is gauge” fails because the underlying ordering derives from the causal structure of spacetime
+
+itself, not from a choice of coordinates.
+
+
+
+6.8 Ontological vs. Dynamical Status of σ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A potential source of confusion about CTGP’s theoretical commitments concerns the status of σ: is it
+
+a new dynamical field, a derived scalar, and does it carry independent energy? This subsection
+
+addresses these questions explicitly.
+
+
+
+Under the pre-geometric interpretation developed in §10.3, σ plays three distinct roles that should
+
+be explicitly distinguished: (1) as a generation parameter, it labels the sequence of causal stages
+
+that constitute the generated history M(σ), a formal representation rather than an accumulating
+
+region; (2) as an ordering structure, it induces the causal ordering whose continuum limit admits
 
 foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
 
@@ -275,39 +323,3 @@ analogues of the regularity conditions of Theorem 17.4 — τ_S finite, and τ_S
 curve approaching S — are not additional physical assumptions: in a globally hyperbolic spacetime
 
 they follow from S being a Cauchy surface, since every past-inextendible causal curve on the future
-
-side reaches S and the region between S and any event is compact. The argument of Andersson,
-
-Galloway, and Howard therefore carries over on each side, and the level sets of τ_S are future
-
-(respectively past) Cauchy surfaces (Proposition 17.23).
-
-
-
-The settled case. In an exact FLRW universe with a single bounce, the surface at the moment of the
-
-bounce — where the scale factor stops decreasing and begins increasing, ȧ = 0 — has zero mean
-
-curvature, is unique, and is a Cauchy surface. Taking S to be this surface, τ_S is cosmic time
-
-measured from the bounce, and the generative present is well defined through the bounce with no
-
-averaging prescription. The stages before the bounce are simply earlier stages, generated and ceased
-
-like any past stage. Such a universe has no first stage; CTGP’s ontology and its tense semantics
-
-(Definition 17.20) do not require the sequence of past stages to be finite.
-
-
-
-Scope. Three limits fix the scope of the extension. First, S is an input rather than an output: the
-
-construction presupposes a distinguished Cauchy surface instead of deriving one from the causal
-
-structure alone, as cosmological time does in the big-bang case. Second, in a non-uniform bounce the
-
-regions of zero mean curvature need not join into a single surface, and whether a unique maximal
-
-Cauchy surface exists is open; the existence and uniqueness theorems for such surfaces assume
-
-conditions — compact Cauchy surfaces, symmetries, or energy conditions — that a bounce typically

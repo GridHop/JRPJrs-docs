@@ -1,6 +1,14 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 68 (1,788 words)
+Part 05 of 69 (1,785 words)
+
+5.2.1 Persistence and the Truth of the Past
+
+
+
+While CTGP holds that earlier states do not persist as independently existing regions of spacetime,
+
+the causal consequences of those states persist within the present state through ongoing temporal
 
 and generative progression. Some of those consequences remain organized as causal encodings and
 
@@ -285,7 +293,3 @@ complete mathematical description, are real as information held in present syste
 further shapes, and nothing they describe exists anywhere else.
 
 
-
-The analogy has one main limit. Clay changes shape within a time and space that exist independently
-
-of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the

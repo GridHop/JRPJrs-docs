@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 62 (1,798 words)
+Part 02 of 63 (1,798 words)
 
 constraints, (b) articulating a global ontology in which only the present physical state exists,
 
