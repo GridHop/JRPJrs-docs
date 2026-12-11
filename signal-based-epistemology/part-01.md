@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 13 (1,798 words)
+Part 01 of 13 (1,800 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -248,11 +248,11 @@ directly—we access it through signals, and we understand it through inference.
 
 
 
-A central claim of this framework is that Knowledge, within this framework, is defined as requiring
+Within this framework, knowledge is defined as requiring confirmation. While beliefs can arise from
 
-confirmation. While beliefs can arise from intuition, authority, or assumption, knowledge demands
+intuition, authority, or assumption, knowledge demands some form of verification grounded in
 
-some form of verification grounded in accessible evidence.
+accessible evidence.
 
 
 
@@ -485,5 +485,9 @@ This leads to a revised understanding of knowledge:
 
 
 • Knowledge does not require absolute certainty
+
+
+
+• Knowledge consists of well-supported, iteratively refined interpretations of signals
 
 

@@ -1,6 +1,20 @@
 # Info
 
-Part 24 of 24 (1,142 words)
+Part 24 of 24 (1,235 words)
+
+meanings depending on the relation in play, and a couple of these cases test a third thing: whether
+
+what’s true of a part is true of the whole person.
+
+
+
+Two senses of “self” first. There’s the narrow self - you as experiencing subject: your mind,
+
+perspective, who-you-are, the seat of personality and memory. And there’s the wide self - you as
+
+embodied person, mind and living body as one acting whole. Everyday language picks between them
+
+based on what kind of relation is being described. Relations of regard and identity often point at
 
 the narrow self. Relations of physical harm or location point at the wide self. Same word, selected
 

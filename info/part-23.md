@@ -1,6 +1,28 @@
 # Info
 
-Part 23 of 24 (1,785 words)
+Part 23 of 24 (1,795 words)
+
+Does “experiencing backwards (T1→T0)”=one’s experiences reverse-propagate, one is ‘passenger of
+
+experience’ “observing ‘already present-in-own-brain info’” via the ‘outcome’ arrives before the
+
+‘prediction’, making authorship/evaluation impossible?
+
+
+
+If “experiencing backwards (T1→T0)” means that conscious experience itself traverses an already-
+
+existing sequence of brain states in reverse order, then outcomes would indeed be encountered before
+
+predictions, conclusions before inferences, and answers before questions. In that sense, the
+
+experiencer would not be generating those outcomes within their experienced direction of time. They
+
+would encounter informational states that are already present in the brain state being traversed.
+
+
+
+However, saying that the experiencer is “observing already-present-in-own-brain information” may be
 
 too strong. Observation, evaluation, interpretation, deduction, and judgment are themselves
 
@@ -335,17 +357,3 @@ your cells convulsed or died, did you convulse or die?
 The answer to all four is “it depends on which ‘self’ is being referred to”- and the four cases are
 
 interesting precisely because they don’t all land the same way. “Self” quietly switches between two
-
-meanings depending on the relation in play, and a couple of these cases test a third thing: whether
-
-what’s true of a part is true of the whole person.
-
-
-
-Two senses of “self” first. There’s the narrow self - you as experiencing subject: your mind,
-
-perspective, who-you-are, the seat of personality and memory. And there’s the wide self - you as
-
-embodied person, mind and living body as one acting whole. Everyday language picks between them
-
-based on what kind of relation is being described. Relations of regard and identity often point at

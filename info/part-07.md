@@ -1,6 +1,6 @@
 # Info
 
-Part 07 of 24 (1,787 words)
+Part 07 of 24 (1,800 words)
 
 So “system” here is structural, not metaphysical.
 
@@ -664,11 +664,15 @@ blind authority worship (“experts said it, therefore I know” — false)
 
 
 
-Calling most everyday “knowledge” operational trust that usually works matches how epistemologists
+Calling most everyday “knowledge” operational trust that usually works agrees with the epistemology
 
-treat testimony: most of what anyone knows rests on other people’s reports rather than on personal
+of testimony on one point: most of what anyone believes rests on other people’s reports rather than
 
-checks.
+on personal checks. It parts ways on what to call that. Many accounts of testimony count a reliable
+
+report as knowledge of what it reports; the framework counts it as trust, and the reported claim
+
+becomes knowledge only once it is confirmed.
 
 
 
@@ -705,15 +709,3 @@ collapses under complexity
 This overlaps with research on cumulative culture, which credits teaching and high-fidelity social
 
 learning (imitation included) with letting knowledge build up across generations. The claim that
-
-anti-explanation cultures stagnate is an empirical one that would need historical evidence.
-
-
-
-4) The language section: how meaning forms
-
-
-
-Reverse-engineering meaning from use → hypothesis testing → social feedback loops
-
-

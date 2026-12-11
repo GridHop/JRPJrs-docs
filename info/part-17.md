@@ -1,6 +1,26 @@
 # Info
 
-Part 17 of 24 (1,797 words)
+Part 17 of 24 (1,798 words)
+
+∙ Other universes in multiverse models — some versions pop out of inflation theory or quantum
+
+mechanics, math checks out, but you can’t exactly hop over and visit
+
+
+
+∙ Interior of black holes beyond the event horizon — General relativity describes what happens, but
+
+no signal gets out to confirm it
+
+
+
+∙ Hawking radiation — predicted from combining quantum mechanics and GR, fits the framework, but
+
+we’ve never actually caught a black hole evaporating
+
+
+
+∙ Eternalism (or the “block universe” view) — Fits the math: Einstein’s relativity shows that
 
 simultaneity, as defined by synchronizing clocks, is relative to your reference frame, and
 
@@ -343,15 +363,3 @@ referential processing rather than just straight stimulus-response. It’s like 
 directives through its own ongoing internal dynamics instead of being a puppet. This fits best with
 
 “compatibilism: free will exists when you act according to your own internal decision-making, even
-
-if that system has causes behind it”. We don’t directly “see” our will but infer it from internal
-
-cues and results. Decisions unfold only in the present moment, and predictive brain mechanisms help
-
-assemble thoughts. The “guiding, self-directed part” isn’t an extra ingredient on top of physics -
-
-it’s the integrative architecture itself acting as a real causal handle. On an interventionist
-
-reading of higher-level causation, interventions at the level of intentions can track organizational
-
-structure that is not well described by isolating individual neurons, because the higher-level

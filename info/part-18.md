@@ -1,6 +1,18 @@
 # Info
 
-Part 18 of 24 (1,788 words)
+Part 18 of 24 (1,786 words)
+
+if that system has causes behind it”. We don’t directly “see” our will but infer it from internal
+
+cues and results. Decisions unfold only in the present moment, and predictive brain mechanisms help
+
+assemble thoughts. The “guiding, self-directed part” isn’t an extra ingredient on top of physics -
+
+it’s the integrative architecture itself acting as a real causal handle. On an interventionist
+
+reading of higher-level causation, interventions at the level of intentions can track organizational
+
+structure that is not well described by isolating individual neurons, because the higher-level
 
 organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
 
@@ -645,23 +657,3 @@ normally be what establishes if intent was acted upon] punishable thing)’, whi
 excluding purely mental phenomena from accountability” better than “a system that includes
 
 thoughtcrime and doesn’t exclude mental/internal phenomena”? (“Temporary intent” is also a factor,
-
-for example, “I had intended to try out skydiving but I changed my mind about doing that”)
-
-
-
-I think a system based on externalized physical conduct and its associated intent, while
-
-categorically excluding purely mental phenomena from accountability, is better.
-
-
-
-By “excluding purely mental phenomena,” I mean that private thoughts, imaginings, fantasies,
-
-desires, feelings, beliefs, and similar internal mental states should not themselves be grounds for
-
-punishment or accountability. Accountability should arise from what a person actually does in the
-
-world and the effects their conduct has on other people.
-
-

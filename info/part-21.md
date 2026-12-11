@@ -1,6 +1,22 @@
 # Info
 
-Part 21 of 24 (1,796 words)
+Part 21 of 24 (1,789 words)
+
+The claim is that the simulated brain is not a second locus of experience; it is not a claim about
+
+whether the simulating machine is one. The physically instantiated criterion is thus not a free-
+
+standing metaphysical stipulation but a direct application of the Representation–Instantiation
+
+Distinction to the case of qualia—grounded in the philosophy of computation, not merely asserted.
+
+
+
+Clarification of Intrinsic Physical Properties. The distinction between digital representation and
+
+ontological physical process requires clarification. The physically instantiated criterion does not
+
+deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
 
 quantum gravity). Rather, the claim concerns the difference between representation and
 
@@ -349,27 +365,3 @@ associated with qualia?
 
 
 Current digital computers are fundamentally discrete-state machines that approximate continuous
-
-dynamics through fast clock cycles. It would likely be argued that such approximation does not
-
-instantiate the continuous, irreversible generation of a relativistic present; it simulates it. But
-
-if a future device achieves a true physical continuity (e.g., using analog neuromorphic circuits),
-
-then the line blurs. At that point, the criterion would shift to whether that physical process is
-
-part of the ongoing generation of the universe’s present hypersurface—which it would be, because
-
-it’s made of the same fields and matter (as, in that respect, is any physical hardware, including
-
-today’s digital computers).
-
-
-
-—
-
-
-
-1. The Significance of “Unawareness of the Pause”
-
-

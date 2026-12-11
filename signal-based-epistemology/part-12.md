@@ -2,6 +2,506 @@
 
 Part 12 of 13 (1,800 words)
 
+Therefore:
+
+
+
+> Abstractions cannot be tasted because they lack the physical attributes required to generate
+
+taste-related signals.
+
+
+
+This is not a limitation of human biology alone; it reflects a deeper principle:
+
+
+
+> Sensory modalities require specific types of physical interaction, and only what has
+
+corresponding physical properties can be detected through them.
+
+
+
+Thus:
+
+
+
+• You can taste sugar (physical substance)
+
+
+
+• You cannot taste "justice," "fear," or "the number three"
+
+
+
+A.2 Abstract vs Physical: Clarifying the Distinction
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+To avoid confusion, it is important to distinguish between:
+
+
+
+• Abstractions: concepts, meanings, relations, or informational structures
+
+
+
+• Physical existences: objects or processes with material or energetic properties
+
+
+
+In this framework, "entity" refers only to non-abstract existences; abstractions are real as
+
+informational or relational structures but are not entities. Processes are not entities either,
+
+but any existence that or who can intentionally do something is an entity. An existence need not
+
+be able to do so to be an entity; a rock, for example, is one.
+
+An entity can include processes without being one; a person, for example, includes their mind, the
+
+ongoing activity of their brain.
+
+
+
+Abstractions:
+
+
+
+• Do not occupy space in the same way physical objects do
+
+
+
+• Do not have mass, charge, or chemical composition
+
+
+
+• Do not directly interact with sensory systems
+
+
+
+Physical existences:
+
+
+
+• Exist within spacetime
+
+
+
+• Interact through physical forces
+
+
+
+• Produce detectable signals
+
+
+
+This yields a foundational distinction:
+
+
+
+> Abstractions do not produce signals directly; only their physical instantiations or
+
+representations do.
+
+
+
+A.3 Emotions: Abstract or Physical?
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Emotions require careful analysis because they appear both experiential and biological.
+
+
+
+We can distinguish two levels:
+
+
+
+(1) Physical Processes
+
+
+
+• Neural activity
+
+
+
+• Hormonal changes
+
+
+
+• Physiological responses (heart rate, facial expression, etc.)
+
+
+
+These are physical and detectable.
+
+
+
+(2) Abstract Interpretation
+
+
+
+• The classification of a state as "fear," "joy," or "anger"
+
+
+
+• The meaning assigned to internal signals
+
+
+
+• The conceptual framing of experience
+
+
+
+These are abstract constructs.
+
+
+
+Thus:
+
+
+
+> Emotions are grounded in physical processes but are understood through abstract interpretation.
+
+
+
+The feeling is real as a physical process, but the category ("fear," "love," etc.) is an abstraction
+
+applied to that process.
+
+
+
+A.4 Language: Physical Medium vs Abstract Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Language also operates on two levels:
+
+
+
+Physical Level
+
+
+
+• Sound waves (speech)
+
+
+
+• Written symbols (ink, pixels)
+
+
+
+• Neural encoding of words
+
+
+
+These are physical signals.
+
+
+
+Abstract Level
+
+
+
+• Meaning
+
+
+
+• Grammar
+
+
+
+• Syntax
+
+
+
+• Semantic relationships
+
+
+
+These are non-physical structures.
+
+
+
+Thus:
+
+
+
+> Language is physically transmitted but abstractly structured.
+
+
+
+The word "tree" is:
+
+
+
+• Physically: a pattern of sound or symbols
+
+
+
+• Abstractly: a concept referring to a class of objects
+
+
+
+A.5 Memory: Physical Encoding and Abstract Content
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Memory similarly involves both physical and abstract aspects:
+
+
+
+Physical Encoding
+
+
+
+• Synaptic configurations
+
+
+
+• Neural activation patterns
+
+
+
+Abstract Content
+
+
+
+• The meaning of a remembered event
+
+
+
+• The narrative or interpretation associated with it
+
+
+
+Thus:
+
+
+
+> Memory consists of physical encodings that carry abstract content.
+
+
+
+The physical brain stores patterns, but what those patterns represent is abstract.
+
+
+
+A.6 The Ontological Status of Abstractions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This leads to a broader question:
+
+
+
+> Are abstractions real, and if so, in what sense?
+
+
+
+Within this framework, abstractions are best understood as:
+
+
+
+• Non-physical structures
+
+
+
+• That exist as relations, patterns, or interpretations
+
+
+
+• Dependent on physical systems for representation and use
+
+
+
+This position avoids two extremes:
+
+
+
+• It does not treat abstractions as independent physical objects
+
+
+
+• It does not dismiss them as meaningless or unreal
+
+
+
+Instead:
+
+
+
+> Abstractions are real as informational or relational structures, but they are not physical
+
+substances.
+
+
+
+They exist:
+
+
+
+• In minds (as interpreted structures)
+
+
+
+• In systems (as encoded representations)
+
+
+
+• In shared frameworks (e.g., mathematics, language)
+
+
+
+A.7 Dependence on Physical Instantiation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Although abstractions are non-physical, they are:
+
+
+
+• Accessed through physical systems
+
+
+
+• Represented by physical states
+
+
+
+• Transmitted via physical signals
+
+
+
+For example:
+
+
+
+• A mathematical equation exists as an abstract relation
+
+
+
+• But it is written as symbols (physical) or stored in memory (physical encoding)
+
+
+
+Thus:
+
+
+
+> Abstractions require physical instantiation for access, but are not identical to those
+
+physical instantiations.
+
+
+
+A.8 Sensory Inaccessibility of Abstractions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Because abstractions lack physical properties:
+
+
+
+• They cannot be directly detected by sensory systems
+
+
+
+• They cannot be seen, heard, or tasted in themselves
+
+
+
+What is detected instead are:
+
+
+
+• Representations (words, symbols, neural activity)
+
+
+
+• Which are then interpreted as abstract meaning
+
+
+
+Thus:
+
+
+
+> We never perceive abstractions directly—we perceive physical representations and interpret them.
+
+
+
+A.9 Summary
+
+~~~~~~~~~~~
+
+
+
+This section clarifies the relationship between abstraction and physical reality:
+
+
+
+• Sensory systems (including taste) require physical interaction
+
+
+
+• Abstractions lack the physical properties required for such interaction
+
+
+
+• Therefore, abstractions cannot be directly sensed
+
+
+
+At the same time:
+
+
+
+• Emotions, language, and memory involve both physical processes and abstract interpretations
+
+
+
+• Abstractions are real as informational structures, but non-physical in nature
+
+
+
+• They depend on physical systems for representation, but are not reducible to those systems
+
+
+
+Thus:
+
+
+
+> Abstractions are non-physical structures that become accessible only through their physical
+
+representations and the interpretive processes applied to them.
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+Appendix A.10 Self-Perception of Memory and Imagination
+
+—----------------------------------------------------------------------------------------------—
+
+
+
 A.10.1 The Appearance of Direct Access
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -386,21 +886,17 @@ X. Generated Internal States: Emotions, Intentions, Desires, and Beliefs
 
 
 
-1.
-
-
-
 X.1 The Generated-State Constraint
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-2.  Within the signal-based framework, all access to reality is mediated by detectable signals, and
+    Within the signal-based framework, all access to reality is mediated by detectable signals, and
 
-   internal states are accessed and constituted through interpretive processes rather than direct
+    internal states are accessed and constituted through interpretive processes rather than direct
 
-   observation.
+    observation.
 
 
 
@@ -444,7 +940,7 @@ X.2 Derivation
 
 
 
-16. The Generated-State Constraint follows from the broader principles of the framework:
+    The Generated-State Constraint follows from the broader principles of the framework:
 
 
 
@@ -467,465 +963,5 @@ X.2 Derivation
 
 
     Premise 3 --- Signals Do Not Contain Fully Formed Mental States
-
-
-
-    Signals encode structured differences in a medium, not complete emotional, motivational, or
-
-    cognitive states.
-
-
-
-    Premise 4 --- Interpretive Processing Constructs Internal Structure
-
-
-
-    Interpretive processing transforms signals into structured internal representations through
-
-    evaluation, inference, perspective-formation, and pattern matching.
-
-
-
-    Conclusion
-
-
-
-    Internal mental states must be generated by the system as outputs of interpretive processing
-
-    applied to signals.
-
-
-
-X.3 Clarification on Interpretive Processing
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-34. Within this framework, "interpretation," "evaluation," and "inference" are not restricted to
-
-   explicit, linguistic, reflective, or deliberative reasoning.
-
-
-
-    Interpretive processing may occur:
-
-
-
-    consciously or subconsciously,
-
-
-
-    verbally or nonverbally,
-
-
-
-    slowly or rapidly,
-
-
-
-    reflectively or automatically,
-
-
-
-    analytically or instinctively.
-
-
-
-    A system may evaluate signals through:
-
-
-
-    perceptual recognition,
-
-
-
-    pattern matching,
-
-
-
-    instinctive appraisal,
-
-
-
-    affective assessment,
-
-
-
-    heuristic processing,
-
-
-
-    subconscious inference.
-
-
-
-    Thus:
-
-
-
-    Interpretation need not involve internal narration or formal reasoning; it includes any
-
-    structured internal processing through which signals are organized into meaningful distinctions,
-
-    evaluations, or responses.
-
-
-
-    This allows the framework to account for cases such as:
-
-
-
-    "an animal observing that the coast is clear to make a fast dash from point A to point B"
-
-    without verbal thought,
-
-
-
-    "an animal recognizing danger" without verbal thought,
-
-
-
-    immediate fear responses,
-
-
-
-    instinctive environmental assessment,
-
-
-
-    subconscious social/emotional appraisal.
-
-
-
-    In terms of the layered chain of Section 3.6, such automatic interpretive processing operates at
-
-    the levels of pattern matching and recognition, below reflection: it organizes registered
-
-    signals into distinctions and responses without the system taking its own states as objects.
-
-
-
-X.4 Application to Specific Classes of Internal States
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-63.
-
-
-
-X.4.1 Emotions
-
-
-
-64. Emotions are generated affective states arising from evaluative processing of signals.
-
-
-
-    External stimuli (e.g., threats, rewards, social cues, memories, imagined possibilities)
-
-    constrain emotional responses but do not contain emotions themselves.
-
-
-
-    Rather:
-
-
-
-    Emotional states arise when the system evaluates signals under frameworks of significance, such
-
-    as danger, loss, gain, opportunity, attachment, violation, or uncertainty.
-
-
-
-    This evaluative processing may be:
-
-
-
-    conscious or subconscious,
-
-
-
-    rapid or extended,
-
-
-
-    deliberate or instinctive,
-
-
-
-    verbal or nonverbal.
-
-
-
-    Thus:
-
-
-
-    The immediacy of emotional experience reflects rapid or automatic evaluative processing, not
-
-    passive reception of externally contained emotion.
-
-
-
-X.4.1.1 Raw Affect vs Structured Emotion
-
-
-
-82. A distinction may be drawn between:
-
-
-
-    Raw Affect:
-
-
-
-    Basic experiential valence or arousal, such as discomfort, pleasure, agitation, tension, or
-
-    generalized unease.
-
-
-
-    Structured Emotion:
-
-
-
-    Organized affective states directed toward interpreted circumstances, objects, or meanings
-
-    (e.g., fear of danger, anger at wrongdoing, shame over failure).
-
-
-
-    Raw affect may arise from:
-
-
-
-    physiological shifts,
-
-
-
-    chemical states,
-
-
-
-    hormonal fluctuation,
-
-
-
-    reflexive bodily activation.
-
-
-
-    Structured emotions, however, involve:
-
-
-
-    Affective states organized in response to interpretive evaluation, directed toward some
-
-    perceived or inferred object/circumstance.
-
-
-
-    Thus:
-
-
-
-    While not every affective sensation requires complex evaluative structuring, full emotions
-
-    involve interpretive/evaluative organization.
-
-
-
-    Each of an individual's structured emotions originates as one of that individual's reactions to
-
-    their own evaluation (conscious or not, rapid or deliberate) of the significance of something,
-
-    whether external, bodily, remembered, or imagined. That evaluation is part of what causes the
-
-    emotion but is not part of the emotion itself.
-
-
-
-X.4.2 Desires
-
-
-
-104. Desires are generated motivational states arising from evaluative processing of possible states
-
-   relative to internal conditions, goals, needs, or preferences.
-
-
-
-    Signals may indicate possible outcomes (e.g., food, comfort, status, safety), but desire emerges
-
-    when the system evaluates those outcomes as preferable or needed.
-
-
-
-    Thus:
-
-
-
-    Signals do not contain desire; they trigger interpretive processing through which desire is
-
-    generated.
-
-
-
-X.4.3 Intentions
-
-
-
-112. Intentions are generated action-directing states arising from selection among interpreted
-
-   possibilities.
-
-
-
-    Signals and internal representations may present possible courses of action, but intention forms
-
-    when the system:
-
-
-
-    evaluates alternatives,
-
-
-
-    selects among them, and
-
-
-
-    commits to a course of action.
-
-
-
-    Thus:
-
-
-
-    Intention is not received from input but generated as the outcome of decision-forming processes.
-
-
-
-Prior to the full articulation of a thought, cognition may possess anticipatory awareness of an
-
-intended conceptual target. This anticipatory awareness is not merely passive recognition, but an
-
-active generative state that contributes to the production of internal guiding signals, which in
-
-turn structure and direct the emergence of the fuller thought-content.
-
-
-
-Predictive and self-organizing mechanisms may explain how parts of thought are processed and
-
-formally assembled, but they may not by themselves fully explain the origin of the emergent self-
-
-generated directive component(s) that help(s) determine what is being articulated or aimed toward.
-
-Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
-
-remain incomplete; however, regarding the origin of such directive components, that incompleteness
-
-does not by itself constitute evidence of irreducible self-causation.
-
-
-
-122.
-
-
-
-X.4.4 Beliefs
-
-
-
-123. Beliefs are generated representational states formed through interpretation and inference over
-
-   signals.
-
-
-
-    Beliefs are not directly transmitted from reality; rather, they arise when the system organizes
-
-    interpreted information into representational commitments constrained by:
-
-
-
-    coherence with prior beliefs,
-
-
-
-    explanatory integration,
-
-
-
-    predictive reliability,
-
-
-
-    perceived evidential support.
-
-
-
-    Thus:
-
-
-
-    Belief formation is constructive rather than passively receptive.
-
-
-
-X.4.5 Perceived Meaning and Significance
-
-
-
-135. Meaning is generated through interpretive assignment, not extracted as a pre-formed property of
-
-   signals.
-
-
-
-    Signals may carry structure, but significance arises only when a system interprets those
-
-    structures relative to:
-
-
-
-    context,
-
-
-
-    relevance,
-
-
-
-    goals,
-
-
-
-    values,
-
-
-
-    prior understanding.
-
-
-
-    Thus:
-
-
-
-    Meaning is constituted by interpretive relation rather than passively detected as an intrinsic
-
-    property of raw signals.
-
-
-
-X.5 Clarifications and Boundary Conditions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

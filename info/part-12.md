@@ -1,6 +1,30 @@
 # Info
 
-Part 12 of 24 (1,799 words)
+Part 12 of 24 (1,798 words)
+
+  Theseus for brains), does consciousness stay anchored? Probably yes under your framework, but then
+
+  “that form” is carrying the weight.
+
+• If we could somehow perfectly preserve and restart the exact physical process after a gap
+
+  (cryonics thought experiment), does consciousness re-anchor to the “same” stream or a new one? The
+
+  framework doesn’t have leverage on this because it’s tracking function, not continuity of
+
+  identity.
+
+
+
+This isn’t a flaw—it’s just an admission that the framework explains *where consciousness is
+
+happening*, not *whether two instances are “the same person.”* That’s honest, but some people will
+
+see it as incomplete.
+
+
+
+----------------------------------------------------------------------------------------------------
 
 3. The “interaction” requirement might rule out things we’d want to count
 
@@ -719,65 +743,5 @@ More like:
 • perceptions that never finish loading
 
 • memories that don’t know they’re memories
-
-
-
-Consciousness would dissolve into a fog of partial activations.
-
-
-
-No “aha.”
-
-
-
-No “oh no.”
-
-
-
-No “that was funny.”
-
-
-
-Decoherence is what lets experience land.
-
-
-
-1. The deep punchline
-
-
-
-Consciousness doesn’t emerge despite decoherence.
-
-
-
-It emerges because:
-
-
-
-• quantum alternatives constantly become effectively classical, and definite outcomes are realized
-
-• those facts persist just long enough to interact
-
-• patterns can stabilize, compare, and refer to themselves
-
-
-
-In other words:
-
-
-
-Decoherence is part of what turns physics into psychology.
-
-
-
-It helps bridge:
-
-
-
-• quantum → effectively classical (actuality itself needs a single-outcome account)
-
-• micro → macro
-
-• math → meaning
 
 

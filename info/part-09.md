@@ -1,6 +1,14 @@
 # Info
 
-Part 09 of 24 (1,793 words)
+Part 09 of 24 (1,798 words)
+
+A) Most “deep disagreements” are really interface disagreements
+
+----------------------------------------------------------------------------------------------------
+
+
+
+If knowledge requires loop closure (claim → check → feedback → update), then two people can be
 
 “arguing about truth” while actually arguing about acceptable interfaces for closing loops:
 
@@ -645,9 +653,3 @@ It aims at:
 • Reframing epistemology as control theory.
 
 • Turning social breakdown into loop-failure analysis.
-
-• Converting speculative claims into interface questions.
-
-
-
-Using one structural rule for identity, knowledge, meaning, and digital causality is economical, but

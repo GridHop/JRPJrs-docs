@@ -1,10 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 13 (1,793 words)
-
-• Knowledge consists of well-supported, iteratively refined interpretations of signals
-
-
+Part 02 of 13 (1,789 words)
 
 • Reliability emerges from structured interaction with signals, not from a foundational guarantee
 
@@ -242,6 +238,130 @@ system must for most of what it relies on.
 
 
 
+2.2.4 The Scope of Confirmation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Confirmation has a scope: it establishes what it checked and nothing beyond it. Section 2.2.3
+
+distinguishes knowledge about a source from knowledge of the source's claim; the same boundary runs
+
+through confirmation itself. What a system knows extends only as far as what its confirmation has
+
+covered, not as far as the claims it has received or whatever usually goes along with what it
+
+checked.
+
+
+
+Consider a car returned from a repair shop with the mechanic's assurance that it is now fully fixed.
+
+At that point, the owner knows that the assurance was given, what it conveys, and what the available
+
+information about the mechanic's reputation says (Section 9.8). Driving the car and finding that the
+
+original problem no longer appears adds knowledge through the owner's own checking: under the
+
+conditions driven in, the symptom is gone. It does not confirm that the problem was correctly
+
+diagnosed, that each repair was properly performed, or that no other problem remains. Testing a
+
+result confirms that result, not every result associated with it.
+
+
+
+Scope also bounds knowledge built from long familiarity. Someone who has watched a sport for years
+
+can know a great deal about how it is played: its strategies, its patterns of play, and how
+
+particular moves unfold. Watching, however, supplies signals about how a play looks, not about what
+
+performing it demands. A player receives signals that the spectator has never received—of effort,
+
+timing, balance, fatigue, and the resistance of opponents. When a spectator calls some part of the
+
+game easy and a player replies that it is far harder than it looks, the spectator's claim exceeds
+
+what the spectator's signals could confirm. Neither kind of knowledge cancels the other; each rests
+
+on different signals and is bounded by them.
+
+
+
+Information that arrives through an image, a measurement, a recording, or a report reaches the one
+
+examining it at the end of a series of processes: something is captured, stored, transmitted,
+
+labeled, and often interpreted by someone else. Confirming the final result confirms that result,
+
+not the processes before it. A patient who looks at their own medical imaging and recognizes in it
+
+the fracture a radiologist described has confirmed that the image shows a fracture. Still
+
+unconfirmed, and so still trusted, are that the equipment functioned properly, that it was
+
+configured as it should have been and as regulations require, that the image is the patient's own,
+
+and that it represents the patient's body accurately.
+
+
+
+Recordings are residual traces (Section 3.3), and what a recording establishes about an event
+
+depends on how thoroughly other ways of producing that trace have been ruled out (Section 2.6):
+
+staging, editing, synthesis, or tampering after the fact. Confirming what a recording shows is not
+
+confirming that it records what it appears to record. The difference between recordings is one of
+
+degree rather than of medium. Analog recordings can also be staged or altered, but many alterations
+
+to them leave physical marks that can be examined. Digital content can now be synthesized or altered
+
+convincingly at little cost, often without marks that are readily detectable, so ruling out those
+
+alternatives for a digital recording generally requires investigating its origin and handling. Where
+
+the alternatives have been sufficiently ruled out, confirming a recording yields knowledge of the
+
+event, though by way of more processes than observing the event itself.
+
+
+
+Knowledge limited in scope is not thereby weakened within that scope. The owner who has driven the
+
+repaired car knows that the symptom is gone without knowing the condition of every component, and
+
+the patient who has examined the image knows what it shows without knowing how reliably it was
+
+produced. What the scope of confirmation rules out is extending such knowledge beyond what was
+
+checked.
+
+
+
+Accordingly:
+
+
+
+> Knowledge extends only as far as its confirmation. Confirming one result does not confirm the
+
+results associated with it, and confirming the outcome of a series of processes does not confirm the
+
+processes that produced it.
+
+
+
+An accurate account of what one knows therefore distinguishes what one has confirmed from what one
+
+has been told, what one has inferred, and what one relies on, and keeps each within the scope of the
+
+grounds behind it.
+
+
+
 2.3 Science as Structured Confirmation
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -343,315 +463,3 @@ From the preceding analysis, several general principles follow:
 4.  Authority does not determine truth
 
 
-
-> Scientific and intellectual credibility must always be grounded in reproducible evidence.
-
-
-
-These principles establish the epistemological foundation for the rest of the paper. If knowledge
-
-depends on confirmation, and confirmation depends on detectable signals, then understanding reality
-
-requires understanding how signals are generated, detected, and interpreted—which is the focus of
-
-the next section.
-
-
-
-2.5 Scope of the Framework: Descriptive Rather Than Normative
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The framework developed in this paper is primarily descriptive rather than normative.
-
-
-
-Its goal is to explain:
-
-
-
-How knowledge is formed
-
-
-
-What structural conditions make knowledge possible
-
-
-
-What limits constrain epistemic access
-
-
-
-It does not attempt to provide a complete account of:
-
-
-
-How beliefs ought to be formed
-
-
-
-What constitutes justified belief in a normative sense
-
-
-
-Which inferential practices are rationally required
-
-
-
-Traditional approaches to normative epistemology—such as foundationalism, coherentism, and
-
-reliabilism—address questions of justification, rationality, and epistemic obligation. While the
-
-present framework is compatible with aspects of these approaches, it does not seek to resolve
-
-debates among them.
-
-
-
-Instead, it provides a structural account within which such theories may operate:
-
-
-
-Any normative theory of knowledge must function within the constraints of signal-based access,
-
-detection limits, and interpretive processes
-
-
-
-The iterative model of confirmation developed in Section 2.2.1 introduces elements that may align
-
-with coherentist or reliabilist perspectives, particularly in its emphasis on:
-
-
-
-Cross-validation
-
-
-
-Predictive success
-
-
-
-Consistency within constraint
-
-
-
-However, these are presented as features of how knowledge systems function, not as prescriptive
-
-rules governing how beliefs should be formed.
-
-
-
-Thus:
-
-
-
-This framework defines the boundaries within which justification must occur, rather than specifying
-
-the rules of justification itself
-
-
-
-This distinction ensures clarity of scope while allowing the framework to serve as a foundation for
-
-further normative analysis.
-
-
-
-2.5.1 Clarification on Descriptive Usage of "Knowledge"
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Throughout this framework, statements such as "knowledge requires confirmation" are intended as
-
-definitional within the model rather than prescriptive in a normative sense.
-
-
-
-That is:
-
-
-
-The framework does not assert how knowledge must be defined universally
-
-
-
-It introduces a specific usage of the term "knowledge" for the purpose of structural analysis
-
-
-
-Alternative epistemological frameworks may adopt different definitions. The present framework
-
-instead establishes:
-
-
-
-A constrained definition of knowledge tied to signal-based confirmation
-
-
-
-Accordingly:
-
-
-
-Claims about knowledge within this paper should be interpreted as internal to the framework, not as
-
-universal normative prescriptions
-
-
-
-2.6 Adjudication Between Competing Interpretations
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-While the framework establishes how knowledge is formed and what constraints apply, an additional
-
-question arises:
-
-
-
-How should systems evaluate competing interpretations of the same signals?
-
-
-
-Within the signal-based model, multiple interpretations may be consistent with a given set of
-
-detected signals. Therefore, adjudication requires structured criteria beyond mere detection.
-
-
-
-The framework identifies several constraints that jointly guide interpretation selection:
-
-
-
-1. Consilience (Cross-Domain Coherence)
-
-
-
-Interpretations that align with independently supported interpretations across domains are favored.
-
-
-
-2. Predictive Power
-
-
-
-Interpretations that generate accurate, testable predictions about future signals are strengthened.
-
-
-
-3. Explanatory Compression
-
-
-
-Interpretations that account for a wide range of signals with fewer assumptions are preferred.
-
-
-
-4. Robustness Under Perturbation
-
-
-
-Interpretations that remain stable under variation in input signals or conditions are more reliable.
-
-
-
-5. Constraint Compatibility
-
-
-
-Interpretations must remain consistent with established logical, physical, and computational limits.
-
-
-
-6. Reproducibility
-
-
-
-Interpretations that can be independently reconstructed by multiple systems from similar signals
-
-gain credibility.
-
-
-
-No single criterion is sufficient in isolation. Instead:
-
-
-
-Adjudication emerges from the convergence of multiple constraints
-
-
-
-This does not guarantee a unique correct interpretation in all cases. However, it establishes:
-
-
-
-A structured method for evaluating and refining competing interpretations
-
-
-
-Thus, the framework extends beyond boundary-setting by providing:
-
-
-
-A constraint-based system for interpretation selection
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-3. The Signal-Based Model of Reality Access
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-3.1 What a "Signal" Is
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Within this framework, a signal is any detectable physical or informational change that can be
-
-interpreted by an observer or system. Signals are the only means by which information about reality
-
-becomes accessible.
-
-
-
-Signals take many forms, including:
-
-
-
-• Electromagnetic (light, radio waves, infrared radiation)
-
-
-
-• Mechanical (sound waves, pressure, vibration)
-
-
-
-• Chemical (odor molecules, pheromones, biochemical markers)
-
-
-
-• Thermal (heat emissions)
-
-
-
-• Electrical (neural activity, bioelectric signals)
-
-
-
-• Digital/informational (encoded data transmitted between systems)
-
-
-
-Crucially, signals are not the things themselves—they are carriers of information about things.

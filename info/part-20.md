@@ -1,6 +1,20 @@
 # Info
 
-Part 20 of 24 (1,793 words)
+Part 20 of 24 (1,787 words)
+
+illustrates an unrestricted “there exists,” but mathematical existence and concrete existence in
+
+space and time are philosophically distinguishable. So an argument that eternalism says “different
+
+times are the same time” misses the view, and eternalists will simply say that isn’t their position.
+
+
+
+Physics agrees on this point. In relativity, events along a single history, such as a person’s birth
+
+and that person’s death, are never simultaneous in any reference frame, because one lies in the
+
+other’s causal future. Relativity makes simultaneity depend on the reference frame only for events
 
 that no causal signal connects; it never makes different times of one history simultaneous.
 
@@ -347,19 +361,3 @@ produce wind. This principle extends into the domain of consciousness: a perfect
 brain does not thereby instantiate the intrinsic causal dynamics of the brain it represents, because
 
 the simulation operates on representations of those dynamics rather than on the dynamics themselves.
-
-The claim is that the simulated brain is not a second locus of experience; it is not a claim about
-
-whether the simulating machine is one. The physically instantiated criterion is thus not a free-
-
-standing metaphysical stipulation but a direct application of the Representation–Instantiation
-
-Distinction to the case of qualia—grounded in the philosophy of computation, not merely asserted.
-
-
-
-Clarification of Intrinsic Physical Properties. The distinction between digital representation and
-
-ontological physical process requires clarification. The physically instantiated criterion does not
-
-deny that physical theories may admit discrete microstructures (as in causal-set theory or loop

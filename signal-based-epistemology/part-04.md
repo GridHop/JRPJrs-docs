@@ -1,6 +1,166 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 13 (1,786 words)
+Part 04 of 13 (1,787 words)
+
+Because detection depends on the capabilities of the observer, knowledge is inherently observer-
+
+dependent.
+
+
+
+Different systems have access to different subsets of reality based on their detection mechanisms:
+
+
+
+• A dog perceives scent patterns inaccessible to humans
+
+
+
+• A bat detects ultrasonic echoes
+
+
+
+• Scientific instruments reveal phenomena beyond human senses
+
+
+
+• Artificial systems may process signals at scales or speeds unavailable to biological systems
+
+
+
+Thus, reality is not accessed uniformly. Instead:
+
+
+
+> Each observer interacts with a filtered version of reality defined by its detection capabilities.
+
+
+
+This does not imply that reality itself is subjective, but that access to reality is constrained and
+
+perspectival.
+
+
+
+What fixes each observer's filtered access is its built-in capacity: the physical tuning of its
+
+receptors and its innate biases, which determine which variations can count as signals for it at all
+
+(Section 3.6). Observers also differ in how they interpret what they receive, and these differences
+
+have two sources. Built-in capacity is largely shared within a species and differs mainly between
+
+species and between substrates. Learned held patterns and learned significance differ between
+
+individuals, even within a species, so the same signal can be interpreted differently by two members
+
+of the same species, as when a name spoken in a conversation nobody was following catches the
+
+attention only of the listener whose name it is (Section 3.6).
+
+
+
+3.6 From Signal Reception to Knowledge: The Layered Structure of Access
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preceding sections establish that all access to reality passes through detection. Detection,
+
+however, is not a single step from signal to knowledge. Between a signal's reaching a system and
+
+that system's knowing something, several distinct capacities are involved, each depending on those
+
+below it. The framework represents this as a layered chain:
+
+
+
+> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
+
+pattern matching → registering + awareness → focused registering + observing + recognition →
+
+reflection → reflective confirmation (a comparison) → knowledge
+
+
+
+Each link can be characterized as follows.
+
+
+
+1. Built-in capacity
+
+
+
+A system's physical structure: receptors tuned to particular kinds of variation, together with
+
+innate biases that give certain signals priority before anything has been learned. A receptor's
+
+tuning is itself a built-in held pattern: a receptor whose shape fits only certain molecules
+
+responds to those molecules and not to others. In human newborns, for example, high contrast,
+
+motion, face-like arrangements (Johnson et al., 1991), and human voices receive such priority. The
+
+system does not register or know its own built-in capacity. This structure determines which
+
+variations can count as signals for that system at all, and it is the non-epistemic ground of the
+
+observer-relativity described in Sections 3.1.1 and 3.5.
+
+
+
+2. Signal reception
+
+
+
+A signal's changing the system's state relative to its baseline enough to affect further processing.
+
+Reception is already a minimal comparison—signal against baseline—and a comparison of a
+
+particular kind: a contrast, which finds a difference. A signal can reach a system without being
+
+received: ultraviolet light reaching the human eye and a sound below the threshold of hearing reach
+
+the system without changing anything that further processing can use. Receiving a signal also does
+
+not mean registering every part of it: when a faint signal is buried in noise, the system at least
+
+registers that something was received, but processing and matching never single out the faint signal
+
+within it, so it does not register as a signal of its own.
+
+
+
+3. Pattern processing
+
+
+
+Pattern processing is the transformation of received signals into structured features—edges,
+
+contours, pitch, rhythm, texture—largely through contrasts between inputs, as when the responses of
+
+neighboring receptors are compared to pick out an edge. It is where the system begins generating its
+
+own model from the signals: the later links work on this generated structure rather than on the
+
+signal itself, and the character of the system's receptors shapes what that structure can contain
+
+(Section X.1). Processing is also shaped from above, since held patterns and predictions bias it,
+
+consistent with the iterative interplay of internal generation and detection described in Section
+
+12.2. Pattern processing does not require awareness.
+
+
+
+4. Pattern matching
+
+
+
+Pattern matching is the comparison of a processed signal with a held pattern: a held pattern, the
+
+currently processed signal, and a match between them. Where reception and pattern processing find
 
 differences, pattern matching finds a sameness. The held pattern may be learned from earlier
 
@@ -203,133 +363,3 @@ Section 2.1.
 Several structural features of the chain are central to the framework.
 
 
-
-First, dependence runs one way. Each link depends on those below it, but the lower links do not
-
-depend on the higher ones: reception, pattern processing, pattern matching, and registering occur
-
-without awareness, awareness occurs without observing (background awareness of a room's general
-
-layout, for instance, does not require directing awareness at it), and recognition occurs without
-
-reflection. These are relations of logical dependence, not stages that complete one after another.
-
-In a functioning system, all of the links operate together and continuously, consistent with the
-
-iterative account of confirmation in Section 2.2.1.
-
-
-
-Second, comparison operates at every level. Reception compares a signal with a baseline; pattern
-
-processing compares signals with one another; pattern matching compares a processed signal with a
-
-held pattern, and recognition is such a match reaching awareness; attention is drawn partly by
-
-comparing a signal with a prediction; and reflective confirmation compares one's own result with
-
-further signals. Each of these comparisons returns either a contrast, which finds a difference, or a
-
-match, which finds a sameness. Comparison is therefore not a final step before knowledge but the
-
-operation of which every step consists, at increasing levels of sophistication: physical contrast,
-
-then pattern matching, then checking.
-
-
-
-Third, confirmation operates at two levels. Implicit, operational confirmation is the discrimination
-
-performed in reception, pattern processing, pattern matching, and registering; it occurs without any
-
-knowing, as when an electronic comparator settles which of two voltages is higher. Reflective
-
-confirmation is knowingly checking a result. Knowledge requires the second, and the second rests on
-
-the first. If all forms of confirmation, implicit ones included, were impossible, no system could
-
-knowingly establish that anything is present; and without that, it could not identify what it
-
-encounters, distinguish one thing from another, or establish what a comparison reveals. Confirmation
-
-is therefore not only a requirement for knowledge but a foundational condition of epistemically
-
-meaningful cognition.
-
-
-
-Fourth, different systems occupy different portions of the chain. An electronic comparator registers
-
-and discriminates without awareness. A dust mite locates and consumes food through chemical,
-
-tactile, and humidity sensing integrated by a small central nervous system, which involves
-
-reception, pattern processing, pattern matching, registering, and automatic interpretation, with no
-
-evidence of reflection; whether it has any awareness, and so any recognition, cannot currently be
-
-confirmed either way, which makes it an instance of the boundary described in Section 2.2. A human
-
-newborn has the lower links in place and develops the higher ones over time. An adult human
-
-exercises the whole chain. In artificial systems, reception, pattern processing, pattern matching,
-
-and registering are clearly present, while the presence of awareness, and therefore of recognition,
-
-is unsettled (Section 13.1).
-
-
-
-A note on terminology: throughout this paper, "observer" denotes any detecting system, including
-
-instruments, whereas "observing," as a link in the chain, denotes directed awareness. An instrument
-
-is therefore an observer in the first sense without observing in the second. "Detection" and
-
-"registering" are used interchangeably. "Reception" denotes a signal's changing the system's state
-
-relative to its baseline enough to affect further processing; a signal can reach a system without
-
-being received. Registering does not require awareness; a registered signal "stands out" to a system
-
-when it registers with awareness. "Pattern matching" denotes the comparison of a processed signal
-
-with a held pattern, with or without awareness, and "recognition" denotes pattern matching that
-
-reaches awareness.
-
-
-
-Accordingly:
-
-
-
-> Knowledge is reached when a system compares its own results against further signals, and every
-
-link beneath that comparison is itself a comparison.
-
-
-
-3.6.1 Interpretation and Experience
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The layered chain also clarifies where experience comes from. A signal is not the experience it
-
-gives rise to. What travels from the ear to the brain is a pattern of electrical impulses along the
-
-auditory nerve, not sound; the sound that is heard—its pitch, loudness, and timbre—is the brain's
-
-interpretation of those impulses. The same holds for every sense. Light does not travel into the
-
-brain, and neither does warmth, pressure, or any other experienced quality. What arrives is signal,
-
-and what is experienced is the system's interpretation of it.
-
-
-
-The clearest evidence is that the kind of experience depends on which part of the system interprets
-
-a signal, not on what produced the signal. Pressure on a closed eye is experienced as light, because

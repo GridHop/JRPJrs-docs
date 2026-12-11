@@ -1,6 +1,30 @@
 # Info
 
-Part 22 of 24 (1,793 words)
+Part 22 of 24 (1,792 words)
+
+dynamics through fast clock cycles. It would likely be argued that such approximation does not
+
+instantiate the continuous, irreversible generation of a relativistic present; it simulates it. But
+
+if a future device achieves a true physical continuity (e.g., using analog neuromorphic circuits),
+
+then the line blurs. At that point, the criterion would shift to whether that physical process is
+
+part of the ongoing generation of the universe’s present hypersurface—which it would be, because
+
+it’s made of the same fields and matter (as, in that respect, is any physical hardware, including
+
+today’s digital computers).
+
+
+
+—
+
+
+
+1. The Significance of “Unawareness of the Pause”
+
+
 
 Your point that the AI can be made unaware of the pause is important: it shows that phenomenal
 
@@ -375,25 +399,3 @@ does the info always need to be being thought about in order for the BCI to be a
 info?
 
 
-
-Does “experiencing backwards (T1→T0)”=one’s experiences reverse-propagate, one is ‘passenger of
-
-experience’ “observing ‘already present-in-own-brain info’” via the ‘outcome’ arrives before the
-
-‘prediction’, making authorship/evaluation impossible?
-
-
-
-If “experiencing backwards (T1→T0)” means that conscious experience itself traverses an already-
-
-existing sequence of brain states in reverse order, then outcomes would indeed be encountered before
-
-predictions, conclusions before inferences, and answers before questions. In that sense, the
-
-experiencer would not be generating those outcomes within their experienced direction of time. They
-
-would encounter informational states that are already present in the brain state being traversed.
-
-
-
-However, saying that the experiencer is “observing already-present-in-own-brain information” may be

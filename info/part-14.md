@@ -1,6 +1,42 @@
 # Info
 
-Part 14 of 24 (1,795 words)
+Part 14 of 24 (1,798 words)
+
+• rage without cruelty
+
+• boundaries without annihilation
+
+• refusal without wishing suffering
+
+
+
+That’s why moral frameworks, legal systems, and even therapy work so hard to keep this separation
+
+intact. When it collapses, things get... medieval, fast.
+
+
+
+1. Why people still call it “hate”
+
+
+
+Because English is emotionally lazy sometimes
+
+
+
+Words like disgust, revulsion, moral rejection, protective fury, or absolute refusal exist—but
+
+“hate” is the blunt instrument people reach for when:
+
+
+
+• the emotion is intense
+
+• the boundary is non-negotiable
+
+• forgiveness is not currently on the table
+
+
 
 So the term “hate” often signals strength, not malice—even though it can slide into malice if
 
@@ -491,55 +527,3 @@ degraded — but the system that could, in principle, generate consciousness sti
 Death and brain death do not meet that criterion.
 
 
-
-1. Conscious states
-
-
-
-• Wakefulness
-
-• Dreaming
-
-• Lucid dreaming
-
-
-
-1. Unconscious states (living brain present)
-
-
-
-• Deep anesthesia
-
-• Non-REM dreamless sleep
-
-• Certain comas
-
-• Some seizure states
-
-
-
-️ Key property:
-
-
-
-No conscious experience now, but capacity remains in principle
-
-
-
-1. Non-conscious / no-capacity states
-
-
-
-• Brain death
-
-• Biological death
-
-
-
-️ Key property:
-
-
-
-No experience and no capacity for experience in the organism (ordinary human consciousness is well
-
-established to depend on a functioning brain; whether any form of consciousness could exist without

@@ -1,6 +1,326 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 13 (1,793 words)
+Part 03 of 13 (1,798 words)
+
+> Scientific and intellectual credibility must always be grounded in reproducible evidence.
+
+
+
+5.  Knowledge extends only as far as its confirmation
+
+
+
+> Confirming one result does not confirm the results associated with it.
+
+
+
+These principles establish the epistemological foundation for the rest of the paper. If knowledge
+
+depends on confirmation, and confirmation depends on detectable signals, then understanding reality
+
+requires understanding how signals are generated, detected, and interpreted—which is the focus of
+
+the next section.
+
+
+
+2.5 Scope of the Framework: Descriptive Rather Than Normative
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework developed in this paper is primarily descriptive rather than normative.
+
+
+
+Its goal is to explain:
+
+
+
+How knowledge is formed
+
+
+
+What structural conditions make knowledge possible
+
+
+
+What limits constrain epistemic access
+
+
+
+It does not attempt to provide a complete account of:
+
+
+
+How beliefs ought to be formed
+
+
+
+What constitutes justified belief in a normative sense
+
+
+
+Which inferential practices are rationally required
+
+
+
+Traditional approaches to normative epistemology—such as foundationalism, coherentism, and
+
+reliabilism—address questions of justification, rationality, and epistemic obligation. While the
+
+present framework is compatible with aspects of these approaches, it does not seek to resolve
+
+debates among them.
+
+
+
+Instead, it provides a structural account within which such theories may operate:
+
+
+
+Any normative theory of knowledge must function within the constraints of signal-based access,
+
+detection limits, and interpretive processes
+
+
+
+The iterative model of confirmation developed in Section 2.2.1 introduces elements that may align
+
+with coherentist or reliabilist perspectives, particularly in its emphasis on:
+
+
+
+Cross-validation
+
+
+
+Predictive success
+
+
+
+Consistency within constraint
+
+
+
+However, these are presented as features of how knowledge systems function, not as prescriptive
+
+rules governing how beliefs should be formed.
+
+
+
+Thus:
+
+
+
+This framework defines the boundaries within which justification must occur, rather than specifying
+
+the rules of justification itself
+
+
+
+This distinction ensures clarity of scope while allowing the framework to serve as a foundation for
+
+further normative analysis.
+
+
+
+2.5.1 Clarification on Descriptive Usage of "Knowledge"
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Throughout this framework, statements such as "knowledge requires confirmation" are intended as
+
+definitional within the model rather than prescriptive in a normative sense.
+
+
+
+That is:
+
+
+
+The framework does not assert how knowledge must be defined universally
+
+
+
+It introduces a specific usage of the term "knowledge" for the purpose of structural analysis
+
+
+
+Alternative epistemological frameworks may adopt different definitions. The present framework
+
+instead establishes:
+
+
+
+A constrained definition of knowledge tied to signal-based confirmation
+
+
+
+Accordingly:
+
+
+
+Claims about knowledge within this paper should be interpreted as internal to the framework, not as
+
+universal normative prescriptions
+
+
+
+2.6 Adjudication Between Competing Interpretations
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+While the framework establishes how knowledge is formed and what constraints apply, an additional
+
+question arises:
+
+
+
+How should systems evaluate competing interpretations of the same signals?
+
+
+
+Within the signal-based model, multiple interpretations may be consistent with a given set of
+
+detected signals. Therefore, adjudication requires structured criteria beyond mere detection.
+
+
+
+The framework identifies several constraints that jointly guide interpretation selection:
+
+
+
+1. Consilience (Cross-Domain Coherence)
+
+
+
+Interpretations that align with independently supported interpretations across domains are favored.
+
+
+
+2. Predictive Power
+
+
+
+Interpretations that generate accurate, testable predictions about future signals are strengthened.
+
+
+
+3. Explanatory Compression
+
+
+
+Interpretations that account for a wide range of signals with fewer assumptions are preferred.
+
+
+
+4. Robustness Under Perturbation
+
+
+
+Interpretations that remain stable under variation in input signals or conditions are more reliable.
+
+
+
+5. Constraint Compatibility
+
+
+
+Interpretations must remain consistent with established logical, physical, and computational limits.
+
+
+
+6. Reproducibility
+
+
+
+Interpretations that can be independently reconstructed by multiple systems from similar signals
+
+gain credibility.
+
+
+
+No single criterion is sufficient in isolation. Instead:
+
+
+
+Adjudication emerges from the convergence of multiple constraints
+
+
+
+This does not guarantee a unique correct interpretation in all cases. However, it establishes:
+
+
+
+A structured method for evaluating and refining competing interpretations
+
+
+
+Thus, the framework extends beyond boundary-setting by providing:
+
+
+
+A constraint-based system for interpretation selection
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+3. The Signal-Based Model of Reality Access
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+3.1 What a "Signal" Is
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Within this framework, a signal is any detectable physical or informational change that can be
+
+interpreted by an observer or system. Signals are the only means by which information about reality
+
+becomes accessible.
+
+
+
+Signals take many forms, including:
+
+
+
+• Electromagnetic (light, radio waves, infrared radiation)
+
+
+
+• Mechanical (sound waves, pressure, vibration)
+
+
+
+• Chemical (odor molecules, pheromones, biochemical markers)
+
+
+
+• Thermal (heat emissions)
+
+
+
+• Electrical (neural activity, bioelectric signals)
+
+
+
+• Digital/informational (encoded data transmitted between systems)
+
+
+
+Crucially, signals are not the things themselves—they are carriers of information about things.
 
 What we perceive or measure is never the object directly, but the interaction between that object
 
@@ -395,163 +715,3 @@ temporary states can diminish the signals an observer receives or its interpreti
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Because detection depends on the capabilities of the observer, knowledge is inherently observer-
-
-dependent.
-
-
-
-Different systems have access to different subsets of reality based on their detection mechanisms:
-
-
-
-• A dog perceives scent patterns inaccessible to humans
-
-
-
-• A bat detects ultrasonic echoes
-
-
-
-• Scientific instruments reveal phenomena beyond human senses
-
-
-
-• Artificial systems may process signals at scales or speeds unavailable to biological systems
-
-
-
-Thus, reality is not accessed uniformly. Instead:
-
-
-
-> Each observer interacts with a filtered version of reality defined by its detection capabilities.
-
-
-
-This does not imply that reality itself is subjective, but that access to reality is constrained and
-
-perspectival.
-
-
-
-What fixes each observer's filtered access is its built-in capacity: the physical tuning of its
-
-receptors and its innate biases, which determine which variations can count as signals for it at all
-
-(Section 3.6). Observers also differ in how they interpret what they receive, and these differences
-
-have two sources. Built-in capacity is largely shared within a species and differs mainly between
-
-species and between substrates. Learned held patterns and learned significance differ between
-
-individuals, even within a species, so the same signal can be interpreted differently by two members
-
-of the same species, as when a name spoken in a conversation nobody was following catches the
-
-attention only of the listener whose name it is (Section 3.6).
-
-
-
-3.6 From Signal Reception to Knowledge: The Layered Structure of Access
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The preceding sections establish that all access to reality passes through detection. Detection,
-
-however, is not a single step from signal to knowledge. Between a signal's reaching a system and
-
-that system's knowing something, several distinct capacities are involved, each depending on those
-
-below it. The framework represents this as a layered chain:
-
-
-
-> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
-
-pattern matching → registering + awareness → focused registering + observing + recognition →
-
-reflection → reflective confirmation (a comparison) → knowledge
-
-
-
-Each link can be characterized as follows.
-
-
-
-1. Built-in capacity
-
-
-
-A system's physical structure: receptors tuned to particular kinds of variation, together with
-
-innate biases that give certain signals priority before anything has been learned. A receptor's
-
-tuning is itself a built-in held pattern: a receptor whose shape fits only certain molecules
-
-responds to those molecules and not to others. In human newborns, for example, high contrast,
-
-motion, face-like arrangements (Johnson et al., 1991), and human voices receive such priority. The
-
-system does not register or know its own built-in capacity. This structure determines which
-
-variations can count as signals for that system at all, and it is the non-epistemic ground of the
-
-observer-relativity described in Sections 3.1.1 and 3.5.
-
-
-
-2. Signal reception
-
-
-
-A signal's changing the system's state relative to its baseline enough to affect further processing.
-
-Reception is already a minimal comparison—signal against baseline—and a comparison of a
-
-particular kind: a contrast, which finds a difference. A signal can reach a system without being
-
-received: ultraviolet light reaching the human eye and a sound below the threshold of hearing reach
-
-the system without changing anything that further processing can use. Receiving a signal also does
-
-not mean registering every part of it: when a faint signal is buried in noise, the system at least
-
-registers that something was received, but processing and matching never single out the faint signal
-
-within it, so it does not register as a signal of its own.
-
-
-
-3. Pattern processing
-
-
-
-Pattern processing is the transformation of received signals into structured features—edges,
-
-contours, pitch, rhythm, texture—largely through contrasts between inputs, as when the responses of
-
-neighboring receptors are compared to pick out an edge. It is where the system begins generating its
-
-own model from the signals: the later links work on this generated structure rather than on the
-
-signal itself, and the character of the system's receptors shapes what that structure can contain
-
-(Section X.1). Processing is also shaped from above, since held patterns and predictions bias it,
-
-consistent with the iterative interplay of internal generation and detection described in Section
-
-12.2. Pattern processing does not require awareness.
-
-
-
-4. Pattern matching
-
-
-
-Pattern matching is the comparison of a processed signal with a held pattern: a held pattern, the
-
-currently processed signal, and a match between them. Where reception and pattern processing find

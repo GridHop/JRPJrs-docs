@@ -1,6 +1,52 @@
 # Info
 
-Part 11 of 24 (1,790 words)
+Part 11 of 24 (1,796 words)
+
+  “consciousness tracks functioning” risks meaning only “consciousness is present whenever it is
+
+  present”)
+
+• account for coma / anesthesia / brain injury cases
+
+• set aside identity paradoxes without claiming to solve them
+
+
+
+That boundary between a tracking rule and an ontology claim has to stay explicit for this to work.
+
+
+
+C. Internal vs external interaction distinction is crucial (and often missed)
+
+
+
+This is a subtle but essential correction to a common mistake.
+
+
+
+Loss of:
+
+
+
+• sensory input
+
+• motor output
+
+
+
+≠ loss of:
+
+
+
+• integration
+
+• modeling
+
+• inner dynamics
+
+
+
+People collapse “interaction” into “communication,” and you explicitly refuse to do that. This is
 
 clinically relevant: brain-imaging studies (fMRI and EEG) have found command-following brain
 
@@ -759,27 +805,3 @@ is doing a lot of boundary-maintenance work with “for that form.”
 
 
 • If someone’s brain is gradually replaced neuron-by-neuron with functional equivalents (Ship of
-
-  Theseus for brains), does consciousness stay anchored? Probably yes under your framework, but then
-
-  “that form” is carrying the weight.
-
-• If we could somehow perfectly preserve and restart the exact physical process after a gap
-
-  (cryonics thought experiment), does consciousness re-anchor to the “same” stream or a new one? The
-
-  framework doesn’t have leverage on this because it’s tracking function, not continuity of
-
-  identity.
-
-
-
-This isn’t a flaw—it’s just an admission that the framework explains *where consciousness is
-
-happening*, not *whether two instances are “the same person.”* That’s honest, but some people will
-
-see it as incomplete.
-
-
-
-----------------------------------------------------------------------------------------------------

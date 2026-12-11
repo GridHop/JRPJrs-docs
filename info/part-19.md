@@ -1,6 +1,26 @@
 # Info
 
-Part 19 of 24 (1,796 words)
+Part 19 of 24 (1,797 words)
+
+for example, “I had intended to try out skydiving but I changed my mind about doing that”)
+
+
+
+I think a system based on externalized physical conduct and its associated intent, while
+
+categorically excluding purely mental phenomena from accountability, is better.
+
+
+
+By “excluding purely mental phenomena,” I mean that private thoughts, imaginings, fantasies,
+
+desires, feelings, beliefs, and similar internal mental states should not themselves be grounds for
+
+punishment or accountability. Accountability should arise from what a person actually does in the
+
+world and the effects their conduct has on other people.
+
+
 
 This does not mean intent is irrelevant. Intent, motive, knowledge, recklessness, fear, and similar
 
@@ -297,17 +317,3 @@ but it’s still part of reality, located at its own time just as Paris is locat
 The analogy doesn’t establish that time and space are metaphysically identical; it illustrates a
 
 structural similarity between spatial and temporal relations. Likewise, the prime-number example
-
-illustrates an unrestricted “there exists,” but mathematical existence and concrete existence in
-
-space and time are philosophically distinguishable. So an argument that eternalism says “different
-
-times are the same time” misses the view, and eternalists will simply say that isn’t their position.
-
-
-
-Physics agrees on this point. In relativity, events along a single history, such as a person’s birth
-
-and that person’s death, are never simultaneous in any reference frame, because one lies in the
-
-other’s causal future. Relativity makes simultaneity depend on the reference frame only for events

@@ -1,6 +1,18 @@
 # Info
 
-Part 08 of 24 (1,792 words)
+Part 08 of 24 (1,796 words)
+
+anti-explanation cultures stagnate is an empirical one that would need historical evidence.
+
+
+
+4) The language section: how meaning forms
+
+
+
+Reverse-engineering meaning from use → hypothesis testing → social feedback loops
+
+
 
 That is close to usage-based accounts of how children learn language (for example, Michael
 
@@ -609,11 +621,3 @@ broken feedback, or category errors.
 
 
 ----------------------------------------------------------------------------------------------------
-
-A) Most “deep disagreements” are really interface disagreements
-
-----------------------------------------------------------------------------------------------------
-
-
-
-If knowledge requires loop closure (claim → check → feedback → update), then two people can be

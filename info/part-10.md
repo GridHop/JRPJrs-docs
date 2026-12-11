@@ -2,6 +2,12 @@
 
 Part 10 of 24 (1,791 words)
 
+• Converting speculative claims into interface questions.
+
+
+
+Using one structural rule for identity, knowledge, meaning, and digital causality is economical, but
+
 economy is not confirmation: the rule earns its keep only where it yields predictions or
 
 distinctions that could turn out wrong.
@@ -34,15 +40,25 @@ Some truths are:
 
 
 
-Your model can handle that — but only if “loop closure” includes multi-layered, delegated,
+Your model can handle that — but only if “loop closure” includes mediated, probabilistic feedback
 
-probabilistic feedback structures, not just direct intervention.
+structures, not just direct intervention: instruments, records, and traces can close a loop once
+
+other ways of producing them have been ruled out.
 
 
 
-Otherwise it risks sliding into “only what I can test personally counts,” which your own framework
+That is different from letting delegated checking count as knowing. Checks performed by others
 
-rejects.
+support trust in them; a claim becomes known to someone only once that someone has confirmed it.
+
+Truths supported only by instrumentation beyond an individual’s access still carry epistemic value
+
+for that individual, as well-founded trust. What the framework rejects is the idea that one must
+
+personally confirm everything before relying on it, not the idea that knowing a claim requires one’s
+
+own confirmation.
 
 
 
@@ -50,7 +66,9 @@ So the more defensible version is:
 
 
 
-Loop closure can be distributed, probabilistic, and mediated — but it must still exist.
+Loop closure can be mediated and probabilistic — but it must still close for the one who claims to
+
+know.
 
 
 
@@ -589,49 +607,3 @@ A statement of this kind can:
 
 
 • make testable predictions, provided “functioning” is specified independently (otherwise
-
-  “consciousness tracks functioning” risks meaning only “consciousness is present whenever it is
-
-  present”)
-
-• account for coma / anesthesia / brain injury cases
-
-• set aside identity paradoxes without claiming to solve them
-
-
-
-That boundary between a tracking rule and an ontology claim has to stay explicit for this to work.
-
-
-
-C. Internal vs external interaction distinction is crucial (and often missed)
-
-
-
-This is a subtle but essential correction to a common mistake.
-
-
-
-Loss of:
-
-
-
-• sensory input
-
-• motor output
-
-
-
-≠ loss of:
-
-
-
-• integration
-
-• modeling
-
-• inner dynamics
-
-
-
-People collapse “interaction” into “communication,” and you explicitly refuse to do that. This is

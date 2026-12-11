@@ -1,6 +1,58 @@
 # Info
 
-Part 15 of 24 (1,791 words)
+Part 15 of 24 (1,790 words)
+
+1. Conscious states
+
+
+
+• Wakefulness
+
+• Dreaming
+
+• Lucid dreaming
+
+
+
+1. Unconscious states (living brain present)
+
+
+
+• Deep anesthesia
+
+• Non-REM dreamless sleep
+
+• Certain comas
+
+• Some seizure states
+
+
+
+️ Key property:
+
+
+
+No conscious experience now, but capacity remains in principle
+
+
+
+1. Non-conscious / no-capacity states
+
+
+
+• Brain death
+
+• Biological death
+
+
+
+️ Key property:
+
+
+
+No experience and no capacity for experience in the organism (ordinary human consciousness is well
+
+established to depend on a functioning brain; whether any form of consciousness could exist without
 
 one is a separate metaphysical question that science has not settled)
 
@@ -563,19 +615,3 @@ Finally, combining these threads, a broader conclusion is that autonomy avoids p
 through layered descriptions: biological dependence doesn’t cancel ontological independence at the
 
 agency level. We’re not isolated or self-caused, but we’re non-identical and non-subsumed by others.
-
-This fits moderate functionalist views, where what matters is the architecture of thinking
-
-processes, not the “container.” In digital or hypothetical multi-reality contexts, this extends to
-
-stable overlaps without instability—multiple autonomous systems can share spaces (like coordinates
-
-in a simulation) without bleeding into each other, thanks to isolation mechanisms. The takeaway?
-
-Independence is compatible with complexity, plurality, and even shared realities, which makes it a
-
-usable starting point for ethics, AI design, and personal growth; how well it serves each is
-
-something to check in that application.
-
-
