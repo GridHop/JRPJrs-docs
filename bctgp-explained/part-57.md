@@ -1,6 +1,104 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 57 of 69 (1,792 words)
+Part 57 of 69 (1,798 words)
+
+Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
+
+    41–76.
+
+
+
+Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
+
+    Letters, 66, 260–263.
+
+
+
+Broad, C. D. (1923). Scientific Thought. Routledge.
+
+
+
+Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
+
+    University Press.
+
+
+
+Brown, H. R., & Wallace, D. (2005). Solving the measurement problem: De Broglie–Bohm loses out to
+
+    Everett. Foundations of Physics, 35, 517–540.
+
+
+
+Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
+
+    gravity. Physical Review D, 51, 5600–5629.
+
+
+
+Callender, C. (2017). What Makes Time Special? Oxford University Press.
+
+
+
+Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
+
+    Wesley.
+
+
+
+Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
+
+
+
+Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
+
+    localisability of events in the presence of gravitating quantum systems. Nature Communications,
+
+    11, 2672.
+
+
+
+Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
+
+
+
+Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
+
+    2013(11), 135.
+
+
+
+Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
+
+    definite causal structure. Physical Review A, 88, 022318.
+
+
+
+Choquet-Bruhat, Y., & Geroch, R. (1969). Global aspects of the Cauchy problem in general relativity.
+
+    Communications in Mathematical Physics, 14, 329–335.
+
+
+
+Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
+
+    Society.
+
+
+
+Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
+
+    Physical Review D, 58, 116002.
+
+
+
+Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
+
+
+
+Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
+
+
 
 Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
 
@@ -447,95 +545,3 @@ Parfit, D. (1984). Reasons and Persons. Oxford University Press.
 
 
 Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
-
-    localization. Physical Review A, 39, 2277–2289.
-
-
-
-Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
-
-
-
-Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
-
-    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
-
-
-
-Placek, T., & Belnap, N. (2012). Indeterminism is a modal notion: Branching spacetimes and Earman’s
-
-    pruning. Synthese, 187.
-
-
-
-Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
-
-    Astronomy & Astrophysics, 641, A1.
-
-
-
-Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
-
-    Astrophysics, 641, A6.
-
-
-
-Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
-
-    Astronomy & Astrophysics, 641, A7.
-
-
-
-Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
-
-    quantum field theory. Physical Review D, 105, 065003.
-
-
-
-Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
-
-    Aristotelian Society, 113, 321–363.
-
-
-
-Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
-
-
-
-Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
-
-    Communications, 6, 7913.
-
-
-
-Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
-
-
-
-Rickles, D. (2016). Philosophy of Physics. Polity Press.
-
-
-
-Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
-
-    Physical Review D, 61, 024002.
-
-
-
-Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
-
-    Astronomical Journal, 116, 1009–1038.
-
-
-
-Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
-
-    relativity. Philosophy of Science, 33(4), 341–344.
-
-
-
-Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
-
-
-
-Saunders, S. (2010). Chance in the Everett interpretation. In S. Saunders, J. Barrett, A. Kent, & D.

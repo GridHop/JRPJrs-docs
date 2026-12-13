@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 48 of 63 (1,794 words)
+Part 48 of 63 (1,792 words)
+
+    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
+
+    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
+
+    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
+
+    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
+
+    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
+
+    of the other clock, and
+
+
+
+        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
+
+
+
+    For an incoherent mixture of the two offsets the same probability is ½, and when W_{1ψ} = W_{2ψ}
+
+    it is 1. Its departure from ½ is half the real part of the overlap of the states produced by the
+
+    two orders of the interactions.
+
+
+
+Proof. (a) The operator ∂_{tA} + ∂_{tB} differentiates along the lines of constant Δ, with s = t_A
+
+as parameter, so on each line the constraint reads i dΨ/ds = H_Δ(s)Ψ, whose solutions are
+
+U_Δ(s)χ(Δ). The offset commutes with P_A + P_B, since [P_A, T_A] = [P_B, T_B] = −i, and with every
+
+function of T_A and T_B. Relative to A, the conditional state is ψ_A(τ)(t_B) = U_{τ − tB}(τ) χ(τ −
+
+t_B). Its norm is ∫ ‖χ(Δ)‖² dΔ because each U_Δ(τ) is unitary, and every ψ is attained, with χ(Δ) =
+
+U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the
+
+same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (relative to A) or t_B =
 
 τ′ (relative to B). (c) For Δ ∈ I and s ≥ s*, no interaction is active, so U_Δ(s) = e^{−iHS(s − s*)}
 
@@ -257,67 +297,3 @@ Q15.2 Three Pathways
     Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
 
     time permits a single-history generative interpretation. A formally stationary physical state
-
-    does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
-
-    succession of unique outcomes requires further interpretation or dynamics. Material reference
-
-    systems such as Brown–Kuchař dust (Brown & Kuchař 1995) are candidates for a physically
-
-    instantiated time.
-
-
-
-    (iii) *Causal sets.* Causal-set approaches make causal order fundamental, and classical
-
-    sequential growth models generate a causal set element by element (Bombelli, Lee, Meyer & Sorkin
-
-    1987; Rideout & Sorkin 2000). The labels of the growth sequence are, however, gauge: the physics
-
-    is required to be independent of the order in which elements are born. Theorem 13.4 and
-
-    Proposition 13.7 offer an analogue of this situation: for a past-finite causal order with
-
-    commuting operations at unrelated elements, every natural labeling generates the same history
-
-    measure, so the choice of generative labeling is empirically invisible (Corollary 13.5,
-
-    Proposition 13.7(b)). A CTGP reading would then treat one labeling as ontologically generative
-
-    without physical effect, which places it in the interpretive case of §14.6, unless an invariant
-
-    ordering or an appropriate continuum limit can be found.
-
-
-
-The recommended order is to begin with pathway (i), to use pathway (ii) to examine the problem of
-
-time, and to treat pathway (iii) as a possible realization rather than CTGP’s presumed foundation.
-
-
-
-Q15.3 Compatibility Conditions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A candidate quantum-gravity theory would have to answer five questions affirmatively.
-
-
-
-    (Q1) *Forward generation.* Does it admit a physically meaningful forward-generative formulation?
-
-    A global mathematical description is not disqualifying; an indispensable independent future
-
-    boundary input would conflict with generability.
-
-
-
-    (Q2) *One realized history.* Can it support one realized physical history? A superposition in a
-
-    quantum state is not a contradiction, but CTGP requires a definite factual history rather than
-
-    many equally realized branches.
-
-

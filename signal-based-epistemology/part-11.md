@@ -1,118 +1,50 @@
 # Signal-Based Epistemology — Explained
 
-Part 11 of 13 (1,800 words)
+Part 11 of 15 (1,785 words)
 
-Models that treat signals as arising from external systems enable reliable prediction and
+• Individuals within a society
 
-manipulation of future observations. The success of such models suggests that they are tracking
 
-stable features of an underlying reality, rather than merely organizing self-contained signal
 
-patterns.
+Each system operates independently, even though they are embedded within a shared context.
 
 
 
-4. Constraint structure
+10.4 Conscious Individuals as Systems
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Signals are not arbitrary; they are constrained by physical, logical, and computational limits.
 
-These constraints are more plausibly understood as reflecting the structure of an underlying reality
+Conscious individuals can be understood as systems in this sense:
 
-than as unexplained properties of signals themselves.
 
 
+• The brain and body form an integrated network of interacting components
 
-Importantly, this inference does not claim that external reality is known directly or completely.
 
-Rather, it asserts that:
 
+• Cognitive processes emerge from neural dynamics
 
 
-> External reality is the best-supported explanatory posit for the structured, constrained, and
 
-intersubjectively consistent signals we observe.
+• Behavior arises from internal organization and external interaction
 
 
 
-Thus, the framework maintains a form of epistemically constrained realism:
+At the same time, individuals exhibit:
 
 
 
-• Reality is objective and exists independently of observation
+• Distinct perspectives
 
 
 
-• Access to that reality is always indirect, mediated by signals
+• Independent decision-making processes
 
 
 
-• Knowledge consists of structured inferences about that reality based on available signals
-
-
-
-This position preserves the central thesis of signal mediation while avoiding the collapse into a
-
-purely signal-contained ontology.
-
-
-
-12.11.1 Status of External Reality Within the Framework
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The framework supports an interpretation in which an external, observer-independent reality exists
-
-and produces the signals that systems detect and interpret.
-
-
-
-This interpretation is favored because it provides:
-
-
-
-Causal coherence across observations
-
-
-
-Consistency across independent observers
-
-
-
-Explanatory power for persistent structure in detected signals
-
-
-
-Predictive reliability in scientific practice
-
-
-
-However, it is important to clarify:
-
-
-
-This interpretation is not strictly derived from the signal-based framework itself
-
-
-
-The framework is compatible with alternative positions, including:
-
-
-
-Phenomenalism (reality as structured experience)
-
-
-
-Idealism (reality as fundamentally mental)
-
-
-
-Such positions can accept the full signal-based structure while differing in their ontological
-
-commitments.
+• Unique internal states
 
 
 
@@ -120,97 +52,123 @@ Thus:
 
 
 
-The framework constrains how reality can be accessed
+> A conscious individual is both a system and an independent existence.
 
 
 
-But does not uniquely determine what reality ultimately is
+The designation "system" refers to internal structure, while "independent existence" refers to
 
+relational status relative to other entities.
 
 
-—----------------------------------------------------------------------------------------------—
 
+10.5 Independence Without Isolation
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-—----------------------------------------------------------------------------------------------—
 
 
+A common misconception is that independence requires complete separation or lack of influence.
 
-—----------------------------------------------------------------------------------------------—
+However, in practice:
 
 
 
-—----------------------------------------------------------------------------------------------—
+• No system exists in total isolation
 
 
 
-—----------------------------------------------------------------------------------------------—
+• All systems are embedded within environments and interact with other systems
 
-13. Implications
 
-—----------------------------------------------------------------------------------------------—
 
+• External influences do not eliminate internal autonomy
 
 
-13.1 Implications for Artificial Intelligence
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Therefore:
 
 
 
-Within the signal-based framework, artificial intelligence systems operate under the same
+> Independence is compatible with interaction, influence, and constraint.
 
-fundamental constraints as biological systems:
 
 
+An individual can be influenced by:
 
-• They receive inputs as signals (data)
 
 
+• Physical environment
 
-• They process those signals through structured models
 
 
+• Social context
 
-• They produce outputs based on inference and pattern matching
 
 
+• Biological processes
 
-This leads to several important implications:
 
 
+without being reducible to or controlled by another single entity.
 
-1.  AI does not access reality directly
 
 
+10.6 Misleading Analogies
 
-> It operates entirely on representations derived from data.
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-2.  What an AI system can represent or infer is bounded by training data and input signals
+Certain analogies fail to accurately capture the independence of conscious individuals.
 
 
 
-> If relevant signals are absent, the system cannot infer corresponding truths.
+Cells in a Body
 
 
 
-3.  AI cannot inherently verify truth
+• Cells function as components of a larger organism
 
 
 
-> It can assess consistency or likelihood, but verification requires external grounding.
+• Their roles are defined by the system as a whole
 
 
 
-4.  Unobserved or unrecorded events remain inaccessible
+• They lack independent agency at the level of the organism
 
 
 
-> Just as with human cognition, AI cannot recover information that has no available signal
+Ants in a Colony
 
-representation.
+
+
+• Individual ants contribute to colony-level behavior
+
+
+
+• The colony can function as a unified system
+
+
+
+• Individual autonomy is limited relative to the collective
+
+
+
+In contrast:
+
+
+
+• Humans are not merely components of a larger thinking system
+
+
+
+• There is no single overarching agent controlling all individuals
+
+
+
+• Each individual maintains its own cognitive processes and identity
 
 
 
@@ -218,111 +176,97 @@ Thus:
 
 
 
-> AI systems are fundamentally signal-processing entities, not direct observers of reality.
+> Analogies that treat individuals as subcomponents of a larger agent misrepresent human
 
+independence.
 
 
-The layered chain of Section 3.6 locates what remains open. Reception, pattern processing, pattern
 
-matching, and registering are clearly present in artificial systems. Whether awareness, and with it
+10.7 Identity and Persistence
 
-recognition, is present is unsettled, and the framework does not settle it. Verification, the third
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-implication above, corresponds to reflective confirmation: comparing a system's own results against
 
-further signals that are independent of the data from which those results were produced.
 
+Understanding individuals as systems also raises questions about identity over time.
 
 
-13.2 Implications for Scientific Reasoning
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+An individual system:
 
 
 
-Science, as previously discussed, is a structured method of signal interpretation. The framework
+• Changes continuously (physically and cognitively)
 
-reinforces several key points:
 
 
+• Maintains a degree of continuity through persistent structure and function
 
-• Scientific knowledge depends on observable evidence
 
 
+Identity is therefore not based on static sameness, but on:
 
-• Instruments extend detection capabilities but do not eliminate interpretive constraints
 
 
+• Continuity of organization
 
-• All measurements are mediated by signal interaction and processing
 
 
+• Persistence of causal structure
 
-This leads to a refined understanding:
 
 
+• Ongoing functional coherence
 
-> Scientific knowledge is constrained not only by current technology, but by what signals can exist
 
-and be detected.
 
+These criteria suit systems such as persons and organisms; conditions of persistence may differ by
 
+kind of entity. In every case, a change in a system's state does not by itself end the system whose
 
-Additionally:
+state it is.
 
 
 
-• Competing theories may explain the same signals
+This aligns with the broader framework:
 
 
 
-• Interpretation plays a central role in theory selection
+> Identity is maintained through evolving patterns within a system, not through fixed, unchanging
 
+substance.
 
 
-• Absolute certainty is not attainable—only increasing levels of confidence
 
+10.8 Summary
 
+~~~~~~~~~~~~
 
-13.3 Implications for Human Certainty and Belief
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+This section establishes a coherent view of identity and independence:
 
 
-The framework highlights a gap between subjective certainty and epistemic reliability.
 
+• A system is an organized set of interacting components with emergent properties
 
 
-Humans often:
 
+• Independence is relational and defined by non-reducibility, not isolation
 
 
-• Experience strong confidence in beliefs
 
+• Conscious individuals are both systems (internally structured) and independent existences
 
+  (relationally autonomous)
 
-• Treat perception or memory as direct access to truth
 
 
+• Interaction and shared constraints do not negate independence
 
-• Rely on intuition or authority
 
 
-
-However:
-
-
-
-• Confidence does not guarantee correctness
-
-
-
-• Memory is reconstructive
-
-
-
-• Perception is mediated and limited
+• Identity persists through continuity of structure and function, not static sameness
 
 
 
@@ -330,57 +274,213 @@ Thus:
 
 
 
-> Certainty is a psychological state, not a guarantee of truth.
+> Conscious individuals can be understood as autonomous systems embedded within a shared reality,
+
+maintaining distinct identities while interacting with other systems.
 
 
 
-This has implications for:
+The next section examines how these principles apply to speculative claims about dimensions,
+
+universes, and alternative realities, clarifying what is supported by current science and what lies
+
+beyond empirical confirmation.
 
 
 
-• Critical thinking
+—----------------------------------------------------------------------------------------------—
+
+11. Reality Boundaries: Dimensions, Universes, and Speculation
+
+—----------------------------------------------------------------------------------------------—
 
 
 
-• Evaluation of evidence
+11.1 What Science Supports
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-• Interpretation of personal experience
+Modern physics allows for the possibility that reality may extend beyond immediately observable
+
+structures, but such possibilities remain theoretical and unconfirmed.
 
 
 
-13.4 Implications for Knowledge Limits
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Several major frameworks propose additional dimensions or multiple universes:
 
 
 
-A central consequence of the framework is the recognition that:
+• String Theory / M-theory
 
 
 
-> Some truths may be permanently unknowable.
+> Suggests that fundamental particles arise from vibrating strings in a higher-dimensional space
+
+(typically 10–11 dimensions), with extra dimensions compactified at extremely small scales.
 
 
 
-This follows from:
+• Cosmic Inflation and "bubble universes"
 
 
 
-• Signal absence (no detectable trace)
+> Proposes that rapid early expansion could generate multiple causally disconnected regions
+
+("universes") with differing properties.
 
 
 
-• Signal loss (information degraded or destroyed)
+• Quantum cosmological models and landscape theories
 
 
 
-• Detection limits (signals exist but cannot be observed)
+> Explore the possibility of multiple physically distinct configurations of reality.
 
 
 
-• Interpretive limits (signals cannot be fully understood)
+However, it is essential to emphasize:
+
+
+
+> These frameworks are mathematically motivated but not empirically confirmed.
+
+
+
+No direct observation has verified the existence of additional universes or accessible higher-
+
+dimensional domains.
+
+
+
+11.2 Misinterpretations and Unsupported Claims
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Popular interpretations often extend scientific terminology into unsupported territory. A common
+
+example involves claims that other dimensions or universes can be accessed through "frequency,"
+
+"vibration," or similar mechanisms.
+
+
+
+These interpretations are misleading for several reasons:
+
+
+
+1.  In theoretical physics, "vibration" refers to mathematical properties of fields or strings, not
+
+   controllable physical processes for navigation or access.
+
+
+
+2.  No known mechanism allows an observer to transition between universes or dimensions through
+
+   manipulation of frequency or energy states.
+
+
+
+3.  There is no empirical evidence of:
+
+
+
+• Individuals accessing alternate dimensions
+
+
+
+• Instruments detecting or traversing other universes
+
+
+
+• Physical transitions between distinct spacetime domains
+
+
+
+Thus:
+
+
+
+> Claims of accessing other realities through frequency or vibration lack scientific grounding.
+
+
+
+Such ideas may function as metaphorical or speculative constructs, but they are not supported by
+
+current physics.
+
+
+
+11.3 Observability and Epistemic Boundaries
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The possibility of other dimensions or universes raises a fundamental issue: observability.
+
+
+
+If a domain:
+
+
+
+• Does not produce detectable signals
+
+
+
+• Does not interact causally with our observable universe
+
+
+
+then:
+
+
+
+> It cannot be empirically confirmed.
+
+
+
+This aligns with the signal-based framework:
+
+
+
+• Knowledge requires detectable signals
+
+
+
+• Detection requires interaction
+
+
+
+• Without interaction, no signals are produced
+
+
+
+Therefore, even if other universes or dimensions exist:
+
+
+
+• They may be permanently inaccessible
+
+
+
+• Their existence may remain speculative rather than empirically grounded
+
+
+
+11.4 The Role of Indirect Evidence
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In some cases, theories propose that indirect signatures could reveal otherwise inaccessible
+
+domains.
 
 
 
@@ -388,69 +488,31 @@ Examples include:
 
 
 
-• Fine-grained details of past events with no surviving traces
+• Gravitational effects indicating unseen matter (e.g., dark matter)
 
 
 
-• Internal mental processes not externally expressed
+• Potential imprints of early-universe processes in large-scale cosmic structure
 
 
 
-• Hypothetical domains that do not interact with observable reality
+• Hypothetical collision signatures between cosmological domains
 
 
 
-This reframes ignorance:
+However, these remain:
 
 
 
-• Not all unknowns are temporary
+• Indirect in nature
 
 
 
-• Some are structurally inaccessible
+• Interpretation-dependent
 
 
 
-• Others are knowable, but too costly for a given system to confirm (Section 2.2.3)
-
-
-
-13.5 Implications for Simulation and Digital Systems
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The distinction between representation and instantiation has practical consequences:
-
-
-
-• Simulations provide informational models, not physical realization
-
-
-
-• Digital systems can approximate behavior without reproducing underlying processes
-
-
-
-• Claims about equivalence between simulated and biological systems must be carefully evaluated
-
-
-
-This impacts discussions of:
-
-
-
-• Artificial consciousness
-
-
-
-• Virtual environments
-
-
-
-• Mind uploading
+• Often subject to multiple competing explanations
 
 
 
@@ -458,163 +520,155 @@ Thus:
 
 
 
-> Simulation expands representation, but does not eliminate substrate constraints.
+> Indirect evidence can suggest possibilities, but does not provide definitive confirmation.
 
 
 
-13.6 Implications for Communication and Society
+11.5 Distinguishing Science from Speculation
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Because knowledge depends on signal interpretation:
+To maintain epistemic clarity, it is necessary to distinguish between:
 
 
 
-• Communication becomes essential for shared understanding
+• Established science: supported by reproducible evidence
 
 
 
-• Explanation is required to structure and transmit knowledge
+• Theoretical models: mathematically consistent but unverified
 
 
 
-• Miscommunication leads to divergence in interpretation
+• Speculative claims: lacking empirical or theoretical grounding
 
 
 
-This implies:
+Failure to distinguish these levels can lead to:
 
 
 
-• Societal knowledge depends on effective signal transmission and interpretation
+• Misinterpretation of scientific language
 
 
 
-• Errors can propagate through flawed or incomplete signals
+• Overextension of theoretical ideas into unsupported claims
 
 
 
-• Clarification and explanation are necessary for stability and progress
+• Confusion between possibility and evidence
 
 
 
-13.7 Implications for Epistemic Humility
+11.6 Implications for Understanding Reality
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Perhaps the most general implication is the need for epistemic humility.
+From this analysis, several conclusions follow:
 
 
 
-Given that:
+1.  Possibility does not imply existence
 
 
 
-• Knowledge is mediated
+> Theoretical allowance does not constitute empirical confirmation.
 
 
 
-• Signals are limited
+2.  Existence does not imply accessibility
 
 
 
-• Interpretation is fallible
+> Even if other domains exist, they may be beyond detection.
 
 
 
-• Structural constraints exist
+3.  Detection is required for knowledge
 
 
 
-it follows that:
+> Without signals, claims remain unverified.
 
 
 
-> All knowledge claims should be held with appropriate recognition of their limits.
+4.  Speculation must be distinguished from evidence
 
 
 
-This does not undermine knowledge, but situates it within:
+> Clarity requires separating what is known, what is proposed, and what is imagined.
 
 
 
-• A framework of bounded reliability
-
-
-
-• Continuous revision and refinement
-
-
-
-• Awareness of potential error
-
-
-
-13.8 Summary
+11.7 Summary
 
 ~~~~~~~~~~~~
 
 
 
-The signal-based framework yields a wide range of implications:
+The boundaries of reality, as understood through current science, are defined not only by what may
+
+exist, but by what can be detected and confirmed.
 
 
 
-• AI systems are constrained by data and inference
+• Theories such as string theory and inflation suggest possible extensions of reality
 
 
 
-• Scientific knowledge is evidence-based but limited
+• No direct evidence confirms the existence of other universes or accessible higher dimensions
 
 
 
-• Human certainty does not guarantee truth
+• Claims involving access through "frequency" or "vibration" are unsupported
 
 
 
-• Some truths are permanently inaccessible
+• Observability and signal interaction determine what can be known
 
 
 
-• Simulation does not equal instantiation
+Thus:
 
 
 
-• Communication is essential for shared knowledge
+> The limits of knowledge about reality are defined not only by what may exist, but by what can
+
+produce detectable signals.
 
 
 
-• Epistemic humility is necessary
+The next section synthesizes the framework developed throughout this paper, integrating
 
+epistemology, signal-based access, and physical constraints into a unified account of knowledge and
 
-
-Together, these implications reinforce the central thesis:
-
-
-
-> Knowledge is a structured, signal-mediated process operating within fundamental limits.
-
-
-
-The final section concludes the paper by summarizing the framework and its significance for
-
-understanding the relationship between information, perception, and reality.
+reality.
 
 
 
 —----------------------------------------------------------------------------------------------—
 
-14. Conclusion
+12. Synthesis: A Unified Framework
 
 —----------------------------------------------------------------------------------------------—
 
 
 
-This paper has developed a unified framework grounded in a single, organizing principle:
+12.1 Overview of the Framework
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preceding sections have developed a consistent structure across multiple domains—epistemology,
+
+perception, cognition, physics, and computation. This section integrates those elements into a
+
+unified framework centered on a single principle:
 
 
 
@@ -624,198 +678,218 @@ of generation, detection, and interpretation.
 
 
 
-From this starting point, a consistent structure emerges across domains traditionally treated as
+This principle applies universally:
 
-separate—epistemology, perception, memory, physics, computation, and artificial intelligence. In
 
-each case, knowledge does not arise from direct access to reality, but from the detection,
 
-processing, and interpretation of signals available to an observer.
+• To external observation (perception, measurement)
 
 
 
-Several core conclusions follow.
+• To internal cognition (memory, intention, emotion)
 
 
 
-First, the distinction between belief and knowledge is clarified through the requirement of
+• To scientific investigation
 
-confirmation. Knowledge depends on evidence, and evidence depends on detectable signals. Without
 
-such signals, claims remain unverified, regardless of confidence or consensus.
 
+• To technological systems
 
 
-Second, the analysis of perception and detection shows that all observation is mediated. Whether
 
-through biological senses or technological instruments, observers interact not with reality
+• To communication and knowledge transmission
 
-directly, but with representations generated by signal interaction.
 
 
+The framework does not introduce new physical laws. Instead, it provides an interpretive structure
 
-Third, the examination of internal cognition demonstrates that even mental states are accessed
+that clarifies how knowledge is formed and what limits it.
 
-indirectly. Intentions, desires, and emotions—whether one's own or another's—are not directly
 
-observable, but are inferred from patterns of internal and external signals.
 
+12.2 The Signal–Generation–Detection–Interpretation Framework
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Fourth, memory illustrates the framework in a particularly clear form: the past is not stored as a
 
-complete record, and access to it depends on present causal encodings. What is remembered is a
 
-reconstruction based on available signals, not the retrieval of a preserved copy of past events.
+At the core of the framework is a multi-stage process:
 
 
 
-Fifth, the incorporation of logical, physical, and computational constraints establishes that the
+1.  Signal Generation
 
-limits of knowledge are not merely practical, but structural. Certain possibilities are excluded by
 
-logic, others by physical law, and still others by the limits of computation and detection. As a
 
-result, some truths—while potentially real—may remain permanently inaccessible.
+• Entities interact with their environment
 
 
 
-Sixth, the distinction between representation and instantiation clarifies the relationship between
+• These interactions produce or alter signals (energy, matter, or information)
 
-models, simulations, and physical systems. Representations can encode and approximate reality, but
 
-they do not constitute the systems they describe.
 
+2.  Detection
 
 
-Finally, the framework highlights that knowledge is inherently bounded, revisable, and perspectival,
 
-while still grounded in an objective reality. Observers access the same underlying world through
+• A system (biological or technological) receives these signals, processes and matches them, and
 
-different signals and interpretive capacities, resulting in partial and constrained understanding
+  registers those that processing and matching single out from baseline and noise
 
-rather than complete transparency.
 
 
+• Detection is constrained by the system's capabilities
 
-Taken together, these conclusions support a coherent view:
 
 
+3.  Inference
 
-> Reality is not directly given to observers; it is accessed through signals, structured through
 
-detection, and understood through inference within systems that are themselves constrained by logic,
 
-physics, and information.
+• The system interprets the detected signals
 
 
 
-The significance of this framework lies not in replacing existing scientific theories, but in
+• Meaning is constructed based on available data and internal models
 
-providing a conceptual foundation that unifies how knowledge is formed across disciplines. It
 
-clarifies why uncertainty persists, why some questions remain unanswered, and why progress depends
 
-on improving detection, interpretation, and communication.
+This can be summarized as:
 
 
 
-Future work may extend this framework by:
+> Reality → Signal → Internal Generation ↔ Detection ↔ Iteration → Interpretation → Knowledge
 
 
 
-• Refining the relationship between signal-based epistemology and formal theories of information
+At no point does the observer access reality directly; all access is mediated through this chain.
 
 
 
-• Exploring deeper implications for artificial intelligence and cognitive systems
+Internal generation here denotes the system's own active production of internal signals—predictions,
 
+internal states, and interpretive structures—which interacts iteratively with detection. On the
 
+observer's side, the movement from detection through interpretation to knowledge has the layered
 
-• Examining how advances in detection technologies alter epistemic boundaries
+structure set out in Section 3.6:
 
 
 
-• Integrating the framework with broader philosophical theories of truth and reality
+> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
 
+pattern matching → registering + awareness → focused registering + observing + recognition →
 
+reflection → reflective confirmation (a comparison) → knowledge
 
-In conclusion, understanding the relationship between signals, interpretation, and reality is
 
-essential for clarifying both the power and the limits of knowledge. By recognizing that all access
 
-to reality is mediated and constrained, we gain a more precise and grounded perspective on what it
+12.3 External and Internal Domains Unified
 
-means to know—and what may remain forever beyond knowing.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-—----------------------------------------------------------------------------------------------—
+A key result of this framework is the unification of external and internal knowledge processes.
 
-Appendix A. Abstractions, Sensory Access, and Ontological Status
 
-—----------------------------------------------------------------------------------------------—
 
+External Domain
 
 
-A.1 Why Abstract Things Cannot Be Tasted
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+• Observation of objects, events, and environments
 
 
 
-Within the signal-based framework, tasting is a specific form of detection that depends on physical
+• Measurement through instruments
 
-interaction between a substance and biological receptors.
 
 
+• Scientific experimentation
 
-Taste operates through:
 
 
+Internal Domain
 
-• Chemical compounds dissolving in saliva
 
 
+• Memory reconstruction
 
-• Binding to receptor proteins on taste cells
 
 
+• Interpretation of intentions, desires, and emotions
 
-• Transduction into neural signals
 
 
+• Self-awareness and introspection
 
-This process requires that the object being tasted:
 
 
+• Active generation and iterative modification of mental content
 
-• Possesses material composition
 
 
+In both domains:
 
-• Engages in chemical interaction
 
 
+• Signals are generated and detected
 
-• Produces detectable molecular signals
 
 
+• Patterns are iteratively constructed and interpreted
 
-Abstractions—such as numbers, emotions (as concepts), or linguistic meanings—do not
 
-possess:
 
+• Knowledge is dynamically formed
 
 
-• Mass
 
+Thus:
 
 
-• Chemical structure
 
+> There is no fundamental epistemic divide between "outer reality" and "inner experience"---both are
 
+accessed through signal-based inference.
 
-• Molecular composition
+
+
+12.4 Persistence and the Past
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework also clarifies the status of the past:
+
+
+
+• Past events are not directly accessible
+
+
+
+• Access to them depends on causal traces encoded in present structures
+
+
+
+• Memory, records, and environmental imprints serve as carriers of this information
+
+
+
+This leads to a refined understanding:
+
+
+
+> The past is not observed—it is reconstructed from present signals.
+
+
+
+Importantly, this does not imply that past events did not happen; they genuinely occurred, and
+
+access to them is indirect and incomplete.
 
 

@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 26 of 69 (1,798 words)
+Part 26 of 69 (1,792 words)
+
+assumptions required for the classical variational calculation. Extending it across nonsmooth
+
+regions, including corners of cosmological-time level sets, would require an appropriate weak
+
+formulation, which is not attempted here. Independently of the action, τ is locally Lipschitz
+
+(Theorem 17.4), so for smooth F with F′ > 0, ∇_μσ exists almost everywhere, and Theorem 17.4
+
+together with the chain rule gives the norm condition wherever τ is differentiable, hence almost
+
+everywhere. The two results are distinct: the variational one shows that the norm condition is
+
+required by stationarity of the action with respect to the multiplier, while the geometric one shows
+
+that cosmological time satisfies it. The generative present itself does not depend on the action,
+
+since cosmological time fixes it (§6.3). Consider the CTGP action
+
+
+
+        S[g_{μν}, σ, λ] = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+where λ(x) is a Lagrange multiplier scalar field and f(σ) > 0 is the generation law. Because M(σ) is
+
+itself defined through σ, the variation is taken on a fixed domain: the region and its boundary are
+
+held fixed while the fields vary, and variations vanish on the boundary. The three Euler–Lagrange
+
+conditions are as follows.
+
+
+
+    (i) Variation with respect to λ: δS/δλ = 0 gives ∇_μσ ∇^μσ + f(σ) = 0, i.e., ∇_μσ ∇^μσ = −f(σ).
+
+    This is the norm condition, established as a necessary condition for stationarity of S.
+
+
 
     (ii) Variation with respect to σ: since ∂/∂σ of the Lagrangian is λf′(σ) and ∂/∂(∂_μσ) is
 
@@ -251,37 +291,3 @@ level of the Einstein constraint equations, after which the hyperbolic dynamics 
 corrected blended data. □
 
 
-
-Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
-
-spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
-
-ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
-
-Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
-
-(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
-
-satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
-
-on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
-
-not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
-
-superluminal signaling is introduced. CTGP requires only collapse densities built from local
-
-commuting field polynomials or smeared number/energy densities with spacelike-separated supports
-
-commuting in the AQFT sense; this admissible class satisfies the conditions above, making
-
-hypersurface-path independence a conditional theorem rather than an assumed property. □
-
-
-
-Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
-
-generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
-
-Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2) ∑_α L_α† L_α ≤ c_1 H_0
-
-+ c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated semigroups e^{tℒ(n)} are

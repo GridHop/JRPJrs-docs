@@ -1,6 +1,56 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 24 of 63 (1,792 words)
+Part 24 of 63 (1,798 words)
+
+relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
+
+from the identity of realized events, identify which features of single-outcome dynamics survive
+
+changes of reference frame and foliation, and isolate the additional physical requirements for
+
+relativistic collapse, temporal quantum reference frames, and quantum gravity.
+
+
+
+Parts V–X develop the quantum reference frame formalism and the single-outcome dynamics on which
+
+CTGP’s quantum commitments rest. Within Parts V–X, unprefixed section, result, equation, table, and
+
+appendix numbers refer to Parts V–X, and references to Parts I–IV are marked as such.
+
+
+
+Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
+
+mathematics adopted without modification: the perspective-neutral framework for quantum reference
+
+frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
+
+outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
+
+consists of the definitions proposed here: the complete ontological state, the space of admissible
+
+histories, the determinacy criterion, the cross-frame identification criterion, and the validity
+
+condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the
+
+Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of
+
+material, a research program, whose items are labeled by status: proved theorems and propositions,
+
+definitions offered as proposals, and conjectures or targets that remain open.
+
+
+
+Three kinds of result should likewise be kept apart. An existence result says that at least one
+
+model in a specified class satisfies a given set of commitments. A general compatibility result
+
+would say that every physically admissible QRF theory can accommodate those commitments. A physical
+
+adequacy result would say that the model reproduces the relevant features of established quantum
+
+physics and relativity. This preprint establishes an existence result. It does not establish the
 
 other two, and §17 states precisely why not.
 
@@ -285,55 +335,3 @@ The kinematical Hilbert space H_{kin} carries a unitary representation U of G, a
 These states make no reference to any external frame. Choosing a subsystem as reference frame
 
 defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
-
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
-
-reduction map with the inverse of another. This construction reproduces the frame changes of
-
-Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
-
-transformations are canonically defined on the invariant sector. Related ideas appear in the
-
-literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
-
-Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
-
-
-
-Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
-
-facts” to consider; they are changes of description of one invariant state, which is the reading
-
-CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
-
-itself, so a law written in absolute, non-relational terms is not well defined on physical states.
-
-This constraint does substantive work in §7.4.
-
-
-
-Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
-
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
-
-by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
-
-outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
-
-continuous time, the corresponding object is a piecewise-deterministic jump process: the state
-
-changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
-
-average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
-
-Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
-
-
-
-Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave

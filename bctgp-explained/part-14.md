@@ -1,6 +1,32 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 69 (1,794 words)
+Part 14 of 69 (1,797 words)
+
+value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
+
+time since the initial singularity. The converse does not hold. A worldline that falls into a black
+
+hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
+
+proper time and at a finite value of τ, so it meets no later level set, although later level sets
+
+are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
+
+end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
+
+finite, but where cosmological time has no end, τ increases without bound along it, so it meets
+
+every later level set. In both cases local time ends after a finite proper time while cosmological
+
+time continues, so an end of local time does not imply an end of cosmological time.
+
+
+
+Time as the length of a causal chain. Time can be defined as “the length of a chain of events
+
+ordered by causality.” This is a valid working definition of time, compatible with block-universe,
+
+growing-block, CTGP, and BCTGP readings alike, because it states what time measures, not which
 
 events of a chain exist. Because “a chain” is generic, the definition covers every chain, and each
 
@@ -211,31 +237,3 @@ first is secured elsewhere in the formalism. The Hamiltonian and momentum constr
 the conditions under which local generative transitions are consistent with those in neighboring
 
 regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
-
-advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
-
-admit many-fingered time: different choices of lapse and shift foliate the same spacetime
-
-differently while describing identical physics. What selects one foliation among these is
-
-cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
-
-constitutive argument therefore answers why there is a cosmic present; cosmological time answers
-
-which one it is. Presenting either as discharging both burdens would overstate the case.
-
-
-
-The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
-
-CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
-
-unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
-
-and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
-
-no time function of the required kind exists on them. The solution space of GR is a space of
-
-mathematical objects, most of which are not realized. What CTGP holds is that physically realized
-
-spacetime — the actual history generated in each branch domain — possesses such a present, and that

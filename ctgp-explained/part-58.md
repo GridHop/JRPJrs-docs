@@ -1,6 +1,86 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 58 of 63 (1,794 words)
+Part 58 of 63 (1,792 words)
+
+        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
+
+    psi0, pr = psi.copy(), 1.0
+
+    for k in h:                               # forward run from the reconstructed start
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
+
+    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
+
+print(f"11. two different 3-stage histories, same present ray: "
+
+      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
+
+print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
+
+      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
+
+
+
+# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
+
+# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
+
+def kraus_q(width, q):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    out = {'none': np.sqrt(1-lam)*np.eye(D)}
+
+    for (i, j), qq in zip(pairs, q):
+
+        for dd in range(N):
+
+            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                  for r in range(N))
+
+    return out
+
+def law(Fa, Fb):                    # instrument for transitions after the first
+
+    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
+
+def run_law(psi, hist, Fa, Fb, Wm):
+
+    pr = 1.0
+
+    for m, k in enumerate(hist):
+
+        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
+
+        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
+
+    return psi, pr
+
+def next_law(psi, first, Fa, Fb, Wm):
+
+    Fm = law(Fa, Fb)(first)
+
+    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
+
+# (a) finite width, across initial conditions: invert the two branch products
+
+FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
+
+Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
+
+br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
+
+starts = []
+
+for hb in br1, br2:
+
+    Fsecond = law(FA, FA_q)(hb[0])
+
+    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA
+
+    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)
 
     end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
 
@@ -379,97 +459,3 @@ print(f"17. three-region test, Bob's P(b=1) and its shift under Alice's detector
 print(f"    gapless Charlie: P = {s50['gapless'][0]:.10f} (analytic {ana:.10f}); shifts "
 
       f"{s50['gapless'][1]:.1e}, {s50['gapless'][2]:.1e}")
-
-print(f"    unsharp Lueders Charlie: P = {s50['luders'][0]:.6f}; shifts "
-
-      f"{s50['luders'][1]:.6f}, {s50['luders'][2]:.6f}")
-
-print(f"    cutoff 40 vs 50: max change = "
-
-      f"{max(abs(s40[k][i] - s50[k][i]) for k in s40 for i in range(3)):.1e}")
-
-
-
-# ---- 18. Gaussian collapse of a smeared field at C (Weyl-diagonal): same three-region test
-
-def gauss_test(nc=40, lamA=0.9, lamB=0.7, kick=1.5, sig=0.6, p_hit=1.0, dy=0.02):
-
-    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
-
-    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
-
-    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
-
-    v0 = np.zeros(nc*nc, complex); v0[0] = 1
-
-    def fn(Hm, f):
-
-        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
-
-    wC, VC = np.linalg.eigh(phC); ys = np.arange(-10, 10 + dy/2, dy)
-
-    KB1 = 1j*fn(phB, lambda x: np.sin(lamB*x))
-
-    def bob(KA):
-
-        pb = 0.0
-
-        for Ka in KA:
-
-            w = VC.conj().T @ (Ka @ v0)
-
-            if p_hit < 1: pb += (1 - p_hit)*np.linalg.norm(KB1 @ (VC @ w))**2
-
-            for y in ys:
-
-                k = (2*np.pi*sig**2)**-0.25*np.exp(-(wC - y)**2/(4*sig**2))
-
-                pb += p_hit*dy*np.linalg.norm(KB1 @ (VC @ (k*w)))**2
-
-        return pb
-
-    detA = [fn(phA, lambda x: np.cos(lamA*x)), 1j*fn(phA, lambda x: np.sin(lamA*x))]
-
-    base = bob([np.eye(nc*nc)])
-
-    ana = 0.5 - 0.5*np.exp(-lamB**2)*((1 - p_hit) + p_hit*np.exp(-lamB**2/(2*sig**2)))
-
-    shifts = (bob(detA) - base, bob([fn(phA, lambda x: np.exp(1j*kick*x))]) - base)
-
-    return base, ana, shifts
-
-for ph in (1.0, 0.4):
-
-    b_, a_, sh = gauss_test(p_hit=ph)
-
-    print(f"18. Gaussian collapse at C (hit probability {ph}): P = {b_:.10f} "
-
-          f"(analytic {a_:.10f});")
-
-    print(f"    shifts under Alice's detector / kick: {sh[0]:.1e}, {sh[1]:.1e}")
-
-import sys, scipy
-
-print(f"Environment: Python {sys.version.split()[0]}, NumPy {np.__version__}, "
-
-      f"SciPy {scipy.__version__}")
-
-print("Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); "
-
-      "2026 (items 14-15)")
-
-
-
-Output:
-
-
-
-1. reductions unitary; V_AB = explicit permutation: True
-
-   groupoid law V_BC V_AB = V_AC: True
-
-2. instrument complete: True | all generators G-invariant: True
-
-3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
-
-4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17

@@ -1,6 +1,100 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 52 of 63 (1,793 words)
+Part 52 of 63 (1,790 words)
+
+Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
+
+    on the Present. Philosophia Verlag.
+
+
+
+Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
+
+
+
+Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
+
+    Bulletin de la Société Mathématique de France, 85, 431–458.
+
+
+
+Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
+
+    World Scientific.
+
+
+
+Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
+
+    Physical Review A, 60, 2729–2736.
+
+
+
+Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
+
+    relativistic? Proceedings of the Royal Society A, 470, 20130699.
+
+
+
+Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
+
+    148, 443–468.
+
+
+
+Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
+
+    der Wissenschaften.
+
+
+
+Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
+
+    New York Academy of Sciences, 1326, 26–41.
+
+
+
+Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
+
+    University Press.
+
+
+
+Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
+
+    International Journal of Theoretical Physics, 49, 988–1003.
+
+
+
+Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
+
+    cosmic microwave background. Physical Review D, 78, 083012.
+
+
+
+Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
+
+    29, 454–462.
+
+
+
+Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
+
+    Mathematical Physics, 378, 851–889.
+
+
+
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
+
+    11, 127–138.
+
+
+
+Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
+
+    219–225.
+
+
 
 Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
 
@@ -471,61 +565,5 @@ A.2 Dynamical Equations
 A.3 Cosmological Time and Its Relabelings
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
-
-induced data satisfy the ADM constraints and fix their successors under the Einstein equations. This
-
-appendix records the explicit form of the generation parameter in cosmological settings.
-
-
-
-In FLRW with a big-bang singularity, cosmological time is cosmic time: τ = t. A relabeling σ = F(t)
-
-with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity, σ
-
-= t.
-
-
-
-A.3.1 Well-Definedness, Dimensions, and Reparameterization of σ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three properties of the generation parameter are relied upon elsewhere and are stated explicitly
-
-here. The first is well-definedness. Cosmological time is defined as a supremum over all past-
-
-directed causal curves, not by integration along a chosen congruence, so no path-independence
-
-condition is required: τ(p) is well defined whenever it is finite. Its level sets are future Cauchy
-
-surfaces when τ is regular (Theorem 17.4). A rotating cosmology such as Gödel’s dust solution admits
-
-no regular cosmological time, consistent with the global hyperbolicity requirement of §6.1.
-
-
-
-The second is dimension. For the canonical choice σ = τ, σ carries dimensions of time; for other
-
-relabelings, its dimensions are those of F. The two are related monotonically, induce the same
-
-foliation, and differ only in normalization and units. Statements that σ “corresponds to”
-
-cosmological proper time are to be read in this sense.
-
-
-
-The third is reparameterization. Any strictly increasing F yields an equally admissible parameter,
-
-so σ is fixed only up to monotonic relabeling. This is harmless for every claim the framework makes,
-
-because those claims depend on the level sets of σ and the direction of ∇_μσ, both of which are
-
-relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carries no physical content.
 
 

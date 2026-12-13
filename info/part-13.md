@@ -1,6 +1,58 @@
 # Info
 
-Part 13 of 24 (1,799 words)
+Part 13 of 24 (1,796 words)
+
+You are not a delicate quantum snowflake.
+
+
+
+You’re a robust classical pattern that survives turbulence.
+
+
+
+That robustness is the self.
+
+
+
+1. Why quantum weirdness would ruin subjectivity
+
+
+
+Let’s imagine the opposite world:
+
+
+
+• neural states stay in superposition
+
+• perceptions remain entangled
+
+• decisions don’t resolve
+
+
+
+What would experience be like?
+
+
+
+Not mystical.
+
+
+
+Not enlightened.
+
+
+
+More like:
+
+
+
+• indecision without awareness
+
+• perceptions that never finish loading
+
+• memories that don’t know they’re memories
+
+
 
 Consciousness would dissolve into a fog of partial activations.
 
@@ -172,19 +224,19 @@ The Emergent Role of Volition and Self-Agency in Origination
 
 
 
-Here’s where volition (the willful direction of mental effort) and self-agency (the sense of
+Here’s where volition (the willful direction of mental effort) and self-agency (the functional and
 
-authoring your own processes) come into play—not as the ultimate source of all internal signals,
+felt authorship of your own processes) come into play—not as the ultimate source of all internal
 
-especially not the very first ones rooted in your past (like basic sensory responses or instinctive
+signals, especially not the very first ones rooted in your past (like basic sensory responses or
 
-urges, which stem purely from causal biology). Instead, they act as sources for specific, emergent
+instinctive urges, which stem purely from causal biology). Instead, they act as sources for
 
-types of signals, particularly those involved in reasoning, problem-solving, and creative invention.
+specific, emergent types of signals, particularly those involved in reasoning, problem-solving, and
 
-This isn’t about omnipotent control but about guiding and amplifying causal processes to produce
+creative invention. This isn’t about omnipotent control but about guiding and amplifying causal
 
-novelty.
+processes to produce novelty.
 
 
 
@@ -204,25 +256,27 @@ novelty.
 
   generates new signals, leading to fresh ideas like unique motivations or appearances.
 
-• Self-Agency in Creative Synthesis: Self-agency provides the feeling of ownership over this
+• Self-Agency in Creative Synthesis: Self-agency provides both the functional authorship of this
 
-  process, enabling you to “own” the origination without it being prewritten. It’s not about
+  process and the felt ownership of it, enabling you to “own” the origination without it being
 
-  interfering or investing in every outcome (which could veer into overcontrol) but about a neutral,
+  prewritten. It’s not about interfering or investing in every outcome (which could veer into
 
-  non-interfering stance where you coexist with the emerging ideas, allowing them to develop without
+  overcontrol) but about a neutral, non-interfering stance where you coexist with the emerging
 
-  forcing allegiance or malice. In fiction writing, this might mean letting a character’s
+  ideas, allowing them to develop without forcing allegiance or malice. In fiction writing, this
 
-  personality evolve organically through your agency—restraining from over-editing too soon, out of
+  might mean letting a character’s personality evolve organically through your agency—restraining
 
-  respectful indifference to rigid plans. This agency isn’t the root of all signals but selectively
+  from over-editing too soon, out of respectful indifference to rigid plans. This agency isn’t the
 
-  sources those tied to deliberate creation, like devising solutions or resolves in a story. It’s
+  root of all signals but selectively sources those tied to deliberate creation, like devising
 
-  how reasoning happens: you volitionally combine signals to think up plot twists or character arcs,
+  solutions or resolves in a story. It’s how reasoning happens: you volitionally combine signals to
 
-  turning raw causal inputs into structured, original outputs.
+  think up plot twists or character arcs, turning raw causal inputs into structured, original
+
+  outputs.
 
 
 
@@ -573,61 +627,5 @@ This is why people sometimes say things like:
 
 
 Clumsy language, but pointing at a real psychological state.
-
-
-
-1. The key fault line: person vs pattern
-
-
-
-You already zeroed in on the crux:
-
-
-
-A) Hating someone
-
-
-
-This tends to collapse:
-
-
-
-• identity
-
-• agency
-
-• behavior
-
-
-
-into one undifferentiated target.
-
-
-
-That collapse is where dehumanization creeps in.
-
-
-
-Once someone is the harm, harm-to-them starts to feel justified.
-
-
-
-B) Hating someone’s actions / patterns / roles
-
-
-
-This keeps three things separate:
-
-
-
-• the person (capacity for change, dignity, worth)
-
-• the pattern (what keeps happening)
-
-• the impact (what must stop)
-
-
-
-This version allows:
 
 

@@ -1,6 +1,108 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 13 (1,787 words)
+Part 04 of 15 (1,799 words)
+
+and on growing-block views, on which earlier and present events are real but later ones are not
+
+(Tooley, 1997), the earlier events themselves make such truths true. On presentist views, on which
+
+only the present exists, whatever makes them true must be present. One presentist account locates it
+
+in the present world's past-tensed, or Lucretian, properties: properties of having been such that a
+
+given event occurred (Bigelow, 1996). On that account, such properties are acquired and never lost,
+
+so the present world's past-tensed profile has accumulated without loss and covers every detail of
+
+what has occurred, including details whose traces have all been lost and details that never left any
+
+trace. The framework requires only that whatever makes truths about what occurred true, if anything
+
+does, is distinct from the evidence by which those truths are known.
+
+
+
+The distinction separates two questions that are easily run together: whether something occurred,
+
+which is settled independently of any observer, and whether anyone can establish that it occurred,
+
+which depends on surviving traces and on the signals available to an observer. It is an instance of
+
+the boundary described in Section 2.2: something can be true even where no observer can confirm it.
+
+
+
+3.4 Limits of Detection
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ability to detect signals is not unlimited. It is constrained by:
+
+
+
+• Biological limitations (e.g., human sensory ranges)
+
+
+
+• Technological limitations (e.g., resolution, sensitivity, noise)
+
+
+
+• Physical constraints (e.g., signal attenuation, quantum limits)
+
+
+
+• Information loss (e.g., entropy, degradation of traces)
+
+
+
+These limitations imply that:
+
+
+
+> What can be known is bounded by what can be detected.
+
+
+
+For example:
+
+
+
+• Humans cannot directly perceive most electromagnetic wavelengths
+
+
+
+• Certain phenomena (e.g., dark matter) are not directly observable, only inferred
+
+
+
+• Some signals may dissipate or become irretrievable over time
+
+
+
+• Noise and interference can obscure or distort signals
+
+
+
+In extreme cases, signals may never have been produced in a detectable form, or may have been
+
+irreversibly lost. In such cases, the corresponding aspects of reality remain permanently beyond
+
+observation. Limits also differ between individual observers of the same kind: damage, defects, or
+
+temporary states can diminish the signals an observer receives or its interpreting of them (Section
+
+3.6.2).
+
+
+
+3.5 Observer-Dependent Knowledge
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Because detection depends on the capabilities of the observer, knowledge is inherently observer-
 
@@ -287,79 +389,3 @@ at all remains disputed; the chain does not depend on the answer.
 Observing is directed awareness: awareness turned toward something. Once awareness is directed,
 
 focus sharpens further registering of that source, picking up finer detail and fainter signals, and
-
-the sharpened registering in turn shapes what is observed. Observing always yields at least one
-
-observation, even if only of absence ("nothing appeared there"), of no change, or of unclear content
-
-("something moved, but it was unclear what"). Every observation therefore comes with recognition of
-
-at least a basic kind, since sorting a signal as something—motion, sound, brightness, absence—is
-
-recognition at its most basic.
-
-
-
-Recognition is pattern matching that reaches awareness: being aware of a signal as matching a held
-
-pattern. Recognition is graded, from recognition of a kind to full identification of what something
-
-is, and full identification may come later or not at all.
-
-
-
-A first encounter with something new does not involve recognition of the thing itself, since no held
-
-pattern yet matches it. Instead, its parts or kind are recognized; its novelty is detected as a
-
-failed match against held patterns, novelty being among the strongest attention-gaining properties;
-
-and the encounter lays down a pattern that makes later matching, and so later recognition, possible.
-
-Recognition, literally, is knowing again.
-
-
-
-Recognition requires awareness but not reflection. What operates below awareness is pattern
-
-matching: one's own name in unattended speech is matched before it stands out, and recognized once
-
-it has. Recognition appears in the chain alongside observing because every observation carries at
-
-least basic recognition.
-
-
-
-7. Reflection
-
-
-
-Reflection is being aware of one's own states or results as states or results, taking them up as
-
-objects. It requires awareness, and because being aware of something as a particular kind of thing
-
-already involves recognition, it requires recognition as well. Reflection presupposes the
-
-registering of the states it reflects on, and that registering is implicit rather than reflective,
-
-which is why reflection does not need to be preceded by a further reflection (Section 2.2).
-
-
-
-8. Reflective confirmation
-
-
-
-Reflective confirmation is comparing one's own result against further signals: checking whether a
-
-recognition, interpretation, or belief holds up. It yields identification that has been checked and
-
-holds up, as distinct from recognition alone, and its success is knowledge in the sense defined in
-
-Section 2.1.
-
-
-
-Several structural features of the chain are central to the framework.
-
-

@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 30 of 69 (1,799 words)
+Part 30 of 69 (1,792 words)
+
+instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
+
+by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
+
+outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
+
+continuous time, the corresponding object is a piecewise-deterministic jump process: the state
+
+changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
+
+average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
+
+Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
+
+
+
+Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
+
+function by a Gaussian of fixed width centered at a random point, with the center drawn according to
+
+the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
+
+events themselves, the “flashes”, as the primitive ontology: the material world consists of the
+
+flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
+
+version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
+
+primitive-ontology theories.
+
+
+
+The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
+
+applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
+
+updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
+
+only on the current state, which is the form of law required by CTGP’s generability constraint
+
+(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
+
+on later stages.
+
+
+
+Q2.3 The CTGP Commitments Used Here
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following CTGP commitments are used below, cited to Parts I–IV. Under Postulate 6 (Parts I–IV,
+
+§5.5), each holds within every branch domain.
+
+
 
     (C-a) *Ontological primacy of the present (Parts I–IV, Postulate 1).* Only the current stage
 
@@ -331,75 +389,3 @@ laws, and §8 shows numerically that violating it produces a different world.
 Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
 
 any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
-
-Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
-
-framework, not an independent finding. The substantive assumption is that the universe is closed, so
-
-that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
-
-preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
-
-consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q4. Dynamics, Ontology, and the Complete State
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q4.1 The Generative Law
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
-
-denoting the successor of σ. The discrete index is used in Part VI because every statement about it
-
-can be proved by finite induction; §9 gives the continuous-time form and states how the two are
-
-related.
-
-
-
-Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
-
-unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
-
-{F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
-
-countable, and its elements are called transition events.
-
-
-
-Definition 4.2 (Generative kernel). For a normalized Ψ_σ ∈ H_{phys}, the transition to σ′ is the
-
-random pair (k, Ψ_{σ′}) with
-
-
-
-        Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
-
-
-
-The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
-
-Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
-
-e^{iθ} Ψ.
-
-
-
-A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
-
-Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
-
-Ψ_{σ₀}‖².
-
-

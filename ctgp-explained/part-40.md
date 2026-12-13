@@ -1,6 +1,56 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 40 of 63 (1,785 words)
+Part 40 of 63 (1,796 words)
+
+reading depends on identifying correctly where each operation is localized and which regions are
+
+causally separated, and for interacting fields its hypotheses must be verified for physically
+
+realizable instruments before it yields any conclusion.
+
+
+
+Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with
+
+A an interacting local observable, does not in general map a target algebra into itself, and the
+
+problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling
+
+a probe to the field in a compact region are natural candidates, because their causal properties are
+
+controlled by the coupled dynamics (Fewster & Verch 2020). An operationally causal measurement
+
+scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical
+
+mechanism.
+
+
+
+Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-
+
+interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest
+
+nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions
+
+(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed
+
+operations, including an intermediate operation in Sorkin’s configuration, with a deliberately
+
+inadmissible instrument as a negative control. Such a calculation establishes a result to the order
+
+computed. It is not an existence theorem for interacting quantum field theory in four dimensions.
+
+
+
+Q13.10 Randomly Located Collapses
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the
+
+law choose the locations, with a distribution that refers to no coordinates or foliation. This
 
 subsection carries out that step on a fixed globally hyperbolic background, proves what survives
 
@@ -241,49 +291,3 @@ The hypothesis on dimension and mass excludes one genuine exception. For a massl
 dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
 
 map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
-
-class it states: point-centered smearings of a free field, drawn from a law attached to the center.
-
-It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
-
-Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
-
-this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
-
-
-
-What the obstructions teach. Randomizing the locations does not by itself yield a covariant
-
-spontaneous-collapse law. The construction holds exactly on every admissible configuration (Theorem
-
-13.21). It fails in two precise places. First, admissibility is lost in large volumes (Proposition
-
-13.22), and the order of interfering collapses then has physical consequences (Proposition 13.23).
-
-Second, no Lorentz-invariant law for the smearing of a free field at a center exists (Proposition
-
-13.24). A point process with a covariant law therefore does not supply covariant extended events.
-
-Each available repair adds structure at each event, and the structure should be named.
-
-
-
-Remark 13.25 (Repairs and their costs).
-
-
-
-    (i) *A background frame.* Translates of a fixed smearing are covariant under translations, and
-
-    under whatever rotations leave the smearing invariant, but not under boosts. By Campbell’s
-
-    formula, the expected energy–momentum injected by the collapses centered in D is then λ Vol(D)
-
-    ΔP(h). It is finite, and it is a fixed future-directed four-vector whose rest frame is a
-
-    preferred frame for the energy injection.
-
-
-
-    (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
-
-    probability tends to zero as the domain grows, so it has no infinite-volume version without

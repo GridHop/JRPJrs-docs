@@ -1,3 +1,5 @@
+In fact, even if a result is certain, such as P(−) = 1 in the ideal anticommuting example, the fact that
+P(− | O) = 1
 for every O with nonzero probability tells us only that this particular outcome is certain regardless of O. It doesn’t establish that O has no effect on any other measurement.
 Likewise, a Bell-like or theory-independent causal test excludes the class of models satisfying its assumptions. Depending on the test, these may include locality, free choice of interventions, particular laboratory isolation conditions, or a definite causal ordering. Violating the relevant inequality means that those assumptions cannot all be maintained together. It doesn’t uniquely identify which assumption must fail.
 This is one reason the distinction between device-dependent and device-independent evidence matters.
@@ -92,4 +94,3 @@ To put numbers on it, Joos and Zeh estimated Λ for objects scattering the cosmi
 so for a separation equal to its size, Δx = 10⁻³ cm,
 τ_dec ≈ 1/[10⁶ × (10⁻³)²] s = 1 s.
 Λ isn't a universal constant, though. It depends on the object's size and on the radiation, and for this kind of long-wavelength scattering it falls off steeply as the object shrinks. For a large molecule about 10 nanometers across (a = 10⁻⁶ cm), the estimate is Λ ≈ 10⁻¹² cm⁻² s⁻¹, so with Δx = 10⁻⁶ cm,
-τ_dec ≈ 1/[10⁻¹² × (10⁻⁶)²] s = 10²⁴ s,

@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 55 of 63 (1,799 words)
+Part 55 of 63 (1,794 words)
+
+following ontological claim: physical events possess intrinsic properties that ground both causal
+
+powers and qualitative character. Physics describes the structural relations between these events,
+
+while the intrinsic properties provide the ontological substrate of experience.
+
+
+
+The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
+
+and the conditions for qualitative experience are not the same conditions. Intelligence is specified
+
+functionally — by what a system does — and is therefore settled by functional duplication.
+
+Qualitative character is not specified functionally, and no argument from task performance
+
+establishes it. A system may satisfy the first set of conditions completely while the second remains
+
+an open question.
+
+
+
+The argument against strong functionalism does not depend on the representation/instantiation
+
+framing and is not weakened by the scoping above. It follows from Russellian monism alone:
+
+functional equivalence is specified structurally; intrinsic character is not fixed by structure;
+
+therefore functional duplication does not settle phenomenal identity. This holds whatever the
+
+substrate of either system, and it is unaffected by any question about what a simulating machine
+
+instantiates.
+
+
+
+The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
+
+structural relations between events without thereby instantiating the intrinsic physical properties
+
+of the processes it represents. This claim is metaphysical rather than empirical, but it functions
+
+analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
+
+quantum states).
+
+
+
+Three further claims should be kept apart here. The first is what the criterion denies: a system
+
+that represents another system's experience does not thereby have that experience. Experience is
+
+here understood to involve subject-relative registration — there being someone for whom the content
+
+occurs — and a representation of a subject does not constitute one. This is a clarification of terms
+
+rather than a theory of consciousness, and nothing in it turns on whether experienced content is
 
 also available for report, attention, or behavioral control. The denial concerns representation
 
@@ -363,67 +421,3 @@ description is as follows.
 • The emitted neutrino and photon fields were generated at every intervening stage, as present-state
 
   field configurations, in unbroken causal continuity.
-
-• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
-
-  present-state field whose organization is a lawful transformation of the organization the source
-
-  had when the source was present.
-
-• There is no retrieval across time. There is only inheritance within the present.
-
-
-
-None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
-
-state → radiation state → later radiation state → detector state relates two adjacent stages, and at
-
-every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
-
-point does a photon carry a preserved fragment of the source stage forward as an existing past
-
-object.
-
-
-
-E.3 The Event’s Reality Did Not Depend on Being Observed
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The independence of the event from its observation is CTGP-consistent: the collapse was a generative
-
-stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
-
-channels, emitted under different source conditions, arrived in the order and with the separation
-
-that source physics dictates. An observation-constituted event would owe no such debt to stellar-
-
-interior physics that had, on that view, never occurred.
-
-
-
-The claim that distant events are not real until observed is not a position any serious
-
-interpretation holds, and refuting it carries little weight. The live alternatives to CTGP are
-
-eternalism and the growing block, neither of which this argument touches.
-
-
-
-E.4 What “Cosmic Receipts” May and May Not Mean
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
-
-repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
-
-
-
-Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
-
-organization whose structure is a lawful transformation of an earlier organization that no longer

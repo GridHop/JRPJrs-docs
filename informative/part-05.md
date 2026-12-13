@@ -1,3 +1,43 @@
+Functional equivalence, conscious experience, and numerical identity are separate questions.
+
+29. The unaware duplicate
+
+A hypothetical duplicate possessing the original’s memories might sincerely believe it personally experienced every remembered event.
+
+Its internal evidence could be indistinguishable from that of the original, depending on how completely the relevant cognitive states were reproduced.
+
+That would not independently establish the historical identity of the duplicate.
+
+External evidence about the duplication process might distinguish their causal histories.
+
+This separates two claims:
+
+“I remember X” and “I personally experienced X.”
+
+The first does not logically guarantee the second.
+
+30. Social and legal consequences
+
+Human duplication, if technologically possible, would raise difficult questions concerning identity, consent, property, relationships, contracts, citizenship, employment, and responsibility.
+
+Both individuals might sincerely claim the same autobiographical history and associated relationships. Both claims would be sincere, but sincerity does not settle which of them is accurate.
+
+A reasonable ethical starting point is to recognize each conscious duplicate as an individual deserving appropriate moral consideration, rather than treating one as less real because of its origin.
+
+The legal allocation of rights and responsibilities would require new rules.
+
+PART VI. Parts and Wholes
+
+31. Being in the universe is not being the universe
+
+The relation “is part of” must be distinguished from “is identical to.”
+
+A teapot in a kitchen occupies part of a house and interacts with its surroundings, but it is not the house.
+
+Likewise, humans are physically constituted within the universe, depend on its processes, and interact with other parts of it.
+
+That does not make any individual human numerically identical to the universe as a whole.
+
 Being part of reality does not mean being identical to all of reality.
 
 Can “agony from fire-burn” be only via the literal sensory experience, while/and not via a “reasoning, psychological, evaluation-related, emotion-related, mood-related, nor voluntary” thing? Can “agony from fire-burn” be only a “physical pain”-“subjective experience”?
@@ -63,6 +103,4 @@ CTGP identifies the present with a cosmological-time hypersurface: a three-dimen
 Where cosmological time is regular, these hypersurfaces are future Cauchy surfaces: every worldline that continues past one crosses it exactly once. CTGP interprets each such surface as one objectively existing present, making all its locations co-present, even when separated by light-years.
 
 As successive hypersurfaces are generated, different observers can accumulate very different amounts of local proper time. Neither observer’s clock determines the progression of the shared present.
-
-In short: Relativity permits different elapsed local times; CTGP interprets the corresponding events as belonging to one succession of objectively generated presents. The latter is a philosophical interpretation, not something general relativity independently establishes.
 

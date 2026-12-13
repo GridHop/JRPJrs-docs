@@ -1,6 +1,26 @@
 # Info
 
-Part 15 of 24 (1,790 words)
+Part 15 of 24 (1,788 words)
+
+Is “one’s being unconscious” one’s state of entirely lacking consciousness? Is a dead body
+
+“unconscious or entirely lacking consciousness”? Is one able to sleep-dream while unconscious? Is
+
+one able to do an extent of conscious thinking regarding one’s own sleep-dream? Is “being
+
+unconscious” a state of “consciousness” or “a state of entirely lacking consciousness”?
+
+
+
+“Unconscious” is a family of living states in which consciousness is absent, inaccessible, or
+
+degraded — but the system that could, in principle, generate consciousness still exists.
+
+
+
+Death and brain death do not meet that criterion.
+
+
 
 1. Conscious states
 
@@ -593,25 +613,3 @@ means building internal models of the self and world for regulation, much like h
 engineering or biology enable self-correction. An interesting conclusion here is that autonomy
 
 flourishes through trial-and-error: observing effects, refining approaches, and learning from
-
-outcomes. In evolutionary terms, this helps explain why living beings persist and adapt without
-
-relying on external governance. However, it’s not binary—autonomy can be partial or degraded,
-
-allowing for scenarios where entities are influenced but not controlled, like socially embedded
-
-humans who retain personal responsibility.
-
-
-
-5. No Inherent Paradox in Layered Independence
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Finally, combining these threads, a broader conclusion is that autonomy avoids paradoxes when viewed
-
-through layered descriptions: biological dependence doesn’t cancel ontological independence at the
-
-agency level. We’re not isolated or self-caused, but we’re non-identical and non-subsumed by others.

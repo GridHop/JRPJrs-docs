@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 34 of 63 (1,785 words)
+Part 34 of 63 (1,800 words)
+
+unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
+
+3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
+
+have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
+
+y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
+
+state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
+
+by λ/6. □
+
+
+
+The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
+
+parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
+
+at the same present ray with nonzero probability, and the next-event distributions differ in total
+
+variation by 0.1000 = λ/6.
+
+
+
+Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
+
+law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
+
+admissible present physical states, whether the comparison is made across initial conditions or with
+
+the initial condition held fixed. It could be made generable only by adding a record variable, such
+
+as a bit registering whether the first event was on the pair (A, B), to the present physical state.
+
+CTGP permits such an enlargement only if the variable is physically instantiated on the present
+
+stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
+
+physical ontology, not a forward formulation of the original one. In this sense generability does
+
+independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
+
+The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
 
 history-dependent process becomes Markov on a suitably enlarged state space, for instance by
 
@@ -361,41 +405,3 @@ two-sided sense, and the paper says so explicitly. The following proposition sta
 they are.
 
 
-
-Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
-
-nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
-
-contains points at which T > a.
-
-
-
-Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
-
-of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
-
-along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
-
-so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
-
-its points, and extend it to the past to an inextendible causal curve. Because T is strictly
-
-increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
-
-it). The curve never meets S_a, so S_a is not a Cauchy surface. □
-
-
-
-In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
-
-time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
-
-spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and
-
-level sets beyond that bound are not met by it. In universes containing such black holes, later
-
-level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve
-
-that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal
-
-past contains the entire exterior, so the curve meets every later level set despite its finite

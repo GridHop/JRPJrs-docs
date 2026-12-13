@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 50 of 69 (1,792 words)
+Part 50 of 69 (1,794 words)
+
+h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
+
+configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
+
+Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
+
+and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
+
+therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
+
+unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
+
+law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
+
+gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
+
+p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
+
+joint law of these commuting operators is fixed by the data listed. A classical source f adds
+
+E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
+
+unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
+
+commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
+
+By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
+
+configuration, the law of the readings in S is the same for every finite configuration containing S
+
+∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
+
+regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
 
 are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
 
@@ -249,55 +283,3 @@ implementations compare as follows.
     have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
 
     exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
-
-    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
-
-    present state containing infinitely many pointers, and it does not establish the generation of
-
-    those records in an infinite volume.
-
-
-
-What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
-
-non-admissible configurations the two differ, so the gapless-pointer construction is a different
-
-candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
-
-realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
-
-ordering rule.
-
-
-
-The pointer realization has further costs. First, as explained above, it adds physical degrees of
-
-freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
-
-through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
-
-the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
-
-point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
-
-function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
-
-and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
-
-freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
-
-the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
-
-of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
-
-Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
-
-each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
-
-pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
-
-not adopted.
-
-
-
-Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred

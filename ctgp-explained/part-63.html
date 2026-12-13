@@ -1,4 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 63 · 749 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a></nav><main class="source"><div>def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 63 · 1,053 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a></nav><main class="source"><div>sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)</div>
+<div>mids = sgrid[:-1] + ds / 2</div>
+<div>&nbsp;</div>
+<div>def pulse(area):</div>
+<div>    &quot;&quot;&quot;switching function supported in [0, 1]; its midpoint sum on the grid equals area&quot;&quot;&quot;</div>
+<div>    g = lambda s: bump((s - 0.5) / 0.5)</div>
+<div>    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds</div>
+<div>    return lambda s: area * g(s) / norm</div>
+<div>&nbsp;</div>
+<div>def propagate(Hfun):</div>
+<div>    &quot;&quot;&quot;U(s) from s0 at every grid point&quot;&quot;&quot;</div>
+<div>    U = np.eye(4, dtype=complex)</div>
+<div>    out = [U]</div>
+<div>    for m in mids:</div>
+<div>        U = expm(-1j * ds * Hfun(m)) @ U</div>
+<div>        out.append(U)</div>
+<div>    return out</div>
+<div>&nbsp;</div>
+<div>at = lambda s: int(round((s - s0) / ds))</div>
+<div>rng = np.random.default_rng(5)</div>
+<div>&nbsp;</div>
+<div>def system_state():</div>
+<div>    v = rng.normal(size=2) + 1j * rng.normal(size=2)</div>
+<div>    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0&gt;</div>
+<div>&nbsp;</div>
+<div>def packets(centres, width, states):</div>
+<div>    &quot;&quot;&quot;chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states&quot;&quot;&quot;</div>
+<div>    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)</div>
+<div>    chi = np.zeros((len(Ds), 4), complex)</div>
+<div>    for c, st in zip(centres, states):</div>
+<div>        chi += bump((Ds - c) / width)[:, None] * st[None, :]</div>
+<div>    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)</div>
+<div>    keep = np.abs(chi).sum(1) &gt; 0</div>
+<div>    return Ds[keep], chi[keep]</div>
+<div>&nbsp;</div>
+<div>print(&#x27;Case 1: one record written by an interaction keyed to clock A&#x27;)</div>
+<div>HS = kron(0.35 * sz, I2)</div>
+<div>V1 = kron(P1, sx) + 0.6 * kron(sx, I2)</div>
+<div>g1 = pulse(np.pi / 2)</div>
+<div>Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here</div>
+<div>E = kron(I2, P1)                                           # the record reads 1</div>
+<div>Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])</div>
+<div>sstar = 1.0</div>
+<div>O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c</div>
+<div>P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds</div>
+<div>&nbsp;</div>
+<div>def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2</div>
+<div>    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds</div>
+<div>&nbsp;</div>
+<div>def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2</div>
 <div>    return sum(np.linalg.norm(E @ Us[at(taup + D)] @ c)**2 for D, c in zip(Ds, chi)) * ds</div>
 <div>&nbsp;</div>
 <div>print(&#x27;   offsets Delta in [%.2f, %.2f]; interaction in A-time [0, 1]&#x27; % (Ds.min(), Ds.max()))</div>

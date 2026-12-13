@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 69 (1,788 words)
+Part 11 of 69 (1,796 words)
+
+is constant. Given σ, it transports λ along the generation flow from its value on an initial
+
+surface.
+
+
+
+The multiplier is physically meaningful. Variation with respect to the metric shows that, on the
+
+constraint surface, λ contributes the stress-energy T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ (Proposition 17.7): a
+
+pressureless fluid moving along the generation flow, with energy density proportional to λf. This is
+
+the structure of mimetic gravity (Chamseddine and Mukhanov 2013), in which such a component mimics
+
+cold dark matter; like any pressureless fluid, it develops caustics where its flow lines cross.
+
+
+
+CTGP sets λ = 0 on an initial surface. The propagation equation then keeps λ = 0 everywhere, the
+
+constraint sector contributes no stress-energy, and the Einstein–matter system is exactly that of
+
+general relativity. This choice reflects the division of labor in the framework: the Layer 2 present
+
+is defined by cosmological time (§6.1) and needs no dynamical support from λ. A nonzero λ would be a
+
+Layer 3 hypothesis — a dark-matter-like component carried by the generation flow — degenerate at the
+
+background level with ordinary cold dark matter and subject to the caustic problem discussed in
+
+§11.4. CTGP therefore adopts none of the phenomenology associated with mimetic gravity: no dust-like
+
+component, no modification of the expansion history, and no new propagating degree of freedom. The
 
 resemblance is structural only, and it is confined to the form of the constraint.
 
@@ -283,51 +317,3 @@ domain” always means M(σ, b), and in passages about branching “domain” al
 Other established uses of the word, such as the domain of dependence, the domain of the action, and
 
 the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is
-
-also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
-
-quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
-
-denote whole sets of decohering coarse-grained alternatives rather than single regions (Gell-Mann
-
-and Hartle 1994).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-7. General Relativity as Initial-Value Generation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Einstein's equations can be written as a well-posed initial-value problem (under standard
-
-conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
-
-to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
-
-interprets this structure as ontological generation: the next hypersurface is not pre-existing but
-
-is computed from the present one by lawful dynamics.
-
-
-
-        G_{μν} = 8πG T_{μν}
-
-
-
-The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
-
-is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
-
-it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
-
-initial data rather than boundary data in the future — supports this reading structurally.
-
-
-
-Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
-
-Predecessor and successor are never present together, so there is no stage at which both exist and

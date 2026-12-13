@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 69 (1,788 words)
+Part 16 of 69 (1,791 words)
+
+Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
+
+and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
+
+deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
+
+stochastic transition events of §Q4.1, not by any failure of the field equations.
+
+
+
+Two differences from the known general-relativistic examples should be stated. First, in Misner and
+
+Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
+
+already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
+
+cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
+
+The examples show that the structure is admissible in general relativity, not that it arises in the
+
+way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
+
+Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
+
+unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
+
+generative law is not deterministic at branching events. Branching thus presupposes exactly the
+
+indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
+
+
 
 Einstein’s equations hold unchanged in every lineage (Proposition 17.31). They are local, and every
 
@@ -323,47 +355,3 @@ theory. The step from conformal geometry to full metric requires specifying a vo
 causal-set theory, this is supplied by the counting measure). The step from full metric to GR
 
 dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
-
-ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
-
-strictly one-directional. This provides the formal grounding for the claim that GR cannot be
-
-“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
-
-been completed.
-
-
-
-Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
-
-sufficient physical structure to support reproducible signal propagation and dynamical constraints.
-
-This links directly to the signal-based epistemological dimension of CTGP: the observability of
-
-physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
-
-the universe supports the propagation and persistence of the signals required to reveal those
-
-regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
-
-threshold.
-
-
-
-10.4 Pre-Geometric Consistency Principles
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The continuum formalism of Part II is an effective description, and a small set of interpretive
-
-principles governs how its language is to be read across the pre-geometric and emergent regimes.
-
-They are collected here so that each can be cited by name. Together they fix the framework’s
-
-ontological commitments: the metric is emergent, general relativity is effective, and σ is
-
-fundamentally a pre-geometric ordering parameter.
-
-

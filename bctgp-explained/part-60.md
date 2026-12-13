@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 69 (1,788 words)
+Part 60 of 69 (1,796 words)
+
+    physical properties rather than solely upon abstract functional organization, then structurally
+
+    equivalent systems may differ phenomenally despite computational equivalence.
+
+
+
+CTGP does not presently provide an experimentally validated criterion capable of determining whether
+
+a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
+
+framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
+
+motivates empirical investigation rather than as a demonstrated result.
+
+
+
+Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
+
+that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
+
+artificial substrates instantiate the relevant intrinsic properties remains an open question.
+
+
+
+D.4.2 Representation and Instantiation
+
+
+
+One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
+
+that representing a process is not the same as instantiating it, and that this distinction matters
+
+for qualia.
+
+
+
+A computational simulation of neural dynamics encodes structural patterns and may reproduce
+
+input–output behavior, but the simulation's states are symbolic representations of a process rather
+
+than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
+
+processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
+
+of representations. This view leaves open whether some digital or other substrates might instantiate
+
+the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
+
+the requisite physical processes are present.
+
+
+
+This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
+
+may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
+
+could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
+
+Representation–Instantiation Distinction and does not modify any equation of the core framework. It
 
 emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
 
@@ -267,83 +327,3 @@ Three bridge principle options are available:
 • Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
 
   present-slice structure constrains — into macro-experiential properties. CTGP's physically
-
-  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
-
-  roles.
-
-
-
-CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
-
-mapping from the intrinsic properties of causally continuous, classicalized physical processes at
-
-Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
-
-question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
-
-and protopanpsychist composition — the framework constrains but does not decide between them.
-
-
-
-D.6 The Remaining Mapping Problem
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
-
-experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
-
-the first but leaves the second partially open.
-
-
-
-The framework establishes that qualia occur only in ongoing, causally continuous physical processes
-
-located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
-
-(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
-
-not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
-
-why a given neural pattern corresponds to the experience of red rather than blue).
-
-
-
-D.6.1 Scope of the Mapping Claim
-
-
-
-CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
-
-problem. Its contribution is more limited.
-
-
-
-The framework proposes:
-
-
-
-    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
-
-
-
-    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
-
-    continuity, and classicalized dynamics);
-
-
-
-    (c) constraints on acceptable bridge theories.
-
-
-
-The framework does not derive a unique mapping from physical states to phenomenal states. Such a
-
-mapping would require additional psychophysical principles beyond those supplied by the current CTGP
-
-formalism.
-
-

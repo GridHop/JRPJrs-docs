@@ -1,6 +1,16 @@
 # Info
 
-Part 20 of 24 (1,787 words)
+Part 20 of 24 (1,796 words)
+
+like the “exists” in “there exists a prime between 10 and 12,” or like “Paris exists” said by
+
+someone in London: Paris isn’t here, but it’s still part of the world. On this view, 1800 isn’t now,
+
+but it’s still part of reality, located at its own time just as Paris is located at its own place.
+
+The analogy doesn’t establish that time and space are metaphysically identical; it illustrates a
+
+structural similarity between spatial and temporal relations. Likewise, the prime-number example
 
 illustrates an unrestricted “there exists,” but mathematical existence and concrete existence in
 
@@ -351,13 +361,3 @@ Computational systems implement syntactic state transitions. Physical systems ca
 intrinsic causal dynamics. The crucial asymmetry is that computation manipulates representations of
 
 states, while physical dynamics generate actual states. A computation is therefore a mapping between
-
-symbolic states that represents a physical process; a physical process instantiates that process.
-
-The corollary is familiar at the macroscopic level: a perfect simulation of a hurricane does not
-
-produce wind. This principle extends into the domain of consciousness: a perfect simulation of a
-
-brain does not thereby instantiate the intrinsic causal dynamics of the brain it represents, because
-
-the simulation operates on representations of those dynamics rather than on the dynamics themselves.

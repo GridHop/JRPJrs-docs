@@ -1,6 +1,38 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 14 of 63 (1,795 words)
+Part 14 of 63 (1,791 words)
+
+constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
+
+spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
+
+with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
+
+black holes formed by collapse develop apparent horizons whose exterior regions remain globally
+
+hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
+
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
+
+cosmological time; later level sets do not meet them, which is why those level sets are future
+
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
+
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
+
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
+
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
+
+globally hyperbolic development of generic initial data is expected to admit no extension whose
+
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
+
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
+
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
+
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
 
 beyond the inner horizon is physically realized, although it does not by itself establish that no
 
@@ -359,43 +391,3 @@ invariance is correspondingly an emergent symmetry of the continuum limit rather
 feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
 
 should therefore be interpreted as an effective low-energy action valid after the emergence of
-
-classical geometry, not as a fundamental statement about pre-geometric structure.
-
-
-
-Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
-
-causal relations and generative ordering. This principle connects naturally to the
-
-Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
-
-that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
-
-strengthens these results from a mathematical convenience into an ontological commitment: geometry
-
-is not prior to causality but is derived from it. The generative ordering therefore takes
-
-ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
-
-
-
-Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
-
-priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
-
-
-
-        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
-
-
-
-Each step in this chain has associated formal conditions for when the transition becomes valid. The
-
-step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
-
-theory. The step from conformal geometry to full metric requires specifying a volume element (in
-
-causal-set theory, this is supplied by the counting measure). The step from full metric to GR
-
-dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as

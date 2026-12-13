@@ -1,6 +1,72 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 36 of 69 (1,795 words)
+Part 36 of 69 (1,794 words)
+
+        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
+
+
+
+both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
+
+resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
+
+(A,C,3)) under ω*.
+
+
+
+Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
+
+P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
+
+rank-one projector
+
+
+
+        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
+
+
+
+With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
+
+e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
+
+therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
+
+⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
+
+above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
+
+final states are the ray [|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
+
+
+
+In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
+
+A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
+
+
+
+Q8.3 Generic Parameters
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+For finite width, the situation divides as follows.
+
+
+
+    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
+
+    The numerical check (Appendix B, item 11) takes a random present state and two different three-
+
+    stage histories, reconstructs the unique initial state for each, and confirms that both
+
+    histories end in the given present state with nonzero probability.
+
+
+
+    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
 
     from one random initial state at the generic parameter values of §8.4, no two distinct histories
 
@@ -277,51 +343,3 @@ The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t 
 Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
 
 (0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
-
-where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
-
-Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
-
-squared norm of the unnormalized vector shown. □
-
-
-
-Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
-
-of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
-
-k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
-
-
-
-        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
-
-
-
-An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
-
-state, which is right-continuous.
-
-
-
-Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
-
-apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
-
-a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
-
-admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
-
-Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
-
-Because p_t is a density, an individual record has probability zero. Admissibility means positive
-
-density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
-
-is not in general the same as membership in the topological support of the law. Throughout,
-
-“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
-
-operator is invertible, so every record has positive density. In particular, records with an event
-
-exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process

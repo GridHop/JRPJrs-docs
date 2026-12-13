@@ -1,807 +1,323 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 13 (1,792 words)
+Part 06 of 15 (1,797 words)
 
-• Behavioral observation (actions, choices, patterns)
+held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
 
+the brain, signals from the opposite side of space are received but do not register with awareness.
 
+Interpreting can also be diminished temporarily without any damage: fatigue, intoxication, and
 
-• Physiological cues (facial expressions, tone, posture)
+anesthesia each reduce it for as long as they last.
 
 
 
-• Contextual reasoning (situational interpretation)
+From the inside, the two sources can be indistinguishable, and a diminishment can go unnoticed
 
+altogether. A person experiences only the result of interpreting, not the signals and processes
 
+behind it, and the system often fills gaps; the field loss of glaucoma frequently goes unnoticed
 
-• Logical inference (drawing conclusions from available evidence)
+until it is advanced. Whether anything is diminished, and which source is responsible, can
 
+nevertheless be worked out from further signals: an eye examination, a hearing test, brain imaging,
 
+comparison with other people's reports, or a noticed pattern such as repeatedly bumping into things
 
-Importantly, these methods are not specialized by state type. The same tools used to infer:
+on one side. Such evidence can make a person aware of a diminishment that could not be perceived
 
+directly, in line with the principle that first-person access is immediate but not infallible
 
+(Section 4.4).
 
-• what someone wants (desire),
 
 
-
-• what someone plans to do (intention), and
-
-
-
-• how someone feels (emotion)
-
-
-
-are fundamentally identical.
-
-
-
-This yields a structural symmetry:
-
-
-
-> There is no distinct method for detecting intention, desire, or emotion—only a shared set of
-
-inferential processes applied to different interpretations.
-
-
-
-4.3 No Direct Internal-State Detector
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-There is no known mechanism—biological or technological—that can directly access internal mental
-
-states independent of interpretation.
-
-
-
-Even advanced systems such as:
-
-
-
-• Brain–computer interfaces (BCIs)
-
-
-
-• Neural imaging technologies (e.g., EEG, fMRI)
-
-
-
-• Machine learning models analyzing behavior
-
-
-
-operate by detecting patterns of signals, not by accessing "intentions" or "feelings" themselves.
-
-
-
-For example:
-
-
-
-• A neural system may detect activity associated with recalling a memory
-
-
-
-• A model may predict that a person is likely to act in a certain way
-
-
-
-• A device may identify patterns correlated with emotional states
-
-
-
-But none of these constitute direct access to the truth content of those states. They provide
-
-probabilistic interpretations, not definitive readings.
-
-
-
-Thus:
-
-
-
-> There is no internal-state "readout" that bypasses inference.
-
-
-
-4.4 First-Person and Third-Person Access: Structural Similarity, Experiential Difference
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-It may initially appear that individuals have direct and fundamentally different access to their own
-
-mental states compared to the access they have to the mental states of others. This intuition is
-
-grounded in the immediacy and qualitative character of first-person experience. However, within the
-
-signal-based framework, this distinction requires careful clarification.
-
-
-
-Both first-person and third-person access operate within a shared structural constraint:
-
-
-
-Knowledge arises through processes involving signal generation, detection, and interpretation.
-
-
-
-In third-person cases:
-
-
-
-Observers interpret external signals (e.g., behavior, speech, physiological cues)
-
-
-
-Knowledge of another's internal state is inferential and indirect
-
-
-
-In first-person cases:
-
-
-
-The system participates in the generation of internal signals (e.g., neural activity, affective
-
-states, cognitive processes)
-
-
-
-These internally generated signals are immediately available within the system's ongoing activity
-
-
-
-This yields an important distinction:
-
-
-
-First-person access is immediate but not infallible
-
-
-
-Third-person access is indirect and inferential
-
-
-
-The immediacy of first-person experience arises not from fully transparent access to internal
-
-states, but from the fact that the system is directly involved in the generation and ongoing
-
-activity of the signals it interprets. In this sense, first-person awareness is not a detached
-
-observation, but a form of participatory access.
-
-
-
-However, this does not imply certainty or complete transparency. Even in first-person cognition:
-
-
-
-Motives may be misidentified
-
-
-
-Emotions may be ambiguous or misinterpreted
-
-
-
-Intentions may conflict or remain unclear
-
-
-
-Cognitive biases may distort interpretation
-
-
-
-Thus:
-
-
-
-First-person access provides immediacy without guaranteeing accuracy
-
-
-
-This preserves a crucial distinction:
-
-
-
-First-person experience retains its phenomenological character (it feels direct and immediate)
-
-
-
-But it remains epistemically constrained (it is subject to interpretation, limitation, and error)
-
-
-
-Accordingly, the framework does not treat first-person and third-person knowledge as identical.
-
-Rather, it holds that:
-
-
-
-They share a common underlying structure (signal mediation and interpretation)
-
-
-
-But differ in mode of access (participatory immediacy vs external inference)
-
-
-
-This refined view preserves both:
-
-
-
-The signal-based account of knowledge
-
-
-
-The distinctive character of conscious experience
-
-
-
-4.4.1 Distributed Interpretation and the Absence of a Central Interpreter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A potential concern arises from the claim that systems interpret their own internally generated
-
-signals:
-
-
-
-If interpretation is required, what performs the interpretation?
-
-
-
-If treated improperly, this could suggest a homunculus—a separate internal agent responsible for
-
-interpreting signals within the system.
-
-
-
-The framework explicitly rejects this implication.
-
-
-
-Interpretation is not performed by a centralized observer within the system. Instead:
-
-
-
-Interpretation is a distributed process arising from the interaction of system components
-
-
-
-In biological systems, this involves:
-
-
-
-Networks of neurons interacting dynamically
-
-
-
-Parallel processing across multiple regions
-
-
-
-Feedback loops integrating sensory, cognitive, and affective signals
-
-
-
-No single location or entity within the system performs "the interpretation." Rather:
-
-
-
-Interpretation emerges from coordinated activity across the system as a whole
-
-
-
-Similarly, in artificial systems:
-
-
-
-Signal processing occurs across distributed computational structures
-
-
-
-Outputs arise from layered transformations rather than centralized awareness
-
-
-
-Thus:
-
-
-
-The system does not contain an inner observer
-
-
-
-The system itself is the process of interpretation
-
-
-
-First-person awareness, in this view, is not the result of a hidden interpreter observing internal
-
-states. Instead, it is:
-
-
-
-The emergent condition of a system actively generating, processing, and integrating its own signals
-
-
-
-This resolves the apparent regress:
-
-
-
-There is no need for an interpreter behind the interpreter
-
-
-
-Interpretation is identical with the system's ongoing activity
-
-
-
-Accordingly:
-
-
-
-The framework avoids the homunculus problem by treating interpretation as distributed, non-
-
-centralized, and emergent
-
-
-
-This account of first-person awareness corresponds to the awareness link in the layered chain of
-
-Section 3.6. Awareness depends on registering, is usually reached through attention, and is the
-
-condition under which observing and reflection become possible.
-
-
-
-4.5 Implications for Understanding Minds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From this analysis, several implications follow:
-
-
-
-1.  Internal states are epistemically mediated, but not purely indirect in a passive sense. In
-
-   first-person cognition, access involves both interpretation of signals and active participation
-
-   in their generation. Thus, while internal states are not directly accessed,
-
-   they are not merely inferred in the same way as external states --- they are co-constructed
-
-   within the process of awareness.
-
-
-
-2.  All agents share the same epistemic tools
-
-
-
-> There is no privileged method for detecting intention versus desire versus emotion.
-
-
-
-3.  Interpretation is unavoidable
-
-
-
-> Even with advanced measurement, internal states must be inferred from patterns.
-
-
-
-4.  Uncertainty is intrinsic
-
-
-
-> Complete certainty about internal states—especially those of others—is unattainable.
-
-
-
-5.  Mental transparency is limited
-
-
-
-> Neither self-knowledge nor knowledge of others is absolute.
-
-
-
-4.6 Summary
-
-~~~~~~~~~~~
-
-
-
-The signal-based framework extends naturally from external observation to internal cognition:
-
-
-
-• Just as external reality is accessed through signals,
-
-
-
-• internal mental states are accessed through processes that involve both active generation and
-
-  interpretation of internal and external signals.
-
-
-
-There is no direct window into intention, desire, or emotion—as with external reality, knowledge
-
-of these arises from signal-mediated generation and interpretation rather than unmediated access.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All knowledge, whether of the external world or internal experience, is mediated through signals
-
-and constructed through processes of generation, detection, and interpretation.
-
-
-
-The next section builds on this foundation by examining memory, where the distinction between past
-
-reality and present reconstruction becomes especially significant.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-5. Memory: Reconstruction, Not Recording
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-5.1 Biological Storage Mechanisms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Human memory is often intuitively treated as a form of recording—a stored replay of past events.
-
-However, neuroscientific evidence indicates that memory operates through a fundamentally different
-
-mechanism: distributed physical changes within neural networks.
-
-
-
-At the biological level, memories are encoded through processes collectively referred to as synaptic
-
-plasticity, including:
-
-
-
-• Long-Term Potentiation (LTP): strengthening of synaptic connections through repeated activation
-
-
-
-• Long-Term Depression (LTD): weakening of synaptic connections through reduced activation
-
-
-
-• Structural changes such as dendritic spine remodeling
-
-
-
-• Gene expression and protein-level modifications affecting neural responsiveness
-
-
-
-These changes do not store complete, self-contained representations of events. Instead, they encode
-
-patterns of relationships across vast networks of neurons.
-
-
-
-This leads to a crucial clarification:
-
-
-
-> Memory is not stored as a discrete "file," but as a distributed configuration of physical and
-
-electrochemical states.
-
-
-
-5.2 Reconstruction and Reconsolidation
+3.6.3 The Continuous Stream of Signals
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Because memory is stored as distributed patterns rather than complete recordings, recall is not
+A living system is never without incoming signals. Reception is continuous: at every moment, signals
 
-playback—it is reconstruction.
+arrive from the world outside the body, from within the body, and from the body's own position and
 
+movement. Signals about the outside world arrive through the familiar senses. Signals about the
 
+body's own condition arrive through interoception, which tracks temperature, the chemistry of the
 
-When a memory is retrieved:
+blood, blood pressure, and the state of the internal organs (Craig, 2002). Signals about posture and
 
+movement arrive from receptors in the muscles, joints, and inner ear. The stream continues during
 
+sleep, when breathing is still adjusted to the levels of carbon dioxide and oxygen in the blood on
 
-1.  Relevant neural networks are reactivated
+the basis of signals that are received, processed, and registered without awareness (Section 3.6.1).
 
 
 
-2.  Partial information is assembled into a coherent experience
+Many of these signals concern conditions on which survival depends. Thermoreceptors respond to
 
+temperature at the skin and within the body (Craig, 2002). Chemoreceptors in the carotid bodies,
 
+where the carotid arteries branch, respond to the level of oxygen in the arterial blood (Kumar &
 
-3.  The reconstructed memory is then re-encoded, potentially with modifications
+Prabhakar, 2012), and chemoreceptors in the brainstem respond chiefly to carbon dioxide, through its
 
+effect on acidity. Under ordinary conditions, carbon dioxide rather than oxygen is the main driver
 
+of breathing (Guyenet & Bayliss, 2015). Humans have no receptor for oxygen in the surrounding air: a
 
-This process is known as reconsolidation, and it implies that:
+fall in the oxygen available to the lungs is signaled only once it lowers the oxygen in the blood,
 
+and because carbon dioxide can still be breathed out normally, the urge to breathe need not rise. A
 
+shortage of oxygen can therefore go unnoticed until it impairs the very processing that would notice
 
-• Each recall event can alter the memory
+it, an instance of the principle that what can be known is bounded by what can be detected (Section
 
+3.4).
 
 
-• Memories are dynamically updated, not statically preserved
 
+Most of the stream never reaches awareness, and much of what does reach it fades. The chirping of
 
+crickets nearby can go unnoticed for long stretches even though the sound continues to be received,
 
-• New information, emotions, and context can be integrated into existing memories
+processed, and registered. The clearest sign that it was registered all along is what happens when
 
+it stops: the sudden silence is noticed. A change can stand out only against what was being
 
+registered before it. On Sokolov's account, the system forms a model of a repeated stimulus, a match
 
-Thus:
+with that model produces no orienting response, and a mismatch produces one (Sokolov, 1963); the
 
+omission of an expected stimulus is itself such a mismatch and can elicit an orienting response
 
+(Siddle & Heron, 1975). This fits the factors that draw attention (Section 3.6): sudden change,
 
-> Remembering is an act of re-creation, not retrieval of a fixed record.
+including a stopping, and mismatch with prediction gain attention, while a steady signal that
 
+matches what the system predicts tends not to.
 
 
-5.3 Accuracy and Distortion
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Because interpreting can work only with what arrives, a system interprets a supplied signal as it
 
+interprets any other. Partial cases already exist. A cochlear implant supplies electrical signals
 
+that are heard as sound (Section 3.6.1), and electrical stimulation through electrodes implanted in
 
-Because memory is reconstructive, its relationship to past events is inherently imperfect.
+the hand area of the somatosensory cortex has evoked touch sensations that a person with a spinal
 
+cord injury perceived as originating from his own hand (Flesher et al., 2016). A supplied signal
 
+that drives sensory processing as perception does would also carry the strength that is normally
 
-At initial encoding:
+taken as a sign of reality (Section 3.6.1). A complete case is a thought experiment rather than an
 
+existing technology: suppose that every signal a system receives, from outside the body and from
 
+within it, were supplied by another system through a neural interface (compare Putnam, 1981). The
 
-• Only a subset of available information is captured
+system would interpret the supplied stream as it interprets any other, and nothing in the signals
 
+would mark them as supplied. The scenario need not be achievable to be informative; it isolates what
 
+the framework already implies, which is that signals carry no built-in label of their source.
 
-• Attention, expectation, and emotional state shape what is stored
 
 
+The same holds for signals the system generates itself. Inner speech and imagery are generated
 
-Over time:
+signals (Section X.1), and a system's sense that they are its own is itself a product of processing
 
+that can err. In auditory verbal hallucinations, a person's own inner speech can be experienced as
 
+another's voice, which has been explained as a failure of the self-monitoring that normally marks
 
-• Details may be lost, altered, or merged with other experiences
+self-generated activity as one's own (Frith, Blakemore, & Wolpert, 2000). In the other direction,
 
+electrical stimulation of the parietal cortex during awake brain surgery has produced a felt
 
+intention and desire to move, which patients reported as their own (Desmurget et al., 2009). A
 
-• External information (e.g., suggestion, discussion, media) can influence recall
+thought experiment combines the two: suppose that signals supplied from outside drove a person's own
 
+system to produce inner speech, without the preparation that accompanies speech the person composes.
 
+A person attending closely might notice that the words arrived without having been composed; a
 
-• Emotional reinterpretation can reshape how events are remembered
+person not attending might take them as self-generated. In neither case would the inner speech
 
+itself carry a label of its source.
 
 
-This results in several well-documented phenomena:
 
+Confirmation also differs according to what is being confirmed. That something is being experienced
 
+is available to the system immediately; what the experience resembles is established by recognition;
 
-• False memories (remembering events that did not occur)
+whether it shows things as they are requires further signals; and what caused it requires ruling out
 
+competing sources. None of this requires language: a cat recognizes the feel of a full bladder from
 
+signals within its own body, without any words for it. Establishing one of these does not establish
 
-• Confabulation (filling gaps with plausible but inaccurate details)
+the next. An experience can genuinely occur yet show something as other than it is, as when two
 
+lines of equal length look unequal; and it can show something as it is yet come from a source other
 
+than the one it seems to come from, as when a recorded birdsong is taken to come from a bird singing
 
-• Memory blending (combining elements from different events)
+nearby.
 
 
 
-Importantly, these distortions are not anomalies—they are a natural consequence of how memory
+What can expose a supplied stream from the inside is comparison, and the system's own generated
 
-functions.
+signals supply much of what can be compared. The system predicts the sensory consequences of its own
 
+activity, and signals that match those predictions are attenuated relative to signals that do not,
 
+which is why a person cannot effectively tickle themselves (Blakemore, Wolpert, & Frith, 1998). A
 
-Encoding also underlies pattern matching, and so recognition. The signals that gain attention are
+supplied stream must therefore remain consistent not only with itself but with everything the system
 
-the ones most fully encoded, and a first encounter with something new lays down the held pattern
+generates, at every moment: with where attention is directed, with what movements are attempted, and
 
-against which later signals are matched (Section 3.6). Memory and pattern matching therefore share
+with what is pictured or inwardly spoken. Deliberate action sharpens the comparison: a system that
 
-both the encoding processes and their selectivity.
+varies what it does and checks whether what follows matches what it predicted tests the stream with
 
+inputs of its own choosing, which a supplier would have to anticipate or track as they occur. Each
 
+self-generated signal is a further opportunity for a mismatch. A mismatch establishes only that what
 
-5.4 Truth vs Experience
+was registered differs from what was predicted, not why. The prediction may have been reasonable and
 
-~~~~~~~~~~~~~~~~~~~~~~~
+the outcome genuinely unexpected, or the mismatch may come from an ordinary perceptual error or a
 
+faulty prediction; a supplied source is only one candidate among these, to be weighed against the
 
+others by the criteria of Section 2.6. Such evidence is inferential and fallible, like all
 
-The reconstructive nature of memory introduces a distinction between:
+confirmation in this framework; it is not the reading of a label, because there is no label to read.
 
 
 
-• What actually occurred (past reality)
+The comparison has a limit. Ordinary streams also defy prediction, so a supplied stream need not
 
+fulfill every expectation the system generates; it could escape exposure from the inside if, in
 
+everything the system can check, it remained indistinguishable from a stream arising in the ordinary
 
-• What is remembered (present reconstruction)
+way, including in how it responds to the system's own activity and in the ways it departs from the
 
+system's predictions. Self-generated signals make that condition very difficult to meet, since the
 
+supplier would have to track or anticipate the system's own activity as it occurs and respond to it
 
-These are not guaranteed to align.
+as an ordinary source would, and the longer a supply must be sustained, the more opportunities for a
 
+telling discrepancy arise. A supply that met the condition could not be exposed from the inside,
 
+because no signal available to the system would distinguish it from an ordinary stream; this is an
 
-A memory may be:
+instance of the boundary described in Section 2.2. A supply that falls short of it can produce
 
+discrepancies that ordinary causes do not account for, and over time these can make a supplied
 
+source the best explanation; discrepancies that ordinary causes can explain leave the question open.
 
-• Factually accurate,
 
 
+3.7 Summary of the Signal-Based Model
 
-• Partially accurate, or
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-• Entirely constructed,
+The signal-based model of reality access can be summarized as follows:
 
 
 
-while still being subjectively experienced as real.
+1.  All information about reality is conveyed through signals
 
 
 
-This leads to a key insight:
+2.  Detection is required for any form of knowledge
 
 
 
-> Memory does not contain a built-in "truth label."
+3.  The past is accessible only through present traces
 
 
 
-The brain does not store metadata indicating whether a memory corresponds to a real past event or an
+4.  Detection is limited by biological, technological, and physical constraints
 
-imagined one. Instead, both rely on similar neural mechanisms and activation patterns.
 
 
+5.  Knowledge is conditioned by the observer's capacity to detect and interpret signals
 
-As a result:
 
 
+6. Reception is continuous, and signals carry no built-in label of their source
 
-• The brain itself cannot always distinguish real from imagined events
 
 
+This model establishes the structural foundation for the remainder of the paper. If all access to
 
-• External validation is often required to assess accuracy
+reality is mediated through signals, then both external observation and internal cognition must
 
+operate within this constraint. The next section applies this framework to internal mental states,
 
+examining how intentions, desires, and emotions are known.
 
-• Even vivid, confident memories may be incorrect
 
 
+—----------------------------------------------------------------------------------------------—
 
-5.4.1 Constraint-Based Definition of Memory
+4. Mind and Internal States: Inference, Not Direct Access
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+—----------------------------------------------------------------------------------------------—
 
 
 
-    Within this framework, not all internally generated experiences that resemble recollection
+4.1 Intentions, Desires, and Feelings
 
-    qualify as memory.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-    Memory is defined as:
+Internal mental states—such as intentions, desires, and emotions—are often treated as though
 
+they are directly accessible, especially in everyday reasoning. However, under the signal-based
 
+framework, these states are not directly observable, even to the individual experiencing them in a
 
-    A reconstruction constrained by prior physical encoding resulting from actual past interaction
+fully transparent or infallible way.
 
 
 
-    This distinguishes memory from:
+Instead, they are:
 
 
 
-    Imagination (generation that need not be constrained by a specific past event)
+• Internally generated processes within a system (e.g., a brain)
 
 
 
-    Fantasy (generation unconstrained by actual past events)
+• Expressed outwardly only through signals (speech, behavior, physiological responses)
 
 
 
-    Thus:
+• Interpreted through inference, not direct detection
 
 
 
-    The subjective experience of "remembering" is not sufficient for memory
+This leads to a key principle:
 
 
 
-    An internally generated experience qualifies as memory only if:
-
-
-
-    It is causally linked to prior encoded interaction with reality
-
-
-
-    This preserves the framework's central claim:
-
-
-
-    There is no intrinsic truth marker in internal signals
-
-
-
-    But there are structural constraints that differentiate types of signal generation
-
-
-
-5.5 Neural Interfaces and Epistemic Limits
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Modern neural technologies can detect and interpret aspects of memory-related activity, including:
-
-
-
-• Which regions are active during recall
-
-
-
-• Whether a person is remembering or imagining
-
-
-
-• General categories of recalled content (e.g., visual vs auditory)
-
-
-
-However, these technologies face a fundamental limitation:
-
-
+> Internal states are not directly observed--- they are accessed

@@ -1,6 +1,72 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 54 of 69 (1,793 words)
+Part 54 of 69 (1,796 words)
+
+conditions of §13.1. A fundamental quantum theory of gravity may have no single classical metric. A
+
+state of the schematic form α|g_1⟩ + β|g_2⟩, with g_1 and g_2 inducing different cosmological-time
+
+functions, has no unique classical T. The program therefore distinguishes
+
+
+
+        fundamental generative order  ≠  classical cosmological-time function.
+
+
+
+The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
+
+level. This develops the distinction between primitive generation and emergent geometry that CTGP
+
+already draws (Parts I–IV, §§10.3–10.4). It also raises a demanding question: what physical
+
+structure carries the objective generative ordering before classical spacetime exists? Naming a
+
+parameter does not answer it.
+
+
+
+Q15.2 Three Pathways
+
+~~~~~~~~~~~~~~~~~~~~
+
+
+
+    (i) *Semiclassical and quantum-geometric emergence.* Begin with quantum matter on an
+
+    approximately classical metric and progressively allow gravitational degrees of freedom to
+
+    fluctuate. This is the most incremental route from the constructions of this preprint, and it
+
+    tests how much geometric uncertainty CTGP can accommodate before its definition of a unique
+
+    present becomes problematic.
+
+
+
+    (ii) *Canonical quantum gravity.* Start from constrained gravitational dynamics, with the
+
+    Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
+
+    time permits a single-history generative interpretation. A formally stationary physical state
+
+    does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
+
+    succession of unique outcomes requires further interpretation or dynamics. Material reference
+
+    systems such as Brown–Kuchař dust (Brown & Kuchař 1995) are candidates for a physically
+
+    instantiated time.
+
+
+
+    (iii) *Causal sets.* Causal-set approaches make causal order fundamental, and classical
+
+    sequential growth models generate a causal set element by element (Bombelli, Lee, Meyer & Sorkin
+
+    1987; Rideout & Sorkin 2000). The labels of the growth sequence are, however, gauge: the physics
+
+    is required to be independent of the order in which elements are born. Theorem 13.4 and
 
     Proposition 13.7 offer an analogue of this situation: for a past-finite causal order with
 
@@ -381,73 +447,3 @@ Part VII:
     conditional independence of future from past given the present, and the truth of every
 
     determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
-
-    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
-
-    (Corollary 5.13).
-
-
-
-    (6) Ontological identity, physical equivalence, and observational indistinguishability are
-
-    distinct relations, ordered by strict implication (Proposition 5.19).
-
-
-
-    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
-
-    idle (Theorem 5.20).
-
-
-
-    (8) The model has a continuous-time form, with histories as marked point processes, for which
-
-    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
-
-    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
-
-    time parameter with cosmic time is stated as a postulate (§9.4).
-
-
-
-    (9) Within the class, generative order is shared by all frames, the law is generable, the future
-
-    is open, and there are no relative facts (§10).
-
-
-
-    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
-
-    its independent role is ontological, as the present ground for past-tense truths required by
-
-    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
-
-    ontology rests on CTGP’s independent arguments (§5.7).
-
-
-
-    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
-
-    particular, a QRF-covariant law that depends on past facts not carried by the present state is
-
-    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
-
-    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
-
-    11.2). Within the perspective-neutral construction, events that carry physical states to
-
-    physical states require collapse operators whose action on physical states agrees with that of
-
-    invariant, relational operators; this does not single out the particular flash ontology used
-
-    here (§7.4).
-
-
-
-    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
-
-    Definition 12.1 (Proposition 12.2).
-
-
-
-    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is

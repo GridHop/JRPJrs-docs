@@ -1,6 +1,36 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 69 (1,787 words)
+Part 08 of 69 (1,799 words)
+
+solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
+
+description breaks down while the present defined by τ does not (§11.4).
+
+
+
+Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
+
+surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
+
+domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
+
+or after a level set meets that level set, and nothing outside it can influence what comes after it.
+
+The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
+
+toward the past along every inextendible causal curve and increases strictly and continuously along
+
+it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
+
+otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
+
+causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
+
+hole, whose causal past contains the entire exterior, meets every later level set despite its finite
+
+proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
+
+Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
 
 level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
 
@@ -245,39 +275,3 @@ can be reconstructed uniquely up to an overall conformal factor. Malament (1977)
 strengthened this result by indicating that the causal ordering relation alone suffices to determine
 
 the conformal metric structure under mild conditions. The philosophical significance is direct:
-
-temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
-
-the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
-
-imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
-
-already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
-
-Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
-
-future-directed causal curve and do not define Cauchy foliations; they fail the most basic
-
-requirement of a temporal ordering parameter.
-
-
-
-From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
-
-time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ be an
-
-invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along every
-
-future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
-
-define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
-
-This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
-
-of any interpretive choice.
-
-
-
-However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
-
-formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the

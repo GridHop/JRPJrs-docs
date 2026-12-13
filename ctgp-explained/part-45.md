@@ -1,6 +1,38 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 45 of 63 (1,796 words)
+Part 45 of 63 (1,794 words)
+
+unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
+
+commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
+
+By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
+
+configuration, the law of the readings in S is the same for every finite configuration containing S
+
+∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
+
+regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
+
+are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
+
+with these marginals. It depends measurably on the configuration, because the characteristic
+
+functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
+
+coupled propagator may be computed slab by slab along T, and within a slab the source involves only
+
+the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
+
+(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
+
+many centers, the field together with finitely many pointers has a density operator conditioned on
+
+the realized readings, and the next increment, namely propagation through the next slab, preparation
+
+of the pointers whose regions begin there, and reading of those whose regions end there, depends
+
+only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
 
 a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
 
@@ -263,43 +295,3 @@ point-centered smearings; only the ordering rule is removed. Third, the coupling
 function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
 
 and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
-
-freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
-
-the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
-
-of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
-
-Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
-
-each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
-
-pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
-
-not adopted.
-
-
-
-Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
-
-frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
-
-collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
-
-to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
-
-the candidate is defined for a free field on a fixed background, on every domain of finite four-
-
-volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
-
-13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
-
-the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
-
-particles from given initial data. In generability, the candidate can be generated forward along
-
-cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
-
-pointer form, for finite configurations and given its reading postulate, through a local coupling
-
-(Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to

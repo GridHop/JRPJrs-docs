@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 69 (1,791 words)
+Part 22 of 69 (1,786 words)
+
+Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
+
+σ? This threatens an infinite regress of meta-laws.
+
+
+
+Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
+
+structure, and explanatory chains may terminate in primitives without contradiction, as causal set
+
+theory terminates at the partial order. The point is formalized by the Generative Minimality
+
+Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
+
+
+
+Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
+
+does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
+
+claimed to be emergent.
+
+
+
+Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
+
+stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
+
+manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
+
+with the same status GR occupies within quantum gravity.
+
+
+
+Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
+
+foliation fails, and with it the generated present.
+
+
+
+Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
 
 curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
 
@@ -279,37 +321,3 @@ fluctuations at the level of one part in 100,000 — encode information about th
 at that epoch. The radiation that carries them has existed at every intervening stage as a present
 
 field configuration, redshifted by cosmic expansion, and is observed on the present hypersurface
-
-Σ_σ. Within CTGP, the CMB is not merely a probe of the past; it is literally a physical record
-
-embedded in the present state. The past hypersurfaces at which last scattering occurred no longer
-
-exist as independently real spacetime regions — they are encoded causally in the radiation field now
-
-permeating the universe. The temperature map of the CMB is the universe’s causal receipt for the
-
-events of its first 380,000 years.
-
-
-
-14.1.1 The 21 cm Hydrogen Line: The Volumetric Causal Archive
-
-
-
-While the CMB provides a single, high-fidelity causal surface from the recombination epoch, the 21cm
-
-hyperfine transition line of neutral hydrogen (λ = 21.106 cm, ν = 1420.405 MHz) offers a uniquely
-
-powerful extension of CTGP’s causal continuity thesis and constitutes the most extensive known
-
-physical realization of Postulate 4 (Persistence Through Causal Continuity and Records). Before
-
-cosmic reionization (z ≳ 6), neutral hydrogen filled the intergalactic medium, the diffuse cosmic
-
-web between the first luminous structures; afterward it resides mainly in and around galaxies, where
-
-it serves as a tracer of the large-scale matter distribution. Across both epochs it provides a
-
-three-dimensional screen for mapping causal structure. The logical structure is precisely that
-
-demanded by CTGP’s ontology: the signal exists now; the emitting hydrogen existed earlier; the

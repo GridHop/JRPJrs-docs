@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 27 of 69 (1,793 words)
+Part 27 of 69 (1,790 words)
+
+Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
+
+spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
+
+ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
+
+Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
+
+(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
+
+satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
+
+on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
+
+not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
+
+superluminal signaling is introduced. CTGP requires only collapse densities built from local
+
+commuting field polynomials or smeared number/energy densities with spacelike-separated supports
+
+commuting in the AQFT sense; this admissible class satisfies the conditions above, making
+
+hypersurface-path independence a conditional theorem rather than an assumed property. □
+
+
+
+Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
+
+generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
+
+Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2) ∑_α L_α† L_α ≤ c_1 H_0
+
++ c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated semigroups e^{tℒ(n)} are
 
 CPTP; (4) initial states satisfy Tr(ρ H_0) < ∞. Then for each finite interval [0,T]: sup_{t ≤ T}
 
@@ -124,7 +158,15 @@ Proposition 17.22 is the formal counterpart of the claim in §5.2.1 that losing 
 
 change what happened. Records can degrade between σ and σ″; the represented history of every earlier
 
-stage cannot.
+stage cannot. Together with the accuracy condition of Definition 17.20(b), Proposition 17.22 is the
+
+formal content of the statement in §5.2.1 that the present universe’s Lucretian profile has
+
+accumulated without loss and covers every detail of its past: condition (b) makes the profile
+
+complete and correct at each stage, and Proposition 17.22 keeps what it represents about every
+
+earlier stage unchanged as generation proceeds.
 
 
 
@@ -255,55 +297,3 @@ shared past and carries the events realized in one onto the events realized in t
 
 
 Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
-
-at e. Order the transition slots outside J⁺(e) by cosmological time. The causal past of each such
-
-slot excludes e, so by induction the two domains agree on it; by Theorem Q13.4(c) the law’s
-
-probabilities for the slot depend only on its predecessor set, and by Postulate 6(v) the same event
-
-is realized in both. The classical field data agree outside J⁺(e) by the domain-of-dependence
-
-property of hyperbolic equations (Geroch 1970). □
-
-
-
-Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
-
-b at a transition with generative law (W, {F_k}). The transition generates one successor state for
-
-each k with Pr(k | Ψ_σ) > 0, namely Ψ^{(k)}_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖. This set of successor
-
-states is determined by Ψ_σ and the law; only the index k* of the main-line event is random, with
-
-Pr(k* = k) = ‖F_k W Ψ_σ‖².
-
-
-
-Proof. Immediate from Definition Q4.2 and Postulate 6(i)–(ii). □
-
-
-
-Proposition 17.31 (Local field equations in a branching spacetime). Let the branching spacetime be
-
-the union of the lineage spacetimes (M_b, g_b), joined along their shared pasts. If each (M_b, g_b)
-
-satisfies G_{μν} = 8πG T_{μν} away from branching events, then every point of the branching
-
-spacetime away from branching events has a neighborhood in which Einstein’s equations hold
-
-unmodified. At a branching event, the discontinuity of T_{μν} in each successor domain is one that
-
-single-domain CTGP already contains; Postulate 6 introduces none beyond it.
-
-
-
-Proof. Every point has a neighborhood contained in a single lineage, which is a Hausdorff spacetime,
-
-and the field equations are local. Each successor domain’s state at a branching event is a state
-
-that single-domain CTGP could have generated from the same predecessor, so its stress-energy
-
-discontinuity is one single-domain CTGP already contains (Proposition Q13.16). □
-
-

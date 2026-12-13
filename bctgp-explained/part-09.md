@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 69 (1,796 words)
+Part 09 of 69 (1,789 words)
+
+temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
+
+the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
+
+imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
+
+already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
+
+Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
+
+future-directed causal curve and do not define Cauchy foliations; they fail the most basic
+
+requirement of a temporal ordering parameter.
+
+
+
+From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
+
+time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ be an
+
+invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along every
+
+future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
+
+define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
+
+This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
+
+of any interpretive choice.
+
+
+
+However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
+
+formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
 
 Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
 
@@ -285,49 +321,3 @@ imposed coordinate.
 
 
 Two consequences follow. First, spacetime generation has a locally defined forward direction: the
-
-timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
-
-corresponds to ontological growth, in a fully covariant manner consistent with the causal structure
-
-of general relativity. Second, for the canonical choice σ = τ, generation advances at unit rate in
-
-the proper time of the generation flow everywhere on each stage; any variation of the rate is a
-
-function of cosmic epoch only. The generation rate is therefore not sourced by local matter density,
-
-and §11 shows that a density-sourced rate cannot be made consistent with a timelike, matter-aligned
-
-foliation.
-
-
-
-6.6 The Generation Flow Vector
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The timelike gradient ∇_μσ is a covector. Raising its index and normalizing gives the future-
-
-directed unit vector field that we designate the generation flow vector (signature −+++):
-
-
-
-        n^μ = −∇^μσ / √f(σ)
-
-
-
-The generation flow vector n^μ represents, at each spacetime event, the local direction along which
-
-generation proceeds. It is the analog of the matter four-velocity in cosmological applications:
-
-where matter flow aligns with the generation flow (§6.3), n^μ and u^μ coincide. In more general
-
-regions, n^μ provides the independently defined generation direction, defined through vacuum regions
-
-as well, since cosmological time does not depend on the presence of matter.
-
-
-
-The generation flow vector is an effective continuum construct defined only after the emergence of

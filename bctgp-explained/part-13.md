@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 69 (1,790 words)
+Part 13 of 69 (1,795 words)
+
+Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
+
+non-absolute but physically grounded global 'now.' Different observers need not synchronize their
+
+local frames; they share the cosmological foliation without needing operational access to it.
+
+
+
+[FIGURE: Figure 5]
+
+  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
+
+  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
+
+  cosmological time and provide the physical basis for CTGP’s global present.
+
+
+
+9.3.1 Emergent Cosmological Foliation
+
+
+
+A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
+
+preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
+
+identifies the cosmological foliation as an emergent physical structure: the large-scale matter
+
+distribution shapes the spacetime geometry, and the geometry fixes the foliation.
+
+
+
+The logical chain that establishes this is as follows:
+
+
+
+        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
+
+
+
+CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
 
 cosmological foliation as an emergent feature of the geometry that the large-scale matter
 
@@ -257,29 +299,3 @@ accumulates more than b − a of proper time: the maximizing geodesics attain th
 moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
 
 bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
-
-value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
-
-time since the initial singularity. The converse does not hold. A worldline that falls into a black
-
-hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
-
-proper time and at a finite value of τ, so it meets no later level set, although later level sets
-
-are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
-
-end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
-
-finite, but where cosmological time has no end, τ increases without bound along it, so it meets
-
-every later level set. In both cases local time ends after a finite proper time while cosmological
-
-time continues, so an end of local time does not imply an end of cosmological time.
-
-
-
-Time as the length of a causal chain. Time can be defined as “the length of a chain of events
-
-ordered by causality.” This is a valid working definition of time, compatible with block-universe,
-
-growing-block, CTGP, and BCTGP readings alike, because it states what time measures, not which

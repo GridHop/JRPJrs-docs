@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 69 (1,798 words)
+Part 38 of 69 (1,787 words)
+
+every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
+
+superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
+
+should be stated plainly. The ordering is preserved because the stage or time index is a parameter
+
+on which frame changes do not act. That is an assumption of the class of models, not a derivation of
+
+definite order from more basic principles. Whether a definite order can be maintained when the
+
+reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
+
+
+
+Q10.2 Generability
+
+~~~~~~~~~~~~~~~~~~
+
+
+
+The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
+
+next state and event from the present state alone. They use no data from later stages, no final-
+
+state condition, and no global self-consistency condition, so the model is generable in exactly the
+
+sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
+
+present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
+
+on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
+
+every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
+
+explicitly allows.
+
+
+
+Q10.3 Open Future and Asymmetry
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
+
+about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
+
+probabilities over possible events; after it there is one realized event and its Had-property. This
+
+matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
+
+than merely unknown. Under Postulate 6 the same holds: the branch domains for the alternatives of a
 
 transition are generated only when that transition is generated, so no later stage of any domain
 
@@ -305,51 +359,3 @@ calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state wit
 y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
 
 w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is the
-
-corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over the
-
-three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
-
-variation distance is λ/6.
-
-
-
-(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
-
-Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
-
-P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
-
-basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
-
-applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
-
-multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
-
-the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
-
-projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
-
-unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
-
-3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
-
-have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
-
-y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
-
-state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
-
-by λ/6. □
-
-
-
-The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
-
-parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
-
-at the same present ray with nonzero probability, and the next-event distributions differ in total
-
-variation by 0.1000 = λ/6.
-
-

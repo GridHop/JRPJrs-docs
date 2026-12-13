@@ -2,6 +2,64 @@
 
 Part 49 of 69 (1,790 words)
 
+ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact
+
+by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the
+
+smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity
+
+measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
+
+with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
+
+that, almost surely, every compact set contains finitely many centers. For a finite set S of
+
+centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
+
+of part (a), which then contains finitely many centers. □
+
+
+
+The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
+
+on compact time intervals, and the completeness of the spatial sections. It is not claimed for
+
+arbitrary globally hyperbolic spacetimes.
+
+
+
+Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
+
+hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
+
+not, with pointers as just described.
+
+
+
+    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
+
+    propagator* from before all couplings to after them is the same unitary,
+
+
+
+        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
+
+
+
+    After the coupling, the pointer positions are
+
+
+
+        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
+
+
+
+    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
+
+    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
+
+    joint law of the readings, and the field state conditional on them, therefore do not depend on
+
     when or in what order the pointers are read, provided that each is read after its own coupling
 
     has ended.
@@ -205,37 +263,3 @@ the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: 
 the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
 
 applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,
-
-h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
-
-configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
-
-Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
-
-and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
-
-therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
-
-unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
-
-law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
-
-gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
-
-p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
-
-joint law of these commuting operators is fixed by the data listed. A classical source f adds
-
-E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
-
-unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
-
-commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
-
-By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
-
-configuration, the law of the readings in S is the same for every finite configuration containing S
-
-∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
-
-regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There

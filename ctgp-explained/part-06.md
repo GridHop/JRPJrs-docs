@@ -2,6 +2,50 @@
 
 Part 06 of 63 (1,792 words)
 
+anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
+
+FLRW models a clock comoving with the cosmic matter tracks it without correction.
+
+
+
+5.3 Postulate 5 and the Generative Minimality Principle
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+
+laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
+
+of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+
+fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
+
+are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
+
+Within the emergent geometric regime, the generative ordering is represented by cosmological time
+
+and adds no dynamics to general relativity, which is used without modification; the “σ-generation
+
+law” names whatever pre-geometric physics realizes the ordering, not a modification of GR. Higher-
+
+level effective laws — including classical spacetime dynamics, relativistic causal structure, and
+
+low-energy field behavior — emerge progressively as physical conditions permit their stable
+
+realization. CTGP is therefore never lawless at any generative stage of the universe; the Planck
+
+epoch is governed by minimal generative structure even when the smooth Lorentzian manifold does not
+
+yet exist as a continuum approximation.
+
+
+
+Together these postulates define a model in which spacetime is not a static four-dimensional block
+
+but a dynamically generated causal structure whose present boundary advances through cosmological
+
 time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
 
 structure required for the existence of physical succession is the σ field and its constraint
@@ -285,37 +329,3 @@ cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theo
 these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
 
 classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
-
-not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
-
-carries falsifiable content through what it excludes: a confirmed observation of closed timelike
-
-curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
-
-would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
-
-closed timelike curves and laws that allow them. The two views therefore do not make the same claim
-
-about global hyperbolicity, even though both are consistent with the observations to date: CTGP
-
-takes a risk that eternalism does not, which is the same asymmetry that underlies the generability
-
-constraint (§12.2).
-
-
-
-Locating the present without the future. Cosmological time is defined on a spacetime (M, g), and the
-
-theorem that its level sets are future Cauchy surfaces concerns the whole manifold. It might
-
-therefore seem that CTGP needs the completed block to say which surface is present. It does not. By
-
-definition, τ(p) is the supremum of the lengths of past-directed causal curves from p, so its value
-
-at p depends only on the causal past J^−(p); the regularity conditions are likewise past-directed.
-
-Whether an event lies on Σ_σ is therefore fixed by its past alone, and no future region enters. What
-
-makes the lengths of those past curves well defined, although the past does not exist, is what
-
-grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the present, fixed by the

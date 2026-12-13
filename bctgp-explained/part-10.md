@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 69 (1,797 words)
+Part 10 of 69 (1,799 words)
+
+timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
+
+corresponds to ontological growth, in a fully covariant manner consistent with the causal structure
+
+of general relativity. Second, for the canonical choice σ = τ, generation advances at unit rate in
+
+the proper time of the generation flow everywhere on each stage; any variation of the rate is a
+
+function of cosmic epoch only. The generation rate is therefore not sourced by local matter density,
+
+and §11 shows that a density-sourced rate cannot be made consistent with a timelike, matter-aligned
+
+foliation.
+
+
+
+6.6 The Generation Flow Vector
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The timelike gradient ∇_μσ is a covector. Raising its index and normalizing gives the future-
+
+directed unit vector field that we designate the generation flow vector (signature −+++):
+
+
+
+        n^μ = −∇^μσ / √f(σ)
+
+
+
+The generation flow vector n^μ represents, at each spacetime event, the local direction along which
+
+generation proceeds. It is the analog of the matter four-velocity in cosmological applications:
+
+where matter flow aligns with the generation flow (§6.3), n^μ and u^μ coincide. In more general
+
+regions, n^μ provides the independently defined generation direction, defined through vacuum regions
+
+as well, since cosmological time does not depend on the presence of matter.
+
+
+
+The generation flow vector is an effective continuum construct defined only after the emergence of
 
 Lorentzian geometry and should not be interpreted as part of the fundamental ontology of the pre-
 
@@ -289,37 +335,3 @@ Variation with respect to σ gives the propagation equation
 
 
 which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f
-
-is constant. Given σ, it transports λ along the generation flow from its value on an initial
-
-surface.
-
-
-
-The multiplier is physically meaningful. Variation with respect to the metric shows that, on the
-
-constraint surface, λ contributes the stress-energy T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ (Proposition 17.7): a
-
-pressureless fluid moving along the generation flow, with energy density proportional to λf. This is
-
-the structure of mimetic gravity (Chamseddine and Mukhanov 2013), in which such a component mimics
-
-cold dark matter; like any pressureless fluid, it develops caustics where its flow lines cross.
-
-
-
-CTGP sets λ = 0 on an initial surface. The propagation equation then keeps λ = 0 everywhere, the
-
-constraint sector contributes no stress-energy, and the Einstein–matter system is exactly that of
-
-general relativity. This choice reflects the division of labor in the framework: the Layer 2 present
-
-is defined by cosmological time (§6.1) and needs no dynamical support from λ. A nonzero λ would be a
-
-Layer 3 hypothesis — a dark-matter-like component carried by the generation flow — degenerate at the
-
-background level with ordinary cold dark matter and subject to the caustic problem discussed in
-
-§11.4. CTGP therefore adopts none of the phenomenology associated with mimetic gravity: no dust-like
-
-component, no modification of the expansion history, and no new propagating degree of freedom. The

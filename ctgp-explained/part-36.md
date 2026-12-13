@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 36 of 63 (1,787 words)
+Part 36 of 63 (1,785 words)
+
+spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
+
+1993). A relativistic version of the theorem therefore needs a measurement framework in which
+
+operations localized in regions respect relativistic causality; frameworks of this kind exist in
+
+algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
+
+theorem is an analogue of the relativistic result, not that result itself.
+
+
+
+The relativistic target can now be stated precisely.
+
+
+
+Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
+
+outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
+
+completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
+
+events between hypersurfaces, establish: (i) existence and normalization of the event-history
+
+measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
+
+spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
+
+restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
+
+realization. Then prove that the probability of every common event-history proposition is
+
+independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
+
+profile updates consistently from the realized history.
+
+
+
+Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
+
+(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes
+
+its measurement-model version for finite networks of gapless detectors on a free relativistic field.
+
+The assumptions of the relativistic version must be made precise enough not to assume the
+
+conclusion.
+
+
+
+Q13.5 Toward the Relativistic Case: Countable Event Structures and the Remaining Assumptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+One step beyond Theorem 13.4 can be taken now: from finitely many event slots to countably many,
+
+provided every slot has only finitely many predecessors.
+
+
 
 Proposition 13.7 (Countable past-finite event structures). Let (E, ≺) be a countable partially
 
@@ -267,51 +329,3 @@ state of the field:
     and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
 
     no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
-
-    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
-
-    or not operated at all, whatever other detectors are operated before, between, or after them.
-
-
-
-    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
-
-    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
-
-    then
-
-
-
-        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
-
-
-
-        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
-
-
-
-Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
-
-operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)
-
-and φ(f_j). The Kraus operators of incomparable detectors therefore commute. Theorem 13.4 applies,
-
-in the form for bounded Kraus operators noted in the proof of Proposition 13.7, in the GNS
-
-representation of the state.
-
-
-
-(b) Compute the joint law of X in the Heisenberg picture, along any foliation. Every detector
-
-outside X is marginalized, so it contributes its nonselective update N_k*. Every detector in X
-
-contributes a selective update K† (·) K with K = cos(λφ(f_x)) or i sin(λφ(f_x)); each of these maps
-
-a Weyl operator W(g) to a linear combination of Weyl operators W(g + c f_x) with real c. Starting
-
-from the identity W(0), the operator under evaluation is therefore at every step a finite linear
-
-combination of Weyl operators W(g) with g in the real span V_X of { f_x : x ∈ X }. Each nonselective
-
-update of a detector k ∉ X multiplies such a W(g) by cos(λ_k E(f_k, g)). For k = j, E(f_j, g) = 0

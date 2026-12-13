@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 69 (1,796 words)
+Part 20 of 69 (1,800 words)
+
+with future boundary conditions, final-state constraints, or self-consistency conditions on closed
+
+causal loops.
+
+
+
+Let G denote the proposition that the fundamental laws are generable in this sense. Because
+
+generability is part of what CTGP means by presentism, a confirmed failure of G would directly
+
+contradict the ontology, whereas eternalism merely permits generable laws. Finding that our best
+
+theories admit generative initial-value formulations is therefore evidence the ontology could have
+
+failed and did not.
+
+
+
+The criterion stated precisely. Generability requires a state S_σ on each level set and a law fixing
+
+the transition probabilities P(S_{σ′} | S_σ) for σ′ > σ — a point mass in the deterministic case —
+
+without reference to data on later level sets. Future dependence counts against generability only if
+
+no empirically equivalent formulation of this kind exists. Enlarging the state space is legitimate
+
+only if the added variables are physically instantiated on Σ_σ and have dynamics of their own, not
+
+if they are defined by reference to later data; without that restriction, any history could be made
+
+generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
+
+law with no legitimate generative formulation can. Conditioning a stochastic process on a later
 
 event of nonzero probability can, under suitable assumptions, yield a forward transition law through
 
@@ -277,45 +311,3 @@ universal reference structures through which it becomes measurable: the CMB, the
 cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
 
 redshift and motion across cosmological distances (since reionization carried mainly by neutral
-
-hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
-
-observable. Any observer can determine the cosmic time of their own stage from the local CMB
-
-temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
-
-cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
-
-stage of the cosmic present am I in” therefore has an operational answer, and the correction it
-
-requires can be computed in practice: for SN1987A the difference between the cosmological-time
-
-placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
-
-(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
-
-discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
-
-their own present real is guaranteed under both readings, since every observation occurs at the
-
-observer’s stage; it therefore confirms physical instantiation without bearing on ontological
-
-exclusivity.
-
-
-
-12.5 Summary of Empirical Standing
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Level                 | Claim                                | Empirical status
-
-----------------------+--------------------------------------+--------------------------------------
-
-Ontology              | Only the present exists              | Not observable (Proposition 12.1)
-
-
-
-Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;

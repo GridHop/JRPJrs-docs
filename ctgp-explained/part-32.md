@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 32 of 63 (1,794 words)
+Part 32 of 63 (1,796 words)
+
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
+
+
+
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
+
+state, which is right-continuous.
+
+
+
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
+
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
+
+a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
+
+admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
+
+Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
+
+Because p_t is a density, an individual record has probability zero. Admissibility means positive
+
+density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
+
+is not in general the same as membership in the topological support of the law. Throughout,
+
+“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
+
+operator is invertible, so every record has positive density. In particular, records with an event
+
+exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
+
+almost surely has no point at t. Such records are admitted so that the profile at time t is defined
+
+for every record, with right-continuous states, and so that the profiles of a single trajectory are
+
+nested at all times; no probabilistic statement depends on them. Since every result in this section
+
+is proved pointwise for all admissible records, it holds in particular almost surely. The
+
+conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
 
 record, which is a version of the conditional distribution; any other version agrees with it almost
 
@@ -259,85 +301,3 @@ should be stated plainly. The ordering is preserved because the stage or time in
 on which frame changes do not act. That is an assumption of the class of models, not a derivation of
 
 definite order from more basic principles. Whether a definite order can be maintained when the
-
-reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
-
-
-
-Q10.2 Generability
-
-~~~~~~~~~~~~~~~~~~
-
-
-
-The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
-
-next state and event from the present state alone. They use no data from later stages, no final-
-
-state condition, and no global self-consistency condition, so the model is generable in exactly the
-
-sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
-
-present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
-
-on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
-
-every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
-
-explicitly allows.
-
-
-
-Q10.3 Open Future and Asymmetry
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
-
-about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
-
-probabilities over possible events; after it there is one realized event and its Had-property. This
-
-matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
-
-than merely unknown.
-
-
-
-Q10.4 No Relative Facts
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem
-
-5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and
-
-relational quantities, which CTGP does not reject (§2.3).
-
-
-
-====================================================================================================
-
-PART VIII. Evaluation
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q11. What CTGP Adds Beyond QRF Covariance
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive
-
-constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached
-
-historical truth profile. It does. The test of whether a commitment adds content is whether it

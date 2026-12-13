@@ -1,6 +1,40 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 60 of 63 (1,791 words)
+Part 60 of 63 (1,789 words)
+
+the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
+
+state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
+
+smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
+
+
+
+Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
+
+Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
+
+Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
+
+for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
+
+A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
+
+Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
+
+= 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
+
+((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
+
+and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
+
+0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
+
+scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
+
+boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
+
+uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
 
 (−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
 
@@ -345,107 +379,3 @@ gn, gw = np.polynomial.legendre.leggauss(64)
 def Bcdf(z):
 
     z = np.clip(z, -1, 1)
-
-    s = -1 + np.outer(z + 1, gn + 1) / 2
-
-    return (z + 1) / 2 * (beta(s) @ gw)
-
-
-
-def Sfun(dd):
-
-    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
-
-    if dd >= 2:
-
-        return 1.0
-
-    if dd <= -2:
-
-        return -1.0
-
-    if dd < 0:
-
-        return -Sfun(-dd)
-
-    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
-
-
-
-def relation(pts, dl):
-
-    """R[i, j]: region j meets the causal future of region i"""
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
-
-    np.fill_diagonal(R, False)
-
-    return R
-
-
-
-def geometry(pts, dl, scale):
-
-    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
-
-    n = len(pts)
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    E = np.zeros((n, n))
-
-    for i in range(n):
-
-        for j in range(i + 1, n):
-
-            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
-
-            E[i, j], E[j, i] = val, -val
-
-    return relation(pts, dl), E
-
-
-
-def topo(R, rng=None):
-
-    """a linear extension of R (random if rng is given); None if R has a cycle"""
-
-    n = len(R)
-
-    indeg = R.sum(0).astype(int)
-
-    order, avail = [], [i for i in range(n) if indeg[i] == 0]
-
-    while avail:
-
-        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
-
-        order.append(k)
-
-        for j in np.nonzero(R[k])[0]:
-
-            indeg[j] -= 1
-
-            if indeg[j] == 0:
-
-                avail.append(j)
-
-    return order if len(order) == n else None
-
-
-
-def cov_closed(order, E, Sig, sg):
-
-    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
-
-    C = Sig + np.diag(sg**2)
-
-    for pos, m in enumerate(order):
-
-        e = np.zeros(len(order))
-
-        for m2 in order[pos + 1:]:
-
-            e[m2] = E[m2, m]

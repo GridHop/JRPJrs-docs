@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 29 of 69 (1,790 words)
+Part 29 of 69 (1,788 words)
+
+definitions offered as proposals, and conjectures or targets that remain open.
+
+
+
+Three kinds of result should likewise be kept apart. An existence result says that at least one
+
+model in a specified class satisfies a given set of commitments. A general compatibility result
+
+would say that every physically admissible QRF theory can accommodate those commitments. A physical
+
+adequacy result would say that the model reproduces the relevant features of established quantum
+
+physics and relativity. This preprint establishes an existence result. It does not establish the
+
+other two, and §17 states precisely why not.
+
+
+
+Interpretation enters at identifiable points, and those points are flagged in the text. The theorems
+
+are mathematical consequences of the definitions. The claims that the perspective-neutral state and
+
+the truth profile represent what exists, and that each orbit of frame descriptions represents one
+
+realized present with one history in its branch domain, are interpretive theses (Ontological Reading
+
+4.3 and Thesis 5.10). They are what CTGP adds to the mathematics, and they are argued for rather
+
+than derived. The spaces of histories and the probability measures over future trajectories used
+
+throughout are mathematical representations of possibilities; they do not assert that past or future
+
+stages exist (§4.5).
+
+
+
+Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism
+
+for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and
+
+continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP
+
+adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic
+
+quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)
+
+states the scope of the results and the open problems, and maps the results back to the original
+
+questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the
 
 verification script for the model and the finite theorems, with its output and the information
 
@@ -287,61 +337,3 @@ Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
 
 
 A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
-
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
-
-by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
-
-outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
-
-continuous time, the corresponding object is a piecewise-deterministic jump process: the state
-
-changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
-
-average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
-
-Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
-
-
-
-Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
-
-function by a Gaussian of fixed width centered at a random point, with the center drawn according to
-
-the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
-
-events themselves, the “flashes”, as the primitive ontology: the material world consists of the
-
-flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
-
-version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
-
-primitive-ontology theories.
-
-
-
-The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
-
-applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
-
-updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
-
-only on the current state, which is the form of law required by CTGP’s generability constraint
-
-(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
-
-on later stages.
-
-
-
-Q2.3 The CTGP Commitments Used Here
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following CTGP commitments are used below, cited to Parts I–IV. Under Postulate 6 (Parts I–IV,
-
-§5.5), each holds within every branch domain.
-
-

@@ -1,3 +1,4 @@
+where γ = 1/√(1 − v²/c²).
 If two spatially separated events are simultaneous in one inertial frame, Δt = 0, then another inertial frame moving relative to it generally assigns them different times:
 Δt′ = −γvΔx/c²
 That is an experimentally supported feature of relativistic spacetime. But it doesn’t mean simultaneity is meaningless, nor does it allow observers to disagree about the causal order of timelike- or lightlike-related events. It means distant simultaneity depends on the reference frame.

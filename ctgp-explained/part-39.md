@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 39 of 63 (1,789 words)
+Part 39 of 63 (1,796 words)
+
+    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a
+
+    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.
+
+    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its
+
+    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized
+
+    stress–energy tensor, defined by Hadamard point-splitting, is
+
+
+
+        ⟨T_{μν}⟩_{ωN} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),
+
+
+
+    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical
+
+    stress–energy tensor, in signature (+, −, −, −).
+
+
+
+Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary
+
+e^{−itQ} preserves the form domain: it commutes with V, and the Weyl relation e^{itQ} P e^{−itQ} = P
+
+− ħt gives P e^{−itQ} = e^{−itQ}(P − ħt) on D(P). Hence q(e^{−itQ}ψ) = q(ψ) − (ħt/m)⟨ψ, Pψ⟩ +
+
+ħ²t²‖ψ‖²/(2m), where ⟨ψ, Pψ⟩ is finite on the form domain. The energy functional ℰ is affine, and,
+
+being a supremum of normal functionals given by spectral truncations of the bounded-below operator
+
+H, it satisfies ℰ(∫ γ(t) ρ_t dt) = ∫ γ(t) ℰ(ρ_t) dt by monotone convergence. Averaging over t, with
+
+γ of mean zero and variance 1/(4σ²), gives the result. (b) The unitary e^{itA} is a Weyl operator of
+
+the canonical system. It preserves the form domain of H and shifts R by t times a constant vector s,
+
+so H becomes H + t L + t² H(s), with L linear in R and H(s) the value of the quadratic form on s.
 
 Averaging gives H(s)/(4σ²), and differentiating twice at t = 0 shows that −[A, [A, H]] = 2H(s). (c)
 
@@ -227,53 +267,3 @@ condition. It shows that one particular unread operation cannot influence the un
 statistics; it does not cover protocols in which later operations are chosen according to earlier
 
 outcomes, and it is not a theorem about every relativistic signaling protocol. Its operational
-
-reading depends on identifying correctly where each operation is localized and which regions are
-
-causally separated, and for interacting fields its hypotheses must be verified for physically
-
-realizable instruments before it yields any conclusion.
-
-
-
-Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with
-
-A an interacting local observable, does not in general map a target algebra into itself, and the
-
-problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling
-
-a probe to the field in a compact region are natural candidates, because their causal properties are
-
-controlled by the coupled dynamics (Fewster & Verch 2020). An operationally causal measurement
-
-scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical
-
-mechanism.
-
-
-
-Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-
-
-interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest
-
-nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions
-
-(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed
-
-operations, including an intermediate operation in Sorkin’s configuration, with a deliberately
-
-inadmissible instrument as a negative control. Such a calculation establishes a result to the order
-
-computed. It is not an existence theorem for interacting quantum field theory in four dimensions.
-
-
-
-Q13.10 Randomly Located Collapses
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the
-
-law choose the locations, with a distribution that refers to no coordinates or foliation. This

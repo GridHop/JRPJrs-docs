@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 69 (1,798 words)
+Part 04 of 69 (1,800 words)
 
 static one.
 
@@ -276,6 +276,22 @@ only to contrast them with CTGP’s continuous, gapless generation.
 
 
 
+State. The state of a system, or of the universe as a whole, is its complete physical condition at
+
+one value of cosmological time: how its constituents are arranged (its configuration), together with
+
+how they are changing at that time. In general relativity the universe’s state at a stage is
+
+represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
+
+condition of something at a time, not an entity: it does not persist, though what it is a state of
+
+may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
+
+profile to the physical state.
+
+
+
 5.2 Postulate 4: Persistence Through Causal Continuity and Records
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -287,21 +303,3 @@ Postulate 4 (Persistence Through Causal Continuity and Records): Although earlie
 universe no longer exist as independent regions of spacetime, the physical consequences of those
 
 states persist in the present state, carried by lawful, continuous transformations of matter,
-
-energy, fields, and information-bearing structures. Certain aspects of those consequences remain
-
-organized as causal records that encode information about past events, while other aspects become
-
-distributed, transformed, or effectively unrecoverable. Such records include radiation fields,
-
-particle distributions, gravitational structures, and cosmological relics, the most extensive of
-
-which are the cosmic microwave background and the neutral hydrogen observed through the 21 cm line
-
-(§14). The signal exists now; the emitting matter existed earlier; the earlier state itself no
-
-longer exists. What remains is not the earlier organization but its physical consequences, carried
-
-by the present configuration, one subset of which functions as a causal record.
-
-

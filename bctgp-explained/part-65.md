@@ -1,6 +1,74 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 69 (1,799 words)
+Part 65 of 69 (1,791 words)
+
+17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
+
+    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
+
+    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
+
+    cutoff 40 vs 50: max change = 8.8e-08
+
+18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
+
+    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
+
+18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
+
+    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
+
+Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
+
+Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QC. Verification of the Collapse and Two-Clock Results
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
+
+the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
+
+confirm the analytical results in specific instances and guard against sign and ordering errors.
+
+They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
+
+for each check, the quantity computed, the identity tested, the result, and the analytical argument
+
+that establishes the identity.
+
+
+
+Item  | Quantity and identity tested     | Result                            | Proved in
+
+------+----------------------------------+-----------------------------------+----------------------
+
+C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
+
+      | integral and kick mixture vs     | 10⁻¹⁶                             |
+
+      | exp(−(a − a′)²/(8σ²))            |                                   |
+
+
+
+C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
+
+      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
+
+      | ground state and in a random     |                                   |
+
+      | state                            |                                   |
+
+
+
+C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
 
       | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
 
@@ -291,87 +359,3 @@ from scipy.special import erf
 
 
 Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-def ladder(nc):
-
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
-
-
-
-def modes(nc, m):
-
-    """annihilation operators of m modes, each truncated at nc quanta"""
-
-    a1, I = ladder(nc), np.eye(nc)
-
-    out = []
-
-    for k in range(m):
-
-        A = np.array([[1.0]])
-
-        for j in range(m):
-
-            A = np.kron(A, a1 if j == k else I)
-
-        out.append(A)
-
-    return out
-
-
-
-def dephase(rho, A, sig):
-
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
-
-    w, V = eigh(A)
-
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
-
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
-
-
-
-print('C1. Random-kick form of the unread Gaussian collapse channel')
-
-nc, sig = 24, 0.8
-
-a1, a2 = modes(nc, 2)
-
-q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
-
-p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
-
-A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
-
-w, V = eigh(A)
-
-d = w[:, None] - w[None, :]
-
-Mex = np.exp(-d**2 / (8 * sig**2))
-
-dy = 0.01
-
-ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
-
-kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
-
-Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
-
-tq, wq = np.polynomial.hermite.hermgauss(80)
-
-st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
-
-Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
-
-Mru = Mru / np.sqrt(np.pi)
-
-print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
-
-print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
-
-

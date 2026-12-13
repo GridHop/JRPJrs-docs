@@ -1,6 +1,42 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 63 (1,797 words)
+Part 10 of 63 (1,800 words)
+
+Cosmological time fails in a bouncing universe without a beginning for a precise reason. (A bounce
+
+whose contracting phase itself began at an earlier singularity still has regular cosmological time,
+
+measured from that singularity.) If the contracting phase extends indefinitely into the past, causal
+
+curves continue through the bounce instead of ending at a past boundary, so τ is infinite everywhere
+
+and both regularity conditions of Theorem 17.4 fail. The construction can nevertheless be extended
+
+when the spacetime supplies a distinguished Cauchy surface to play the role of the initial
+
+singularity.
+
+
+
+Definition (Surface-relative time). Let S be a spacelike Cauchy surface. For an event p, let
+
+
+
+        τ_S(p) = ± sup { L(γ) : γ a causal curve between S and p },  τ_S = 0 on S,
+
+
+
+with the positive sign when p lies to the future of S and the negative sign when it lies to the
+
+past. The sign is fixed by the spacetime’s time orientation, not by an additional convention. On
+
+each side of S, τ_S is cosmological time with S in place of the initial singularity. The one-sided
+
+analogues of the regularity conditions of Theorem 17.4 — τ_S finite, and τ_S → 0 along every causal
+
+curve approaching S — are not additional physical assumptions: in a globally hyperbolic spacetime
+
+they follow from S being a Cauchy surface, since every past-inextendible causal curve on the future
 
 side reaches S and the region between S and any event is compact. The argument of Andersson,
 
@@ -317,35 +353,3 @@ identically for the configuration λ = 0 adopted in §6.9.
 The variational formulation shows how the norm condition enters a standard action principle: it is
 
 what stationarity with respect to the multiplier requires. It does not by itself explain why σ
-
-should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
-
-Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
-
-
-
-The restriction of the integration domain to M(σ) is the formal expression of the framework’s
-
-central ontological commitment — not merely a heuristic convenience. In the standard block universe
-
-interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
-
-treating all events as equally real elements of the variational principle. By explicitly limiting
-
-the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
-
-definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
-
-of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
-
-derived from this action are accordingly not constraints on a static block but rules by which each
-
-successor state is generated from the present one. The action expresses this reading; it does not
-
-establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
-
-implements the norm condition and the field equations within a domain that is already specified. It
-
-does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
-
-advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is

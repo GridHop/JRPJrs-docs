@@ -1,6 +1,70 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 69 (1,787 words)
+Part 52 of 69 (1,796 words)
+
+    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
+
+    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
+
+
+
+    (iii) A clock-conditional description is a description of the rest of the world conditioned on
+
+    the readings of a chosen clock.
+
+
+
+CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
+
+instantiated information about a process, in the sense of the signal-based epistemology of Palin
+
+(2026a), not automatically the fundamental ordering of existence.
+
+
+
+Q14.3 A Worked Model With Imperfect Clocks
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
+
+Part VI whose physical state includes one or more clock subsystems.
+
+
+
+    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
+
+    events is fixed by the law and the complete initial state. Describing those events relative to
+
+    one clock rather than another changes no event label, no stage, and no probability.
+
+
+
+    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
+
+    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
+
+    repeated reading means that the clock fails to distinguish two stages, not that generation has
+
+    reversed.
+
+
+
+    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
+
+    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
+
+    value, although the event and its stage are determinate. For example, a counter prepared in an
+
+    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
+
+    each with probability 1/2, at stage n.
+
+
+
+    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
 
     are recorded at successive events, the later event can carry an earlier reading. Consider a
 
@@ -247,51 +311,3 @@ Proposition 14.5 (Two ideal clocks and record events).
 
 
     Every finite history of record outcomes therefore has the same probability in the clock-neutral
-
-    description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
-
-    O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
-
-    compose in any order.
-
-
-
-    (d) *Superposed order.* If an interaction keyed to A and one keyed to B have non-commuting
-
-    operators, the order in which they act depends on Δ. The law of the record outcomes is then the
-
-    mixture ∫ ‖χ(Δ)‖² P_Δ(α) dΔ of the laws P_Δ for the definite orders fixed by each offset, with
-
-    P_Δ computed from χ(Δ)/‖χ(Δ)‖. Interference between the orders appears only in observables that
-
-    are not diagonal in the offset.
-
-
-
-    (e) *Interference between the orders.* Suppose H_S = 0, let f be a wave packet in the offset
-
-    whose translates by δ_1 and δ_2 have disjoint supports in I, let ψ be a unit vector in K, and
-
-    let χ(Δ) = (f(Δ − δ_1) + f(Δ − δ_2)) ψ/√2. Suppose that U_Δ(s*) equals a fixed unitary W_k for
-
-    every Δ in the support of f(· − δ_k), as when each interaction is completed within either
-
-    branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
-
-    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
-
-    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
-
-    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
-
-    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
-
-    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
-
-    of the other clock, and
-
-
-
-        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
-
-

@@ -1,6 +1,26 @@
 # Info
 
-Part 23 of 24 (1,795 words)
+Part 23 of 24 (1,781 words)
+
+suggest “underlying enabler of change, ordering principle, or transition structure” (e.g.,
+
+Indefinite Causal Order) was likely so during such Planck time?
+
+
+
+Is there any uncaused phenomena (e.g., Radioactive Decay) that doesn’t require a prerequisite (e.g.,
+
+the universe)?
+
+
+
+Is “a BCI information-extraction device that obtains info via extracting it” plausible/feasible? Or
+
+does the info always need to be being thought about in order for the BCI to be able to obtain that
+
+info?
+
+
 
 Does “experiencing backwards (T1→T0)”=one’s experiences reverse-propagate, one is ‘passenger of
 
@@ -345,15 +365,3 @@ always non-stop constrain “‘what is possible’ experience-wise” for that 
 able to possibly potentially experience?
 
 
-
-If your severed left arm got pointed at, did you get pointed at? If your right arm got stung by a
-
-bee, did you get stung? If you claim fondness of someone, is just their mind referred to? If 1 of
-
-your cells convulsed or died, did you convulse or die?
-
-
-
-The answer to all four is “it depends on which ‘self’ is being referred to”- and the four cases are
-
-interesting precisely because they don’t all land the same way. “Self” quietly switches between two

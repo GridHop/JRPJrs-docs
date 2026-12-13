@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 69 (1,797 words)
+Part 66 of 69 (1,798 words)
+
+bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+
+
+
+def ladder(nc):
+
+    return np.diag(np.sqrt(np.arange(1, nc)), 1)
+
+
+
+def modes(nc, m):
+
+    """annihilation operators of m modes, each truncated at nc quanta"""
+
+    a1, I = ladder(nc), np.eye(nc)
+
+    out = []
+
+    for k in range(m):
+
+        A = np.array([[1.0]])
+
+        for j in range(m):
+
+            A = np.kron(A, a1 if j == k else I)
+
+        out.append(A)
+
+    return out
+
+
+
+def dephase(rho, A, sig):
+
+    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
+
+    w, V = eigh(A)
+
+    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
+
+    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
+
+
+
+print('C1. Random-kick form of the unread Gaussian collapse channel')
+
+nc, sig = 24, 0.8
+
+a1, a2 = modes(nc, 2)
+
+q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+
+p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+
+A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
+
+w, V = eigh(A)
+
+d = w[:, None] - w[None, :]
+
+Mex = np.exp(-d**2 / (8 * sig**2))
+
+dy = 0.01
+
+ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
+
+kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
+
+Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
+
+tq, wq = np.polynomial.hermite.hermgauss(80)
+
+st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
+
+Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
+
+Mru = Mru / np.sqrt(np.pi)
+
+print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
+
+print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
+
+
 
 print('C2. Energy-momentum cost')
 
@@ -415,97 +499,3 @@ def realize(E):
 ncut = 140
 
 a = ladder(ncut)
-
-qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
-
-edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
-
-
-
-def run_order(order, eigs, mult):
-
-    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
-
-    rho = np.zeros((ncut, ncut), complex)
-
-    rho[0, 0] = 1
-
-    for m in order:
-
-        w_, V_ = eigs[m]
-
-        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
-
-    return np.trace(rho)
-
-
-
-def bin_mult(bins, sg):
-
-    def mb(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        lo, hi = edges[bins[m]], edges[bins[m] + 1]
-
-        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
-
-        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
-
-    return mb
-
-
-
-def bin_probability(rho, eig, b, sgy):
-
-    """probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)"""
-
-    w_, V_ = eig
-
-    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
-
-    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
-
-    return np.trace((V_.conj().T @ rho @ V_) * M).real
-
-
-
-def binned_law(order, eigs, sg, k):
-
-    law = np.zeros((4,) * k)
-
-    for bins in np.ndindex(*law.shape):
-
-        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
-
-    return law
-
-
-
-found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
-
-while found < 4:
-
-    pts = rng.uniform(0, 1.6, size=(3, 2))
-
-    if topo(relation(pts, dl)) is None:
-
-        continue
-
-    R, E = geometry(pts, dl, scale)
-
-    orders = list({tuple(topo(R, rng)) for _ in range(30)})
-
-    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
-
-        continue
-
-    found += 1
-
-    cu, cw = realize(E)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)

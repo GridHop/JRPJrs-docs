@@ -1,6 +1,44 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 35 of 63 (1,795 words)
+Part 35 of 63 (1,796 words)
+
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
+
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
+
+contains points at which T > a.
+
+
+
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
+
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
+
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
+
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
+
+its points, and extend it to the past to an inextendible causal curve. Because T is strictly
+
+increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
+
+it). The curve never meets S_a, so S_a is not a Cauchy surface. □
+
+
+
+In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
+
+time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
+
+spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and
+
+level sets beyond that bound are not met by it. In universes containing such black holes, later
+
+level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve
+
+that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal
+
+past contains the entire exterior, so the curve meets every later level set despite its finite
 
 length (Parts I–IV, §9.4.1). Any CTGP claim that the present is a Cauchy surface should accordingly
 
@@ -269,65 +307,3 @@ spacetime regions or measurement procedures. The two coincide only if ≺ is the
 relevant causal order. For idealized point-like slots it is. For extended regions, however, the
 
 transitive closure of “overlaps the causal future of” can relate two regions that are in fact
-
-spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
-
-1993). A relativistic version of the theorem therefore needs a measurement framework in which
-
-operations localized in regions respect relativistic causality; frameworks of this kind exist in
-
-algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
-
-theorem is an analogue of the relativistic result, not that result itself.
-
-
-
-The relativistic target can now be stated precisely.
-
-
-
-Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
-
-outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
-
-completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
-
-events between hypersurfaces, establish: (i) existence and normalization of the event-history
-
-measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
-
-spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
-
-restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
-
-realization. Then prove that the probability of every common event-history proposition is
-
-independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
-
-profile updates consistently from the realized history.
-
-
-
-Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
-
-(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes
-
-its measurement-model version for finite networks of gapless detectors on a free relativistic field.
-
-The assumptions of the relativistic version must be made precise enough not to assume the
-
-conclusion.
-
-
-
-Q13.5 Toward the Relativistic Case: Countable Event Structures and the Remaining Assumptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-One step beyond Theorem 13.4 can be taken now: from finitely many event slots to countably many,
-
-provided every slot has only finitely many predecessors.
-
-

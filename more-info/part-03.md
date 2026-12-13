@@ -1,6 +1,32 @@
 # More Info
 
-Part 03 of 6 (1,794 words)
+Part 03 of 6 (1,799 words)
+
+disappears. There can still be a fully definite answer to the question “Why is E this way?” while no
+
+observer at E, and perhaps no possible later observer, can reconstruct that answer. The signal-based
+
+epistemology explicitly allows such structural limits rather than treating all ignorance as a
+
+temporary shortfall of technology. Hence:
+
+
+
+• causal completeness does not entail epistemic completeness;
+
+• intelligibility in principle does not entail reconstructibility in principle;
+
+• reality can be lawful and determinate while being lossy in its physical records.
+
+
+
+A further obstacle remains even where information has not been destroyed. Any observer attempting to
+
+model the whole universe is itself part of the universe, so a complete model would have to include
+
+the modeler and its own modeling activity, which raises problems of resources and self-reference.
+
+The “view from nowhere” may therefore be structurally unavailable to any proper part of reality.
 
 Being part of reality is itself an epistemic condition. In a phrase, reality can be fully
 
@@ -379,33 +405,5 @@ coincide, which is why their distinctness is rarely noticed:
 21. Duplication: same information is not the same individual
 
 ----------------------------------------------------------------------------------------------------
-
-
-
-Imagine a technology that produces a second human with the same genome, brain structure, synaptic
-
-strengths, relevant molecular states, memories, and personality. The duplicate wakes sincerely
-
-believing “I am me, and I remember everything that happened.” There are now two physically distinct
-
-causal continuations. A copied memory can preserve information about someone’s history without
-
-transferring that person’s numerical identity:
-
-
-
-    same information ≠ same history ≠ same individual
-
-
-
-A history can be copied without the historical individual being copied. More precisely, a person’s
-
-present state can be reproduced without the history that produced it being reproduced as the same
-
-history. The duplicate is not thereby “fake.” It would be a fully real conscious individual whose
-
-present state happens to encode another person’s history. Its sincere belief that it remembers
-
-living that history is mistaken, which shows that sincerity does not establish accuracy.
 
 

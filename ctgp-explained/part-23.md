@@ -1,6 +1,40 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 23 of 63 (1,797 words)
+Part 23 of 63 (1,798 words)
+
+dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
+
+(ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U). For
+
+Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0, ‖C(t)‖_{Hs-1} ≤ ε e^{Kt} ∫_0^t
+
+‖S(U(τ))‖_{Hs-1} dτ. Constraint violation therefore remains O(ε) in Sobolev norm on finite time
+
+intervals. If the source term S(U) lies within the standard gauge sector, the violation is
+
+absorbable by lapse and shift adjustment. The appropriate statement is a Sobolev-norm control bound
+
+rather than a fixed numerical tolerance: CTGP-compatible perturbations preserve constraint structure
+
+to leading order. □
+
+
+
+Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
+
+Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
+
+V_1, V_2 whose initial data agree on the overlap up to order s. Let χ_1, χ_2 be a partition of unity
+
+subordinate to V_1, V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. After
+
+projection onto the constraint manifold via the conformal method, provided the constraint mismatch
+
+on the overlap is sufficiently small in H^{s-1}, there exists T > 0 and a unique local solution U ∈
+
+C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound ‖U − U^{(a)}‖_{Hs-1(V′a)} ≤ C_T ‖overlap
+
+mismatch‖_{Hs-1(V1 ∩ V2)} on each subpatch V′_a ⋐ V_a. The gluing claim is thereby a standard PDE
 
 construction: local CTGP foliations may be patched only through overlap data first reconciled at the
 
@@ -166,7 +200,15 @@ Proposition 17.22 is the formal counterpart of the claim in §5.2.1 that losing 
 
 change what happened. Records can degrade between σ and σ″; the represented history of every earlier
 
-stage cannot.
+stage cannot. Together with the accuracy condition of Definition 17.20(b), Proposition 17.22 is the
+
+formal content of the statement in §5.2.1 that the present universe’s Lucretian profile has
+
+accumulated without loss and covers every detail of its past: condition (b) makes the profile
+
+complete and correct at each stage, and Proposition 17.22 keeps what it represents about every
+
+earlier stage unchanged as generation proceeds.
 
 
 
@@ -289,53 +331,3 @@ between alternative clock-dependent interaction orders.
 
 
 These results establish a concrete mathematical compatibility framework, not a completed
-
-relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
-
-from the identity of realized events, identify which features of single-outcome dynamics survive
-
-changes of reference frame and foliation, and isolate the additional physical requirements for
-
-relativistic collapse, temporal quantum reference frames, and quantum gravity.
-
-
-
-Parts V–X develop the quantum reference frame formalism and the single-outcome dynamics on which
-
-CTGP’s quantum commitments rest. Within Parts V–X, unprefixed section, result, equation, table, and
-
-appendix numbers refer to Parts V–X, and references to Parts I–IV are marked as such.
-
-
-
-Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established
-
-mathematics adopted without modification: the perspective-neutral framework for quantum reference
-
-frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-
-
-outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2
-
-consists of the definitions proposed here: the complete ontological state, the space of admissible
-
-histories, the determinacy criterion, the cross-frame identification criterion, and the validity
-
-condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the
-
-Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of
-
-material, a research program, whose items are labeled by status: proved theorems and propositions,
-
-definitions offered as proposals, and conjectures or targets that remain open.
-
-
-
-Three kinds of result should likewise be kept apart. An existence result says that at least one
-
-model in a specified class satisfies a given set of commitments. A general compatibility result
-
-would say that every physically admissible QRF theory can accommodate those commitments. A physical
-
-adequacy result would say that the model reproduces the relevant features of established quantum
-
-physics and relativity. This preprint establishes an existence result. It does not establish the

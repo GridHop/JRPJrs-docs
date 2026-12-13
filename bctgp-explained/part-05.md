@@ -1,6 +1,24 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 69 (1,785 words)
+Part 05 of 69 (1,799 words)
+
+energy, fields, and information-bearing structures. Certain aspects of those consequences remain
+
+organized as causal records that encode information about past events, while other aspects become
+
+distributed, transformed, or effectively unrecoverable. Such records include radiation fields,
+
+particle distributions, gravitational structures, and cosmological relics, the most extensive of
+
+which are the cosmic microwave background and the neutral hydrogen observed through the 21 cm line
+
+(§14). The signal exists now; the emitting matter existed earlier; the earlier state itself no
+
+longer exists. What remains is not the earlier organization but its physical consequences, carried
+
+by the present configuration, one subset of which functions as a causal record.
+
+
 
 5.2.1 Persistence and the Truth of the Past
 
@@ -58,25 +76,41 @@ The grounding objection. A standard objection to presentism asks what makes past
 
 true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
 
-past-tense truth is the present world itself, which instantiates past-tensed properties: the present
+past-tense truth is the present world itself (here “world” means the universe as a whole, everything
 
-universe has the property *having been, at stage σ′, such that p*. These properties are primitive.
+that exists, not the Earth), which instantiates past-tensed properties: the present universe has the
 
-They are not grounded in any further fact, whether a present record or an existing past stage, since
+property *having been, at stage σ′, such that p*. These properties are primitive. They are not
 
-no past stage exists to ground them. Nor are they records. Records are categorical physical
+grounded in any further fact, whether a present record or an existing past stage, since no past
 
-structures that carry evidence about the past and can be degraded or erased (§14.6). Past-tensed
+stage exists to ground them. Nor are they records. Records are categorical physical structures that
 
-properties belong to the present state as a whole and, once acquired, are retained at every later
+carry evidence about the past and can be degraded or erased (§14.6). Past-tensed properties belong
 
-stage (Definition 17.20). This is the precise sense in which the present lawfully descends from
+to the present universe as a whole and, once acquired, are retained at every later stage (Definition
 
-earlier stages: descent is not a relation to something that still exists but a property the present
+17.20). A Lucretian property, in short, is a property of *having been such that*. As generation
 
-has. Since past-tensed properties are properties of Pₙ itself, this account adds no independently
+proceeds, such properties are acquired and none is ever lost, so since the Big Bang — the initial
 
-existing past object or historical stage to the present ontology.
+singularity from which cosmological time is measured — the universe’s Lucretian properties have
+
+accumulated without loss, and the present universe has a total Lucretian profile covering every
+
+detail of its entire past, including details of which no record survives. In a universe with no
+
+first stage, such as the bounce universe of §6.10.1, the profile likewise covers an entire past that
+
+has no beginning. What accumulates is a profile of properties of the present universe, not a region
+
+of spacetime: the earlier stages themselves no longer exist. This is the precise sense in which the
+
+present lawfully descends from earlier stages: descent is not a relation to something that still
+
+exists but a property the present has. Since past-tensed properties are properties of Pₙ itself,
+
+this account adds no independently existing past object or historical stage to the present ontology.
 
 
 
@@ -261,35 +295,3 @@ system was in that state. When a system’s atoms break apart and disperse, by c
 organization ceases (item (iii) above), and the system ends with it only if that organization is
 
 among its conditions of persistence. Temporal and generative progression alone ends no system and no
-
-constituent of one; it ends only the earlier state.
-
-
-
-An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
-
-interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
-
-that persist, and its shape stands for their state; the clay in its current shape is the present
-
-stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
-
-or changes its own form for as long as its conditions of persistence hold. On a block reading, every
-
-shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
-
-only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
-
-had it has not, and what the earlier shape left behind is carried by the current shape itself:
-
-impressions and traces, some of which are records from which the earlier shape can partly be
-
-inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
-
-acting on it admit. Representations of past or future shapes, whether records, memories, or a
-
-complete mathematical description, are real as information held in present systems, but they are not
-
-further shapes, and nothing they describe exists anywhere else.
-
-

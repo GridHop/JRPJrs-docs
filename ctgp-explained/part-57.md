@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 57 of 63 (1,795 words)
+Part 57 of 63 (1,792 words)
+
+The following Python script builds the model of Part VII in the kinematical space, constructs the
+
+reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
+
+represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
+
+concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
+
+non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
+
+constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
+
+representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
+
+causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
+
+(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
+
+16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
+
+32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
+
+region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
+
+collapse at C (Proposition 13.12, Corollary 13.14).
+
+
+
+Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
+
+with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
+
+generator, with seed 7 for the initial state and for the present state used in item 11, seeds
+
+1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
+
+state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
+
+in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
+
+0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
 
 instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
 
@@ -395,83 +437,3 @@ for h in hists:
     psi = Phi.copy()
 
     for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
-
-        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
-
-    psi0, pr = psi.copy(), 1.0
-
-    for k in h:                               # forward run from the reconstructed start
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
-
-    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
-
-print(f"11. two different 3-stage histories, same present ray: "
-
-      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
-
-print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
-
-      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
-
-
-
-# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
-
-# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
-
-def kraus_q(width, q):
-
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
-
-    out = {'none': np.sqrt(1-lam)*np.eye(D)}
-
-    for (i, j), qq in zip(pairs, q):
-
-        for dd in range(N):
-
-            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
-
-                                                  for r in range(N))
-
-    return out
-
-def law(Fa, Fb):                    # instrument for transitions after the first
-
-    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
-
-def run_law(psi, hist, Fa, Fb, Wm):
-
-    pr = 1.0
-
-    for m, k in enumerate(hist):
-
-        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
-
-        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
-
-    return psi, pr
-
-def next_law(psi, first, Fa, Fb, Wm):
-
-    Fm = law(Fa, Fb)(first)
-
-    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
-
-# (a) finite width, across initial conditions: invert the two branch products
-
-FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
-
-Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
-
-br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
-
-starts = []
-
-for hb in br1, br2:
-
-    Fsecond = law(FA, FA_q)(hb[0])
-
-    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA
-
-    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)

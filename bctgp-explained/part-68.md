@@ -1,6 +1,92 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 68 of 69 (1,790 words)
+Part 68 of 69 (1,796 words)
+
+for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
+
+                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
+
+    R, E = geometry(pts, dl, scale)
+
+    M = Mret(pts, dl, scale)
+
+    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
+
+    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
+
+    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
+
+    r['fol'] = np.abs(T1 - T0[64]).max()
+
+    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
+
+    cu, cw = realize(E)
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+
+    D = np.diag(1 / (4 * sg**2))
+
+    Mo = M - np.diag(np.diag(M))
+
+    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
+
+    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
+
+    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
+
+    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
+
+    dev = {}
+
+    for chirp in (True, False):
+
+        F = pointer_states(cu, cw, M, sg, chirp)
+
+        C = r['C'] if chirp else r['Cfull']
+
+        dev[chirp] = max(abs(chi_pointer(F, *n)
+
+                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
+
+                         for n in shifts)
+
+        if chirp:
+
+            r['seq'] = max(abs(chi_pointer(F, *n)
+
+                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
+
+                           for n in shifts)
+
+            rho_p = (F.T @ F.conj()) * dp * dp
+
+            rho0 = np.zeros((ncut, ncut), complex)
+
+            rho0[0, 0] = 1
+
+            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
+
+                            cu[1] * qo + cw[1] * po, sg[1])
+
+            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
+
+            r['trace'] = np.trace(rho_p).real
+
+    r['dev'] = dev
+
+    res[name] = r
+
+ov, ow = res['overlap'], res['one-way']
+
+print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
+
+      % (ov['split'], ow['split']))
+
+print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
+
+      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
+
+print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
 
 print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
 
@@ -361,61 +447,3 @@ print('   weighted mixture of the two definite orders = %.12f'
 print('Case 3: the same interactions, an offset-coherent observable (H_S = 0)')
 
 psi0 = system_state()
-
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi0, psi0])
-
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
-
-fplus = bump((Ds + 1.6) / 0.25) + bump((Ds - 1.6) / 0.25)
-
-fplus = fplus / np.sqrt(np.sum(fplus**2) * ds)                # coherent superposition of offsets
-
-amp_phys = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_A = sum(fp * (U[at(4.0)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_B = sum(fp * (U[at(taup + D)] @ c) for fp, U, D, c in zip(fplus, UD, Ds, chi)) * ds
-
-W1, W2 = G1 @ G2, G2 @ G1                       # offset -1.6: record first; +1.6: rotation first
-
-pred = 0.5 * (1 + np.vdot(W1 @ psi0, W2 @ psi0).real)
-
-mix = 0.0
-
-for sgn in (-1, 1):                             # incoherent mixture of the two offsets
-
-    sel = np.sign(Ds) == sgn
-
-    ch = chi * sel[:, None] / np.sqrt(np.sum(np.abs(chi[sel])**2) * ds)
-
-    a_ = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, ch)) * ds
-
-    mix += 0.5 * np.vdot(a_, a_).real
-
-print('   P(+): clock-neutral %.12f, relative to A %.12f, relative to B %.12f'
-
-      % (np.vdot(amp_phys, amp_phys).real, np.vdot(amp_A, amp_A).real, np.vdot(amp_B, amp_B).real))
-
-print('   (1 + Re<W1 psi, W2 psi>)/2 = %.12f; incoherent mixture of offsets gives %.12f'
-
-      % (pred, mix))
-
-
-
-Output:
-
-
-
-Case 1: one record written by an interaction keyed to clock A
-
-   offsets Delta in [0.06, 1.64]; interaction in A-time [0, 1]
-
-   P_phys = 0.139627690767   P_A(2.0) = 0.139627690767   P_A(4.0) = 0.139627690767
-
-   P_B(0.94) = 0.139627690767   P_B(3.0) = 0.139627690767
-
-   A-time: P_A(-0.5) = 0.000000, P_A(0.0) = 0.000000, P_A(0.5) = 0.153583, P_A(1.0) = 0.139628
-
-   B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791
-
-   O is a projector on the sector: max |O^2 - O| = 4.0e-15

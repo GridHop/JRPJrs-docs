@@ -1,6 +1,68 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 42 of 69 (1,791 words)
+Part 42 of 69 (1,795 words)
+
+= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
+
+
+
+        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
+
+
+
+This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
+
+each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
+
+W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
+
+
+
+Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
+
+state of the field:
+
+
+
+    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
+
+    corresponding conditional state, are the same for every foliation, that is, for every linear
+
+    extension of ≺.
+
+
+
+    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
+
+    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
+
+    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
+
+    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
+
+    or not operated at all, whatever other detectors are operated before, between, or after them.
+
+
+
+    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
+
+    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
+
+    then
+
+
+
+        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
+
+
+
+        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
+
+
+
+Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
+
+operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)
 
 and φ(f_j). The Kraus operators of incomparable detectors therefore commute. Theorem 13.4 applies,
 
@@ -235,61 +297,3 @@ Examples are the gapless detector of Definition 13.8, with c(g) = cos(λ E(f, g)
 kick, with c(g) = e^{iαE(f,g)}. The random-displacement channel ρ ↦ ∫ W(h) ρ W(h)* dμ(h), with μ a
 
 probability measure on H_O, is also Weyl-diagonal, with c(g) = ∫ e^{iE(h,g)} dμ(h). The nonselective
-
-gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.
-
-
-
-Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in
-
-O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
-
-
-
-        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
-
-
-
-is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
-
-
-
-        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
-
-
-
-Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
-
-multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
-
-of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
-
-that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
-
-p exp(−E(h, g)² / (8σ²)).
-
-
-
-Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied
-
-in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,
-
-h), so each Kraus operator satisfies K_y W(g) = W(g) K_y(φ(h) + e) with e = E(g, h). Hence
-
-
-
-        N*(W(g)) = W(g) ∫ (2πσ²)^{−1/2} exp(−[(φ(h) + e − y)² + (φ(h) − y)²] / (4σ²)) dy.
-
-
-
-Writing u = φ(h) − y, the exponent is −[2(u + e/2)² + e²/2] / (4σ²), and the integral over y equals
-
-exp(−e²/(8σ²)), independently of φ(h). Since E(g, h)² = E(h, g)², this is the stated multiplier. The
-
-version with hit probability adds (1 − p) W(g). □
-
-
-
-Theorem 13.13 (Weyl-diagonal networks). Theorem 13.9(a) and (b) hold for every finite, causally
-
-orderable network on a free field in which each operation is a Weyl-diagonal instrument localized in

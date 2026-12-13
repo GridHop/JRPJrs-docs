@@ -1,6 +1,8 @@
 # More Info
 
-Part 02 of 6 (1,790 words)
+Part 02 of 6 (1,788 words)
+
+A person who does not know something because they have not looked is in a different condition from a
 
 person who cannot know it because no possible signal could reach them. Ignorance can be temporary,
 
@@ -164,9 +166,25 @@ true? CTGP adopts a Lucretian answer (after Bigelow, 1996). The truthmaker for a
 
 the present world itself, which instantiates primitive past-tensed properties of the form having
 
-been, at stage σ′, such that p. These properties belong to the present state as a whole and, once
+been, at stage σ′, such that p. These properties belong to the present universe as a whole and, once
 
-acquired, are retained at every later stage.
+acquired, are retained at every later stage. A Lucretian property, in short, is a property of having
+
+been such that. As generation proceeds, such properties are acquired and none is ever lost, so since
+
+the Big Bang — the initial singularity from which cosmological time is measured — the universe’s
+
+Lucretian properties have accumulated without loss, and the present universe has a total Lucretian
+
+profile covering every detail of its entire past, including details of which no record survives. If
+
+the universe instead had no beginning, as in a bounce that follows an endless contraction, the
+
+profile would likewise cover an entire past without a beginning. What accumulates is a profile of
+
+properties of the present universe, not a region of spacetime: the earlier stages themselves no
+
+longer exist.
 
 
 
@@ -389,29 +407,3 @@ of how it would end.
 
 
 Suppose the history from A to E was entirely lawful, and afterward all evidence distinguishing A
-
-disappears. There can still be a fully definite answer to the question “Why is E this way?” while no
-
-observer at E, and perhaps no possible later observer, can reconstruct that answer. The signal-based
-
-epistemology explicitly allows such structural limits rather than treating all ignorance as a
-
-temporary shortfall of technology. Hence:
-
-
-
-• causal completeness does not entail epistemic completeness;
-
-• intelligibility in principle does not entail reconstructibility in principle;
-
-• reality can be lawful and determinate while being informationally lossy.
-
-
-
-A further obstacle remains even where information has not been destroyed. Any observer attempting to
-
-model the whole universe is itself part of the universe, so a complete model would have to include
-
-the modeler and its own modeling activity, which raises problems of resources and self-reference.
-
-The “view from nowhere” may therefore be structurally unavailable to any proper part of reality.

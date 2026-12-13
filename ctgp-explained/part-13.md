@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 63 (1,788 words)
+Part 13 of 63 (1,789 words)
+
+agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
+
+to the same generative stage of reality, the same instant in the present's continuous unfolding. The
+
+dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
+
+produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
+
+Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
+
+local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
+
+tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
+
+end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
+
+time are always co-present: global time is universal cosmological time, and any local time, for as
+
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
+
+equally valid as time: global time settles which events are co-present, and local time is the time
+
+each system's own physical processes run on. Time itself can be pictured as the length of a chain of
+
+events ordered by cause and effect: a clock measures the chain its own system's history follows,
 
 cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
 
@@ -255,35 +281,3 @@ variables. For Option (2), dual foliation methods developed in mathematical GR s
 overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
 
 can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
-
-constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
-
-spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
-
-with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
-
-black holes formed by collapse develop apparent horizons whose exterior regions remain globally
-
-hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
-
-the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
-
-cosmological time; later level sets do not meet them, which is why those level sets are future
-
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
-
-horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
-
-every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
-
-through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
-
-globally hyperbolic development of generic initial data is expected to admit no extension whose
-
-metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
-
-weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
-
-perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
-
-therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior

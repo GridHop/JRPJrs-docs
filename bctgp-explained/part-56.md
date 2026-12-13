@@ -1,6 +1,82 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 56 of 69 (1,793 words)
+Part 56 of 69 (1,790 words)
+
+    ordering would require generalization. Proposition 10.1 holds for the class of models here but
+
+    says nothing about such theories. Section 15 distinguishes fundamental generative order from
+
+    classical cosmological time, sets out three pathways, and lists the conditions a quantum-gravity
+
+    theory would have to meet (Q1–Q5) and the findings that would rule out compatibility (R1–R4),
+
+    and §15.5 states three finite test problems.
+
+
+
+    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
+
+    present state encodes. Adding pointer or environment systems would allow a formal treatment of
+
+    how records serve as evidence for L across frames, of how records degrade while L does not
+
+    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
+
+    state.
+
+
+
+    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
+
+    initial state can end in exactly the same present state for generic finite-width parameters is
+
+    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
+
+    (Proposition 4.12).
+
+
+
+    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
+
+    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
+
+    respect the same bounds.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q18. Answers to the Original Questions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Question                                     | Answer in this preprint
+
+---------------------------------------------+------------------------------------------------------
+
+(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
+
+                                             | properties; events are not sharp values (Prop. 4.4).
+
+                                             | Determinacy is frame-independent (Prop. 5.2).
+
+
+
+(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
+
+                                             | 5.8); identity of the world is Thesis 5.10. State
+
+                                             | alone is insufficient (Prop. 5.9).
+
+
+
+(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
+
+                                             | generation (Thm 5.12).
+
+
 
 (T4) Where does L sit relative to the state? | Generated, admissible, not a function of S, accurate,
 
@@ -365,103 +441,5 @@ Bourne, C. (2006). A Future for Presentism. Oxford University Press.
 Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
 
     Press.
-
-
-
-Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
-
-    41–76.
-
-
-
-Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
-
-    Letters, 66, 260–263.
-
-
-
-Broad, C. D. (1923). Scientific Thought. Routledge.
-
-
-
-Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
-
-    University Press.
-
-
-
-Brown, H. R., & Wallace, D. (2005). Solving the measurement problem: De Broglie–Bohm loses out to
-
-    Everett. Foundations of Physics, 35, 517–540.
-
-
-
-Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
-
-    gravity. Physical Review D, 51, 5600–5629.
-
-
-
-Callender, C. (2017). What Makes Time Special? Oxford University Press.
-
-
-
-Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
-
-    Wesley.
-
-
-
-Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
-
-
-
-Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
-
-    localisability of events in the presence of gravitating quantum systems. Nature Communications,
-
-    11, 2672.
-
-
-
-Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
-
-
-
-Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
-
-    2013(11), 135.
-
-
-
-Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
-
-    definite causal structure. Physical Review A, 88, 022318.
-
-
-
-Choquet-Bruhat, Y., & Geroch, R. (1969). Global aspects of the Cauchy problem in general relativity.
-
-    Communications in Mathematical Physics, 14, 329–335.
-
-
-
-Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
-
-    Society.
-
-
-
-Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
-
-    Physical Review D, 58, 116002.
-
-
-
-Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
-
-
-
-Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
 
 

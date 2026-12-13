@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 69 (1,793 words)
+Part 21 of 69 (1,787 words)
+
+hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
+
+observable. Any observer can determine the cosmic time of their own stage from the local CMB
+
+temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
+
+cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
+
+stage of the cosmic present am I in” therefore has an operational answer, and the correction it
+
+requires can be computed in practice: for SN1987A the difference between the cosmological-time
+
+placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
+
+(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
+
+discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
+
+their own present real is guaranteed under both readings, since every observation occurs at the
+
+observer’s stage; it therefore confirms physical instantiation without bearing on ontological
+
+exclusivity.
+
+
+
+12.5 Summary of Empirical Standing
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Level                 | Claim                                | Empirical status
+
+----------------------+--------------------------------------+--------------------------------------
+
+Ontology              | Only the present exists              | Not observable (Proposition 12.1)
+
+
+
+Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
 
                       | the present (entailed by CTGP,       | consistent with current physics
 
@@ -291,45 +333,3 @@ through the requirement that physical law be generable from the present, which c
 (Appendix D).
 
 
-
-Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
-
-σ? This threatens an infinite regress of meta-laws.
-
-
-
-Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
-
-structure, and explanatory chains may terminate in primitives without contradiction, as causal set
-
-theory terminates at the partial order. The point is formalized by the Generative Minimality
-
-Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
-
-
-
-Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
-
-does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
-
-claimed to be emergent.
-
-
-
-Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
-
-stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
-
-manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
-
-with the same status GR occupies within quantum gravity.
-
-
-
-Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
-
-foliation fails, and with it the generated present.
-
-
-
-Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike

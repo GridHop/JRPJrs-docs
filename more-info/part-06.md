@@ -1,6 +1,46 @@
 # More Info
 
-Part 06 of 6 (209 words)
+Part 06 of 6 (344 words)
+
+      that is unpredictable from within the digital environment
+
+
+
+====================================================================================================
+
+CONCLUSION
+
+====================================================================================================
+
+
+
+Read together, these frameworks support a single picture. Reality is not a warehouse of things and
+
+their descriptions. It is an ongoing causal process in which present states inherit the transformed
+
+consequences of earlier states, representations model those states without becoming them, and some
+
+processes, such as persons, may persist through particular kinds of causal continuity rather than
+
+through informational similarity alone.
+
+
+
+What happened shapes reality without needing to remain: it is causally ancestral to the present, but
+
+the causal work is done by the consequences the present inherits. What may happen guides action
+
+without needing to exist: the guidance comes from present representations of possibilities that
+
+agents construct:
+
+
+
+    past → present consequences → agents
+
+    agents → present representations of possibilities → future consequences
+
+
 
 Observers stand at that intersection. They are not cameras pointed at the universe from outside;
 

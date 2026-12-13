@@ -1,6 +1,20 @@
 # Info
 
-Part 22 of 24 (1,792 words)
+Part 22 of 24 (1,790 words)
+
+about “digital vs. analog” per se but about representation vs. instantiation. If the physical
+
+process itself—the actual field dynamics of the hardware—has the right kind of integrated, causally
+
+continuous, present-edge dynamics, then the fact that it uses digital logic might be incidental. The
+
+question becomes: does the underlying physics of the hardware instantiate the kind of becoming
+
+associated with qualia?
+
+
+
+Current digital computers are fundamentally discrete-state machines that approximate continuous
 
 dynamics through fast clock cycles. It would likely be argued that such approximation does not
 
@@ -379,23 +393,3 @@ and therefore different participatory capacities?
 
 
 Regarding no causality during Planck time, doesn’t change-occurrence (e.g., expansion/cooling)
-
-suggest “underlying enabler of change, ordering principle, or transition structure” (e.g.,
-
-Indefinite Causal Order) was likely so during such Planck time?
-
-
-
-Is there any uncaused phenomena (e.g., Radioactive Decay) that doesn’t require a prerequisite (e.g.,
-
-the universe)?
-
-
-
-Is “a BCI information-extraction device that obtains info via extracting it” plausible/feasible? Or
-
-does the info always need to be being thought about in order for the BCI to be able to obtain that
-
-info?
-
-

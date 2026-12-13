@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 41 of 69 (1,797 words)
+Part 41 of 69 (1,791 words)
+
+reading of description orbits.
+
+
+
+The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
+
+arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
+
+assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
+
+instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
+
+But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
+
+commute, the two orders assign history measures that differ by total-variation distance 0.165.
+
+
+
+Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
+
+statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
+
+designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
+
+spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
+
+relevant causal order. For idealized point-like slots it is. For extended regions, however, the
+
+transitive closure of “overlaps the causal future of” can relate two regions that are in fact
+
+spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
+
+1993). A relativistic version of the theorem therefore needs a measurement framework in which
+
+operations localized in regions respect relativistic causality; frameworks of this kind exist in
+
+algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
+
+theorem is an analogue of the relativistic result, not that result itself.
+
+
+
+The relativistic target can now be stated precisely.
+
+
+
+Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
+
+outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
+
+completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
 
 events between hypersurfaces, establish: (i) existence and normalization of the event-history
 
@@ -271,65 +323,3 @@ operators
 
 
 which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K^j_0 + (K^j_1)† K^j_1
-
-= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
-
-
-
-        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
-
-
-
-This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
-
-each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
-
-W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
-
-
-
-Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
-
-state of the field:
-
-
-
-    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
-
-    corresponding conditional state, are the same for every foliation, that is, for every linear
-
-    extension of ≺.
-
-
-
-    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
-
-    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
-
-    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
-
-    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
-
-    or not operated at all, whatever other detectors are operated before, between, or after them.
-
-
-
-    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
-
-    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
-
-    then
-
-
-
-        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
-
-
-
-        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
-
-
-
-Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
-
-operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)

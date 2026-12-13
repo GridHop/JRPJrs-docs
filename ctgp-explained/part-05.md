@@ -1,24 +1,56 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 63 (1,790 words)
+Part 05 of 63 (1,794 words)
 
-universe has the property *having been, at stage σ′, such that p*. These properties are primitive.
+organism that has died, a star that has ceased to exist, or any system that has undergone its end
 
-They are not grounded in any further fact, whether a present record or an existing past stage, since
+also genuinely had a past. Within CTGP, the past is what actually occurred during earlier present
 
-no past stage exists to ground them. Nor are they records. Records are categorical physical
+stages of reality, regardless of whether the systems involved still exist; the currently existing
 
-structures that carry evidence about the past and can be degraded or erased (§14.6). Past-tensed
+universe has that past, without the earlier states themselves needing to coexist with it.
 
-properties belong to the present state as a whole and, once acquired, are retained at every later
 
-stage (Definition 17.20). This is the precise sense in which the present lawfully descends from
 
-earlier stages: descent is not a relation to something that still exists but a property the present
+The grounding objection. A standard objection to presentism asks what makes past-tense statements
 
-has. Since past-tensed properties are properties of Pₙ itself, this account adds no independently
+true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
 
-existing past object or historical stage to the present ontology.
+past-tense truth is the present world itself (here “world” means the universe as a whole, everything
+
+that exists, not the Earth), which instantiates past-tensed properties: the present universe has the
+
+property *having been, at stage σ′, such that p*. These properties are primitive. They are not
+
+grounded in any further fact, whether a present record or an existing past stage, since no past
+
+stage exists to ground them. Nor are they records. Records are categorical physical structures that
+
+carry evidence about the past and can be degraded or erased (§14.6). Past-tensed properties belong
+
+to the present universe as a whole and, once acquired, are retained at every later stage (Definition
+
+17.20). A Lucretian property, in short, is a property of *having been such that*. As generation
+
+proceeds, such properties are acquired and none is ever lost, so since the Big Bang — the initial
+
+singularity from which cosmological time is measured — the universe’s Lucretian properties have
+
+accumulated without loss, and the present universe has a total Lucretian profile covering every
+
+detail of its entire past, including details of which no record survives. In a universe with no
+
+first stage, such as the bounce universe of §6.10.1, the profile likewise covers an entire past that
+
+has no beginning. What accumulates is a profile of properties of the present universe, not a region
+
+of spacetime: the earlier stages themselves no longer exist. This is the precise sense in which the
+
+present lawfully descends from earlier stages: descent is not a relation to something that still
+
+exists but a property the present has. Since past-tensed properties are properties of Pₙ itself,
+
+this account adds no independently existing past object or historical stage to the present ontology.
 
 
 
@@ -241,47 +273,3 @@ geometry and matter content of spacetime, namely the maximal proper time elapsed
 singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
 
 matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
-
-anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
-
-FLRW models a clock comoving with the cosmic matter tracks it without correction.
-
-
-
-5.3 Postulate 5 and the Generative Minimality Principle
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
-
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
-
-of levels of description: the primitive generative ordering is fundamental; causal ordering is a
-
-fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
-
-are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
-
-Within the emergent geometric regime, the generative ordering is represented by cosmological time
-
-and adds no dynamics to general relativity, which is used without modification; the “σ-generation
-
-law” names whatever pre-geometric physics realizes the ordering, not a modification of GR. Higher-
-
-level effective laws — including classical spacetime dynamics, relativistic causal structure, and
-
-low-energy field behavior — emerge progressively as physical conditions permit their stable
-
-realization. CTGP is therefore never lawless at any generative stage of the universe; the Planck
-
-epoch is governed by minimal generative structure even when the smooth Lorentzian manifold does not
-
-yet exist as a continuum approximation.
-
-
-
-Together these postulates define a model in which spacetime is not a static four-dimensional block
-
-but a dynamically generated causal structure whose present boundary advances through cosmological

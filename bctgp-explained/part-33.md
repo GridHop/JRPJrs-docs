@@ -1,6 +1,80 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 33 of 69 (1,787 words)
+Part 33 of 69 (1,784 words)
+
+iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
+
+
+
+In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
+
+same proposition. What does occur is that one proposition takes different forms in different frames:
+
+a single-coordinate statement in frame A can be a statement about a correlation between two
+
+coordinates in frame B (§6.3). A different form is not a different fact.
+
+
+
+Q5.2 Cross-Frame Identification (Task T2)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
+
+L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
+
+forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
+
+frame-A form of the effect of event k.
+
+
+
+Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
+
+propositions:
+
+
+
+        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
+
+
+
+Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
+
+translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
+
+E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
+
+
+
+Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
+
+present world, with the same realized history, iff
+
+
+
+    (C1) *Same stage:* σ = τ.
+
+
+
+    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
+
+
+
+    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
+
+
+
+Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
+
+single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
+
+and L^B = τ_B(L_σ).
+
+
 
 Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and L^B =
 
@@ -293,67 +367,3 @@ Q5.4 Truth Preservation (Task T3)
 
 
 Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
-
-belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
-
-about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
-
-at the relevant stage.
-
-
-
-Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
-
-frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the
-
-same truth value. Moreover, under the generative law, truth preservation continues to hold at every
-
-later stage of every realized history.
-
-
-
-Proof. For members of L, (C3) gives p ∈ L^A iff τ_{A→B}(p) ∈ L^B. For present-stage Tier 2
-
-propositions, (C2) gives [ψ^A] = [φ] iff [V_{A→B} ψ^A] = [V_{A→B} φ]. For Tier 3, Q^A ψ^A = ψ^A iff
-
-(V Q^A V^{−1})(V ψ^A) = V ψ^A, and V Q^A V^{−1} = Q^B by Lemma 3.7. The final clause follows from
-
-Theorem 5.12(c). □
-
-
-
-Proposition 5.17 (No revision across frames). For σ < σ″ and any frame A, a past-tensed frame-A
-
-proposition about a stage before σ is true in D^A_σ iff it is true in D^A_{σ″}. The same holds for
-
-its translation into any other frame.
-
-
-
-Proof. Admissible profiles are nested (Theorem 4.8), and τ_A is applied element-wise. Combine with
-
-Theorem 5.16. □
-
-
-
-Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
-
-changing frames does not revise the past any more than the passage of stages does.
-
-
-
-Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-If L is dynamically idle and corresponds to no present observable, how could anyone determine which
-
-history occurred? The answer requires separating three relations that are easily run together.
-
-
-
-Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
-
-stage σ_n, h = (Ψ_{σ₀}, ω), consists of an initial state and an admissible event sequence of length

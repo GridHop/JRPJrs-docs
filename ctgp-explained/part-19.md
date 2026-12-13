@@ -1,6 +1,56 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 19 of 63 (1,800 words)
+Part 19 of 63 (1,792 words)
+
+Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
+
+does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
+
+claimed to be emergent.
+
+
+
+Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
+
+stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
+
+manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
+
+with the same status GR occupies within quantum gravity.
+
+
+
+Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
+
+foliation fails, and with it the generated present.
+
+
+
+Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
+
+curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
+
+admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
+
+the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
+
+idealizations that break down before the chronology-violating region is reached (§9.5). The
+
+restriction is therefore physically motivated, and a confirmed observation of chronology violation
+
+would falsify the framework (§12.3).
+
+
+
+Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
+
+perspective within the block.
+
+
+
+Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
+
+as a representational illusion — a feature of how observers inside the block model their situation,
 
 not of how things are. CTGP rejects this on the grounds developed in §§2.2 and 3: structure alone
 
@@ -275,47 +325,3 @@ amplification of density fluctuations seeded in the early universe. These fluctu
 the CMB anisotropy field, grew through gravitational dynamics across cosmic history to produce the
 
 cosmic web observed today. This growth is a paradigm case of causal continuity: the present
-
-distribution of matter in the universe is the direct causal consequence of initial conditions at
-
-recombination, mediated by gravity, dark matter, and baryonic physics across billions of years of
-
-generated cosmic time. The correspondence between CMB anisotropies and present-day structure —
-
-quantitatively verified to high precision — indicates that the universe’s causal records are not
-
-merely qualitative but are precisely encoded and propagated. Within CTGP, this causal continuity
-
-between early and late cosmic states is not merely an empirical pattern but a structural consequence
-
-of how successive hypersurfaces are generated from prior ones through hyperbolic dynamics.
-
-
-
-14.4 Supernova Neutrinos and Relic Backgrounds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The neutrino burst from Supernova 1987A, detected hours before the optical signal (Appendix E),
-
-provided a direct confirmation that neutrinos propagate causally from their source event, existing
-
-as present field configurations at every intervening stage. The diffuse supernova neutrino
-
-background — the superposition of neutrino emissions from all core-collapse supernovae across cosmic
-
-history — constitutes a diffuse causal record of stellar death events spanning billions of years.
-
-Similarly, the relic neutrino background from the first second of the universe, while not yet
-
-directly detected, represents the oldest surviving causal record of thermalized matter, encoding the
-
-conditions of the universe’s early hot, dense state. These diverse cosmological observables
-
-collectively indicate that CTGP’s claim about causal records is not merely philosophical but is
-
-concretely instantiated in the physical content of the observable universe: every major class of
-
-cosmological relic corresponds to a present physical signal whose organization is a lawful

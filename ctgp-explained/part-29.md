@@ -1,6 +1,74 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 29 of 63 (1,798 words)
+Part 29 of 63 (1,787 words)
+
+same truth value. Moreover, under the generative law, truth preservation continues to hold at every
+
+later stage of every realized history.
+
+
+
+Proof. For members of L, (C3) gives p ∈ L^A iff τ_{A→B}(p) ∈ L^B. For present-stage Tier 2
+
+propositions, (C2) gives [ψ^A] = [φ] iff [V_{A→B} ψ^A] = [V_{A→B} φ]. For Tier 3, Q^A ψ^A = ψ^A iff
+
+(V Q^A V^{−1})(V ψ^A) = V ψ^A, and V Q^A V^{−1} = Q^B by Lemma 3.7. The final clause follows from
+
+Theorem 5.12(c). □
+
+
+
+Proposition 5.17 (No revision across frames). For σ < σ″ and any frame A, a past-tensed frame-A
+
+proposition about a stage before σ is true in D^A_σ iff it is true in D^A_{σ″}. The same holds for
+
+its translation into any other frame.
+
+
+
+Proof. Admissible profiles are nested (Theorem 4.8), and τ_A is applied element-wise. Combine with
+
+Theorem 5.16. □
+
+
+
+Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
+
+changing frames does not revise the past any more than the passage of stages does.
+
+
+
+Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+If L is dynamically idle and corresponds to no present observable, how could anyone determine which
+
+history occurred? The answer requires separating three relations that are easily run together.
+
+
+
+Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
+
+stage σ_n, h = (Ψ_{σ₀}, ω), consists of an initial state and an admissible event sequence of length
+
+n, so that it specifies everything from the initial state through σ_n; write S(h) for its present
+
+state and L(h) for its truth profile. For two complete finite histories h_1 and h_2 of the same
+
+length:
+
+
+
+    h_1 ∼_{phys} h_2 (same present physical state) iff S(h_1) = S(h_2);
+
+
+
+    h_1 ∼_{hist} h_2 (same realized history) iff L(h_1) = L(h_2);
+
+
 
     h_1 ∼_{obs} h_2 relative to a class 𝒪 of observers and a tolerance ε (observationally
 
@@ -289,79 +357,3 @@ present state does not (Proposition 5.9), and it does so without acting dynamica
 
 
 The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
-
-present, and future times exist simultaneously, which would identify distinct times with one time.
-
-In its standard sense, it holds that entities and events located at different times exist
-
-tenselessly, each at its own time, and their equal ontological status does not make those times
-
-simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
-
-different times into one. It is that CTGP denies that past and future stages exist alongside the
-
-present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
-
-longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
-
-properties, and the future becomes actual only through generation. This ontological question is
-
-distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
-
-tense, and of how objects persist through time.
-
-
-
-Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
-
-the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
-
-§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
-
-constraint, and the generability commitment that presentism makes and eternalism does not (Parts
-
-I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
-
-consistent, precisely specified, and costs nothing empirically.
-
-
-
-====================================================================================================
-
-PART VII. A Concrete Single-Outcome Model
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q6. Three Particles on a Ring: Kinematics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q6.1 The Model
-
-~~~~~~~~~~~~~~
-
-
-
-Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
-
-at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
-
-the global translation is
-
-
-
-        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
-
-
-
-H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
-
-only the separations b−a, c−a, and c−b are physical.
-
-

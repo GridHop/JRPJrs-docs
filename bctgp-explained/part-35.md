@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 35 of 69 (1,788 words)
+Part 35 of 69 (1,795 words)
+
+spread across existing times. Within the formalism the profile does two further jobs that any
+
+adequate ontology must assign to something: it settles identity of history across frames when the
+
+present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
+
+
+
+The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
+
+present, and future times exist simultaneously, which would identify distinct times with one time.
+
+In its standard sense, it holds that entities and events located at different times exist
+
+tenselessly, each at its own time, and their equal ontological status does not make those times
+
+simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
+
+different times into one. It is that CTGP denies that past and future stages exist alongside the
+
+present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
+
+longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
+
+properties, and the future becomes actual only through generation. This ontological question is
+
+distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
+
+tense, and of how objects persist through time.
+
+
+
+Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
+
+the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
+
+§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
+
+constraint, and the generability commitment that presentism makes and eternalism does not (Parts
+
+I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
+
+consistent, precisely specified, and costs nothing empirically.
+
+
+
+====================================================================================================
+
+PART VII. A Concrete Single-Outcome Model
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q6. Three Particles on a Ring: Kinematics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q6.1 The Model
+
+~~~~~~~~~~~~~~
+
+
+
+Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
 
 at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
 
@@ -323,69 +393,3 @@ Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the confi
 The histories
 
 
-
-        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
-
-
-
-both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
-
-resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
-
-(A,C,3)) under ω*.
-
-
-
-Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
-
-P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
-
-rank-one projector
-
-
-
-        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
-
-
-
-With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
-
-e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
-
-therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
-
-⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
-
-above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
-
-final states are the ray [|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
-
-
-
-In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
-
-A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
-
-
-
-Q8.3 Generic Parameters
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-For finite width, the situation divides as follows.
-
-
-
-    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
-
-    The numerical check (Appendix B, item 11) takes a random present state and two different three-
-
-    stage histories, reconstructs the unique initial state for each, and confirms that both
-
-    histories end in the given present state with nonzero probability.
-
-
-
-    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories

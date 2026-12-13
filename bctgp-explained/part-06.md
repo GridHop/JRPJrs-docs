@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 69 (1,794 words)
+Part 06 of 69 (1,787 words)
+
+constituent of one; it ends only the earlier state.
+
+
+
+An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
+
+interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
+
+that persist, and its shape stands for their state; the clay in its current shape is the present
+
+stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
+
+or changes its own form for as long as its conditions of persistence hold. On a block reading, every
+
+shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
+
+only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
+
+had it has not, and what the earlier shape left behind is carried by the current shape itself:
+
+impressions and traces, some of which are records from which the earlier shape can partly be
+
+inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
+
+acting on it admit. Representations of past or future shapes, whether records, memories, or a
+
+complete mathematical description, are real as information held in present systems, but they are not
+
+further shapes, and nothing they describe exists anywhere else.
+
+
 
 The analogy has one main limit. Clay changes shape within a time and space that exist independently
 
@@ -243,51 +275,3 @@ epoch is governed by minimal generative structure even when the smooth Lorentzia
 yet exist as a continuum approximation.
 
 
-
-Together these postulates define a model in which spacetime is not a static four-dimensional block
-
-but a dynamically generated causal structure whose present boundary advances through cosmological
-
-time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
-
-structure required for the existence of physical succession is the σ field and its constraint
-
-equations. All additional physical laws are effective or emergent within this hierarchy.
-
-
-
-5.4 Continuous Causal Becoming and Conservation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
-
-disappearing independently. Rather, each present state emerges from immediately preceding states in
-
-unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
-
-of physical becoming, in which later states arise from prior states and inherit their consequences
-
-through lawful causal continuity.
-
-
-
-Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
-
-replacement but the gapless temporal and generative progression of physical reality itself.
-
-Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
-
-becomes what it next is, in accordance with physical law.
-
-
-
-Present physical records are instantiated in finite substrates and are therefore constrained by
-
-entropy production, decoherence, noise, and storage limitations. Record formation depends on
-
-amplification and stabilization of correlations; record persistence depends on resistance to
-
-thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,

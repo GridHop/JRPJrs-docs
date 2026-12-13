@@ -1,6 +1,38 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 63 (1,787 words)
+Part 11 of 63 (1,786 words)
+
+should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
+
+Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
+
+
+
+The restriction of the integration domain to M(σ) is the formal expression of the framework’s
+
+central ontological commitment — not merely a heuristic convenience. In the standard block universe
+
+interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
+
+treating all events as equally real elements of the variational principle. By explicitly limiting
+
+the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
+
+definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
+
+of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
+
+derived from this action are accordingly not constraints on a static block but rules by which each
+
+successor state is generated from the present one. The action expresses this reading; it does not
+
+establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
+
+implements the norm condition and the field equations within a domain that is already specified. It
+
+does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
+
+advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
 
 the formal representation of the history generated up to the present stage, and the field equations
 
@@ -299,35 +331,3 @@ billions of light years away, another person raising an arm. Neither event lies 
 light cone; neither can influence the other, and in an expanding universe the two may never enter
 
 causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
-
-two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
-
-than by any observer’s frame. The two movements are unrelated, uncoordinated, and unsynchronized.
-
-What they share is the same cosmological generation parameter σ, and therefore the same generative
-
-stage — and that equality carries no implication of shared proper time, shared rate, or any
-
-coordination whatever between them.
-
-
-
-The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
-
-sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
-
-fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
-
-and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
-
-maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
-
-proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
-
-factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
-
-the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
-
-of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
-
-other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.

@@ -2,6 +2,44 @@
 
 Part 43 of 63 (1,799 words)
 
+Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
+
+arbitrary admissible interventions is open, and so is the quantitative question whether its
+
+preferred-frame effects are experimentally viable.
+
+
+
+Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
+
+Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
+
+per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
+
+the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
+
+this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
+
+momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
+
+cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
+
+the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
+
+a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
+
+for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
+
+of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
+
+needs an account of how the apparatus couples to the field, so that the injected energy–momentum
+
+appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
+
+directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
+
+which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any
+
 such effect depends on λ, σ, τ, ℓ, and c, which are not fixed. Fourth, any predicted signal must be
 
 compared with the experimental bounds on collapse-induced heating (Bassi et al. 2013) and on
@@ -221,61 +259,3 @@ arbitrary globally hyperbolic spacetimes.
 Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
 
 hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
-
-not, with pointers as just described.
-
-
-
-    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
-
-    propagator* from before all couplings to after them is the same unitary,
-
-
-
-        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
-
-
-
-    After the coupling, the pointer positions are
-
-
-
-        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
-
-
-
-    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
-
-    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
-
-    joint law of the readings, and the field state conditional on them, therefore do not depend on
-
-    when or in what order the pointers are read, provided that each is read after its own coupling
-
-    has ended.
-
-
-
-    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic
-
-    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝⁿ, given by
-
-
-
-        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),
-
-
-
-    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the
-
-    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_lᵀ / (4σ_l²), where Σ
-
-    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without
-
-    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-
-
-    reaction on its own reading.
-
-
-
-    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any

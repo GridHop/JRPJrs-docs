@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 13 (1,800 words)
+Part 01 of 15 (1,799 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -56,11 +56,23 @@ operation at work at every level of that structure. Within this framework, memor
 
 a literal recording of past events, but as a reconstructive process grounded in present neural
 
-states, and internal mental phenomena—such as intentions, desires, and emotions—are accessed
+states, and internal mental phenomena—such as intentions, desires, and emotions—are accessed through
 
-through signal-mediated processes that involve both interpretation and active generation, rather
+signal-mediated processes that involve both interpretation and active generation, rather than direct
 
-than direct observation.
+observation. The framework also distinguishes the traces and records through which what occurred is
+
+known from whatever makes it true that it occurred, a distinction that holds on presentist and non-
+
+presentist views of time alike. It treats the continuous stream of signals that a living system
+
+receives, together with the signals it generates itself, within the same structure, and it finds no
+
+intrinsic marker that separates perceived from imagined content, true from false memory, or
+
+artificially supplied signals from naturally arising ones; such differences are detected, when they
+
+are detected at all, only by comparison.
 
 
 
@@ -449,45 +461,5 @@ certainty.
 
 
 3. Coherence and constraint
-
-
-
-Interpretations are evaluated based on their consistency with other well-supported interpretations
-
-and with known physical, logical, and computational constraints. Incoherent interpretations are
-
-progressively discarded.
-
-
-
-4. Predictive reliability
-
-
-
-Interpretations that successfully predict future signals gain credibility. Predictive success
-
-provides a practical criterion for reliability, even in the absence of ultimate verification.
-
-
-
-From this perspective:
-
-
-
-> Confirmation is not a terminal state, but a dynamically maintained condition of increasing
-
-reliability within structured constraints.
-
-
-
-This leads to a revised understanding of knowledge:
-
-
-
-• Knowledge does not require absolute certainty
-
-
-
-• Knowledge consists of well-supported, iteratively refined interpretations of signals
 
 

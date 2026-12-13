@@ -1,6 +1,18 @@
 # Info
 
-Part 19 of 24 (1,797 words)
+Part 19 of 24 (1,795 words)
+
+Is “a system based on externalized physical conduct and its associated ‘intent (only insofar as it
+
+is “evidenced by or inferred from” observable conduct and circumstances, rather than treated as an
+
+independently [without any associated correlation to an external doing, such correlation would
+
+normally be what establishes if intent was acted upon] punishable thing)’, while categorically
+
+excluding purely mental phenomena from accountability” better than “a system that includes
+
+thoughtcrime and doesn’t exclude mental/internal phenomena”? (“Temporary intent” is also a factor,
 
 for example, “I had intended to try out skydiving but I changed my mind about doing that”)
 
@@ -307,13 +319,3 @@ present, and future exist simultaneously.
 Eternalists such as Quine, Smart, Mellor, and Sider hold that all times exist tenselessly. The
 
 “exists” in “the year 1800 exists” isn’t “exists now” or “exists at some shared moment.” It works
-
-like the “exists” in “there exists a prime between 10 and 12,” or like “Paris exists” said by
-
-someone in London: Paris isn’t here, but it’s still part of the world. On this view, 1800 isn’t now,
-
-but it’s still part of reality, located at its own time just as Paris is located at its own place.
-
-The analogy doesn’t establish that time and space are metaphysically identical; it illustrates a
-
-structural similarity between spatial and temporal relations. Likewise, the prime-number example

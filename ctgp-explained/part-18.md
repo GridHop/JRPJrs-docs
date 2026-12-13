@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 18 of 63 (1,786 words)
+Part 18 of 63 (1,789 words)
+
+eternalism, not CTGP over the growing block. Second, an eternalist may regard generable, locally
+
+predictive dynamics as independently natural for reasons unrelated to temporal ontology — one
+
+example is the argument that observers can arise only where the field equations are hyperbolic and
+
+the world is predictable (Tegmark 1997). To the extent that such reasons hold, the evidence has
+
+correspondingly little force. Third, the evidence is theory-relative: it bears on which laws nature
+
+has, and so on the ontology only through the constraint the ontology imposes on laws. The evidence
+
+is therefore consistent with the requirement, but its evidential force is limited: current physics
+
+does not establish generability.
+
+
+
+Future tests. The constraint is exposed to physics still to come. It would fail with the
+
+establishment of fundamental dynamics that cannot be specified by an adequate forward-generative law
+
+on the cosmological-time slices, because an independently imposed future boundary condition or a
+
+global consistency requirement is indispensable to determining the realized history. Here an
+
+adequate forward-generative account is one that satisfies the generability criterion stated above
+
+while reproducing the relevant empirical predictions of the theory, including those concerning
+
+admissible interventions. Failure of a well-posed initial-value formulation would provide one
+
+possible indication of an obstruction, but mathematical ill-posedness alone would not establish
+
+future dependence. Conversely, the existence of a forward representation of selected trajectory
+
+probabilities would not automatically establish physical generability. A fundamental final-state
+
+proposal, such as the black-hole final state of Horowitz and Maldacena (2004; for its difficulties,
 
 see Gottesman and Preskill 2004), would therefore count against CTGP only if its indispensable
 
@@ -311,53 +351,3 @@ theory terminates at the partial order. The point is formalized by the Generativ
 Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
 
 
-
-Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
-
-does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
-
-claimed to be emergent.
-
-
-
-Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
-
-stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
-
-manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
-
-with the same status GR occupies within quantum gravity.
-
-
-
-Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
-
-foliation fails, and with it the generated present.
-
-
-
-Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
-
-curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
-
-admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
-
-the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
-
-idealizations that break down before the chronology-violating region is reached (§9.5). The
-
-restriction is therefore physically motivated, and a confirmed observation of chronology violation
-
-would falsify the framework (§12.3).
-
-
-
-Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
-
-perspective within the block.
-
-
-
-Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
-
-as a representational illusion — a feature of how observers inside the block model their situation,

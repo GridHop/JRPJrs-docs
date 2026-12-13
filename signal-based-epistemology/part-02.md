@@ -1,6 +1,46 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 13 (1,789 words)
+Part 02 of 15 (1,792 words)
+
+Interpretations are evaluated based on their consistency with other well-supported interpretations
+
+and with known physical, logical, and computational constraints. Incoherent interpretations are
+
+progressively discarded.
+
+
+
+4. Predictive reliability
+
+
+
+Interpretations that successfully predict future signals gain credibility. Predictive success
+
+provides a practical criterion for reliability, even in the absence of ultimate verification.
+
+
+
+From this perspective:
+
+
+
+> Confirmation is not a terminal state, but a dynamically maintained condition of increasing
+
+reliability within structured constraints.
+
+
+
+This leads to a revised understanding of knowledge:
+
+
+
+• Knowledge does not require absolute certainty
+
+
+
+• Knowledge consists of well-supported, iteratively refined interpretations of signals
+
+
 
 • Reliability emerges from structured interaction with signals, not from a foundational guarantee
 
@@ -419,47 +459,3 @@ This leads to a key clarification:
 Scientific authority enables participation in the process, but does not guarantee truth.
 
 Historically, even highly respected scientists have advanced incorrect ideas. What corrects these
-
-errors is not authority, but the self-correcting structure of confirmation through evidence and
-
-replication.
-
-
-
-2.4 Implications for Knowledge Claims
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From the preceding analysis, several general principles follow:
-
-
-
-1.  Knowledge is evidence-dependent
-
-
-
-> Claims without confirmable support remain beliefs, regardless of confidence or consensus.
-
-
-
-2.  Not all truths are knowable
-
-
-
-> Some aspects of reality may be permanently beyond confirmation due to lack of detectable signals.
-
-
-
-3.  Verification is constrained by available methods
-
-
-
-> What can be known depends on what can be detected, measured, and interpreted.
-
-
-
-4.  Authority does not determine truth
-
-

@@ -1,6 +1,28 @@
 # Info
 
-Part 16 of 24 (1,790 words)
+Part 16 of 24 (1,797 words)
+
+outcomes. In evolutionary terms, this helps explain why living beings persist and adapt without
+
+relying on external governance. However, it’s not binary—autonomy can be partial or degraded,
+
+allowing for scenarios where entities are influenced but not controlled, like socially embedded
+
+humans who retain personal responsibility.
+
+
+
+5. No Inherent Paradox in Layered Independence
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Finally, combining these threads, a broader conclusion is that autonomy avoids paradoxes when viewed
+
+through layered descriptions: biological dependence doesn’t cancel ontological independence at the
+
+agency level. We’re not isolated or self-caused, but we’re non-identical and non-subsumed by others.
 
 This fits moderate functionalist views, where what matters is the architecture of thinking
 
@@ -597,29 +619,3 @@ built on top of it.
 
 
 “If a never-been-observed something fits all known mathematical & observational constraints & has
-
-not been disproved, whether it ‘can or can’t’ be ‘timely testable’, science does not rule it out,
-
-even if it is speculative at best”, correct?
-
-
-
-Science leaves room for stuff that fits the math and doesn’t break what we’ve already observed, even
-
-if we can’t test it yet—or maybe ever.
-
-
-
-Here are solid examples:
-
-
-
-Physics & Cosmology:
-
-
-
-∙ Dark matter candidates (like WIMPs or axions before direct detection attempts) — the math works,
-
-galaxies spin weird without it, but we hadn’t seen the particles themselves
-
-

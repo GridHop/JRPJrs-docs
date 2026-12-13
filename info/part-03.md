@@ -1,6 +1,30 @@
 # Info
 
-Part 03 of 24 (1,794 words)
+Part 03 of 24 (1,798 words)
+
+Every time you recall a memory:
+
+
+
+1. The memory is temporarily made malleable (this is called reconsolidation).
+
+2. Your brain then re-saves it, possibly with small edits — like blending in current emotions, new
+
+
+
+knowledge, or other memories.
+
+
+
+3. These edits feel just as real as the original content afterward.
+
+
+
+Over years, this process can:
+
+
+
+• Merge different events together,
 
 • Omit or alter details,
 
@@ -26,7 +50,7 @@ Short-term recall Fairly accurate Minimal distortion
 
 
 
-Repeated recall over time Gradually less accurate Reconsolidation and reinterpretation
+Repeated recall over time Can become less accurate Reconsolidation and reinterpretation
 
 
 
@@ -336,23 +360,25 @@ digital-made “computer ” simulation that is an app’ that is detailed/compl
 
 another digital-made ‘computer “simulation that is an app” and so on’, each new simulation in the
 
-simulation is another universe/layer/level, but the original non-digital world is always
+simulation is another universe/layer/level, but the original non-digital world is always the base
 
-identifiable in principle as the base layer, because every simulation, at any depth, ultimately runs
+layer, because every simulation, at any depth, ultimately runs on physical hardware that exists in
 
-on physical hardware that exists in the non-digital world. Quantum randomness would not give it away
+the non-digital world, though from inside a layer that base need not be identifiable as such.
 
-by itself: a simulation can draw genuinely random numbers from hardware random-number generators,
+Quantum randomness would not give it away by itself: a simulation can draw genuinely random numbers
 
-and quantum physics can, in principle, be simulated digitally. What does limit the layers is cost.
+from hardware random-number generators, and quantum physics can, in principle, be simulated
 
-Each nested layer has at most the computing capacity of the layer hosting it, and simulating quantum
+digitally. What does limit the layers is cost. Each nested layer has at most the computing capacity
 
-systems in full detail on ordinary computers takes resources that grow exponentially with system
+of the layer hosting it, and simulating quantum systems in full detail on ordinary computers takes
 
-size, so deeper layers must be slower, smaller, or coarser approximations of the non-digital world’s
+resources that grow exponentially with system size, so deeper layers must be slower, smaller, or
 
-physics. It’s a form of a multiverse, but only for digital thinkers.
+coarser approximations of the non-digital world’s physics. It’s a form of a multiverse, but only for
+
+digital thinkers.
 
 Now make other man-made multiple ‘computer “simulation that is an app” that is detailed/complex
 
@@ -409,27 +435,3 @@ artificial thinking existences, each controlling a single avatar by interacting 
 universe program through an Application Programming Interface (API). These ai programs are
 
 specifically configured so that these API interactions constitute their entire experiential range
-
-and functional capabilities. Each ai program is equipped with its own machine learning and deep
-
-learning implementations, allowing for individualized development. Every interaction between these
-
-ai programs and the simulation-universe program serves as a data source for both. The data
-
-combinations vary with each distinct interaction, creating unique experiential inputs for the ai
-
-thinking existences.’”
-
-
-
-Other Universes/Dimensions: What Science Actually Says
-
-
-
-----------------------------------------------------------------------------------------------------
-
-What Scientists Mean
-
-----------------------------------------------------------------------------------------------------
-
-

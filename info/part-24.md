@@ -1,6 +1,18 @@
 # Info
 
-Part 24 of 24 (1,235 words)
+Part 24 of 24 (1,321 words)
+
+If your severed left arm got pointed at, did you get pointed at? If your right arm got stung by a
+
+bee, did you get stung? If you claim fondness of someone, is just their mind referred to? If 1 of
+
+your cells convulsed or died, did you convulse or die?
+
+
+
+The answer to all four is “it depends on which ‘self’ is being referred to”- and the four cases are
+
+interesting precisely because they don’t all land the same way. “Self” quietly switches between two
 
 meanings depending on the relation in play, and a couple of these cases test a third thing: whether
 

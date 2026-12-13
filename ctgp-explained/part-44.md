@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 44 of 63 (1,798 words)
+Part 44 of 63 (1,785 words)
+
+not, with pointers as just described.
+
+
+
+    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
+
+    propagator* from before all couplings to after them is the same unitary,
+
+
+
+        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
+
+
+
+    After the coupling, the pointer positions are
+
+
+
+        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
+
+
+
+    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
+
+    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
+
+    joint law of the readings, and the field state conditional on them, therefore do not depend on
+
+    when or in what order the pointers are read, provided that each is read after its own coupling
+
+    has ended.
+
+
+
+    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic
+
+    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝⁿ, given by
+
+
+
+        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),
+
+
+
+    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the
+
+    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_lᵀ / (4σ_l²), where Σ
+
+    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without
+
+    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-
+
+    reaction on its own reading.
+
+
+
+    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any
 
     order, of the unread Gaussian collapses of φ(h_1), …, φ(h_n) with widths σ_1, …, σ_n
 
@@ -197,35 +255,3 @@ p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. 
 joint law of these commuting operators is fixed by the data listed. A classical source f adds
 
 E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
-
-unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
-
-commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
-
-By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
-
-configuration, the law of the readings in S is the same for every finite configuration containing S
-
-∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
-
-regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
-
-are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
-
-with these marginals. It depends measurably on the configuration, because the characteristic
-
-functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
-
-coupled propagator may be computed slab by slab along T, and within a slab the source involves only
-
-the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
-
-(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
-
-many centers, the field together with finitely many pointers has a density operator conditioned on
-
-the realized readings, and the next increment, namely propagation through the next slab, preparation
-
-of the pointers whose regions begin there, and reading of those whose regions end there, depends
-
-only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in

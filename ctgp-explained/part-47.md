@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 47 of 63 (1,798 words)
+Part 47 of 63 (1,786 words)
+
+    repeated reading means that the clock fails to distinguish two stages, not that generation has
+
+    reversed.
+
+
+
+    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
+
+    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
+
+    value, although the event and its stage are determinate. For example, a counter prepared in an
+
+    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
+
+    each with probability 1/2, at stage n.
+
+
+
+    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
+
+    are recorded at successive events, the later event can carry an earlier reading. Consider a
+
+    drifting quantum-walk clock on a ring of 32 sites, which advances one site per stage on average
+
+    under the one-step propagator S exp(−i θ (S + S†)) with θ = 0.9. Because a ring has no intrinsic
+
+    linear order, comparing two readings requires a convention: the displacement between consecutive
+
+    readings r_1 and r_2 is the representative m of r_2 − r_1 modulo 32 in {−15, …, 16}, and the
+
+    second reading counts as lower when m < 0 and as equal when m = 0. Assume that each event
+
+    records the clock’s reading by a projective measurement of its position, so that the first
+
+    recording leaves the clock in a definite position state, and that exactly one stage transition
+
+    separates two consecutive recordings. Then, conditional on the first recorded reading, the exact
+
+    probabilities on the 32-site ring are P(m < 0) = 0.104042655 and P(m = 0) = 0.338161965, to nine
 
     decimal places. They agree to better than 10⁻¹² with the infinite-lattice expressions (1 −
 
@@ -257,43 +297,3 @@ Proposition 14.5 (Two ideal clocks and record events).
     every Δ in the support of f(· − δ_k), as when each interaction is completed within either
 
     branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
-
-    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
-
-    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
-
-    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
-
-    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
-
-    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
-
-    of the other clock, and
-
-
-
-        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
-
-
-
-    For an incoherent mixture of the two offsets the same probability is ½, and when W_{1ψ} = W_{2ψ}
-
-    it is 1. Its departure from ½ is half the real part of the overlap of the states produced by the
-
-    two orders of the interactions.
-
-
-
-Proof. (a) The operator ∂_{tA} + ∂_{tB} differentiates along the lines of constant Δ, with s = t_A
-
-as parameter, so on each line the constraint reads i dΨ/ds = H_Δ(s)Ψ, whose solutions are
-
-U_Δ(s)χ(Δ). The offset commutes with P_A + P_B, since [P_A, T_A] = [P_B, T_B] = −i, and with every
-
-function of T_A and T_B. Relative to A, the conditional state is ψ_A(τ)(t_B) = U_{τ − tB}(τ) χ(τ −
-
-t_B). Its norm is ∫ ‖χ(Δ)‖² dΔ because each U_Δ(τ) is unitary, and every ψ is attained, with χ(Δ) =
-
-U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the
-
-same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (relative to A) or t_B =

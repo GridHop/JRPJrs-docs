@@ -1,6 +1,68 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 32 of 69 (1,782 words)
+Part 32 of 69 (1,787 words)
+
+The admissible truth profiles and admissible complete states at stage σ_n are
+
+
+
+        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
+
+
+
+Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
+
+to ℒ_n if and only if all of the following hold:
+
+
+
+    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
+
+    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
+
+    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
+
+
+
+    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
+
+    form Had(σ_{m−1} → σ_m, k).
+
+
+
+    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
+
+    the form Had(σ_m, [Ψ]).
+
+
+
+    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
+
+
+
+    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and
+
+    Had(σ_{m−1} → σ_m, k), then F_k W Ψ ≠ 0 and the state proposition for σ_m is Had(σ_m, [F_k W
+
+    Ψ]); and, for the last event k_n, F_{kₙ} W Ψ ≠ 0 where [Ψ] is the state recorded for σ_{n−1}.
+
+
+
+    (e) *Past-stage restriction.* Every state proposition in L is indexed to a past stage σ_m with 0
+
+    ≤ m ≤ n−1, and every transition proposition is indexed to a transition σ_{m−1} → σ_m with 1 ≤ m
+
+    ≤ n. Thus L contains no state proposition about the present stage σ_n and no proposition of
+
+    either kind about any later stage.
+
+
+
+When these hold, the history ω with L = L(ω) is unique. Moreover, admissible profiles are nested: if
+
+ω ∈ ℋ_n and ω|m is its initial segment of length m ≤ n, then L(ω|m) ⊆ L(ω).
+
+
 
 Proof. (⇒) Each condition holds by construction of L(ω) and the definition of ℋ_n. (⇐) By (a),
 
@@ -273,77 +335,3 @@ is determinate in the frame-A description, with the same truth value, for every 
 Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
 
 preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
-
-iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
-
-
-
-In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
-
-same proposition. What does occur is that one proposition takes different forms in different frames:
-
-a single-coordinate statement in frame A can be a statement about a correlation between two
-
-coordinates in frame B (§6.3). A different form is not a different fact.
-
-
-
-Q5.2 Cross-Frame Identification (Task T2)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
-
-L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
-
-forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
-
-frame-A form of the effect of event k.
-
-
-
-Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
-
-propositions:
-
-
-
-        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
-
-
-
-Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
-
-translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
-
-E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
-
-
-
-Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
-
-present world, with the same realized history, iff
-
-
-
-    (C1) *Same stage:* σ = τ.
-
-
-
-    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
-
-
-
-    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
-
-
-
-Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
-
-single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
-
-and L^B = τ_B(L_σ).
-
-

@@ -1,4 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 62 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 62 of 63 · 1,795 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-62.md">Raw Markdown</a><a href="part-61.html">Previous part</a><a href="part-63.html">Next part</a></nav><main class="source"><div>    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 62 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 62 of 63 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-62.md">Raw Markdown</a><a href="part-61.html">Previous part</a><a href="part-63.html">Next part</a></nav><main class="source"><div>                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]</div>
+<div>            rho = sum(k @ rho @ k.conj().T for k in K)</div>
+<div>        else:</div>
+<div>            rho = dephase(rho, phis[1], 0.8)</div>
+<div>        rho = dephase(rho, phis[2], 0.9)</div>
+<div>        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])</div>
+<div>&nbsp;</div>
+<div>    base = target_law(None, False)</div>
+<div>    dk = np.abs(target_law(&#x27;kick&#x27;, False) - base).max()</div>
+<div>    dc = np.abs(target_law(&#x27;collapse&#x27;, False) - base).max()</div>
+<div>    lb = target_law(None, True)</div>
+<div>    dlk = np.abs(target_law(&#x27;kick&#x27;, True) - lb).max()</div>
+<div>    print(&#x27;       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,&#x27; % (nc, dk))</div>
+<div>    dlj = np.abs(target_law(&#x27;luders&#x27;, False) - base).max()</div>
+<div>    print(&#x27;       by a collapse at j %.1e; target law sums to %.12f&#x27; % (dc, base.sum()))</div>
+<div>    print(&#x27;       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e&#x27; % dlj)</div>
+<div>    print(&#x27;       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f&#x27;</div>
+<div>          % dlk)</div>
+<div>&nbsp;</div>
+<div>print(&#x27;C4. Gapless pointer realization of the collapses (Proposition 13.31)&#x27;)</div>
+<div># Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the</div>
+<div># density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded</div>
+<div># part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.</div>
+<div>&nbsp;</div>
+<div>def Mret(pts, dl, scale):</div>
+<div>    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]</div>
+<div>    n = len(pts)</div>
+<div>    M = np.zeros((n, n))</div>
+<div>    for k in range(n):</div>
+<div>        for l in range(n):</div>
+<div>            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))</div>
+<div>                                        * (1 + Sfun((v[k] - v[l]) / dl)))</div>
+<div>    return M</div>
+<div>&nbsp;</div>
+<div>def ordered_sums(pts, dl, scale, nn, eta):</div>
+<div>    &quot;&quot;&quot;sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time</div>
+<div>    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings&quot;&quot;&quot;</div>
+<div>    z, wz = np.polynomial.legendre.leggauss(nn)</div>
+<div>    Zu, Zv = np.meshgrid(z, z, indexing=&#x27;ij&#x27;)</div>
+<div>    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()</div>
+<div>    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]</div>
 <div>    T = np.zeros((len(pts), len(pts)))</div>
 <div>    for k in range(len(pts)):</div>
 <div>        for l in range(len(pts)):</div>
@@ -184,53 +224,4 @@
 <div>kron = np.kron</div>
 <div>bump = lambda z: np.where(np.abs(z) &lt; 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)</div>
 <div>&nbsp;</div>
-<div>ds, s0, s1 = 0.01, -2.5, 7.0</div>
-<div>sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)</div>
-<div>mids = sgrid[:-1] + ds / 2</div>
-<div>&nbsp;</div>
-<div>def pulse(area):</div>
-<div>    &quot;&quot;&quot;switching function supported in [0, 1]; its midpoint sum on the grid equals area&quot;&quot;&quot;</div>
-<div>    g = lambda s: bump((s - 0.5) / 0.5)</div>
-<div>    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds</div>
-<div>    return lambda s: area * g(s) / norm</div>
-<div>&nbsp;</div>
-<div>def propagate(Hfun):</div>
-<div>    &quot;&quot;&quot;U(s) from s0 at every grid point&quot;&quot;&quot;</div>
-<div>    U = np.eye(4, dtype=complex)</div>
-<div>    out = [U]</div>
-<div>    for m in mids:</div>
-<div>        U = expm(-1j * ds * Hfun(m)) @ U</div>
-<div>        out.append(U)</div>
-<div>    return out</div>
-<div>&nbsp;</div>
-<div>at = lambda s: int(round((s - s0) / ds))</div>
-<div>rng = np.random.default_rng(5)</div>
-<div>&nbsp;</div>
-<div>def system_state():</div>
-<div>    v = rng.normal(size=2) + 1j * rng.normal(size=2)</div>
-<div>    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0&gt;</div>
-<div>&nbsp;</div>
-<div>def packets(centres, width, states):</div>
-<div>    &quot;&quot;&quot;chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states&quot;&quot;&quot;</div>
-<div>    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)</div>
-<div>    chi = np.zeros((len(Ds), 4), complex)</div>
-<div>    for c, st in zip(centres, states):</div>
-<div>        chi += bump((Ds - c) / width)[:, None] * st[None, :]</div>
-<div>    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)</div>
-<div>    keep = np.abs(chi).sum(1) &gt; 0</div>
-<div>    return Ds[keep], chi[keep]</div>
-<div>&nbsp;</div>
-<div>print(&#x27;Case 1: one record written by an interaction keyed to clock A&#x27;)</div>
-<div>HS = kron(0.35 * sz, I2)</div>
-<div>V1 = kron(P1, sx) + 0.6 * kron(sx, I2)</div>
-<div>g1 = pulse(np.pi / 2)</div>
-<div>Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here</div>
-<div>E = kron(I2, P1)                                           # the record reads 1</div>
-<div>Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])</div>
-<div>sstar = 1.0</div>
-<div>O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c</div>
-<div>P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds</div>
-<div>&nbsp;</div>
-<div>def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2</div>
-<div>    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds</div>
-<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-62.md">Raw Markdown</a><a href="part-61.html">Previous part</a><a href="part-63.html">Next part</a></nav></body></html>
+<div>ds, s0, s1 = 0.01, -2.5, 7.0</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-62.md">Raw Markdown</a><a href="part-61.html">Previous part</a><a href="part-63.html">Next part</a></nav></body></html>

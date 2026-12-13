@@ -1,4 +1,36 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 56 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 56 of 63 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-56.md">Raw Markdown</a><a href="part-55.html">Previous part</a><a href="part-57.html">Next part</a></nav><main class="source"><div>exists. Some consequences stay organized as records; others become distributed and effectively</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 56 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 56 of 63 · 1,795 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-56.md">Raw Markdown</a><a href="part-55.html">Previous part</a><a href="part-57.html">Next part</a></nav><main class="source"><div>• The 1987 detection was not the past arriving. It was a present-state detector interacting with a</div>
+<div>  present-state field whose organization is a lawful transformation of the organization the source</div>
+<div>  had when the source was present.</div>
+<div>• There is no retrieval across time. There is only inheritance within the present.</div>
+<div>&nbsp;</div>
+<div>None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source</div>
+<div>state → radiation state → later radiation state → detector state relates two adjacent stages, and at</div>
+<div>every stage only the current state exists. The chain is long; it is nowhere non-local, and at no</div>
+<div>point does a photon carry a preserved fragment of the source stage forward as an existing past</div>
+<div>object.</div>
+<div>&nbsp;</div>
+<div>E.3 The Event’s Reality Did Not Depend on Being Observed</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The independence of the event from its observation is CTGP-consistent: the collapse was a generative</div>
+<div>stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two</div>
+<div>channels, emitted under different source conditions, arrived in the order and with the separation</div>
+<div>that source physics dictates. An observation-constituted event would owe no such debt to stellar-</div>
+<div>interior physics that had, on that view, never occurred.</div>
+<div>&nbsp;</div>
+<div>The claim that distant events are not real until observed is not a position any serious</div>
+<div>interpretation holds, and refuting it carries little weight. The live alternatives to CTGP are</div>
+<div>eternalism and the growing block, neither of which this argument touches.</div>
+<div>&nbsp;</div>
+<div>E.4 What “Cosmic Receipts” May and May Not Mean</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a</div>
+<div>repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.</div>
+<div>&nbsp;</div>
+<div>Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical</div>
+<div>organization whose structure is a lawful transformation of an earlier organization that no longer</div>
+<div>exists. Some consequences stay organized as records; others become distributed and effectively</div>
 <div>unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.</div>
 <div>&nbsp;</div>
 <div>Stated carefully, the metaphor says this: the present carries forward organized consequences from</div>
@@ -158,25 +190,4 @@
 <div>----------------------------------------------------------------------------------------------------</div>
 <div>Appendix QB. Verification Script and Output</div>
 <div>----------------------------------------------------------------------------------------------------</div>
-<div>&nbsp;</div>
-<div>The following Python script builds the model of Part VII in the kinematical space, constructs the</div>
-<div>reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is</div>
-<div>represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8</div>
-<div>concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter</div>
-<div>non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two</div>
-<div>constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward</div>
-<div>representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for</div>
-<div>causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals</div>
-<div>(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item</div>
-<div>16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the</div>
-<div>32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-</div>
-<div>region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field</div>
-<div>collapse at C (Proposition 13.12, Corollary 13.14).</div>
-<div>&nbsp;</div>
-<div>Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced</div>
-<div>with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default</div>
-<div>generator, with seed 7 for the initial state and for the present state used in item 11, seeds</div>
-<div>1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial</div>
-<div>state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0</div>
-<div>in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =</div>
-<div>0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-56.md">Raw Markdown</a><a href="part-55.html">Previous part</a><a href="part-57.html">Next part</a></nav></body></html>
+<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-56.md">Raw Markdown</a><a href="part-55.html">Previous part</a><a href="part-57.html">Next part</a></nav></body></html>

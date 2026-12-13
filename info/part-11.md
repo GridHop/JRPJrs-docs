@@ -1,6 +1,42 @@
 # Info
 
-Part 11 of 24 (1,796 words)
+Part 11 of 24 (1,793 words)
+
+B. “Anchoring” is a constraint, not a metaphysical claim
+
+
+
+This part is deliberately limited in scope.
+
+
+
+You’re not saying:
+
+
+
+• consciousness is matter
+
+• consciousness can’t exist otherwise
+
+
+
+You’re saying:
+
+
+
+In practice, consciousness tracks the continued functioning of the thinking process in a given form.
+
+
+
+That’s a tracking rule, not an ontology claim.
+
+
+
+A statement of this kind can:
+
+
+
+• make testable predictions, provided “functioning” is specified independently (otherwise
 
   “consciousness tracks functioning” risks meaning only “consciousness is present whenever it is
 
@@ -783,25 +819,3 @@ But:
   streams? One fragmented consciousness? The framework doesn’t clearly predict which.
 
 
-
-This isn’t fatal—it just means “unified” needs more precision to avoid becoming a “you know it when
-
-you see it” standard.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-2. The anchoring claim is strong but potentially unfalsifiable
-
-----------------------------------------------------------------------------------------------------
-
-
-
-“Consciousness is anchored to the physical process as long as it remains functional *for that form*”
-
-is doing a lot of boundary-maintenance work with “for that form.”
-
-
-
-• If someone’s brain is gradually replaced neuron-by-neuron with functional equivalents (Ship of

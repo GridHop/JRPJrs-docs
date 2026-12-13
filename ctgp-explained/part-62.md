@@ -1,6 +1,86 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 62 of 63 (1,795 words)
+Part 62 of 63 (1,796 words)
+
+                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]
+
+            rho = sum(k @ rho @ k.conj().T for k in K)
+
+        else:
+
+            rho = dephase(rho, phis[1], 0.8)
+
+        rho = dephase(rho, phis[2], 0.9)
+
+        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])
+
+
+
+    base = target_law(None, False)
+
+    dk = np.abs(target_law('kick', False) - base).max()
+
+    dc = np.abs(target_law('collapse', False) - base).max()
+
+    lb = target_law(None, True)
+
+    dlk = np.abs(target_law('kick', True) - lb).max()
+
+    print('       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,' % (nc, dk))
+
+    dlj = np.abs(target_law('luders', False) - base).max()
+
+    print('       by a collapse at j %.1e; target law sums to %.12f' % (dc, base.sum()))
+
+    print('       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e' % dlj)
+
+    print('       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f'
+
+          % dlk)
+
+
+
+print('C4. Gapless pointer realization of the collapses (Proposition 13.31)')
+
+# Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the
+
+# density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded
+
+# part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.
+
+
+
+def Mret(pts, dl, scale):
+
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+
+    n = len(pts)
+
+    M = np.zeros((n, n))
+
+    for k in range(n):
+
+        for l in range(n):
+
+            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))
+
+                                        * (1 + Sfun((v[k] - v[l]) / dl)))
+
+    return M
+
+
+
+def ordered_sums(pts, dl, scale, nn, eta):
+
+    """sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time
+
+    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings"""
+
+    z, wz = np.polynomial.legendre.leggauss(nn)
+
+    Zu, Zv = np.meshgrid(z, z, indexing='ij')
+
+    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()
 
     nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]
 
@@ -375,101 +455,3 @@ bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300
 
 
 ds, s0, s1 = 0.01, -2.5, 7.0
-
-sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)
-
-mids = sgrid[:-1] + ds / 2
-
-
-
-def pulse(area):
-
-    """switching function supported in [0, 1]; its midpoint sum on the grid equals area"""
-
-    g = lambda s: bump((s - 0.5) / 0.5)
-
-    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds
-
-    return lambda s: area * g(s) / norm
-
-
-
-def propagate(Hfun):
-
-    """U(s) from s0 at every grid point"""
-
-    U = np.eye(4, dtype=complex)
-
-    out = [U]
-
-    for m in mids:
-
-        U = expm(-1j * ds * Hfun(m)) @ U
-
-        out.append(U)
-
-    return out
-
-
-
-at = lambda s: int(round((s - s0) / ds))
-
-rng = np.random.default_rng(5)
-
-
-
-def system_state():
-
-    v = rng.normal(size=2) + 1j * rng.normal(size=2)
-
-    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0>
-
-
-
-def packets(centres, width, states):
-
-    """chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states"""
-
-    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)
-
-    chi = np.zeros((len(Ds), 4), complex)
-
-    for c, st in zip(centres, states):
-
-        chi += bump((Ds - c) / width)[:, None] * st[None, :]
-
-    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)
-
-    keep = np.abs(chi).sum(1) > 0
-
-    return Ds[keep], chi[keep]
-
-
-
-print('Case 1: one record written by an interaction keyed to clock A')
-
-HS = kron(0.35 * sz, I2)
-
-V1 = kron(P1, sx) + 0.6 * kron(sx, I2)
-
-g1 = pulse(np.pi / 2)
-
-Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here
-
-E = kron(I2, P1)                                           # the record reads 1
-
-Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])
-
-sstar = 1.0
-
-O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c
-
-P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds
-
-
-
-def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2
-
-    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds
-
-

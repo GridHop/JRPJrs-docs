@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 42 of 63 (1,797 words)
+Part 42 of 63 (1,793 words)
+
+    level set it meets, that is, inside the injectivity radius of those level sets, which is
+
+    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
+
+    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
+
+    can fail to be smooth at cut points, which this choice excludes.
+
+
+
+    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
+
+    zero.
+
+
+
+    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
+
+    13.12).
+
+
+
+The parameters are λ, τ, ℓ, σ, c, and t_0.
+
+
+
+Proposition 13.28 (Properties of the candidate extension).
+
+
+
+    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
+
+    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
+
+    dynamics on the full Poisson configuration space of any domain of finite four-volume.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
+
+    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
+
+    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
+
+    admissible configuration, and the candidate extends it to the remaining configurations.
+
+
+
+    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
+
+    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus
+
+    operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations
 
     being the law’s collapses or Weyl-diagonal operations. Then the unconditioned joint law of the
 
@@ -221,41 +275,3 @@ measurable Lorentz violation only once an operational prediction for them is giv
 signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
 
 structure and satisfies operational no-signaling for the class of interventions covered by
-
-Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
-
-arbitrary admissible interventions is open, and so is the quantitative question whether its
-
-preferred-frame effects are experimentally viable.
-
-
-
-Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
-
-Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
-
-per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
-
-the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
-
-this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
-
-momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
-
-cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
-
-the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
-
-a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
-
-for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
-
-of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
-
-needs an account of how the apparatus couples to the field, so that the injected energy–momentum
-
-appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
-
-directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
-
-which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any

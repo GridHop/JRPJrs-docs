@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 69 (1,797 words)
+Part 63 of 69 (1,789 words)
+
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
+
+    return M
+
+JA, JB, JC = J('A'), J('B'), J('C')
+
+for M in (JA, JB, JC):
+
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+
+perm = np.zeros((d2, d2))
+
+for x, y in itertools.product(range(N), repeat=2):
+
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
+
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
+
+
+
+# invariant generators: hopping + relational potential, and relational flashes
+
+def shift(i):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        t = [a, b, c]; t2 = list(t); t2[i] += 1
+
+        M[idx(*t2), idx(*t)] = 1
+
+    return M
+
+def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
+
+    M = np.zeros((D, D))
+
+    for t in itertools.product(range(N), repeat=3):
+
+        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
+
+    return M
+
+pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+
+H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
+
+    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+W = expm(-1j*tau*H)
+
+def wfun(r, width):
+
+    dist = np.minimum(r % N, (-r) % N)
+
+    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
+
+def kraus(width, lam_=lam):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
+
+    for (i, j) in pairs:
+
+        for dd in range(N):
+
+            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                for r in range(N))
+
+    return F
+
+F = kraus(s)
+
+comp = sum(K.conj().T @ K for K in F.values())
 
 inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
 
@@ -393,89 +477,3 @@ print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned
 rq = np.random.default_rng(2026)
 
 nq = 6
-
-slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
-
-def qubits(x): return {slots[x][1], slots[x][1] + 1}
-
-direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
-
-          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
-
-prec = set(direct)
-
-while True:                                             # transitive closure
-
-    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
-
-    if not new: break
-
-    prec |= new
-
-def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
-
-    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
-
-    return [Q[0:4, :], Q[4:8, :]]
-
-def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
-
-instr = {x: rand_instr(rq) for x in range(len(slots))}
-
-psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)
-
-def lin_ext(r):
-
-    left, order = set(range(len(slots))), []
-
-    while left:
-
-        ready = [x for x in left if not any((y, x) in prec for y in left)]
-
-        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
-
-    return tuple(order)
-
-def joint(order, ins, where=None):
-
-    where = where or {x: slots[x][1] for x in range(len(slots))}
-
-    out = {}
-
-    for outs in itertools.product((0, 1), repeat=len(slots)):
-
-        v = psi_c.copy()
-
-        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
-
-        out[outs] = v
-
-    return out
-
-def all_ext(left, prefix):
-
-    if not left: yield tuple(prefix); return
-
-    for x in sorted(left):
-
-        if not any((y, x) in prec for y in left):
-
-            yield from all_ext(left - {x}, prefix + [x])
-
-exts = set(all_ext(set(range(len(slots))), []))
-
-ref = joint(next(iter(exts)), instr)
-
-dp, ds = 0.0, 0.0
-
-for e in exts:
-
-    jj = joint(e, instr)
-
-    for o in ref:
-
-        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
-
-        dp = max(dp, abs(pa - pb))
-
-        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))

@@ -1,6 +1,92 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 64 of 69 (1,798 words)
+Part 64 of 69 (1,791 words)
+
+slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
+
+def qubits(x): return {slots[x][1], slots[x][1] + 1}
+
+direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
+
+          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
+
+prec = set(direct)
+
+while True:                                             # transitive closure
+
+    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
+
+    if not new: break
+
+    prec |= new
+
+def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
+
+    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
+
+    return [Q[0:4, :], Q[4:8, :]]
+
+def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
+
+instr = {x: rand_instr(rq) for x in range(len(slots))}
+
+psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)
+
+def lin_ext(r):
+
+    left, order = set(range(len(slots))), []
+
+    while left:
+
+        ready = [x for x in left if not any((y, x) in prec for y in left)]
+
+        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
+
+    return tuple(order)
+
+def joint(order, ins, where=None):
+
+    where = where or {x: slots[x][1] for x in range(len(slots))}
+
+    out = {}
+
+    for outs in itertools.product((0, 1), repeat=len(slots)):
+
+        v = psi_c.copy()
+
+        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
+
+        out[outs] = v
+
+    return out
+
+def all_ext(left, prefix):
+
+    if not left: yield tuple(prefix); return
+
+    for x in sorted(left):
+
+        if not any((y, x) in prec for y in left):
+
+            yield from all_ext(left - {x}, prefix + [x])
+
+exts = set(all_ext(set(range(len(slots))), []))
+
+ref = joint(next(iter(exts)), instr)
+
+dp, ds = 0.0, 0.0
+
+for e in exts:
+
+    jj = joint(e, instr)
+
+    for o in ref:
+
+        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
+
+        dp = max(dp, abs(pa - pb))
+
+        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))
 
 print(f"14. causally local instruments: all {len(exts)} foliations (linear extensions), "
 
@@ -363,71 +449,3 @@ Output:
     period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
 
     superposed counter: reading at stage n is n or n+4, each with probability 0.5
-
-17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
-
-    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
-
-    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
-
-    cutoff 40 vs 50: max change = 8.8e-08
-
-18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
-
-    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
-
-18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
-
-    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
-
-Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
-
-Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QC. Verification of the Collapse and Two-Clock Results
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
-
-the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
-
-confirm the analytical results in specific instances and guard against sign and ordering errors.
-
-They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
-
-for each check, the quantity computed, the identity tested, the result, and the analytical argument
-
-that establishes the identity.
-
-
-
-Item  | Quantity and identity tested     | Result                            | Proved in
-
-------+----------------------------------+-----------------------------------+----------------------
-
-C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
-
-      | integral and kick mixture vs     | 10⁻¹⁶                             |
-
-      | exp(−(a − a′)²/(8σ²))            |                                   |
-
-
-
-C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
-
-      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
-
-      | ground state and in a random     |                                   |
-
-      | state                            |                                   |
-
-
-
-C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)

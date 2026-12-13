@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 51 of 63 (1,789 words)
+Part 51 of 63 (1,784 words)
+
+(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
+
+                                             | properties; events are not sharp values (Prop. 4.4).
+
+                                             | Determinacy is frame-independent (Prop. 5.2).
+
+
+
+(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
+
+                                             | 5.8); identity of the world is Thesis 5.10. State
+
+                                             | alone is insufficient (Prop. 5.9).
+
+
+
+(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
+
+                                             | generation (Thm 5.12).
+
+
+
+(T4) Where does L sit relative to the state? | Generated, admissible, not a function of S, accurate,
+
+                                             | frame-covariant, dynamically idle (Thm 5.20).
+
+
+
+(T5) Generative ordering and generability?   | Order shared by all frames (Prop. 10.1); generable in
+
+                                             | every frame (Cor. 5.14); continuous form (§9).
+
+
+
+Same history, or merely assumed?             | Exact criterion (C3) that can fail and is preserved
+
+                                             | by the dynamics; checkable only through records, and
+
+                                             | possibly unknowable (Prop. 5.19).
+
+
+
+Does CTGP add anything beyond covariance?    | Yes: it excludes otherwise QRF-covariant models, e.g.
+
+                                             | history-dependent laws (Prop. 11.4), and, within the
+
+                                             | construction, requires collapse operators that act
+
+                                             | relationally on physical states (§7.4, §11).
+
+
+
+Why a primitive profile, not an encoding?    | Formally interchangeable (Prop. 5.21); given CTGP’s
+
+                                             | truthmaker principle and the non-existence of past
+
+                                             | events, the profile supplies the present ground for
+
+                                             | past-tense truths (§5.7).
+
+
+
+Concrete single-outcome model?               | Three particles on ℤ_N, relational flashes (§§6–9).
+
+
+
+Relativistic quantum field theory?           | Admissibility criterion (Def. 12.1); ensembles do not
+
+                                             | fix histories (Prop. 13.2); finite realized-history
+
+                                             | consistency (Thm 13.4, Prop. 13.7); free-field
+
+                                             | detectors with no-signaling (Thm 13.9); Gaussian
+
+                                             | collapse on fixed regions (Cor. 13.14), its energy
+
+                                             | cost (Prop. 13.16), and at Poisson locations,
 
                                              | conditionally (Thm 13.21), with the obstructions to
 
@@ -385,99 +463,5 @@ de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic ca
 
 
 Dehaene, S. (2014). Consciousness and the Brain. Viking.
-
-
-
-Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
-
-    on the Present. Philosophia Verlag.
-
-
-
-Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
-
-
-
-Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
-
-    Bulletin de la Société Mathématique de France, 85, 431–458.
-
-
-
-Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
-
-    World Scientific.
-
-
-
-Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
-
-    Physical Review A, 60, 2729–2736.
-
-
-
-Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
-
-    relativistic? Proceedings of the Royal Society A, 470, 20130699.
-
-
-
-Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
-
-    148, 443–468.
-
-
-
-Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
-
-    der Wissenschaften.
-
-
-
-Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
-
-    New York Academy of Sciences, 1326, 26–41.
-
-
-
-Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
-
-    University Press.
-
-
-
-Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
-
-    International Journal of Theoretical Physics, 49, 988–1003.
-
-
-
-Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
-
-    cosmic microwave background. Physical Review D, 78, 083012.
-
-
-
-Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
-
-    29, 454–462.
-
-
-
-Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
-
-    Mathematical Physics, 378, 851–889.
-
-
-
-Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
-
-    11, 127–138.
-
-
-
-Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
-
-    219–225.
 
 

@@ -1,6 +1,16 @@
 # Info
 
-Part 21 of 24 (1,789 words)
+Part 21 of 24 (1,792 words)
+
+symbolic states that represents a physical process; a physical process instantiates that process.
+
+The corollary is familiar at the macroscopic level: a perfect simulation of a hurricane does not
+
+produce wind. This principle extends into the domain of consciousness: a perfect simulation of a
+
+brain does not thereby instantiate the intrinsic causal dynamics of the brain it represents, because
+
+the simulation operates on representations of those dynamics rather than on the dynamics themselves.
 
 The claim is that the simulated brain is not a second locus of experience; it is not a claim about
 
@@ -351,17 +361,3 @@ own dynamics are of the kind associated with qualia remains open.
 Your scenario does not rule out the possibility that a digital substrate (say, a future neuromorphic
 
 computer with continuous analog dynamics) could instantiate qualia. The nondigital criterion is not
-
-about “digital vs. analog” per se but about representation vs. instantiation. If the physical
-
-process itself—the actual field dynamics of the hardware—has the right kind of integrated, causally
-
-continuous, present-edge dynamics, then the fact that it uses digital logic might be incidental. The
-
-question becomes: does the underlying physics of the hardware instantiate the kind of becoming
-
-associated with qualia?
-
-
-
-Current digital computers are fundamentally discrete-state machines that approximate continuous

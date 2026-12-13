@@ -1,6 +1,34 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 15 of 69 (1,793 words)
+Part 15 of 69 (1,786 words)
+
+advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
+
+admit many-fingered time: different choices of lapse and shift foliate the same spacetime
+
+differently while describing identical physics. What selects one foliation among these is
+
+cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
+
+constitutive argument therefore answers why there is a cosmic present; cosmological time answers
+
+which one it is. Presenting either as discharging both burdens would overstate the case.
+
+
+
+The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
+
+CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
+
+unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
+
+and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
+
+no time function of the required kind exists on them. The solution space of GR is a space of
+
+mathematical objects, most of which are not realized. What CTGP holds is that physically realized
+
+spacetime — the actual history generated in each branch domain — possesses such a present, and that
 
 the solutions lacking one are for that reason not candidate histories.
 
@@ -307,35 +335,3 @@ with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold top
 Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
 
 multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
-
-Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
-
-and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
-
-deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
-
-stochastic transition events of §Q4.1, not by any failure of the field equations.
-
-
-
-Two differences from the known general-relativistic examples should be stated. First, in Misner and
-
-Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
-
-already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
-
-cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
-
-The examples show that the structure is admissible in general relativity, not that it arises in the
-
-way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
-
-Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
-
-unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
-
-generative law is not deterministic at branching events. Branching thus presupposes exactly the
-
-indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
-
-

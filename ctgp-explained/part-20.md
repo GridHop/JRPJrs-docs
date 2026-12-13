@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 20 of 63 (1,786 words)
+Part 20 of 63 (1,800 words)
+
+distribution of matter in the universe is the direct causal consequence of initial conditions at
+
+recombination, mediated by gravity, dark matter, and baryonic physics across billions of years of
+
+generated cosmic time. The correspondence between CMB anisotropies and present-day structure —
+
+quantitatively verified to high precision — indicates that the universe’s causal records are not
+
+merely qualitative but are precisely encoded and propagated. Within CTGP, this causal continuity
+
+between early and late cosmic states is not merely an empirical pattern but a structural consequence
+
+of how successive hypersurfaces are generated from prior ones through hyperbolic dynamics.
+
+
+
+14.4 Supernova Neutrinos and Relic Backgrounds
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The neutrino burst from Supernova 1987A, detected hours before the optical signal (Appendix E),
+
+provided a direct confirmation that neutrinos propagate causally from their source event, existing
+
+as present field configurations at every intervening stage. The diffuse supernova neutrino
+
+background — the superposition of neutrino emissions from all core-collapse supernovae across cosmic
+
+history — constitutes a diffuse causal record of stellar death events spanning billions of years.
+
+Similarly, the relic neutrino background from the first second of the universe, while not yet
+
+directly detected, represents the oldest surviving causal record of thermalized matter, encoding the
+
+conditions of the universe’s early hot, dense state. These diverse cosmological observables
+
+collectively indicate that CTGP’s claim about causal records is not merely philosophical but is
+
+concretely instantiated in the physical content of the observable universe: every major class of
+
+cosmological relic corresponds to a present physical signal whose organization is a lawful
 
 transformation of earlier states represented in M(σ).
 
@@ -297,39 +341,3 @@ whether any record of it survives (§5.2.1). This conclusion follows conditional
 temporal ontology together with the physical instantiation of the experiences concerned. It does not
 
 depend on settling whether nonphysical forms of consciousness are possible, and it does not by
-
-itself establish that every possible experience is physical. This connects physics and phenomenology
-
-in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
-
-frameworks describe how causal structure grows, while CTGP also specifies where, within that
-
-structure, physically instantiated experience occurs. It does not explain why physically
-
-instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
-
-framework solves neither the hard problem nor the mapping problem, and the core ontology does not
-
-depend on it.
-
-
-
-The connection between the growth edge and the experiential edge is not a separate postulate layered
-
-onto the physics but a consequence of what the growth edge is. In CTGP, the present hypersurface Σ_σ
-
-is distinguished from all past hypersurfaces by a single structural fact: it is the only stratum at
-
-which causal dynamics are actively instantiated rather than recorded. Past hypersurfaces are
-
-represented within M(σ) as completed causal structure — fixed, encoded, no longer undergoing lawful
-
-change. Σ_σ alone is where the dynamical equations are being applied, where fields are being
-
-propagated, where the Cauchy problem is being solved. If qualia require anything at all, they
-
-require a physical process that is occurring, not one that has occurred. The experiential edge
-
-coincides with the growth edge not because CTGP stipulates it but because only the growth edge
-
-satisfies the necessary condition of being an active, non-completed physical process. Past slices,

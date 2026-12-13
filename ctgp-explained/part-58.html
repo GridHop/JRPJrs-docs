@@ -1,4 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 58 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 58 of 63 · 1,794 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav><main class="source"><div>    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 58 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 58 of 63 · 1,792 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav><main class="source"><div>        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)</div>
+<div>    psi0, pr = psi.copy(), 1.0</div>
+<div>    for k in h:                               # forward run from the reconstructed start</div>
+<div>        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)</div>
+<div>    res.append((abs(np.vdot(psi, Phi)), pr, psi0))</div>
+<div>print(f&quot;11. two different 3-stage histories, same present ray: &quot;</div>
+<div>      f&quot;|&lt;end|Phi&gt;| = {res[0][0]:.12f}, {res[1][0]:.12f}&quot;)</div>
+<div>print(f&quot;    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; &quot;</div>
+<div>      f&quot;overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}&quot;)</div>
+<div>&nbsp;</div>
+<div># ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state</div>
+<div># second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each</div>
+<div>def kraus_q(width, q):</div>
+<div>    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()</div>
+<div>    out = {&#x27;none&#x27;: np.sqrt(1-lam)*np.eye(D)}</div>
+<div>    for (i, j), qq in zip(pairs, q):</div>
+<div>        for dd in range(N):</div>
+<div>            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)</div>
+<div>                                                  for r in range(N))</div>
+<div>    return out</div>
+<div>def law(Fa, Fb):                    # instrument for transitions after the first</div>
+<div>    return lambda first: Fa if (first != &#x27;none&#x27; and first[:2] == (0, 1)) else Fb</div>
+<div>def run_law(psi, hist, Fa, Fb, Wm):</div>
+<div>    pr = 1.0</div>
+<div>    for m, k in enumerate(hist):</div>
+<div>        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])</div>
+<div>        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)</div>
+<div>    return psi, pr</div>
+<div>def next_law(psi, first, Fa, Fb, Wm):</div>
+<div>    Fm = law(Fa, Fb)(first)</div>
+<div>    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])</div>
+<div># (a) finite width, across initial conditions: invert the two branch products</div>
+<div>FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}</div>
+<div>Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3&gt;</div>
+<div>br1, br2 = ((0, 1, 2), (1, 2, 0)), (&#x27;none&#x27;, (1, 2, 0))</div>
+<div>starts = []</div>
+<div>for hb in br1, br2:</div>
+<div>    Fsecond = law(FA, FA_q)(hb[0])</div>
+<div>    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA</div>
+<div>    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)</div>
+<div>    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))</div>
 <div>tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)</div>
 <div>                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()</div>
 <div>print(f&quot;12a. finite width: both branches end at the same ray &quot;</div>
@@ -186,51 +226,4 @@
 <div>ana = 0.5 - 0.5*np.cos(2*0.7*0.8)*np.exp(-0.7**2)</div>
 <div>print(f&quot;17. three-region test, Bob&#x27;s P(b=1) and its shift under Alice&#x27;s detector / kick:&quot;)</div>
 <div>print(f&quot;    gapless Charlie: P = {s50[&#x27;gapless&#x27;][0]:.10f} (analytic {ana:.10f}); shifts &quot;</div>
-<div>      f&quot;{s50[&#x27;gapless&#x27;][1]:.1e}, {s50[&#x27;gapless&#x27;][2]:.1e}&quot;)</div>
-<div>print(f&quot;    unsharp Lueders Charlie: P = {s50[&#x27;luders&#x27;][0]:.6f}; shifts &quot;</div>
-<div>      f&quot;{s50[&#x27;luders&#x27;][1]:.6f}, {s50[&#x27;luders&#x27;][2]:.6f}&quot;)</div>
-<div>print(f&quot;    cutoff 40 vs 50: max change = &quot;</div>
-<div>      f&quot;{max(abs(s40[k][i] - s50[k][i]) for k in s40 for i in range(3)):.1e}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 18. Gaussian collapse of a smeared field at C (Weyl-diagonal): same three-region test</div>
-<div>def gauss_test(nc=40, lamA=0.9, lamB=0.7, kick=1.5, sig=0.6, p_hit=1.0, dy=0.02):</div>
-<div>    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)</div>
-<div>    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)</div>
-<div>    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)</div>
-<div>    v0 = np.zeros(nc*nc, complex); v0[0] = 1</div>
-<div>    def fn(Hm, f):</div>
-<div>        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T</div>
-<div>    wC, VC = np.linalg.eigh(phC); ys = np.arange(-10, 10 + dy/2, dy)</div>
-<div>    KB1 = 1j*fn(phB, lambda x: np.sin(lamB*x))</div>
-<div>    def bob(KA):</div>
-<div>        pb = 0.0</div>
-<div>        for Ka in KA:</div>
-<div>            w = VC.conj().T @ (Ka @ v0)</div>
-<div>            if p_hit &lt; 1: pb += (1 - p_hit)*np.linalg.norm(KB1 @ (VC @ w))**2</div>
-<div>            for y in ys:</div>
-<div>                k = (2*np.pi*sig**2)**-0.25*np.exp(-(wC - y)**2/(4*sig**2))</div>
-<div>                pb += p_hit*dy*np.linalg.norm(KB1 @ (VC @ (k*w)))**2</div>
-<div>        return pb</div>
-<div>    detA = [fn(phA, lambda x: np.cos(lamA*x)), 1j*fn(phA, lambda x: np.sin(lamA*x))]</div>
-<div>    base = bob([np.eye(nc*nc)])</div>
-<div>    ana = 0.5 - 0.5*np.exp(-lamB**2)*((1 - p_hit) + p_hit*np.exp(-lamB**2/(2*sig**2)))</div>
-<div>    shifts = (bob(detA) - base, bob([fn(phA, lambda x: np.exp(1j*kick*x))]) - base)</div>
-<div>    return base, ana, shifts</div>
-<div>for ph in (1.0, 0.4):</div>
-<div>    b_, a_, sh = gauss_test(p_hit=ph)</div>
-<div>    print(f&quot;18. Gaussian collapse at C (hit probability {ph}): P = {b_:.10f} &quot;</div>
-<div>          f&quot;(analytic {a_:.10f});&quot;)</div>
-<div>    print(f&quot;    shifts under Alice&#x27;s detector / kick: {sh[0]:.1e}, {sh[1]:.1e}&quot;)</div>
-<div>import sys, scipy</div>
-<div>print(f&quot;Environment: Python {sys.version.split()[0]}, NumPy {np.__version__}, &quot;</div>
-<div>      f&quot;SciPy {scipy.__version__}&quot;)</div>
-<div>print(&quot;Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); &quot;</div>
-<div>      &quot;2026 (items 14-15)&quot;)</div>
-<div>&nbsp;</div>
-<div>Output:</div>
-<div>&nbsp;</div>
-<div>1. reductions unitary; V_AB = explicit permutation: True</div>
-<div>   groupoid law V_BC V_AB = V_AC: True</div>
-<div>2. instrument complete: True | all generators G-invariant: True</div>
-<div>3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True</div>
-<div>4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav></body></html>
+<div>      f&quot;{s50[&#x27;gapless&#x27;][1]:.1e}, {s50[&#x27;gapless&#x27;][2]:.1e}&quot;)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav></body></html>

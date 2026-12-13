@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 46 of 69 (1,800 words)
+Part 46 of 69 (1,790 words)
+
+under the Lorentz transformations about x. In particular, no single test function with Eh ≠ 0 is
+
+invariant under them.
+
+
+
+Proof. By Proposition 13.16(c), and its analogue in other dimensions for m > 0, the unit vector u(h)
+
+= ΔP(h)/(ΔP(h) · ΔP(h))^{1/2} is a continuous, Lorentz-equivariant map into the hyperboloid H³ of
+
+future-directed unit timelike vectors, and it is unaffected by translating h. If μ were invariant,
+
+its image under u would be a Lorentz-invariant probability measure ν on H³. Choose R with ν(K) >
+
+1/2, where K is the closed hyperbolic ball of radius R about a unit vector e. A boost of rapidity
+
+greater than 2R carries K onto the ball of radius R about a point at hyperbolic distance greater
+
+than 2R from e, which is disjoint from K. By invariance it also has measure greater than 1/2, so the
+
+total measure would exceed 1. □
+
+
+
+The hypothesis on dimension and mass excludes one genuine exception. For a massless field in 1 + 1
+
+dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
+
+map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
+
+class it states: point-centered smearings of a free field, drawn from a law attached to the center.
+
+It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
+
+Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
+
+this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
+
+
+
+What the obstructions teach. Randomizing the locations does not by itself yield a covariant
+
+spontaneous-collapse law. The construction holds exactly on every admissible configuration (Theorem
+
+13.21). It fails in two precise places. First, admissibility is lost in large volumes (Proposition
+
+13.22), and the order of interfering collapses then has physical consequences (Proposition 13.23).
 
 Second, no Lorentz-invariant law for the smearing of a free field at a center exists (Proposition
 
@@ -237,63 +285,3 @@ Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). L
 spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
 
 the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
-
-of §13.6. The candidate is stated for this class only. For other spacetimes with regular
-
-cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
-
-
-
-    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
-
-    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
-
-    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
-
-    every collapse region lies in the spacetime.
-
-
-
-    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
-
-    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
-
-    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
-
-    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
-
-    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
-
-    from the big bang and the support lies within a normal neighborhood of the worldline in every
-
-    level set it meets, that is, inside the injectivity radius of those level sets, which is
-
-    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
-
-    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
-
-    can fail to be smooth at cut points, which this choice excludes.
-
-
-
-    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
-
-    zero.
-
-
-
-    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
-
-    13.12).
-
-
-
-The parameters are λ, τ, ℓ, σ, c, and t_0.
-
-
-
-Proposition 13.28 (Properties of the candidate extension).
-
-
-
-    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a

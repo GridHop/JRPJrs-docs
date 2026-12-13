@@ -1,4 +1,33 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 43 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 43 of 69 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-43.md">Raw Markdown</a><a href="part-42.html">Previous part</a><a href="part-44.html">Next part</a></nav><main class="source"><div>its region, with finitely or continuously many outcomes. For (b), j may be any operation whose space</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 43 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 43 of 69 · 1,784 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-43.md">Raw Markdown</a><a href="part-42.html">Previous part</a><a href="part-44.html">Next part</a></nav><main class="source"><div>gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.</div>
+<div>&nbsp;</div>
+<div>Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in</div>
+<div>O and σ &gt; 0. The instrument with outcome y ∈ ℝ and Kraus operators</div>
+<div>&nbsp;</div>
+<div>        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))</div>
+<div>&nbsp;</div>
+<div>is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with</div>
+<div>&nbsp;</div>
+<div>        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).</div>
+<div>&nbsp;</div>
+<div>Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update</div>
+<div>multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse</div>
+<div>of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so</div>
+<div>that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +</div>
+<div>p exp(−E(h, g)² / (8σ²)).</div>
+<div>&nbsp;</div>
+<div>Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied</div>
+<div>in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,</div>
+<div>h), so each Kraus operator satisfies K_y W(g) = W(g) K_y(φ(h) + e) with e = E(g, h). Hence</div>
+<div>&nbsp;</div>
+<div>        N*(W(g)) = W(g) ∫ (2πσ²)^{−1/2} exp(−[(φ(h) + e − y)² + (φ(h) − y)²] / (4σ²)) dy.</div>
+<div>&nbsp;</div>
+<div>Writing u = φ(h) − y, the exponent is −[2(u + e/2)² + e²/2] / (4σ²), and the integral over y equals</div>
+<div>exp(−e²/(8σ²)), independently of φ(h). Since E(g, h)² = E(h, g)², this is the stated multiplier. The</div>
+<div>version with hit probability adds (1 − p) W(g). □</div>
+<div>&nbsp;</div>
+<div>Theorem 13.13 (Weyl-diagonal networks). Theorem 13.9(a) and (b) hold for every finite, causally</div>
+<div>orderable network on a free field in which each operation is a Weyl-diagonal instrument localized in</div>
+<div>its region, with finitely or continuously many outcomes. For (b), j may be any operation whose space</div>
 <div>H_j satisfies E(h, f) = 0 for all h ∈ H_j and all f ∈ H_x, x ∈ X; in particular any operation in a</div>
 <div>region causally separated from every region of X.</div>
 <div>&nbsp;</div>
@@ -125,34 +154,4 @@
 <div>    independently of ρ and of V. Collapsing all three coordinates of a particle in three dimensions</div>
 <div>    costs 3ħ²/(8mσ²).</div>
 <div>&nbsp;</div>
-<div>    (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,</div>
-<div>    …, p_n), let H = ½ Rᵀ M R with M real, symmetric, and positive definite, and let A be linear in</div>
-<div>    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the</div>
-<div>    sense of (a),</div>
-<div>&nbsp;</div>
-<div>        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].</div>
-<div>&nbsp;</div>
-<div>    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional</div>
-<div>    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h</div>
-<div>    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) &lt; ∞, satisfies Tr(N(ρ) P^μ) =</div>
-<div>    Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where</div>
-<div>&nbsp;</div>
-<div>        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),</div>
-<div>&nbsp;</div>
-<div>    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the</div>
-<div>    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on</div>
-<div>    the state; it is unchanged when h is translated; it transforms as a four-vector, ΔP(h ∘ Λ^{−1})</div>
-<div>    = Λ ΔP(h); and it is future-directed and timelike.</div>
-<div>&nbsp;</div>
-<div>    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a</div>
-<div>    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.</div>
-<div>    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its</div>
-<div>    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized</div>
-<div>    stress–energy tensor, defined by Hadamard point-splitting, is</div>
-<div>&nbsp;</div>
-<div>        ⟨T_{μν}⟩_{ωN} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),</div>
-<div>&nbsp;</div>
-<div>    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical</div>
-<div>    stress–energy tensor, in signature (+, −, −, −).</div>
-<div>&nbsp;</div>
-<div>Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-43.md">Raw Markdown</a><a href="part-42.html">Previous part</a><a href="part-44.html">Next part</a></nav></body></html>
+<div>    (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-43.md">Raw Markdown</a><a href="part-42.html">Previous part</a><a href="part-44.html">Next part</a></nav></body></html>

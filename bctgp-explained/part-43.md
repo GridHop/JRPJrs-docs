@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 43 of 69 (1,796 words)
+Part 43 of 69 (1,784 words)
+
+gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.
+
+
+
+Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in
+
+O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
+
+
+
+        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
+
+
+
+is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
+
+
+
+        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
+
+
+
+Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
+
+multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
+
+of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
+
+that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
+
+p exp(−E(h, g)² / (8σ²)).
+
+
+
+Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied
+
+in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,
+
+h), so each Kraus operator satisfies K_y W(g) = W(g) K_y(φ(h) + e) with e = E(g, h). Hence
+
+
+
+        N*(W(g)) = W(g) ∫ (2πσ²)^{−1/2} exp(−[(φ(h) + e − y)² + (φ(h) − y)²] / (4σ²)) dy.
+
+
+
+Writing u = φ(h) − y, the exponent is −[2(u + e/2)² + e²/2] / (4σ²), and the integral over y equals
+
+exp(−e²/(8σ²)), independently of φ(h). Since E(g, h)² = E(h, g)², this is the stated multiplier. The
+
+version with hit probability adds (1 − p) W(g). □
+
+
+
+Theorem 13.13 (Weyl-diagonal networks). Theorem 13.9(a) and (b) hold for every finite, causally
+
+orderable network on a free field in which each operation is a Weyl-diagonal instrument localized in
 
 its region, with finitely or continuously many outcomes. For (b), j may be any operation whose space
 
@@ -257,63 +315,3 @@ Proposition 13.15.
 
 
     (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,
-
-    …, p_n), let H = ½ Rᵀ M R with M real, symmetric, and positive definite, and let A be linear in
-
-    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the
-
-    sense of (a),
-
-
-
-        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
-
-
-
-    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional
-
-    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h
-
-    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) < ∞, satisfies Tr(N(ρ) P^μ) =
-
-    Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where
-
-
-
-        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),
-
-
-
-    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the
-
-    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on
-
-    the state; it is unchanged when h is translated; it transforms as a four-vector, ΔP(h ∘ Λ^{−1})
-
-    = Λ ΔP(h); and it is future-directed and timelike.
-
-
-
-    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a
-
-    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.
-
-    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its
-
-    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized
-
-    stress–energy tensor, defined by Hadamard point-splitting, is
-
-
-
-        ⟨T_{μν}⟩_{ωN} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),
-
-
-
-    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical
-
-    stress–energy tensor, in signature (+, −, −, −).
-
-
-
-Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary

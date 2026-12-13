@@ -1,6 +1,70 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 63 (1,796 words)
+Part 56 of 63 (1,795 words)
+
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
+
+  present-state field whose organization is a lawful transformation of the organization the source
+
+  had when the source was present.
+
+• There is no retrieval across time. There is only inheritance within the present.
+
+
+
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
+
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
+
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+
+point does a photon carry a preserved fragment of the source stage forward as an existing past
+
+object.
+
+
+
+E.3 The Event’s Reality Did Not Depend on Being Observed
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The independence of the event from its observation is CTGP-consistent: the collapse was a generative
+
+stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
+
+channels, emitted under different source conditions, arrived in the order and with the separation
+
+that source physics dictates. An observation-constituted event would owe no such debt to stellar-
+
+interior physics that had, on that view, never occurred.
+
+
+
+The claim that distant events are not real until observed is not a position any serious
+
+interpretation holds, and refuting it carries little weight. The live alternatives to CTGP are
+
+eternalism and the growing block, neither of which this argument touches.
+
+
+
+E.4 What “Cosmic Receipts” May and May Not Mean
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
+
+repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
+
+
+
+Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
+
+organization whose structure is a lawful transformation of an earlier organization that no longer
 
 exists. Some consequences stay organized as records; others become distributed and effectively
 
@@ -323,45 +387,3 @@ Appendix QB. Verification Script and Output
 ----------------------------------------------------------------------------------------------------
 
 
-
-The following Python script builds the model of Part VII in the kinematical space, constructs the
-
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
-
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
-
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
-
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
-
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
-
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
-
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
-
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
-
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
-
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
-
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
-
-collapse at C (Proposition 13.12, Corollary 13.14).
-
-
-
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
-
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
-
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
-
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
-
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
-
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
-
-0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome

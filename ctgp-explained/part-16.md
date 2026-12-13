@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 16 of 63 (1,798 words)
+Part 16 of 63 (1,793 words)
+
+regress threatens because no further explanation is required of a primitive.
+
+
+
+Unified Ontological Thesis of CTGP. Reality is fundamentally constituted by a minimal lawful
+
+generative structure consisting of a primitive ordering parameter σ and associated causal relations
+
+C. Classical spacetime geometry, relativistic causal structure, stress-energy descriptions, and
+
+Einsteinian dynamics are emergent effective representations arising when the generated domain
+
+acquires sufficient structure to support stable signal propagation and reproducible dynamical
+
+regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
+
+of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
+
+This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
+
+principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
+
+machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
+
+are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
+
+research program as much as a completed theory; and explanatory termination at the primitive level
+
+is not a deficiency but a philosophical necessity shared by all foundational theories.
+
+
+
+====================================================================================================
+
+PART III. Physical Realization and Empirical Standing
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+11. Admissible Generation Laws: A Consistency Analysis
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The generative present of §6 is fixed by geometry. A natural further hypothesis is that the rate at
+
+which σ advances depends on local physical conditions — in particular, that generation proceeds
+
+faster where matter is denser. Such a law would give the generation parameter physical content
 
 beyond geometry and could in principle imprint new cosmological signatures. This section shows that
 
@@ -301,51 +355,3 @@ therefore globally well defined in a universe with nonlinear structure, while th
 σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
 
 the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
-
-of pressureless matter in single-stream regions, not with pressure-supported components or within
-
-multistream regions.
-
-
-
-11.5 No Intrinsic Cosmological Axis
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic (l,
-
-b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about 370
-
-km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with amplitude
-
-A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration 2020b), roughly
-
-70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of ∇_μσ on the
-
-present hypersurface, if such a projection existed.
-
-
-
-On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
-
-and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
-
-by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
-
-generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
-
-weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
-
-Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
-
-multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
-
-2008).
-
-
-
-CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
-
-large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the

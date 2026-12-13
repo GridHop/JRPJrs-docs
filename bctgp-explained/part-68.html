@@ -1,4 +1,47 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 68 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 68 of 69 · 1,790 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav><main class="source"><div>print(&#x27;       max difference %.1e and %.1e;&#x27; % (ov[&#x27;fol&#x27;], ow[&#x27;fol&#x27;]))</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 68 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 68 of 69 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav><main class="source"><div>for name, pts in ((&#x27;overlap&#x27;, np.array([[0.3, 0.1], [0.55, 0.25]])),</div>
+<div>                  (&#x27;one-way&#x27;, np.array([[0.0, 0.0], [1.2, 0.3]]))):</div>
+<div>    R, E = geometry(pts, dl, scale)</div>
+<div>    M = Mret(pts, dl, scale)</div>
+<div>    r = {&#x27;E&#x27;: E, &#x27;M&#x27;: M, &#x27;R&#x27;: R, &#x27;split&#x27;: np.abs(M - M.T - E).max()}</div>
+<div>    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}</div>
+<div>    T1 = ordered_sums(pts, dl, scale, 64, 0.6)</div>
+<div>    r[&#x27;fol&#x27;] = np.abs(T1 - T0[64]).max()</div>
+<div>    r[&#x27;disc&#x27;] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]</div>
+<div>    cu, cw = realize(E)</div>
+<div>    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)</div>
+<div>    D = np.diag(1 / (4 * sg**2))</div>
+<div>    Mo = M - np.diag(np.diag(M))</div>
+<div>    r[&#x27;C&#x27;] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T</div>
+<div>    r[&#x27;Cfull&#x27;] = Sig + np.diag(sg**2) + M @ D @ M.T</div>
+<div>    r[&#x27;Cord&#x27;] = cov_closed([0, 1], E, Sig, sg)</div>
+<div>    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]</div>
+<div>    dev = {}</div>
+<div>    for chirp in (True, False):</div>
+<div>        F = pointer_states(cu, cw, M, sg, chirp)</div>
+<div>        C = r[&#x27;C&#x27;] if chirp else r[&#x27;Cfull&#x27;]</div>
+<div>        dev[chirp] = max(abs(chi_pointer(F, *n)</div>
+<div>                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))</div>
+<div>                         for n in shifts)</div>
+<div>        if chirp:</div>
+<div>            r[&#x27;seq&#x27;] = max(abs(chi_pointer(F, *n)</div>
+<div>                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))</div>
+<div>                           for n in shifts)</div>
+<div>            rho_p = (F.T @ F.conj()) * dp * dp</div>
+<div>            rho0 = np.zeros((ncut, ncut), complex)</div>
+<div>            rho0[0, 0] = 1</div>
+<div>            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),</div>
+<div>                            cu[1] * qo + cw[1] * po, sg[1])</div>
+<div>            r[&#x27;unread&#x27;] = np.abs(rho_p - rho_s)[:60, :60].max()</div>
+<div>            r[&#x27;trace&#x27;] = np.trace(rho_p).real</div>
+<div>    r[&#x27;dev&#x27;] = dev</div>
+<div>    res[name] = r</div>
+<div>ov, ow = res[&#x27;overlap&#x27;], res[&#x27;one-way&#x27;]</div>
+<div>print(&#x27;   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)&#x27;</div>
+<div>      % (ov[&#x27;split&#x27;], ow[&#x27;split&#x27;]))</div>
+<div>print(&#x27;       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f&#x27;</div>
+<div>      % (ov[&#x27;M&#x27;][0, 1], ov[&#x27;M&#x27;][1, 0], ov[&#x27;M&#x27;][0, 0]))</div>
+<div>print(&#x27;       phase of the time-ordered product, two foliations (relative rapidity 0.6):&#x27;)</div>
+<div>print(&#x27;       max difference %.1e and %.1e;&#x27; % (ov[&#x27;fol&#x27;], ow[&#x27;fol&#x27;]))</div>
 <div>print(&#x27;       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),&#x27;</div>
 <div>      % tuple(ov[&#x27;disc&#x27;]))</div>
 <div>print(&#x27;       %.1e, %.1e (one-way)&#x27; % tuple(ow[&#x27;disc&#x27;]))</div>
@@ -177,33 +220,4 @@
 <div>      % (mu[0] * p_rec_first + mu[1] * p_rot_first))</div>
 <div>&nbsp;</div>
 <div>print(&#x27;Case 3: the same interactions, an offset-coherent observable (H_S = 0)&#x27;)</div>
-<div>psi0 = system_state()</div>
-<div>Ds, chi = packets([-1.6, 1.6], 0.25, [psi0, psi0])</div>
-<div>UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]</div>
-<div>fplus = bump((Ds + 1.6) / 0.25) + bump((Ds - 1.6) / 0.25)</div>
-<div>fplus = fplus / np.sqrt(np.sum(fplus**2) * ds)                # coherent superposition of offsets</div>
-<div>amp_phys = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds</div>
-<div>amp_A = sum(fp * (U[at(4.0)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds</div>
-<div>amp_B = sum(fp * (U[at(taup + D)] @ c) for fp, U, D, c in zip(fplus, UD, Ds, chi)) * ds</div>
-<div>W1, W2 = G1 @ G2, G2 @ G1                       # offset -1.6: record first; +1.6: rotation first</div>
-<div>pred = 0.5 * (1 + np.vdot(W1 @ psi0, W2 @ psi0).real)</div>
-<div>mix = 0.0</div>
-<div>for sgn in (-1, 1):                             # incoherent mixture of the two offsets</div>
-<div>    sel = np.sign(Ds) == sgn</div>
-<div>    ch = chi * sel[:, None] / np.sqrt(np.sum(np.abs(chi[sel])**2) * ds)</div>
-<div>    a_ = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, ch)) * ds</div>
-<div>    mix += 0.5 * np.vdot(a_, a_).real</div>
-<div>print(&#x27;   P(+): clock-neutral %.12f, relative to A %.12f, relative to B %.12f&#x27;</div>
-<div>      % (np.vdot(amp_phys, amp_phys).real, np.vdot(amp_A, amp_A).real, np.vdot(amp_B, amp_B).real))</div>
-<div>print(&#x27;   (1 + Re&lt;W1 psi, W2 psi&gt;)/2 = %.12f; incoherent mixture of offsets gives %.12f&#x27;</div>
-<div>      % (pred, mix))</div>
-<div>&nbsp;</div>
-<div>Output:</div>
-<div>&nbsp;</div>
-<div>Case 1: one record written by an interaction keyed to clock A</div>
-<div>   offsets Delta in [0.06, 1.64]; interaction in A-time [0, 1]</div>
-<div>   P_phys = 0.139627690767   P_A(2.0) = 0.139627690767   P_A(4.0) = 0.139627690767</div>
-<div>   P_B(0.94) = 0.139627690767   P_B(3.0) = 0.139627690767</div>
-<div>   A-time: P_A(-0.5) = 0.000000, P_A(0.0) = 0.000000, P_A(0.5) = 0.153583, P_A(1.0) = 0.139628</div>
-<div>   B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791</div>
-<div>   O is a projector on the sector: max |O^2 - O| = 4.0e-15</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav></body></html>
+<div>psi0 = system_state()</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav></body></html>

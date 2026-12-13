@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 69 (1,793 words)
+Part 17 of 69 (1,797 words)
+
+ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
+
+strictly one-directional. This provides the formal grounding for the claim that GR cannot be
+
+“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
+
+been completed.
+
+
+
+Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
+
+sufficient physical structure to support reproducible signal propagation and dynamical constraints.
+
+This links directly to the signal-based epistemological dimension of CTGP: the observability of
+
+physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
+
+the universe supports the propagation and persistence of the signals required to reveal those
+
+regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
+
+threshold.
+
+
+
+10.4 Pre-Geometric Consistency Principles
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The continuum formalism of Part II is an effective description, and a small set of interpretive
+
+principles governs how its language is to be read across the pre-geometric and emergent regimes.
+
+They are collected here so that each can be cited by name. Together they fix the framework’s
+
+ontological commitments: the metric is emergent, general relativity is effective, and σ is
+
+fundamentally a pre-geometric ordering parameter.
+
+
 
 Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
 
@@ -64,15 +108,17 @@ region: an achronal three-dimensional hypersurface, spacelike wherever τ is dif
 
 cuts across every system at once, not the region occupied by any particular one. The state at a
 
-generation stage is a mathematical object: the Cauchy data on Σ_σ (the induced metric, the extrinsic
+generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
 
-curvature, and the matter fields with their conjugate data, subject to the constraints), a point in
+metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
 
-the constrained phase space of the Einstein–matter system. What exists is the physical configuration
+constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
 
-of fields and matter that this state describes. In pre-geometric contexts, the phrase should be read
+the physical state that these data describe: the configuration of fields and matter, together with
 
-as “the present generation stage Σ_σ.”
+how they are changing. In pre-geometric contexts, the phrase should be read as “the present
+
+generation stage Σ_σ.”
 
 
 
@@ -293,35 +339,3 @@ terminological.
 
 
 Single outcomes. In each branch domain, each measurement has exactly one realized macroscopic
-
-outcome, so (C-d) holds per domain. No stage of any domain contains two outcomes of one measurement:
-
-the stage before a branching contains the measurement in progress and no outcome, and each successor
-
-stage contains one. In standard Everettian quantum mechanics, by contrast, one universal state on
-
-each slice contains all outcomes as decohered components (Wallace 2012).
-
-
-
-Location. Everettian branches are not in different places. They overlap in physical space and are
-
-distinguished as components of one quantum state, separated in configuration space rather than in
-
-spacetime. Branch domains are numerically distinct regions of a branching spacetime (§9.7). A fact
-
-that holds in one domain and fails in another is therefore an absolute fact about each of two
-
-regions, as a fact about one place is not relative to another place. It is not a fact relative to an
-
-observer or to a branch in the sense excluded by (C-d) and by the rejection of relational
-
-interpretations (§10.1; §Q10.4).
-
-
-
-Sharpness. Decoherence suppresses interference gradually. It supplies no exact moment of branching
-
-and no exact count of branches (Wallace 2012), and it does not by itself select or create anything
-
-(§10.1, (Q1)). Branch domains need both a sharp beginning and an exact count, since numerical

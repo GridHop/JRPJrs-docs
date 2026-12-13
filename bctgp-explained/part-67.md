@@ -1,6 +1,100 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 67 of 69 (1,798 words)
+Part 67 of 69 (1,794 words)
+
+qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
+
+edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
+
+
+
+def run_order(order, eigs, mult):
+
+    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
+
+    rho = np.zeros((ncut, ncut), complex)
+
+    rho[0, 0] = 1
+
+    for m in order:
+
+        w_, V_ = eigs[m]
+
+        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
+
+    return np.trace(rho)
+
+
+
+def bin_mult(bins, sg):
+
+    def mb(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        lo, hi = edges[bins[m]], edges[bins[m] + 1]
+
+        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
+
+        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
+
+    return mb
+
+
+
+def bin_probability(rho, eig, b, sgy):
+
+    """probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)"""
+
+    w_, V_ = eig
+
+    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
+
+    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
+
+    return np.trace((V_.conj().T @ rho @ V_) * M).real
+
+
+
+def binned_law(order, eigs, sg, k):
+
+    law = np.zeros((4,) * k)
+
+    for bins in np.ndindex(*law.shape):
+
+        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
+
+    return law
+
+
+
+found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
+
+while found < 4:
+
+    pts = rng.uniform(0, 1.6, size=(3, 2))
+
+    if topo(relation(pts, dl)) is None:
+
+        continue
+
+    R, E = geometry(pts, dl, scale)
+
+    orders = list({tuple(topo(R, rng)) for _ in range(30)})
+
+    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
+
+        continue
+
+    found += 1
+
+    cu, cw = realize(E)
+
+    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
 
     sg = np.array([0.8, 0.9, 1.0])
 
@@ -369,89 +463,3 @@ shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
 sg = np.array([0.8, 0.9])
 
 res = {}
-
-for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
-
-                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
-
-    R, E = geometry(pts, dl, scale)
-
-    M = Mret(pts, dl, scale)
-
-    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
-
-    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
-
-    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
-
-    r['fol'] = np.abs(T1 - T0[64]).max()
-
-    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
-
-    cu, cw = realize(E)
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    D = np.diag(1 / (4 * sg**2))
-
-    Mo = M - np.diag(np.diag(M))
-
-    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
-
-    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
-
-    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-    dev = {}
-
-    for chirp in (True, False):
-
-        F = pointer_states(cu, cw, M, sg, chirp)
-
-        C = r['C'] if chirp else r['Cfull']
-
-        dev[chirp] = max(abs(chi_pointer(F, *n)
-
-                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
-
-                         for n in shifts)
-
-        if chirp:
-
-            r['seq'] = max(abs(chi_pointer(F, *n)
-
-                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
-
-                           for n in shifts)
-
-            rho_p = (F.T @ F.conj()) * dp * dp
-
-            rho0 = np.zeros((ncut, ncut), complex)
-
-            rho0[0, 0] = 1
-
-            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
-
-                            cu[1] * qo + cw[1] * po, sg[1])
-
-            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
-
-            r['trace'] = np.trace(rho_p).real
-
-    r['dev'] = dev
-
-    res[name] = r
-
-ov, ow = res['overlap'], res['one-way']
-
-print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
-
-      % (ov['split'], ow['split']))
-
-print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
-
-      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
-
-print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')

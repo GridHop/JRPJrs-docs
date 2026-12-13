@@ -1,6 +1,98 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 58 of 69 (1,789 words)
+Part 58 of 69 (1,797 words)
+
+    localization. Physical Review A, 39, 2277–2289.
+
+
+
+Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
+
+
+
+Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
+
+    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
+
+
+
+Placek, T., & Belnap, N. (2012). Indeterminism is a modal notion: Branching spacetimes and Earman’s
+
+    pruning. Synthese, 187.
+
+
+
+Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
+
+    Astronomy & Astrophysics, 641, A1.
+
+
+
+Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
+
+    Astrophysics, 641, A6.
+
+
+
+Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
+
+    Astronomy & Astrophysics, 641, A7.
+
+
+
+Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
+
+    quantum field theory. Physical Review D, 105, 065003.
+
+
+
+Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
+
+    Aristotelian Society, 113, 321–363.
+
+
+
+Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
+
+
+
+Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
+
+    Communications, 6, 7913.
+
+
+
+Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
+
+
+
+Rickles, D. (2016). Philosophy of Physics. Polity Press.
+
+
+
+Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
+
+    Physical Review D, 61, 024002.
+
+
+
+Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
+
+    Astronomical Journal, 116, 1009–1038.
+
+
+
+Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
+
+    relativity. Philosophy of Science, 33(4), 341–344.
+
+
+
+Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
+
+
+
+Saunders, S. (2010). Chance in the Everett interpretation. In S. Saunders, J. Barrett, A. Kent, & D.
 
     Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
 
@@ -421,67 +513,3 @@ Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacet
 smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
 
 spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
-
-two smooth Cauchy foliations can be smoothly deformed into each other.
-
-
-
-B.2 Application to CTGP
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
-
-present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
-
-This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
-
-reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
-
-ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
-
-progressive generation of spacetime structure: at stage σ, only the present slice exists; the
-
-hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
-
-while mathematically definable within the full spacetime manifold, are not part of the generated
-
-domain.
-
-
-
-The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
-
-smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
-
-functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
-
-matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
-
-cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
-
-object introduced by CTGP; it is a distinguished time function that general relativity already
-
-provides.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix C. Vulnerability Assessment
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
-
-respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
-
-developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
-
-
-
-After these responses, the residual severity of each vulnerability is as follows. The foliation

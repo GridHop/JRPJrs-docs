@@ -1,6 +1,82 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 63 (1,788 words)
+Part 30 of 63 (1,790 words)
+
+present, and future times exist simultaneously, which would identify distinct times with one time.
+
+In its standard sense, it holds that entities and events located at different times exist
+
+tenselessly, each at its own time, and their equal ontological status does not make those times
+
+simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
+
+different times into one. It is that CTGP denies that past and future stages exist alongside the
+
+present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
+
+longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
+
+properties, and the future becomes actual only through generation. This ontological question is
+
+distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
+
+tense, and of how objects persist through time.
+
+
+
+Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
+
+the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
+
+§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
+
+constraint, and the generability commitment that presentism makes and eternalism does not (Parts
+
+I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
+
+consistent, precisely specified, and costs nothing empirically.
+
+
+
+====================================================================================================
+
+PART VII. A Concrete Single-Outcome Model
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q6. Three Particles on a Ring: Kinematics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q6.1 The Model
+
+~~~~~~~~~~~~~~
+
+
+
+Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
+
+at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
+
+the global translation is
+
+
+
+        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
+
+
+
+H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
+
+only the separations b−a, c−a, and c−b are physical.
+
+
 
 Q6.2 Frames and Frame Changes
 
@@ -325,71 +401,5 @@ rank-one projector
 
 
         P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
-
-
-
-With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
-
-e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
-
-therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
-
-⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
-
-above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
-
-final states are the ray [|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
-
-
-
-In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
-
-A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
-
-
-
-Q8.3 Generic Parameters
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-For finite width, the situation divides as follows.
-
-
-
-    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
-
-    The numerical check (Appendix B, item 11) takes a random present state and two different three-
-
-    stage histories, reconstructs the unique initial state for each, and confirms that both
-
-    histories end in the given present state with nonzero probability.
-
-
-
-    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
-
-    from one random initial state at the generic parameter values of §8.4, no two distinct histories
-
-    end in exactly the same present ray. This is evidence that fixed-initial-state coincidences are
-
-    non-generic, not a proof.
-
-
-
-    (iii) Near-coincidences occur. The largest overlap between the present states of two distinct
-
-    histories in that sample is 0.985, so by Proposition 5.19(iv) no measurement on the present
-
-    state distinguishes them with error probability below 0.414. Distinct histories can thus be
-
-    observationally nearly indistinguishable even when their present states are not equal.
-
-
-
-Q8.4 Numerical Verification
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

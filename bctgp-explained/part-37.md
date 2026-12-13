@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 69 (1,790 words)
+Part 37 of 69 (1,800 words)
+
+where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
+
+Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
+
+squared norm of the unnormalized vector shown. □
+
+
+
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
+
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
+
+k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
+
+
+
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
+
+
+
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
+
+state, which is right-continuous.
+
+
+
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
+
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
+
+a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
+
+admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
+
+Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
+
+Because p_t is a density, an individual record has probability zero. Admissibility means positive
+
+density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
+
+is not in general the same as membership in the topological support of the law. Throughout,
+
+“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
+
+operator is invertible, so every record has positive density. In particular, records with an event
+
+exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
 
 almost surely has no point at t. Such records are admitted so that the profile at time t is defined
 
@@ -259,57 +307,3 @@ freedom. □
 
 
 The linear order of stages, and the order of events within a history, are therefore the same in
-
-every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
-
-superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
-
-should be stated plainly. The ordering is preserved because the stage or time index is a parameter
-
-on which frame changes do not act. That is an assumption of the class of models, not a derivation of
-
-definite order from more basic principles. Whether a definite order can be maintained when the
-
-reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
-
-
-
-Q10.2 Generability
-
-~~~~~~~~~~~~~~~~~~
-
-
-
-The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
-
-next state and event from the present state alone. They use no data from later stages, no final-
-
-state condition, and no global self-consistency condition, so the model is generable in exactly the
-
-sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
-
-present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
-
-on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
-
-every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
-
-explicitly allows.
-
-
-
-Q10.3 Open Future and Asymmetry
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
-
-about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
-
-probabilities over possible events; after it there is one realized event and its Had-property. This
-
-matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
-
-than merely unknown. Under Postulate 6 the same holds: the branch domains for the alternatives of a

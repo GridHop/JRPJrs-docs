@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 6 (1,788 words)
+Part 01 of 6 (1,783 words)
 
 MORE INFO
 
@@ -94,9 +94,11 @@ of an event is not the event, and a spacetime diagram containing an event is not
 
 occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) is a formal
 
-representation of the present world’s history, laid out as if earlier stages coexisted so that
+representation of the present world’s history (here “world” means the universe as a whole,
 
-ordinary tensed reasoning can be applied, and not a collection of past states that continue to exist
+everything that exists, not the Earth), laid out as if earlier stages coexisted so that ordinary
+
+tensed reasoning can be applied, and not a collection of past states that continue to exist
 
 alongside the present. The signal-based epistemology makes the parallel point about knowledge: the
 
@@ -395,5 +397,3 @@ be distinguished:
   system.
 
 
-
-A person who does not know something because they have not looked is in a different condition from a

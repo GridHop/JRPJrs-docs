@@ -1,6 +1,100 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 59 of 63 (1,784 words)
+Part 59 of 63 (1,795 words)
+
+print(f"    unsharp Lueders Charlie: P = {s50['luders'][0]:.6f}; shifts "
+
+      f"{s50['luders'][1]:.6f}, {s50['luders'][2]:.6f}")
+
+print(f"    cutoff 40 vs 50: max change = "
+
+      f"{max(abs(s40[k][i] - s50[k][i]) for k in s40 for i in range(3)):.1e}")
+
+
+
+# ---- 18. Gaussian collapse of a smeared field at C (Weyl-diagonal): same three-region test
+
+def gauss_test(nc=40, lamA=0.9, lamB=0.7, kick=1.5, sig=0.6, p_hit=1.0, dy=0.02):
+
+    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
+
+    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
+
+    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
+
+    v0 = np.zeros(nc*nc, complex); v0[0] = 1
+
+    def fn(Hm, f):
+
+        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
+
+    wC, VC = np.linalg.eigh(phC); ys = np.arange(-10, 10 + dy/2, dy)
+
+    KB1 = 1j*fn(phB, lambda x: np.sin(lamB*x))
+
+    def bob(KA):
+
+        pb = 0.0
+
+        for Ka in KA:
+
+            w = VC.conj().T @ (Ka @ v0)
+
+            if p_hit < 1: pb += (1 - p_hit)*np.linalg.norm(KB1 @ (VC @ w))**2
+
+            for y in ys:
+
+                k = (2*np.pi*sig**2)**-0.25*np.exp(-(wC - y)**2/(4*sig**2))
+
+                pb += p_hit*dy*np.linalg.norm(KB1 @ (VC @ (k*w)))**2
+
+        return pb
+
+    detA = [fn(phA, lambda x: np.cos(lamA*x)), 1j*fn(phA, lambda x: np.sin(lamA*x))]
+
+    base = bob([np.eye(nc*nc)])
+
+    ana = 0.5 - 0.5*np.exp(-lamB**2)*((1 - p_hit) + p_hit*np.exp(-lamB**2/(2*sig**2)))
+
+    shifts = (bob(detA) - base, bob([fn(phA, lambda x: np.exp(1j*kick*x))]) - base)
+
+    return base, ana, shifts
+
+for ph in (1.0, 0.4):
+
+    b_, a_, sh = gauss_test(p_hit=ph)
+
+    print(f"18. Gaussian collapse at C (hit probability {ph}): P = {b_:.10f} "
+
+          f"(analytic {a_:.10f});")
+
+    print(f"    shifts under Alice's detector / kick: {sh[0]:.1e}, {sh[1]:.1e}")
+
+import sys, scipy
+
+print(f"Environment: Python {sys.version.split()[0]}, NumPy {np.__version__}, "
+
+      f"SciPy {scipy.__version__}")
+
+print("Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); "
+
+      "2026 (items 14-15)")
+
+
+
+Output:
+
+
+
+1. reductions unitary; V_AB = explicit permutation: True
+
+   groupoid law V_BC V_AB = V_AC: True
+
+2. instrument complete: True | all generators G-invariant: True
+
+3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
+
+4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17
 
    max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
 
@@ -327,37 +421,3 @@ causally separated. Third, for the gapless pointers of Proposition 13.31, the re
 propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
 
 integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
-
-the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
-
-state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
-
-smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
-
-
-
-Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
-
-Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
-
-Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
-
-for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
-
-A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
-
-Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
-
-= 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
-
-((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
-
-and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
-
-0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
-
-scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
-
-boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
-
-uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),

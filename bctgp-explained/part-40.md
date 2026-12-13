@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 40 of 69 (1,790 words)
+Part 40 of 69 (1,797 words)
+
+The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,
+
+g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
+
+p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
+
+
+
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
+
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
+
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
+
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
+
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
+
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
+
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
+
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
+
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
+
+they are.
+
+
+
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
+
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
+
+contains points at which T > a.
+
+
+
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
+
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
+
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
+
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
 
 its points, and extend it to the past to an inextendible causal curve. Because T is strictly
 
@@ -261,55 +307,3 @@ ontologically privileged. What Corollary 13.5 shows is that privileging one foli
 invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
 
 interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological
-
-reading of description orbits.
-
-
-
-The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
-
-arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
-
-assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
-
-instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
-
-But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
-
-commute, the two orders assign history measures that differ by total-variation distance 0.165.
-
-
-
-Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
-
-statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
-
-designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
-
-spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
-
-relevant causal order. For idealized point-like slots it is. For extended regions, however, the
-
-transitive closure of “overlaps the causal future of” can relate two regions that are in fact
-
-spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
-
-1993). A relativistic version of the theorem therefore needs a measurement framework in which
-
-operations localized in regions respect relativistic causality; frameworks of this kind exist in
-
-algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
-
-theorem is an analogue of the relativistic result, not that result itself.
-
-
-
-The relativistic target can now be stated precisely.
-
-
-
-Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
-
-outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
-
-completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized

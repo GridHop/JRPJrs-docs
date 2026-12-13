@@ -1,6 +1,28 @@
 # Info
 
-Part 12 of 24 (1,798 words)
+Part 12 of 24 (1,796 words)
+
+This isn’t fatal—it just means “unified” needs more precision to avoid becoming a “you know it when
+
+you see it” standard.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+2. The anchoring claim is strong but potentially unfalsifiable
+
+----------------------------------------------------------------------------------------------------
+
+
+
+“Consciousness is anchored to the physical process as long as it remains functional *for that form*”
+
+is doing a lot of boundary-maintenance work with “for that form.”
+
+
+
+• If someone’s brain is gradually replaced neuron-by-neuron with functional equivalents (Ship of
 
   Theseus for brains), does consciousness stay anchored? Probably yes under your framework, but then
 
@@ -691,57 +713,5 @@ Your sense of “I am still me” exists because:
 • memories are redundantly encoded
 
 • noise washes out microscopic differences
-
-
-
-You are not a delicate quantum snowflake.
-
-
-
-You’re a robust classical pattern that survives turbulence.
-
-
-
-That robustness is the self.
-
-
-
-1. Why quantum weirdness would ruin subjectivity
-
-
-
-Let’s imagine the opposite world:
-
-
-
-• neural states stay in superposition
-
-• perceptions remain entangled
-
-• decisions don’t resolve
-
-
-
-What would experience be like?
-
-
-
-Not mystical.
-
-
-
-Not enlightened.
-
-
-
-More like:
-
-
-
-• indecision without awareness
-
-• perceptions that never finish loading
-
-• memories that don’t know they’re memories
 
 

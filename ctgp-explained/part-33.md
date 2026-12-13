@@ -1,6 +1,88 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 63 (1,788 words)
+Part 33 of 63 (1,790 words)
+
+reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
+
+
+
+Q10.2 Generability
+
+~~~~~~~~~~~~~~~~~~
+
+
+
+The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
+
+next state and event from the present state alone. They use no data from later stages, no final-
+
+state condition, and no global self-consistency condition, so the model is generable in exactly the
+
+sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
+
+present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
+
+on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
+
+every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
+
+explicitly allows.
+
+
+
+Q10.3 Open Future and Asymmetry
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
+
+about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
+
+probabilities over possible events; after it there is one realized event and its Had-property. This
+
+matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
+
+than merely unknown.
+
+
+
+Q10.4 No Relative Facts
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem
+
+5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and
+
+relational quantities, which CTGP does not reject (§2.3).
+
+
+
+====================================================================================================
+
+PART VIII. Evaluation
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q11. What CTGP Adds Beyond QRF Covariance
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive
+
+constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached
+
+historical truth profile. It does. The test of whether a commitment adds content is whether it
 
 excludes some model that satisfies everything else. Each of the following commitments passes that
 
@@ -281,47 +363,3 @@ multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2
 the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
 
 projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
-
-unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
-
-3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
-
-have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
-
-y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
-
-state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
-
-by λ/6. □
-
-
-
-The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
-
-parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
-
-at the same present ray with nonzero probability, and the next-event distributions differ in total
-
-variation by 0.1000 = λ/6.
-
-
-
-Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
-
-law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
-
-admissible present physical states, whether the comparison is made across initial conditions or with
-
-the initial condition held fixed. It could be made generable only by adding a record variable, such
-
-as a bit registering whether the first event was on the pair (A, B), to the present physical state.
-
-CTGP permits such an enlargement only if the variable is physically instantiated on the present
-
-stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
-
-physical ontology, not a forward formulation of the original one. In this sense generability does
-
-independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
-
-The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any

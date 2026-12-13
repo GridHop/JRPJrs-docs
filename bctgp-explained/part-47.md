@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 47 of 69 (1,788 words)
+Part 47 of 69 (1,790 words)
+
+of §13.6. The candidate is stated for this class only. For other spacetimes with regular
+
+cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
+
+
+
+    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
+
+    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
+
+    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
+
+    every collapse region lies in the spacetime.
+
+
+
+    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
+
+    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
+
+    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
+
+    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
+
+    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
+
+    from the big bang and the support lies within a normal neighborhood of the worldline in every
+
+    level set it meets, that is, inside the injectivity radius of those level sets, which is
+
+    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
+
+    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
+
+    can fail to be smooth at cut points, which this choice excludes.
+
+
+
+    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
+
+    zero.
+
+
+
+    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
+
+    13.12).
+
+
+
+The parameters are λ, τ, ℓ, σ, c, and t_0.
+
+
+
+Proposition 13.28 (Properties of the candidate extension).
+
+
+
+    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
 
     normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
 
@@ -213,53 +273,3 @@ statistics can then depend on that order, as in Proposition 13.23. In the realiz
 orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
 
 statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
-
-event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
-
-violation. By part (e), no unconditioned statistic of other operations reveals the order of law
-
-collapses among themselves, so whether these correlations induce operationally detectable signatures
-
-requires an explicit account of how collapse outcomes are recorded in accessible observables. The
-
-candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
-
-and the order effects for interfering interventions described under the second limit; neither has
-
-yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
-
-different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
-
-frame; a covariant formulation with additional background structure, here the cosmological time,
-
-which is covariant under all isometries but not Lorentz-invariant on scales where that structure
-
-matters; preferred-frame effects, which are physical consequences of such structure that single out
-
-the background frame, such as the energy–momentum injection of part (e), and which amount to
-
-measurable Lorentz violation only once an operational prediction for them is given; and superluminal
-
-signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
-
-structure and satisfies operational no-signaling for the class of interventions covered by
-
-Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
-
-arbitrary admissible interventions is open, and so is the quantitative question whether its
-
-preferred-frame effects are experimentally viable.
-
-
-
-Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
-
-Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
-
-per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
-
-the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
-
-this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
-
-momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the

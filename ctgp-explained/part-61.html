@@ -1,4 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 61 of 63 · 1,789 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>        C = C + np.outer(e, e) / (4 * sg[m]**2)</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 61 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 61 of 63 · 1,794 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav><main class="source"><div>    s = -1 + np.outer(z + 1, gn + 1) / 2</div>
+<div>    return (z + 1) / 2 * (beta(s) @ gw)</div>
+<div>&nbsp;</div>
+<div>def Sfun(dd):</div>
+<div>    &quot;&quot;&quot;int int beta(z) beta(z&#x27;) sgn(z - z&#x27; + dd); exactly +-1 for disjoint supports&quot;&quot;&quot;</div>
+<div>    if dd &gt;= 2:</div>
+<div>        return 1.0</div>
+<div>    if dd &lt;= -2:</div>
+<div>        return -1.0</div>
+<div>    if dd &lt; 0:</div>
+<div>        return -Sfun(-dd)</div>
+<div>    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))</div>
+<div>&nbsp;</div>
+<div>def relation(pts, dl):</div>
+<div>    &quot;&quot;&quot;R[i, j]: region j meets the causal future of region i&quot;&quot;&quot;</div>
+<div>    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]</div>
+<div>    R = (u[None, :] - u[:, None] &gt; -2 * dl) &amp; (v[None, :] - v[:, None] &gt; -2 * dl)</div>
+<div>    np.fill_diagonal(R, False)</div>
+<div>    return R</div>
+<div>&nbsp;</div>
+<div>def geometry(pts, dl, scale):</div>
+<div>    &quot;&quot;&quot;relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4&quot;&quot;&quot;</div>
+<div>    n = len(pts)</div>
+<div>    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]</div>
+<div>    E = np.zeros((n, n))</div>
+<div>    for i in range(n):</div>
+<div>        for j in range(i + 1, n):</div>
+<div>            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))</div>
+<div>            E[i, j], E[j, i] = val, -val</div>
+<div>    return relation(pts, dl), E</div>
+<div>&nbsp;</div>
+<div>def topo(R, rng=None):</div>
+<div>    &quot;&quot;&quot;a linear extension of R (random if rng is given); None if R has a cycle&quot;&quot;&quot;</div>
+<div>    n = len(R)</div>
+<div>    indeg = R.sum(0).astype(int)</div>
+<div>    order, avail = [], [i for i in range(n) if indeg[i] == 0]</div>
+<div>    while avail:</div>
+<div>        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)</div>
+<div>        order.append(k)</div>
+<div>        for j in np.nonzero(R[k])[0]:</div>
+<div>            indeg[j] -= 1</div>
+<div>            if indeg[j] == 0:</div>
+<div>                avail.append(j)</div>
+<div>    return order if len(order) == n else None</div>
+<div>&nbsp;</div>
+<div>def cov_closed(order, E, Sig, sg):</div>
+<div>    &quot;&quot;&quot;outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses&quot;&quot;&quot;</div>
+<div>    C = Sig + np.diag(sg**2)</div>
+<div>    for pos, m in enumerate(order):</div>
+<div>        e = np.zeros(len(order))</div>
+<div>        for m2 in order[pos + 1:]:</div>
+<div>            e[m2] = E[m2, m]</div>
+<div>        C = C + np.outer(e, e) / (4 * sg[m]**2)</div>
 <div>    return C</div>
 <div>&nbsp;</div>
 <div>def absE(E):</div>
@@ -195,44 +247,4 @@
 <div>                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]</div>
 <div>            rho = sum(k @ rho @ k.conj().T for k in K)</div>
 <div>        if luders:</div>
-<div>            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,</div>
-<div>                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]</div>
-<div>            rho = sum(k @ rho @ k.conj().T for k in K)</div>
-<div>        else:</div>
-<div>            rho = dephase(rho, phis[1], 0.8)</div>
-<div>        rho = dephase(rho, phis[2], 0.9)</div>
-<div>        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])</div>
-<div>&nbsp;</div>
-<div>    base = target_law(None, False)</div>
-<div>    dk = np.abs(target_law(&#x27;kick&#x27;, False) - base).max()</div>
-<div>    dc = np.abs(target_law(&#x27;collapse&#x27;, False) - base).max()</div>
-<div>    lb = target_law(None, True)</div>
-<div>    dlk = np.abs(target_law(&#x27;kick&#x27;, True) - lb).max()</div>
-<div>    print(&#x27;       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,&#x27; % (nc, dk))</div>
-<div>    dlj = np.abs(target_law(&#x27;luders&#x27;, False) - base).max()</div>
-<div>    print(&#x27;       by a collapse at j %.1e; target law sums to %.12f&#x27; % (dc, base.sum()))</div>
-<div>    print(&#x27;       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e&#x27; % dlj)</div>
-<div>    print(&#x27;       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f&#x27;</div>
-<div>          % dlk)</div>
-<div>&nbsp;</div>
-<div>print(&#x27;C4. Gapless pointer realization of the collapses (Proposition 13.31)&#x27;)</div>
-<div># Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the</div>
-<div># density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded</div>
-<div># part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.</div>
-<div>&nbsp;</div>
-<div>def Mret(pts, dl, scale):</div>
-<div>    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]</div>
-<div>    n = len(pts)</div>
-<div>    M = np.zeros((n, n))</div>
-<div>    for k in range(n):</div>
-<div>        for l in range(n):</div>
-<div>            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))</div>
-<div>                                        * (1 + Sfun((v[k] - v[l]) / dl)))</div>
-<div>    return M</div>
-<div>&nbsp;</div>
-<div>def ordered_sums(pts, dl, scale, nn, eta):</div>
-<div>    &quot;&quot;&quot;sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time</div>
-<div>    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings&quot;&quot;&quot;</div>
-<div>    z, wz = np.polynomial.legendre.leggauss(nn)</div>
-<div>    Zu, Zv = np.meshgrid(z, z, indexing=&#x27;ij&#x27;)</div>
-<div>    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>
+<div>            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-61.md">Raw Markdown</a><a href="part-60.html">Previous part</a><a href="part-62.html">Next part</a></nav></body></html>

@@ -1,3 +1,37 @@
+\* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
+
+Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
+
+6. One reality, many information channels
+
+Observers differ in location, senses, history, computational capacity, causal access, and interpretive models. Consequently, they may possess different information about the same reality.
+
+This does not require separate realities for separate observers. Differences in perception and belief can arise from differences in evidence, processing, and interpretation.
+
+The position is neither naive realism nor the claim that everything is subjective: reality can be observer-independent while access to it remains perspectival and limited.
+
+7. Coherence versus contact
+
+A coherent model is internally consistent; an empirically successful model also makes contact with reality through observation, prediction, and testing.
+
+Coherence alone does not establish truth. A logically consistent explanation can be wrong if its claims fail to correspond to the world.
+
+The signal-based framework also describes useful explanations as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
+
+Knowledge, on this approach, is not possession of a complete picture of reality. It is a sufficiently confirmed understanding developed through reliable interactions with available evidence.
+
+Science accordingly involves constructing, testing, and improving models rather than merely accumulating descriptions.
+
+8. Reality exceeds our models
+
+If reality were identical to an observer’s current model, discovery and error would lose their ordinary distinction. Reality can surprise us precisely because our representations can be incomplete or mistaken.
+
+Consider the progression:
+
+causal access → information → representation → reconstruction → identity
+
+None of these transitions is automatic.
+
 Detecting a star does not mean describing it completely. Describing something does not mean physically reproducing it. Reproducing information about a person does not, by itself, establish that the person has been reproduced as the same individual.
 
 The distinction between representation and instantiation is essential.
@@ -104,13 +138,13 @@ A completed causal sequence can be reconstructed retrospectively even when no ea
 
 Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
 
-There may still be a determinate fact about what happened, even if no observer can reconstruct it.
+There is still a determinate fact about what happened, even if no observer can reconstruct it.
 
 The signal-based epistemology allows this distinction:
 
 \* Causal completeness does not entail epistemic completeness.  
 \* Intelligibility does not guarantee reconstructibility.  
-\* A lawful reality can be informationally lossy.
+\* A lawful reality can be lossy in its physical records.
 
 Even where information survives, a further limitation arises: an observer modeling the universe is itself part of the universe.
 
@@ -175,26 +209,4 @@ possible future ≠ existing future
 Yet a representation of a possible future can be part of present causal reality.
 
 Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
-
-The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
-
-A photograph of a fire and a plan to start a fire may represent similar events while functioning very differently.
-
-PART IV. Personal Identity
-
-18. Identity as one’s own causal continuity
-
-One candidate account of personal identity emphasizes the continuity of an individual’s mind. A more basic account locates identity in the individual’s own causal continuity.
-
-This does not require retaining the same atoms, bodily configuration, or mental contents throughout life.
-
-Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual.
-
-The proposed criterion is:
-
-Personal identity consists in one’s own causal continuity, rather than persistence of a particular material configuration or particular psychological contents.
-
-Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate personal identity. Neither does amnesia severe enough to leave someone with an entirely new personality: the same individual continues, even though much of what shaped them and made their characteristics recognizably their own may be lost.
-
-The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
 

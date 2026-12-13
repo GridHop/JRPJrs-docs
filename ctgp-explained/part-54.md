@@ -1,6 +1,66 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 54 of 63 (1,799 words)
+Part 54 of 63 (1,792 words)
+
+• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+
+  represents the past. This maps onto empirical findings about memory reconsolidation.
+
+
+
+Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+
+state is the one being experienced rather than another or all of them at once. Posed as a request
+
+for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
+
+is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+
+Assigning experiences to temporal parts establishes that each part has its experience; it is less
+
+clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+
+going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
+
+additional ontological fact: only the generatively active state is presently real and presently
+
+undergoing physical realization. Earlier states were experienced when they were present and are not
+
+experienced now, because they no longer exist; later states are not yet experienced, because they
+
+have not been generated.
+
+
+
+CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+
+grained experience. Because many internal processes leave limited or non-redundant causal traces,
+
+the detailed structure of subjective experience is often underdetermined by publicly accessible
+
+data. This follows directly from the limited persistence and recoverability of causal encodings,
+
+rather than from any non-physical property of consciousness.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+
+proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+
+as the physical bridge from microphysics to determinate experience. The mechanism works in three
+
+stages:
+
+
 
 First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
 
@@ -295,61 +355,3 @@ structural relations but include the local physical character of the event itsel
 This position aligns with Russellian monism, which holds that physics describes relational structure
 
 while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
-
-following ontological claim: physical events possess intrinsic properties that ground both causal
-
-powers and qualitative character. Physics describes the structural relations between these events,
-
-while the intrinsic properties provide the ontological substrate of experience.
-
-
-
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
-
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
-
-functionally — by what a system does — and is therefore settled by functional duplication.
-
-Qualitative character is not specified functionally, and no argument from task performance
-
-establishes it. A system may satisfy the first set of conditions completely while the second remains
-
-an open question.
-
-
-
-The argument against strong functionalism does not depend on the representation/instantiation
-
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
-
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
-
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
-
-substrate of either system, and it is unaffected by any question about what a simulating machine
-
-instantiates.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-Three further claims should be kept apart here. The first is what the criterion denies: a system
-
-that represents another system's experience does not thereby have that experience. Experience is
-
-here understood to involve subject-relative registration — there being someone for whom the content
-
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
-
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is

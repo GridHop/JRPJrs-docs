@@ -1,6 +1,110 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 61 of 63 (1,789 words)
+Part 61 of 63 (1,794 words)
+
+    s = -1 + np.outer(z + 1, gn + 1) / 2
+
+    return (z + 1) / 2 * (beta(s) @ gw)
+
+
+
+def Sfun(dd):
+
+    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
+
+    if dd >= 2:
+
+        return 1.0
+
+    if dd <= -2:
+
+        return -1.0
+
+    if dd < 0:
+
+        return -Sfun(-dd)
+
+    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
+
+
+
+def relation(pts, dl):
+
+    """R[i, j]: region j meets the causal future of region i"""
+
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+
+    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
+
+    np.fill_diagonal(R, False)
+
+    return R
+
+
+
+def geometry(pts, dl, scale):
+
+    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
+
+    n = len(pts)
+
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+
+    E = np.zeros((n, n))
+
+    for i in range(n):
+
+        for j in range(i + 1, n):
+
+            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
+
+            E[i, j], E[j, i] = val, -val
+
+    return relation(pts, dl), E
+
+
+
+def topo(R, rng=None):
+
+    """a linear extension of R (random if rng is given); None if R has a cycle"""
+
+    n = len(R)
+
+    indeg = R.sum(0).astype(int)
+
+    order, avail = [], [i for i in range(n) if indeg[i] == 0]
+
+    while avail:
+
+        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
+
+        order.append(k)
+
+        for j in np.nonzero(R[k])[0]:
+
+            indeg[j] -= 1
+
+            if indeg[j] == 0:
+
+                avail.append(j)
+
+    return order if len(order) == n else None
+
+
+
+def cov_closed(order, E, Sig, sg):
+
+    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
+
+    C = Sig + np.diag(sg**2)
+
+    for pos, m in enumerate(order):
+
+        e = np.zeros(len(order))
+
+        for m2 in order[pos + 1:]:
+
+            e[m2] = E[m2, m]
 
         C = C + np.outer(e, e) / (4 * sg[m]**2)
 
@@ -397,83 +501,3 @@ for nc in (36, 44):
         if luders:
 
             K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,
-
-                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]
-
-            rho = sum(k @ rho @ k.conj().T for k in K)
-
-        else:
-
-            rho = dephase(rho, phis[1], 0.8)
-
-        rho = dephase(rho, phis[2], 0.9)
-
-        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])
-
-
-
-    base = target_law(None, False)
-
-    dk = np.abs(target_law('kick', False) - base).max()
-
-    dc = np.abs(target_law('collapse', False) - base).max()
-
-    lb = target_law(None, True)
-
-    dlk = np.abs(target_law('kick', True) - lb).max()
-
-    print('       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,' % (nc, dk))
-
-    dlj = np.abs(target_law('luders', False) - base).max()
-
-    print('       by a collapse at j %.1e; target law sums to %.12f' % (dc, base.sum()))
-
-    print('       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e' % dlj)
-
-    print('       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f'
-
-          % dlk)
-
-
-
-print('C4. Gapless pointer realization of the collapses (Proposition 13.31)')
-
-# Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the
-
-# density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded
-
-# part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.
-
-
-
-def Mret(pts, dl, scale):
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    n = len(pts)
-
-    M = np.zeros((n, n))
-
-    for k in range(n):
-
-        for l in range(n):
-
-            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))
-
-                                        * (1 + Sfun((v[k] - v[l]) / dl)))
-
-    return M
-
-
-
-def ordered_sums(pts, dl, scale, nn, eta):
-
-    """sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time
-
-    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings"""
-
-    z, wz = np.polynomial.legendre.leggauss(nn)
-
-    Zu, Zv = np.meshgrid(z, z, indexing='ij')
-
-    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()

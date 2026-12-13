@@ -2,6 +2,32 @@
 
 Part 17 of 24 (1,798 words)
 
+not been disproved, whether it ‘can or can’t’ be ‘timely testable’, science does not rule it out,
+
+even if it is speculative at best”, correct?
+
+
+
+Science leaves room for stuff that fits the math and doesn’t break what we’ve already observed, even
+
+if we can’t test it yet—or maybe ever.
+
+
+
+Here are solid examples:
+
+
+
+Physics & Cosmology:
+
+
+
+∙ Dark matter candidates (like WIMPs or axions before direct detection attempts) — the math works,
+
+galaxies spin weird without it, but we hadn’t seen the particles themselves
+
+
+
 ∙ Other universes in multiverse models — some versions pop out of inflation theory or quantum
 
 mechanics, math checks out, but you can’t exactly hop over and visit
@@ -349,17 +375,3 @@ cortex and motor pathways (with selection/execution outcomes looping back to inf
 computation/evaluation). Self-agency is the feeling and function of being the author of your
 
 actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a
-
-sense of control and a feedback loop for adjusting on the fly.
-
-
-
-Even though everything here is caused by prior brain states, biology, memories, and limits on what
-
-we know, agency still feels genuine because your actions come from internal computation and self-
-
-referential processing rather than just straight stimulus-response. It’s like the system generates
-
-directives through its own ongoing internal dynamics instead of being a puppet. This fits best with
-
-“compatibilism: free will exists when you act according to your own internal decision-making, even

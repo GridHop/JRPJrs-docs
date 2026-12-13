@@ -1,6 +1,58 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 63 (1,797 words)
+Part 25 of 63 (1,796 words)
+
+subsystems relative to that frame, and changes of quantum reference frame are compositions of one
+
+reduction map with the inverse of another. This construction reproduces the frame changes of
+
+Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
+
+transformations are canonically defined on the invariant sector. Related ideas appear in the
+
+literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
+
+Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
+
+
+
+Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
+
+facts” to consider; they are changes of description of one invariant state, which is the reading
+
+CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
+
+itself, so a law written in absolute, non-relational terms is not well defined on physical states.
+
+This constraint does substantive work in §7.4.
+
+
+
+Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
+
+instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
+
+by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
+
+outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
+
+continuous time, the corresponding object is a piecewise-deterministic jump process: the state
+
+changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
+
+average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
+
+Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
+
+
+
+Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
 
 function by a Gaussian of fixed width centered at a random point, with the center drawn according to
 
@@ -347,61 +399,3 @@ The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys
 Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
 
 is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
-
-the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
-
-the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
-
-not restrict what a single frame can say. It restricts the relation between what different frames
-
-say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
-
-the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
-
-laws, and §8 shows numerically that violating it produces a different world.
-
-
-
-Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
-
-any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
-
-Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
-
-framework, not an independent finding. The substantive assumption is that the universe is closed, so
-
-that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
-
-preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
-
-consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q4. Dynamics, Ontology, and the Complete State
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q4.1 The Generative Law
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
-
-denoting the successor of σ. The discrete index is used in Part VI because every statement about it
-
-can be proved by finite induction; §9 gives the continuous-time form and states how the two are
-
-related.
-
-
-
-Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
-
-unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument

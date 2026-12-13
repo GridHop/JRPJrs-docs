@@ -1,6 +1,34 @@
 # More Info
 
-Part 04 of 6 (1,800 words)
+Part 04 of 6 (1,799 words)
+
+Imagine a technology that produces a second human with the same genome, brain structure, synaptic
+
+strengths, relevant molecular states, memories, and personality. The duplicate wakes sincerely
+
+believing “I am me, and I remember everything that happened.” There are now two physically distinct
+
+causal continuations. A copied memory can preserve information about someone’s history without
+
+transferring that person’s numerical identity:
+
+
+
+    same information ≠ same history ≠ same individual
+
+
+
+A history can be copied without the historical individual being copied. More precisely, a person’s
+
+present state can be reproduced without the history that produced it being reproduced as the same
+
+history. The duplicate is not thereby “fake.” It would be a fully real conscious individual whose
+
+present state happens to encode another person’s history. Its sincere belief that it remembers
+
+living that history is mistaken, which shows that sincerity does not establish accuracy.
+
+
 
 Care is needed about why the copy differs, because the copy’s memories are not causally disconnected
 
@@ -341,41 +369,3 @@ Genetically near-identical     | Yes, in principle        | Mammalian and primat
 human                          |                          | demonstrated; human reproductive cloning
 
                                |                          | is not an established technology and
-
-                               |                          | faces major safety and ethical barriers.
-
--------------------------------+--------------------------+-----------------------------------------
-
-Human with substantially       | Plausibly                | Genetic engineering, tissue engineering,
-
-engineered biological traits   |                          | and prosthetics are active research
-
-                               |                          | fields.
-
--------------------------------+--------------------------+-----------------------------------------
-
-Copy of a person’s brain       | Possibly                 | Whole-brain mapping of a human at the
-
-structure                      |                          | necessary resolution is far beyond
-
-                               |                          | current capability.
-
--------------------------------+--------------------------+-----------------------------------------
-
-Memories and personality       | Unknown; not obviously   | It is not yet known what physical
-
-reproduced in another brain    | forbidden by known       | information suffices to reconstruct
-
-                               | physics                  | long-term memories.
-
--------------------------------+--------------------------+-----------------------------------------
-
-Whole-brain emulation          | A serious but highly     | Studied by researchers; not achieved for
-
-                               | speculative hypothesis   | any animal’s complete brain in the full
-
-                               |                          | sense, let alone a human’s.
-
--------------------------------+--------------------------+-----------------------------------------
-
-Exact instantaneous physical   | Not known to be          | Measurement and reconstruction at that

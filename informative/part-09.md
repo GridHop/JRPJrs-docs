@@ -1,3 +1,4 @@
+τ_dec ≈ 1/[10⁻¹² × (10⁻⁶)²] s = 10²⁴ s,
 far longer than the age of the universe, about 4 × 10¹⁷ s. But a molecule like that is far too light to shift any clock's timing appreciably. The contrast illustrates the difficulty. Larger objects can produce more substantial gravitational effects, but they also tend to become entangled with their environments more readily. Smaller systems may preserve spatial coherence much longer, but their gravitational effects are correspondingly weaker. These particular estimates don’t establish a universal limit, and they don’t rule out more sophisticated gravitational quantum experiments or naturally occurring coherent processes. These are order-of-magnitude estimates, valid when Δx is much smaller than the radiation's wavelength (about a millimeter for the microwave background), which holds in both cases.
 There’s also research showing that decoherence isn’t confined to ordinary laboratory environments. Danielson, Satishchandran and Wald investigated decoherence associated with Killing horizons, including effects relevant to black holes and certain other spacetime settings.
 These results show that maintaining quantum coherence in gravitational settings can be difficult for reasons extending beyond familiar laboratory noise.
@@ -55,4 +56,3 @@ Yes. The block universe isn’t required to account for simultaneity. I think th
 I’m interpreting the question as referring to the relativity of simultaneity: observers in relative motion can disagree about which spatially separated events occur at the same time.
 In special relativity, the Lorentz transformation gives:
 Δt′ = γ(Δt − vΔx/c²)
-where γ = 1/√(1 − v²/c²).

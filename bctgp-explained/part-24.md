@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 69 (1,800 words)
+Part 24 of 69 (1,790 words)
+
+therefore an additional commitment, supplied by cosmological time in the continuum regime (§6.1),
+
+rather than something inherited from causal-set dynamics. CTGP differs from causal set theory in
+
+that it does not require spacetime to be fundamentally discrete. The framework remains fully
+
+compatible with the continuous spacetime manifolds of general relativity while interpreting their
+
+temporal structure as dynamically generated through the variational structure of σ.
+
+
+
+15.3 Process-Based and Dynamical Approaches
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Several philosophical and physical frameworks treat reality as fundamentally processual rather than
+
+static. Smolin’s temporal naturalism (2013) argues that time is ontologically fundamental and that
+
+physical laws change over time, sharing with CTGP the rejection of a completed four-dimensional
+
+block as the primary ontological category. Process cosmology in the tradition of Whitehead treats
+
+reality as composed of processes of becoming rather than static substances, a commitment that maps
+
+naturally onto CTGP’s generative hypersurface structure. Penrose’s conformal cyclic cosmology, with
+
+its succession of aeons, and various quantum gravity proposals also treat cosmic history
+
+dynamically, albeit with different formal structures. CTGP aligns with these process-oriented
+
+approaches in emphasizing the generative character of physical reality while providing a precise
+
+formal framework grounded in standard general relativity.
+
+
+
+15.4 The Distinguishing Integration of CTGP
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The distinguishing feature of CTGP lies in its integration of three elements that are typically
 
 treated separately in the existing literature. First, a generation parameter grounded in
 
@@ -303,39 +351,3 @@ CTGP provides a unified ontological account of three classes of phenomena that s
 ontologies explain through separate structures. First, experiential temporal flow: the felt
 
 asymmetry between past and future, the sense of genuine succession, and the directedness of
-
-conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
-
-propagation of the present boundary along n^μ — rather than being explained away as cognitive
-
-artifacts of observer perspective within a completed block. Second, cosmological time: the natural
-
-temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
-
-merely a convenient coordinate choice but a physical expression of the generation parameter σ that
-
-parameterizes the progression of the present boundary. Third, the persistence of physical records:
-
-the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
-
-relics function as causal records embedded in successive present states — present physical
-
-structures whose organization is a lawful transformation of earlier stages represented in M(σ).
-
-
-
-The theory reframes spacetime not as a static block in which past, present, and future co-exist as
-
-equally real regions of a completed manifold, but as a continuously generated causal structure whose
-
-present boundary advances through cosmological time. This reframing is not a modification of the
-
-Einstein field equations but a different ontological interpretation of the same mathematical
-
-formalism — one that accounts for the phenomenological datum of temporal experience that the block
-
-universe leaves unexplained, and whose empirical exposure lies in a structural constraint on the
-
-form of physical law rather than in any measurement of the ontology itself.
-
-

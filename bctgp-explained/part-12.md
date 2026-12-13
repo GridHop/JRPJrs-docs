@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 69 (1,788 words)
+Part 12 of 69 (1,795 words)
+
+also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
+
+quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
+
+denote whole sets of decohering coarse-grained alternatives rather than single regions (Gell-Mann
+
+and Hartle 1994).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+7. General Relativity as Initial-Value Generation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Einstein's equations can be written as a well-posed initial-value problem (under standard
+
+conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
+
+to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
+
+interprets this structure as ontological generation: the next hypersurface is not pre-existing but
+
+is computed from the present one by lawful dynamics.
+
+
+
+        G_{μν} = 8πG T_{μν}
+
+
+
+The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
+
+is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
+
+it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
+
+initial data rather than boundary data in the future — supports this reading structurally.
+
+
+
+Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
+
+Predecessor and successor are never present together, so there is no stage at which both exist and
 
 one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
 
@@ -311,45 +359,3 @@ This does not violate local Lorentz invariance; rather, it reflects a physical s
 universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
 
 artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
-
-Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
-
-non-absolute but physically grounded global 'now.' Different observers need not synchronize their
-
-local frames; they share the cosmological foliation without needing operational access to it.
-
-
-
-[FIGURE: Figure 5]
-
-  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
-
-  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
-
-  cosmological time and provide the physical basis for CTGP’s global present.
-
-
-
-9.3.1 Emergent Cosmological Foliation
-
-
-
-A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
-
-preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
-
-identifies the cosmological foliation as an emergent physical structure: the large-scale matter
-
-distribution shapes the spacetime geometry, and the geometry fixes the foliation.
-
-
-
-The logical chain that establishes this is as follows:
-
-
-
-        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
-
-
-
-CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the

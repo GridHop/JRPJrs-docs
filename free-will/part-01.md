@@ -1,6 +1,6 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 2 (1,794 words)
+Part 01 of 3 (1,788 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
@@ -32,13 +32,17 @@ to metaphysically uncaused agency and eliminativist claims that agency is purely
 
 level organizational processes are argued to be causally meaningful despite being fully physically
 
-instantiated. The paper also addresses objections from source incompatibilism and explains why
+instantiated. The paper also addresses objections from source incompatibilism and from the
 
-quantum indeterminacy alone does not generate authorship or control. It further argues that the
+consequence argument, and explains why quantum indeterminacy alone does not generate authorship or
 
-reasons-responsive control at the center of the account supports moral responsibility in the form of
+control. It further argues that the reasons-responsive control at the center of the account supports
 
-accountability, without requiring basic desert.
+moral responsibility in the form of accountability, without requiring basic desert, and it answers
+
+manipulation arguments, including Pereboom's four-case argument, by distinguishing manipulation that
+
+bypasses an agent's evaluative architecture from manipulation that works through it.
 
 
 
@@ -142,7 +146,7 @@ On an interventionist understanding of causation (Woodward, 2003), higher-level 
 
 as legitimate causal handles when interventions at that level reliably track and modify system
 
-behavior. Intentions, beliefs, goals, and evaluative states satisfy this criterion. Manipulating
+behavior. Intentions, beliefs, goals, and evaluative states satisfy this criterion. Intervening on
 
 intentions changes actions in ways that are often more explanatorily robust than attempting to
 
@@ -230,13 +234,13 @@ Even if all mental processes ultimately arise from prior causes, actions can sti
 
 count as the organism's own when they emerge from the organism's integrated evaluative architecture
 
-rather than from bypassing or coercive external manipulation. This distinction matters because a
+rather than from external override or coercion that bypasses that architecture. This distinction
 
-puppet is not merely "something caused." Everything physical is caused. A puppet is a system whose
+matters because a puppet is not merely "something caused." Everything physical is caused. A puppet
 
-behavior is directly overridden without meaningful internal evaluation, self-modeling, or autonomous
+is a system whose behavior is directly overridden without meaningful internal evaluation, self-
 
-control architecture.
+modeling, or autonomous control architecture.
 
 
 
@@ -251,6 +255,32 @@ what grounds agency within a physicalist framework. As Frankfurt (1971) argues, 
 free action is not the absence of causation but the structural relationship between the agent's
 
 motivational hierarchy and their behavior.
+
+
+
+The experiential side of self-agency is itself a product of this predictive organization, and it can
+
+mislead. The brain predicts the sensory consequences of its own activity and attenuates signals that
+
+match those predictions, which is why self-produced touch is felt as less intense than the same
+
+touch produced externally (Blakemore, Wolpert, & Frith, 1998). The felt sense of authorship depends
+
+on such predictions, and it can fail in either direction. In auditory verbal hallucinations, a
+
+person's own inner speech can be experienced as another's voice, which has been explained as a
+
+failure of the self-monitoring that normally marks self-generated activity as one's own (Frith,
+
+Blakemore, & Wolpert, 2000). Conversely, electrical stimulation of the parietal cortex during awake
+
+brain surgery has produced a felt intention and desire to move that patients reported as their own
+
+(Desmurget et al., 2009). The felt sense of authorship is therefore evidence of functional
+
+authorship, not a guarantee of it. What grounds agency on this account is the functional
+
+organization, not the feeling that usually accompanies it.
 
 
 
@@ -296,7 +326,61 @@ those processes to count as genuinely its own.
 
 
 
-6. Determinism, Indeterminism, and Control
+6. The Consequence Argument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A different objection targets the ability to do otherwise. The consequence argument holds that if
+
+determinism is true, every act is a consequence of the laws of nature together with events in the
+
+remote past; no one has any choice about the laws of nature or about the remote past; and so no one
+
+has any choice about their consequences, including their own acts (van Inwagen, 1983). If the
+
+argument is sound, no one in a deterministic world could ever have done otherwise than they did,
+
+holding fixed the past and the laws.
+
+
+
+The account developed here does not need to dispute that conclusion. It does not locate free will in
+
+the ability to act differently given exactly the same past and laws. It locates free will in how
+
+actions are produced: through an internally integrated architecture that evaluates options, predicts
+
+consequences, and selects among them. Fischer and Ravizza (1998) call this guidance control, as
+
+distinct from the regulative control of genuinely open alternatives, and argue that responsibility
+
+requires only the former. Frankfurt (1969) gives the classic reason for thinking so. An agent can
+
+act on their own deliberation even when, unknown to them, a mechanism stood ready to bring about the
+
+same action had they shown any inclination to act otherwise. The unused mechanism removes the
+
+alternative without making any difference to how the action was actually produced, and so without
+
+making any difference to whether the action is the agent's own.
+
+
+
+The argument's rule for transferring the lack of choice from its premises to its conclusion has also
+
+been challenged on logical grounds (McKay & Johnson, 1996), but the account does not depend on that
+
+dispute. Granting that determinism rules out the ability to do otherwise, what remains open is
+
+whether an action issues from the agent's own evaluative and predictive processes, and that is what
+
+this account takes free will to consist in.
+
+
+
+7. Determinism, Indeterminism, and Control
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -309,111 +393,3 @@ This framework is compatible with either determinism or limited microscopic inde
 If determinism is true, agency remains possible because the relevant issue is not metaphysical
 
 exemption from causation but the existence of internally integrated control architecture through
-
-which actions are generated. As Dennett (1984) argues, the freedom worth wanting is not freedom from
-
-causation but freedom from coercion, compulsion, and the bypass of one's own evaluative processes.
-
-
-
-If quantum indeterminacy exists at the micro level, this does not automatically produce greater
-
-freedom or authorship. Randomness by itself does not generate meaningful control. A different
-
-outcome caused purely by stochastic fluctuation would not constitute enhanced agency. Complex
-
-emergent systems routinely stabilize lower-level variability into coherent macro-level organization.
-
-Brains, like other control systems, integrate noisy lower-level activity through feedback,
-
-prediction, state integration, and error correction. Consequently, microscopic indeterminacy does
-
-not imply chaotic macro-level behavior or the collapse of coherent agency. Higher-level organization
-
-remains causally operative despite lower-level variability.
-
-
-
-7. Responsibility and Accountability
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The source-incompatibilist arguments considered in Section 5 are, in the end, arguments about moral
-
-responsibility (Strawson, 1994; Pereboom, 2001). Having argued that actions issuing from the
-
-organism's own integrated control architecture are genuinely its own, the account must also say what
-
-kind of responsibility follows.
-
-
-
-The relevant capacity is reasons-responsiveness. On a leading compatibilist account of
-
-responsibility, an agent is responsible for an action when the action issues from the agent's own
-
-mechanism and that mechanism is responsive to reasons: receptive to reasons for acting otherwise and
-
-capable of acting on them (Fischer & Ravizza, 1998). The control architecture described here has
-
-this character. It evaluates options, predicts consequences, detects errors, and updates its
-
-strategies in light of feedback. An organism with such an architecture can be asked for its reasons,
-
-can be criticized or praised, and can revise its future conduct in response. Where that architecture
-
-is bypassed—through coercion, manipulation, or compulsion—responsibility is correspondingly
-
-diminished, which is the same line Section 4 draws between an agent and a puppet.
-
-
-
-This supports responsibility in the sense of accountability: being answerable for one's actions and
-
-appropriately subject to responses aimed at protection, correction, and repair. It does not require
-
-settling whether anyone basically deserves to suffer for what they have done, which is the stronger
-
-notion that Strawson's and Pereboom's arguments target. Even Pereboom, who rejects basic desert,
-
-retains the legitimacy of responses aimed at protecting others and correcting conduct (Pereboom,
-
-2001). The account defended here is compatible with either verdict on desert; its claim is that
-
-reasons-responsive control is sufficient for accountability.
-
-
-
-Accountability, so understood, attaches to actions: to what an organism brings into the shared world
-
-through its conduct. Intentions matter insofar as they bear on what was done, but because intentions
-
-are internal states that no one else can observe directly, they must be established from evidence
-
-such as statements, records, and patterns of conduct. Private thoughts that issue in no action are
-
-not grounds for accountability.
-
-
-
-Scope of the Claim
-
-~~~~~~~~~~~~~~~~~~
-
-
-
-This framework does not claim to solve the hard problem of consciousness, nor does it claim to fully
-
-explain the ultimate origins of the emergent architectures that make agency possible. Those remain
-
-separate philosophical and scientific questions.
-
-
-
-The more modest claim defended here is that meaningful agency does not require metaphysically
-
-uncaused choices, absolute self-creation, or multiple genuinely open alternatives arising from
-
-identical prior conditions. What matters is the presence of an internally integrated control

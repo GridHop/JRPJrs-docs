@@ -1,6 +1,42 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 63 (1,794 words)
+Part 21 of 63 (1,789 words)
+
+itself establish that every possible experience is physical. This connects physics and phenomenology
+
+in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
+
+frameworks describe how causal structure grows, while CTGP also specifies where, within that
+
+structure, physically instantiated experience occurs. It does not explain why physically
+
+instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
+
+framework solves neither the hard problem nor the mapping problem, and the core ontology does not
+
+depend on it.
+
+
+
+The connection between the growth edge and the experiential edge is not a separate postulate layered
+
+onto the physics but a consequence of what the growth edge is. In CTGP, the present hypersurface Σ_σ
+
+is distinguished from all past hypersurfaces by a single structural fact: it is the only stratum at
+
+which causal dynamics are actively instantiated rather than recorded. Past hypersurfaces are
+
+represented within M(σ) as completed causal structure — fixed, encoded, no longer undergoing lawful
+
+change. Σ_σ alone is where the dynamical equations are being applied, where fields are being
+
+propagated, where the Cauchy problem is being solved. If qualia require anything at all, they
+
+require a physical process that is occurring, not one that has occurred. The experiential edge
+
+coincides with the growth edge not because CTGP stipulates it but because only the growth edge
+
+satisfies the necessary condition of being an active, non-completed physical process. Past slices,
 
 which no longer exist and appear only in the formal representation M(σ), are inert with respect to
 
@@ -275,43 +311,3 @@ On the geometric side, generation needs only the future Cauchy property; that th
 set fix their successors is the separate dynamical requirement of generability (§12.2).
 
 
-
-Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
-
-then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
-
-surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
-
-cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
-
-alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
-
-(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
-
-of energy conditions.
-
-
-
-Proposition 17.6 (Matter-constrained foliation expansion). Let u^μ be the timelike congruence
-
-aligned with the cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. In
-
-globally hyperbolic, irrotational cosmological spacetimes satisfying the Einstein equations, the
-
-change of θ along the flow is governed by the Raychaudhuri equation: dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν}
-
-+ ω_{μν}ω^{μν} − R_{μν}u^μu^ν + ∇_μa^μ. In the irrotational, geodesic cosmological limit this
-
-reduces to dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} − R_{μν}u^μu^ν. Under standard energy conditions, the
-
-matter content constrains the sign and rate of change of θ, and hence constrains the geometric
-
-extension of the CTGP foliation. The expansion scalar θ = d(ln √h)/dτ provides the physically
-
-grounded local measure of how the present hypersurface is extending relative to neighboring
-
-hypersurfaces in the generated sequence.
-
-
-
-Proposition 17.7 (Variational Derivation of the Norm Condition). The norm condition ∇_μσ ∇^μσ =

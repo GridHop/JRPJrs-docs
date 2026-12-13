@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 41 of 63 (1,791 words)
+Part 41 of 63 (1,789 words)
+
+class it states: point-centered smearings of a free field, drawn from a law attached to the center.
+
+It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
+
+Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
+
+this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
+
+
+
+What the obstructions teach. Randomizing the locations does not by itself yield a covariant
+
+spontaneous-collapse law. The construction holds exactly on every admissible configuration (Theorem
+
+13.21). It fails in two precise places. First, admissibility is lost in large volumes (Proposition
+
+13.22), and the order of interfering collapses then has physical consequences (Proposition 13.23).
+
+Second, no Lorentz-invariant law for the smearing of a free field at a center exists (Proposition
+
+13.24). A point process with a covariant law therefore does not supply covariant extended events.
+
+Each available repair adds structure at each event, and the structure should be named.
+
+
+
+Remark 13.25 (Repairs and their costs).
+
+
+
+    (i) *A background frame.* Translates of a fixed smearing are covariant under translations, and
+
+    under whatever rotations leave the smearing invariant, but not under boosts. By Campbell’s
+
+    formula, the expected energy–momentum injected by the collapses centered in D is then λ Vol(D)
+
+    ΔP(h). It is finite, and it is a fixed future-directed four-vector whose rest frame is a
+
+    preferred frame for the energy injection.
+
+
+
+    (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
+
+    probability tends to zero as the domain grows, so it has no infinite-volume version without
 
     further work. On a finite domain the conditioned law has a forward form (Proposition 11.1), but
 
@@ -237,57 +283,3 @@ cosmological time, a smooth smearing law built from T and g alone would first ha
     time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
 
     from the big bang and the support lies within a normal neighborhood of the worldline in every
-
-    level set it meets, that is, inside the injectivity radius of those level sets, which is
-
-    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
-
-    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
-
-    can fail to be smooth at cut points, which this choice excludes.
-
-
-
-    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
-
-    zero.
-
-
-
-    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
-
-    13.12).
-
-
-
-The parameters are λ, τ, ℓ, σ, c, and t_0.
-
-
-
-Proposition 13.28 (Properties of the candidate extension).
-
-
-
-    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
-
-    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
-
-    dynamics on the full Poisson configuration space of any domain of finite four-volume.
-
-
-
-    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
-
-    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
-
-    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
-
-    admissible configuration, and the candidate extends it to the remaining configurations.
-
-
-
-    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
-
-    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus
-
-    operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations

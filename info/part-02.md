@@ -1,6 +1,6 @@
 # Info
 
-Part 02 of 24 (1,798 words)
+Part 02 of 24 (1,797 words)
 
 • To keep it alive, surgeons would need to reconnect all major arteries and veins seamlessly in
 
@@ -180,7 +180,9 @@ measure:
 
 
 
-From this, researchers can often infer the type of mental state, such as:
+From this, researchers can often infer the type of mental state, probabilistically and under
+
+controlled conditions, such as:
 
 
 
@@ -218,15 +220,17 @@ that were used when perceiving the real thing.
 
 
 
-The only consistent differences tend to be:
+The differences that do appear are average tendencies, rules of thumb that can fail in either
+
+direction:
 
 
 
 • Sensory vividness (real memories often have richer sensory traces),
 
-• Contextual tagging (memories encoded with strong sensory or emotional context are more likely to
+• Contextual tagging (memories of real events more often carry rich sensory and contextual detail,
 
-  be real),
+  though strong emotion makes a memory feel vivid and certain more than it makes it accurate),
 
 • Prefrontal cortex monitoring (used to judge the source of a memory — did I see this, or just
 
@@ -286,7 +290,9 @@ Aspect Description
 
 
 
-Current BCI ability Detects memory recall and type of imagery, but not truth value
+Current BCI ability Estimates memory recall and type of imagery under controlled conditions, but not
+
+truth value
 
 
 
@@ -310,13 +316,15 @@ In essence
 
 
 
-A neural interface can “read the story,” but it can’t tell whether that story was ever performed on
+Under controlled conditions and with the person’s cooperation, a neural interface can at most
 
-the stage of reality or just written in the mind’s theater.
+estimate what kind of story is being told, but it can’t tell whether that story was ever performed
+
+on the stage of reality or just written in the mind’s theater.
 
 
 
-It could say, “This brain is replaying a vivid beach scene,”
+It might estimate, “This brain is probably recalling a scene, likely a beach,”
 
 
 
@@ -402,7 +410,7 @@ Yes — memory storage is physical, in the sense that it involves:
 
 • gene expression changes within neurons,
 
-• and possibly, microstructural remodeling of dendritic spines.
+• and microstructural remodeling of dendritic spines.
 
 
 
@@ -546,9 +554,9 @@ So, every recall is a reconstruction, not a replay.
 
 
 
-And each reconstruction slightly rewrites the stored version — like opening and resaving a file that
+And each reconstruction can alter the stored version, but much of the encoding endures between
 
-compresses each time.
+recalls and constrains what is rebuilt.
 
 
 
@@ -588,30 +596,6 @@ Do they stay accurate over time?
 
 
 
-No — accuracy decays and drifts with time.
+Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
 
 
-
-Every time you recall a memory:
-
-
-
-1. The memory is temporarily made malleable (this is called reconsolidation).
-
-2. Your brain then re-saves it, possibly with small edits — like blending in current emotions, new
-
-
-
-knowledge, or other memories.
-
-
-
-3. These edits feel just as real as the original content afterward.
-
-
-
-Over years, this process can:
-
-
-
-• Merge different events together,

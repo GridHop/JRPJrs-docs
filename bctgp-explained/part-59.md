@@ -1,6 +1,70 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 59 of 69 (1,797 words)
+Part 59 of 69 (1,799 words)
+
+two smooth Cauchy foliations can be smoothly deformed into each other.
+
+
+
+B.2 Application to CTGP
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
+
+present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
+
+This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
+
+reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
+
+ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
+
+progressive generation of spacetime structure: at stage σ, only the present slice exists; the
+
+hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
+
+while mathematically definable within the full spacetime manifold, are not part of the generated
+
+domain.
+
+
+
+The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
+
+smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
+
+functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
+
+matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
+
+cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
+
+object introduced by CTGP; it is a distinguished time function that general relativity already
+
+provides.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix C. Vulnerability Assessment
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
+
+respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
+
+developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
+
+
+
+After these responses, the residual severity of each vulnerability is as follows. The foliation
 
 criticism is answered: the present is geometrically unique wherever cosmological time is regular,
 
@@ -303,63 +367,3 @@ Formally, CTGP distinguishes three claims:
 
 
     (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
-
-    physical properties rather than solely upon abstract functional organization, then structurally
-
-    equivalent systems may differ phenomenally despite computational equivalence.
-
-
-
-CTGP does not presently provide an experimentally validated criterion capable of determining whether
-
-a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
-
-framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
-
-motivates empirical investigation rather than as a demonstrated result.
-
-
-
-Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
-
-that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
-
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
-
-
-
-D.4.2 Representation and Instantiation
-
-
-
-One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
-
-that representing a process is not the same as instantiating it, and that this distinction matters
-
-for qualia.
-
-
-
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
-
-input–output behavior, but the simulation's states are symbolic representations of a process rather
-
-than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
-
-processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
-
-of representations. This view leaves open whether some digital or other substrates might instantiate
-
-the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
-
-the requisite physical processes are present.
-
-
-
-This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
-
-may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
-
-could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
-
-Representation–Instantiation Distinction and does not modify any equation of the core framework. It

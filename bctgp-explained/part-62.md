@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 62 of 69 (1,792 words)
+Part 62 of 69 (1,794 words)
+
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+
+and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
+
+nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
+
+division drawn above.
+
+
+
+CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
+
+cosmological time fixes which stages are co-present, and in our universe it approximately coincides
+
+with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
+
+does not select the foliation, and it could not. Presenting it as doing so would invite a
+
+circularity objection against something the framework already supplies independently.
+
+
+
+E.5.3 The Placement
+
+
+
+The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
+
+approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
+
+peculiar velocity and the relevant gravitational potential differences are small; cosmological time
+
+is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
+
+
+
+One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
+
+a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
+
+is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
+
+asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
 
 to, and that is a claim about the foliation. The figure also carries an observational spread of a
 
@@ -321,87 +369,3 @@ def J(frame):
             if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
 
             if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
-
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
-
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
-
-    return M
-
-JA, JB, JC = J('A'), J('B'), J('C')
-
-for M in (JA, JB, JC):
-
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
-
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
-
-perm = np.zeros((d2, d2))
-
-for x, y in itertools.product(range(N), repeat=2):
-
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
-
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
-
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
-
-
-
-# invariant generators: hopping + relational potential, and relational flashes
-
-def shift(i):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        t = [a, b, c]; t2 = list(t); t2[i] += 1
-
-        M[idx(*t2), idx(*t)] = 1
-
-    return M
-
-def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
-
-    M = np.zeros((D, D))
-
-    for t in itertools.product(range(N), repeat=3):
-
-        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
-
-    return M
-
-pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
-
-H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
-
-    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
-
-W = expm(-1j*tau*H)
-
-def wfun(r, width):
-
-    dist = np.minimum(r % N, (-r) % N)
-
-    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
-
-def kraus(width, lam_=lam):
-
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
-
-    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
-
-    for (i, j) in pairs:
-
-        for dd in range(N):
-
-            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
-
-                                                for r in range(N))
-
-    return F
-
-F = kraus(s)
-
-comp = sum(K.conj().T @ K for K in F.values())

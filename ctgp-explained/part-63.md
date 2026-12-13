@@ -1,6 +1,104 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 63 of 63 (749 words)
+Part 63 of 63 (1,053 words)
+
+sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)
+
+mids = sgrid[:-1] + ds / 2
+
+
+
+def pulse(area):
+
+    """switching function supported in [0, 1]; its midpoint sum on the grid equals area"""
+
+    g = lambda s: bump((s - 0.5) / 0.5)
+
+    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds
+
+    return lambda s: area * g(s) / norm
+
+
+
+def propagate(Hfun):
+
+    """U(s) from s0 at every grid point"""
+
+    U = np.eye(4, dtype=complex)
+
+    out = [U]
+
+    for m in mids:
+
+        U = expm(-1j * ds * Hfun(m)) @ U
+
+        out.append(U)
+
+    return out
+
+
+
+at = lambda s: int(round((s - s0) / ds))
+
+rng = np.random.default_rng(5)
+
+
+
+def system_state():
+
+    v = rng.normal(size=2) + 1j * rng.normal(size=2)
+
+    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0>
+
+
+
+def packets(centres, width, states):
+
+    """chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states"""
+
+    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)
+
+    chi = np.zeros((len(Ds), 4), complex)
+
+    for c, st in zip(centres, states):
+
+        chi += bump((Ds - c) / width)[:, None] * st[None, :]
+
+    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)
+
+    keep = np.abs(chi).sum(1) > 0
+
+    return Ds[keep], chi[keep]
+
+
+
+print('Case 1: one record written by an interaction keyed to clock A')
+
+HS = kron(0.35 * sz, I2)
+
+V1 = kron(P1, sx) + 0.6 * kron(sx, I2)
+
+g1 = pulse(np.pi / 2)
+
+Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here
+
+E = kron(I2, P1)                                           # the record reads 1
+
+Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])
+
+sstar = 1.0
+
+O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c
+
+P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds
+
+
+
+def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2
+
+    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds
+
+
 
 def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2
 

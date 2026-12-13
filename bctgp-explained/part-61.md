@@ -1,6 +1,86 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 69 (1,799 words)
+Part 61 of 69 (1,787 words)
+
+  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
+
+  roles.
+
+
+
+CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
+
+mapping from the intrinsic properties of causally continuous, classicalized physical processes at
+
+Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
+
+question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
+
+and protopanpsychist composition — the framework constrains but does not decide between them.
+
+
+
+D.6 The Remaining Mapping Problem
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
+
+experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
+
+the first but leaves the second partially open.
+
+
+
+The framework establishes that qualia occur only in ongoing, causally continuous physical processes
+
+located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
+
+(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
+
+not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
+
+why a given neural pattern corresponds to the experience of red rather than blue).
+
+
+
+D.6.1 Scope of the Mapping Claim
+
+
+
+CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
+
+problem. Its contribution is more limited.
+
+
+
+The framework proposes:
+
+
+
+    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
+
+
+
+    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
+
+    continuity, and classicalized dynamics);
+
+
+
+    (c) constraints on acceptable bridge theories.
+
+
+
+The framework does not derive a unique mapping from physical states to phenomenal states. Such a
+
+mapping would require additional psychophysical principles beyond those supplied by the current CTGP
+
+formalism.
+
+
 
 Consequently, CTGP should be understood as providing an ontological framework within which a
 
@@ -355,51 +435,3 @@ pair, because that pairing is spacelike and exchanges nothing. The pairing is pr
 subtraction, and the subtraction requires a slicing.
 
 
-
-The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
-
-an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
-
-roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
-
-and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
-
-nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
-
-division drawn above.
-
-
-
-CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
-
-cosmological time fixes which stages are co-present, and in our universe it approximately coincides
-
-with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
-
-does not select the foliation, and it could not. Presenting it as doing so would invite a
-
-circularity objection against something the framework already supplies independently.
-
-
-
-E.5.3 The Placement
-
-
-
-The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
-
-approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
-
-peculiar velocity and the relevant gravitational potential differences are small; cosmological time
-
-is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
-
-
-
-One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
-
-a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
-
-is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
-
-asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged

@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 55 of 69 (1,788 words)
+Part 55 of 69 (1,795 words)
+
+    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
+
+    (Corollary 5.13).
+
+
+
+    (6) Ontological identity, physical equivalence, and observational indistinguishability are
+
+    distinct relations, ordered by strict implication (Proposition 5.19).
+
+
+
+    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
+
+    idle (Theorem 5.20).
+
+
+
+    (8) The model has a continuous-time form, with histories as marked point processes, for which
+
+    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
+
+    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
+
+    time parameter with cosmic time is stated as a postulate (§9.4).
+
+
+
+    (9) Within the class, generative order is shared by all frames, the law is generable, the future
+
+    is open, and there are no relative facts (§10).
+
+
+
+    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
+
+    its independent role is ontological, as the present ground for past-tense truths required by
+
+    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
+
+    ontology rests on CTGP’s independent arguments (§5.7).
+
+
+
+    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
+
+    particular, a QRF-covariant law that depends on past facts not carried by the present state is
+
+    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
+
+    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
+
+    11.2). Within the perspective-neutral construction, events that carry physical states to
+
+    physical states require collapse operators whose action on physical states agrees with that of
+
+    invariant, relational operators; this does not single out the particular flash ontology used
+
+    here (§7.4).
+
+
+
+    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
+
+    Definition 12.1 (Proposition 12.2).
+
+
+
+    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
 
     a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
 
@@ -269,79 +339,3 @@ Q17.3 Open Problems
     (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
 
     gravity requires indefinite causal order at the level of spacetime itself, CTGP’s primitive
-
-    ordering would require generalization. Proposition 10.1 holds for the class of models here but
-
-    says nothing about such theories. Section 15 distinguishes fundamental generative order from
-
-    classical cosmological time, sets out three pathways, and lists the conditions a quantum-gravity
-
-    theory would have to meet (Q1–Q5) and the findings that would rule out compatibility (R1–R4),
-
-    and §15.5 states three finite test problems.
-
-
-
-    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
-
-    present state encodes. Adding pointer or environment systems would allow a formal treatment of
-
-    how records serve as evidence for L across frames, of how records degrade while L does not
-
-    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
-
-    state.
-
-
-
-    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
-
-    initial state can end in exactly the same present state for generic finite-width parameters is
-
-    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
-
-    (Proposition 4.12).
-
-
-
-    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
-
-    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
-
-    respect the same bounds.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q18. Answers to the Original Questions
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Question                                     | Answer in this preprint
-
----------------------------------------------+------------------------------------------------------
-
-(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
-
-                                             | properties; events are not sharp values (Prop. 4.4).
-
-                                             | Determinacy is frame-independent (Prop. 5.2).
-
-
-
-(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
-
-                                             | 5.8); identity of the world is Thesis 5.10. State
-
-                                             | alone is insufficient (Prop. 5.9).
-
-
-
-(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
-
-                                             | generation (Thm 5.12).
-
-

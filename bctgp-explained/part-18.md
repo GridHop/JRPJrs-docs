@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 69 (1,788 words)
+Part 18 of 69 (1,786 words)
+
+outcome, so (C-d) holds per domain. No stage of any domain contains two outcomes of one measurement:
+
+the stage before a branching contains the measurement in progress and no outcome, and each successor
+
+stage contains one. In standard Everettian quantum mechanics, by contrast, one universal state on
+
+each slice contains all outcomes as decohered components (Wallace 2012).
+
+
+
+Location. Everettian branches are not in different places. They overlap in physical space and are
+
+distinguished as components of one quantum state, separated in configuration space rather than in
+
+spacetime. Branch domains are numerically distinct regions of a branching spacetime (§9.7). A fact
+
+that holds in one domain and fails in another is therefore an absolute fact about each of two
+
+regions, as a fact about one place is not relative to another place. It is not a fact relative to an
+
+observer or to a branch in the sense excluded by (C-d) and by the rejection of relational
+
+interpretations (§10.1; §Q10.4).
+
+
+
+Sharpness. Decoherence suppresses interference gradually. It supplies no exact moment of branching
+
+and no exact count of branches (Wallace 2012), and it does not by itself select or create anything
+
+(§10.1, (Q1)). Branch domains need both a sharp beginning and an exact count, since numerical
 
 distinctness admits no degrees. BCTGP takes both from the generative law: the instrument of
 
@@ -303,33 +335,3 @@ crossing time and forms caustics. □
 ~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
-
-∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
-
-constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
-
-requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
-
-constraint by a stable-sign preferred norm,
-
-
-
-        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
-
-
-
-with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
-
-sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
-
-absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
-
-opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
-
-depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
-
-term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
-
-= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an

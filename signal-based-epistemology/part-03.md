@@ -1,6 +1,50 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 13 (1,798 words)
+Part 03 of 15 (1,799 words)
+
+errors is not authority, but the self-correcting structure of confirmation through evidence and
+
+replication.
+
+
+
+2.4 Implications for Knowledge Claims
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+From the preceding analysis, several general principles follow:
+
+
+
+1.  Knowledge is evidence-dependent
+
+
+
+> Claims without confirmable support remain beliefs, regardless of confidence or consensus.
+
+
+
+2.  Not all truths are knowable
+
+
+
+> Some aspects of reality may be permanently beyond confirmation due to lack of detectable signals.
+
+
+
+3.  Verification is constrained by available methods
+
+
+
+> What can be known depends on what can be detected, measured, and interpreted.
+
+
+
+4.  Authority does not determine truth
+
+
 
 > Scientific and intellectual credibility must always be grounded in reproducible evidence.
 
@@ -644,74 +688,14 @@ themselves.
 
 
 
-3.4 Limits of Detection
+Traces and records are evidence about what occurred; they are not what makes it true that it
 
-~~~~~~~~~~~~~~~~~~~~~~~
+occurred. A record can degrade, be lost, or be forged, and none of these changes what occurred; each
 
-
-
-The ability to detect signals is not unlimited. It is constrained by:
+changes only what an observer can come to know.
 
 
 
-• Biological limitations (e.g., human sensory ranges)
+The framework does not depend on a particular account of what makes truths about earlier events
 
-
-
-• Technological limitations (e.g., resolution, sensitivity, noise)
-
-
-
-• Physical constraints (e.g., signal attenuation, quantum limits)
-
-
-
-• Information loss (e.g., entropy, degradation of traces)
-
-
-
-These limitations imply that:
-
-
-
-> What can be known is bounded by what can be detected.
-
-
-
-For example:
-
-
-
-• Humans cannot directly perceive most electromagnetic wavelengths
-
-
-
-• Certain phenomena (e.g., dark matter) are not directly observable, only inferred
-
-
-
-• Some signals may dissipate or become irretrievable over time
-
-
-
-• Noise and interference can obscure or distort signals
-
-
-
-In extreme cases, signals may never have been produced in a detectable form, or may have been
-
-irreversibly lost. In such cases, the corresponding aspects of reality remain permanently beyond
-
-observation. Limits also differ between individual observers of the same kind: damage, defects, or
-
-temporary states can diminish the signals an observer receives or its interpreting of them (Section
-
-3.6.2).
-
-
-
-3.5 Observer-Dependent Knowledge
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
+true. On eternalist views, on which earlier, present, and later events are all real (Sider, 2001),

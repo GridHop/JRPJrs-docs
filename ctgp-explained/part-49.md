@@ -1,6 +1,70 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 49 of 63 (1,796 words)
+Part 49 of 63 (1,789 words)
+
+    does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
+
+    succession of unique outcomes requires further interpretation or dynamics. Material reference
+
+    systems such as Brown–Kuchař dust (Brown & Kuchař 1995) are candidates for a physically
+
+    instantiated time.
+
+
+
+    (iii) *Causal sets.* Causal-set approaches make causal order fundamental, and classical
+
+    sequential growth models generate a causal set element by element (Bombelli, Lee, Meyer & Sorkin
+
+    1987; Rideout & Sorkin 2000). The labels of the growth sequence are, however, gauge: the physics
+
+    is required to be independent of the order in which elements are born. Theorem 13.4 and
+
+    Proposition 13.7 offer an analogue of this situation: for a past-finite causal order with
+
+    commuting operations at unrelated elements, every natural labeling generates the same history
+
+    measure, so the choice of generative labeling is empirically invisible (Corollary 13.5,
+
+    Proposition 13.7(b)). A CTGP reading would then treat one labeling as ontologically generative
+
+    without physical effect, which places it in the interpretive case of §14.6, unless an invariant
+
+    ordering or an appropriate continuum limit can be found.
+
+
+
+The recommended order is to begin with pathway (i), to use pathway (ii) to examine the problem of
+
+time, and to treat pathway (iii) as a possible realization rather than CTGP’s presumed foundation.
+
+
+
+Q15.3 Compatibility Conditions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A candidate quantum-gravity theory would have to answer five questions affirmatively.
+
+
+
+    (Q1) *Forward generation.* Does it admit a physically meaningful forward-generative formulation?
+
+    A global mathematical description is not disqualifying; an indispensable independent future
+
+    boundary input would conflict with generability.
+
+
+
+    (Q2) *One realized history.* Can it support one realized physical history? A superposition in a
+
+    quantum state is not a contradiction, but CTGP requires a definite factual history rather than
+
+    many equally realized branches.
+
+
 
     (Q3) *Gauge symmetry.* Does it respect the relevant gauge symmetries? A proposed generation
 
@@ -385,65 +449,3 @@ Part VII:
     particular, a QRF-covariant law that depends on past facts not carried by the present state is
 
     not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
-
-    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
-
-    11.2). Within the perspective-neutral construction, events that carry physical states to
-
-    physical states require collapse operators whose action on physical states agrees with that of
-
-    invariant, relational operators; this does not single out the particular flash ontology used
-
-    here (§7.4).
-
-
-
-    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
-
-    Definition 12.1 (Proposition 12.2).
-
-
-
-    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
-
-    a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
-
-    (Proposition 13.1).
-
-
-
-    (14) Agreement of density operators on every hypersurface does not fix the probabilities of
-
-    realized histories (Proposition 13.2). For causally local instruments on a finite causal order,
-
-    realized-history probabilities are foliation-independent and outcome marginals do not depend on
-
-    instruments outside the designated predecessor set, so within such finite models the choice of
-
-    generative foliation is empirically invisible (Theorem 13.4, Corollary 13.5); the result extends
-
-    to countably many events with finite pasts (Proposition 13.7), and identifying the predecessor
-
-    set with the relativistic causal past requires the further assumptions (E1)–(E6).
-
-
-
-    (15) For finite networks of gapless detectors on a free relativistic field, realized-history
-
-    probabilities are foliation-independent, detector statistics are given explicitly, and there is
-
-    no operational signaling between causally separated regions, including in Sorkin’s three-region
-
-    configuration (Theorem 13.9). Localizing the Kraus operators of an operation does not by itself
-
-    secure this (Example 13.10).
-
-
-
-    (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
-
-    instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-
-
-    diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
-
-    foliation-independent histories and no signaling between causally separated regions (Corollary

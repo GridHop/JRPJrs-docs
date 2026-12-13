@@ -1,6 +1,36 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 19 of 69 (1,796 words)
+Part 19 of 69 (1,799 words)
+
+Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
+
+∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
+
+constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
+
+requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
+
+constraint by a stable-sign preferred norm,
+
+
+
+        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
+
+
+
+with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
+
+sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
+
+absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
+
+opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
+
+depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
+
+term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
+
+= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an
 
 integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of the
 
@@ -311,37 +341,3 @@ value formulation relative to the existing present, with no dependence on future
 no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
 
 such requirement. A block universe can contain initial-value laws, but it can equally contain laws
-
-with future boundary conditions, final-state constraints, or self-consistency conditions on closed
-
-causal loops.
-
-
-
-Let G denote the proposition that the fundamental laws are generable in this sense. Because
-
-generability is part of what CTGP means by presentism, a confirmed failure of G would directly
-
-contradict the ontology, whereas eternalism merely permits generable laws. Finding that our best
-
-theories admit generative initial-value formulations is therefore evidence the ontology could have
-
-failed and did not.
-
-
-
-The criterion stated precisely. Generability requires a state S_σ on each level set and a law fixing
-
-the transition probabilities P(S_{σ′} | S_σ) for σ′ > σ — a point mass in the deterministic case —
-
-without reference to data on later level sets. Future dependence counts against generability only if
-
-no empirically equivalent formulation of this kind exists. Enlarging the state space is legitimate
-
-only if the added variables are physically instantiated on Σ_σ and have dynamics of their own, not
-
-if they are defined by reference to later data; without that restriction, any history could be made
-
-generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
-
-law with no legitimate generative formulation can. Conditioning a stochastic process on a later

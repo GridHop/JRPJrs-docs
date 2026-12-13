@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 51 of 69 (1,790 words)
+Part 51 of 69 (1,795 words)
+
+    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
+
+    present state containing infinitely many pointers, and it does not establish the generation of
+
+    those records in an infinite volume.
+
+
+
+What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
+
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
+
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
+
+ordering rule.
+
+
+
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
+
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
+
+the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
+
+point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
+
+function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
+
+and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
+
+freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
+
+the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
+
+of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
+
+Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
+
+each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
+
+pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
+
+not adopted.
+
+
+
+Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
 
 frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
 
@@ -293,67 +345,3 @@ Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
     generated.
 
 
-
-    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
-
-    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
-
-
-
-    (iii) A clock-conditional description is a description of the rest of the world conditioned on
-
-    the readings of a chosen clock.
-
-
-
-CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
-
-instantiated information about a process, in the sense of the signal-based epistemology of Palin
-
-(2026a), not automatically the fundamental ordering of existence.
-
-
-
-Q14.3 A Worked Model With Imperfect Clocks
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
-
-Part VI whose physical state includes one or more clock subsystems.
-
-
-
-    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
-
-    events is fixed by the law and the complete initial state. Describing those events relative to
-
-    one clock rather than another changes no event label, no stage, and no probability.
-
-
-
-    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
-
-    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
-
-    repeated reading means that the clock fails to distinguish two stages, not that generation has
-
-    reversed.
-
-
-
-    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
-
-    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
-
-    value, although the event and its stage are determinate. For example, a counter prepared in an
-
-    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
-
-    each with probability 1/2, at stage n.
-
-
-
-    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings

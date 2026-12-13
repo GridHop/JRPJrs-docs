@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 63 (1,788 words)
+Part 26 of 63 (1,798 words)
+
+the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
+
+the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
+
+not restrict what a single frame can say. It restricts the relation between what different frames
+
+say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
+
+the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
+
+laws, and §8 shows numerically that violating it produces a different world.
+
+
+
+Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
+
+any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
+
+Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
+
+framework, not an independent finding. The substantive assumption is that the universe is closed, so
+
+that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
+
+preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
+
+consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q4. Dynamics, Ontology, and the Complete State
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q4.1 The Generative Law
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
+
+denoting the successor of σ. The discrete index is used in Part VI because every statement about it
+
+can be proved by finite induction; §9 gives the continuous-time form and states how the two are
+
+related.
+
+
+
+Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
+
+unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
 
 {F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
 
@@ -309,59 +367,5 @@ The admissible truth profiles and admissible complete states at stage σ_n are
 
 
         ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
-
-
-
-Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
-
-to ℒ_n if and only if all of the following hold:
-
-
-
-    (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
-
-    forms of Definition 4.5: a state proposition Had(σ_m, [Ψ]) with m ≥ 0 and Ψ ∈ H_{phys}, or a
-
-    transition proposition Had(σ_{m−1} → σ_m, k) with m ≥ 1 and k ∈ 𝒦.
-
-
-
-    (a) *One event per transition.* For each m = 1, …, n, L contains exactly one proposition of the
-
-    form Had(σ_{m−1} → σ_m, k).
-
-
-
-    (b) *One state per past stage.* For each m = 0, …, n−1, L contains exactly one proposition of
-
-    the form Had(σ_m, [Ψ]).
-
-
-
-    (c) *Correct initial state.* The state proposition for σ_0 is Had(σ_0, [Ψ_{σ₀}]).
-
-
-
-    (d) *Lawful consistency.* For each m = 1, …, n−1, if L contains Had(σ_{m−1}, [Ψ]) and
-
-    Had(σ_{m−1} → σ_m, k), then F_k W Ψ ≠ 0 and the state proposition for σ_m is Had(σ_m, [F_k W
-
-    Ψ]); and, for the last event k_n, F_{kₙ} W Ψ ≠ 0 where [Ψ] is the state recorded for σ_{n−1}.
-
-
-
-    (e) *Past-stage restriction.* Every state proposition in L is indexed to a past stage σ_m with 0
-
-    ≤ m ≤ n−1, and every transition proposition is indexed to a transition σ_{m−1} → σ_m with 1 ≤ m
-
-    ≤ n. Thus L contains no state proposition about the present stage σ_n and no proposition of
-
-    either kind about any later stage.
-
-
-
-When these hold, the history ω with L = L(ω) is unique. Moreover, admissible profiles are nested: if
-
-ω ∈ ℋ_n and ω|m is its initial segment of length m ≤ n, then L(ω|m) ⊆ L(ω).
 
 

@@ -1,6 +1,62 @@
 # Info
 
-Part 14 of 24 (1,798 words)
+Part 14 of 24 (1,793 words)
+
+1. The key fault line: person vs pattern
+
+
+
+You already zeroed in on the crux:
+
+
+
+A) Hating someone
+
+
+
+This tends to collapse:
+
+
+
+• identity
+
+• agency
+
+• behavior
+
+
+
+into one undifferentiated target.
+
+
+
+That collapse is where dehumanization creeps in.
+
+
+
+Once someone is the harm, harm-to-them starts to feel justified.
+
+
+
+B) Hating someone’s actions / patterns / roles
+
+
+
+This keeps three things separate:
+
+
+
+• the person (capacity for change, dignity, worth)
+
+• the pattern (what keeps happening)
+
+• the impact (what must stop)
+
+
+
+This version allows:
+
+
 
 • rage without cruelty
 
@@ -505,25 +561,5 @@ effect. Here’s why:
 So, under the assumption that “gravity manipulation” can be applied in an unlimited manner, then
 
 yes, the described effect is completely possible.
-
-
-
-Is “one’s being unconscious” one’s state of entirely lacking consciousness? Is a dead body
-
-“unconscious or entirely lacking consciousness”? Is one able to sleep-dream while unconscious? Is
-
-one able to do an extent of conscious thinking regarding one’s own sleep-dream? Is “being
-
-unconscious” a state of “consciousness” or “a state of entirely lacking consciousness”?
-
-
-
-“Unconscious” is a family of living states in which consciousness is absent, inaccessible, or
-
-degraded — but the system that could, in principle, generate consciousness still exists.
-
-
-
-Death and brain death do not meet that criterion.
 
 

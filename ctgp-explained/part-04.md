@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 63 (1,796 words)
+Part 04 of 63 (1,795 words)
 
 causality (§9.4.1), time is compatible with block-universe, growing-block, and CTGP readings alike.
 
@@ -234,6 +234,22 @@ only to contrast them with CTGP’s continuous, gapless generation.
 
 
 
+State. The state of a system, or of the universe as a whole, is its complete physical condition at
+
+one value of cosmological time: how its constituents are arranged (its configuration), together with
+
+how they are changing at that time. In general relativity the universe’s state at a stage is
+
+represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
+
+condition of something at a time, not an entity: it does not persist, though what it is a state of
+
+may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
+
+profile to the physical state.
+
+
+
 5.2 Postulate 4: Persistence Through Causal Continuity and Records
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -305,19 +321,3 @@ encoded or recoverable in the present state of the universe.
 Present encodings therefore function as partial physical persistence and evidential traces, not as
 
 the total grounding of all past truths. Nor is the past only the past of things that still exist. An
-
-organism that has died, a star that has ceased to exist, or any system that has undergone its end
-
-also genuinely had a past. Within CTGP, the past is what actually occurred during earlier present
-
-stages of reality, regardless of whether the systems involved still exist; the currently existing
-
-universe has that past, without the earlier states themselves needing to coexist with it.
-
-
-
-The grounding objection. A standard objection to presentism asks what makes past-tense statements
-
-true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
-
-past-tense truth is the present world itself, which instantiates past-tensed properties: the present

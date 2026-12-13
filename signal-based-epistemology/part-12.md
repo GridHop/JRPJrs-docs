@@ -1,24 +1,88 @@
 # Signal-Based Epistemology — Explained
 
-Part 12 of 13 (1,800 words)
+Part 12 of 15 (1,798 words)
 
-Therefore:
+Whatever makes truths about what occurred true is distinct from these carriers (Section 3.3), so the
 
+degradation, loss, or forgery of a carrier limits what can be established without changing what
 
-
-> Abstractions cannot be tasted because they lack the physical attributes required to generate
-
-taste-related signals.
+occurred.
 
 
 
-This is not a limitation of human biology alone; it reflects a deeper principle:
+12.5 Constraints on Knowledge
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-> Sensory modalities require specific types of physical interaction, and only what has
+The framework incorporates multiple layers of constraint:
 
-corresponding physical properties can be detected through them.
+
+
+• Logical constraints: exclude incoherent possibilities
+
+
+
+• Physical constraints: limit what can occur
+
+
+
+• Computational constraints: limit what can be processed or predicted
+
+
+
+• Detection constraints: limit what signals can be observed
+
+
+
+• Interpretive constraints: limit how signals can be understood
+
+
+
+Together, these establish that:
+
+
+
+> The limits of knowledge are structural, not merely practical.
+
+
+
+Even with unlimited technological advancement, certain aspects of reality may remain inaccessible.
+
+
+
+12.6 Representation vs. Reality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A recurring theme across the framework is the distinction between:
+
+
+
+• Representation: signals or models that encode information about a system
+
+
+
+• Instantiation: the system itself, physically realized
+
+
+
+This distinction applies to:
+
+
+
+• Memory vs past events
+
+
+
+• Simulation vs physical systems
+
+
+
+• Models vs reality
 
 
 
@@ -26,315 +90,39 @@ Thus:
 
 
 
-• You can taste sugar (physical substance)
+> Representations provide access to reality, but they are not reality itself.
 
 
 
-• You cannot taste "justice," "fear," or "the number three"
+Understanding this distinction is essential for avoiding category errors in interpreting data,
 
+models, or simulations.
 
 
-A.2 Abstract vs Physical: Clarifying the Distinction
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+12.7 Observer Dependence Without Subjectivism
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-To avoid confusion, it is important to distinguish between:
 
+The framework acknowledges that knowledge is observer-dependent in the sense that:
 
 
-• Abstractions: concepts, meanings, relations, or informational structures
 
+• Different systems detect different signals
 
 
-• Physical existences: objects or processes with material or energetic properties
 
+• Detection capabilities vary
 
 
-In this framework, "entity" refers only to non-abstract existences; abstractions are real as
 
-informational or relational structures but are not entities. Processes are not entities either,
+• Interpretive frameworks differ
 
-but any existence that or who can intentionally do something is an entity. An existence need not
 
-be able to do so to be an entity; a rock, for example, is one.
 
-An entity can include processes without being one; a person, for example, includes their mind, the
-
-ongoing activity of their brain.
-
-
-
-Abstractions:
-
-
-
-• Do not occupy space in the same way physical objects do
-
-
-
-• Do not have mass, charge, or chemical composition
-
-
-
-• Do not directly interact with sensory systems
-
-
-
-Physical existences:
-
-
-
-• Exist within spacetime
-
-
-
-• Interact through physical forces
-
-
-
-• Produce detectable signals
-
-
-
-This yields a foundational distinction:
-
-
-
-> Abstractions do not produce signals directly; only their physical instantiations or
-
-representations do.
-
-
-
-A.3 Emotions: Abstract or Physical?
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Emotions require careful analysis because they appear both experiential and biological.
-
-
-
-We can distinguish two levels:
-
-
-
-(1) Physical Processes
-
-
-
-• Neural activity
-
-
-
-• Hormonal changes
-
-
-
-• Physiological responses (heart rate, facial expression, etc.)
-
-
-
-These are physical and detectable.
-
-
-
-(2) Abstract Interpretation
-
-
-
-• The classification of a state as "fear," "joy," or "anger"
-
-
-
-• The meaning assigned to internal signals
-
-
-
-• The conceptual framing of experience
-
-
-
-These are abstract constructs.
-
-
-
-Thus:
-
-
-
-> Emotions are grounded in physical processes but are understood through abstract interpretation.
-
-
-
-The feeling is real as a physical process, but the category ("fear," "love," etc.) is an abstraction
-
-applied to that process.
-
-
-
-A.4 Language: Physical Medium vs Abstract Structure
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Language also operates on two levels:
-
-
-
-Physical Level
-
-
-
-• Sound waves (speech)
-
-
-
-• Written symbols (ink, pixels)
-
-
-
-• Neural encoding of words
-
-
-
-These are physical signals.
-
-
-
-Abstract Level
-
-
-
-• Meaning
-
-
-
-• Grammar
-
-
-
-• Syntax
-
-
-
-• Semantic relationships
-
-
-
-These are non-physical structures.
-
-
-
-Thus:
-
-
-
-> Language is physically transmitted but abstractly structured.
-
-
-
-The word "tree" is:
-
-
-
-• Physically: a pattern of sound or symbols
-
-
-
-• Abstractly: a concept referring to a class of objects
-
-
-
-A.5 Memory: Physical Encoding and Abstract Content
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Memory similarly involves both physical and abstract aspects:
-
-
-
-Physical Encoding
-
-
-
-• Synaptic configurations
-
-
-
-• Neural activation patterns
-
-
-
-Abstract Content
-
-
-
-• The meaning of a remembered event
-
-
-
-• The narrative or interpretation associated with it
-
-
-
-Thus:
-
-
-
-> Memory consists of physical encodings that carry abstract content.
-
-
-
-The physical brain stores patterns, but what those patterns represent is abstract.
-
-
-
-A.6 The Ontological Status of Abstractions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This leads to a broader question:
-
-
-
-> Are abstractions real, and if so, in what sense?
-
-
-
-Within this framework, abstractions are best understood as:
-
-
-
-• Non-physical structures
-
-
-
-• That exist as relations, patterns, or interpretations
-
-
-
-• Dependent on physical systems for representation and use
-
-
-
-This position avoids two extremes:
-
-
-
-• It does not treat abstractions as independent physical objects
-
-
-
-• It does not dismiss them as meaningless or unreal
+However, this does not imply that reality itself is subjective.
 
 
 
@@ -342,99 +130,45 @@ Instead:
 
 
 
-> Abstractions are real as informational or relational structures, but they are not physical
-
-substances.
+> Reality is objective, but access to it is constrained and perspectival.
 
 
 
-They exist:
+Observers interact with the same underlying reality, but through different informational channels.
 
 
 
-• In minds (as interpreted structures)
-
-
-
-• In systems (as encoded representations)
-
-
-
-• In shared frameworks (e.g., mathematics, language)
-
-
-
-A.7 Dependence on Physical Instantiation
+12.8 Knowledge as Structured Uncertainty
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Although abstractions are non-physical, they are:
+Because knowledge depends on signals and inference, it is inherently:
 
 
 
-• Accessed through physical systems
+• Probabilistic rather than absolute
 
 
 
-• Represented by physical states
+• Revisable in light of new evidence
 
 
 
-• Transmitted via physical signals
+• Context-dependent
 
 
 
-For example:
+Even highly reliable knowledge remains:
 
 
 
-• A mathematical equation exists as an abstract relation
+• Dependent on available signals
 
 
 
-• But it is written as symbols (physical) or stored in memory (physical encoding)
-
-
-
-Thus:
-
-
-
-> Abstractions require physical instantiation for access, but are not identical to those
-
-physical instantiations.
-
-
-
-A.8 Sensory Inaccessibility of Abstractions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because abstractions lack physical properties:
-
-
-
-• They cannot be directly detected by sensory systems
-
-
-
-• They cannot be seen, heard, or tasted in themselves
-
-
-
-What is detected instead are:
-
-
-
-• Representations (words, symbols, neural activity)
-
-
-
-• Which are then interpreted as abstract meaning
+• Subject to interpretive limitations
 
 
 
@@ -442,45 +176,135 @@ Thus:
 
 
 
-> We never perceive abstractions directly—we perceive physical representations and interpret them.
+> Certainty is not a property of knowledge, but an assessment of confidence within constraints.
 
 
 
-A.9 Summary
+12.9 Unified Principles
 
-~~~~~~~~~~~
-
-
-
-This section clarifies the relationship between abstraction and physical reality:
+~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-• Sensory systems (including taste) require physical interaction
+The framework can be summarized through the following core principles:
 
 
 
-• Abstractions lack the physical properties required for such interaction
+1.  Signal Mediation
 
 
 
-• Therefore, abstractions cannot be directly sensed
+> All knowledge arises from detectable signals.
 
 
 
-At the same time:
+2.  Detection Constraint
 
 
 
-• Emotions, language, and memory involve both physical processes and abstract interpretations
+> What cannot be detected cannot be known.
 
 
 
-• Abstractions are real as informational structures, but non-physical in nature
+3.  Inference Dependence
 
 
 
-• They depend on physical systems for representation, but are not reducible to those systems
+> Interpretation is required to transform signals into knowledge.
+
+
+
+4.  Reconstruction of the Past
+
+
+
+> The past is accessed only through present traces.
+
+
+
+5.  Representation vs Instantiation
+
+
+
+> Models and signals are not the systems they represent.
+
+
+
+6.  Structural Limits
+
+
+
+> Knowledge is bounded by logical, physical, and computational constraints.
+
+
+
+7.  Observer-Relative Access
+
+
+
+> Knowledge depends on detection capabilities without implying subjective reality.
+
+
+
+8.  Layered Access
+
+
+
+> Knowledge is reached through a layered chain in which each link depends on those below it,
+
+culminating in reflective confirmation.
+
+
+
+9.  Comparison at Every Level
+
+
+
+> Every link from reception to reflective confirmation is a comparison: signal against baseline,
+
+signal against signal, signal against held pattern, signal against prediction, and result against
+
+further signals.
+
+
+
+10. Scope of Confirmation
+
+
+
+> What is known extends only as far as what has been confirmed.
+
+
+
+12.10 Summary
+
+~~~~~~~~~~~~~
+
+
+
+This section consolidates the paper's central claims into a coherent framework:
+
+
+
+• Reality is accessed through signals
+
+
+
+• Signals are accessed through detection
+
+
+
+• Detection contributes to knowledge through processes of generation, interpretation, and iterative
+
+  refinement.
+
+
+
+• Detection becomes knowledge through a layered chain that culminates in reflective confirmation
+
+
+
+• All stages are subject to structural constraints
 
 
 
@@ -488,87 +312,541 @@ Thus:
 
 
 
-> Abstractions are non-physical structures that become accessible only through their physical
+> Knowledge is not direct access to reality, but a structured process of interpreting signals within
 
-representations and the interpretive processes applied to them.
+bounded systems.
+
+
+
+The next section explores the broader implications of this framework, including its relevance to
+
+artificial intelligence, scientific reasoning, and human understanding of certainty.
+
+
+
+12.11 External Reality and the Status of Signals
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework developed in this paper establishes that all access to reality is mediated through
+
+signals. This raises a fundamental philosophical question:
+
+
+
+> If only signals are ever accessed, on what basis do we infer the existence of an external reality
+
+beyond those signals?
+
+
+
+Two broad interpretations are logically available:
+
+
+
+• Signal-only interpretation: Signals and their interpretations constitute the entirety of what
+
+  exists; no external reality need be posited.
+
+
+
+• External-reality interpretation: Signals are effects of underlying systems or processes that exist
+
+  independently of their detection.
+
+
+
+The present framework adopts the second interpretation. This commitment is not derived from direct
+
+access to external reality—since such access is, by definition, unavailable—but from the
+
+explanatory and structural advantages it provides.
+
+
+
+Several considerations support this stance:
+
+
+
+1. Causal coherence
+
+
+
+Signals exhibit structured regularities that are most naturally explained as the result of
+
+interactions with stable underlying systems. Treating signals as effects of external causes provides
+
+a coherent account of why signals are ordered, repeatable, and law-like.
+
+
+
+2. Cross-observer consistency
+
+
+
+Independent observers, using different detection mechanisms, can converge on highly similar
+
+descriptions of phenomena. This convergence is most straightforwardly explained by the existence of
+
+a shared external reality generating consistent signals across observers.
+
+
+
+3. Predictive success
+
+
+
+Models that treat signals as arising from external systems enable reliable prediction and
+
+manipulation of future observations. The success of such models suggests that they are tracking
+
+stable features of an underlying reality, rather than merely organizing self-contained signal
+
+patterns.
+
+
+
+4. Constraint structure
+
+
+
+Signals are not arbitrary; they are constrained by physical, logical, and computational limits.
+
+These constraints are more plausibly understood as reflecting the structure of an underlying reality
+
+than as unexplained properties of signals themselves.
+
+
+
+Importantly, this inference does not claim that external reality is known directly or completely.
+
+Rather, it asserts that:
+
+
+
+> External reality is the best-supported explanatory posit for the structured, constrained, and
+
+intersubjectively consistent signals we observe.
+
+
+
+Thus, the framework maintains a form of epistemically constrained realism:
+
+
+
+• Reality is objective and exists independently of observation
+
+
+
+• Access to that reality is always indirect, mediated by signals
+
+
+
+• Knowledge consists of structured inferences about that reality based on available signals
+
+
+
+This position preserves the central thesis of signal mediation while avoiding the collapse into a
+
+purely signal-contained ontology.
+
+
+
+12.11.1 Status of External Reality Within the Framework
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework supports an interpretation in which an external, observer-independent reality exists
+
+and produces the signals that systems detect and interpret.
+
+
+
+This interpretation is favored because it provides:
+
+
+
+Causal coherence across observations
+
+
+
+Consistency across independent observers
+
+
+
+Explanatory power for persistent structure in detected signals
+
+
+
+Predictive reliability in scientific practice
+
+
+
+However, it is important to clarify:
+
+
+
+This interpretation is not strictly derived from the signal-based framework itself
+
+
+
+The framework is compatible with alternative positions, including:
+
+
+
+Phenomenalism (reality as structured experience)
+
+
+
+Idealism (reality as fundamentally mental)
+
+
+
+Such positions can accept the full signal-based structure while differing in their ontological
+
+commitments.
+
+
+
+Thus:
+
+
+
+The framework constrains how reality can be accessed
+
+
+
+But does not uniquely determine what reality ultimately is
 
 
 
 —----------------------------------------------------------------------------------------------—
 
-Appendix A.10 Self-Perception of Memory and Imagination
+
 
 —----------------------------------------------------------------------------------------------—
 
 
 
-A.10.1 The Appearance of Direct Access
+—----------------------------------------------------------------------------------------------—
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+13. Implications
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+13.1 Implications for Artificial Intelligence
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Within the signal-based framework, artificial intelligence systems operate under the same
+
+fundamental constraints as biological systems:
+
+
+
+• They receive inputs as signals (data)
+
+
+
+• They process those signals through structured models
+
+
+
+• They produce outputs based on inference and pattern matching
+
+
+
+This leads to several important implications:
+
+
+
+1.  AI does not access reality directly
+
+
+
+> It operates entirely on representations derived from data.
+
+
+
+2.  What an AI system can represent or infer is bounded by training data and input signals
+
+
+
+> If relevant signals are absent, the system cannot infer corresponding truths.
+
+
+
+3.  AI cannot inherently verify truth
+
+
+
+> It can assess consistency or likelihood, but verification requires external grounding.
+
+
+
+4.  Unobserved or unrecorded events remain inaccessible
+
+
+
+> Just as with human cognition, AI cannot recover information that has no available signal
+
+representation.
+
+
+
+Thus:
+
+
+
+> AI systems are fundamentally signal-processing entities, not direct observers of reality.
+
+
+
+The layered chain of Section 3.6 locates what remains open. Reception, pattern processing, pattern
+
+matching, and registering are clearly present in artificial systems. Whether awareness, and with it
+
+recognition, is present is unsettled, and the framework does not settle it. Verification, the third
+
+implication above, corresponds to reflective confirmation: comparing a system's own results against
+
+further signals that are independent of the data from which those results were produced.
+
+
+
+13.2 Implications for Scientific Reasoning
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Science, as previously discussed, is a structured method of signal interpretation. The framework
+
+reinforces several key points:
+
+
+
+• Scientific knowledge depends on observable evidence
+
+
+
+• Instruments extend detection capabilities but do not eliminate interpretive constraints
+
+
+
+• All measurements are mediated by signal interaction and processing
+
+
+
+This leads to a refined understanding:
+
+
+
+> Scientific knowledge is constrained not only by current technology, but by what signals can exist
+
+and be detected.
+
+
+
+Additionally:
+
+
+
+• Competing theories may explain the same signals
+
+
+
+• Interpretation plays a central role in theory selection
+
+
+
+• Absolute certainty is not attainable—only increasing levels of confidence
+
+
+
+13.3 Implications for Human Certainty and Belief
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework highlights a gap between subjective certainty and epistemic reliability.
+
+
+
+Humans often:
+
+
+
+• Experience strong confidence in beliefs
+
+
+
+• Treat perception or memory as direct access to truth
+
+
+
+• Rely on intuition or authority
+
+
+
+However:
+
+
+
+• Confidence does not guarantee correctness
+
+
+
+• Memory is reconstructive
+
+
+
+• Perception is mediated and limited
+
+
+
+Thus:
+
+
+
+> Certainty is a psychological state, not a guarantee of truth.
+
+
+
+This has implications for:
+
+
+
+• Critical thinking
+
+
+
+• Evaluation of evidence
+
+
+
+• Interpretation of personal experience
+
+
+
+13.4 Implications for Knowledge Limits
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-It is often assumed that individuals have direct access to their own memories and imaginings. When
-
-one recalls an event or forms a mental image, the experience can feel immediate and self-evident, as
-
-though one is "seeing" or "revisiting" something internally.
+A central consequence of the framework is the recognition that:
 
 
 
-However, within the signal-based framework, this appearance requires clarification:
+> Some truths may be permanently unknowable.
 
 
 
-> Even one's own memories and imaginings are not directly accessed—they are internally generated
-
-signals that are interpreted in the present.
+This follows from:
 
 
 
-The sense of directness arises from the fact that both the generation and interpretation of these
-
-signals occur within the same system, giving the impression of unmediated access.
+• Signal absence (no detectable trace)
 
 
 
-A.10.2 Internal Signal Generation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+• Signal loss (information degraded or destroyed)
 
 
 
-When a person remembers or imagines something, the brain does not retrieve a stored, fully intact
-
-representation. Instead, it:
+• Detection limits (signals exist but cannot be observed)
 
 
 
-• Reactivates distributed neural patterns
+• Interpretive limits (signals cannot be fully understood)
 
 
 
-• Reconstructs sensory-like signals (visual, auditory, emotional, etc.)
+Examples include:
 
 
 
-• Integrates fragments into a coherent experience
+• Fine-grained details of past events with no surviving traces
 
 
 
-These internally generated signals can resemble external perception:
+• Internal mental processes not externally expressed
 
 
 
-• Visual imagery may resemble seeing
+• Hypothetical domains that do not interact with observable reality
 
 
 
-• Auditory imagery may resemble hearing
+This reframes ignorance:
 
 
 
-• Emotional recall may resemble current feeling
+• Not all unknowns are temporary
+
+
+
+• Some are structurally inaccessible
+
+
+
+• Others are knowable, but too costly for a given system to confirm (Section 2.2.3)
+
+
+
+13.5 Implications for Simulation and Digital Systems
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The distinction between representation and instantiation has practical consequences:
+
+
+
+• Simulations provide informational models, not physical realization
+
+
+
+• Digital systems can approximate behavior without reproducing underlying processes
+
+
+
+• Claims about equivalence between simulated and biological systems must be carefully evaluated
+
+
+
+This impacts discussions of:
+
+
+
+• Artificial consciousness
+
+
+
+• Virtual environments
+
+
+
+• Mind uploading
 
 
 
@@ -576,392 +854,58 @@ Thus:
 
 
 
-> Memory and imagination involve the internal generation of signals that mimic perceptual input.
+> Simulation expands representation, but does not eliminate substrate constraints.
 
 
 
-A.10.3 Perception of Internally Generated Signals
+13.6 Implications for Communication and Society
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Once generated, these internal signals are processed by the same or similar systems used for
+Because knowledge depends on signal interpretation:
 
-external perception.
 
 
+• Communication becomes essential for shared understanding
 
-This means:
 
 
+• Explanation is required to structure and transmit knowledge
 
-• The brain perceives its own generated signals
 
 
+• Miscommunication leads to divergence in interpretation
 
-• Interpretation occurs using familiar perceptual and cognitive pathways
 
 
+This implies:
 
-• The resulting experience is treated as meaningful content
 
 
+• Societal knowledge depends on effective signal transmission and interpretation
 
-This creates a recursive structure:
 
 
+• Errors can propagate through flawed or incomplete signals
 
-> The system generates signals and then interprets those signals as experience.
 
 
+• Clarification and explanation are necessary for stability and progress
 
-However, this does not constitute direct access to past events or to internal states. It
 
-remains a case of:
 
-
-
-• Signal generation
-
-
-
-• Signal detection (within the system)
-
-
-
-• Signal interpretation
-
-
-
-A.10.4 Memory vs. Imagination
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Both memory and imagination follow this same structural process, but differ in origin and
-
-constraint:
-
-
-
-Memory
-
-
-
-• Constrained by prior physical encoding (past neural states)
-
-
-
-• Influenced by stored patterns and traces
-
-
-
-• Aimed at reconstructing past events
-
-
-
-Imagination
-
-
-
-• Need not be constrained by a specific past event, though it can be, as when someone remembers
-
-  yesterday's daydream and continues it to an ending
-
-
-
-• Generated through recombination, variation, or novel construction
-
-
-
-• May draw on memory but is not bound to it
-
-
-
-Despite these differences:
-
-
-
-> Both memory and imagination are present-time constructions based on internally generated signals.
-
-
-
-A.10.5 Absence of a Truth Marker
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A critical consequence of this structure is that:
-
-
-
-> There is no intrinsic marker within internally generated signals that guarantees whether they
-
-correspond to actual past events.
-
-
-
-The brain does not attach a definitive "true" or "imagined" label to experiences at the level of raw
-
-signal generation.
-
-
-
-As a result:
-
-
-
-• Memories can be mistaken for imagination
-
-
-
-• Imagined events can feel like memories
-
-
-
-• Confidence does not guarantee accuracy
-
-
-
-Distinguishing between memory and imagination often requires:
-
-
-
-• External corroboration
-
-
-
-• Consistency with other evidence
-
-
-
-• Contextual reasoning
-
-
-
-A.10.6 First-Person Access Reinterpreted
+13.7 Implications for Epistemic Humility
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-First-person access to memory and imagination differs from third-person observation in immediacy,
+Perhaps the most general implication is the need for epistemic humility.
 
-but not in fundamental structure.
 
 
-
-• First-person access: interpretation of internally generated signals
-
-
-
-• Third-person access: interpretation of externally observed signals
-
-
-
-In both cases:
-
-
-
-> Knowledge arises through signal-mediated processes involving both generation and interpretation,
-
-not direct access to an independent entity.
-
-
-
-Thus, the idea of "direct introspective access" should be understood as:
-
-
-
-• Internally mediated, not unmediated
-
-
-
-• Immediate in experience, but still structured by signal processing
-
-
-
-A.10.7 Implications
-
-~~~~~~~~~~~~~~~~~~~
-
-
-
-This analysis leads to several implications:
-
-
-
-1.  Self-perception is mediated
-
-
-
-> Even one's own mental content is accessed through internal signals.
-
-
-
-2.  Memory is not re-experiencing the past
-
-
-
-> It is reconstruction based on present neural activity.
-
-
-
-3.  Imagination and memory share mechanisms
-
-
-
-> They differ in constraint, not in fundamental process.
-
-
-
-4.  Certainty is limited
-
-
-
-> Internal experience does not guarantee correspondence with past reality.
-
-
-
-5.  Interpretation is unavoidable
-
-
-
-> The system must interpret its own generated signals to form experience.
-
-
-
-A.10.8 Summary
-
-~~~~~~~~~~~~~~
-
-
-
-Perceiving one's own memories and imaginings does not involve direct access to anything stored or
-
-external. Instead:
-
-
-
-• The brain generates internal signals
-
-
-
-• These signals are processed as perceptual-like experiences
-
-
-
-• The system interprets these signals as memory or imagination
-
-
-
-Thus:
-
-
-
-> Even self-perception of mental content follows the same signal-based structure: generation,
-
-detection, and interpretation within the present.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All forms of experience—external or internal—are mediated through signals and inference,
-
-rather than direct access to reality.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-X. Generated Internal States: Emotions, Intentions, Desires, and Beliefs
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-X.1 The Generated-State Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    Within the signal-based framework, all access to reality is mediated by detectable signals, and
-
-    internal states are accessed and constituted through interpretive processes rather than direct
-
-    observation.
-
-
-
-    Signals encode physical or informational variation; they do not themselves contain fully formed
-
-    internal states such as emotions, intentions, desires, or beliefs.
-
-
-
-    Accordingly:
-
-
-
-    Within this framework, any internal state that depends upon information about the world must be
-
-    generated by the system through processing applied to signals.
-
-
-
-    This yields the following general principle:
-
-
-
-    Generated-State Constraint:
-
-
-
-    Internal mental states—including emotions, intentions, desires, beliefs, and perceived
-
-    meanings—are not externally transmitted in completed form, but are generated by the
-
-    system through processes of interpretation, evaluation, inference, and internal organization
-
-    applied to signals.
-
-
-
-X.2 Derivation
-
-~~~~~~~~~~~~~~
-
-
-
-    The Generated-State Constraint follows from the broader principles of the framework:
-
-
-
-    Premise 1 --- Signal Mediation
-
-
-
-    All epistemic access to reality occurs via detectable signals.
-
-
-
-    Premise 2 --- No Direct Access to Internal States
-
-
-
-    Internal states are not directly observed but are accessed through
-
-    interpretive processes.
-
-
-
-    Premise 3 --- Signals Do Not Contain Fully Formed Mental States
+Given that:
 
 

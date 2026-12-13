@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 63 (1,799 words)
+Part 15 of 63 (1,790 words)
+
+classical geometry, not as a fundamental statement about pre-geometric structure.
+
+
+
+Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
+
+causal relations and generative ordering. This principle connects naturally to the
+
+Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
+
+that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
+
+strengthens these results from a mathematical convenience into an ontological commitment: geometry
+
+is not prior to causality but is derived from it. The generative ordering therefore takes
+
+ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
+
+
+
+Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
+
+priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
+
+
+
+        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
+
+
+
+Each step in this chain has associated formal conditions for when the transition becomes valid. The
+
+step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
+
+theory. The step from conformal geometry to full metric requires specifying a volume element (in
+
+causal-set theory, this is supplied by the counting measure). The step from full metric to GR
+
+dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
 
 ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
 
@@ -108,15 +148,17 @@ region: an achronal three-dimensional hypersurface, spacelike wherever τ is dif
 
 cuts across every system at once, not the region occupied by any particular one. The state at a
 
-generation stage is a mathematical object: the Cauchy data on Σ_σ (the induced metric, the extrinsic
+generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
 
-curvature, and the matter fields with their conjugate data, subject to the constraints), a point in
+metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
 
-the constrained phase space of the Einstein–matter system. What exists is the physical configuration
+constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
 
-of fields and matter that this state describes. In pre-geometric contexts, the phrase should be read
+the physical state that these data describe: the configuration of fields and matter, together with
 
-as “the present generation stage Σ_σ.”
+how they are changing. In pre-geometric contexts, the phrase should be read as “the present
+
+generation stage Σ_σ.”
 
 
 
@@ -289,57 +331,3 @@ framework. No contradiction arises from this termination; it is a feature of all
 theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
 
 formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no
-
-regress threatens because no further explanation is required of a primitive.
-
-
-
-Unified Ontological Thesis of CTGP. Reality is fundamentally constituted by a minimal lawful
-
-generative structure consisting of a primitive ordering parameter σ and associated causal relations
-
-C. Classical spacetime geometry, relativistic causal structure, stress-energy descriptions, and
-
-Einsteinian dynamics are emergent effective representations arising when the generated domain
-
-acquires sufficient structure to support stable signal propagation and reproducible dynamical
-
-regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
-
-of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
-
-This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
-
-principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
-
-machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
-
-are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
-
-research program as much as a completed theory; and explanatory termination at the primitive level
-
-is not a deficiency but a philosophical necessity shared by all foundational theories.
-
-
-
-====================================================================================================
-
-PART III. Physical Realization and Empirical Standing
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-11. Admissible Generation Laws: A Consistency Analysis
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The generative present of §6 is fixed by geometry. A natural further hypothesis is that the rate at
-
-which σ advances depends on local physical conditions — in particular, that generation proceeds
-
-faster where matter is denser. Such a law would give the generation parameter physical content

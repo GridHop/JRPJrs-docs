@@ -1,6 +1,44 @@
 # Info
 
-Part 07 of 24 (1,800 words)
+Part 07 of 24 (1,797 words)
+
+If any one of these fails, we do not call the thing a system.
+
+
+
+No metaphysics smuggled in. No dependence claims. Just structure.
+
+
+
+1. What this definition does
+
+
+
+not imply (important)
+
+
+
+This definition does not imply:
+
+
+
+autonomy independence reducibility or irreducibility ontological priority of parts or whole
+
+metaphysical realism or anti-realism
+
+
+
+It answers only:
+
+
+
+Is this an organized multiplicity that behaves as a unit?
+
+
+
+Nothing more. Nothing less.
+
+
 
 So “system” here is structural, not metaphysical.
 
@@ -683,29 +721,3 @@ becomes knowledge only once it is confirmed.
 This isn’t just “communication is important”—it’s:
 
 
-
-explanation = transferring causal models instead of forcing rediscovery
-
-
-
-That’s why explanation scales civilization and imitation alone doesn’t.
-
-
-
-No explanation → everyone keeps touching the stove.
-
-
-
-It also explains why:
-
-
-
-authoritarian systems stagnate anti-explanation cultures become brittle “just do it this way”
-
-collapses under complexity
-
-
-
-This overlaps with research on cumulative culture, which credits teaching and high-fidelity social
-
-learning (imitation included) with letting knowledge build up across generations. The claim that

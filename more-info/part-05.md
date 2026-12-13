@@ -1,6 +1,44 @@
 # More Info
 
-Part 05 of 6 (1,788 words)
+Part 05 of 6 (1,795 words)
+
+                               |                          | faces major safety and ethical barriers.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Human with substantially       | Plausibly                | Genetic engineering, tissue engineering,
+
+engineered biological traits   |                          | and prosthetics are active research
+
+                               |                          | fields.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Copy of a person’s brain       | Possibly                 | Whole-brain mapping of a human at the
+
+structure                      |                          | necessary resolution is far beyond
+
+                               |                          | current capability.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Memories and personality       | Unknown; not obviously   | It is not yet known what physical
+
+reproduced in another brain    | forbidden by known       | information suffices to reconstruct
+
+                               | physics                  | long-term memories.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Whole-brain emulation          | A serious but highly     | Studied by researchers; not achieved for
+
+                               | speculative hypothesis   | any animal’s complete brain in the full
+
+                               |                          | sense, let alone a human’s.
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Exact instantaneous physical   | Not known to be          | Measurement and reconstruction at that
 
 state, including quantum state | achievable               | level would be extraordinarily demanding
 
@@ -349,43 +387,3 @@ is not required. The structure is:
 
 
     external physical event → interaction with the digital system → digital consequence → an outcome
-
-      that is unpredictable from within the digital environment
-
-
-
-====================================================================================================
-
-CONCLUSION
-
-====================================================================================================
-
-
-
-Read together, these frameworks support a single picture. Reality is not a warehouse of things and
-
-their descriptions. It is an ongoing causal process in which present states inherit the transformed
-
-consequences of earlier states, representations model those states without becoming them, and some
-
-processes, such as persons, may persist through particular kinds of causal continuity rather than
-
-through informational similarity alone.
-
-
-
-What happened shapes reality without needing to remain: it is causally ancestral to the present, but
-
-the causal work is done by the consequences the present inherits. What may happen guides action
-
-without needing to exist: the guidance comes from present representations of possibilities that
-
-agents construct:
-
-
-
-    past → present consequences → agents
-
-    agents → present representations of possibilities → future consequences
-
-

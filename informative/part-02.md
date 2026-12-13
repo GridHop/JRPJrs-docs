@@ -1,4 +1,12 @@
-A record of something is not the thing itself. A photograph of yesterday is not yesterday, a memory of an event is not the event, and a spacetime diagram containing an event is not the event occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) represents the present world’s history mathematically, without implying that earlier stages continue to exist alongside the present. The signal-based epistemology makes the parallel point about knowledge: past events are inferred from present evidence rather than directly observed.
+(Andersson's, Galloway's and Howard's) "Cosmological Time (represented by the symbol τ)" is "the longest proper time along any causal path" or "the supremum of proper time along past-directed causal curves", which in a big-bang universe is the maximal proper time elapsed since the initial singularity. Regarding block-universe's "slice and loaf", a τ-slice is an instant of the universe as a whole in cosmological time. Our universe's cosmological time is gapless and each τ-slice has every part of our universe co-occurring during cosmological time. τ uses only the spacetime geometry. An alternative slice's "now" comes from synchronizing clocks with light signals in its own momentary rest frame, and it changes with its speed. Both slicings can be drawn, but they aren't on a par: one depends on who's doing the slicing, and the other doesn't. The observer-dependent slicing is still a valid way of labeling events, but what exists of any such slice is only where it meets the current τ-slice. That's why τ works as a universal time standard. It isn't a clock that sets anyone's local rate, since clocks that track local time keep their own proper time, but it's the common time every one of them sits under. One can call a τ-slice "one shared tick of the cosmic clock", where "tick" means one instant of a gapless succession, not a discrete beat with gaps between beats.
+
+In accordance with the framework CTGP, I did not exist until the conditions for my formation were satisfied, and my parents' actions were among the necessary causes.
+
+Reality, Information, and Knowledge
+
+1. Reality and information about reality are different categories
+
+A record of something is not the thing itself. A photograph of yesterday is not yesterday, a memory of an event is not the event, and a spacetime diagram containing an event is not the event occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) mathematically represents the present world’s history (here “world” means the universe as a whole, everything that exists, not the Earth), without implying that earlier stages continue to exist alongside the present. The signal-based epistemology makes the parallel point about knowledge: past events are inferred from present evidence rather than directly observed.
 
 A description can be structurally faithful without being ontologically identical to what it describes. A map can accurately describe a city without containing the city, and a mathematical model can represent a physical system without constituting another instance of that system. Three things must therefore be distinguished:
 
@@ -96,37 +104,3 @@ Three epistemic conditions are worth distinguishing:
 
 \* Known: the observer or system has confirmed the matter with sufficient evidence.  
 \* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
-\* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
-
-Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
-
-6. One reality, many information channels
-
-Observers differ in location, senses, history, computational capacity, causal access, and interpretive models. Consequently, they may possess different information about the same reality.
-
-This does not require separate realities for separate observers. Differences in perception and belief can arise from differences in evidence, processing, and interpretation.
-
-The position is neither naive realism nor the claim that everything is subjective: reality can be observer-independent while access to it remains perspectival and limited.
-
-7. Coherence versus contact
-
-A coherent model is internally consistent; an empirically successful model also makes contact with reality through observation, prediction, and testing.
-
-Coherence alone does not establish truth. A logically consistent explanation can be wrong if its claims fail to correspond to the world.
-
-The signal-based framework also describes useful explanations as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
-
-Knowledge, on this approach, is not possession of a complete picture of reality. It is a sufficiently confirmed understanding developed through reliable interactions with available evidence.
-
-Science accordingly involves constructing, testing, and improving models rather than merely accumulating descriptions.
-
-8. Reality exceeds our models
-
-If reality were identical to an observer’s current model, discovery and error would lose their ordinary distinction. Reality can surprise us precisely because our representations can be incomplete or mistaken.
-
-Consider the progression:
-
-causal access → information → representation → reconstruction → identity
-
-None of these transitions is automatic.
-

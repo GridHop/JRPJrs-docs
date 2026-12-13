@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 69 (1,789 words)
+Part 07 of 69 (1,796 words)
+
+Together these postulates define a model in which spacetime is not a static four-dimensional block
+
+but a dynamically generated causal structure whose present boundary advances through cosmological
+
+time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
+
+structure required for the existence of physical succession is the σ field and its constraint
+
+equations. All additional physical laws are effective or emergent within this hierarchy.
+
+
+
+5.4 Continuous Causal Becoming and Conservation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
+
+disappearing independently. Rather, each present state emerges from immediately preceding states in
+
+unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
+
+of physical becoming, in which later states arise from prior states and inherit their consequences
+
+through lawful causal continuity.
+
+
+
+Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
+
+replacement but the gapless temporal and generative progression of physical reality itself.
+
+Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
+
+becomes what it next is, in accordance with physical law.
+
+
+
+Present physical records are instantiated in finite substrates and are therefore constrained by
+
+entropy production, decoherence, noise, and storage limitations. Record formation depends on
+
+amplification and stabilization of correlations; record persistence depends on resistance to
+
+thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
 
 incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
 
@@ -291,33 +339,3 @@ topological hypersurfaces rather than smooth spacelike ones; since τ is locally
 differentiable almost everywhere, and statements that use the unit normal of the foliation hold
 
 wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
-
-solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
-
-description breaks down while the present defined by τ does not (§11.4).
-
-
-
-Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
-
-surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
-
-domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
-
-or after a level set meets that level set, and nothing outside it can influence what comes after it.
-
-The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
-
-toward the past along every inextendible causal curve and increases strictly and continuously along
-
-it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
-
-otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
-
-causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
-
-hole, whose causal past contains the entire exterior, meets every later level set despite its finite
-
-proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
-
-Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later

@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 50 of 63 (1,793 words)
+Part 50 of 63 (1,797 words)
+
+    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
+
+    11.2). Within the perspective-neutral construction, events that carry physical states to
+
+    physical states require collapse operators whose action on physical states agrees with that of
+
+    invariant, relational operators; this does not single out the particular flash ontology used
+
+    here (§7.4).
+
+
+
+    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
+
+    Definition 12.1 (Proposition 12.2).
+
+
+
+    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
+
+    a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
+
+    (Proposition 13.1).
+
+
+
+    (14) Agreement of density operators on every hypersurface does not fix the probabilities of
+
+    realized histories (Proposition 13.2). For causally local instruments on a finite causal order,
+
+    realized-history probabilities are foliation-independent and outcome marginals do not depend on
+
+    instruments outside the designated predecessor set, so within such finite models the choice of
+
+    generative foliation is empirically invisible (Theorem 13.4, Corollary 13.5); the result extends
+
+    to countably many events with finite pasts (Proposition 13.7), and identifying the predecessor
+
+    set with the relativistic causal past requires the further assumptions (E1)–(E6).
+
+
+
+    (15) For finite networks of gapless detectors on a free relativistic field, realized-history
+
+    probabilities are foliation-independent, detector statistics are given explicitly, and there is
+
+    no operational signaling between causally separated regions, including in Sorkin’s three-region
+
+    configuration (Theorem 13.9). Localizing the Kraus operators of an operation does not by itself
+
+    secure this (Example 13.10).
+
+
+
+    (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
+
+    instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-
+
+    diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
+
+    foliation-independent histories and no signaling between causally separated regions (Corollary
 
     13.14), subject to the limitations (L1)–(L4).
 
@@ -281,81 +343,3 @@ Q18. Answers to the Original Questions
 Question                                     | Answer in this preprint
 
 ---------------------------------------------+------------------------------------------------------
-
-(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
-
-                                             | properties; events are not sharp values (Prop. 4.4).
-
-                                             | Determinacy is frame-independent (Prop. 5.2).
-
-
-
-(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
-
-                                             | 5.8); identity of the world is Thesis 5.10. State
-
-                                             | alone is insufficient (Prop. 5.9).
-
-
-
-(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
-
-                                             | generation (Thm 5.12).
-
-
-
-(T4) Where does L sit relative to the state? | Generated, admissible, not a function of S, accurate,
-
-                                             | frame-covariant, dynamically idle (Thm 5.20).
-
-
-
-(T5) Generative ordering and generability?   | Order shared by all frames (Prop. 10.1); generable in
-
-                                             | every frame (Cor. 5.14); continuous form (§9).
-
-
-
-Same history, or merely assumed?             | Exact criterion (C3) that can fail and is preserved
-
-                                             | by the dynamics; checkable only through records, and
-
-                                             | possibly unknowable (Prop. 5.19).
-
-
-
-Does CTGP add anything beyond covariance?    | Yes: it excludes otherwise QRF-covariant models, e.g.
-
-                                             | history-dependent laws (Prop. 11.4), and, within the
-
-                                             | construction, requires collapse operators that act
-
-                                             | relationally on physical states (§7.4, §11).
-
-
-
-Why a primitive profile, not an encoding?    | Formally interchangeable (Prop. 5.21); given CTGP’s
-
-                                             | truthmaker principle and the non-existence of past
-
-                                             | events, the profile supplies the present ground for
-
-                                             | past-tense truths (§5.7).
-
-
-
-Concrete single-outcome model?               | Three particles on ℤ_N, relational flashes (§§6–9).
-
-
-
-Relativistic quantum field theory?           | Admissibility criterion (Def. 12.1); ensembles do not
-
-                                             | fix histories (Prop. 13.2); finite realized-history
-
-                                             | consistency (Thm 13.4, Prop. 13.7); free-field
-
-                                             | detectors with no-signaling (Thm 13.9); Gaussian
-
-                                             | collapse on fixed regions (Cor. 13.14), its energy
-
-                                             | cost (Prop. 13.16), and at Poisson locations,

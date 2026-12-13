@@ -1,3 +1,25 @@
+The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
+
+A photograph of a fire and a plan to start a fire may represent similar events while functioning very differently.
+
+PART IV. Personal Identity
+
+18. Identity as one’s own causal continuity
+
+One candidate account of personal identity emphasizes the continuity of an individual’s mind. A more basic account locates identity in the individual’s own causal continuity.
+
+This does not require retaining the same atoms, bodily configuration, or mental contents throughout life.
+
+Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual.
+
+The proposed criterion is:
+
+Personal identity consists in one’s own causal continuity, rather than persistence of a particular material configuration or particular psychological contents.
+
+Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate personal identity. Neither does amnesia severe enough to leave someone with an entirely new personality: the same individual continues, even though much of what shaped them and made their characteristics recognizably their own may be lost.
+
+The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
+
 Three forms of continuity are relevant, and only the last is what personal identity consists in:
 
 \* Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new personality, without stopping it.  
@@ -175,44 +197,4 @@ The relevant target would be the physical organization sufficient to reproduce t
 Exactly which details are necessary remains unknown.
 
 Brain–computer interfaces can already decode restricted forms of neural activity for communication or device control, but they are far from extracting and reconstructing a complete human mind.
-
-Functional equivalence, conscious experience, and numerical identity are separate questions.
-
-29. The unaware duplicate
-
-A hypothetical duplicate possessing the original’s memories might sincerely believe it personally experienced every remembered event.
-
-Its internal evidence could be indistinguishable from that of the original, depending on how completely the relevant cognitive states were reproduced.
-
-That would not independently establish the historical identity of the duplicate.
-
-External evidence about the duplication process might distinguish their causal histories.
-
-This separates two claims:
-
-“I remember X” and “I personally experienced X.”
-
-The first does not logically guarantee the second.
-
-30. Social and legal consequences
-
-Human duplication, if technologically possible, would raise difficult questions concerning identity, consent, property, relationships, contracts, citizenship, employment, and responsibility.
-
-Both individuals might sincerely claim the same autobiographical history and associated relationships. Both claims would be sincere, but sincerity does not settle which of them is accurate.
-
-A reasonable ethical starting point is to recognize each conscious duplicate as an individual deserving appropriate moral consideration, rather than treating one as less real because of its origin.
-
-The legal allocation of rights and responsibilities would require new rules.
-
-PART VI. Parts and Wholes
-
-31. Being in the universe is not being the universe
-
-The relation “is part of” must be distinguished from “is identical to.”
-
-A teapot in a kitchen occupies part of a house and interacts with its surroundings, but it is not the house.
-
-Likewise, humans are physically constituted within the universe, depend on its processes, and interact with other parts of it.
-
-That does not make any individual human numerically identical to the universe as a whole.
 

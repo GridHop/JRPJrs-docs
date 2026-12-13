@@ -1,6 +1,20 @@
 # Info
 
-Part 18 of 24 (1,786 words)
+Part 18 of 24 (1,791 words)
+
+sense of control and a feedback loop for adjusting on the fly.
+
+
+
+Even though everything here is caused by prior brain states, biology, memories, and limits on what
+
+we know, agency still feels genuine because your actions come from internal computation and self-
+
+referential processing rather than just straight stimulus-response. It’s like the system generates
+
+directives through its own ongoing internal dynamics instead of being a puppet. This fits best with
+
+“compatibilism: free will exists when you act according to your own internal decision-making, even
 
 if that system has causes behind it”. We don’t directly “see” our will but infer it from internal
 
@@ -645,15 +659,3 @@ identifying the particular features of consciousness that enable agency, underst
 participation.
 
 
-
-Is “a system based on externalized physical conduct and its associated ‘intent (only insofar as it
-
-is “evidenced by or inferred from” observable conduct and circumstances, rather than treated as an
-
-independently [without any associated correlation to an external doing, such correlation would
-
-normally be what establishes if intent was acted upon] punishable thing)’, while categorically
-
-excluding purely mental phenomena from accountability” better than “a system that includes
-
-thoughtcrime and doesn’t exclude mental/internal phenomena”? (“Temporary intent” is also a factor,

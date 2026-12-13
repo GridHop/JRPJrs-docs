@@ -1,6 +1,62 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 53 of 63 (1,796 words)
+Part 53 of 63 (1,791 words)
+
+The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
+
+induced data satisfy the ADM constraints and fix their successors under the Einstein equations. This
+
+appendix records the explicit form of the generation parameter in cosmological settings.
+
+
+
+In FLRW with a big-bang singularity, cosmological time is cosmic time: τ = t. A relabeling σ = F(t)
+
+with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity, σ
+
+= t.
+
+
+
+A.3.1 Well-Definedness, Dimensions, and Reparameterization of σ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Three properties of the generation parameter are relied upon elsewhere and are stated explicitly
+
+here. The first is well-definedness. Cosmological time is defined as a supremum over all past-
+
+directed causal curves, not by integration along a chosen congruence, so no path-independence
+
+condition is required: τ(p) is well defined whenever it is finite. Its level sets are future Cauchy
+
+surfaces when τ is regular (Theorem 17.4). A rotating cosmology such as Gödel’s dust solution admits
+
+no regular cosmological time, consistent with the global hyperbolicity requirement of §6.1.
+
+
+
+The second is dimension. For the canonical choice σ = τ, σ carries dimensions of time; for other
+
+relabelings, its dimensions are those of F. The two are related monotonically, induce the same
+
+foliation, and differ only in normalization and units. Statements that σ “corresponds to”
+
+cosmological proper time are to be read in this sense.
+
+
+
+The third is reparameterization. Any strictly increasing F yields an equally admissible parameter,
+
+so σ is fixed only up to monotonic relabeling. This is harmless for every claim the framework makes,
+
+because those claims depend on the level sets of σ and the direction of ∇_μσ, both of which are
+
+relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carries no physical content.
+
+
 
 For reference, the chain from geometry to foliation is as follows: g_{μν} → causal structure → τ,
 
@@ -313,63 +369,3 @@ rules out nonphysical forms of consciousness. The key ontological theses are:
   still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
 
   occurred does not depend on any record of them surviving (§5.2.1).
-
-• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
-
-  neural patterns are re-activated at the present Σ_σ, producing a current experience that
-
-  represents the past. This maps onto empirical findings about memory reconsolidation.
-
-
-
-Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
-
-state is the one being experienced rather than another or all of them at once. Posed as a request
-
-for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
-
-is experienced at its own location, and “now” is indexical. The question that remains is sharper.
-
-Assigning experiences to temporal parts establishes that each part has its experience; it is less
-
-clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
-
-going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
-
-additional ontological fact: only the generatively active state is presently real and presently
-
-undergoing physical realization. Earlier states were experienced when they were present and are not
-
-experienced now, because they no longer exist; later states are not yet experienced, because they
-
-have not been generated.
-
-
-
-CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
-
-grained experience. Because many internal processes leave limited or non-redundant causal traces,
-
-the detailed structure of subjective experience is often underdetermined by publicly accessible
-
-data. This follows directly from the limited persistence and recoverability of causal encodings,
-
-rather than from any non-physical property of consciousness.
-
-
-
-D.2 Classicalization as the Bridge Mechanism
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
-
-proposes classicalization — the combination of decoherence, amplification, and causal continuity —
-
-as the physical bridge from microphysics to determinate experience. The mechanism works in three
-
-stages:
-
-

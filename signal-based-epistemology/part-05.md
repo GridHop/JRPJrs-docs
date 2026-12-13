@@ -1,6 +1,82 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 13 (1,796 words)
+Part 05 of 15 (1,790 words)
+
+the sharpened registering in turn shapes what is observed. Observing always yields at least one
+
+observation, even if only of absence ("nothing appeared there"), of no change, or of unclear content
+
+("something moved, but it was unclear what"). Every observation therefore comes with recognition of
+
+at least a basic kind, since sorting a signal as something—motion, sound, brightness, absence—is
+
+recognition at its most basic.
+
+
+
+Recognition is pattern matching that reaches awareness: being aware of a signal as matching a held
+
+pattern. Recognition is graded, from recognition of a kind to full identification of what something
+
+is, and full identification may come later or not at all.
+
+
+
+A first encounter with something new does not involve recognition of the thing itself, since no held
+
+pattern yet matches it. Instead, its parts or kind are recognized; its novelty is detected as a
+
+failed match against held patterns, novelty being among the strongest attention-gaining properties;
+
+and the encounter lays down a pattern that makes later matching, and so later recognition, possible.
+
+Recognition, literally, is knowing again.
+
+
+
+Recognition requires awareness but not reflection. What operates below awareness is pattern
+
+matching: one's own name in unattended speech is matched before it stands out, and recognized once
+
+it has. Recognition appears in the chain alongside observing because every observation carries at
+
+least basic recognition.
+
+
+
+7. Reflection
+
+
+
+Reflection is being aware of one's own states or results as states or results, taking them up as
+
+objects. It requires awareness, and because being aware of something as a particular kind of thing
+
+already involves recognition, it requires recognition as well. Reflection presupposes the
+
+registering of the states it reflects on, and that registering is implicit rather than reflective,
+
+which is why reflection does not need to be preceded by a further reflection (Section 2.2).
+
+
+
+8. Reflective confirmation
+
+
+
+Reflective confirmation is comparing one's own result against further signals: checking whether a
+
+recognition, interpretation, or belief holds up. It yields identification that has been checked and
+
+holds up, as distinct from recognition alone, and its success is knowledge in the sense defined in
+
+Section 2.1.
+
+
+
+Several structural features of the chain are central to the framework.
+
+
 
 First, dependence runs one way. Each link depends on those below it, but the lower links do not
 
@@ -172,6 +248,32 @@ mistaken for perception.
 
 
 
+No intrinsic marker separates perceived from imagined content. Imagining and perceiving draw on
+
+overlapping neural processes, and whether a visual experience is judged real depends largely on the
+
+strength of the sensory signal: imagined and perceived signals combine, and the combination is
+
+judged real when it is strong enough to cross a threshold (Dijkstra & Fleming, 2023). The strength
+
+of activity in a region of the visual system, the fusiform gyrus, predicts whether people judge an
+
+experience real, whether or not it is, and vivid imagining can drive that activity high enough for
+
+imagery to be taken for perception (Dijkstra et al., 2025). People also judge where an experience
+
+came from by average differences between memories of perceived and imagined events, such as the
+
+amount of sensory and contextual detail they contain (Johnson & Raye, 1981), but these are rules of
+
+thumb that can fail in either direction. Strength and detail are differences of degree, not labels:
+
+they tend to differ with how a signal was generated, and they do not establish whether it
+
+corresponds to anything outside the system.
+
+
+
 Because pattern processing and pattern matching do not require awareness, what reaches awareness
 
 has usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems
@@ -229,165 +331,3 @@ On the side of interpreting, damage to or defects in the brain can weaken patter
 pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
 
 seen clearly but not recognized: the signals arrive and are processed, but matching them against
-
-held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
-
-the brain, signals from the opposite side of space are received but do not register with awareness.
-
-Interpreting can also be diminished temporarily without any damage: fatigue, intoxication, and
-
-anesthesia each reduce it for as long as they last.
-
-
-
-From the inside, the two sources can be indistinguishable, and a diminishment can go unnoticed
-
-altogether. A person experiences only the result of interpreting, not the signals and processes
-
-behind it, and the system often fills gaps; the field loss of glaucoma frequently goes unnoticed
-
-until it is advanced. Whether anything is diminished, and which source is responsible, can
-
-nevertheless be worked out from further signals: an eye examination, a hearing test, brain imaging,
-
-comparison with other people's reports, or a noticed pattern such as repeatedly bumping into things
-
-on one side. Such evidence can make a person aware of a diminishment that could not be perceived
-
-directly, in line with the principle that first-person access is immediate but not infallible
-
-(Section 4.4).
-
-
-
-3.7 Summary of the Signal-Based Model
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The signal-based model of reality access can be summarized as follows:
-
-
-
-1.  All information about reality is conveyed through signals
-
-
-
-2.  Detection is required for any form of knowledge
-
-
-
-3.  The past is accessible only through present traces
-
-
-
-4.  Detection is limited by biological, technological, and physical constraints
-
-
-
-5.  Knowledge is conditioned by the observer's capacity to detect and interpret signals
-
-
-
-This model establishes the structural foundation for the remainder of the paper. If all access to
-
-reality is mediated through signals, then both external observation and internal cognition must
-
-operate within this constraint. The next section applies this framework to internal mental states,
-
-examining how intentions, desires, and emotions are known.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-4. Mind and Internal States: Inference, Not Direct Access
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-4.1 Intentions, Desires, and Feelings
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Internal mental states—such as intentions, desires, and emotions—are often treated as though
-
-they are directly accessible, especially in everyday reasoning. However, under the signal-based
-
-framework, these states are not directly observable, even to the individual experiencing them in a
-
-fully transparent or infallible way.
-
-
-
-Instead, they are:
-
-
-
-• Internally generated processes within a system (e.g., a brain)
-
-
-
-• Expressed outwardly only through signals (speech, behavior, physiological responses)
-
-
-
-• Interpreted through inference, not direct detection
-
-
-
-This leads to a key principle:
-
-
-
-> Internal states are not directly observed--- they are accessed
-
-through signal-mediated processes that involve both interpretation and active generation.
-
-
-
-Even in first-person experience, what one calls an "intention" or "feeling" is the result of
-
-interpreting internal signals (neural activity, bodily states, cognitive patterns), not of direct
-
-observation.
-
-
-
-Internal states are not epistemically uniform. Some experiences arise primarily from the detection
-
-of physiological signals generated by ongoing bodily processes (e.g., hunger, thirst, fatigue,
-
-pain), while others depend substantially upon cognitive appraisal, interpretation, evaluation, or
-
-meaning-attribution (e.g., anxiety, worry, anticipation, regret). In many cases both components
-
-interact. Thus, access to internal states may involve bodily-signal detection, interpretive
-
-processing, or a combination of both.
-
-
-
-4.2 Methods of Access
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because internal states are not directly accessible, all knowledge of them—whether one's own or
-
-another's—depends on a shared set of inferential tools.
-
-
-
-These include:
-
-
-
-• Direct communication (verbal or symbolic expression)
-
-

@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 69 (1,792 words)
+Part 48 of 69 (1,795 words)
+
+event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
+
+violation. By part (e), no unconditioned statistic of other operations reveals the order of law
+
+collapses among themselves, so whether these correlations induce operationally detectable signatures
+
+requires an explicit account of how collapse outcomes are recorded in accessible observables. The
+
+candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
+
+and the order effects for interfering interventions described under the second limit; neither has
+
+yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
+
+different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
+
+frame; a covariant formulation with additional background structure, here the cosmological time,
+
+which is covariant under all isometries but not Lorentz-invariant on scales where that structure
+
+matters; preferred-frame effects, which are physical consequences of such structure that single out
+
+the background frame, such as the energy–momentum injection of part (e), and which amount to
+
+measurable Lorentz violation only once an operational prediction for them is given; and superluminal
+
+signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
+
+structure and satisfies operational no-signaling for the class of interventions covered by
+
+Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
+
+arbitrary admissible interventions is open, and so is the quantitative question whether its
+
+preferred-frame effects are experimentally viable.
+
+
+
+Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
+
+Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
+
+per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
+
+the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
+
+this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
+
+momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
 
 cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
 
@@ -209,61 +259,3 @@ Then T(p) ≥ T(x) − τ > t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t
 future-directed causal curves. The value T(p) lies in the compact interval [t_0 − τ, t_K], on which
 
 a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ gives d_γ(π(x), π(A)) ≤
-
-ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact
-
-by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the
-
-smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity
-
-measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
-
-with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
-
-that, almost surely, every compact set contains finitely many centers. For a finite set S of
-
-centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
-
-of part (a), which then contains finitely many centers. □
-
-
-
-The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
-
-on compact time intervals, and the completeness of the spatial sections. It is not claimed for
-
-arbitrary globally hyperbolic spacetimes.
-
-
-
-Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
-
-hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
-
-not, with pointers as just described.
-
-
-
-    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
-
-    propagator* from before all couplings to after them is the same unitary,
-
-
-
-        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
-
-
-
-    After the coupling, the pointer positions are
-
-
-
-        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
-
-
-
-    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
-
-    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
-
-    joint law of the readings, and the field state conditional on them, therefore do not depend on

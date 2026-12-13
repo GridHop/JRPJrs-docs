@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 46 of 63 (1,794 words)
+Part 46 of 63 (1,797 words)
+
+freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
+
+the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
+
+of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
+
+Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
+
+each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
+
+pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
+
+not adopted.
+
+
+
+Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
+
+frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
+
+collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
+
+to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
+
+the candidate is defined for a free field on a fixed background, on every domain of finite four-
+
+volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
+
+13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
+
+the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
+
+particles from given initial data. In generability, the candidate can be generated forward along
+
+cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
+
+pointer form, for finite configurations and given its reading postulate, through a local coupling
+
+(Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
 
 be physically instantiated in the present state, which is open (§13.12). In phenomenology, the
 
@@ -315,43 +355,3 @@ Part VI whose physical state includes one or more clock subsystems.
     (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
 
     equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A
-
-    repeated reading means that the clock fails to distinguish two stages, not that generation has
-
-    reversed.
-
-
-
-    (c) *Temporal delocalization.* If a clock is in a superposition of readings at the stage of an
-
-    event, the Tier 3 proposition “the clock read r when the event occurred” has no determinate
-
-    value, although the event and its stage are determinate. For example, a counter prepared in an
-
-    equal superposition of the readings 0 and 4 and advancing by one per stage reads n or n + 4,
-
-    each with probability 1/2, at stage n.
-
-
-
-    (d) *Clock-relative order can disagree with generative order.* If a non-ideal clock’s readings
-
-    are recorded at successive events, the later event can carry an earlier reading. Consider a
-
-    drifting quantum-walk clock on a ring of 32 sites, which advances one site per stage on average
-
-    under the one-step propagator S exp(−i θ (S + S†)) with θ = 0.9. Because a ring has no intrinsic
-
-    linear order, comparing two readings requires a convention: the displacement between consecutive
-
-    readings r_1 and r_2 is the representative m of r_2 − r_1 modulo 32 in {−15, …, 16}, and the
-
-    second reading counts as lower when m < 0 and as equal when m = 0. Assume that each event
-
-    records the clock’s reading by a projective measurement of its position, so that the first
-
-    recording leaves the clock in a definite position state, and that exactly one stage transition
-
-    separates two consecutive recordings. Then, conditional on the first recorded reading, the exact
-
-    probabilities on the 32-site ring are P(m < 0) = 0.104042655 and P(m = 0) = 0.338161965, to nine
