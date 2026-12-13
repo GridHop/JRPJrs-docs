@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 63 (1,795 words)
+Part 04 of 63 (1,794 words)
+
+choice between them is interpretive and why CTGP can adopt the equations without modification. The
+
+same neutrality holds for time itself: defined as the length of a chain of events ordered by
 
 causality (§9.4.1), time is compatible with block-universe, growing-block, and CTGP readings alike.
 
@@ -317,7 +321,3 @@ determinately true as events that occurred, even if aspects of those events are 
 encoded or recoverable in the present state of the universe.
 
 
-
-Present encodings therefore function as partial physical persistence and evidential traces, not as
-
-the total grounding of all past truths. Nor is the past only the past of things that still exist. An

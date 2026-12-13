@@ -1,4 +1,26 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 63 · 1,053 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a></nav><main class="source"><div>sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 63 · 1,191 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a></nav><main class="source"><div>       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;</div>
+<div>       direct characteristic functions differ by up to 0.0049</div>
+<div>&nbsp;</div>
+<div>QC.2 Two Ideal Clocks</div>
+<div>~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div># Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the</div>
+<div># constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,</div>
+<div># where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with</div>
+<div># H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.</div>
+<div>import numpy as np</div>
+<div>from scipy.linalg import expm</div>
+<div>&nbsp;</div>
+<div>sx = np.array([[0, 1], [1, 0]], complex)</div>
+<div>sy = np.array([[0, -1j], [1j, 0]])</div>
+<div>sz = np.diag([1.0, -1.0]).astype(complex)</div>
+<div>P1 = np.diag([0.0, 1.0]).astype(complex)</div>
+<div>I2 = np.eye(2)</div>
+<div>kron = np.kron</div>
+<div>bump = lambda z: np.where(np.abs(z) &lt; 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)</div>
+<div>&nbsp;</div>
+<div>ds, s0, s1 = 0.01, -2.5, 7.0</div>
+<div>sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)</div>
 <div>mids = sgrid[:-1] + ds / 2</div>
 <div>&nbsp;</div>
 <div>def pulse(area):</div>

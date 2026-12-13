@@ -1,6 +1,20 @@
 # Info
 
-Part 24 of 24 (1,321 words)
+Part 24 of 24 (1,367 words)
+
+mean independent consciousness can emerge/arise from/“due to” one’s imaginings? Imaginings don’t
+
+persist in structure, would such consciousness cease?
+
+
+
+Regarding substrate-dependence, per conscious existence, does a conscious existence’s substrate
+
+always non-stop constrain “‘what is possible’ experience-wise” for that conscious existence to be
+
+able to possibly potentially experience?
+
+
 
 If your severed left arm got pointed at, did you get pointed at? If your right arm got stung by a
 

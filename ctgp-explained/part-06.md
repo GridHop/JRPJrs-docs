@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 63 (1,792 words)
+Part 06 of 63 (1,787 words)
+
+singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
+
+matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
 
 anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
 
@@ -28,17 +32,19 @@ Within the emergent geometric regime, the generative ordering is represented by 
 
 and adds no dynamics to general relativity, which is used without modification; the “σ-generation
 
-law” names whatever pre-geometric physics realizes the ordering, not a modification of GR. Higher-
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
 
-level effective laws — including classical spacetime dynamics, relativistic causal structure, and
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
 
-low-energy field behavior — emerge progressively as physical conditions permit their stable
+effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
 
-realization. CTGP is therefore never lawless at any generative stage of the universe; the Planck
+energy field behavior — emerge progressively as physical conditions permit their stable realization.
 
-epoch is governed by minimal generative structure even when the smooth Lorentzian manifold does not
+CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
 
-yet exist as a continuum approximation.
+governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
+
+as a continuum approximation.
 
 
 
@@ -48,9 +54,15 @@ but a dynamically generated causal structure whose present boundary advances thr
 
 time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
 
-structure required for the existence of physical succession is the σ field and its constraint
+structure required for the existence of physical succession is the primitive generative ordering
 
-equations. All additional physical laws are effective or emergent within this hierarchy.
+that σ indexes, together with its causal relations and the minimal generative laws that connect its
+
+stages. In the emergent geometric regime, the σ field and its constraint equations represent this
+
+ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
+
+physical laws are effective or emergent within this hierarchy.
 
 
 
@@ -315,17 +327,3 @@ stated postulates rather than being adopted for convenience, and it matters whic
 it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
 
 its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
-
-Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
-
-must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
-
-stronger requirement that each stage suffice for its successors, with no input from a boundary, a
-
-naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
-
-cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
-
-these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
-
-classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does

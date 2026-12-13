@@ -1,3 +1,21 @@
+\* Whole-brain emulation: an active speculative research goal, not achieved for a complete human mind.  
+\* Exact instantaneous physical-state copying: subject to severe measurement constraints, including quantum restrictions.  
+\* Preserving original numerical identity: not merely an engineering specification; it also requires philosophical analysis.
+
+Even if two individuals began with nearly identical relevant states, their experiences and physical development would ordinarily diverge as they interacted with different surroundings.
+
+Successful copying would not automatically settle whether the result was the original individual or a newly created one.
+
+28. What would need to be copied
+
+A functional duplicate would not necessarily require reproducing every photon, field fluctuation, or environmental detail associated with a person.
+
+The relevant target would be the physical organization sufficient to reproduce the intended biological, cognitive, and psychological functions.
+
+Exactly which details are necessary remains unknown.
+
+Brain–computer interfaces can already decode restricted forms of neural activity for communication or device control, but they are far from extracting and reconstructing a complete human mind.
+
 Functional equivalence, conscious experience, and numerical identity are separate questions.
 
 29. The unaware duplicate
@@ -93,14 +111,4 @@ The conclusion I think the evidence supports is that local physical interactions
 In other words, being causally connected across different times isn’t the same as directly interacting from those different times, and neither relationship by itself tells us whether past, present, and future coexist.
 
 According to general relativity, could someone light-years away take only 5 seconds of their own time to speak a sentence while years pass here before they finish speaking, even though both locations exist in the same universe progressing through time?
-
-Established relativistic physics: Different worldlines (the paths objects take through spacetime) can accumulate dramatically different amounts of proper time between appropriately specified events. Someone could experience only 5 seconds while speaking a sentence, whereas years elapse on another person’s clock over a corresponding interval. Distance alone doesn’t cause this; relativistic motion and gravitational conditions can.
-
-Cosmic-Time Generative Presentism (CTGP), adds an ontological interpretation: Only the currently generated state of the universe exists. Earlier states no longer exist as states, and future states have not yet been generated.
-
-CTGP identifies the present with a cosmological-time hypersurface: a three-dimensional spatial slice of spacetime whose points share the same value of cosmological time. Cosmological time is defined as the supremum of proper time along past-directed causal curves from each event, roughly corresponding, in an idealized expanding universe, to the greatest elapsed proper time since the Big Bang.
-
-Where cosmological time is regular, these hypersurfaces are future Cauchy surfaces: every worldline that continues past one crosses it exactly once. CTGP interprets each such surface as one objectively existing present, making all its locations co-present, even when separated by light-years.
-
-As successive hypersurfaces are generated, different observers can accumulate very different amounts of local proper time. Neither observer’s clock determines the progression of the shared present.
 

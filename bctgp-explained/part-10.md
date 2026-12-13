@@ -1,6 +1,28 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 69 (1,799 words)
+Part 10 of 69 (1,795 words)
+
+6.5 Timelike Character of the Spacetime Generation Field
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Wherever τ is differentiable, g^{μν}∂_μτ∂_ντ = −1, so ∇_μσ = F′(τ)∇_μτ is timelike there. This is
+
+not an additional assumption: it follows from the definition of cosmological time as maximal elapsed
+
+proper time. Because a timelike gradient defines a local causal orientation — a preferred arrow at
+
+each point consistent with the light-cone structure — the generation parameter behaves as a cosmic
+
+time field fixed by the spacetime’s own causal and metric structure rather than by any externally
+
+imposed coordinate.
+
+
+
+Two consequences follow. First, spacetime generation has a locally defined forward direction: the
 
 timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
 
@@ -194,23 +216,31 @@ that constitute the generated history M(σ), a formal representation rather than
 
 region; (2) as an ordering structure, it induces the causal ordering whose continuum limit admits
 
-foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
+foliation by generated hypersurfaces; and (3) as an index of the minimal lawful substrate, it labels
 
-generative ordering represented by σ constitutes the minimal lawful structure required for the
+the primitive generative ordering that, together with the minimal generative laws, constitutes the
 
-succession of physical states. In the emergent geometric regime, this primitive ordering admits
+minimal lawful structure required for the succession of physical states. In the emergent geometric
 
-representation as the σ field, but the field representation is not fundamental.
+regime, this primitive ordering admits representation as the σ field, but the field representation
+
+is not fundamental.
 
 
 
-This three-role structure elevates σ beyond a bookkeeping parameter. The deepest ontological
+None of these roles makes σ the source of temporal progression. In each, σ concerns the ordering of
 
-commitment of CTGP is not that a fundamental scalar field generates reality, but that primitive
+generated stages, not their production: lawful dynamics connect those stages, and generation itself,
 
-generative ordering and its associated causal relations constitute the minimal lawful structure
+the coming-to-be of each present state from what was present, is primitive (§6.12). The deepest
 
-required for the succession of physical states and for the emergence of effective physical laws.
+ontological commitment of CTGP is not that a fundamental scalar field generates reality, but that
+
+primitive generative ordering and its associated causal relations, together with minimal generative
+
+laws, constitute the minimal lawful structure required for the succession of physical states and for
+
+the emergence of effective physical laws.
 
 
 
@@ -293,45 +323,3 @@ framework are constructed from the metric, its causal structure, and scalar inva
 Consequently, the theory remains invariant under arbitrary spacetime diffeomorphisms. The Einstein
 
 field equations G_{μν} = 8πG T_{μν} are unchanged (§9.1), and the generative dynamics operate only
-
-at the level of the ontological realization of spacetime events rather than modifying the local
-
-gravitational field equations. In this sense CTGP extends the interpretation of the temporal
-
-progression of spacetime without altering the empirically verified structure of General Relativity.
-
-Within the emergent geometric regime, σ is represented by cosmological time, a geometric scalar, and
-
-therefore transforms covariantly under diffeomorphisms. Fundamentally, however, σ is interpreted as
-
-a pre-geometric generative ordering parameter rather than as a scalar field defined on a pre-
-
-existing manifold. This covariance is guaranteed by construction and does not require additional
-
-assumptions.
-
-
-
-6.9 Status of the Lagrange Multiplier λ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
-
-
-
-        ∇_μσ ∇^μσ = −f(σ).
-
-
-
-Variation with respect to σ gives the propagation equation
-
-
-
-        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
-
-
-
-which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f

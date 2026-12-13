@@ -1,6 +1,102 @@
 # Signal-Based Epistemology — Explained
 
-Part 14 of 15 (1,799 words)
+Part 14 of 15 (1,790 words)
+
+This section clarifies the relationship between abstraction and physical reality:
+
+
+
+• Sensory systems (including taste) require physical interaction
+
+
+
+• Abstractions lack the physical properties required for such interaction
+
+
+
+• Therefore, abstractions cannot be directly sensed
+
+
+
+At the same time:
+
+
+
+• Emotions, language, and memory involve both physical processes and abstract interpretations
+
+
+
+• Abstractions are real as informational structures, but non-physical in nature
+
+
+
+• They depend on physical systems for representation, but are not reducible to those systems
+
+
+
+Thus:
+
+
+
+> Abstractions are non-physical structures that become accessible only through their physical
+
+representations and the interpretive processes applied to them.
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+Appendix A.10 Self-Perception of Memory and Imagination
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+A.10.1 The Appearance of Direct Access
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+It is often assumed that individuals have direct access to their own memories and imaginings. When
+
+one recalls an event or forms a mental image, the experience can feel immediate and self-evident, as
+
+though one is "seeing" or "revisiting" something internally.
+
+
+
+However, within the signal-based framework, this appearance requires clarification:
+
+
+
+> Even one's own memories and imaginings are not directly accessed—they are internally generated
+
+signals that are interpreted in the present.
+
+
+
+The sense of directness arises from the fact that both the generation and interpretation of these
+
+signals occur within the same system, giving the impression of unmediated access.
+
+
+
+A.10.2 Internal Signal Generation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+When a person remembers or imagines something, the brain does not retrieve a stored, fully intact
+
+representation. Instead, it:
+
+
+
+• Reactivates distributed neural patterns
+
+
 
 • Reconstructs sensory-like signals (visual, auditory, emotional, etc.)
 
@@ -787,191 +883,5 @@ X.4.4 Beliefs
     Beliefs are generated representational states formed through interpretation and inference over
 
     signals.
-
-
-
-    Beliefs are not directly transmitted from reality; rather, they arise when the system organizes
-
-    interpreted information into representational commitments constrained by:
-
-
-
-    coherence with prior beliefs,
-
-
-
-    explanatory integration,
-
-
-
-    predictive reliability,
-
-
-
-    perceived evidential support.
-
-
-
-    Thus:
-
-
-
-    Belief formation is constructive rather than passively receptive.
-
-
-
-X.4.5 Perceived Meaning and Significance
-
-
-
-    Meaning is generated through interpretive assignment, not extracted as a pre-formed property of
-
-    signals.
-
-
-
-    Signals may carry structure, but significance arises only when a system interprets those
-
-    structures relative to:
-
-
-
-    context,
-
-
-
-    relevance,
-
-
-
-    goals,
-
-
-
-    values,
-
-
-
-    prior understanding.
-
-
-
-    Thus:
-
-
-
-    Meaning is constituted by interpretive relation rather than passively detected as an intrinsic
-
-    property of raw signals.
-
-
-
-X.5 Clarifications and Boundary Conditions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-X.5.1 External Causation vs Internal Generation
-
-
-
-    External signals/events:
-
-
-
-    constrain internal processing,
-
-
-
-    trigger generation processes,
-
-
-
-    influence possible resulting states.
-
-
-
-    However, they do not:
-
-
-
-    contain completed emotions, beliefs, intentions, or desires,
-
-
-
-    directly transfer internal states into the system.
-
-
-
-    Thus:
-
-
-
-    Causation does not imply transmission of completed state; it implies triggering of generative
-
-    processing.
-
-
-
-X.5.2 Automatic vs Deliberative Processing
-
-
-
-    Some generated internal states arise through:
-
-
-
-    immediate automatic processing,
-
-
-
-    instinctive heuristics,
-
-
-
-    subconscious pattern matching.
-
-
-
-    Others arise through:
-
-
-
-    reflective thought,
-
-
-
-    extended deliberation,
-
-
-
-    conscious analysis.
-
-
-
-    This difference does not alter the framework's core claim.
-
-
-
-    Rather:
-
-
-
-    Both automatic and deliberative internal states are generated processes differing only in
-
-    complexity, explicitness, and timescale.
-
-
-
-    In terms of the layered chain of Section 3.6, automatic processing operates at the levels of
-
-    pattern matching, recognition, and interpretation below reflection, while deliberative
-
-    processing involves reflection and, where results are checked, reflective confirmation.
-
-
-
-X.5.3 Reflexive and Pre-Interpretive Responses
 
 

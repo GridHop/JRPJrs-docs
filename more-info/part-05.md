@@ -1,6 +1,76 @@
 # More Info
 
-Part 05 of 6 (1,795 words)
+Part 05 of 6 (1,794 words)
+
+birth of Dolly the sheep in 1996, and macaque monkeys were cloned in 2018, but human reproductive
+
+cloning is not an established technology and carries serious safety and ethical problems. A full
+
+physical and mental duplicate, with the original’s memories and personality, is a far harder case.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+26. Why a full duplicate is far off
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The human brain contains roughly 86 billion neurons and on the order of 100 trillion synapses. A
+
+duplicate would require more than the wiring diagram: it would need the strengths of connections and
+
+the molecular states that encode memory. The complete wiring diagram of an adult fruit-fly brain,
+
+about 140,000 neurons and some 50 million synaptic connections, was published only in 2024, after
+
+years of work by a large collaboration. Current nanoscale mapping methods are also destructive: they
+
+require fixing and slicing the tissue, so the original could not survive being read with today’s
+
+techniques.
+
+
+
+A 2025 survey of 312 neuroscientists (Zeleznikow-Johnston, Kendziorra, and McKenzie, published in
+
+PLOS ONE) found that 70.5% agreed that long-term memories are primarily maintained by neuronal
+
+connectivity patterns and synaptic strengths, but there was no consensus about which specific
+
+neurophysiological features or scales are critical. Respondents’ median estimate for when human
+
+whole-brain emulation might first be achieved was around 2125. That figure records expert opinion,
+
+not a scientific forecast.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+27. Degrees of plausibility
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Different levels of “copying a person” differ greatly in plausibility:
+
+
+
+Level of copying               | Plausible outside        | Current status
+
+                               | fiction?                 |
+
+-------------------------------+--------------------------+-----------------------------------------
+
+Genetically near-identical     | Yes, in principle        | Mammalian and primate cloning have been
+
+human                          |                          | demonstrated; human reproductive cloning
+
+                               |                          | is not an established technology and
 
                                |                          | faces major safety and ethical barriers.
 
@@ -178,11 +248,17 @@ continuing mind merely because they share stored information. When the later ses
 
 passage convincing, it is not remembering having reasoned it out; it is reasoning it out again from
 
-evidence, which is exactly the thing → signal → detection → interpretation → knowledge chain of the
+evidence, following the signal-based epistemology’s chain, built-in capacity (tuned receptors +
 
-signal-based epistemology. Such a system is a clean case of an entity whose past is available to it
+innate biases) → signal reception → pattern processing → pattern matching → registering + awareness
 
-only as present records. Whether such a system has experiences at all remains an open question.
+→ focused registering + observing + recognition → reflection → reflective confirmation (a
+
+comparison) → knowledge, insofar as such a system has the capacities the chain names. Such a system
+
+is a clean case of an entity whose past is available to it only as present records. Whether such a
+
+system has experiences at all remains an open question.
 
 
 
@@ -329,61 +405,3 @@ offered as assertions about the actual world.
 ----------------------------------------------------------------------------------------------------
 
 
-
-A recurring creative principle is that an author does not need to know a story’s outcome for that
-
-outcome to be causally coherent. Characters act on what they know at the time; unexpected events
-
-occur; those events change later decisions; and the finished story can afterward be reconstructed as
-
-a causal chain without anyone inside it having had foreknowledge. That is an accurate description of
-
-how complex causal systems behave.
-
-
-
-A work of fiction also changes its temporal structure when it is finished. While it is being
-
-written, its future is genuinely ungenerated, as in CTGP. Once complete, every chapter exists at
-
-once on the page, like a block universe. Each reader then experiences it in a moving present, one
-
-page at a time, with the ending unknown. The same world is a growing process for the author, a
-
-finished object on the shelf, and an unfolding present for the reader. As an analogy rather than
-
-evidence, this suggests that intuitions about which theory of time is correct may depend partly on
-
-whether one is inside a process or holding its record.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-36. External perturbation of the simulation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A fictional world can also specify a mechanism of genuine unpredictability for its digital
-
-inhabitants. Suppose the simulation they inhabit, running on host computers, is continually
-
-perturbed from outside the digital environment by physical-world causes: maintenance performed on
-
-the computers by non-digital people, avatars controlled by living humans, and other interactions
-
-between the physical and digital sides. The resulting unpredictability originates outside the
-
-simulation: it is not the output of a pseudo-random number generator and not a malfunction of the
-
-system itself. From the inhabitants’ perspective, these influences are inaccessible and
-
-unpredictable, even if the external processes themselves are deterministic; fundamental randomness
-
-is not required. The structure is:
-
-
-
-    external physical event → interaction with the digital system → digital consequence → an outcome

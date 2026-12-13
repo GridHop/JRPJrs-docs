@@ -1,3 +1,5 @@
+Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
+
 The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
 
 A photograph of a fire and a plan to start a fire may represent similar events while functioning very differently.
@@ -74,19 +76,20 @@ The duplicate need not be considered unreal or inferior. If conscious, it would 
 
 22. Branching and psychological continuity
 
-Suppose one person produces two psychologically continuous successors, each possessing the original memories and personality.
+Suppose one person divides into two psychologically continuous successors, each possessing the original memories and personality.
 
-If psychological continuity alone guaranteed numerical identity, both successors would be identical to the original. By transitivity, they would then be identical to each other, despite being two distinct individuals.
+If each successor was the original, transitivity seems to make the two successors identical to each other, despite their being two distinct individuals.
 
 This is the fission problem associated with Derek Parfit.
 
-It demonstrates that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity.
+The puzzle dissolves if identity holds at a stage, as on the occasional identity view defended by André Gallois (1998). Before the division there was one person, and each successor was that person; after it, they are two, and nothing later is identical to both. Transitivity holds at every stage; what fails is the assumption that an identity holding at one stage holds at every later one.
+The case does show that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity: a successor reconstructed from a representation of the original could be just as psychologically continuous without having been the original. A division by transformation, with nothing rebuilt from a representation, leaves each successor having been the original, and no condition excluding branching is needed.
 
 The quantum no-cloning theorem prohibits perfect copying of arbitrary unknown quantum states. It does not, by itself, establish that producing functionally or psychologically similar successors is impossible.
 
 Whether such duplication could ever be technologically achieved remains unknown.
 
-Under CTGP, each successor would possess its own present physical state and causal history. Records might establish which successor underwent which procedure, but the numerical-identity question still requires a theory of persistence.
+Under CTGP, each successor would possess its own present physical state and causal history. Records might establish which successor underwent which procedure, and whether a successor was the original depends on whether it continued from the original by transformation or was reconstructed from a representation.
 
 Even if every distinguishing record disappeared, that would not automatically erase the historical facts.
 
@@ -117,12 +120,13 @@ If adopted, it suggests:
 \* Gradual synthetic replacement integrated into that organization: plausibly preserved.  
 \* Scan, destruction, and reconstruction elsewhere: identity not preserved under this criterion.  
 \* Reconstruction while the original survives: two distinct individuals.  
+\* Division by transformation, with nothing rebuilt from a representation: each successor was the original; afterward they are two distinct individuals.  
 \* Copying from stored information: creation of another individual.  
 \* Gradual repair of the Ship of Theseus: plausibly preservation of the original ship.
 
 Difficult cases remain. Replacing neurons individually with functional equivalents could be understood as continuing an organization or as successive local reconstructions.
 
-Potentially relevant features include locality, temporal continuity, preservation of causal organization, informational bottlenecks, and branching.
+Potentially relevant features include locality, temporal continuity, preservation of causal organization, and informational bottlenecks.
 
 The framework has not established which combination is decisive. It identifies the unresolved identity conditions.
 
@@ -180,21 +184,3 @@ Different kinds of copying require different capabilities.
 \* Engineered biological traits: active areas of research, subject to major technical and ethical constraints.  
 \* Detailed human brain-structure copying: far beyond current capabilities.  
 \* Reproducing memories and personality in another brain: unknown feasibility.  
-\* Whole-brain emulation: an active speculative research goal, not achieved for a complete human mind.  
-\* Exact instantaneous physical-state copying: subject to severe measurement constraints, including quantum restrictions.  
-\* Preserving original numerical identity: not merely an engineering specification; it also requires philosophical analysis.
-
-Even if two individuals began with nearly identical relevant states, their experiences and physical development would ordinarily diverge as they interacted with different surroundings.
-
-Successful copying would not automatically settle whether the result was the original individual or a newly created one.
-
-28. What would need to be copied
-
-A functional duplicate would not necessarily require reproducing every photon, field fluctuation, or environmental detail associated with a person.
-
-The relevant target would be the physical organization sufficient to reproduce the intended biological, cognitive, and psychological functions.
-
-Exactly which details are necessary remains unknown.
-
-Brain–computer interfaces can already decode restricted forms of neural activity for communication or device control, but they are far from extracting and reconstructing a complete human mind.
-

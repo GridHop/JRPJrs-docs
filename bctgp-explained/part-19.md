@@ -1,6 +1,36 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 19 of 69 (1,799 words)
+Part 19 of 69 (1,791 words)
+
+fine-tuned to at least one part in 10²² initially or has already driven the foliation toward null.
+
+And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
+
+so that alignment of the generation flow with matter survives only on scales comparable to or larger
+
+than the horizon.
+
+
+
+Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
+
+local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
+
+Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
+
+kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
+
+condition is imposed instead, the generation flow is repelled from density peaks within a light-
+
+crossing time and forms caustics. □
+
+
+
+11.3 Soft Completions
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
 
@@ -307,37 +337,3 @@ stage by stage with the same transition probabilities. The observable statistics
 Remark (scope). The proposition assumes that every observation, including an observer’s reports
 
 about experience, is a physical record. First-person temporal phenomenology is not observable in
-
-this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
-
-Principle (§4.5), not as experimental evidence.
-
-
-
-Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
-
-bearing on it must come either from constraints the ontology places on which physics is possible
-
-(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
-
-indirectly on the ontology.
-
-
-
-12.2 The Generability Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
-
-the same demands on what that content can be. If only the present exists, each new state must be
-
-producible from the current one alone: the fundamental dynamics must admit a generative initial-
-
-value formulation relative to the existing present, with no dependence on future boundary data and
-
-no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
-
-such requirement. A block universe can contain initial-value laws, but it can equally contain laws

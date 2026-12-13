@@ -1,6 +1,6 @@
 # Info
 
-Part 10 of 24 (1,796 words)
+Part 10 of 24 (1,798 words)
 
 In this framing, “realness” becomes operational:
 
@@ -116,7 +116,7 @@ If I compress everything down to the densest stable form:
 
 
 
-• Identity = pattern continuity.
+• Identity = one’s own causal continuity.
 
 • Knowledge = model-world coupling.
 

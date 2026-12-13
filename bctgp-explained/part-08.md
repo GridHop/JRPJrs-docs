@@ -1,6 +1,20 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 69 (1,799 words)
+Part 08 of 69 (1,788 words)
+
+time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
+
+of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
+
+differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
+
+stays globally well defined through structure formation. At such points the level sets are achronal
+
+topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
+
+differentiable almost everywhere, and statements that use the unit normal of the foliation hold
+
+wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
 
 solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
 
@@ -255,23 +269,3 @@ CTGP introduces a scalar parameter σ intended to index the growth of the genera
 M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
 
 ontological generation be determined by a particular scalar rather than another curvature invariant
-
-or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
-
-itself.
-
-
-
-The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
-
-suitably well-behaved relativistic spacetimes the chronological relation I⁺(p) — the set of events
-
-reachable from p by future-directed timelike curves — determines the conformal structure of the
-
-spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
-
-can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
-
-strengthened this result by indicating that the causal ordering relation alone suffices to determine
-
-the conformal metric structure under mild conditions. The philosophical significance is direct:

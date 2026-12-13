@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 52 of 63 (1,790 words)
+Part 52 of 63 (1,800 words)
+
+Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
+
+
+
+Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
+
+
+
+Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
+
+    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
+
+
+
+Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
+
+    quantum optics. Physical Review Letters, 68, 580–583.
+
+
+
+Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
+
+    in Mathematical Physics, 17, 239–260.
+
+
+
+de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
+
+    Quantum, 4, 367.
+
+
+
+de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
+
+    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
+
+    103, 085002.
+
+
+
+Dehaene, S. (2014). Consciousness and the Brain. Viking.
+
+
 
 Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
 
@@ -503,67 +547,5 @@ Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the c
 
 
 Zurek, W. H. (2009). Quantum Darwinism. Nature Physics, 5, 181–188.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix A. ADM Dynamics and σ-Reparameterization (Derivations)
-
-----------------------------------------------------------------------------------------------------
-
-
-
-This appendix collects standard ADM equations and shows how CTGP's growth parameter σ can be used to
-
-reparameterize the dynamics. The presentation follows standard canonical GR notation and then adds
-
-CTGP's σ-change of variables.
-
-
-
-A.1 ADM Variables and Constraints
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-        g_{μν} → (h_{ij}, N, N^i);  K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-
-
-Hamiltonian constraint:
-
-
-
-        H = R^{(3)} + K² − K_{ij}K^{ij} − 16πG ρ = 0
-
-
-
-Momentum constraint:
-
-
-
-        H_i = ∇_j (K^j_i − δ^j_i K) − 8πG j_i = 0
-
-
-
-A.2 Dynamical Equations
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-        ∂_t h_{ij} = 2N K_{ij} + ∇_i N_j + ∇_j N_i
-
-
-
-        ∂_t K_{ij} = −∇_i ∇_j N + N( R^{(3)}_{ij} + K K_{ij} − 2K_{ik}K^k_j ) + (shift and matter terms)
-
-
-
-A.3 Cosmological Time and Its Relabelings
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

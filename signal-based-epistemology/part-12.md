@@ -1,6 +1,126 @@
 # Signal-Based Epistemology — Explained
 
-Part 12 of 15 (1,798 words)
+Part 12 of 15 (1,796 words)
+
+structure set out in Section 3.6:
+
+
+
+> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
+
+pattern matching → registering + awareness → focused registering + observing + recognition →
+
+reflection → reflective confirmation (a comparison) → knowledge
+
+
+
+12.3 External and Internal Domains Unified
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A key result of this framework is the unification of external and internal knowledge processes.
+
+
+
+External Domain
+
+
+
+• Observation of objects, events, and environments
+
+
+
+• Measurement through instruments
+
+
+
+• Scientific experimentation
+
+
+
+Internal Domain
+
+
+
+• Memory reconstruction
+
+
+
+• Interpretation of intentions, desires, and emotions
+
+
+
+• Self-awareness and introspection
+
+
+
+• Active generation and iterative modification of mental content
+
+
+
+In both domains:
+
+
+
+• Signals are generated and detected
+
+
+
+• Patterns are iteratively constructed and interpreted
+
+
+
+• Knowledge is dynamically formed
+
+
+
+Thus:
+
+
+
+> There is no fundamental epistemic divide between "outer reality" and "inner experience"---both are
+
+accessed through signal-based inference.
+
+
+
+12.4 Persistence and the Past
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework also clarifies the status of the past:
+
+
+
+• Past events are not directly accessible
+
+
+
+• Access to them depends on causal traces encoded in present structures
+
+
+
+• Memory, records, and environmental imprints serve as carriers of this information
+
+
+
+This leads to a refined understanding:
+
+
+
+> The past is not observed—it is reconstructed from present signals.
+
+
+
+Importantly, this does not imply that past events did not happen; they genuinely occurred, and
+
+access to them is indirect and incomplete.
+
+
 
 Whatever makes truths about what occurred true is distinct from these carriers (Section 3.3), so the
 
@@ -769,143 +889,5 @@ This follows from:
 
 
 • Signal loss (information degraded or destroyed)
-
-
-
-• Detection limits (signals exist but cannot be observed)
-
-
-
-• Interpretive limits (signals cannot be fully understood)
-
-
-
-Examples include:
-
-
-
-• Fine-grained details of past events with no surviving traces
-
-
-
-• Internal mental processes not externally expressed
-
-
-
-• Hypothetical domains that do not interact with observable reality
-
-
-
-This reframes ignorance:
-
-
-
-• Not all unknowns are temporary
-
-
-
-• Some are structurally inaccessible
-
-
-
-• Others are knowable, but too costly for a given system to confirm (Section 2.2.3)
-
-
-
-13.5 Implications for Simulation and Digital Systems
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The distinction between representation and instantiation has practical consequences:
-
-
-
-• Simulations provide informational models, not physical realization
-
-
-
-• Digital systems can approximate behavior without reproducing underlying processes
-
-
-
-• Claims about equivalence between simulated and biological systems must be carefully evaluated
-
-
-
-This impacts discussions of:
-
-
-
-• Artificial consciousness
-
-
-
-• Virtual environments
-
-
-
-• Mind uploading
-
-
-
-Thus:
-
-
-
-> Simulation expands representation, but does not eliminate substrate constraints.
-
-
-
-13.6 Implications for Communication and Society
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because knowledge depends on signal interpretation:
-
-
-
-• Communication becomes essential for shared understanding
-
-
-
-• Explanation is required to structure and transmit knowledge
-
-
-
-• Miscommunication leads to divergence in interpretation
-
-
-
-This implies:
-
-
-
-• Societal knowledge depends on effective signal transmission and interpretation
-
-
-
-• Errors can propagate through flawed or incomplete signals
-
-
-
-• Clarification and explanation are necessary for stability and progress
-
-
-
-13.7 Implications for Epistemic Humility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Perhaps the most general implication is the need for epistemic humility.
-
-
-
-Given that:
 
 

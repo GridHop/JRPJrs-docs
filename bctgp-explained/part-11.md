@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 69 (1,796 words)
+Part 11 of 69 (1,789 words)
+
+at the level of the ontological realization of spacetime events rather than modifying the local
+
+gravitational field equations. In this sense CTGP extends the interpretation of the temporal
+
+progression of spacetime without altering the empirically verified structure of General Relativity.
+
+Within the emergent geometric regime, σ is represented by cosmological time, a geometric scalar, and
+
+therefore transforms covariantly under diffeomorphisms. Fundamentally, however, σ is interpreted as
+
+a pre-geometric generative ordering parameter rather than as a scalar field defined on a pre-
+
+existing manifold. This covariance is guaranteed by construction and does not require additional
+
+assumptions.
+
+
+
+6.9 Status of the Lagrange Multiplier λ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
+
+
+
+        ∇_μσ ∇^μσ = −f(σ).
+
+
+
+Variation with respect to σ gives the propagation equation
+
+
+
+        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
+
+
+
+which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f
 
 is constant. Given σ, it transports λ along the generation flow from its value on an initial
 
@@ -287,33 +329,3 @@ ancestor of b before. The generated domain of b at stage σ is
 It is the formal representation of the past carried by b’s present stage, exactly as M(σ) is in
 
 §6.1, and it contains the shared past below b’s branching stage together with b’s own stages since.
-
-The generated domains of two branch domains coincide below their last common stage and are disjoint
-
-above it. The current hypersurface of reality at σ is
-
-
-
-        ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
-
-
-
-where 𝔅(σ) is the set of branch domains present at σ. ℛ_σ takes the place of “the present
-
-hypersurface” wherever CTGP speaks of the whole of what exists, and Σ_{σ,b} takes its place wherever
-
-CTGP speaks of one domain.
-
-
-
-Terminology. CTGP already uses “generated domain” for M(σ), the formal representation of the
-
-present’s past. A branch domain is something else: a numerically distinct region of the branching
-
-spacetime, continuing from a shared past. The two terms are kept apart throughout: “generated
-
-domain” always means M(σ, b), and in passages about branching “domain” alone means a branch domain.
-
-Other established uses of the word, such as the domain of dependence, the domain of the action, and
-
-the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is

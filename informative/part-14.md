@@ -1,3 +1,7 @@
+A drifting clock is a separate problem, and it needs less. A real clock, especially a quantum one, can misbehave. Picture a quantum clock whose pointer hops around a ring of positions, advancing on average but with some probability of hopping backward. Record its readings at two successive events and the later event can carry the earlier reading. If identity ran through clock readings, a bad clock could change what persisted, which is absurd. What the drifting clock gets wrong first is the causal order. Along one worldline, which of two events is later is fixed by the light-cone structure, in any spacetime with a consistent future direction and no closed timelike curves, whether or not τ is regular. And τ agrees with that order on every worldline at once, because it can't run backward along any of them. If q lies to the future of p along a timelike curve of length ℓ, then any path from the beginning to p, extended by that curve, is a path from the beginning to q that's longer by ℓ, so
+
+τ(q) ≥ τ(p) + ℓ > τ(p)
+
 It also increases along light-like paths. So τ goes up along every future-directed causal path, and the later event really has the larger τ, whatever the clock said. The commonality does its real work beyond a single worldline: it compares durations across different worldlines and says which distant events are co-present. τ isn't one more clock that might also be wrong. It's the common time every clock is measured against, and its authority comes from the geometry, not from any one device. The twins' clocks can disagree by years while the order of what happened to each twin is never in doubt, because that order is causal. One caveat: τ settles the fact, not our knowledge of it. We get at τ only through measurement (comoving clocks, the background temperature, cosmological models), and "13.8 billion years" has error bars. And in quantum settings where the clocks themselves are in superposition, how to recover a definite order of events from clock data alone is still an open problem. The fact is definite, but our access to it goes through the same kind of measurement it judges.
 
 So, back to identity. Persisting means being the same thing across successive stages, and that can't even be stated without an order. Causal inheritance has a direction: "B came from A" and "A came from B" involve the same two states and differ only in order. Fission, one thing becoming two, and fusion, two things becoming one, can involve the very same states in opposite orders. "Uninterrupted" is a claim about the structure of the order, and a thing's end is its last stage, which needs an order to be last in. So the order is necessary.
@@ -27,12 +31,4 @@ so two events with Δt = 0, a distance Δx apart, get Δt′ = −γ v Δx / c²
 Every clock measures proper time along its own path through spacetime, its worldline. For a path λ,
 
 L(λ) = (1/c) ∫ √(−g_μν dx^μ dx^ν)
-
-where g_μν is the metric (sign convention −,+,+,+). That's local: it orders and measures events along one worldline and says nothing about anything off it. Andersson, Galloway and Howard (1998) built a global time out of it. At any event p,
-
-τ(p) = sup { L(λ) : λ a past-directed causal curve from p }
-
-which is the longest proper time that could have elapsed along any causal path reaching p from its past. When τ is finite everywhere and goes to zero along every causal curve traced back as far as it goes, they call it regular, and they proved several things about it. It's a time function, meaning it strictly increases along every future-directed causal curve:
-
-p causally before q ⟹ τ(p) < τ(q)
 

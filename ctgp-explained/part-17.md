@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 17 of 63 (1,799 words)
+Part 17 of 63 (1,794 words)
+
+develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
+
+density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
+
+the literature (Babichev and Ramazanov 2017).
+
+
+
+CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
+
+the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
+
+τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
+
+(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
+
+therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
+
+σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
+
+the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
 
 of pressureless matter in single-stream regions, not with pressure-supported components or within
 
@@ -295,33 +317,3 @@ excludes (§13, Objection O10). Past-tensed properties therefore do grounding wo
 the past and no dynamical work.
 
 
-
-No particular probability is assigned here to generable laws on the eternalist view; the point is
-
-only that presentism is exposed to this evidence where eternalism is not.
-
-
-
-This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
-
-theories, not within a fixed one.
-
-
-
-The evidence. The successful physical theories considered here admit well-posed initial-value
-
-formulations: general relativity on globally hyperbolic spacetimes and relativistic field theories
-
-with hyperbolic equations of motion. No confirmed fundamental dynamics has required future-dependent
-
-input, and physics has survived increasingly stringent tests without it. The accurate summary is
-
-that the empirical physics examined so far has not revealed a confirmed violation of the
-
-generability requirement.
-
-
-
-The limits of the evidence. Three qualifications apply. First, the support is shared: the growing
-
-block entails generability as well, so the evidence favors dynamic ontologies as a class over

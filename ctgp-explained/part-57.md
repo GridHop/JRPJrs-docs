@@ -1,6 +1,36 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 57 of 63 (1,792 words)
+Part 57 of 63 (1,791 words)
+
+P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
+
+S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
+
+S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
+
+S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
+
+
+
+Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
+
+invariant operator; the three entries are its conjugates under the frame changes of §6.2.
+
+
+
+Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
+
+V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QB. Verification Script and Output
+
+----------------------------------------------------------------------------------------------------
+
+
 
 The following Python script builds the model of Part VII in the kinematical space, constructs the
 
@@ -403,37 +433,3 @@ print(f"9. continuous time: 200 trajectories, {nev} events; "
 print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
 
 
-
-# ---- 10. generic parameters: do distinct histories reach the same present ray?
-
-fin = [(h, v[1]) for h, v in dA.items()]
-
-G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
-
-np.fill_diagonal(ov, 0); best = ov.max()
-
-ncoinc = int((ov > 1 - 1e-10).sum() // 2)
-
-F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
-
-print(f"10. generic parameters, {len(fin)} three-stage histories: "
-
-      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
-
-print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
-
-
-
-# ---- 11. finite-width flashes: every present state is reachable by every history
-
-Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
-
-hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
-
-res = []
-
-for h in hists:
-
-    psi = Phi.copy()
-
-    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi

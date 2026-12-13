@@ -1,6 +1,18 @@
 # Info
 
-Part 21 of 24 (1,792 words)
+Part 21 of 24 (1,785 words)
+
+only that computation be representational, which is constitutive of what computation is.
+
+
+
+This distinction can be stated formally as the Representation–Instantiation Distinction.
+
+Computational systems implement syntactic state transitions. Physical systems can instantiate
+
+intrinsic causal dynamics. The crucial asymmetry is that computation manipulates representations of
+
+states, while physical dynamics generate actual states. A computation is therefore a mapping between
 
 symbolic states that represents a physical process; a physical process instantiates that process.
 
@@ -343,21 +355,3 @@ physical present of the universe.
 Thus, the AI’s sense of temporal passage would be represented rather than guaranteed by an
 
 uninterrupted process. The AI’s subjective continuity is a cleverly maintained internal model; the
-
-physical substrate that runs the model is itself part of the universe’s becoming, and whether its
-
-own dynamics are of the kind associated with qualia remains open.
-
-
-
-—
-
-
-
-1. Could a Digital Substrate Itself Instantiate Qualia?
-
-
-
-Your scenario does not rule out the possibility that a digital substrate (say, a future neuromorphic
-
-computer with continuous analog dynamics) could instantiate qualia. The nondigital criterion is not

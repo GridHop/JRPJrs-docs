@@ -1,6 +1,10 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 02 of 3 (1,800 words)
+Part 02 of 3 (1,787 words)
+
+If determinism is true, agency remains possible because the relevant issue is not metaphysical
+
+exemption from causation but the existence of internally integrated control architecture through
 
 which actions are generated. As Dennett (1984) argues, the freedom worth wanting is not freedom from
 
@@ -56,13 +60,13 @@ strategies in light of feedback. An organism with such an architecture can be as
 
 can be criticized or praised, and can revise its future conduct in response. Where that architecture
 
-is bypassed—through coercion, compulsion, or manipulation that overrides it—responsibility is
+is bypassed—through compulsion or through manipulation that overrides it—responsibility is
 
 correspondingly diminished, which is the same line Section 4 draws between an agent and a puppet.
 
-Manipulation that works through the architecture rather than bypassing it raises separate questions,
+Coercion by threat, and manipulation that works through the architecture rather than bypassing it,
 
-taken up in Section 9.
+raise separate questions, taken up in Section 9.
 
 
 
@@ -124,13 +128,15 @@ determinism.
 
 The argument shows that manipulation is not one thing. Some manipulation bypasses the agent's
 
-evaluative architecture; some works through it. Three kinds can be distinguished, and each can be
+evaluative architecture, some works through it, and some impairs it. Four kinds can be
 
-illustrated with a hypothetical case anchored in established findings. The cases are thought
+distinguished, and each can be illustrated with a hypothetical case anchored in established
 
-experiments, like Pereboom's own: their purpose is to isolate a conceptual distinction, and their
+findings. The cases are thought experiments, like Pereboom's own: their purpose is to isolate a
 
-force does not depend on whether the technology they describe exists.
+conceptual distinction, and their force does not depend on whether the technology they describe
+
+exists.
 
 
 
@@ -138,7 +144,13 @@ Bypass. Suppose a device drives a person's muscles directly, producing movement 
 
 of theirs produced. The movement is not their action. It is the puppet case of Section 4, and no
 
-accountability attaches to it.
+accountability attaches to it. What defines bypass is not the kind of cause but its route: any cause
+
+that produces movement without passing through the agent's evaluation bypasses it. Electrical
+
+stimulation of the premotor cortex during awake brain surgery has produced movements of the hand,
+
+arm, and mouth that patients did not realize they had made (Desmurget et al., 2009).
 
 
 
@@ -170,9 +182,11 @@ processes. What the manipulation impairs is not control but knowledge. Responsib
 
 epistemic condition as well as a control condition, and an agent who acts on deceptive inputs they
 
-had no reasonable way to detect, in innocent ignorance, is answerable only for how they responded to
+had no reasonable means to check, in innocent ignorance, is answerable only for how they responded
 
-what they could know. The manipulators are accountable for the deception.
+to the inputs they had and for whatever checking could reasonably have been expected of them. The
+
+manipulators are accountable for the deception.
 
 
 
@@ -232,116 +246,52 @@ was installed, is what distinguishes an agent from a puppet.
 
 
 
-Scope of the Claim
+Impairment. Suppose, finally, that a captor keeps a person from sleeping for days and holds them
 
-~~~~~~~~~~~~~~~~~~
+under prolonged threat, and then presents a choice. Here the manipulation neither goes around the
 
+agent's evaluation nor merely controls what it receives; it degrades the architecture that
 
+evaluates. Sleep deprivation impairs decision making, especially where plans must be revised or the
 
-This framework does not claim to solve the hard problem of consciousness, nor does it claim to fully
+unexpected handled (Harrison & Horne, 2000), and even mild uncontrollable stress can rapidly impair
 
-explain the ultimate origins of the emergent architectures that make agency possible. Those remain
+prefrontal function, while prolonged stress alters the structure of prefrontal neurons (Arnsten,
 
-separate philosophical and scientific questions.
+2009). An action taken in that condition still issues from the agent's own architecture, but from
 
+one whose capacity to evaluate, to detect conflicts among its own states, and to revise them has
 
+been reduced. Accountability is reduced to the extent that this capacity is actually impaired, and
 
-The more modest claim defended here is that meaningful agency does not require metaphysically
+whoever imposed the conditions is accountable for imposing them.
 
-uncaused choices, absolute self-creation, or multiple genuinely open alternatives arising from
 
-identical prior conditions. What matters is the presence of an internally integrated control
 
-architecture capable of self-modeling, evaluation, prediction, behavioral selection, and prospective
+Coercion and ordinary influence. Most influence on what people do involves no special technology:
 
-regulation. If such organizational conditions are sufficient for agency, then agency can remain real
+threats, lies, persuasion, flattery, appeals to emotion, and the repeated denial of what a person
 
-even within a causally structured physical world. The account likewise supports responsibility in
+perceived. Such influence reaches the agent only as signals, and signals carry no meaning of their
 
-the sense of accountability for actions issuing from reasons-responsive control, without claiming to
+own. A signal can act on the body without being interpreted at all, as when a sudden loud sound
 
-settle whether anyone basically deserves praise or blame. It does not depend on the ability to do
+triggers a startle reflex, and that route is bypass. What the agent takes a threat, a lie, or an
 
-otherwise in the sense the consequence argument targets. It also holds that manipulation which works
+argument to convey, however, is constructed by the agent's own interpreting, drawing on meanings
 
-through an agent's evaluative architecture, rather than bypassing it, leaves the agent the author of
+learned for particular sounds, shapes, and gestures and on built-in biases toward some of them, so
 
-the resulting action, with accountability limited by what the agent could know.
+influence of this kind operates only through the agent's evaluation. Coercion by threat is influence
 
+of this kind. It does not override the agent's evaluation; it gives that evaluation a reason, and
 
+the agent who complies is accountable for the choice, as the one who threatened is accountable for
 
-Conclusion
+the threat. Coercion can also use force, as when someone's arm is twisted behind their back until
 
-~~~~~~~~~~
+they comply. Force that moves the body bypasses evaluation; force that restrains or hurts limits
 
+what the body can do, and severe pain can impair evaluation itself, reducing accountability to that
 
-
-Free will does not require uncaused choice, exemption from physics, or metaphysical independence
-
-from causal structure. It requires the existence of an internally integrated control architecture
-
-capable of self-modeling, prediction, evaluation, behavioral selection, and prospective regulation.
-
-
-
-Human beings plausibly possess real will, volition, and self-agency insofar as they instantiate the
-
-organizational conditions described in this framework. These processes are neither supernatural nor
-
-illusory. They are higher-level causal structures arising from sufficiently organized biological
-
-dynamics. The organism's internally generated evaluations, anticipatory models, and recursive
-
-control processes genuinely participate in shaping future outcomes, even while remaining fully
-
-embedded within the causal structure of the physical world. Because those processes are responsive
-
-to reasons, they also ground accountability for the actions they produce. The same capacity to
-
-detect and revise one's own states is what distinguishes an agent whose inputs or values have been
-
-manipulated from a puppet whose evaluation has been bypassed.
-
-
-
-References
-
-~~~~~~~~~~
-
-
-
-Blakemore, S.-J., Wolpert, D. M., & Frith, C. D. (1998). Central cancellation of self-produced
-
-tickle sensation. Nature Neuroscience, 1(7), 635–640.
-
-
-
-Clark, A. (2016). Surfing uncertainty: Prediction, action, and the embodied mind. Oxford University
-
-Press.
-
-
-
-Dennett, D. C. (1984). Elbow room: The varieties of free will worth wanting. MIT Press.
-
-
-
-Desmurget, M., Reilly, K. T., Richard, N., Szathmari, A., Mottolese, C., & Sirigu, A. (2009).
-
-Movement intention after parietal cortex stimulation in humans. Science, 324(5928), 811–813.
-
-
-
-Fischer, J. M., & Ravizza, M. (1998). Responsibility and control: A theory of moral responsibility.
-
-Cambridge University Press.
-
-
-
-Flesher, S. N., Collinger, J. L., Foldes, S. T., Weiss, J. M., Downey, J. E., Tyler-Kabara, E. C.,
-
-Bensmaia, S. J., Schwartz, A. B., Boninger, M. L., & Gaunt, R. A. (2016). Intracortical
-
-microstimulation of human somatosensory cortex. Science Translational Medicine, 8(361), 361ra141.
-
-
+extent; the demand that accompanies the force still works through the agent's evaluation. Aristotle

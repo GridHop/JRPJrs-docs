@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 59 of 63 (1,795 words)
+Part 59 of 63 (1,790 words)
+
+    det = lambda ph, l: [fn(ph, lambda x: np.cos(l*x)), 1j*fn(ph, lambda x: np.sin(l*x))]
+
+    gg = lambda x: 0.5*(1 + np.tanh(2*x))
+
+    lud = lambda ph: [fn(ph, lambda x: np.sqrt(gg(x))), fn(ph, lambda x: np.sqrt(1 - gg(x)))]
+
+    def bob(KA, KC, KB):
+
+        pb = 0.0
+
+        for Ka in KA:
+
+            va = Ka @ v0
+
+            for Kc in KC: pb += np.linalg.norm(KB[1] @ (Kc @ va))**2
+
+        return pb
+
+    KB = det(phB, lamB); Id = [np.eye(nc*nc)]; kA = [fn(phA, lambda x: np.exp(1j*kick*x))]
+
+    out = {}
+
+    for nm, KC in (('gapless', det(phC, lamC)), ('luders', lud(phC))):
+
+        base = bob(Id, KC, KB)
+
+        out[nm] = (base, bob(det(phA, lamA), KC, KB) - base, bob(kA, KC, KB) - base)
+
+    return out
+
+s40, s50 = sorkin(40), sorkin(50)
+
+ana = 0.5 - 0.5*np.cos(2*0.7*0.8)*np.exp(-0.7**2)
+
+print(f"17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:")
+
+print(f"    gapless Charlie: P = {s50['gapless'][0]:.10f} (analytic {ana:.10f}); shifts "
+
+      f"{s50['gapless'][1]:.1e}, {s50['gapless'][2]:.1e}")
 
 print(f"    unsharp Lueders Charlie: P = {s50['luders'][0]:.6f}; shifts "
 
@@ -403,21 +443,3 @@ Gaussian with covariance
 where Σ is the covariance of the smeared fields in the state, and (e_m)_{m′} = E(h_{m′}, h_m) if
 
 collapse m′ follows collapse m in the order and 0 otherwise. When the order is a linear extension of
-
-an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future
-
-of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
-
-against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
-
-is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
-
-sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
-
-therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
-
-causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
-
-propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
-
-integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from

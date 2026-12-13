@@ -1,6 +1,114 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 69 (1,798 words)
+Part 66 of 69 (1,789 words)
+
+of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
+
+against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
+
+is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
+
+sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
+
+therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
+
+causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
+
+propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
+
+integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
+
+the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
+
+state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
+
+smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
+
+
+
+Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
+
+Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
+
+Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
+
+for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
+
+A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
+
+Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
+
+= 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
+
+((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
+
+and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
+
+0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
+
+scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
+
+boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
+
+uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
+
+(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
+
+0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
+
+Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
+
+on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
+
+same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
+
+centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
+
+momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
+
+and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
+
+σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
+
+and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
+
+with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
+
+In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
+
+smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
+
+Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
+
+
+
+QC.1 Collapse Networks
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
+
+# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
+
+# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
+
+# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
+
+#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
+
+# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
+
+import numpy as np
+
+from scipy.linalg import eigh, schur, expm
+
+from scipy.special import erf
+
+
+
+Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
 
 bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
 
@@ -253,249 +361,3 @@ L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
 Li = np.linalg.inv(L)
 
 P0 = dP(hfun, 1.25, 2.4, 500)
-
-P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
-
-        3.2, 3.6, 900)
-
-print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
-
-      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
-
-print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
-
-      % np.abs(P1 - L @ P0).max())
-
-
-
-print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
-
-# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
-
-# u = t - x, v = t + x, with product smearings beta(u) beta(v).
-
-zn, zw = np.polynomial.legendre.leggauss(200)
-
-Ib = np.sum(zw * bump(zn))
-
-beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
-
-gn, gw = np.polynomial.legendre.leggauss(64)
-
-
-
-def Bcdf(z):
-
-    z = np.clip(z, -1, 1)
-
-    s = -1 + np.outer(z + 1, gn + 1) / 2
-
-    return (z + 1) / 2 * (beta(s) @ gw)
-
-
-
-def Sfun(dd):
-
-    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
-
-    if dd >= 2:
-
-        return 1.0
-
-    if dd <= -2:
-
-        return -1.0
-
-    if dd < 0:
-
-        return -Sfun(-dd)
-
-    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
-
-
-
-def relation(pts, dl):
-
-    """R[i, j]: region j meets the causal future of region i"""
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
-
-    np.fill_diagonal(R, False)
-
-    return R
-
-
-
-def geometry(pts, dl, scale):
-
-    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
-
-    n = len(pts)
-
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
-
-    E = np.zeros((n, n))
-
-    for i in range(n):
-
-        for j in range(i + 1, n):
-
-            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
-
-            E[i, j], E[j, i] = val, -val
-
-    return relation(pts, dl), E
-
-
-
-def topo(R, rng=None):
-
-    """a linear extension of R (random if rng is given); None if R has a cycle"""
-
-    n = len(R)
-
-    indeg = R.sum(0).astype(int)
-
-    order, avail = [], [i for i in range(n) if indeg[i] == 0]
-
-    while avail:
-
-        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
-
-        order.append(k)
-
-        for j in np.nonzero(R[k])[0]:
-
-            indeg[j] -= 1
-
-            if indeg[j] == 0:
-
-                avail.append(j)
-
-    return order if len(order) == n else None
-
-
-
-def cov_closed(order, E, Sig, sg):
-
-    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
-
-    C = Sig + np.diag(sg**2)
-
-    for pos, m in enumerate(order):
-
-        e = np.zeros(len(order))
-
-        for m2 in order[pos + 1:]:
-
-            e[m2] = E[m2, m]
-
-        C = C + np.outer(e, e) / (4 * sg[m]**2)
-
-    return C
-
-
-
-def absE(E):
-
-    w_, V_ = eigh(1j * E)
-
-    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
-
-
-
-rng = np.random.default_rng(2027)
-
-dl, scale = 0.5, 4.0
-
-cnt = rng.poisson(6.0 * 16.0, size=20000)
-
-print('   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)'
-
-      % (cnt.mean(), cnt.var()))
-
-lam_b = 1.5
-
-print('   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22')
-
-for side in (1.0, 1.5, 2.0, 2.5):
-
-    ok = 0
-
-    for _ in range(40000):
-
-        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))
-
-        ok += topo(relation(pts, dl)) is not None
-
-    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2
-
-    print('                                              %.1f   %.5f       %.5f'
-
-          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))
-
-lam_c, side = 0.4, 4.0
-
-nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0
-
-while nconf < 300:
-
-    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))
-
-    if len(pts) < 2 or topo(relation(pts, dl)) is None:
-
-        continue
-
-    n = len(pts)
-
-    R, E = geometry(pts, dl, scale)
-
-    sg = rng.uniform(0.5, 1.2, size=n)
-
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
-
-    orders = {tuple(topo(R, rng)) for _ in range(40)}
-
-    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
-
-    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
-
-    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
-
-    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
-
-print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
-
-      % (nconf, nev, next_))
-
-print('       max covariance difference between linear extensions %.1e' % worst)
-
-
-
-def realize(E):
-
-    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
-
-    T, Z = schur(E, output='real')
-
-    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
-
-    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
-
-    if b < 0:
-
-        b, uu, ww = -b, ww, uu
-
-    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
-
-    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
-
-    return cu, cw
-
-
-
-ncut = 140
-
-a = ladder(ncut)

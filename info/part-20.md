@@ -1,6 +1,16 @@
 # Info
 
-Part 20 of 24 (1,796 words)
+Part 20 of 24 (1,791 words)
+
+the “block universe” view) holds that all times exist tenselessly; it does not claim that past,
+
+present, and future exist simultaneously.
+
+
+
+Eternalists such as Quine, Smart, Mellor, and Sider hold that all times exist tenselessly. The
+
+“exists” in “the year 1800 exists” isn’t “exists now” or “exists at some shared moment.” It works
 
 like the “exists” in “there exists a prime between 10 and 12,” or like “Paris exists” said by
 
@@ -349,15 +359,3 @@ symbolic states a computation implements, is an abstractum, and an abstractum is
 experience. This leaves entirely open what the physical system carrying out the computation may
 
 instantiate on its own account. This argument does not require physics to be continuous; it requires
-
-only that computation be representational, which is constitutive of what computation is.
-
-
-
-This distinction can be stated formally as the Representation–Instantiation Distinction.
-
-Computational systems implement syntactic state transitions. Physical systems can instantiate
-
-intrinsic causal dynamics. The crucial asymmetry is that computation manipulates representations of
-
-states, while physical dynamics generate actual states. A computation is therefore a mapping between

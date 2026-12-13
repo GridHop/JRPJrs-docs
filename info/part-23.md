@@ -1,6 +1,26 @@
 # Info
 
-Part 23 of 24 (1,781 words)
+Part 23 of 24 (1,798 words)
+
+Can our universe possibly currently simultaneously be “with finite information content, perfect
+
+records of all prior states, unlimited storage and processing capability, and an enabler for the
+
+acquisition of complete knowledge of the governing laws”?
+
+
+
+No.
+
+
+
+Regarding conscious existences, do different substrates permit different classes of signal exchange
+
+and therefore different participatory capacities?
+
+
+
+Regarding no causality during Planck time, doesn’t change-occurrence (e.g., expansion/cooling)
 
 suggest “underlying enabler of change, ordering principle, or transition structure” (e.g.,
 
@@ -351,17 +371,3 @@ Do dust mites have DNA, and are dust mites capable of deliberative evaluation?
 
 
 If independent consciousness can emerge/arise from/“due to” representations/simulations, would that
-
-mean independent consciousness can emerge/arise from/“due to” one’s imaginings? Imaginings don’t
-
-persist in structure, would such consciousness cease?
-
-
-
-Regarding substrate-dependence, per conscious existence, does a conscious existence’s substrate
-
-always non-stop constrain “‘what is possible’ experience-wise” for that conscious existence to be
-
-able to possibly potentially experience?
-
-

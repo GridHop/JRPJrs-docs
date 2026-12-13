@@ -1,6 +1,144 @@
 # Signal-Based Epistemology — Explained
 
-Part 13 of 15 (1,800 words)
+Part 13 of 15 (1,791 words)
+
+• Detection limits (signals exist but cannot be observed)
+
+
+
+• Interpretive limits (signals cannot be fully understood)
+
+
+
+Examples include:
+
+
+
+• Fine-grained details of past events with no surviving traces
+
+
+
+• Internal mental processes not externally expressed
+
+
+
+• Hypothetical domains that do not interact with observable reality
+
+
+
+This reframes ignorance:
+
+
+
+• Not all unknowns are temporary
+
+
+
+• Some are structurally inaccessible
+
+
+
+• Others are knowable, but too costly for a given system to confirm (Section 2.2.3)
+
+
+
+13.5 Implications for Simulation and Digital Systems
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The distinction between representation and instantiation has practical consequences:
+
+
+
+• Simulations provide informational models, not physical realization
+
+
+
+• Digital systems can approximate behavior without reproducing underlying processes
+
+
+
+• Claims about equivalence between simulated and biological systems must be carefully evaluated
+
+
+
+This impacts discussions of:
+
+
+
+• Artificial consciousness
+
+
+
+• Virtual environments
+
+
+
+• Mind uploading
+
+
+
+Thus:
+
+
+
+> Simulation expands representation, but does not eliminate substrate constraints.
+
+
+
+13.6 Implications for Communication and Society
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Because knowledge depends on signal interpretation:
+
+
+
+• Communication becomes essential for shared understanding
+
+
+
+• Explanation is required to structure and transmit knowledge
+
+
+
+• Miscommunication leads to divergence in interpretation
+
+
+
+This implies:
+
+
+
+• Societal knowledge depends on effective signal transmission and interpretation
+
+
+
+• Errors can propagate through flawed or incomplete signals
+
+
+
+• Clarification and explanation are necessary for stability and progress
+
+
+
+13.7 Implications for Epistemic Humility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Perhaps the most general implication is the need for epistemic humility.
+
+
+
+Given that:
+
+
 
 • Knowledge is mediated
 
@@ -755,101 +893,5 @@ Thus:
 A.9 Summary
 
 ~~~~~~~~~~~
-
-
-
-This section clarifies the relationship between abstraction and physical reality:
-
-
-
-• Sensory systems (including taste) require physical interaction
-
-
-
-• Abstractions lack the physical properties required for such interaction
-
-
-
-• Therefore, abstractions cannot be directly sensed
-
-
-
-At the same time:
-
-
-
-• Emotions, language, and memory involve both physical processes and abstract interpretations
-
-
-
-• Abstractions are real as informational structures, but non-physical in nature
-
-
-
-• They depend on physical systems for representation, but are not reducible to those systems
-
-
-
-Thus:
-
-
-
-> Abstractions are non-physical structures that become accessible only through their physical
-
-representations and the interpretive processes applied to them.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-Appendix A.10 Self-Perception of Memory and Imagination
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-A.10.1 The Appearance of Direct Access
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-It is often assumed that individuals have direct access to their own memories and imaginings. When
-
-one recalls an event or forms a mental image, the experience can feel immediate and self-evident, as
-
-though one is "seeing" or "revisiting" something internally.
-
-
-
-However, within the signal-based framework, this appearance requires clarification:
-
-
-
-> Even one's own memories and imaginings are not directly accessed—they are internally generated
-
-signals that are interpreted in the present.
-
-
-
-The sense of directness arises from the fact that both the generation and interpretation of these
-
-signals occur within the same system, giving the impression of unmediated access.
-
-
-
-A.10.2 Internal Signal Generation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-When a person remembers or imagines something, the brain does not retrieve a stored, fully intact
-
-representation. Instead, it:
-
-
-
-• Reactivates distributed neural patterns
 
 

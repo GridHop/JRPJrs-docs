@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 41 of 63 (1,789 words)
+Part 41 of 63 (1,790 words)
+
+its image under u would be a Lorentz-invariant probability measure ν on H³. Choose R with ν(K) >
+
+1/2, where K is the closed hyperbolic ball of radius R about a unit vector e. A boost of rapidity
+
+greater than 2R carries K onto the ball of radius R about a point at hyperbolic distance greater
+
+than 2R from e, which is disjoint from K. By invariance it also has measure greater than 1/2, so the
+
+total measure would exceed 1. □
+
+
+
+The hypothesis on dimension and mass excludes one genuine exception. For a massless field in 1 + 1
+
+dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
+
+map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
 
 class it states: point-centered smearings of a free field, drawn from a law attached to the center.
 
@@ -265,21 +283,3 @@ cosmological time, a smooth smearing law built from T and g alone would first ha
     (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
 
     > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
-
-    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
-
-    every collapse region lies in the spacetime.
-
-
-
-    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
-
-    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
-
-    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
-
-    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
-
-    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
-
-    from the big bang and the support lies within a normal neighborhood of the worldline in every

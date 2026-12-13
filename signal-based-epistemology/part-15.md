@@ -1,6 +1,192 @@
 # Signal-Based Epistemology — Explained
 
-Part 15 of 15 (1,260 words)
+Part 15 of 15 (1,587 words)
+
+    Beliefs are not directly transmitted from reality; rather, they arise when the system organizes
+
+    interpreted information into representational commitments constrained by:
+
+
+
+    coherence with prior beliefs,
+
+
+
+    explanatory integration,
+
+
+
+    predictive reliability,
+
+
+
+    perceived evidential support.
+
+
+
+    Thus:
+
+
+
+    Belief formation is constructive rather than passively receptive.
+
+
+
+X.4.5 Perceived Meaning and Significance
+
+
+
+    Meaning is generated through interpretive assignment, not extracted as a pre-formed property of
+
+    signals.
+
+
+
+    Signals may carry structure, but significance arises only when a system interprets those
+
+    structures relative to:
+
+
+
+    context,
+
+
+
+    relevance,
+
+
+
+    goals,
+
+
+
+    values,
+
+
+
+    prior understanding.
+
+
+
+    Thus:
+
+
+
+    Meaning is constituted by interpretive relation rather than passively detected as an intrinsic
+
+    property of raw signals.
+
+
+
+X.5 Clarifications and Boundary Conditions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+X.5.1 External Causation vs Internal Generation
+
+
+
+    External signals/events:
+
+
+
+    constrain internal processing,
+
+
+
+    trigger generation processes,
+
+
+
+    influence possible resulting states.
+
+
+
+    However, they do not:
+
+
+
+    contain completed emotions, beliefs, intentions, or desires,
+
+
+
+    directly transfer internal states into the system.
+
+
+
+    Thus:
+
+
+
+    Causation does not imply transmission of completed state; it implies triggering of generative
+
+    processing.
+
+
+
+X.5.2 Automatic vs Deliberative Processing
+
+
+
+    Some generated internal states arise through:
+
+
+
+    immediate automatic processing,
+
+
+
+    instinctive heuristics,
+
+
+
+    subconscious pattern matching.
+
+
+
+    Others arise through:
+
+
+
+    reflective thought,
+
+
+
+    extended deliberation,
+
+
+
+    conscious analysis.
+
+
+
+    This difference does not alter the framework's core claim.
+
+
+
+    Rather:
+
+
+
+    Both automatic and deliberative internal states are generated processes differing only in
+
+    complexity, explicitness, and timescale.
+
+
+
+    In terms of the layered chain of Section 3.6, automatic processing operates at the levels of
+
+    pattern matching, recognition, and interpretation below reflection, while deliberative
+
+    processing involves reflection and, where results are checked, reflective confirmation.
+
+
+
+X.5.3 Reflexive and Pre-Interpretive Responses
+
+
 
     Not every response constitutes a generated internal state in the relevant sense.
 
@@ -310,6 +496,16 @@ Kumar, P., & Prabhakar, N. R. (2012). Peripheral chemoreceptors: Function and pl
 
 
 
+Laureys, S., Pellas, F., Van Eeckhout, P., Ghorbel, S., Schnakers, C., Perrin, F., Berré, J.,
+
+    Faymonville, M.-E., Pantke, K.-H., Damas, F., Lamy, M., Moonen, G., & Goldman, S. (2005). The
+
+    locked-in syndrome: What is it like to be conscious but paralyzed and voiceless? Progress in
+
+    Brain Research, 150, 495–511.
+
+
+
 Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals,
 
     25(12), 720–725.
@@ -325,6 +521,12 @@ Moray, N. (1959). Attention in dichotic listening: Affective cues and the influe
 Nader, K., Schafe, G. E., & LeDoux, J. E. (2000). Fear memories require protein synthesis in the
 
     amygdala for reconsolidation after retrieval. Nature, 406(6797), 722–726.
+
+
+
+Owen, A. M., Coleman, M. R., Boly, M., Davis, M. H., Laureys, S., & Pickard, J. D. (2006). Detecting
+
+    awareness in the vegetative state. Science, 313(5792), 1402.
 
 
 

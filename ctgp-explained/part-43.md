@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 43 of 63 (1,799 words)
+Part 43 of 63 (1,784 words)
+
+and the order effects for interfering interventions described under the second limit; neither has
+
+yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
+
+different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
+
+frame; a covariant formulation with additional background structure, here the cosmological time,
+
+which is covariant under all isometries but not Lorentz-invariant on scales where that structure
+
+matters; preferred-frame effects, which are physical consequences of such structure that single out
+
+the background frame, such as the energy–momentum injection of part (e), and which amount to
+
+measurable Lorentz violation only once an operational prediction for them is given; and superluminal
+
+signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
+
+structure and satisfies operational no-signaling for the class of interventions covered by
 
 Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
 
@@ -235,27 +255,3 @@ a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ �
 by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the
 
 smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity
-
-measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
-
-with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
-
-that, almost surely, every compact set contains finitely many centers. For a finite set S of
-
-centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
-
-of part (a), which then contains finitely many centers. □
-
-
-
-The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
-
-on compact time intervals, and the completeness of the spatial sections. It is not claimed for
-
-arbitrary globally hyperbolic spacetimes.
-
-
-
-Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
-
-hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or

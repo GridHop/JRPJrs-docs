@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 69 (1,787 words)
+Part 21 of 69 (1,789 words)
+
+discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
+
+dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
+
+2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
+
+extension of CTGP that would give the generation flow independent dynamics. The two halves of this
+
+claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
+
+it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
+
+results above bear on the first half, not the second, and no measurement of local physics could bear
+
+on the second.
+
+
+
+12.4 Operational Locatability of the Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generative present is not a posit beyond the reach of measurement. The universe contains nearly
+
+universal reference structures through which it becomes measurable: the CMB, the most comprehensive
+
+cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
+
+redshift and motion across cosmological distances (since reionization carried mainly by neutral
 
 hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
 
@@ -206,13 +238,15 @@ at every later stage, as past-tensed truths are (Proposition 17.22); proportions
 
 later stages according to how much branching follows in the domains concerned, although nothing
 
-about the event has changed. Third, weight reproduces exactly the record statistics of single-domain
+about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
 
-CTGP (Proposition 17.36(iv)), including the Born frequencies confirmed in repeated-measurement
+the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
 
-experiments, which expectation by count would contradict. Under the Weight Principle an observer in
+confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
 
-any domain should expect Born frequencies in its own records, with the same confidence as an
+that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
+
+in any domain should expect Born frequencies in its own records, with the same confidence as an
 
 observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
 
@@ -222,114 +256,48 @@ person facing a measurement has the same expectations as in single-domain CTGP.
 
 
 
-Some features of a domain are not features of its lineage history, such as its age and whether it is
+Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
 
-the root. They depend on which events the law sampled rather than on which events occurred, and no
+admissible event does, so the comparison with the Principal Principle turns on what a version can be
 
-record bears on them, since a founding event produces the same successor state that it would have
+ignorant of. It is not which event occurred, since each did, but which of the present domains it
 
-produced as a main-line event (Proposition 17.30). Proportions of such features across domains
+occupies, a present fact about itself that its records may not yet settle. Credence about that fact
 
-require a further choice of measure over the tree, as comparisons between pocket universes in
+is subject to a separability condition: a version’s credence that a given event occurred in its
 
-eternal inflation depend on the choice of global time (Guth and Vanchurin 2011), and BCTGP makes no
+lineage should not depend on how much branching follows that event in other domains, since such
 
-claims of typicality about them.
+branching changes nothing about the event and makes no difference to anything the version could
 
+detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a
 
+past-tensed proposition holds is the same at every later stage (Proposition 17.36(iii)); count fails
 
-====================================================================================================
+it, because the proportion of such domains shifts with the branching that follows. The condition
 
-PART IV. Evaluation
+parallels the epistemic separability principle of Sebens and Carroll (2018). It does not by itself
 
-====================================================================================================
+single out weight among all measures that later branching leaves unchanged, but of the two measures
 
+BCTGP’s physics supplies, count from the structure of the tree and weight from the generative law,
 
+only weight meets it; any other would have to be imposed from outside the physics, with nothing in
 
-----------------------------------------------------------------------------------------------------
+the law to fix its values.
 
-13. Objections and Replies
 
-----------------------------------------------------------------------------------------------------
 
+Evidence for the measure. Born frequencies in an observer’s records do not by themselves favor
 
+weight over count, since by count most domains do record non-Born frequencies (Proposition 17.37).
 
-Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
+What record statistics test is BCTGP together with a measure. Paired with count, BCTGP predicts that
 
-absolute simultaneity.
+an observer’s records should almost certainly depart from Born frequencies, and observed records
 
+refute that pairing; paired with weight, it predicts Born frequencies exactly as single-domain CTGP
 
+does, and the same records confirm it to the same degree (Greaves and Myrvold 2010). The third
 
-Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
-
-spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
-
-initial-value structure. Cosmological time provides a physically grounded, non-absolute global
-
-'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
-
-fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
-
-by cosmological time, not the conventions individual observers use to label events as simultaneous
-
-(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
-
-simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
-
-
-
-Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
-
-
-
-Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
-
-(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
-
-predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
-
-
-
-Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
-
-
-
-Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
-
-structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
-
-ordering relation already determines the conformal structure of the spacetime metric. Geroch and
-
-Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
-
-whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
-
-selects a physically preferred representative of a class of orderings already latent in globally
-
-hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
-
-alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
-
-artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
-
-respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
-
-cosmological time is preserved by isometries (Proposition 17.8).
-
-
-
-Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
-
-
-
-Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
-
-identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
-
-through the requirement that physical law be generable from the present, which can be refuted
-
-(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
-
-(Appendix D).
-
-
+feature is therefore a condition of BCTGP’s empirical adequacy, while the case that weight is the

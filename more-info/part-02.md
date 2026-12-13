@@ -1,6 +1,12 @@
 # More Info
 
-Part 02 of 6 (1,788 words)
+Part 02 of 6 (1,791 words)
+
+• Structurally unknowable: the necessary information can never reach the relevant observer or
+
+  system.
+
+
 
 A person who does not know something because they have not looked is in a different condition from a
 
@@ -48,11 +54,11 @@ that a model hangs together; contact shows whether reality agrees with it. A per
 
 model can still be wrong, because coherence is a property of the model alone, while contact requires
 
-action and feedback from the world. The framework also characterizes good explanations as portable
+comparing the model’s results against further signals from the world. Good explanations can, in
 
-“loop-packages”: structures that another mind can run, that preserve invariants, and that support
+turn, be understood as portable “loop-packages”: structures that another mind can run, that preserve
 
-prediction and intervention.
+invariants, and that support prediction and intervention.
 
 
 
@@ -405,5 +411,3 @@ of how it would end.
 ----------------------------------------------------------------------------------------------------
 
 
-
-Suppose the history from A to E was entirely lawful, and afterward all evidence distinguishing A

@@ -1,3 +1,15 @@
+The calculation illustrates the difficulty of producing a gravitationally controlled change of operation order. It does not establish that nature cannot produce such effects or that every gravitational quantum-switch proposal requires exactly this timing precision.
+Environmental decoherence is one major obstacle.
+Joos and other researchers have studied how scattering by environmental particles and radiation can suppress coherence between spatially separated states. In simplified models, the off-diagonal coherence can decay approximately as
+ρ(x, x′; t) ≈ ρ(x, x′; 0)e^(−Λ(x − x′)²t),
+where Λ is a decoherence coefficient appropriate to the model and environment.
+Writing Δx = |x − x′|, the corresponding characteristic time is
+τ_dec ≈ 1/(ΛΔx²).
+To put numbers on it, Joos and Zeh estimated Λ for objects scattering the cosmic microwave background, which fills even the emptiest intergalactic space. For a dust grain about 10 micrometers across (a = 10⁻³ cm) they get roughly
+Λ ≈ 10⁶ cm⁻² s⁻¹,
+so for a separation equal to its size, Δx = 10⁻³ cm,
+τ_dec ≈ 1/[10⁶ × (10⁻³)²] s = 1 s.
+Λ isn't a universal constant, though. It depends on the object's size and on the radiation, and for this kind of long-wavelength scattering it falls off steeply as the object shrinks. For a large molecule about 10 nanometers across (a = 10⁻⁶ cm), the estimate is Λ ≈ 10⁻¹² cm⁻² s⁻¹, so with Δx = 10⁻⁶ cm,
 τ_dec ≈ 1/[10⁻¹² × (10⁻⁶)²] s = 10²⁴ s,
 far longer than the age of the universe, about 4 × 10¹⁷ s. But a molecule like that is far too light to shift any clock's timing appreciably. The contrast illustrates the difficulty. Larger objects can produce more substantial gravitational effects, but they also tend to become entangled with their environments more readily. Smaller systems may preserve spatial coherence much longer, but their gravitational effects are correspondingly weaker. These particular estimates don’t establish a universal limit, and they don’t rule out more sophisticated gravitational quantum experiments or naturally occurring coherent processes. These are order-of-magnitude estimates, valid when Δx is much smaller than the radiation's wavelength (about a millimeter for the microwave background), which holds in both cases.
 There’s also research showing that decoherence isn’t confined to ordinary laboratory environments. Danielson, Satishchandran and Wald investigated decoherence associated with Killing horizons, including effects relevant to black holes and certain other spacetime settings.
@@ -48,11 +60,3 @@ However, saying that the experiencer is "observing already-present-in-own-brain 
 Likewise, saying that the outcome arrives before the prediction is broadly correct, but the reverse experiencer may not even experience these as an "outcome" and a "prediction." Those labels arise from relating multiple states across time. The reverse experiencer may lack access to the temporal organization needed to identify one state as the result of another.
 For the same reason, authorship would not merely become difficult; the ordinary experience of authorship could disappear altogether. Authorship normally involves experiencing oneself as contributing to the production of later states. In a reversed experiential sequence, later states are encountered first. The subject would not experience themselves as bringing them about.
 The same applies to evaluation. Evaluation is not simply hidden behind the outcome; evaluation itself is one of the states being traversed. The reverse experiencer would not necessarily experience evaluation as an activity occurring. They would merely pass through states that, from a forward-time description, correspond to stages of an evaluation process.
-Thus, a strict T1→T0 experiential stream would not merely make authorship and evaluation impossible in the ordinary sense. It would undermine the very appearance of cognitive activity as activity. The experiencer would not primarily be a thinker who receives outcomes before predictions. Rather, they would be a conscious (if the "experiencing backwards (T1→T0)" setup even enables being conscious) succession of already-formed experiential states, lacking the temporal structure required for learning, inference, evaluation, authorship, or even the recognition that such processes are absent. The notions of "outcome," "prediction," "knowledge gain," "knowledge loss," "evaluation," and "authorship" would largely belong to an external description of the sequence rather than to what the experiencer could identify from within it.
-
-Is there an alternative concept to the block universe that can account for the principle of simultaneity?
-
-Yes. The block universe isn’t required to account for simultaneity. I think the important distinction is between what relativity establishes about simultaneous events, whether the universe admits a geometrically distinguished global time, and whether past, present, and future all physically exist. Those are different questions, and answering the first doesn’t automatically settle the others.
-I’m interpreting the question as referring to the relativity of simultaneity: observers in relative motion can disagree about which spatially separated events occur at the same time.
-In special relativity, the Lorentz transformation gives:
-Δt′ = γ(Δt − vΔx/c²)

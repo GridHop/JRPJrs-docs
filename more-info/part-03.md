@@ -1,6 +1,8 @@
 # More Info
 
-Part 03 of 6 (1,799 words)
+Part 03 of 6 (1,793 words)
+
+Suppose the history from A to E was entirely lawful, and afterward all evidence distinguishing A
 
 disappears. There can still be a fully definite answer to the question “Why is E this way?” while no
 
@@ -393,17 +395,5 @@ causal continuity as one necessary condition for qualia-capable processes, while
 claiming to solve the hard problem of consciousness. In ordinary life the three continuities
 
 coincide, which is why their distinctness is rarely noticed:
-
-
-
-    persistence of organization ≠ persistence of information ≠ persistence of experience
-
-
-
-----------------------------------------------------------------------------------------------------
-
-21. Duplication: same information is not the same individual
-
-----------------------------------------------------------------------------------------------------
 
 

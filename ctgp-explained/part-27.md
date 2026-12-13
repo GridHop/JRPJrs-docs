@@ -1,6 +1,40 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 27 of 63 (1,789 words)
+Part 27 of 63 (1,798 words)
+
+probabilistic analysis; it never means that the future has occurred or exists tenselessly.
+
+
+
+Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state Ψ_{σ₀}.
+
+Let
+
+
+
+        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ₀}) > 0 }
+
+
+
+be the set of admissible histories of length n, the possible event sequences of nonzero probability.
+
+For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ₀}), and define its
+
+truth profile
+
+
+
+        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
+
+
+
+The admissible truth profiles and admissible complete states at stage σ_n are
+
+
+
+        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
+
+
 
 Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
 
@@ -313,21 +347,3 @@ values (§8.2).
 
 
 Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
-
-propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
-
-is determinate in the frame-A description, with the same truth value, for every frame A.
-
-
-
-Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
-
-preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
-
-iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
-
-
-
-In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
-
-same proposition. What does occur is that one proposition takes different forms in different frames:

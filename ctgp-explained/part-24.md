@@ -1,6 +1,36 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 24 of 63 (1,798 words)
+Part 24 of 63 (1,799 words)
+
+guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
+
+structure.
+
+
+
+To distinguish formal collapse prescriptions from physical implementations, we compare center-time
+
+ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
+
+yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
+
+orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
+
+records even in spatially infinite universes. Interfering collapse regions, however, produce
+
+different joint outcome laws, showing that this local coupling does not in general reproduce a
+
+prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
+
+postulate, and infinite-volume generation of the physical state remains open. We also give clock-
+
+neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
+
+between alternative clock-dependent interaction orders.
+
+
+
+These results establish a concrete mathematical compatibility framework, not a completed
 
 relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
 
@@ -317,21 +347,3 @@ Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-In standard quantum mechanics, states are written relative to an external classical reference frame:
-
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
-
-external frame, and only relations between subsystems are physical. The perspective-neutral
-
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
-
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
-
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
-
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
-
-These states make no reference to any external frame. Choosing a subsystem as reference frame
-
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining

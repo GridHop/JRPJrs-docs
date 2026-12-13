@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 69 (1,799 words)
+Part 05 of 69 (1,792 words)
+
+Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
+
+universe no longer exist as independent regions of spacetime, the physical consequences of those
+
+states persist in the present state, carried by lawful, continuous transformations of matter,
 
 energy, fields, and information-bearing structures. Certain aspects of those consequences remain
 
@@ -289,9 +295,3 @@ qualitatively identical, nothing in the system has changed; the earlier state is
 state, because it was the system’s state at an earlier stage, and that stage is no longer present.
 
 The present world has acquired the past-tensed property of having been, at that stage, such that the
-
-system was in that state. When a system’s atoms break apart and disperse, by contrast, an
-
-organization ceases (item (iii) above), and the system ends with it only if that organization is
-
-among its conditions of persistence. Temporal and generative progression alone ends no system and no

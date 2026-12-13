@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 16 of 63 (1,793 words)
+Part 16 of 63 (1,792 words)
+
+and recover the effective description characterized by the CTGP action in the low-energy limit.
+
+
+
+Primitive Generative Structure Principle. Explanatory chains terminate in primitive structures.
+
+Within CTGP, σ-ordering and minimal generative laws are primitive. The question “what governs σ?”
+
+receives the answer: nothing governs σ from without, for the same reason that causal order in
+
+causal-set theory requires no external explanation, logical consistency is not explained by a meta-
+
+logic, and quantum postulates are not derived from a more fundamental theory. Explanatory
+
+termination in primitive structures is a standard and unavoidable feature of any axiomatic
+
+framework. No contradiction arises from this termination; it is a feature of all foundational
+
+theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
+
+formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no
 
 regress threatens because no further explanation is required of a primitive.
 
@@ -333,25 +355,3 @@ The admissible generation laws f = f(σ) make the generation flow geodesic (Prop
 Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
 
 pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
-
-develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
-
-density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
-
-the literature (Babichev and Ramazanov 2017).
-
-
-
-CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
-
-the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
-
-τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
-
-(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
-
-therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
-
-σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
-
-the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall

@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 22 of 63 (1,795 words)
+Part 22 of 63 (1,800 words)
+
+(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
+
+geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
+
+is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
+
+
+
+Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
+
+nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
+
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
+
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
+
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
+
+set fix their successors is the separate dynamical requirement of generability (§12.2).
+
+
 
 Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
 
@@ -269,27 +291,3 @@ ontologically open future is compatible with at least one well-defined approach 
 The claim that quantum gravity necessarily violates causality is accordingly a contingent
 
 interpretive claim, not a result established by any current quantum-gravity framework with empirical
-
-support. Remark: This result is stated as a compatibility proposition rather than a theorem because
-
-it depends on the unestablished identification of causal set theory as the correct theory of quantum
-
-gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
-
-gravity considerations in at least one well-developed approach.
-
-
-
-Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
-
-physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
-
-not the identification of a global present, which CTGP supplies separately through cosmological time
-
-(§15.2).
-
-
-
-Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
-
-denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter

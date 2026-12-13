@@ -1,3 +1,7 @@
+More generally, even a theory with a single solution would still need observation to confirm it describes our world rather than just a consistent mathematical one, because a uniqueness proof says nothing about which model reality matches. And bare math doesn't even say what its symbols stand for. It takes rules linking them to observables to turn equations into a physical theory at all.
+
+There's also the "per given time" aspect of the question. In all of these equations, t is just a parameter. Nothing in x(t) = x₀ + v₀t marks any particular value of t as now. That's true even in Newtonian physics with absolute time: absolute time gives you a single ordering of instants, but the equations don't say which instant is present. Einstein reportedly told Carnap that this bothered him, that physics has no place for the Now. So the math can't, on its own, even sort events into past, present, and future. That sorting has to come from outside the equations. Whether only the present exists is a question the equations stay silent on either way.
+
 So the second description is the accurate one, for past, present, and future alike, as long as "math alone" means the laws without empirical input. The laws reveal constraints on possible existence, sometimes drastic ones. But no current established theory's laws supply the conditions and parameters needed to single out our universe's actual course of events. On their own, they leave many possibilities open at every time, including the present.
 
 Supply complete data at one time, and a deterministic theory with well-behaved equations can narrow things to one in both directions, subject to Laplace's demon's limitations. Even then, the specifics at the time you supplied data for come from the data, not the math. Uniqueness can fail toward the future or the past, chaos limits prediction and retrodiction alike, and a unique mathematical solution still has to be checked against reality. In indeterministic theories, even complete data leaves a spread of possibilities.
@@ -47,6 +51,4 @@ dτ ≈ dt (1 + Φ/c² − v²/2c²)
 where Φ is the gravitational potential, negative inside a well. At present our motion relative to the cosmic background, about 370 km/s, costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year, and the gravitational wells we sit in add more. More generally, if Sₐ is the surface where τ = a, then for any event q with τ(q) ≥ a,
 
 τ(q) = a + d(Sₐ, q)
-
-where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between cosmic times a and b, no clock anywhere can accumulate more than b − a. Measured against cosmological time, clocks that track local time run at or below it and never above. When you compare two such clocks with each other, one can look stretched relative to the other, but against the common time they all sit at or under the same ceiling.
 

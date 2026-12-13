@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 63 (1,787 words)
+Part 28 of 63 (1,791 words)
+
+propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
+
+is determinate in the frame-A description, with the same truth value, for every frame A.
+
+
+
+Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
+
+preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
+
+iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
+
+
+
+In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
+
+same proposition. What does occur is that one proposition takes different forms in different frames:
 
 a single-coordinate statement in frame A can be a statement about a correlation between two
 
@@ -343,29 +361,3 @@ Theorem 5.12(a)–(b), applied from stage σ onward with initial states ψ^A_σ 
 Corollary 5.14 connects CTGP’s generability and causal-inheritance commitments directly to the QRF
 
 formalism. It is not merely that the operators transform covariantly: the very property that makes
-
-the law generable from the present, and that makes the past causally idle beyond what the present
-
-carries, holds in every frame and is preserved by every valid frame change.
-
-
-
-Q5.4 Truth Preservation (Task T3)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
-
-belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
-
-about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
-
-at the relevant stage.
-
-
-
-Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
-
-frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the

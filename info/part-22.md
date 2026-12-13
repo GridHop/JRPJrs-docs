@@ -1,6 +1,24 @@
 # Info
 
-Part 22 of 24 (1,790 words)
+Part 22 of 24 (1,792 words)
+
+physical substrate that runs the model is itself part of the universe’s becoming, and whether its
+
+own dynamics are of the kind associated with qualia remains open.
+
+
+
+—
+
+
+
+1. Could a Digital Substrate Itself Instantiate Qualia?
+
+
+
+Your scenario does not rule out the possibility that a digital substrate (say, a future neuromorphic
+
+computer with continuous analog dynamics) could instantiate qualia. The nondigital criterion is not
 
 about “digital vs. analog” per se but about representation vs. instantiation. If the physical
 
@@ -373,23 +391,3 @@ consciousness. Under that view, stars, atoms, radiation, and quantum processes w
 even in a universe that never contained conscious beings.
 
 
-
-Can our universe possibly currently simultaneously be “with finite information content, perfect
-
-records of all prior states, unlimited storage and processing capability, and an enabler for the
-
-acquisition of complete knowledge of the governing laws”?
-
-
-
-No.
-
-
-
-Regarding conscious existences, do different substrates permit different classes of signal exchange
-
-and therefore different participatory capacities?
-
-
-
-Regarding no causality during Planck time, doesn’t change-occurrence (e.g., expansion/cooling)

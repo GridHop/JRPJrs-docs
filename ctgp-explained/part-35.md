@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 35 of 63 (1,796 words)
+Part 35 of 63 (1,797 words)
+
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
+
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
+
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
+
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
+
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
+
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
+
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
+
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
+
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
+
+they are.
+
+
 
 Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
 
@@ -287,23 +309,3 @@ The locality condition cannot be dropped. In the numerical check (Appendix B, it
 arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
 
 assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
-
-instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
-
-But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
-
-commute, the two orders assign history measures that differ by total-variation distance 0.165.
-
-
-
-Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
-
-statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
-
-designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
-
-spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
-
-relevant causal order. For idealized point-like slots it is. For extended regions, however, the
-
-transitive closure of “overlaps the causal future of” can relate two regions that are in fact

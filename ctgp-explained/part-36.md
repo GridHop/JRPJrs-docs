@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 36 of 63 (1,785 words)
+Part 36 of 63 (1,790 words)
+
+instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
+
+But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
+
+commute, the two orders assign history measures that differ by total-variation distance 0.165.
+
+
+
+Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
+
+statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
+
+designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
+
+spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
+
+relevant causal order. For idealized point-like slots it is. For extended regions, however, the
+
+transitive closure of “overlaps the causal future of” can relate two regions that are in fact
 
 spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
 
@@ -303,29 +323,3 @@ which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K
 
 
 This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
-
-each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
-
-W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
-
-
-
-Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
-
-state of the field:
-
-
-
-    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
-
-    corresponding conditional state, are the same for every foliation, that is, for every linear
-
-    extension of ≺.
-
-
-
-    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
-
-    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
-
-    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X

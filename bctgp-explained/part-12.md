@@ -2,6 +2,36 @@
 
 Part 12 of 69 (1,795 words)
 
+The generated domains of two branch domains coincide below their last common stage and are disjoint
+
+above it. The current hypersurface of reality at σ is
+
+
+
+        ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
+
+
+
+where 𝔅(σ) is the set of branch domains present at σ. ℛ_σ takes the place of “the present
+
+hypersurface” wherever CTGP speaks of the whole of what exists, and Σ_{σ,b} takes its place wherever
+
+CTGP speaks of one domain.
+
+
+
+Terminology. CTGP already uses “generated domain” for M(σ), the formal representation of the
+
+present’s past. A branch domain is something else: a numerically distinct region of the branching
+
+spacetime, continuing from a shared past. The two terms are kept apart throughout: “generated
+
+domain” always means M(σ, b), and in passages about branching “domain” alone means a branch domain.
+
+Other established uses of the word, such as the domain of dependence, the domain of the action, and
+
+the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is
+
 also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
 
 quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
@@ -323,39 +353,3 @@ an effective field theory expression whose UV completion lies in the pre-geometr
 the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
 
 whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
-
-primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
-
-approximation holds. The extended action therefore serves a specific formal function: it models the
-
-crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
-
-natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
-
-action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
-
-formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
-
-
-
-9.3 Cosmological Foliation and the CMB Frame
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
-
-t:
-
-
-
-        ds² = −dt² + a(t)² dΩ_k²
-
-
-
-This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
-
-universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
-
-artifact but as a physical fact about the distribution of matter and energy. CTGP's global present

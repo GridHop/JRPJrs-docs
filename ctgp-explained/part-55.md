@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 55 of 63 (1,794 words)
+Part 55 of 63 (1,797 words)
+
+not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
+
+quantum gravity). Rather, the claim concerns the difference between representation and
+
+instantiation.
+
+
+
+A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
+
+property corresponding to redness, pain, or any other qualitative character. Its significance is
+
+purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
+
+system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
+
+properties determined by its participation in causal interactions. These properties are not merely
+
+structural relations but include the local physical character of the event itself.
+
+
+
+This position aligns with Russellian monism, which holds that physics describes relational structure
+
+while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
 
 following ontological claim: physical events possess intrinsic properties that ground both causal
 
@@ -395,29 +421,3 @@ E.2 The Event in CTGP’s Tenses
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
-
-collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
-
-hours.
-
-
-
-The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
-
-core immediately and escaped; the shock required additional hours to traverse the envelope and break
-
-out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
-
-indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
-
-description is as follows.
-
-
-
-• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
-
-• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
-
-  field configurations, in unbroken causal continuity.

@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 63 (1,798 words)
+Part 02 of 63 (1,788 words)
 
 constraints, (b) articulating a global ontology in which only the present physical state exists,
 
@@ -308,24 +308,22 @@ ontologically real. That is the philosophical disagreement at issue.
 
 CTGP's generative ontology provides the required apparatus. Reality advances as a continuously
 
-flowing generative process: the generation flow vector n^μ propagates the present boundary Σ_σ
+flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
 
-forward along a timelike field, smooth wherever cosmological time is differentiable (§6.6), rather
+n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
 
-than advancing it frame-by-frame. The differential notation Σ_σ → Σ_{σ+dσ} represents an
+by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
 
-infinitesimal increment of this continuous flow, not a discrete jump between fixed stages. This flow
+neither is what produces it, since generation itself is primitive (§6.12). The differential notation
 
-is asymmetric by design: M(σ) formally represents the generated history of the universe up to the
+Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
 
-present flow parameter σ, while only the present state possesses ontological existence, and Σ_σ is
+between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
 
-the advancing edge at which new structure continuously emerges. M(σ) should accordingly be read as a
+history of the universe up to the present flow parameter σ, while only the present state possesses
 
-formal representation of causal ancestry and generative ordering, not as a collection of
+ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
 
-simultaneously existing historical states; the symbol organizes the lawful sequence of generation,
+M(σ) should accordingly be read as a formal representation of causal ancestry and generative
 
-it does not store the generated stages as though they existed together. The experienced sense of
-
-temporal flow corresponds to this actual, continuously unfolding generative process — not a sequence
+ordering, not as a collection of simultaneously existing historical states; the symbol organizes the

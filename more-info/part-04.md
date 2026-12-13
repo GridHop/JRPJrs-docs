@@ -1,6 +1,18 @@
 # More Info
 
-Part 04 of 6 (1,799 words)
+Part 04 of 6 (1,789 words)
+
+    persistence of organization ≠ persistence of information ≠ persistence of experience
+
+
+
+----------------------------------------------------------------------------------------------------
+
+21. Duplication: same information is not the same individual
+
+----------------------------------------------------------------------------------------------------
+
+
 
 Imagine a technology that produces a second human with the same genome, brain structure, synaptic
 
@@ -62,17 +74,27 @@ pathway constitute continuation of an individual rather than production of a new
 
 Suppose one person becomes two successors, each with the same memories, personality, and causal
 
-ancestry up to the branching point. If psychological continuity were sufficient for identity, each
+ancestry up to the branching point. This is the fission problem familiar from Derek Parfit’s work.
 
-successor would be the original. But numerical identity is transitive: if A = B and A = C, then B =
+If each successor was the original, transitivity seems to make the two successors one person: if A =
 
-C, and B and C are plainly two people. Therefore whatever relation preserves personal identity
+B and A = C, then B = C, yet B and C are plainly two people. The puzzle dissolves once identity is
 
-cannot be unrestricted psychological continuity. This is the fission problem familiar from Derek
+taken to hold at a stage, as on the occasional identity view defended by André Gallois (1998). On
 
-Parfit’s work, and it shows something structural: a relation can preserve everything that matters
+the stage before the division there was one person, and each successor was that person; it follows
 
-psychologically while failing to preserve numerical identity.
+that each successor was the other, which is true of that earlier stage. It does not follow that they
+
+are one now: after the division they are two, and nothing on any later stage is identical to both.
+
+Transitivity holds at every stage; what fails is the assumption that an identity holding at one
+
+stage must hold at every later one. Under presentism this costs little, because identity across the
+
+division is not a relation linking present things to a stage that no longer exists; it is carried by
+
+the present world’s past-tensed properties (section 10).
 
 
 
@@ -88,13 +110,31 @@ not rule out producing two successors that are alike in every physical and psych
 
 that plausibly matters (the no-cloning theorem forbids exact copies of unknown quantum states, not
 
-copies at that level of detail), so a real-world continuity view needs an explicit non-branching
+copies at that level of detail), so a real-world continuity view needs a criterion that settles such
 
-condition or an alternative criterion.
+cases. A condition excluding branching would not do, since it would end a person whenever continuity
+
+divided.
 
 
 
-Presentism sharpens the problem in an instructive way. After a split, both successors carry
+What the case does show is that psychological continuity is not enough. A successor printed from a
+
+scan of the original could be just as psychologically continuous as one that continued from the
+
+original’s own body, yet it would have been reconstructed from a representation rather than produced
+
+by the original’s continuing organization (section 23). Whether a successor was the original depends
+
+on that causal route, not on how much it shares psychologically. In a division by transformation,
+
+where each successor continues directly from the original’s organization and nothing is rebuilt from
+
+a representation, each successor was the original; a successor built from a representation was not.
+
+
+
+Presentism bears on such cases in a further, instructive way. After a split, both successors carry
 
 identical records of the pre-split history, and records can be copied. Under CTGP the fact of which
 
@@ -194,6 +234,10 @@ If this criterion is adopted and applied consistently, it yields the following v
 
 • Scan and reconstruction while the original survives: two individuals, not one becoming the other.
 
+• Division by transformation, with nothing rebuilt from a representation: each successor was the
+
+  original, and after the division they are two individuals.
+
 • A perfect copy made from stored information: a new individual, however psychologically identical.
 
 • The Ship of Theseus repaired plank by plank: plausibly the same ship, since the existing
@@ -216,13 +260,11 @@ whole-brain scan-and-rebuild lies a spectrum, and candidate dividing features in
 
 temporal continuity, preservation of causal organization, the absence of an informational
 
-bottleneck, the absence of branching, or some combination. The framework has not established which
+bottleneck, or some combination. The framework has not established which of these is decisive; what
 
-of these is decisive; what it has done is locate the precise unresolved variable. Whatever criterion
+it has done is locate the precise unresolved variable. Whatever criterion is chosen will settle the
 
-is chosen will settle the teleporter, the printer, gradual replacement, mind uploading, and the Ship
-
-of Theseus at once.
+teleporter, the printer, gradual replacement, mind uploading, and the Ship of Theseus at once.
 
 
 
@@ -299,73 +341,3 @@ PART V. Human Duplication as a Future Technology
 A biological clone is only a genetic copy. It begins as an embryo and is born as a baby with no
 
 memories, much like an identical twin born later. Mammalian cloning has been demonstrated since the
-
-birth of Dolly the sheep in 1996, and macaque monkeys were cloned in 2018, but human reproductive
-
-cloning is not an established technology and carries serious safety and ethical problems. A full
-
-physical and mental duplicate, with the original’s memories and personality, is a far harder case.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-26. Why a full duplicate is far off
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The human brain contains roughly 86 billion neurons and on the order of 100 trillion synapses. A
-
-duplicate would require more than the wiring diagram: it would need the strengths of connections and
-
-the molecular states that encode memory. The complete wiring diagram of an adult fruit-fly brain,
-
-about 140,000 neurons and some 50 million synaptic connections, was published only in 2024, after
-
-years of work by a large collaboration. Current nanoscale mapping methods are also destructive: they
-
-require fixing and slicing the tissue, so the original could not survive being read with today’s
-
-techniques.
-
-
-
-A 2025 survey of 312 neuroscientists (Zeleznikow-Johnston, Kendziorra, and McKenzie, published in
-
-PLOS ONE) found that 70.5% agreed that long-term memories are primarily maintained by neuronal
-
-connectivity patterns and synaptic strengths, but there was no consensus about which specific
-
-neurophysiological features or scales are critical. Respondents’ median estimate for when human
-
-whole-brain emulation might first be achieved was around 2125. That figure records expert opinion,
-
-not a scientific forecast.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-27. Degrees of plausibility
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Different levels of “copying a person” differ greatly in plausibility:
-
-
-
-Level of copying               | Plausible outside        | Current status
-
-                               | fiction?                 |
-
--------------------------------+--------------------------+-----------------------------------------
-
-Genetically near-identical     | Yes, in principle        | Mammalian and primate cloning have been
-
-human                          |                          | demonstrated; human reproductive cloning
-
-                               |                          | is not an established technology and

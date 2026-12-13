@@ -1,8 +1,14 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 63 (1,793 words)
+Part 03 of 63 (1,795 words)
 
-of discrete snapshots, but a river whose front perpetually advances.
+lawful sequence of generation, it does not store the generated stages as though they existed
+
+together. The experienced sense of temporal flow corresponds to this actual, continuously unfolding
+
+generative process — not a sequence of discrete snapshots, but a river whose front perpetually
+
+advances.
 
 
 
@@ -317,7 +323,3 @@ so earlier and later events exist elsewhere in time. CTGP answers them another w
 stage exists, earlier stages have ceased to exist, and later stages come into existence as they are
 
 generated. Either answer is added to the equations rather than read off from them, which is why the
-
-choice between them is interpretive and why CTGP can adopt the equations without modification. The
-
-same neutrality holds for time itself: defined as the length of a chain of events ordered by

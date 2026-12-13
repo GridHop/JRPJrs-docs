@@ -1,6 +1,32 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 15 of 69 (1,786 words)
+Part 15 of 69 (1,797 words)
+
+ontology is adopted, the universe-wide present is therefore not an additional structure appended to
+
+the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
+
+The posit is the generative ontology itself, not a privileged surface added on top of it. A system
+
+undergoing no change is included on the same terms, its transition being to a qualitatively
+
+identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
+
+whether or not any observer selects a slicing. It does not by itself establish either that those
+
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+
+the conditions under which local generative transitions are consistent with those in neighboring
+
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
 
 advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
 
@@ -309,29 +335,3 @@ universe as a whole.
 
 
 Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
-
-General relativity admits such structures. A manifold in which two regions share a common past and
-
-then separate fails the Hausdorff property: points just above the branching surface in different
-
-domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
-
-the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
-
-solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
-
-extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
-
-structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
-
-
-
-Philosophers of physics have examined whether such manifolds can be physically reasonable and how
-
-they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
-
-with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
-
-Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
-
-multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and

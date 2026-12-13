@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 62 of 63 (1,796 words)
+Part 62 of 63 (1,794 words)
+
+            E[0, 2] * p1 - E[2, 3] * p2, q2]
+
+    for i in range(4):
+
+        for k in range(4):
+
+            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
+
+            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
+
+    ey = eigh(phis[3])
+
+    w1, V1 = eigh(phis[1])
+
+    w0, V0 = eigh(phis[0])
+
+
+
+    def target_law(at_j, luders):
+
+        rho = np.zeros((nc * nc, nc * nc), complex)
+
+        rho[0, 0] = 1
+
+        if at_j == 'kick':
+
+            U = expm(3j * phis[0])
+
+            rho = U @ rho @ U.conj().T
+
+        elif at_j == 'collapse':
+
+            rho = dephase(rho, phis[0], 0.8)
+
+        elif at_j == 'luders':                  # an operation outside the Weyl-diagonal class
+
+            K = [V0 @ np.diag(np.sqrt(gl(w0))) @ V0.conj().T,
+
+                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]
+
+            rho = sum(k @ rho @ k.conj().T for k in K)
+
+        if luders:
+
+            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,
 
                  V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]
 
@@ -411,47 +457,3 @@ C4. Gapless pointer realization of the collapses (Proposition 13.31)
        characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00
 
        overlapping pair, pointer law minus the law of collapses in centre-time order:
-
-       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
-
-       direct characteristic functions differ by up to 0.0049
-
-
-
-QC.2 Two Ideal Clocks
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
-
-# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
-
-# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with
-
-# H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-sx = np.array([[0, 1], [1, 0]], complex)
-
-sy = np.array([[0, -1j], [1j, 0]])
-
-sz = np.diag([1.0, -1.0]).astype(complex)
-
-P1 = np.diag([0.0, 1.0]).astype(complex)
-
-I2 = np.eye(2)
-
-kron = np.kron
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-ds, s0, s1 = 0.01, -2.5, 7.0

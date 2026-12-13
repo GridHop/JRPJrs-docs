@@ -1,6 +1,36 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 50 of 63 (1,797 words)
+Part 50 of 63 (1,791 words)
+
+    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
+
+    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
+
+    time parameter with cosmic time is stated as a postulate (§9.4).
+
+
+
+    (9) Within the class, generative order is shared by all frames, the law is generable, the future
+
+    is open, and there are no relative facts (§10).
+
+
+
+    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
+
+    its independent role is ontological, as the present ground for past-tense truths required by
+
+    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
+
+    ontology rests on CTGP’s independent arguments (§5.7).
+
+
+
+    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
+
+    particular, a QRF-covariant law that depends on past facts not carried by the present state is
+
+    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
 
     forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
 
@@ -301,45 +331,3 @@ Q17.3 Open Problems
     and §15.5 states three finite test problems.
 
 
-
-    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
-
-    present state encodes. Adding pointer or environment systems would allow a formal treatment of
-
-    how records serve as evidence for L across frames, of how records degrade while L does not
-
-    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
-
-    state.
-
-
-
-    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
-
-    initial state can end in exactly the same present state for generic finite-width parameters is
-
-    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
-
-    (Proposition 4.12).
-
-
-
-    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
-
-    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
-
-    respect the same bounds.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q18. Answers to the Original Questions
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Question                                     | Answer in this preprint
-
----------------------------------------------+------------------------------------------------------

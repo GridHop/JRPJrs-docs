@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 63 (1,798 words)
+Part 26 of 63 (1,794 words)
+
+Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
+
+R_A^{−1}, an operator on H_A.
+
+
+
+Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
+
+Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
+
+
+
+Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
+
+The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
+
+
+
+Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
+
+is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
 
 the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
 
@@ -335,37 +357,3 @@ past consists exclusively of events that have already occurred, and the other ad
 are possibilities represented by the law, not additional existing histories. When the text speaks of
 
 a complete history, completeness is relative to a specified finite stage, or to a trajectory used in
-
-probabilistic analysis; it never means that the future has occurred or exists tenselessly.
-
-
-
-Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state Ψ_{σ₀}.
-
-Let
-
-
-
-        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ₀}) > 0 }
-
-
-
-be the set of admissible histories of length n, the possible event sequences of nonzero probability.
-
-For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ₀}), and define its
-
-truth profile
-
-
-
-        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
-
-
-
-The admissible truth profiles and admissible complete states at stage σ_n are
-
-
-
-        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
-
-

@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 14 of 63 (1,791 words)
+Part 14 of 63 (1,793 words)
+
+conjecture has inequivalent formulations that differ in the regularity required of an extension, and
+
+its strongest form, which rules out even extensions with a merely continuous metric, fails for
+
+perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
+
+Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
+
+CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
+
+precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
+
+in the same sense that thermodynamics restricts its domain to systems with well-defined state
+
+variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
+
+overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
+
+can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
 
 constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
 
@@ -359,35 +379,3 @@ The asymmetry in the “Formal Domain” column is the central structural claim 
 present and active at all stages, while every other level of law acquires its formal machinery only
 
 after the conditions for that level have been realized. GR is therefore never retroactively applied
-
-to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
-
-table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
-
-unrestricted.
-
-
-
-10.3 Pre-Geometric Ontology
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
-
-generative ordering, of which classical spacetime geometry is an effective continuum approximation.
-
-The principles that govern this relationship are stated below and in §10.4.
-
-
-
-Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
-
-effective low-energy description of underlying generative and causal relations. Diffeomorphism
-
-invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
-
-feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
-
-should therefore be interpreted as an effective low-energy action valid after the emergence of

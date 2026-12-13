@@ -1,6 +1,34 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 38 of 63 (1,789 words)
+Part 38 of 63 (1,790 words)
+
+        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
+
+
+
+is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
+
+
+
+        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
+
+
+
+Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
+
+multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
+
+of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
+
+that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
+
+p exp(−E(h, g)² / (8σ²)).
+
+
+
+Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied
+
+in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,
 
 h), so each Kraus operator satisfies K_y W(g) = W(g) K_y(φ(h) + e) with e = E(g, h). Hence
 
@@ -287,29 +315,5 @@ Proposition 13.15.
 
 
         ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
-
-
-
-    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional
-
-    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h
-
-    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) < ∞, satisfies Tr(N(ρ) P^μ) =
-
-    Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where
-
-
-
-        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),
-
-
-
-    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the
-
-    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on
-
-    the state; it is unchanged when h is translated; it transforms as a four-vector, ΔP(h ∘ Λ^{−1})
-
-    = Λ ΔP(h); and it is future-directed and timelike.
 
 

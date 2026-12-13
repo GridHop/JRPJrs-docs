@@ -2,6 +2,202 @@
 
 Part 57 of 69 (1,798 words)
 
+may repeat readings, temporally delocalize events, and assign different clock-relative orderings
+
+without changing the identity of the underlying realized events; and for two ideal clocks with the
+
+interventions inside the constraint, late-record events are clock-neutral even when the order of the
+
+interactions that write them is superposed, and that superposition has observable consequences for
+
+offset-coherent measurements. Deriving a definite generative order from clock-neutral data, treating
+
+realistic clocks, and carrying generation into quantum gravity remain open.
+
+
+
+The law generates the history, and the truth profile records it. Frames describe the result
+
+differently, but they never disagree about what happened.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+References
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
+
+
+
+Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
+
+    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
+
+    59, 353–389.
+
+
+
+Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
+
+    Quantum Gravity, 15, 309–322.
+
+
+
+Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
+
+    causal nonseparability. New Journal of Physics, 17, 102001.
+
+
+
+Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
+
+    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
+
+
+
+Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
+
+    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
+
+    qc/0405109)
+
+
+
+Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
+
+    Reviews in Relativity, 7, 10.
+
+
+
+Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
+
+    k-essence. Journal of High Energy Physics, 2017(08), 040.
+
+
+
+Bader, R. M. (2012). The non-transitivity of the contingent and occasional identity relations.
+
+    Philosophical Studies, 157(1), 141–152.
+
+
+
+Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
+
+    quantum information. Reviews of Modern Physics, 79, 555–609.
+
+
+
+Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
+
+    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
+
+
+
+Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
+
+    reference frames. arXiv:2603.08845.
+
+
+
+Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
+
+
+
+Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
+
+    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
+
+    Unspeakable in Quantum Mechanics.
+
+
+
+Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
+
+
+
+Belnap, N. (1992). Branching space-time. Synthese, 92, 385–434.
+
+
+
+Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
+
+    Communications in Mathematical Physics, 243(3), 461–470.
+
+
+
+Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
+
+    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
+
+
+
+Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
+
+
+
+Bild, M., Fadel, M., Yang, Y., von Lüpke, U., Martin, P., Bruno, A., & Chu, Y. (2023). Schrödinger
+
+    cat states of a 16-microgram mechanical oscillator. Science, 380, 274–278.
+
+
+
+Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
+
+    Physical Review, 85, 166–179; 180–193.
+
+
+
+Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
+
+    Review Letters, 59(5), 521–524.
+
+
+
+Bong, K.-W., Utreras-Alarcón, A., Ghafari, F., Liang, Y.-C., Tischler, N., Cavalcanti, E. G., Pryde,
+
+    G. J., & Wiseman, H. M. (2020). A strong no-go theorem on the Wigner’s friend paradox. Nature
+
+    Physics, 16, 1199–1205.
+
+
+
+Bortolotti, N., Piscicchia, K., Laubenstein, M., Manti, S., Marcianò, A., Nola, F., & Curceanu, C.
+
+    (2026). Experimental exclusion of a generalized Károlyházy gravity-induced decoherence model.
+
+    arXiv:2601.00651.
+
+
+
+Bose, S., Mazumdar, A., Morley, G. W., Ulbricht, H., Toroš, M., Paternostro, M., Geraci, A. A.,
+
+    Barker, P. F., Kim, M. S., & Milburn, G. (2017). Spin entanglement witness for quantum gravity.
+
+    Physical Review Letters, 119, 240401.
+
+
+
+Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
+
+    apparatus. Physical Review D, 103, 025017.
+
+
+
+Bourne, C. (2006). A Future for Presentism. Oxford University Press.
+
+
+
+Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
+
+    Press.
+
+
+
 Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
 
     41–76.
@@ -294,6 +490,12 @@ Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.�
 
 
 
+Greaves, H., & Myrvold, W. C. (2010). Everett and evidence. In S. Saunders, J. Barrett, A. Kent, &
+
+    D. Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
+
+
+
 Guth, A. H., & Vanchurin, V. (2011). Eternal inflation, global time cutoff measures, and a
 
     probability paradox. arXiv:1108.0665.
@@ -335,213 +537,3 @@ Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved
 Hayward, S. A. (1994). General laws of black-hole dynamics. Physical Review D, 49, 6467.
 
 
-
-Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
-
-
-
-Hensen, B., et al. (2015). Loophole-free Bell inequality violation using electron spins separated by
-
-    1.3 kilometres. Nature, 526, 682–686.
-
-
-
-Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
-
-    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
-
-    Astrophysical Journal, 699, 985–989.
-
-
-
-Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
-
-    Physical Review D, 104, 066001.
-
-
-
-Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
-
-
-
-Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
-
-
-
-Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
-
-    2004(02), 008.
-
-
-
-Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
-
-    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
-
-    Kluwer.
-
-
-
-Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
-
-
-
-Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
-
-    64, 024028.
-
-
-
-Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
-
-    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
-
-
-
-Josset, T., Perez, A., & Sudarsky, D. (2017). Dark energy from violation of energy conservation.
-
-    Physical Review Letters, 118, 021102.
-
-
-
-Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
-
-
-
-Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
-
-    Modern Physics, 83, 11–31.
-
-
-
-Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
-
-
-
-Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
-
-    symmetries and the paradox of the third particle. Quantum, 5, 530.
-
-
-
-Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
-
-    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
-
-    Relativistic Astrophysics (pp. 211–314). World Scientific.
-
-
-
-Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
-
-
-
-Lewis, D. (1980). A subjectivist’s guide to objective chance. In R. C. Jeffrey (Ed.), Studies in
-
-    Inductive Logic and Probability, Vol. II (pp. 263–293). University of California Press.
-
-
-
-Lewis, D. (1986). On the Plurality of Worlds. Blackwell.
-
-
-
-Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
-
-    Mathematical Physics, 48, 119–130.
-
-
-
-Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
-
-    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
-
-
-
-Luc, J., & Placek, T. (2020). Interpreting non-Hausdorff (generalized) manifolds in general
-
-    relativity. Philosophy of Science, 87, 21–42.
-
-
-
-Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
-
-    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
-
-
-
-Marletto, C., & Vedral, V. (2017). Gravitationally induced entanglement between two massive
-
-    particles is sufficient evidence of quantum effects in gravity. Physical Review Letters, 119,
-
-    240402.
-
-
-
-Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
-
-
-
-Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
-
-
-
-Merricks, T. (2007). Truth and Ontology. Oxford University Press.
-
-
-
-Minev, Z. K., Mundhada, S. O., Shankar, S., Reinhold, P., Gutiérrez-Jáuregui, R., Schoelkopf, R. J.,
-
-    Mirrahimi, M., Carmichael, H. J., & Devoret, M. H. (2019). To catch and reverse a quantum jump
-
-    mid-flight. Nature, 570, 200–204.
-
-
-
-Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
-
-
-
-Müller, T. (2013). A generalized manifold topology for branching space-times. Philosophy of Science,
-
-    80(5).
-
-
-
-Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
-
-
-
-Page, D. N., & Geilker, C. D. (1981). Indirect evidence for quantum gravity. Physical Review
-
-    Letters, 47, 979–982.
-
-
-
-Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
-
-    observables. Physical Review D, 27(12), 2885–2892.
-
-
-
-Palin, J. R., Jr. (2026a). A Signal-Based Epistemology. Preprint, PhilArchive.
-
-
-
-Palin, J. R., Jr. (2026b). Free Will, Volition, and Self-Agency as Emergent Control Processes: A
-
-    Compatibilist Account. Preprint, PhilArchive.
-
-
-
-Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
-
-    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
-
-
-
-Parfit, D. (1984). Reasons and Persons. Oxford University Press.
-
-
-
-Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous

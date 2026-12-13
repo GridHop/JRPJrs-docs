@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 63 (1,795 words)
+Part 56 of 63 (1,781 words)
+
+A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
+
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
+
+hours.
+
+
+
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
+
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
+
+out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
+
+indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
+
+description is as follows.
+
+
+
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
+
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
+
+  field configurations, in unbroken causal continuity.
 
 • The 1987 detection was not the past arriving. It was a present-state detector interacting with a
 
@@ -357,33 +383,3 @@ Invariant operator   | Frame A form        | Frame B form        | Frame C form
 P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
 
 P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
-
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
-
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
-
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
-
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
-
-
-
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
-
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
-
-
-
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
-
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QB. Verification Script and Output
-
-----------------------------------------------------------------------------------------------------
-
-

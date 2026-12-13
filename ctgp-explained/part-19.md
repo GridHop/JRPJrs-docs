@@ -1,6 +1,34 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 19 of 63 (1,792 words)
+Part 19 of 63 (1,789 words)
+
+Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
+
+identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
+
+through the requirement that physical law be generable from the present, which can be refuted
+
+(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
+
+(Appendix D).
+
+
+
+Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
+
+σ? This threatens an infinite regress of meta-laws.
+
+
+
+Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
+
+structure, and explanatory chains may terminate in primitives without contradiction, as causal set
+
+theory terminates at the partial order. The point is formalized by the Generative Minimality
+
+Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
+
+
 
 Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
 
@@ -297,31 +325,3 @@ itself. Detected gravitational wave signals from binary black hole and neutron s
 present field configurations carrying information about events billions of years earlier. Within
 
 CTGP, a gravitational wave signal detected on the present hypersurface is the causal encoding of a
-
-merger event that occurred at an earlier stage represented in M(σ) — a record of causal activity
-
-persisting in the radiation field of spacetime geometry itself. The cosmic gravitational wave
-
-background, expected to be detectable by next-generation space-based observatories, would constitute
-
-an even richer causal record: a superposition of gravitational-wave signals from astrophysical and
-
-cosmological sources across the history of the generated universe.
-
-
-
-14.3 Large-Scale Structure Formation as Causal Continuity
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The filamentary large-scale structure of galaxies and clusters observed in surveys such as the Sloan
-
-Digital Sky Survey and the Dark Energy Spectroscopic Instrument represents the gravitational
-
-amplification of density fluctuations seeded in the early universe. These fluctuations, encoded in
-
-the CMB anisotropy field, grew through gravitational dynamics across cosmic history to produce the
-
-cosmic web observed today. This growth is a paradigm case of causal continuity: the present

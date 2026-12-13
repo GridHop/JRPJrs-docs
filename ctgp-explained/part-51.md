@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 51 of 63 (1,784 words)
+Part 51 of 63 (1,792 words)
+
+    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
+
+    present state encodes. Adding pointer or environment systems would allow a formal treatment of
+
+    how records serve as evidence for L across frames, of how records degrade while L does not
+
+    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
+
+    state.
+
+
+
+    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
+
+    initial state can end in exactly the same present state for generic finite-width parameters is
+
+    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
+
+    (Proposition 4.12).
+
+
+
+    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
+
+    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
+
+    respect the same bounds.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q18. Answers to the Original Questions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Question                                     | Answer in this preprint
+
+---------------------------------------------+------------------------------------------------------
 
 (T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
 
@@ -419,49 +461,5 @@ Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. Eu
 Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
 
     Physical Review D, 58, 116002.
-
-
-
-Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
-
-
-
-Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
-
-
-
-Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
-
-    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
-
-
-
-Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
-
-    quantum optics. Physical Review Letters, 68, 580–583.
-
-
-
-Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
-
-    in Mathematical Physics, 17, 239–260.
-
-
-
-de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
-
-    Quantum, 4, 367.
-
-
-
-de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
-
-    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
-
-    103, 085002.
-
-
-
-Dehaene, S. (2014). Consciousness and the Brain. Viking.
 
 

@@ -1,3 +1,5 @@
+\* Known: the observer or system has confirmed the matter with sufficient evidence.  
+\* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
 \* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
 
 Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
@@ -16,7 +18,7 @@ A coherent model is internally consistent; an empirically successful model also 
 
 Coherence alone does not establish truth. A logically consistent explanation can be wrong if its claims fail to correspond to the world.
 
-The signal-based framework also describes useful explanations as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
+Useful explanations can be understood as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
 
 Knowledge, on this approach, is not possession of a complete picture of reality. It is a sufficiently confirmed understanding developed through reliable interactions with available evidence.
 
@@ -207,6 +209,4 @@ Therefore:
 possible future ≠ existing future
 
 Yet a representation of a possible future can be part of present causal reality.
-
-Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
 

@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 12 of 63 (1,793 words)
+Part 12 of 63 (1,786 words)
+
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
+
+time. What does not follow from equality of σ is equality of proper time, which differs between
+
+worldlines under relative motion and differing gravitational conditions; synchronization in any
+
+operational sense, since co-present events may exchange no timing signals and need not be in causal
+
+contact; or sameness of rate, since systems undergoing radically different physical processes are
+
+generated within the same Σ_σ.
+
+
+
+The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
+
+billions of light years away, another person raising an arm. Neither event lies in the other’s past
+
+light cone; neither can influence the other, and in an expanding universe the two may never enter
+
+causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
 
 two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
 
@@ -219,25 +241,3 @@ different lengths, yet both place p before q, and the cosmological time elapsed 
 bounds both. Along a light ray the length is zero, yet emission precedes absorption and τ increases
 
 from one to the other, so the order holds even where the amount vanishes. Co-presence extends the
-
-ordering to every event. Every event on every worldline lies on some level set of cosmological time,
-
-so every event, including every event of local time, belongs with all other events of its level set
-
-to one universe-wide instant, whether or not any chain connects them. Spacelike-separated events,
-
-which no chain connects, are ranked neither way by the causal order; cosmological time places them
-
-at a shared instant, where they are co-present, or at different instants, and in neither case does
-
-it contradict the causal order. Local time cannot contradict it either, since a system’s clock
-
-orders only events on its own worldline. The causal order of events is therefore the same whether
-
-read from cosmological time or from local time.
-
-
-
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
-
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and

@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 63 (1,800 words)
+Part 10 of 63 (1,793 words)
+
+privilege: the geometry makes the identification non-arbitrary, sparing the presentist a choice
+
+among admissible foliations by fiat, but the identification itself is a primitive posit of the
+
+ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
+
+formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
+
+finite proper time, and past-eternal, bouncing, cyclic, and emergent cosmologies lie outside its
+
+scope. §6.10.1 extends the construction to universes with a single uniform bounce; the remaining
+
+cases would require a further generalization. This limitation concerns the continuum representative,
+
+not the ontology. Cosmological time is CTGP’s realization of the primitive generative ordering in
+
+the emergent geometric regime (§10.3), not the ultimate source of that ordering; a generalized
+
+construction would replace it while leaving the ordering itself intact.
+
+
+
+6.10.1 Extension Through a Bounce
+
+
 
 Cosmological time fails in a bouncing universe without a beginning for a precise reason. (A bounce
 
@@ -323,33 +349,3 @@ Variation with respect to the fields yields the constraint and propagation relat
 This action and all subsequent variational results are valid within the emergent geometric regime (ρ
 
 ≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
-
-pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
-
-crossover via the suppression function α(ρ) is developed in §9.2.
-
-
-
-Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
-
-
-
-        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
-
-
-
-That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
-
-stationarity of S(σ). Varying with respect to σ yields the propagation equation ∇_μ(λ∇^μσ) =
-
-½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν} recovers
-
-G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
-
-identically for the configuration λ = 0 adopted in §6.9.
-
-
-
-The variational formulation shows how the norm condition enters a standard action principle: it is
-
-what stationarity with respect to the multiplier requires. It does not by itself explain why σ

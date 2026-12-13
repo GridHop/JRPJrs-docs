@@ -26,7 +26,7 @@ Destroying one representation need not eliminate that information if other encod
 
 The signal-based epistemology replaces “thing → knowledge” with a mediated chain:
 
-thing → signal → detection → interpretation → knowledge
+built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing → pattern matching → registering + awareness → focused registering + observing + recognition → reflection → reflective confirmation (a comparison) → knowledge
 
 An observer does not simply possess reality. It processes physically available information and develops an understanding through interpretation and inference. Ignorance is not necessarily an intellectual failure; physical reality can impose limits on available information.
 
@@ -102,5 +102,3 @@ This works both ways: inability to detect X does not establish that X does not e
 
 Three epistemic conditions are worth distinguishing:
 
-\* Known: the observer or system has confirmed the matter with sufficient evidence.  
-\* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  

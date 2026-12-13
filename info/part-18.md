@@ -1,6 +1,8 @@
 # Info
 
-Part 18 of 24 (1,791 words)
+Part 18 of 24 (1,789 words)
+
+actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a
 
 sense of control and a feedback loop for adjusting on the fly.
 
@@ -538,7 +540,13 @@ For example:
 
 • A very young child may have reduced accountability.
 
-• Someone acting under coercion may have reduced accountability.
+• Someone coerced by force, such as having an arm twisted behind their back, may have reduced
+
+accountability to the extent that the force physically limits what they can do or, through pain,
+
+impairs their evaluation; under a threat alone, the coerced person remains accountable for the
+
+choice.
 
 
 
@@ -641,21 +649,5 @@ these relevant capacities for accountability to apply.
 
 
 So one possible answer to your question is:
-
-
-
-Accountability may not require full knowledge of consciousness itself; it may require sufficient
-
-evidence that consciousness supports the capacities relevant to intentional participation in shared
-
-systems of interaction.
-
-
-
-In that sense, accountability may depend less on solving the mystery of consciousness and more on
-
-identifying the particular features of consciousness that enable agency, understanding, and
-
-participation.
 
 

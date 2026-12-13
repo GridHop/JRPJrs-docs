@@ -1,6 +1,22 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 34 of 63 (1,800 words)
+Part 34 of 63 (1,793 words)
+
+(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
+
+Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
+
+P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
+
+basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
+
+applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
+
+multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
+
+the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
+
+projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
 
 unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
 
@@ -381,27 +397,5 @@ The first construction should not quantize gravity. It should assume a fixed cla
 g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from
 
 p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
-
-
-
-The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
-
-stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
-
-inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
-
-strictly increasing along future-directed causal curves; every point p lies at the future end of a
-
-maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
-
-Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
-
-closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
-
-(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
-
-two-sided sense, and the paper says so explicitly. The following proposition states exactly when
-
-they are.
 
 

@@ -1,6 +1,8 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 15 (1,797 words)
+Part 06 of 15 (1,800 words)
+
+seen clearly but not recognized: the signals arrive and are processed, but matching them against
 
 held patterns of faces fails. In hemispatial neglect, which typically follows damage to one side of
 
@@ -190,19 +192,27 @@ with what is pictured or inwardly spoken. Deliberate action sharpens the compari
 
 varies what it does and checks whether what follows matches what it predicted tests the stream with
 
-inputs of its own choosing, which a supplier would have to anticipate or track as they occur. Each
+inputs of its own choosing, which a supplier would have to anticipate or track as they occur. A
 
-self-generated signal is a further opportunity for a mismatch. A mismatch establishes only that what
+system that cannot act on its surroundings, as in paralysis, has fewer such tests available:
 
-was registered differs from what was predicted, not why. The prediction may have been reasonable and
+attention, imagery, inner speech, and attempted movements still generate predictions against which
 
-the outcome genuinely unexpected, or the mismatch may come from an ordinary perceptual error or a
+incoming signals can be compared, but fewer of its inputs are of its own choosing, and a supplied
 
-faulty prediction; a supplied source is only one candidate among these, to be weighed against the
+stream has correspondingly fewer opportunities to be exposed. Each self-generated signal is a
 
-others by the criteria of Section 2.6. Such evidence is inferential and fallible, like all
+further opportunity for a mismatch. A mismatch establishes only that what was registered differs
 
-confirmation in this framework; it is not the reading of a label, because there is no label to read.
+from what was predicted, not why. The prediction may have been reasonable and the outcome genuinely
+
+unexpected, or the mismatch may come from an ordinary perceptual error or a faulty prediction; a
+
+supplied source is only one candidate among these, to be weighed against the others by the criteria
+
+of Section 2.6. Such evidence is inferential and fallible, like all confirmation in this framework;
+
+it is not the reading of a label, because there is no label to read.
 
 
 
@@ -293,31 +303,3 @@ examining how intentions, desires, and emotions are known.
 Internal mental states—such as intentions, desires, and emotions—are often treated as though
 
 they are directly accessible, especially in everyday reasoning. However, under the signal-based
-
-framework, these states are not directly observable, even to the individual experiencing them in a
-
-fully transparent or infallible way.
-
-
-
-Instead, they are:
-
-
-
-• Internally generated processes within a system (e.g., a brain)
-
-
-
-• Expressed outwardly only through signals (speech, behavior, physiological responses)
-
-
-
-• Interpreted through inference, not direct detection
-
-
-
-This leads to a key principle:
-
-
-
-> Internal states are not directly observed--- they are accessed

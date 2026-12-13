@@ -1,6 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 69 (1,800 words)
+Part 04 of 69 (1,792 words)
+
+not that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-
+
+value structure and the phenomenological constraint — to prefer its generative reading over the
 
 static one.
 
@@ -297,9 +301,3 @@ profile to the physical state.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
-
-universe no longer exist as independent regions of spacetime, the physical consequences of those
-
-states persist in the present state, carried by lawful, continuous transformations of matter,

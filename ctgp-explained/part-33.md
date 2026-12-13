@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 63 (1,790 words)
+Part 33 of 63 (1,783 words)
+
+fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of
+
+freedom. □
+
+
+
+The linear order of stages, and the order of events within a history, are therefore the same in
+
+every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
+
+superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
+
+should be stated plainly. The ordering is preserved because the stage or time index is a parameter
+
+on which frame changes do not act. That is an assumption of the class of models, not a derivation of
+
+definite order from more basic principles. Whether a definite order can be maintained when the
 
 reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
 
@@ -347,19 +365,3 @@ three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = 
 variation distance is λ/6.
 
 
-
-(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
-
-Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
-
-P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
-
-basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
-
-applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
-
-multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
-
-the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
-
-projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the

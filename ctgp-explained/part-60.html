@@ -1,4 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 60 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 60 of 63 · 1,789 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-60.md">Raw Markdown</a><a href="part-59.html">Previous part</a><a href="part-61.html">Next part</a></nav><main class="source"><div>the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 60 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 60 of 63 · 1,799 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-60.md">Raw Markdown</a><a href="part-59.html">Previous part</a><a href="part-61.html">Next part</a></nav><main class="source"><div>an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future</div>
+<div>of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula</div>
+<div>against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator</div>
+<div>is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall</div>
+<div>sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)</div>
+<div>therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are</div>
+<div>causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the</div>
+<div>propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional</div>
+<div>integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from</div>
+<div>the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint</div>
 <div>state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the</div>
 <div>smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.</div>
 <div>&nbsp;</div>
@@ -168,22 +177,4 @@
 <div>&nbsp;</div>
 <div>eta = 0.5</div>
 <div>L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])</div>
-<div>Li = np.linalg.inv(L)</div>
-<div>P0 = dP(hfun, 1.25, 2.4, 500)</div>
-<div>P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),</div>
-<div>        3.2, 3.6, 900)</div>
-<div>print(&#x27;   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f&#x27;</div>
-<div>      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))</div>
-<div>print(&#x27;       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e&#x27;</div>
-<div>      % np.abs(P1 - L @ P0).max())</div>
-<div>&nbsp;</div>
-<div>print(&#x27;C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions&#x27;)</div>
-<div># Collapse regions are causal diamonds of half-size dl in light-cone coordinates</div>
-<div># u = t - x, v = t + x, with product smearings beta(u) beta(v).</div>
-<div>zn, zw = np.polynomial.legendre.leggauss(200)</div>
-<div>Ib = np.sum(zw * bump(zn))</div>
-<div>beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]</div>
-<div>gn, gw = np.polynomial.legendre.leggauss(64)</div>
-<div>&nbsp;</div>
-<div>def Bcdf(z):</div>
-<div>    z = np.clip(z, -1, 1)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-60.md">Raw Markdown</a><a href="part-59.html">Previous part</a><a href="part-61.html">Next part</a></nav></body></html>
+<div>Li = np.linalg.inv(L)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-60.md">Raw Markdown</a><a href="part-59.html">Previous part</a><a href="part-61.html">Next part</a></nav></body></html>

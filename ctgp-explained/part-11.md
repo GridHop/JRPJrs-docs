@@ -1,6 +1,36 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 63 (1,786 words)
+Part 11 of 63 (1,787 words)
+
+pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
+
+crossover via the suppression function α(ρ) is developed in §9.2.
+
+
+
+Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
+
+
+
+        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
+
+
+
+That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
+
+stationarity of S(σ). Varying with respect to σ yields the propagation equation ∇_μ(λ∇^μσ) =
+
+½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν} recovers
+
+G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
+
+identically for the configuration λ = 0 adopted in §6.9.
+
+
+
+The variational formulation shows how the norm condition enters a standard action principle: it is
+
+what stationarity with respect to the multiplier requires. It does not by itself explain why σ
 
 should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
 
@@ -309,25 +339,3 @@ because they carry the same value of σ. This is not a correlation between two f
 fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
 
 cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
-
-emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
-
-time. What does not follow from equality of σ is equality of proper time, which differs between
-
-worldlines under relative motion and differing gravitational conditions; synchronization in any
-
-operational sense, since co-present events may exchange no timing signals and need not be in causal
-
-contact; or sameness of rate, since systems undergoing radically different physical processes are
-
-generated within the same Σ_σ.
-
-
-
-The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
-
-billions of light years away, another person raising an arm. Neither event lies in the other’s past
-
-light cone; neither can influence the other, and in an expanding universe the two may never enter
-
-causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the

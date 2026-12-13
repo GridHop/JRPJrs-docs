@@ -1,4 +1,19 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 57 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 57 of 63 · 1,792 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav><main class="source"><div>The following Python script builds the model of Part VII in the kinematical space, constructs the</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 57 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 57 of 63 · 1,791 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav><main class="source"><div>P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r</div>
+<div>S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1</div>
+<div>S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1</div>
+<div>S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)</div>
+<div>&nbsp;</div>
+<div>Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single</div>
+<div>invariant operator; the three entries are its conjugates under the frame changes of §6.2.</div>
+<div>&nbsp;</div>
+<div>Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and</div>
+<div>V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.</div>
+<div>&nbsp;</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>Appendix QB. Verification Script and Output</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>&nbsp;</div>
+<div>The following Python script builds the model of Part VII in the kinematical space, constructs the</div>
 <div>reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is</div>
 <div>represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8</div>
 <div>concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter</div>
@@ -198,21 +213,4 @@
 <div>print(f&quot;9. continuous time: 200 trajectories, {nev} events; &quot;</div>
 <div>      f&quot;identical event records in A and B: {same}&quot;)</div>
 <div>print(f&quot;   max(1-|&lt;V psi_A|psi_B&gt;|) at final time = {worst:.1e}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 10. generic parameters: do distinct histories reach the same present ray?</div>
-<div>fin = [(h, v[1]) for h, v in dA.items()]</div>
-<div>G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)</div>
-<div>np.fill_diagonal(ov, 0); best = ov.max()</div>
-<div>ncoinc = int((ov &gt; 1 - 1e-10).sum() // 2)</div>
-<div>F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))</div>
-<div>print(f&quot;10. generic parameters, {len(fin)} three-stage histories: &quot;</div>
-<div>      f&quot;exact coincidences = {ncoinc}; largest overlap = {best:.4f}&quot;)</div>
-<div>print(f&quot;    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 11. finite-width flashes: every present state is reachable by every history</div>
-<div>Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)</div>
-<div>hists = [((0, 1, 1), (1, 2, 4), &#x27;none&#x27;), (&#x27;none&#x27;, (0, 2, 0), (0, 1, 3))]</div>
-<div>res = []</div>
-<div>for h in hists:</div>
-<div>    psi = Phi.copy()</div>
-<div>    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav></body></html>
+<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav></body></html>

@@ -2,6 +2,40 @@
 
 Part 58 of 63 (1,792 words)
 
+# ---- 10. generic parameters: do distinct histories reach the same present ray?
+
+fin = [(h, v[1]) for h, v in dA.items()]
+
+G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
+
+np.fill_diagonal(ov, 0); best = ov.max()
+
+ncoinc = int((ov > 1 - 1e-10).sum() // 2)
+
+F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
+
+print(f"10. generic parameters, {len(fin)} three-stage histories: "
+
+      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
+
+print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
+
+
+
+# ---- 11. finite-width flashes: every present state is reachable by every history
+
+Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
+
+hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
+
+res = []
+
+for h in hists:
+
+    psi = Phi.copy()
+
+    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
+
         psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
 
     psi0, pr = psi.copy(), 1.0
@@ -419,43 +453,3 @@ def sorkin(nc, lamA=0.9, lamC=0.8, lamB=0.7, kick=1.5):
     def fn(Hm, f):
 
         w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
-
-    det = lambda ph, l: [fn(ph, lambda x: np.cos(l*x)), 1j*fn(ph, lambda x: np.sin(l*x))]
-
-    gg = lambda x: 0.5*(1 + np.tanh(2*x))
-
-    lud = lambda ph: [fn(ph, lambda x: np.sqrt(gg(x))), fn(ph, lambda x: np.sqrt(1 - gg(x)))]
-
-    def bob(KA, KC, KB):
-
-        pb = 0.0
-
-        for Ka in KA:
-
-            va = Ka @ v0
-
-            for Kc in KC: pb += np.linalg.norm(KB[1] @ (Kc @ va))**2
-
-        return pb
-
-    KB = det(phB, lamB); Id = [np.eye(nc*nc)]; kA = [fn(phA, lambda x: np.exp(1j*kick*x))]
-
-    out = {}
-
-    for nm, KC in (('gapless', det(phC, lamC)), ('luders', lud(phC))):
-
-        base = bob(Id, KC, KB)
-
-        out[nm] = (base, bob(det(phA, lamA), KC, KB) - base, bob(kA, KC, KB) - base)
-
-    return out
-
-s40, s50 = sorkin(40), sorkin(50)
-
-ana = 0.5 - 0.5*np.cos(2*0.7*0.8)*np.exp(-0.7**2)
-
-print(f"17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:")
-
-print(f"    gapless Charlie: P = {s50['gapless'][0]:.10f} (analytic {ana:.10f}); shifts "
-
-      f"{s50['gapless'][1]:.1e}, {s50['gapless'][2]:.1e}")

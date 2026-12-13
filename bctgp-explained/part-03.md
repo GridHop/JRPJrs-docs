@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 69 (1,800 words)
+Part 03 of 69 (1,792 words)
 
 that such mechanisms explain why an observer has the experience of passage, not whether passage is
 
@@ -16,29 +16,33 @@ ontologically real. That is the philosophical disagreement at issue.
 
 CTGP's generative ontology provides the required apparatus. Reality advances as a continuously
 
-flowing generative process: the generation flow vector n^μ propagates the present boundary Σ_σ
+flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
 
-forward along a timelike field, smooth wherever cosmological time is differentiable (§6.6), rather
+n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
 
-than advancing it frame-by-frame. The differential notation Σ_σ → Σ_{σ+dσ} represents an
+by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
 
-infinitesimal increment of this continuous flow, not a discrete jump between fixed stages. This flow
+neither is what produces it, since generation itself is primitive (§6.12). The differential notation
 
-is asymmetric by design: M(σ) formally represents the generated history of the universe up to the
+Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
 
-present flow parameter σ, while only the present state possesses ontological existence, and Σ_σ is
+between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
 
-the advancing edge at which new structure continuously emerges. M(σ) should accordingly be read as a
+history of the universe up to the present flow parameter σ, while only the present state possesses
 
-formal representation of causal ancestry and generative ordering, not as a collection of
+ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
 
-simultaneously existing historical states; the symbol organizes the lawful sequence of generation,
+M(σ) should accordingly be read as a formal representation of causal ancestry and generative
 
-it does not store the generated stages as though they existed together. The experienced sense of
+ordering, not as a collection of simultaneously existing historical states; the symbol organizes the
 
-temporal flow corresponds to this actual, continuously unfolding generative process — not a sequence
+lawful sequence of generation, it does not store the generated stages as though they existed
 
-of discrete snapshots, but a river whose front perpetually advances.
+together. The experienced sense of temporal flow corresponds to this actual, continuously unfolding
+
+generative process — not a sequence of discrete snapshots, but a river whose front perpetually
+
+advances.
 
 
 
@@ -325,7 +329,3 @@ block-universe, growing-block, and presentist interpretations, including the gen
 of CTGP and BCTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether
 
 the solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive,
-
-not that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-
-
-value structure and the phenomenological constraint — to prefer its generative reading over the

@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 53 of 63 (1,791 words)
+Part 53 of 63 (1,797 words)
+
+----------------------------------------------------------------------------------------------------
+
+Appendix A. ADM Dynamics and σ-Reparameterization (Derivations)
+
+----------------------------------------------------------------------------------------------------
+
+
+
+This appendix collects standard ADM equations and shows how CTGP's growth parameter σ can be used to
+
+reparameterize the dynamics. The presentation follows standard canonical GR notation and then adds
+
+CTGP's σ-change of variables.
+
+
+
+A.1 ADM Variables and Constraints
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        g_{μν} → (h_{ij}, N, N^i);  K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
+
+Hamiltonian constraint:
+
+
+
+        H = R^{(3)} + K² − K_{ij}K^{ij} − 16πG ρ = 0
+
+
+
+Momentum constraint:
+
+
+
+        H_i = ∇_j (K^j_i − δ^j_i K) − 8πG j_i = 0
+
+
+
+A.2 Dynamical Equations
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        ∂_t h_{ij} = 2N K_{ij} + ∇_i N_j + ∇_j N_i
+
+
+
+        ∂_t K_{ij} = −∇_i ∇_j N + N( R^{(3)}_{ij} + K K_{ij} − 2K_{ik}K^k_j ) + (shift and matter terms)
+
+
+
+A.3 Cosmological Time and Its Relabelings
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
 
@@ -349,23 +411,3 @@ qualia are intrinsic to ongoing, physically instantiated processes at the presen
 localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
 
 physically instantiated, as all known biological experiences are, and it neither presupposes nor
-
-rules out nonphysical forms of consciousness. The key ontological theses are:
-
-
-
-• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
-
-  actively unfolding at the present edge of M(σ).
-
-• Past brain states belong to the formal history M(σ). They were fully real when present, and their
-
-  consequences persist as causal records in present neural structure, but they do not persist as
-
-  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
-
-  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
-
-  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
-
-  occurred does not depend on any record of them surviving (§5.2.1).

@@ -1,6 +1,112 @@
 # Signal-Based Epistemology — Explained
 
-Part 09 of 15 (1,797 words)
+Part 09 of 15 (1,793 words)
+
+• Structural limits: constraints inherent to logic, physics, or computation
+
+
+
+For example:
+
+
+
+• Inability to read detailed memories from the brain is currently a technological limit
+
+
+
+• Inability to perfectly clone an unknown quantum state is a structural limit
+
+
+
+Scientific progress may overcome temporary limits, but structural limits define the ultimate
+
+boundaries of possibility.
+
+
+
+6.6 Implications for Possibility and Impossibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+From the preceding analysis, several principles follow:
+
+
+
+1.  Not everything that can be imagined is possible
+
+
+
+> Logical consistency is a prerequisite for existence.
+
+
+
+2.  Physical laws constrain realizable states
+
+
+
+> Even coherent ideas may be physically impossible.
+
+
+
+3.  Computation limits prediction and control
+
+
+
+> Some systems cannot be fully simulated or predicted.
+
+
+
+4.  Knowledge is bounded by structure
+
+
+
+> Epistemic limits arise from the combined constraints of logic, physics, and information.
+
+
+
+6.7 Summary
+
+~~~~~~~~~~~
+
+
+
+Reality is not an unrestricted space of possibilities. It is constrained at multiple levels:
+
+
+
+• Logical constraints define what is coherent
+
+
+
+• Physical constraints define what can occur
+
+
+
+• Computational constraints define what can be processed or predicted
+
+
+
+• Epistemic constraints define what can be known
+
+
+
+Together, these establish a layered boundary:
+
+
+
+> The limits of knowledge are not merely practical—they are structural.
+
+
+
+This reinforces the central thesis of the paper: if knowledge depends on signals and interpretation,
+
+and if signals themselves are constrained by physical and logical laws, then the scope of knowledge
+
+is fundamentally bounded.
+
+
 
 The next section examines how these constraints apply to digital systems, simulation, and biological
 
@@ -741,113 +847,5 @@ distortion, and incompleteness.
 8.5 The Limits of Signature Detection
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Detection of signatures is constrained by several factors:
-
-
-
-• Signal strength: weak signals may fall below detection thresholds
-
-
-
-• Noise and interference: competing signals may obscure relevant information
-
-
-
-• Resolution limits: insufficient precision may prevent detailed identification
-
-
-
-• Signal degradation: traces may dissipate or decay over time
-
-
-
-• Sensor limitations: both biological and technological systems detect only specific modalities
-
-
-
-In some cases, an entity may produce no detectable signature within the observer's range, rendering
-
-it effectively invisible.
-
-
-
-This leads to a critical implication:
-
-
-
-> If a signature cannot be detected, the corresponding entity cannot be known by that observer.
-
-
-
-This does not imply non-existence, but epistemic inaccessibility.
-
-
-
-8.6 Observer-Relative Detection
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because detection depends on available sensors and interpretive frameworks, signatures are observer-
-
-relative.
-
-
-
-Different observers may detect:
-
-
-
-• Different aspects of the same entity
-
-
-
-• Different entities entirely
-
-
-
-• Different levels of detail or accuracy
-
-
-
-For example:
-
-
-
-• A human may detect visual appearance but not chemical traces
-
-
-
-• A dog may detect scent signatures invisible to humans
-
-
-
-• A scientific instrument may detect radiation patterns beyond biological perception
-
-
-
-Thus:
-
-
-
-> What is detectable depends on the observer's detection capabilities.
-
-
-
-This reinforces the broader theme that knowledge is constrained by available signals and
-
-interpretive capacity.
-
-
-
-Beneath these differences lies each observer's built-in capacity—the physical tuning of its sensors
-
-and its innate biases—which determines which signatures can be received as signals for it at all
-
-(Section 3.6).
 
 

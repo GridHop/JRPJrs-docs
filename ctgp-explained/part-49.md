@@ -1,6 +1,42 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 49 of 63 (1,789 words)
+Part 49 of 63 (1,798 words)
+
+The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
+
+level. This develops the distinction between primitive generation and emergent geometry that CTGP
+
+already draws (Parts I–IV, §§10.3–10.4). It also raises a demanding question: what physical
+
+structure carries the objective generative ordering before classical spacetime exists? Naming a
+
+parameter does not answer it.
+
+
+
+Q15.2 Three Pathways
+
+~~~~~~~~~~~~~~~~~~~~
+
+
+
+    (i) *Semiclassical and quantum-geometric emergence.* Begin with quantum matter on an
+
+    approximately classical metric and progressively allow gravitational degrees of freedom to
+
+    fluctuate. This is the most incremental route from the constructions of this preprint, and it
+
+    tests how much geometric uncertainty CTGP can accommodate before its definition of a unique
+
+    present becomes problematic.
+
+
+
+    (ii) *Canonical quantum gravity.* Start from constrained gravitational dynamics, with the
+
+    Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
+
+    time permits a single-history generative interpretation. A formally stationary physical state
 
     does not mean that relational observables are static (Kuchař 1992; Isham 1993), but an objective
 
@@ -419,33 +455,3 @@ Part VII:
 
 
     (8) The model has a continuous-time form, with histories as marked point processes, for which
-
-    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
-
-    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
-
-    time parameter with cosmic time is stated as a postulate (§9.4).
-
-
-
-    (9) Within the class, generative order is shared by all frames, the law is generable, the future
-
-    is open, and there are no relative facts (§10).
-
-
-
-    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
-
-    its independent role is ontological, as the present ground for past-tense truths required by
-
-    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
-
-    ontology rests on CTGP’s independent arguments (§5.7).
-
-
-
-    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
-
-    particular, a QRF-covariant law that depends on past facts not carried by the present state is
-
-    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent

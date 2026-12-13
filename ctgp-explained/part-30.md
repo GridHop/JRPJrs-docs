@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 63 (1,790 words)
+Part 30 of 63 (1,794 words)
+
+presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
+
+realized events true: what the eternalist locates in existing past flashes, the presentist locates
+
+in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
+
+profile carries the same structure as the history it grounds, located in the present rather than
+
+spread across existing times. Within the formalism the profile does two further jobs that any
+
+adequate ontology must assign to something: it settles identity of history across frames when the
+
+present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
+
+
+
+The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
 
 present, and future times exist simultaneously, which would identify distinct times with one time.
 
@@ -373,33 +391,3 @@ Q8.2 Weak Non-Supervenience in the Sharp Regime
 Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
 
 exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
-
-Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
-
-The histories
-
-
-
-        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
-
-
-
-both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
-
-resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
-
-(A,C,3)) under ω*.
-
-
-
-Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
-
-P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
-
-rank-one projector
-
-
-
-        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
-
-

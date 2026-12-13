@@ -1,6 +1,28 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 63 (1,789 words)
+Part 13 of 63 (1,798 words)
+
+ordering to every event. Every event on every worldline lies on some level set of cosmological time,
+
+so every event, including every event of local time, belongs with all other events of its level set
+
+to one universe-wide instant, whether or not any chain connects them. Spacelike-separated events,
+
+which no chain connects, are ranked neither way by the causal order; cosmological time places them
+
+at a shared instant, where they are co-present, or at different instants, and in neither case does
+
+it contradict the causal order. Local time cannot contradict it either, since a system’s clock
+
+orders only events on its own worldline. The causal order of events is therefore the same whether
+
+read from cosmological time or from local time.
+
+
+
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
+
+outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 
 agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
 
@@ -261,23 +283,3 @@ cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven
 generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
 
 development, would make it a consequence of the dynamics rather than an assumption, although the
-
-conjecture has inequivalent formulations that differ in the regularity required of an extension, and
-
-its strongest form, which rules out even extensions with a merely continuous metric, fails for
-
-perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
-
-Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
-
-CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
-
-precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
-
-in the same sense that thermodynamics restricts its domain to systems with well-defined state
-
-variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
-
-overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
-
-can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard

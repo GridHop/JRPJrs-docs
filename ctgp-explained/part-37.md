@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 37 of 63 (1,799 words)
+Part 37 of 63 (1,793 words)
+
+each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
+
+W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
+
+
+
+Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
+
+state of the field:
+
+
+
+    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
+
+    corresponding conditional state, are the same for every foliation, that is, for every linear
+
+    extension of ≺.
+
+
+
+    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
+
+    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
+
+    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
 
     is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
 
@@ -271,31 +297,3 @@ Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test f
 O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
 
 
-
-        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
-
-
-
-is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
-
-
-
-        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
-
-
-
-Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
-
-multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
-
-of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
-
-that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
-
-p exp(−E(h, g)² / (8σ²)).
-
-
-
-Proof. Normalization is the Gaussian integral ∫ (2πσ²)^{−1/2} exp(−(x − y)²/(2σ²)) dy = 1, applied
-
-in the spectral representation of φ(h). By the second Weyl relation, W(g)* φ(h) W(g) = φ(h) + E(g,

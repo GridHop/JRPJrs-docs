@@ -1,6 +1,34 @@
 # Signal-Based Epistemology — Explained
 
-Part 07 of 15 (1,793 words)
+Part 07 of 15 (1,787 words)
+
+framework, these states are not directly observable, even to the individual experiencing them in a
+
+fully transparent or infallible way.
+
+
+
+Instead, they are:
+
+
+
+• Internally generated processes within a system (e.g., a brain)
+
+
+
+• Expressed outwardly only through signals (speech, behavior, physiological responses)
+
+
+
+• Interpreted through inference, not direct detection
+
+
+
+This leads to a key principle:
+
+
+
+> Internal states are not directly observed--- they are accessed
 
 through signal-mediated processes that involve both interpretation and active generation.
 
@@ -91,6 +119,30 @@ This yields a structural symmetry:
 > There is no distinct method for detecting intention, desire, or emotion—only a shared set of
 
 inferential processes applied to different interpretations.
+
+
+
+The methods listed above depend on signals the person can produce. When speech and movement are
+
+almost entirely lost, as in locked-in syndrome, in which a person is awake and aware but nearly
+
+completely paralyzed, direct communication and behavioral observation largely fail, and awareness
+
+can go unrecognized: more than half the time it is family members rather than physicians who first
+
+notice that such a patient is aware, and recognition has taken months and in some cases years
+
+(Laureys et al., 2005). Awareness can then be established only from other signals. A patient
+
+diagnosed as being in a vegetative state, asked during brain scanning to imagine playing tennis and
+
+to imagine walking through the rooms of her home, produced activity matching that of healthy
+
+volunteers performing the same tasks (Owen et al., 2006). Evidence of this kind, like the decoding
+
+described in Section 4.3, depends on the person’s cooperation, and it remains inference from signals
+
+rather than direct access.
 
 
 
@@ -607,71 +659,5 @@ electrochemical states.
 5.2 Reconstruction and Reconsolidation
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because memory is stored as distributed patterns rather than complete recordings, recall is not
-
-playback—it is reconstruction.
-
-
-
-When a memory is retrieved:
-
-
-
-1.  Relevant neural networks are reactivated
-
-
-
-2.  Partial information is assembled into a coherent experience
-
-
-
-3.  The reconstructed memory is then re-encoded, potentially with modifications
-
-
-
-This process is known as reconsolidation, and it implies that:
-
-
-
-• Each recall event can alter the memory
-
-
-
-• Memories are dynamically updated, not statically preserved
-
-
-
-• New information, emotions, and context can be integrated into existing memories
-
-
-
-Thus:
-
-
-
-> Remembering is an act of re-creation, not retrieval of a fixed record.
-
-
-
-Re-creation is not creation from nothing. It works from an encoding that endures between recalls:
-
-the strengths and arrangement of synaptic connections across a distributed network of neurons.
-
-Information can be held for seconds through ongoing activity, or for a lifetime through lasting
-
-structural change. In the mouse cortex, most dendritic spines, the sites of excitatory synaptic
-
-connections, are maintained over months while learning adds and removes others, and the fraction of
-
-learning-induced spines that endure is associated with memories that last for life (Yang, Pan, &
-
-Gan, 2009). The encoding endures across successive states even though the proteins that make up
-
-synapses are replaced relatively quickly (Rao-Ruiz et al., 2021) and the particular neurons whose
-
-activity represents what was learned can shift over days and weeks (Rule, O'Leary, & Harvey, 2019).
 
 

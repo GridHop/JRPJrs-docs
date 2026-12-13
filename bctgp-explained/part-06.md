@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 69 (1,787 words)
+Part 06 of 69 (1,791 words)
+
+system was in that state. When a system’s atoms break apart and disperse, by contrast, an
+
+organization ceases (item (iii) above), and the system ends with it only if that organization is
+
+among its conditions of persistence. Temporal and generative progression alone ends no system and no
 
 constituent of one; it ends only the earlier state.
 
@@ -262,16 +268,6 @@ Within the emergent geometric regime, the generative ordering is represented by 
 
 and adds no dynamics to general relativity, which is used without modification; the “σ-generation
 
-law” names whatever pre-geometric physics realizes the ordering, not a modification of GR. Higher-
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
 
-level effective laws — including classical spacetime dynamics, relativistic causal structure, and
-
-low-energy field behavior — emerge progressively as physical conditions permit their stable
-
-realization. CTGP is therefore never lawless at any generative stage of the universe; the Planck
-
-epoch is governed by minimal generative structure even when the smooth Lorentzian manifold does not
-
-yet exist as a continuum approximation.
-
-
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level

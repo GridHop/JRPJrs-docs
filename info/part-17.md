@@ -1,6 +1,6 @@
 # Info
 
-Part 17 of 24 (1,798 words)
+Part 17 of 24 (1,786 words)
 
 not been disproved, whether it ‘can or can’t’ be ‘timely testable’, science does not rule it out,
 
@@ -240,19 +240,19 @@ nothing, but always from within a structured system of constraints.
 
 In relation to free-will debates, this framework aligns most naturally with a compatibilist view,
 
-according to which free will consists in acting according to one’s own internal processes without
+according to which free will consists in acting according to one’s own internal processes rather
 
-external coercion. On this view, a person has free will when their actions flow from their own
+than through external override that bypasses them. On this view, a person has free will when their
 
-decision-making system, even if that system itself has causal antecedents. Deterministic
+actions flow from their own decision-making system, even if that system itself has causal
 
-interpretations regard will as a complex but fully caused process, while indeterministic
+antecedents. Deterministic interpretations regard will as a complex but fully caused process, while
 
-interpretations allow for elements of genuine unpredictability. The compatibilist position
+indeterministic interpretations allow for elements of genuine unpredictability. The compatibilist
 
-accommodates the empirical structure of decision-making without requiring contradiction between
+position accommodates the empirical structure of decision-making without requiring contradiction
 
-causation and agency.
+between causation and agency.
 
 
 
@@ -314,7 +314,7 @@ or “breaking physics”. It’s the capacity of a brain to form intentions, ev
 
 actions, and initiate behavior through its own internally integrated, self-referential processes
 
-rather than through immediate external override or coercion.
+rather than through immediate external override.
 
 
 
@@ -373,5 +373,3 @@ one, and turning that intention into actual movement or speech through areas lik
 cortex and motor pathways (with selection/execution outcomes looping back to inform ongoing
 
 computation/evaluation). Self-agency is the feeling and function of being the author of your
-
-actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a

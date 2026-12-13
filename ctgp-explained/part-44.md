@@ -1,6 +1,30 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 44 of 63 (1,785 words)
+Part 44 of 63 (1,790 words)
+
+measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable
+
+with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows
+
+that, almost surely, every compact set contains finitely many centers. For a finite set S of
+
+centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set
+
+of part (a), which then contains finitely many centers. □
+
+
+
+The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
+
+on compact time intervals, and the completeness of the spatial sections. It is not claimed for
+
+arbitrary globally hyperbolic spacetimes.
+
+
+
+Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
+
+hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
 
 not, with pointers as just described.
 
@@ -239,19 +263,3 @@ h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal or
 configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
 
 Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
-
-and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
-
-therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
-
-unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
-
-law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
-
-gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
-
-p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
-
-joint law of these commuting operators is fixed by the data listed. A classical source f adds
-
-E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes

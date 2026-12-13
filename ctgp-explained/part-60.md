@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 60 of 63 (1,789 words)
+Part 60 of 63 (1,799 words)
+
+an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future
+
+of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
+
+against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
+
+is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
+
+sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
+
+therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
+
+causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
+
+propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
+
+integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
 
 the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
 
@@ -343,39 +361,3 @@ eta = 0.5
 L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
 
 Li = np.linalg.inv(L)
-
-P0 = dP(hfun, 1.25, 2.4, 500)
-
-P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
-
-        3.2, 3.6, 900)
-
-print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
-
-      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
-
-print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
-
-      % np.abs(P1 - L @ P0).max())
-
-
-
-print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
-
-# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
-
-# u = t - x, v = t + x, with product smearings beta(u) beta(v).
-
-zn, zw = np.polynomial.legendre.leggauss(200)
-
-Ib = np.sum(zw * bump(zn))
-
-beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
-
-gn, gw = np.polynomial.legendre.leggauss(64)
-
-
-
-def Bcdf(z):
-
-    z = np.clip(z, -1, 1)

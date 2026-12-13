@@ -1,6 +1,26 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 69 (1,789 words)
+Part 09 of 69 (1,798 words)
+
+or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
+
+itself.
+
+
+
+The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
+
+suitably well-behaved relativistic spacetimes the chronological relation I⁺(p) — the set of events
+
+reachable from p by future-directed timelike curves — determines the conformal structure of the
+
+spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
+
+can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
+
+strengthened this result by indicating that the causal ordering relation alone suffices to determine
+
+the conformal metric structure under mild conditions. The philosophical significance is direct:
 
 temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
 
@@ -299,25 +319,3 @@ quantum gravity requires indefinite causal order at the level of spacetime itsel
 question; if it did, CTGP’s primitive ordering would require generalization.
 
 
-
-6.5 Timelike Character of the Spacetime Generation Field
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Wherever τ is differentiable, g^{μν}∂_μτ∂_ντ = −1, so ∇_μσ = F′(τ)∇_μτ is timelike there. This is
-
-not an additional assumption: it follows from the definition of cosmological time as maximal elapsed
-
-proper time. Because a timelike gradient defines a local causal orientation — a preferred arrow at
-
-each point consistent with the light-cone structure — the generation parameter behaves as a cosmic
-
-time field fixed by the spacetime’s own causal and metric structure rather than by any externally
-
-imposed coordinate.
-
-
-
-Two consequences follow. First, spacetime generation has a locally defined forward direction: the

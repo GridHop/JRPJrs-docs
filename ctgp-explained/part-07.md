@@ -1,6 +1,20 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 63 (1,789 words)
+Part 07 of 63 (1,792 words)
+
+Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
+
+must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
+
+stronger requirement that each stage suffice for its successors, with no input from a boundary, a
+
+naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
+
+cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
+
+these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
+
+classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
 
 not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
 
@@ -271,17 +285,3 @@ Two further lines of motivation indicate that the cosmological-time foliation is
 representative of this class. First, in FLRW cosmologies the level sets of cosmological time
 
 coincide with the rest frame of the matter flow, along which entropy production supplies a natural
-
-thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
-
-from entropy production. Second, in a discrete quantum-gravity setting, σ admits a possible
-
-realization within causal-set approaches, where growth dynamics suggest a natural analogue of
-
-spacetime generation (Rideout and Sorkin 2000): one possible interpretation is that σ corresponds,
-
-in an appropriate continuum approximation, to an averaged measure of generated causal structure.
-
-CTGP does not presently provide a rigorous derivation of this correspondence and therefore treats it
-
-as a motivating analogy rather than a proven result. Importantly, causal-set approaches represent

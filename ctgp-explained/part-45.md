@@ -1,6 +1,22 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 45 of 63 (1,794 words)
+Part 45 of 63 (1,791 words)
+
+and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
+
+therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
+
+unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
+
+law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
+
+gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
+
+p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
+
+joint law of these commuting operators is fixed by the data listed. A classical source f adds
+
+E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
 
 unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
 
@@ -271,27 +287,3 @@ implementations compare as follows.
 
 
 What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
-
-non-admissible configurations the two differ, so the gapless-pointer construction is a different
-
-candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
-
-realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
-
-ordering rule.
-
-
-
-The pointer realization has further costs. First, as explained above, it adds physical degrees of
-
-freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
-
-through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
-
-the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
-
-point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
-
-function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
-
-and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of

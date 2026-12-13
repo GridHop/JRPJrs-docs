@@ -1,6 +1,20 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 08 of 63 (1,793 words)
+Part 08 of 63 (1,794 words)
+
+thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
+
+from entropy production. Second, in a discrete quantum-gravity setting, σ admits a possible
+
+realization within causal-set approaches, where growth dynamics suggest a natural analogue of
+
+spacetime generation (Rideout and Sorkin 2000): one possible interpretation is that σ corresponds,
+
+in an appropriate continuum approximation, to an averaged measure of generated causal structure.
+
+CTGP does not presently provide a rigorous derivation of this correspondence and therefore treats it
+
+as a motivating analogy rather than a proven result. Importantly, causal-set approaches represent
 
 one possible discrete realization of CTGP’s more general continuous generative-flow ontology; CTGP’s
 
@@ -317,21 +331,3 @@ the set where τ fails to be differentiable has measure zero and includes the ev
 geodesics cross, which is where the level sets acquire corners (§6.1; §11.4). Statements about n^μ,
 
 the unit normal, and the lapse are accordingly almost-everywhere statements. The level sets
-
-themselves, and with them co-presence, are defined everywhere, corners included. The flow lines also
-
-remain defined everywhere: every event lies on at least one maximizing geodesic from the initial
-
-singularity (Theorem 17.4), although at a corner more than one may pass through the same event.
-
-Where a smooth foliation is needed, as in the ADM formalism, the dynamics are computed in one
-
-without changing which events are co-present (§8).
-
-
-
-6.6.1 Propagation of the Generative Field
-
-
-
-Along the generation flow, dσ/dτ = F′(τ); for σ = τ, σ advances at unit rate along every generator.

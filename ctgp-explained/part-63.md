@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 63 of 63 (1,053 words)
+Part 63 of 63 (1,191 words)
+
+       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
+
+       direct characteristic functions differ by up to 0.0049
+
+
+
+QC.2 Two Ideal Clocks
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
+
+# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
+
+# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with
+
+# H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.
+
+import numpy as np
+
+from scipy.linalg import expm
+
+
+
+sx = np.array([[0, 1], [1, 0]], complex)
+
+sy = np.array([[0, -1j], [1j, 0]])
+
+sz = np.diag([1.0, -1.0]).astype(complex)
+
+P1 = np.diag([0.0, 1.0]).astype(complex)
+
+I2 = np.eye(2)
+
+kron = np.kron
+
+bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+
+
+
+ds, s0, s1 = 0.01, -2.5, 7.0
 
 sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)
 

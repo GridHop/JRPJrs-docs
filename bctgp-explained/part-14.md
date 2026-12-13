@@ -1,6 +1,30 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 69 (1,797 words)
+Part 14 of 69 (1,798 words)
+
+a persisting system continues through the gapless generation of its successive states. What is
+
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+
+(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+
+whose successively generated states are qualitatively identical, not one standing outside the
+
+succession.
+
+
+
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
+
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
 
 value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
 
@@ -211,29 +235,3 @@ totality is the cosmic present. Σ_σ is not a surface selected from among many 
 privileged; it is the present state of the universe as a whole, comprising the present stages of all
 
 branch domains at one value of cosmological time, all currently being generated. Once the generative
-
-ontology is adopted, the universe-wide present is therefore not an additional structure appended to
-
-the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
-
-The posit is the generative ontology itself, not a privileged surface added on top of it. A system
-
-undergoing no change is included on the same terms, its transition being to a qualitatively
-
-identical state (§9.4.1).
-
-
-
-Two things must be kept apart here, because the constitutive account establishes less than it may
-
-appear to. It establishes that there is a present: the totality of transitions is well defined
-
-whether or not any observer selects a slicing. It does not by itself establish either that those
-
-transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
-
-first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
-
-the conditions under which local generative transitions are consistent with those in neighboring
-
-regions, so the transitions cohere into a surface rather than fragmenting into unrelated local

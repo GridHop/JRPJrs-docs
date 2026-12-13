@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 63 (1,795 words)
+Part 09 of 63 (1,799 words)
+
+themselves, and with them co-presence, are defined everywhere, corners included. The flow lines also
+
+remain defined everywhere: every event lies on at least one maximizing geodesic from the initial
+
+singularity (Theorem 17.4), although at a corner more than one may pass through the same event.
+
+Where a smooth foliation is needed, as in the ADM formalism, the dynamics are computed in one
+
+without changing which events are co-present (§8).
+
+
+
+6.6.1 Propagation of the Generative Field
+
+
+
+Along the generation flow, dσ/dτ = F′(τ); for σ = τ, σ advances at unit rate along every generator.
 
 The propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ), obtained from the action of §9.1, is linear and
 
@@ -92,23 +110,31 @@ that constitute the generated history M(σ), a formal representation rather than
 
 region; (2) as an ordering structure, it induces the causal ordering whose continuum limit admits
 
-foliation by generated hypersurfaces; and (3) as a minimal lawful substrate, the primitive
+foliation by generated hypersurfaces; and (3) as an index of the minimal lawful substrate, it labels
 
-generative ordering represented by σ constitutes the minimal lawful structure required for the
+the primitive generative ordering that, together with the minimal generative laws, constitutes the
 
-succession of physical states. In the emergent geometric regime, this primitive ordering admits
+minimal lawful structure required for the succession of physical states. In the emergent geometric
 
-representation as the σ field, but the field representation is not fundamental.
+regime, this primitive ordering admits representation as the σ field, but the field representation
+
+is not fundamental.
 
 
 
-This three-role structure elevates σ beyond a bookkeeping parameter. The deepest ontological
+None of these roles makes σ the source of temporal progression. In each, σ concerns the ordering of
 
-commitment of CTGP is not that a fundamental scalar field generates reality, but that primitive
+generated stages, not their production: lawful dynamics connect those stages, and generation itself,
 
-generative ordering and its associated causal relations constitute the minimal lawful structure
+the coming-to-be of each present state from what was present, is primitive (§6.12). The deepest
 
-required for the succession of physical states and for the emergence of effective physical laws.
+ontological commitment of CTGP is not that a fundamental scalar field generates reality, but that
+
+primitive generative ordering and its associated causal relations, together with minimal generative
+
+laws, constitute the minimal lawful structure required for the succession of physical states and for
+
+the emergence of effective physical laws.
 
 
 
@@ -303,29 +329,3 @@ cosmological time → a distinguished foliation → CTGP’s interpretation of t
 ontological co-presence. The first three links are results of general relativity; the last is CTGP’s
 
 interpretive thesis, not a theorem. Geometric naturalness does not by itself confer ontological
-
-privilege: the geometry makes the identification non-arbitrary, sparing the presentist a choice
-
-among admissible foliations by fiat, but the identification itself is a primitive posit of the
-
-ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
-
-formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
-
-finite proper time, and past-eternal, bouncing, cyclic, and emergent cosmologies lie outside its
-
-scope. §6.10.1 extends the construction to universes with a single uniform bounce; the remaining
-
-cases would require a further generalization. This limitation concerns the continuum representative,
-
-not the ontology. Cosmological time is CTGP’s realization of the primitive generative ordering in
-
-the emergent geometric regime (§10.3), not the ultimate source of that ordering; a generalized
-
-construction would replace it while leaving the ordering itself intact.
-
-
-
-6.10.1 Extension Through a Bounce
-
-

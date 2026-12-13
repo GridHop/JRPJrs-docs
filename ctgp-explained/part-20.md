@@ -1,6 +1,34 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 20 of 63 (1,800 words)
+Part 20 of 63 (1,799 words)
+
+merger event that occurred at an earlier stage represented in M(σ) — a record of causal activity
+
+persisting in the radiation field of spacetime geometry itself. The cosmic gravitational wave
+
+background, expected to be detectable by next-generation space-based observatories, would constitute
+
+an even richer causal record: a superposition of gravitational-wave signals from astrophysical and
+
+cosmological sources across the history of the generated universe.
+
+
+
+14.3 Large-Scale Structure Formation as Causal Continuity
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The filamentary large-scale structure of galaxies and clusters observed in surveys such as the Sloan
+
+Digital Sky Survey and the Dark Energy Spectroscopic Instrument represents the gravitational
+
+amplification of density fluctuations seeded in the early universe. These fluctuations, encoded in
+
+the CMB anisotropy field, grew through gravitational dynamics across cosmic history to produce the
+
+cosmic web observed today. This growth is a paradigm case of causal continuity: the present
 
 distribution of matter in the universe is the direct causal consequence of initial conditions at
 
@@ -321,23 +349,3 @@ stimulation, but they nevertheless involve physical neural activity. Insofar as 
 physically instantiated, their occurrence belongs to the physical reality that exists at the
 
 corresponding generative stage, so the experiences occurring now belong to the currently generated
-
-state. Earlier conscious experiences genuinely occurred when their respective stages were present,
-
-but those earlier experiential states no longer exist as currently occurring experiences. The
-
-systems that underwent them may still exist, since a system can persist while its earlier states do
-
-not (§5.2.2), and present conscious systems may bear physical records and other consequences of
-
-earlier experiences without those earlier experiences themselves remaining instantiated. The past is
-
-therefore what actually occurred during earlier stages, not a collection of experiences that must
-
-still exist for their occurrence to remain true, and that an experience occurred does not depend on
-
-whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
-
-temporal ontology together with the physical instantiation of the experiences concerned. It does not
-
-depend on settling whether nonphysical forms of consciousness are possible, and it does not by

@@ -1,6 +1,36 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 18 of 63 (1,789 words)
+Part 18 of 63 (1,794 words)
+
+No particular probability is assigned here to generable laws on the eternalist view; the point is
+
+only that presentism is exposed to this evidence where eternalism is not.
+
+
+
+This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
+
+theories, not within a fixed one.
+
+
+
+The evidence. The successful physical theories considered here admit well-posed initial-value
+
+formulations: general relativity on globally hyperbolic spacetimes and relativistic field theories
+
+with hyperbolic equations of motion. No confirmed fundamental dynamics has required future-dependent
+
+input, and physics has survived increasingly stringent tests without it. The accurate summary is
+
+that the empirical physics examined so far has not revealed a confirmed violation of the
+
+generability requirement.
+
+
+
+The limits of the evidence. Three qualifications apply. First, the support is shared: the growing
+
+block entails generability as well, so the evidence favors dynamic ontologies as a class over
 
 eternalism, not CTGP over the growing block. Second, an eternalist may regard generable, locally
 
@@ -321,33 +351,5 @@ cosmological time is preserved by isometries (Proposition 17.8).
 
 
 Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
-
-
-
-Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
-
-identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
-
-through the requirement that physical law be generable from the present, which can be refuted
-
-(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
-
-(Appendix D).
-
-
-
-Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
-
-σ? This threatens an infinite regress of meta-laws.
-
-
-
-Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
-
-structure, and explanatory chains may terminate in primitives without contradiction, as causal set
-
-theory terminates at the partial order. The point is formalized by the Generative Minimality
-
-Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
 
 

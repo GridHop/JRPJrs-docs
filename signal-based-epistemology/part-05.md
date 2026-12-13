@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 15 (1,790 words)
+Part 05 of 15 (1,798 words)
 
 the sharpened registering in turn shapes what is observed. Observing always yields at least one
 
@@ -320,14 +320,14 @@ only with what arrives. A cataract clouds the lens of the eye, so the signals th
 
 less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
 
-at its edges; hearing loss removes ranges of frequency. In each case the brain's interpreting may be
+at its edges; hearing loss removes ranges of frequency; and a complete spinal cord injury stops
 
-working normally on signals that are lacking.
+signals from the parts of the body below the injury from reaching the brain at all. In each case the
+
+brain's interpreting may be working normally on signals that are lacking.
 
 
 
 On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
 
 pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
-
-seen clearly but not recognized: the signals arrive and are processed, but matching them against

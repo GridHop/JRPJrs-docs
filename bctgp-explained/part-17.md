@@ -1,6 +1,32 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 69 (1,797 words)
+Part 17 of 69 (1,795 words)
+
+is not prior to causality but is derived from it. The generative ordering therefore takes
+
+ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
+
+
+
+Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
+
+priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
+
+
+
+        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
+
+
+
+Each step in this chain has associated formal conditions for when the transition becomes valid. The
+
+step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
+
+theory. The step from conformal geometry to full metric requires specifying a volume element (in
+
+causal-set theory, this is supplied by the counting measure). The step from full metric to GR
+
+dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
 
 ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
 
@@ -305,37 +331,3 @@ C. Classical spacetime geometry, relativistic causal structure, stress-energy de
 Einsteinian dynamics are emergent effective representations arising when the generated domain
 
 acquires sufficient structure to support stable signal propagation and reproducible dynamical
-
-regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
-
-of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
-
-This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
-
-principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
-
-machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
-
-are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
-
-research program as much as a completed theory; and explanatory termination at the primitive level
-
-is not a deficiency but a philosophical necessity shared by all foundational theories.
-
-
-
-10.5 Single-Outcome Realism per Branch Domain, and Many-Worlds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 realizes every alternative a transition admits, which can look like the Everettian
-
-thesis that every branch is real. It is not, and the differences are structural rather than
-
-terminological.
-
-
-
-Single outcomes. In each branch domain, each measurement has exactly one realized macroscopic

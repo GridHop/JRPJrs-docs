@@ -1,6 +1,30 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 23 of 63 (1,798 words)
+Part 23 of 63 (1,794 words)
+
+support. Remark: This result is stated as a compatibility proposition rather than a theorem because
+
+it depends on the unestablished identification of causal set theory as the correct theory of quantum
+
+gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
+
+gravity considerations in at least one well-developed approach.
+
+
+
+Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
+
+physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
+
+not the identification of a global present, which CTGP supplies separately through cosmological time
+
+(§15.2).
+
+
+
+Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
+
+denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
 
 dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
 
@@ -301,33 +325,3 @@ collapse constructions identify both sufficient conditions for causal admissibil
 to extending them to arbitrary local operations and to covariantly located collapses. We calculate
 
 the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
-
-guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
-
-structure.
-
-
-
-To distinguish formal collapse prescriptions from physical implementations, we compare center-time
-
-ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
-
-yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
-
-orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
-
-records even in spatially infinite universes. Interfering collapse regions, however, produce
-
-different joint outcome laws, showing that this local coupling does not in general reproduce a
-
-prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
-
-postulate, and infinite-volume generation of the physical state remains open. We also give clock-
-
-neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
-
-between alternative clock-dependent interaction orders.
-
-
-
-These results establish a concrete mathematical compatibility framework, not a completed

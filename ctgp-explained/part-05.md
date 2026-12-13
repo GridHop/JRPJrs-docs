@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 63 (1,794 words)
+Part 05 of 63 (1,795 words)
+
+Present encodings therefore function as partial physical persistence and evidential traces, not as
+
+the total grounding of all past truths. Nor is the past only the past of things that still exist. An
 
 organism that has died, a star that has ceased to exist, or any system that has undergone its end
 
@@ -269,7 +273,3 @@ generative progression is itself the temporal ordering of what exists, and the t
 belongs to the universe itself: cosmological time, a global time defined at every event by the
 
 geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
-
-singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
-
-matter or deep in gravitational wells accumulate proper time at different rates; but a clock located

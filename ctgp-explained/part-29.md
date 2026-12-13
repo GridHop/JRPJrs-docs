@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 29 of 63 (1,787 words)
+Part 29 of 63 (1,792 words)
+
+the law generable from the present, and that makes the past causally idle beyond what the present
+
+carries, holds in every frame and is preserved by every valid frame change.
+
+
+
+Q5.4 Truth Preservation (Task T3)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
+
+belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
+
+about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
+
+at the relevant stage.
+
+
+
+Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
+
+frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the
 
 same truth value. Moreover, under the generative law, truth preservation continues to hold at every
 
@@ -339,21 +365,3 @@ make past-tense propositions true, and the options are limited.
 
 
 The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
-
-presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
-
-realized events true: what the eternalist locates in existing past flashes, the presentist locates
-
-in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
-
-profile carries the same structure as the history it grounds, located in the present rather than
-
-spread across existing times. Within the formalism the profile does two further jobs that any
-
-adequate ontology must assign to something: it settles identity of history across frames when the
-
-present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
-
-
-
-The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,

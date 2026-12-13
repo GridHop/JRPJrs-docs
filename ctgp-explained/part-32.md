@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 32 of 63 (1,796 words)
+Part 32 of 63 (1,795 words)
+
+Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
+
+(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
+
+where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
+
+Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
+
+squared norm of the unnormalized vector shown. □
+
+
+
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
+
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
+
+k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
+
+
 
         L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
 
@@ -283,21 +303,3 @@ unchanged by every frame change. The same holds in continuous time, with hit tim
 
 
 Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a
-
-fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of
-
-freedom. □
-
-
-
-The linear order of stages, and the order of events within a history, are therefore the same in
-
-every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
-
-superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
-
-should be stated plainly. The ordering is preserved because the stage or time index is a parameter
-
-on which frame changes do not act. That is an assumption of the class of models, not a derivation of
-
-definite order from more basic principles. Whether a definite order can be maintained when the

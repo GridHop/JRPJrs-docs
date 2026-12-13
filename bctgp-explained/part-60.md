@@ -1,6 +1,178 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 69 (1,796 words)
+Part 60 of 69 (1,792 words)
+
+• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
+
+  actively unfolding at the present edge of M(σ).
+
+• Past brain states belong to the formal history M(σ). They were fully real when present, and their
+
+  consequences persist as causal records in present neural structure, but they do not persist as
+
+  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
+
+  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
+
+  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
+
+  occurred does not depend on any record of them surviving (§5.2.1).
+
+• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+
+  represents the past. This maps onto empirical findings about memory reconsolidation.
+
+
+
+Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+
+state is the one being experienced rather than another or all of them at once. Posed as a request
+
+for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
+
+is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+
+Assigning experiences to temporal parts establishes that each part has its experience; it is less
+
+clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+
+going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
+
+additional ontological fact: only the generatively active state is presently real and presently
+
+undergoing physical realization. Earlier states were experienced when they were present and are not
+
+experienced now, because they no longer exist; later states are not yet experienced, because they
+
+have not been generated.
+
+
+
+CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+
+grained experience. Because many internal processes leave limited or non-redundant causal traces,
+
+the detailed structure of subjective experience is often underdetermined by publicly accessible
+
+data. This follows directly from the limited persistence and recoverability of causal encodings,
+
+rather than from any non-physical property of consciousness.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+
+proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+
+as the physical bridge from microphysics to determinate experience. The mechanism works in three
+
+stages:
+
+
+
+First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+
+effective classicality at the scale of neural dynamics. Second, amplification through biological
+
+signal cascades converts microscopic state distinctions into macroscopic, causally potent
+
+differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
+
+deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
+
+continuous causal history, not isolated events.
+
+
+
+These three stages together produce the physical conditions under which determinate experiential
+
+states are possible. CTGP does not claim that classicalization provides an account of why there is
+
+experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
+
+architecture necessary for the qualia-capable processes that CTGP posits.
+
+
+
+D.3 Necessary Conditions for Qualia on Σσ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
+
+vehicle of qualia:
+
+
+
+• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
+
+  negligible at the relevant scale.
+
+• Organized integration: the process must integrate information across multiple degrees of freedom
+
+  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
+
+  below.)
+
+• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
+
+  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
+
+• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
+
+  not the structure that a description or simulation represents. This condition excludes represented
+
+  structure as a locus of experience; it does not by itself exclude any physical system, including
+
+  the physical system carrying out a simulation. See §D.4.
+
+
+
+D.4 Domain-Relative Instantiation Criterion
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+D.4.1 Operational Clarification of the Physically Instantiated Criterion
+
+
+
+The physically instantiated criterion should not be interpreted as a presently established empirical
+
+discriminator between conscious and non-conscious systems. Rather, it functions as a research
+
+hypothesis concerning the relationship between phenomenal experience and physical realization.
+
+
+
+Formally, CTGP distinguishes three claims:
+
+
+
+    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
+
+    implement isomorphic computational structures.
+
+
+
+    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
+
+    realized causal dynamics.
+
+
+
+    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
 
     physical properties rather than solely upon abstract functional organization, then structurally
 
@@ -175,155 +347,3 @@ Clarification of Intrinsic Physical Properties. The distinction between digital 
 ontological physical process requires clarification. CTGP’s physically instantiated criterion does
 
 not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
-
-quantum gravity). Rather, the claim concerns the difference between representation and
-
-instantiation.
-
-
-
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
-
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
-
-properties determined by its participation in causal interactions. These properties are not merely
-
-structural relations but include the local physical character of the event itself.
-
-
-
-This position aligns with Russellian monism, which holds that physics describes relational structure
-
-while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
-
-following ontological claim: physical events possess intrinsic properties that ground both causal
-
-powers and qualitative character. Physics describes the structural relations between these events,
-
-while the intrinsic properties provide the ontological substrate of experience.
-
-
-
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
-
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
-
-functionally — by what a system does — and is therefore settled by functional duplication.
-
-Qualitative character is not specified functionally, and no argument from task performance
-
-establishes it. A system may satisfy the first set of conditions completely while the second remains
-
-an open question.
-
-
-
-The argument against strong functionalism does not depend on the representation/instantiation
-
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
-
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
-
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
-
-substrate of either system, and it is unaffected by any question about what a simulating machine
-
-instantiates.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-Three further claims should be kept apart here. The first is what the criterion denies: a system
-
-that represents another system's experience does not thereby have that experience. Experience is
-
-here understood to involve subject-relative registration — there being someone for whom the content
-
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
-
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is
-
-also available for report, attention, or behavioral control. The denial concerns representation
-
-only, and carries no implication about what the representing system may undergo on its own account.
-
-The second concerns range: a conscious existence can only be aware of what can reach it, and what
-
-can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces
-
-permit. Differently constituted systems therefore differ in their participatory capacities — in what
-
-they can receive, register, and enter into — and their experiential ranges, including the scope,
-
-integration, persistence, and contents of awareness, are correspondingly not identical. These
-
-constraints are specifiable in physical terms, whereas experiential range is not; the former
-
-constrains the latter without determining or revealing it. The criterion asserts the non-identity of
-
-ranges; it does not specify the content of any range, and it does not hold that experience is
-
-available only to non-digital substrates. The third concerns realization: within a shared
-
-experiential category, each experiencer instantiates that experience in a way particular to itself —
-
-a point holding between any two experiencers and implying nothing about substrate in particular.
-
-
-
-D.5 Substrate-Sensitivity and the Mapping Problem
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
-
-necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
-
-substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
-
-and causally continues information — shape the character of experience. This is the mapping problem,
-
-explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
-
-instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
-
-quale mapping. That mapping requires additional theoretical work.
-
-
-
-Three bridge principle options are available:
-
-
-
-• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
-
-  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
-
-  CTGP's temporal ontology.
-
-• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
-
-  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
-
-  successor theory provides the specific mapping.
-
-• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
-
-  present-slice structure constrains — into macro-experiential properties. CTGP's physically

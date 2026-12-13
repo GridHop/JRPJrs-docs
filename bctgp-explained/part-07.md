@@ -1,6 +1,18 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 69 (1,796 words)
+Part 07 of 69 (1,800 words)
+
+effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
+
+energy field behavior — emerge progressively as physical conditions permit their stable realization.
+
+CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
+
+governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
+
+as a continuum approximation.
+
+
 
 Together these postulates define a model in which spacetime is not a static four-dimensional block
 
@@ -8,9 +20,15 @@ but a dynamically generated causal structure whose present boundary advances thr
 
 time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
 
-structure required for the existence of physical succession is the σ field and its constraint
+structure required for the existence of physical succession is the primitive generative ordering
 
-equations. All additional physical laws are effective or emergent within this hierarchy.
+that σ indexes, together with its causal relations and the minimal generative laws that connect its
+
+stages. In the emergent geometric regime, the σ field and its constraint equations represent this
+
+ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
+
+physical laws are effective or emergent within this hierarchy.
 
 
 
@@ -325,17 +343,3 @@ every event lies on a timelike geodesic from the initial singularity whose lengt
 Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
 
 so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
-
-time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
-
-of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
-
-differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
-
-stays globally well defined through structure formation. At such points the level sets are achronal
-
-topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
-
-differentiable almost everywhere, and statements that use the unit normal of the foliation hold
-
-wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm

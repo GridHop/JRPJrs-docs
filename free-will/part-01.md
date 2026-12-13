@@ -42,7 +42,11 @@ moral responsibility in the form of accountability, without requiring basic dese
 
 manipulation arguments, including Pereboom's four-case argument, by distinguishing manipulation that
 
-bypasses an agent's evaluative architecture from manipulation that works through it.
+bypasses an agent's evaluative architecture from manipulation that works through it or impairs it.
+
+It also treats coercion by threat as influence that works through the agent's evaluation rather than
+
+overriding it, so that the coerced agent remains accountable for the choice.
 
 
 
@@ -94,7 +98,7 @@ The system remains fully physical and causally embedded. However, the causal cha
 
 flows through the organism's own evaluative and predictive architecture rather than bypassing it
 
-through direct external override or coercion.
+through direct external override.
 
 
 
@@ -234,13 +238,13 @@ Even if all mental processes ultimately arise from prior causes, actions can sti
 
 count as the organism's own when they emerge from the organism's integrated evaluative architecture
 
-rather than from external override or coercion that bypasses that architecture. This distinction
+rather than from external override that bypasses that architecture. This distinction matters because
 
-matters because a puppet is not merely "something caused." Everything physical is caused. A puppet
+a puppet is not merely "something caused." Everything physical is caused. A puppet is a system whose
 
-is a system whose behavior is directly overridden without meaningful internal evaluation, self-
+behavior is directly overridden without meaningful internal evaluation, self-modeling, or autonomous
 
-modeling, or autonomous control architecture.
+control architecture.
 
 
 
@@ -389,7 +393,3 @@ this account takes free will to consist in.
 This framework is compatible with either determinism or limited microscopic indeterminacy.
 
 
-
-If determinism is true, agency remains possible because the relevant issue is not metaphysical
-
-exemption from causation but the existence of internally integrated control architecture through

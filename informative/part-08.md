@@ -1,3 +1,8 @@
+There is also a distinction between a hidden variable being inaccessible and being causally irrelevant.
+Suppose O is a hidden variable and R is some future measurement result. If the theory satisfies
+P(R | S, O) = P(R | S),
+where S is the complete operationally specified quantum state and experimental context, then knowing O adds no predictive information about R.
+But that condition is not automatically required of every possible hidden-variable theory. In a theory reproducing ordinary quantum predictions, hidden variables may influence individual outcomes even though their distribution leaves the observable statistics unchanged. Bohmian particle positions are an example of variables that are dynamically relevant within the theory but do not ordinarily permit predictions beyond quantum mechanics. In a theory like that, the hidden trajectory needn’t be meaningless or causally idle. It can play a genuine role in the underlying dynamics, even when ordinary measurements cannot determine it independently of the theory. Bohmian trajectory calculations can assign paths to particles in experiments such as the double slit, but those paths are theoretical reconstructions, not independently observed histories. If the theory reproduces standard quantum statistics, the agreement of those statistics alone cannot establish which ontology is correct.
 In fact, even if a result is certain, such as P(−) = 1 in the ideal anticommuting example, the fact that
 P(− | O) = 1
 for every O with nonzero probability tells us only that this particular outcome is certain regardless of O. It doesn’t establish that O has no effect on any other measurement.
@@ -82,15 +87,3 @@ Over one second, the proper-time difference is therefore approximately
 That’s an extraordinarily small difference.
 If two operations are arranged so that their relative order depends on this gravitationally induced timing difference, the relevant timing must be controlled on a correspondingly demanding scale in this example.
 Of course, this isn’t a realistic experimental proposal. Maintaining a kilogram-scale object in the required spatial quantum superposition would be an enormous challenge, and the gravitational interaction, coherence, and clock dynamics would all have to be treated consistently.
-The calculation illustrates the difficulty of producing a gravitationally controlled change of operation order. It does not establish that nature cannot produce such effects or that every gravitational quantum-switch proposal requires exactly this timing precision.
-Environmental decoherence is one major obstacle.
-Joos and other researchers have studied how scattering by environmental particles and radiation can suppress coherence between spatially separated states. In simplified models, the off-diagonal coherence can decay approximately as
-ρ(x, x′; t) ≈ ρ(x, x′; 0)e^(−Λ(x − x′)²t),
-where Λ is a decoherence coefficient appropriate to the model and environment.
-Writing Δx = |x − x′|, the corresponding characteristic time is
-τ_dec ≈ 1/(ΛΔx²).
-To put numbers on it, Joos and Zeh estimated Λ for objects scattering the cosmic microwave background, which fills even the emptiest intergalactic space. For a dust grain about 10 micrometers across (a = 10⁻³ cm) they get roughly
-Λ ≈ 10⁶ cm⁻² s⁻¹,
-so for a separation equal to its size, Δx = 10⁻³ cm,
-τ_dec ≈ 1/[10⁶ × (10⁻³)²] s = 1 s.
-Λ isn't a universal constant, though. It depends on the object's size and on the radiation, and for this kind of long-wavelength scattering it falls off steeply as the object shrinks. For a large molecule about 10 nanometers across (a = 10⁻⁶ cm), the estimate is Λ ≈ 10⁻¹² cm⁻² s⁻¹, so with Δx = 10⁻⁶ cm,

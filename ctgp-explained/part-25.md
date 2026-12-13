@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 63 (1,796 words)
+Part 25 of 63 (1,795 words)
+
+In standard quantum mechanics, states are written relative to an external classical reference frame:
+
+positions are measured from a fixed origin. If the universe is treated as closed, there is no
+
+external frame, and only relations between subsystems are physical. The perspective-neutral
+
+framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
+
+implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
+
+The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
+
+(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
+
+These states make no reference to any external frame. Choosing a subsystem as reference frame
+
+defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
 
 subsystems relative to that frame, and changes of quantum reference frame are compositions of one
 
@@ -377,25 +395,3 @@ An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant oper
 to itself.
 
 
-
-Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
-
-R_A^{−1}, an operator on H_A.
-
-
-
-Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
-
-Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
-
-
-
-Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
-
-The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
-
-
-
-Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
-
-is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on

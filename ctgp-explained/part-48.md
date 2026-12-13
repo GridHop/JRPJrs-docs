@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 48 of 63 (1,792 words)
+Part 48 of 63 (1,784 words)
+
+    operators, the order in which they act depends on Δ. The law of the record outcomes is then the
+
+    mixture ∫ ‖χ(Δ)‖² P_Δ(α) dΔ of the laws P_Δ for the definite orders fixed by each offset, with
+
+    P_Δ computed from χ(Δ)/‖χ(Δ)‖. Interference between the orders appears only in observables that
+
+    are not diagonal in the offset.
+
+
+
+    (e) *Interference between the orders.* Suppose H_S = 0, let f be a wave packet in the offset
+
+    whose translates by δ_1 and δ_2 have disjoint supports in I, let ψ be a unit vector in K, and
+
+    let χ(Δ) = (f(Δ − δ_1) + f(Δ − δ_2)) ψ/√2. Suppose that U_Δ(s*) equals a fixed unitary W_k for
+
+    every Δ in the support of f(· − δ_k), as when each interaction is completed within either
+
+    branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
 
     function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
 
@@ -261,39 +281,3 @@ functions, has no unique classical T. The program therefore distinguishes
         fundamental generative order  ≠  classical cosmological-time function.
 
 
-
-The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
-
-level. This develops the distinction between primitive generation and emergent geometry that CTGP
-
-already draws (Parts I–IV, §§10.3–10.4). It also raises a demanding question: what physical
-
-structure carries the objective generative ordering before classical spacetime exists? Naming a
-
-parameter does not answer it.
-
-
-
-Q15.2 Three Pathways
-
-~~~~~~~~~~~~~~~~~~~~
-
-
-
-    (i) *Semiclassical and quantum-geometric emergence.* Begin with quantum matter on an
-
-    approximately classical metric and progressively allow gravitational degrees of freedom to
-
-    fluctuate. This is the most incremental route from the constructions of this preprint, and it
-
-    tests how much geometric uncertainty CTGP can accommodate before its definition of a unique
-
-    present becomes problematic.
-
-
-
-    (ii) *Canonical quantum gravity.* Start from constrained gravitational dynamics, with the
-
-    Hamiltonian constraint written schematically as ĤΨ = 0, and ask whether an internal or emergent
-
-    time permits a single-history generative interpretation. A formally stationary physical state

@@ -1,6 +1,6 @@
 # More Info
 
-Part 01 of 6 (1,783 words)
+Part 01 of 6 (1,796 words)
 
 MORE INFO
 
@@ -204,7 +204,11 @@ The signal-based epistemology replaces the picture “thing → knowledge” wit
 
 
 
-    thing → signal → detection → interpretation → knowledge
+    built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
+
+    pattern matching → registering + awareness → focused registering + observing + recognition →
+
+    reflection → reflective confirmation (a comparison) → knowledge
 
 
 
@@ -391,9 +395,3 @@ be distinguished:
 • Currently unknown: the matter has not been confirmed, though the evidence is or may become
 
   available.
-
-• Structurally unknowable: the necessary information can never reach the relevant observer or
-
-  system.
-
-

@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 69 (1,795 words)
+Part 13 of 69 (1,787 words)
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the
+
+crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
+
+natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
+
+action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
+
+formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
+
+
+
+9.3 Cosmological Foliation and the CMB Frame
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
+
+t:
+
+
+
+        ds² = −dt² + a(t)² dΩ_k²
+
+
+
+This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
+
+universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
+
+artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
 
 Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
 
@@ -275,27 +311,3 @@ change of any kind between two successive stages — no alteration of internal o
 still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Participation in
 
 the advancing present is not conditional on possessing a changing state variable: under Postulate 2,
-
-a persisting system continues through the gapless generation of its successive states. What is
-
-generated at each stage is the system’s state, not the system anew: the system is not rebuilt
-
-(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
-
-whose successively generated states are qualitatively identical, not one standing outside the
-
-succession.
-
-
-
-Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
-
-For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
-
-S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
-
-accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
-
-moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
-
-bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite

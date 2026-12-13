@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 69 (1,786 words)
+Part 18 of 69 (1,789 words)
+
+regularities. The continuum formalism of General Relativity therefore describes the low-energy limit
+
+of a deeper pre-geometric generative ontology rather than the fundamental architecture of reality.
+
+This thesis is the integrating statement of CTGP’s ontology. Its content is the conjunction of the
+
+principles above: (σ, C) are primitive; geometry is emergent; GR is effective; all geometric
+
+machinery applies only in the appropriate regime; proper time, hypersurfaces, and cosmological time
+
+are regime-dependent representations of more fundamental pre-geometric structure; the framework is a
+
+research program as much as a completed theory; and explanatory termination at the primitive level
+
+is not a deficiency but a philosophical necessity shared by all foundational theories.
+
+
+
+10.5 Single-Outcome Realism per Branch Domain, and Many-Worlds
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 realizes every alternative a transition admits, which can look like the Everettian
+
+thesis that every branch is real. It is not, and the differences are structural rather than
+
+terminological.
+
+
+
+Single outcomes. In each branch domain, each measurement has exactly one realized macroscopic
 
 outcome, so (C-d) holds per domain. No stage of any domain contains two outcomes of one measurement:
 
@@ -305,33 +339,3 @@ Two conclusions follow for density weighting. A primordial tilt grows as a² dur
 and a³ during radiation domination, a growth factor of order 10²² from nucleosynthesis to the
 
 present alone and vastly larger from the end of inflation; an intrinsic tilt is therefore either
-
-fine-tuned to at least one part in 10²² initially or has already driven the foliation toward null.
-
-And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
-
-so that alignment of the generation flow with matter survives only on scales comparable to or larger
-
-than the horizon.
-
-
-
-Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
-
-local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
-
-Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
-
-kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
-
-condition is imposed instead, the generation flow is repelled from density peaks within a light-
-
-crossing time and forms caustics. □
-
-
-
-11.3 Soft Completions
-
-~~~~~~~~~~~~~~~~~~~~~
-
-

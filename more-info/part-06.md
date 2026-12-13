@@ -1,6 +1,64 @@
 # More Info
 
-Part 06 of 6 (344 words)
+Part 06 of 6 (657 words)
+
+A recurring creative principle is that an author does not need to know a story’s outcome for that
+
+outcome to be causally coherent. Characters act on what they know at the time; unexpected events
+
+occur; those events change later decisions; and the finished story can afterward be reconstructed as
+
+a causal chain without anyone inside it having had foreknowledge. That is an accurate description of
+
+how complex causal systems behave.
+
+
+
+A work of fiction also changes its temporal structure when it is finished. While it is being
+
+written, its future is genuinely ungenerated, as in CTGP. Once complete, every chapter exists at
+
+once on the page, like a block universe. Each reader then experiences it in a moving present, one
+
+page at a time, with the ending unknown. The same world is a growing process for the author, a
+
+finished object on the shelf, and an unfolding present for the reader. As an analogy rather than
+
+evidence, this suggests that intuitions about which theory of time is correct may depend partly on
+
+whether one is inside a process or holding its record.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+36. External perturbation of the simulation
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A fictional world can also specify a mechanism of genuine unpredictability for its digital
+
+inhabitants. Suppose the simulation they inhabit, running on host computers, is continually
+
+perturbed from outside the digital environment by physical-world causes: maintenance performed on
+
+the computers by non-digital people, avatars controlled by living humans, and other interactions
+
+between the physical and digital sides. The resulting unpredictability originates outside the
+
+simulation: it is not the output of a pseudo-random number generator and not a malfunction of the
+
+system itself. From the inhabitants’ perspective, these influences are inaccessible and
+
+unpredictable, even if the external processes themselves are deterministic; fundamental randomness
+
+is not required. The structure is:
+
+
+
+    external physical event → interaction with the digital system → digital consequence → an outcome
 
       that is unpredictable from within the digital environment
 

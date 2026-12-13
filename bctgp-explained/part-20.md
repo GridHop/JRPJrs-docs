@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 69 (1,800 words)
+Part 20 of 69 (1,796 words)
+
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
+
+Principle (§4.5), not as experimental evidence.
+
+
+
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
+
+bearing on it must come either from constraints the ontology places on which physics is possible
+
+(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
+
+indirectly on the ontology.
+
+
+
+12.2 The Generability Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
+
+the same demands on what that content can be. If only the present exists, each new state must be
+
+producible from the current one alone: the fundamental dynamics must admit a generative initial-
+
+value formulation relative to the existing present, with no dependence on future boundary data and
+
+no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
+
+such requirement. A block universe can contain initial-value laws, but it can equally contain laws
 
 with future boundary conditions, final-state constraints, or self-consistency conditions on closed
 
@@ -279,35 +313,3 @@ and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-
 spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
 
 Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
-
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
-
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
-
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
-
-extension of CTGP that would give the generation flow independent dynamics. The two halves of this
-
-claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
-
-it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
-
-results above bear on the first half, not the second, and no measurement of local physics could bear
-
-on the second.
-
-
-
-12.4 Operational Locatability of the Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generative present is not a posit beyond the reach of measurement. The universe contains nearly
-
-universal reference structures through which it becomes measurable: the CMB, the most comprehensive
-
-cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
-
-redshift and motion across cosmological distances (since reionization carried mainly by neutral

@@ -1,6 +1,38 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 63 (1,790 words)
+Part 15 of 63 (1,795 words)
+
+to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
+
+table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
+
+unrestricted.
+
+
+
+10.3 Pre-Geometric Ontology
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
+
+generative ordering, of which classical spacetime geometry is an effective continuum approximation.
+
+The principles that govern this relationship are stated below and in §10.4.
+
+
+
+Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
+
+effective low-energy description of underlying generative and causal relations. Diffeomorphism
+
+invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
+
+feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
+
+should therefore be interpreted as an effective low-energy action valid after the emergence of
 
 classical geometry, not as a fundamental statement about pre-geometric structure.
 
@@ -309,25 +341,3 @@ therefore be understood as a generative ontology and a research program constrai
 of quantum gravity. The research program has a well-defined core: any adequate quantum-gravity
 
 theory must preserve causal directionality, produce emergent geometry from pre-geometric ordering,
-
-and recover the effective description characterized by the CTGP action in the low-energy limit.
-
-
-
-Primitive Generative Structure Principle. Explanatory chains terminate in primitive structures.
-
-Within CTGP, σ-ordering and minimal generative laws are primitive. The question “what governs σ?”
-
-receives the answer: nothing governs σ from without, for the same reason that causal order in
-
-causal-set theory requires no external explanation, logical consistency is not explained by a meta-
-
-logic, and quantum postulates are not derived from a more fundamental theory. Explanatory
-
-termination in primitive structures is a standard and unavoidable feature of any axiomatic
-
-framework. No contradiction arises from this termination; it is a feature of all foundational
-
-theories, not a deficiency of CTGP specifically. The Generative Minimality Principle (Postulate 5)
-
-formalizes this: (σ, C) with minimal generative laws is the sufficient primitive structure, and no

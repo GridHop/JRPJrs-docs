@@ -1,6 +1,42 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 61 of 63 (1,794 words)
+Part 61 of 63 (1,797 words)
+
+P0 = dP(hfun, 1.25, 2.4, 500)
+
+P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
+
+        3.2, 3.6, 900)
+
+print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
+
+      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
+
+print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
+
+      % np.abs(P1 - L @ P0).max())
+
+
+
+print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
+
+# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
+
+# u = t - x, v = t + x, with product smearings beta(u) beta(v).
+
+zn, zw = np.polynomial.legendre.leggauss(200)
+
+Ib = np.sum(zw * bump(zn))
+
+beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
+
+gn, gw = np.polynomial.legendre.leggauss(64)
+
+
+
+def Bcdf(z):
+
+    z = np.clip(z, -1, 1)
 
     s = -1 + np.outer(z + 1, gn + 1) / 2
 
@@ -455,49 +491,3 @@ for nc in (36, 44):
     # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
 
     phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
-
-            E[0, 2] * p1 - E[2, 3] * p2, q2]
-
-    for i in range(4):
-
-        for k in range(4):
-
-            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
-
-            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
-
-    ey = eigh(phis[3])
-
-    w1, V1 = eigh(phis[1])
-
-    w0, V0 = eigh(phis[0])
-
-
-
-    def target_law(at_j, luders):
-
-        rho = np.zeros((nc * nc, nc * nc), complex)
-
-        rho[0, 0] = 1
-
-        if at_j == 'kick':
-
-            U = expm(3j * phis[0])
-
-            rho = U @ rho @ U.conj().T
-
-        elif at_j == 'collapse':
-
-            rho = dephase(rho, phis[0], 0.8)
-
-        elif at_j == 'luders':                  # an operation outside the Weyl-diagonal class
-
-            K = [V0 @ np.diag(np.sqrt(gl(w0))) @ V0.conj().T,
-
-                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]
-
-            rho = sum(k @ rho @ k.conj().T for k in K)
-
-        if luders:
-
-            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,

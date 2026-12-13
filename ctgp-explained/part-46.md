@@ -2,6 +2,30 @@
 
 Part 46 of 63 (1,797 words)
 
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
+
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
+
+ordering rule.
+
+
+
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
+
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
+
+the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
+
+point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
+
+function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
+
+and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
+
 freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
 
 the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
@@ -323,35 +347,3 @@ Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
     the readings of a chosen clock.
 
 
-
-CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
-
-instantiated information about a process, in the sense of the signal-based epistemology of Palin
-
-(2026), not automatically the fundamental ordering of existence.
-
-
-
-Q14.3 A Worked Model With Imperfect Clocks
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
-
-Part VI whose physical state includes one or more clock subsystems.
-
-
-
-    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1
-
-    events is fixed by the law and the complete initial state. Describing those events relative to
-
-    one clock rather than another changes no event label, no stage, and no probability.
-
-
-
-    (b) *Periodic clocks.* A clock of period M takes the same reading at stages σ_n and σ_{n+M}, so
-
-    equal readings do not imply equal stages: τ_A(σ_1) = τ_A(σ_2) is compatible with σ_1 ≠ σ_2. A

@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 63 (1,789 words)
+Part 21 of 63 (1,797 words)
+
+state. Earlier conscious experiences genuinely occurred when their respective stages were present,
+
+but those earlier experiential states no longer exist as currently occurring experiences. The
+
+systems that underwent them may still exist, since a system can persist while its earlier states do
+
+not (§5.2.2), and present conscious systems may bear physical records and other consequences of
+
+earlier experiences without those earlier experiences themselves remaining instantiated. The past is
+
+therefore what actually occurred during earlier stages, not a collection of experiences that must
+
+still exist for their occurrence to remain true, and that an experience occurred does not depend on
+
+whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
+
+temporal ontology together with the physical instantiation of the experiences concerned. It does not
+
+depend on settling whether nonphysical forms of consciousness are possible, and it does not by
 
 itself establish that every possible experience is physical. This connects physics and phenomenology
 
@@ -289,25 +309,3 @@ along every past-inextendible causal curve. Then (i) the spacetime is globally h
 a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
 
 every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
-
-(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
-
-geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
-
-is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
-
-
-
-Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
-
-nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
-
-causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
-
-singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
-
-On the geometric side, generation needs only the future Cauchy property; that the data on a level
-
-set fix their successors is the separate dynamical requirement of generability (§12.2).
-
-

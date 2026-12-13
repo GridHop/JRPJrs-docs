@@ -1,6 +1,22 @@
 # Info
 
-Part 19 of 24 (1,795 words)
+Part 19 of 24 (1,798 words)
+
+Accountability may not require full knowledge of consciousness itself; it may require sufficient
+
+evidence that consciousness supports the capacities relevant to intentional participation in shared
+
+systems of interaction.
+
+
+
+In that sense, accountability may depend less on solving the mystery of consciousness and more on
+
+identifying the particular features of consciousness that enable agency, understanding, and
+
+participation.
+
+
 
 Is “a system based on externalized physical conduct and its associated ‘intent (only insofar as it
 
@@ -309,13 +325,3 @@ all different times are the same exact time.” Isn’t that contradictory?
 
 
 Yes, that description would be contradictory, but it isn’t what eternalism claims. Eternalism (or
-
-the “block universe” view) holds that all times exist tenselessly; it does not claim that past,
-
-present, and future exist simultaneously.
-
-
-
-Eternalists such as Quine, Smart, Mellor, and Sider hold that all times exist tenselessly. The
-
-“exists” in “the year 1800 exists” isn’t “exists now” or “exists at some shared moment.” It works

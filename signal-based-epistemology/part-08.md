@@ -1,6 +1,72 @@
 # Signal-Based Epistemology — Explained
 
-Part 08 of 15 (1,796 words)
+Part 08 of 15 (1,794 words)
+
+Because memory is stored as distributed patterns rather than complete recordings, recall is not
+
+playback—it is reconstruction.
+
+
+
+When a memory is retrieved:
+
+
+
+1.  Relevant neural networks are reactivated
+
+
+
+2.  Partial information is assembled into a coherent experience
+
+
+
+3.  The reconstructed memory is then re-encoded, potentially with modifications
+
+
+
+This process is known as reconsolidation, and it implies that:
+
+
+
+• Each recall event can alter the memory
+
+
+
+• Memories are dynamically updated, not statically preserved
+
+
+
+• New information, emotions, and context can be integrated into existing memories
+
+
+
+Thus:
+
+
+
+> Remembering is an act of re-creation, not retrieval of a fixed record.
+
+
+
+Re-creation is not creation from nothing. It works from an encoding that endures between recalls:
+
+the strengths and arrangement of synaptic connections across a distributed network of neurons.
+
+Information can be held for seconds through ongoing activity, or for a lifetime through lasting
+
+structural change. In the mouse cortex, most dendritic spines, the sites of excitatory synaptic
+
+connections, are maintained over months while learning adds and removes others, and the fraction of
+
+learning-induced spines that endure is associated with memories that last for life (Yang, Pan, &
+
+Gan, 2009). The encoding endures across successive states even though the proteins that make up
+
+synapses are replaced relatively quickly (Rao-Ruiz et al., 2021) and the particular neurons whose
+
+activity represents what was learned can shift over days and weeks (Rule, O'Leary, & Harvey, 2019).
+
+
 
 Recall also makes the encoding temporarily changeable: after retrieval, a memory must be
 
@@ -647,111 +713,5 @@ It is important to distinguish between two types of limits:
 
 
 • Temporary limits: constraints due to current technological or theoretical limitations
-
-
-
-• Structural limits: constraints inherent to logic, physics, or computation
-
-
-
-For example:
-
-
-
-• Inability to read detailed memories from the brain is currently a technological limit
-
-
-
-• Inability to perfectly clone an unknown quantum state is a structural limit
-
-
-
-Scientific progress may overcome temporary limits, but structural limits define the ultimate
-
-boundaries of possibility.
-
-
-
-6.6 Implications for Possibility and Impossibility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From the preceding analysis, several principles follow:
-
-
-
-1.  Not everything that can be imagined is possible
-
-
-
-> Logical consistency is a prerequisite for existence.
-
-
-
-2.  Physical laws constrain realizable states
-
-
-
-> Even coherent ideas may be physically impossible.
-
-
-
-3.  Computation limits prediction and control
-
-
-
-> Some systems cannot be fully simulated or predicted.
-
-
-
-4.  Knowledge is bounded by structure
-
-
-
-> Epistemic limits arise from the combined constraints of logic, physics, and information.
-
-
-
-6.7 Summary
-
-~~~~~~~~~~~
-
-
-
-Reality is not an unrestricted space of possibilities. It is constrained at multiple levels:
-
-
-
-• Logical constraints define what is coherent
-
-
-
-• Physical constraints define what can occur
-
-
-
-• Computational constraints define what can be processed or predicted
-
-
-
-• Epistemic constraints define what can be known
-
-
-
-Together, these establish a layered boundary:
-
-
-
-> The limits of knowledge are not merely practical—they are structural.
-
-
-
-This reinforces the central thesis of the paper: if knowledge depends on signals and interpretation,
-
-and if signals themselves are constrained by physical and logical laws, then the scope of knowledge
-
-is fundamentally bounded.
 
 
