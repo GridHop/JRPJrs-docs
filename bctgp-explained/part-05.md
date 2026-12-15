@@ -1,6 +1,20 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 69 (1,792 words)
+Part 05 of 70 (1,791 words)
+
+condition of something at a time, not an entity: it does not persist, though what it is a state of
+
+may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
+
+profile to the physical state.
+
+
+
+5.2 Postulate 4: Persistence Through Causal Continuity and Records
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
 
@@ -289,9 +303,3 @@ A stage is not a setting in which systems persist: it is the whole of what exist
 domain at one value of cosmological time, persisting systems included, so no stage persists, and a
 
 later stage, however similar, is a different stage. Where successive states of a system are
-
-qualitatively identical, nothing in the system has changed; the earlier state is still a different
-
-state, because it was the system’s state at an earlier stage, and that stage is no longer present.
-
-The present world has acquired the past-tensed property of having been, at that stage, such that the

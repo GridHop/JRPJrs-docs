@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 69 (1,792 words)
+Part 04 of 70 (1,783 words)
+
+block-universe, growing-block, and presentist interpretations, including the generative presentism
+
+of CTGP and BCTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether
+
+the solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive,
 
 not that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-
 
@@ -287,17 +293,3 @@ one value of cosmological time: how its constituents are arranged (its configura
 how they are changing at that time. In general relativity the universe’s state at a stage is
 
 represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
-
-condition of something at a time, not an entity: it does not persist, though what it is a state of
-
-may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
-
-profile to the physical state.
-
-
-
-5.2 Postulate 4: Persistence Through Causal Continuity and Records
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

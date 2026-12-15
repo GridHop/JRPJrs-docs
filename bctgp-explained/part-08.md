@@ -1,6 +1,178 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 69 (1,788 words)
+Part 08 of 70 (1,792 words)
+
+stage is generated from the shared stage by the same law, exactly as the parent’s next stage is, and
+
+nothing in it is built from the parent’s stages. Successor domains begin to differ only at their
+
+first events. From there, the differences spread through those events’ future light cones, where any
+
+later event can differ between the domains, since the law generates each later transition from a
+
+causal past that now differs; outside those light cones the domains remain exactly alike (clause
+
+(v); Proposition 17.29). Some differences remain microscopic, and others are amplified, by measuring
+
+instruments or by chaotic dynamics, into macroscopic ones, and either kind can shape every later
+
+event in that region.
+
+
+
+Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
+
+the level set of cosmological time through the branching event, the same level sets CTGP already
+
+identifies with the present (§6.3). Branching is therefore global on the slice even though its
+
+source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
+
+cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
+
+provides.
+
+
+
+Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
+
+influence. A new domain differs from its parent at the branching event and, by causal continuity,
+
+only within that event’s future light cone. Outside it, the two domains realize the same events,
+
+because they agree on the causal past of every transition there and the law’s probabilities for such
+
+a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
+
+branch domains are numerically distinct and exactly alike until signals from the branching event
+
+could reach them. Proposition 17.29 states this precisely.
+
+
+
+Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
+
+tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
+
+states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
+
+present is the current hypersurface of reality: the union of all branch domains’ stages at one value
+
+of cosmological time (§6.13).
+
+
+
+Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
+
+described. The identification of the present with the level sets of cosmological time, the
+
+generation parameter, the action principle, the ADM treatment, the consistency analysis of
+
+generation laws, the causal-record analysis, Lucretian truthmakers, and the quantum framework of
+
+Parts V–X all apply within each branch domain. Across domains, the generation parameter is σ = F(τ)
+
+with one relabeling F common to all domains, so that equal σ means equal cosmological time
+
+everywhere in the tree (Definition 17.25).
+
+
+
+Two features of the postulate bear on its evaluation. First, given the present stage of a branch
+
+domain and the law, the set of branch domains a transition generates is fully determined; only which
+
+of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
+
+which continuation is the main line, not in what exists. Second, the realization of the alternatives
+
+makes no difference to any record within any domain (Corollary 17.32). The postulate is an
+
+ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
+
+grounds rather than by measurement (§12.6).
+
+
+
+====================================================================================================
+
+PART II. Formal Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. Mathematical Framework
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
+
+fields as an effective low-energy description valid in the regime where classical geometry has
+
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
+
+realization of its pre-geometric generative structure. The novelty is not in modifying field
+
+equations but in restricting ontological commitment to the present state while using M(σ) as a
+
+formal representation of generated history.
+
+
+
+6.1 The Generated Domain and the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+
+
+
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+
+
+
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+
+the level sets of a geometric invariant, the cosmological time function.
+
+
+
+Definition (Generative present). For each event p, let the cosmological time be
+
+
+
+        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
+
+
+
+where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
+
+along every past-inextendible causal curve. CTGP identifies the generative present with the level
+
+sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+
+function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
+
+A.3.1).
+
+
+
+By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
+
+continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
+
+every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
+
+Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
+
+so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
 
 time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
 
@@ -131,141 +303,3 @@ grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the pr
 present’s having been preceded by causal histories of those lengths. Global statements about the
 
 full manifold belong to the mathematical representation of spacetime as it would be generated; they
-
-show that the construction is well behaved, and they do not ground which slice is present. Nor does
-
-locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
-
-every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
-
-the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
-
-curve from q where it crosses S_a gives one inequality; joining a nearly maximal curve from S_a to q
-
-with nearly maximal past-directed curves from its starting point gives the other. The successor
-
-level sets are therefore the surfaces of constant maximal proper-time separation from the present
-
-level set, fixed by the geometry of its future domain of dependence. The past enters only through
-
-the value a, and since only the level sets are physical, that value is a labeling convention
-
-(Appendix A.3.1).
-
-
-
-Among such global statements is the event horizon of a black hole. General relativity defines it as
-
-the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
-
-where it lies on a given slice depends on all that is generated after that slice. The event horizon
-
-therefore belongs to the mathematical representation of spacetime as it would be generated, not to
-
-what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
-
-apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
-
-fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
-
-carry the physics of black-hole growth, including the increase of horizon area and its balance
-
-against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
-
-Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
-
-the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
-
-black-hole boundary that exists when that stage is present.
-
-
-
-Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
-
-implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
-
-Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
-
-progression, not something freestanding that reality simply “is.” The hypersurfaces function
-
-analogously to the instantaneous configurations used in classical mechanics or field theory: useful
-
-analytical cross-sections of a continuous process, not independently existing states stacked one
-
-against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
-
-generated history and should not be interpreted as an ontological accumulation of independently
-
-existing temporal slices; it represents a single, continuous causal-temporal process viewed through
-
-a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
-
-uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
-
-describes one continuous process of becoming, not a series of separately existing states.
-
-
-
-Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
-
-hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
-
-Because σ admits representation as a scalar field in this regime, this construction is covariant
-
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
-
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
-
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
-
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
-
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
-
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
-
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
-
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
-
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
-
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
-
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
-
-construction does not presuppose the idealized fundamental observers of standard cosmology: the
-
-maximizing geodesics of cosmological time play the role those observers would play, and they are
-
-fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
-
-
-
-This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
-
-M(σ). Figure 2 illustrates this structure.
-
-
-
-[FIGURE: Figure 2]
-
-  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
-
-  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part
-
-  of the domain. Lines are schematic level sets of σ, not independently existing slices.
-
-
-
-6.2 Causal-Theoretic Foundation of the Generation Parameter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP introduces a scalar parameter σ intended to index the growth of the generated spacetime domain
-
-M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
-
-ontological generation be determined by a particular scalar rather than another curvature invariant

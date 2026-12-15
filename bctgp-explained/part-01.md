@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 69 (1,793 words)
+Part 01 of 70 (1,799 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -64,7 +64,7 @@ data and no global consistency conditions imposed on the whole of spacetime at o
 
 commitment that a confirmed chronology violation, interventionist retrocausal dependence, or an
 
-indispensable future boundary condition would refute.
+indispensable future boundary condition or global consistency requirement would refute.
 
 
 
@@ -108,11 +108,15 @@ each domain’s geometry is sourced by its own matter, consistent with the Page�
 
 Lucretian truthmakers, the tense semantics, and the theorem that the past cannot be revised hold per
 
-domain. Persons and other systems persist through branching by causal continuity: after a branching,
+domain. Every domain’s Lucretian profile covers the past it shares with its sibling domains, and at
 
-each domain contains a numerically distinct version of the system, and each version was the one
+each branching it acquires the past-tensed fact of which event the law sampled, which fixes which
 
-system on the shared stage.
+successor continued the domain and which were founded there. Persons and other systems persist
+
+through branching by causal continuity: after a branching, each domain contains a numerically
+
+distinct version of the system, and each version was the one system on the shared stage.
 
 
 
@@ -156,15 +160,17 @@ domain’s main line is the single-domain law, branch weights reproduce the sing
 
 of every pattern of records, and no record in one domain bears on another. The branching thesis is
 
-therefore not testable on its own, while the generative law it relies on is exposed to
+therefore not testable on its own, while the generative law it relies on is exposed to collapse-
 
-collapse-model experiments that continue to narrow its parameters. Without Postulate 6, the
+model experiments that continue to narrow its parameters. Without Postulate 6, the framework reduces
 
-framework reduces exactly to single-domain CTGP. BCTGP is offered as a coherent branching presentism
+exactly to single-domain CTGP. BCTGP is offered as a coherent branching presentism that preserves
 
-that preserves the Einstein equations, with its one distinctive cost stated plainly: the alternative
+the Einstein equations, with its one distinctive cost stated plainly: neither the alternative branch
 
-branch domains it posits make no difference to any record within any domain.
+domains it posits nor which successor continues each domain makes any difference to any record
+
+within any domain.
 
 
 
@@ -323,9 +329,3 @@ how or why any part of that structure would constitute or generate the felt succ
 that characterizes conscious experience.
 
 
-
-CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
-
-‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
-
-generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but

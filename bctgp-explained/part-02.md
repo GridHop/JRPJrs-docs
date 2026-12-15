@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 69 (1,796 words)
+Part 02 of 70 (1,800 words)
+
+CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
+
+‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
+
+generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
 
 lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
 
@@ -331,9 +337,3 @@ because it gives the wrong answer, but because its ontology supplies no becoming
 phenomenology to track. On the block view, all events are equally real and equally fixed. The
 
 subjective sense of temporal flow becomes at best an illusion — a feature of how observers represent
-
-their situation from inside the block — and at worst an inexplicable brute fact about certain
-
-classes of mathematical structures. The eternalist can reply that thermodynamics, memory formation,
-
-and the architecture of cognition explain why observers have this phenomenology; CTGP’s counter is

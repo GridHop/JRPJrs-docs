@@ -1,6 +1,162 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 69 (1,789 words)
+Part 21 of 70 (1,793 words)
+
+This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
+
+theories, not within a fixed one.
+
+
+
+The evidence. The successful physical theories considered here admit well-posed initial-value
+
+formulations: general relativity on globally hyperbolic spacetimes and relativistic field theories
+
+with hyperbolic equations of motion. No confirmed fundamental dynamics has required future-dependent
+
+input, and physics has survived increasingly stringent tests without it. The accurate summary is
+
+that the empirical physics examined so far has not revealed a confirmed violation of the
+
+generability requirement.
+
+
+
+The limits of the evidence. Three qualifications apply. First, the support is shared: the growing
+
+block entails generability as well, so the evidence favors dynamic ontologies as a class over
+
+eternalism, not CTGP over the growing block. Second, an eternalist may regard generable, locally
+
+predictive dynamics as independently natural for reasons unrelated to temporal ontology — one
+
+example is the argument that observers can arise only where the field equations are hyperbolic and
+
+the world is predictable (Tegmark 1997). To the extent that such reasons hold, the evidence has
+
+correspondingly little force. Third, the evidence is theory-relative: it bears on which laws nature
+
+has, and so on the ontology only through the constraint the ontology imposes on laws. The evidence
+
+is therefore consistent with the requirement, but its evidential force is limited: current physics
+
+does not establish generability.
+
+
+
+Future tests. The constraint is exposed to physics still to come. It would fail with the
+
+establishment of fundamental dynamics that cannot be specified by an adequate forward-generative law
+
+on the cosmological-time slices, because an independently imposed future boundary condition or a
+
+global consistency requirement is indispensable to determining the realized history. Here an
+
+adequate forward-generative account is one that satisfies the generability criterion stated above
+
+while reproducing the relevant empirical predictions of the theory, including those concerning
+
+admissible interventions. Failure of a well-posed initial-value formulation would provide one
+
+possible indication of an obstruction, but mathematical ill-posedness alone would not establish
+
+future dependence. Conversely, the existence of a forward representation of selected trajectory
+
+probabilities would not automatically establish physical generability. A fundamental final-state
+
+proposal, such as the black-hole final state of Horowitz and Maldacena (2004; for its difficulties,
+
+see Gottesman and Preskill 2004), would therefore count against CTGP only if its indispensable
+
+physical requirements could not be accommodated by an adequate forward-generative account.
+
+
+
+In classical stochastic models, conditioning on a later event of nonzero probability can yield a
+
+forward law for a specified experimental arrangement. However, reproducing the predictions for each
+
+fixed arrangement does not necessarily establish a single forward-generative account valid across
+
+freely chosen later interventions. The relevant empirical question is whether the statistics of
+
+earlier outcomes in unselected experiments depend on those later interventions, after accounting for
+
+common causes and ordinary post-selection. Such dependence, if established as a genuine physical
+
+effect rather than a selection artifact, would be the interventionist retrocausal dependence of
+
+§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
+
+across admissible interventions requires separate analysis.
+
+
+
+A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
+
+would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
+
+hole evaporation through ordinary initial-value dynamics would count as a survived risk.
+
+
+
+12.3 Refuting Observations and Preferred-Frame Tests
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Two kinds of observation would count directly against the ontology: a confirmed physically realized
+
+closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
+
+do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
+
+in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
+
+retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
+
+standard. Either would contradict the requirement that each present be generated from its past alone
+
+(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
+
+ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
+
+delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
+
+among present records, not persisting links across time.
+
+
+
+Other observations would change the cost of holding the ontology without deciding it. A physically
+
+preferred global foliation, whether detected as preferred-frame effects or required by an
+
+empirically successful theory of quantum gravity, would remove the principal relativistic objection
+
+to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
+
+confirmed to ever deeper levels raises the cost without refuting the view.
+
+
+
+CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
+
+local physics. Because the generative present is defined by cosmological time and introduces no new
+
+field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
+
+For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
+
+produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
+
+timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
+
+and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
+
+spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
+
+Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
 
 discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
 
@@ -169,135 +325,3 @@ reversed mid-flight (Minev et al. 2019). This supports CTGP’s gaplessness and 
 is located: at the generative law’s own transition events, not at the observed completion of a jump.
 
 Loophole-free Bell tests (Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015) establish
-
-nonlocal correlations, so a framework that locates events and branching on a global slice rather
-
-than on purely local structure is not at odds with observation.
-
-
-
-Probability across domains. Born probabilities are chances of which event continues a domain, and
-
-branching leaves them unaffected. By themselves they do not say what an observer should expect its
-
-records to show. Corollary 17.32 concerns a domain’s main line after a given stage, but the records
-
-held in a domain also reflect every founding event in its lineage, and Postulate 6 realizes each
-
-admissible sequence of transition events in exactly one domain (Proposition 17.34). Proportions by
-
-count therefore depart from the Born rule: after many repetitions of an experiment whose two
-
-outcomes have probabilities 0.9 and 0.1, nearly all domains, counted one by one, record relative
-
-frequencies near one half (Proposition 17.37). Everettian quantum mechanics can set the analogous
-
-problem aside, because decoherence supplies no exact count of branches (Wallace 2012). Branch
-
-domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
-
-BCTGP must say why it does not govern expectation.
-
-
-
-BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
-
-sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
-
-domains present at any stage sum to one, and at every branching the weights of the successor domains
-
-sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
-
-weight, not by count:
-
-
-
-Weight Principle. A version’s credence that its domain’s lineage history has a given property,
-
-conditional on its records, equals the weight of the domains whose lineage histories are compatible
-
-with those records and have that property, divided by the weight of all domains whose lineage
-
-histories are compatible with those records.
-
-
-
-The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
-
-does for chance within a single history: it is a norm connecting chance to credence, adopted rather
-
-than derived from the dynamics. Three features favor weight over count. First, weight is defined for
-
-every admissible generative law, including instruments with countably infinite outcome sets
-
-(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
-
-weight of the domains in which a given event occurred is fixed when the event occurs and is retained
-
-at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
-
-later stages according to how much branching follows in the domains concerned, although nothing
-
-about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
-
-the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
-
-confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
-
-that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
-
-in any domain should expect Born frequencies in its own records, with the same confidence as an
-
-observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
-
-among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
-
-person facing a measurement has the same expectations as in single-domain CTGP.
-
-
-
-Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
-
-admissible event does, so the comparison with the Principal Principle turns on what a version can be
-
-ignorant of. It is not which event occurred, since each did, but which of the present domains it
-
-occupies, a present fact about itself that its records may not yet settle. Credence about that fact
-
-is subject to a separability condition: a version’s credence that a given event occurred in its
-
-lineage should not depend on how much branching follows that event in other domains, since such
-
-branching changes nothing about the event and makes no difference to anything the version could
-
-detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a
-
-past-tensed proposition holds is the same at every later stage (Proposition 17.36(iii)); count fails
-
-it, because the proportion of such domains shifts with the branching that follows. The condition
-
-parallels the epistemic separability principle of Sebens and Carroll (2018). It does not by itself
-
-single out weight among all measures that later branching leaves unchanged, but of the two measures
-
-BCTGP’s physics supplies, count from the structure of the tree and weight from the generative law,
-
-only weight meets it; any other would have to be imposed from outside the physics, with nothing in
-
-the law to fix its values.
-
-
-
-Evidence for the measure. Born frequencies in an observer’s records do not by themselves favor
-
-weight over count, since by count most domains do record non-Born frequencies (Proposition 17.37).
-
-What record statistics test is BCTGP together with a measure. Paired with count, BCTGP predicts that
-
-an observer’s records should almost certainly depart from Born frequencies, and observed records
-
-refute that pairing; paired with weight, it predicts Born frequencies exactly as single-domain CTGP
-
-does, and the same records confirm it to the same degree (Greaves and Myrvold 2010). The third
-
-feature is therefore a condition of BCTGP’s empirical adequacy, while the case that weight is the

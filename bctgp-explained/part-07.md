@@ -1,6 +1,102 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 69 (1,800 words)
+Part 07 of 70 (1,797 words)
+
+Those stages occurred once. After a branching there are several present bearers of past-tensed
+
+properties about them, not several pasts.
+
+
+
+A branching adds two kinds of past-tensed property to each successor domain. The first concerns what
+
+occurred: having been such that the transition generated a successor for each event it admitted, and
+
+such that this domain’s own first event occurred. The second concerns the law’s selection: having
+
+been such that the law sampled a particular one of those events. For the domain whose first event is
+
+the sampled one, this is the property of having continued the branch domain; for every other
+
+successor, it is the property of having been founded at the branching. These properties fix the
+
+order in which domains began, the root first and every other domain at its branching value, and with
+
+it each domain’s age and whether it is the root. No categorical feature of any present stage carries
+
+them, since a founding event produces the same successor state it would produce as a main-line event
+
+(Proposition 17.30), so no record bears on them (§12.6). They are past-tensed facts about the
+
+generative law’s operation, which is a real occurrence because laws govern rather than merely
+
+summarize (§12.2). This extends the non-supervenience accepted in §5.2.1: there, present stages
+
+alike in every categorical respect can differ in their pasts; here, the successor stages did not
+
+differ in this respect even when they were present, and the difference lies in what the law did
+
+rather than in either stage.
+
+
+
+The profiles also carry the identity facts of §5.2.3. Each successor domain’s present stage has the
+
+property of having been, on the shared stage, such that every system there was the system whose
+
+version the domain now contains. No domain’s profile has a property of its versions’ being the
+
+systems’ continuations that another domain’s profile lacks; the main line concerns which successor’s
+
+first event the law sampled, not which version was the system.
+
+
+
+A domain’s profile concerns its own lineage. It includes each branching in that lineage, and so the
+
+founding of the sibling domains it generated, but not the siblings’ later stages, which belong to no
+
+stage of its lineage. Truths about those stages are grounded in the siblings’ own profiles, and
+
+claims about the universe as a whole rest on all the profiles together, as the Scope Rule requires.
+
+
+
+Branch domains never merge (§5.5; Definition 17.24). Two domains can come to be alike in every
+
+categorical respect if every trace of their differing first events, and of every difference those
+
+events led to, is lost; yet their profiles still differ, since each has the property of having been
+
+such that its own first event occurred. Such domains are instances of what §5.2.1 allows: present
+
+stages alike in every categorical respect whose pasts differ.
+
+
+
+5.3 Postulate 5 and the Generative Minimality Principle
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+
+laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
+
+of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+
+fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
+
+are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
+
+Within the emergent geometric regime, the generative ordering is represented by cosmological time
+
+and adds no dynamics to general relativity, which is used without modification; the “σ-generation
+
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
+
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
 
 effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
 
@@ -172,7 +268,15 @@ those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ
 
 many of the possible events become real. In single-domain CTGP one event is realized and the others
 
-are never generated. In BCTGP all are realized, each in its own branch domain.
+are never generated. In BCTGP all are realized, each in its own branch domain. Like single-domain
+
+CTGP, BCTGP is compatible with deterministic and stochastic generative laws. Under a deterministic
+
+law every transition admits exactly one event, Postulate 6 never applies, and BCTGP coincides with
+
+single-domain CTGP under that law. Under a stochastic law, the law samples one event at each
+
+transition, as in single-domain CTGP, and Postulate 6 generates the alternatives as well.
 
 
 
@@ -186,160 +290,14 @@ every new domain has a main line of its own and serves as the trunk for its own 
 
 the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
 
-one way only.
+one way only. A branch domain is accordingly not a system that persists through branchings but the
 
+region generated along one succession of events that the law samples: the root domain’s succession
 
+runs from the earliest stages, and every other domain’s runs from its founding event. The systems in
 
-Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
+a domain persist through a branching as §5.2.3 describes, each continuing in every successor domain,
 
-the level set of cosmological time through the branching event, the same level sets CTGP already
+and every successor domain’s lineage contains the whole shared past; the main line concerns only
 
-identifies with the present (§6.3). Branching is therefore global on the slice even though its
-
-source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
-
-cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
-
-provides.
-
-
-
-Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
-
-influence. A new domain differs from its parent at the branching event and, by causal continuity,
-
-only within that event’s future light cone. Outside it, the two domains realize the same events,
-
-because they agree on the causal past of every transition there and the law’s probabilities for such
-
-a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
-
-branch domains are numerically distinct and exactly alike until signals from the branching event
-
-could reach them. Proposition 17.29 states this precisely.
-
-
-
-Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
-
-tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
-
-states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
-
-present is the current hypersurface of reality: the union of all branch domains’ stages at one value
-
-of cosmological time (§6.13).
-
-
-
-Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
-
-described. The identification of the present with the level sets of cosmological time, the
-
-generation parameter, the action principle, the ADM treatment, the consistency analysis of
-
-generation laws, the causal-record analysis, Lucretian truthmakers, and the quantum framework of
-
-Parts V–X all apply within each branch domain. Across domains, the generation parameter is σ = F(τ)
-
-with one relabeling F common to all domains, so that equal σ means equal cosmological time
-
-everywhere in the tree (Definition 17.25).
-
-
-
-Two features of the postulate bear on its evaluation. First, given the present stage of a branch
-
-domain and the law, the set of branch domains a transition generates is fully determined; only which
-
-of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
-
-which continuation is the main line, not in what exists. Second, the realization of the alternatives
-
-makes no difference to any record within any domain (Corollary 17.32). The postulate is an
-
-ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
-
-grounds rather than by measurement (§12.6).
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
-
-realization of its pre-geometric generative structure. The novelty is not in modifying field
-
-equations but in restricting ontological commitment to the present state while using M(σ) as a
-
-formal representation of generated history.
-
-
-
-6.1 The Generated Domain and the Generative Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
-
-
-
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
-
-
-
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
-
-the level sets of a geometric invariant, the cosmological time function.
-
-
-
-Definition (Generative present). For each event p, let the cosmological time be
-
-
-
-        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
-
-
-
-where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
-
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
-
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
-
-function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
-
-A.3.1).
-
-
-
-By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
-
-continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
-
-every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
-
-Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
-
-so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
+which successor’s first event the law sampled. Nor is a new domain a copy of its parent. Its first

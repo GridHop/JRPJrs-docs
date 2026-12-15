@@ -1,6 +1,12 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 69 (1,791 words)
+Part 06 of 70 (1,798 words)
+
+qualitatively identical, nothing in the system has changed; the earlier state is still a different
+
+state, because it was the system’s state at an earlier stage, and that stage is no longer present.
+
+The present world has acquired the past-tensed property of having been, at that stage, such that the
 
 system was in that state. When a system’s atoms break apart and disperse, by contrast, an
 
@@ -248,26 +254,20 @@ stage; they do not become branch domains.
 
 
 
-5.3 Postulate 5 and the Generative Minimality Principle
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+5.2.5 Lucretian Profiles Across Branching
 
 
 
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+The Lucretian account of §5.2.1 holds within each branch domain (Proposition 17.26), and Postulate 6
 
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
+fixes how the profiles of different domains relate. The universe as a whole, whose present is the
 
-of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+union of all domains’ present stages, has a Lucretian profile indexed by branch domain: the part
 
-fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
+concerning a domain’s lineage is borne by that domain’s present stage, and the profile of the whole
 
-are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
+is the totality of these parts.
 
-Within the emergent geometric regime, the generative ordering is represented by cosmological time
 
-and adds no dynamics to general relativity, which is used without modification; the “σ-generation
 
-law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
-
-of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
+Every domain’s profile covers its entire lineage, including the stages before each branching in it.

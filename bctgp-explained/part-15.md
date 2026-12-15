@@ -1,6 +1,126 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 15 of 69 (1,797 words)
+Part 15 of 70 (1,793 words)
+
+bounds both. Along a light ray the length is zero, yet emission precedes absorption and τ increases
+
+from one to the other, so the order holds even where the amount vanishes. Co-presence extends the
+
+ordering to every event. Every event on every worldline lies on some level set of cosmological time,
+
+so every event, including every event of local time, belongs with all other events of its level set
+
+to one universe-wide instant, whether or not any chain connects them. Spacelike-separated events,
+
+which no chain connects, are ranked neither way by the causal order; cosmological time places them
+
+at a shared instant, where they are co-present, or at different instants, and in neither case does
+
+it contradict the causal order. Local time cannot contradict it either, since a system’s clock
+
+orders only events on its own worldline. The causal order of events is therefore the same whether
+
+read from cosmological time or from local time. In BCTGP, no chain connects events in different
+
+branch domains, yet each event’s cosmological time is the length of the longest chain ending at it,
+
+and such chains, traced back far enough, run through the shared past; events in different domains
+
+can therefore share a value of cosmological time, and so belong to one instant of reality as a
+
+whole, without being causally connected.
+
+
+
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
+
+outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
+
+agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
+
+to the same generative stage of reality, the same instant in the present's continuous unfolding. The
+
+dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
+
+produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
+
+Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
+
+local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
+
+tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
+
+end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
+
+time are always co-present: global time is universal cosmological time, and any local time, for as
+
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
+
+equally valid as time: global time settles which events are co-present, and local time is the time
+
+each system's own physical processes run on. Time itself can be pictured as the length of a chain of
+
+events ordered by cause and effect: a clock measures the chain its own system's history follows,
+
+cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
+
+which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
+
+
+
+9.4.2 Why There Is Always a Present
+
+
+
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
+
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, comprising the present stages of all
+
+branch domains at one value of cosmological time, all currently being generated. Once the generative
 
 ontology is adopted, the universe-wide present is therefore not an additional structure appended to
 
@@ -153,185 +273,3 @@ Option (3): Treat black hole interiors and CTC-permitting solutions as requiring
 or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
 
 may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
-
-generative structure applies to the exterior region, and the interior is flagged as a domain
-
-requiring separate treatment in any future extension.
-
-
-
-CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
-
-CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
-
-global structure.
-
-
-
-Each option can be substantiated by existing results in GR. For Option (1), the empirical and
-
-theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
-
-cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
-
-generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
-
-development, would make it a consequence of the dynamics rather than an assumption, although the
-
-conjecture has inequivalent formulations that differ in the regularity required of an extension, and
-
-its strongest form, which rules out even extensions with a merely continuous metric, fails for
-
-perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
-
-Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
-
-CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
-
-precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
-
-in the same sense that thermodynamics restricts its domain to systems with well-defined state
-
-variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
-
-overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
-
-can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
-
-constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
-
-spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
-
-with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
-
-black holes formed by collapse develop apparent horizons whose exterior regions remain globally
-
-hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
-
-the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
-
-cosmological time; later level sets do not meet them, which is why those level sets are future
-
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
-
-horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
-
-every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
-
-through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
-
-globally hyperbolic development of generic initial data is expected to admit no extension whose
-
-metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
-
-weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
-
-perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
-
-therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
-
-beyond the inner horizon is physically realized, although it does not by itself establish that no
-
-continuation is possible. These three anchors ground the three-option framework in established GR
-
-results.
-
-
-
-9.6 Emergent but Law-Selecting Structures
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
-
-activate effective physical constraints. This framing positions CTGP within emergent-law physics
-
-rather than metaphysics.
-
-
-
-The key idea is that certain large-scale physical structures — while not themselves fundamental —
-
-nonetheless select which effective laws govern the system. Consider the following canonical
-
-examples:
-
-
-
-Emergent structure               | Effective law selected
-
----------------------------------+-------------------------------
-
-Fluid phase                      | Navier–Stokes equations
-
-Superconductivity (Cooper pairs) | London equations
-
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
-
-
-
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
-
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
-
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
-
-effective structure that constrains physical law at the relevant scale.
-
-
-
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
-
-may produce, through its large-scale dynamics:
-
-
-
-1. the CMB rest frame as the dynamically selected preferred frame;
-
-2. the σ ordering as the physically realized temporal ordering;
-
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
-
-   problem.
-
-
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-9.7 Branch Domains as a Branching Spacetime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
