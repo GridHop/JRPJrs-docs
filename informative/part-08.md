@@ -1,3 +1,47 @@
+Notice the qualification, though. These calculations distinguish particular coherent and incoherent implementations. They do not, by themselves, rule out every conceivable definite-order quantum circuit. The stronger result comes from the theory of quantum supermaps and quantum circuits: under specified restrictions, including a single use of each unknown operation, the quantum switch can accomplish discrimination tasks that circuits with a fixed order or a classical mixture of orders cannot accomplish with the same resources. Chiribella’s 2012 work on perfect discrimination and the 2013 paper by Chiribella, D’Ariano, Perinotti and Valiron establish results of this kind.
+So when physicists call the quantum switch causally nonseparable, they’re making a precise statement. Within the relevant operational framework, the process cannot be decomposed into a probabilistic mixture of an A-before-B process and a B-before-A process.
+That does not mean all conceivable underlying descriptions of the experiment have been ruled out.
+This distinction matters when asking whether there’s “objectively no fact” about the order. In the standard operational quantum description, the process has no definite order of the relevant operations in the sense just explained. It’s not an ordinary unknown classical variable selecting one of two process orders. But interpreting that as a statement about every possible underlying physical fact is an additional step.
+There is a useful way to see why ordinary ignorance is inadequate. Suppose the two alternatives leave distinguishable records in the environment. Let |e_BA⟩ be the environmental state associated with the A-then-B branch, and |e_AB⟩ the state associated with the B-then-A branch. The joint state becomes
+(|0⟩ ⊗ BA|ψ⟩ ⊗ |e_BA⟩ + |1⟩ ⊗ AB|ψ⟩ ⊗ |e_AB⟩)/√2.
+The interference probabilities are then
+P(±) = ½[1 ± Re(⟨BAψ|ABψ⟩⟨e_BA|e_AB⟩)].
+The additional factor,
+⟨e_BA|e_AB⟩,
+is the overlap between the environmental states associated with the two alternatives.
+If those states are identical, their overlap has magnitude one and they carry no distinguishable which-order information. The interference can remain intact.
+If the environmental states are orthogonal,
+⟨e_BA|e_AB⟩ = 0,
+they are perfectly distinguishable. The interference term disappears, leaving
+P(+) = P(−) = ½.
+That’s decoherence. The environment has become correlated with the alternative orderings, and interference in the reduced system is lost.
+Nobody has to look at the environment for this to happen. The effect depends on physical entanglement and distinguishability, not on whether a human observer learns anything.
+There is a familiar quantitative relation here from Englert’s 1996 work on interference visibility and which-way information. For two equally weighted alternatives with pure environmental marker states, define the distinguishability as
+D = √(1 − |⟨e_BA|e_AB⟩|²).
+If V denotes the normalized interference visibility, then in the ideal pure-state case,
+V = |⟨e_BA|e_AB⟩|,
+and
+V² + D² = 1.
+More generally, the complementarity relation is
+V² + D² ≤ 1.
+This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.
+It also explains why maintaining coherence becomes difficult when many environmental degrees of freedom are involved.
+Suppose the environmental state factors into N components and each component acquires a tiny amount of information distinguishing the alternatives. The total overlap is
+⟨e_BA|e_AB⟩ = ∏ₖ ⟨eₖ,BA|eₖ,AB⟩.
+If each factor is approximately 1 − ε, then
+⟨e_BA|e_AB⟩ ≈ (1 − ε)ᴺ ≈ e^(−Nε).
+Take ε = 10⁻⁶ and N = 10⁸. Then
+e^(−Nε) = e^(−100) ≈ 3.7 × 10⁻⁴⁴.
+Each environmental component carries very little distinguishing information, yet the combined effect almost completely suppresses interference.
+This is why simply saying “nobody measured the order” isn’t enough. Environmental correlations can matter even when nobody deliberately measures or collects them.
+But I would be careful about turning that into the claim that indefinite order requires absolutely no physical trace anywhere. The precise requirement is that distinguishability of the relevant alternatives must not destroy the coherence needed for the particular interference effect. Partial distinguishability can coexist with partial interference. Correlations may also be manipulated or erased under suitable conditions, and the result depends on which degrees of freedom are included and which measurements are performed.
+More importantly, the absence of a distinguishable quantum record does not logically establish the absence of every conceivable underlying fact. That’s a philosophical inference, not a consequence of the overlap equation alone.
+Consider the possibility that there really is some deeper variable O specifying which operation occurred first.
+If O is an ordinary classical variable that selects A-before-B or B-before-A and the experiment is otherwise described by the usual fixed-order processes, then the resulting process belongs to the class that causal-nonseparability tests are designed to exclude. Simply adding ignorance about O won’t reproduce the coherent quantum-switch statistics.
+But that doesn’t mean every hidden-order theory is impossible.
+A deeper theory might contain additional variables, nonclassical dynamics, or contextual relationships between the hidden description and observed results. Bohmian mechanics is an instructive comparison. In Bohmian mechanics, particles have definite trajectories, even when the wavefunction follows multiple paths and produces interference. The particle’s trajectory is not necessarily something that can be reconstructed from the ordinary quantum measurement statistics.
+One could investigate analogous trajectory-based descriptions of quantum-switch implementations, including descriptions in which a particle follows one definite route through the apparatus while the wavefunction has support on multiple routes.
+That would not automatically give us a universal hidden definite causal order for arbitrary quantum processes. It would establish something more limited: that a definite particle trajectory can coexist with operational interference between different orderings in a particular implementation.
 There is also a distinction between a hidden variable being inaccessible and being causally irrelevant.
 Suppose O is a hidden variable and R is some future measurement result. If the theory satisfies
 P(R | S, O) = P(R | S),
@@ -28,62 +72,3 @@ That is a substantial result. It means an operationally indefinite ordering of t
 The distinction isn’t merely philosophical wordplay. The effective operation A may be associated with different spacetime regions in different branches of the quantum process. Treating A as one operation localized at one fixed spacetime event would then be misleading.
 Oreshkov’s 2019 work on time-delocalized quantum subsystems and operations develops precisely this sort of idea. Paunković and Vojinović, in their 2020 paper on causal orders, quantum circuits and spacetime, discuss why it matters when interpreting experimental claims about indefinite causal order.
 The important point is that we have to specify what the supposed ordering relation is between.
-If we’re talking about effective operations acting on a quantum system, the order can be indefinite in the operational sense.
-If we’re talking about finer-grained physical interactions in a fixed spacetime, those interactions may have a definite causal organization.
-And if we’re talking about an even deeper ordering of physical reality, neither of those descriptions automatically settles whether such an ordering exists.
-So the two possibilities in the question aren’t necessarily mutually exclusive. There can be no definite operational order of A and B while a definite causal ordering exists in a finer-grained description of the apparatus.
-There’s another way to formulate the problem that doesn’t depend on photons traveling along different optical routes. It involves quantum clocks.
-Suppose two clocks, A and B, have a relative offset
-Δ = t_A − t_B.
-Let operation U_A occur when clock A reads τ_A, and operation U_B occur when clock B reads τ_B.
-Using clock A’s time coordinate, the second operation occurs at
-t_A = τ_B + Δ,
-whereas the first occurs at
-t_A = τ_A.
-The order therefore depends on the sign of
-τ_A − (τ_B + Δ).
-If the relative offset is a definite classical quantity, then for fixed intervention readings the order can be definite.
-But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ₁ and δ₂, chosen so that the operations occur in opposite orders.
-Schematically, the initial state might be
-(|f_δ₁⟩ + |f_δ₂⟩)/√2 ⊗ |ψ⟩.
-After the controlled interactions, it becomes
-(|f_δ₁⟩ ⊗ U_AU_B|ψ⟩ + |f_δ₂⟩ ⊗ U_BU_A|ψ⟩)/√2.
-Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
-Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
-P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).
-Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
-If the two offset states are orthogonal and we measure the clock in the superposition basis
-|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
-then the corresponding probabilities are
-P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
-Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
-For example, if the real part of the overlap is 0.854, then
-P(+) = ½(1 + 0.854) = 0.927.
-That numerical result is just an illustration of the formula, not a universal prediction about quantum clocks.
-There are several qualifications here. The clock states have to be defined consistently, the intervention model matters, and one must distinguish a genuine coherent measurement from merely reading out a classical clock value. The formula is an idealized two-branch model, not a general theorem covering every quantum-clock construction.
-This is relevant to quantum reference frames because different physical clocks need not supply identical descriptions of when an interaction occurs. Baumann and Lock investigated temporal localization and causality across quantum reference frames in 2026. Their analysis shows that consistent modeling of interventions across multiple clocks can require temporal delocalization, and that certain cases naturally lead to indefinite operational causal order.
-That still doesn’t mean different clocks literally create different objective histories. Nor does it prove that there’s one unique fundamental history. Those are further interpretive questions.
-It means that assuming every quantum-clock description can be reduced to one ordinary classical timeline may be too restrictive.
-Gravity makes the issue even more interesting.
-General relativity says that clocks tick at rates influenced by gravitational potential and spacetime geometry. If the source of the gravitational field is itself in a quantum superposition, one can investigate whether the relative timing of operations becomes correlated with different gravitational configurations.
-In a weak, approximately static gravitational field, the fractional proper-time difference associated with a gravitational-potential difference is approximately
-Δτ/τ ≈ ΔΦ/c².
-For a point mass M, the magnitude of the potential difference between distances r₁ and r₂ is
-|ΔΦ| = GM|1/r₁ − 1/r₂|.
-Therefore,
-|Δτ|/τ ≈ (GM/c²)|1/r₁ − 1/r₂|.
-To get an idea of the scale, imagine a 1 kg mass in a hypothetical superposition of configurations placing it 1 cm and 2 cm from a clock.
-Using
-G ≈ 6.67 × 10⁻¹¹ m³ kg⁻¹ s⁻²,
-we get
-|ΔΦ| ≈ (6.67 × 10⁻¹¹)(100 − 50)
-≈ 3.34 × 10⁻⁹ m²/s².
-Dividing by
-c² ≈ 9 × 10¹⁶ m²/s²
-gives
-|Δτ|/τ ≈ 3.7 × 10⁻²⁶.
-Over one second, the proper-time difference is therefore approximately
-|Δτ| ≈ 3.7 × 10⁻²⁶ s.
-That’s an extraordinarily small difference.
-If two operations are arranged so that their relative order depends on this gravitationally induced timing difference, the relevant timing must be controlled on a correspondingly demanding scale in this example.
-Of course, this isn’t a realistic experimental proposal. Maintaining a kilogram-scale object in the required spatial quantum superposition would be an enormous challenge, and the gravitational interaction, coherence, and clock dynamics would all have to be treated consistently.

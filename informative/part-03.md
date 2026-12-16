@@ -1,3 +1,55 @@
+You observe behavior, but that doesn’t establish the exact intention behind it.
+You observe a physical representation, but that doesn’t establish that the representation is identical to what it represents.
+You observe that a claim is widely accepted, but that doesn’t establish its truth.'"
+The deeper lesson is that the evidential support for a conclusion cannot automatically exceed what the evidence and valid reasoning actually establish.
+This doesn’t mean conclusions can never go beyond direct observation. Scientific reasoning routinely establishes things indirectly. It means that every additional inference needs appropriate justification.
+Perhaps one of the most consequential intellectual achievements isn’t discovering a new fact, but learning to recognize exactly which fact has been established, which conclusion follows from it, and which additional conclusion has not yet been earned.
+That skill doesn’t guarantee that we’ll discover the truth. It does help us avoid mistaking our interpretations, representations, and assumptions for the truth itself.
+The world does not become more or less true according to how confidently we understand it. Our responsibility is to make our understanding answer to the world—not to make the world answer to our understanding.
+
+4. Truth versus truthfulness
+
+The two principles stated in the previous section have a counterpart in communication. Whether a statement is true is fixed by reality. Whether a person conveying it is being truthful is fixed by something else: the relation between what they convey, what they believe, and what they intend. The two can come apart in every direction:
+
+\* True, and believed true: accurate and sincere.
+\* False, but believed true: sincere but mistaken.
+\* True, but believed false and conveyed in order to deceive: accurate but deceitful.
+\* False, believed false, and conveyed in order to deceive: inaccurate and deceitful.
+\* Asserted with indifference to whether it is true or false: neither sincere nor a lie, the condition Harry Frankfurt analyzed in On Bullshit (2005).
+\* Literally true but selected to create a false impression: accurate, believed, and still deceitful.
+
+Deceit requires intent. Asserting what one believes false is not deceit when no one is meant to believe it, as in irony, acting, or fiction. Lying, on the classic definition found in Augustine’s De Mendacio, depends on the speaker’s belief and intent rather than on the falsity of what is said, so a person who says something true while believing it false, in order to deceive, has lied. Law draws the line differently. Perjury generally requires that the statement actually be false, and in Bronston v. United States (1973) the U.S. Supreme Court held that a literally true answer cannot support a perjury conviction even when it may have been meant to mislead.
+
+Five matters can therefore be assessed independently, and each requires its own confirmation:
+
+\* Accuracy: whether the asserted event actually occurred.
+\* Justification: whether the speaker had sufficient evidence for the assertion when making it.
+\* Sincerity: whether the speaker expressed what they actually believed.
+\* Intent: what the speaker was trying to accomplish, including whether the conduct was deliberately deceptive.
+\* Accountability: whether the conduct and its associated intent warrant responsibility.
+
+Confirming one of these does not confirm the others. Justification in particular depends on the evidence available when the assertion was made: a later confirmation that the assertion was accurate does not supply grounds the speaker lacked.
+
+In signal-based terms, accuracy lies on reality’s side, justification is a matter of confirmation, and sincerity and intent are internal states that no one else can observe directly; they are inferred from signals such as statements, records, and conduct. Sincerity operates at two levels: about content (does the speaker believe what they say?) and about status (does the speaker present a belief as knowledge?). Presenting a mere belief as knowledge is a failure of truthfulness even when the belief itself is sincerely held.
+
+Sincerity also relies on self-knowledge, though not on it alone. A sincere assertion expresses a belief, and most beliefs are formed from signals about the world, as when one observes that the moon is full. The self-knowledge involved is usually implicit: one settles whether one believes the moon is full by looking at the moon. But it can fail in two ways. A person can sincerely misreport their own beliefs: after learning how events turned out, people often sincerely recall having expected that outcome more strongly than records of their earlier predictions show (Fischhoff & Beyth, 1975). And a person can sincerely believe, and say, “I’m not biased” while their conduct shows a systematic bias; there the report of the belief is accurate, but the belief about themselves is mistaken.
+
+A person can convey a truth while attempting to deceive, just as a person can convey a falsehood without attempting to deceive:
+
+the truth of information ≠ the truthfulness of its conveyer
+
+Confirmation matters because accuracy can occur without knowledge, sincerity can occur without accuracy, and deceit can occur without inaccuracy.
+
+5. Epistemic limits do not imply ontological indeterminacy
+
+Suppose an event occurs and leaves no surviving detectable trace. “We cannot establish whether X happened” and “There is no fact about whether X happened” are different claims.
+
+The signal-based framework keeps these apart. It allows that some truths may remain permanently inaccessible. The boundary of knowledge need not be the boundary of reality.
+
+This works both ways: inability to detect X does not establish that X does not exist, while the possibility that X exists does not justify believing that it does.
+
+Three epistemic conditions are worth distinguishing:
+
 \* Known: the observer or system has confirmed the matter with sufficient evidence.  
 \* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
 \* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
@@ -91,122 +143,4 @@ Even the reader’s memory could disappear without undoing those consequences.
 This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
 
 Under CTGP, present physical reality may bear consequences of earlier events without containing enough information to reconstruct those events.
-
-A present consequence is not necessarily a record of its cause.
-
-12. The present physical basis of future causation
-
-CTGP’s generability commitment requires the fundamental laws to determine, deterministically or probabilistically, the transition from the present state to subsequent states without independently imposed future boundary conditions, final-state conditions, or global consistency requirements spanning the whole history.
-
-CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
-
-A central principle follows within the framework:
-
-Whatever present or future effects depend on earlier events must be generated through physically instantiated present conditions and the lawful dynamics acting on them.
-
-Earlier states cannot perform new causal work after ceasing to exist.
-
-If two present states agree in every categorical physical respect, CTGP requires what comes next for each to be governed by the same laws and transition probabilities, regardless of differences in past-tensed truth profiles that have no dynamical role.
-
-This does not require observers to decode every causally relevant feature. Present physical conditions may be distributed, complex, scrambled, or computationally inaccessible.
-
-Physical causal relevance is not identical to recoverable historical information.
-
-This is a theoretical commitment of CTGP, not an independently established result about every possible fundamental theory.
-
-13. Causality is lawful dependence, not foreknowledge
-
-A cause need not know its effect.
-
-A neuron need not represent the decision in which it participates. A weather system need not contain a forecast of tomorrow’s weather. Under CTGP, the present need not contain an already existing future to generate subsequent states.
-
-Causality is lawful dependence, not foreknowledge.
-
-Predictability and causation are distinct. A process can be causally determined yet computationally unpredictable, while a reliable prediction does not necessarily cause what it predicts.
-
-Likewise, an outcome’s definiteness when realized does not establish that it existed before its realization.
-
-Three concepts must be distinguished:
-
-prewritten ≠ lawful ≠ predictable
-
-Lawfulness does not necessarily imply that outcomes are predetermined, and unpredictability does not imply absence of causal structure.
-
-CTGP allows lawful generation without an already existing future. Whether a particular generative law is deterministic or stochastic is a separate question.
-
-A completed causal sequence can be reconstructed retrospectively even when no earlier participant possessed a complete representation of its outcome.
-
-14. A complete causal history without a complete history book
-
-Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
-
-There is still a determinate fact about what happened, even if no observer can reconstruct it.
-
-The signal-based epistemology allows this distinction:
-
-\* Causal completeness does not entail epistemic completeness.  
-\* Intelligibility does not guarantee reconstructibility.  
-\* A lawful reality can be lossy in its physical records.
-
-Even where information survives, a further limitation arises: an observer modeling the universe is itself part of the universe.
-
-A perfectly complete internal model would face demanding requirements involving physical resources, self-reference, and representation of its own modeling activity. These create obstacles to obtaining a complete “view from nowhere,” although they do not alone prove that every conceivable form of complete knowledge is impossible.
-
-Reality can be determinate without furnishing observers with a complete recoverable account of its history.
-
-PART III. Agency and the Representation of the Future
-
-15. Agency does not require exemption from physics
-
-CTGP can accommodate conscious agency, where it exists, as a physically instantiated causal process rather than an extra-physical power that selects outcomes independently of physical laws.
-
-Thus:
-
-agency ≠ exemption from causality
-
-An agent can be physically constituted, influenced by earlier conditions, capable of deliberation, responsive to reasons, and causally effective.
-
-Reasoning, memories, values, emotions, interpretations, and decisions can participate in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
-
-The signal-based framework similarly allows creative thought to develop through ongoing recombination, evaluation, feedback, and modification rather than through the revelation of a fully formed idea existing beforehand.
-
-New configurations can arise through lawful physical processes.
-
-16. Memories and plans have different causal roles
-
-Under CTGP, memories and plans are presently existing physical and mental states representing events at other times.
-
-Their causal relationships differ.
-
-A memory ordinarily arises through an appropriate causal connection with an earlier experience. Its accuracy depends on correspondence with what happened, while its status as a genuine memory also depends on the relevant connection between the experience and the present memory.
-
-A plan represents a possible future and may help bring about what it represents.
-
-Thus:
-
-\* Memory: earlier experience → present representation.  
-\* Prediction: present representation → possible later correspondence.  
-\* Intention: present representation → action → possible later outcome.
-
-A forecast succeeds by accurately describing what occurs. An intention can succeed partly because it influences what occurs.
-
-This suggests a functional description of agency:
-
-An agent is a causal system whose representations of possible future states can participate in determining its subsequent behavior and outcomes.
-
-Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
-
-17. Representing alternatives does not require existing alternative futures
-
-An intelligent system can consider alternatives:
-
-“I could do A or B. If I do A, C may follow; if I do B, D may follow.”
-
-The represented alternatives exist as present informational or cognitive states. The alternative future events themselves need not exist.
-
-Therefore:
-
-possible future ≠ existing future
-
-Yet a representation of a possible future can be part of present causal reality.
 

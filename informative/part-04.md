@@ -1,3 +1,121 @@
+A present consequence is not necessarily a record of its cause.
+
+12. The present physical basis of future causation
+
+CTGP’s generability commitment requires the fundamental laws to determine, deterministically or probabilistically, the transition from the present state to subsequent states without independently imposed future boundary conditions, final-state conditions, or global consistency requirements spanning the whole history.
+
+CTGP further restricts attempts to enlarge the state space: additional dynamical variables must be physically instantiated in the present and possess appropriate dynamics.
+
+A central principle follows within the framework:
+
+Whatever present or future effects depend on earlier events must be generated through physically instantiated present conditions and the lawful dynamics acting on them.
+
+Earlier states cannot perform new causal work after ceasing to exist.
+
+If two present states agree in every categorical physical respect, CTGP requires what comes next for each to be governed by the same laws and transition probabilities, regardless of differences in past-tensed truth profiles that have no dynamical role.
+
+This does not require observers to decode every causally relevant feature. Present physical conditions may be distributed, complex, scrambled, or computationally inaccessible.
+
+Physical causal relevance is not identical to recoverable historical information.
+
+This is a theoretical commitment of CTGP, not an independently established result about every possible fundamental theory.
+
+13. Causality is lawful dependence, not foreknowledge
+
+A cause need not know its effect.
+
+A neuron need not represent the decision in which it participates. A weather system need not contain a forecast of tomorrow’s weather. Under CTGP, the present need not contain an already existing future to generate subsequent states.
+
+Causality is lawful dependence, not foreknowledge.
+
+Predictability and causation are distinct. A process can be causally determined yet computationally unpredictable, while a reliable prediction does not necessarily cause what it predicts.
+
+Likewise, an outcome’s definiteness when realized does not establish that it existed before its realization.
+
+Three concepts must be distinguished:
+
+prewritten ≠ lawful ≠ predictable
+
+Lawfulness does not necessarily imply that outcomes are predetermined, and unpredictability does not imply absence of causal structure.
+
+CTGP allows lawful generation without an already existing future. Whether a particular generative law is deterministic or stochastic is a separate question.
+
+A completed causal sequence can be reconstructed retrospectively even when no earlier participant possessed a complete representation of its outcome.
+
+14. A complete causal history without a complete history book
+
+Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
+
+There is still a determinate fact about what happened, even if no observer can reconstruct it.
+
+The signal-based epistemology allows this distinction:
+
+\* Causal completeness does not entail epistemic completeness.  
+\* Intelligibility does not guarantee reconstructibility.  
+\* A lawful reality can be lossy in its physical records.
+
+Even where information survives, a further limitation arises: an observer modeling the universe is itself part of the universe.
+
+A perfectly complete internal model would face demanding requirements involving physical resources, self-reference, and representation of its own modeling activity. These create obstacles to obtaining a complete “view from nowhere,” although they do not alone prove that every conceivable form of complete knowledge is impossible.
+
+Reality can be determinate without furnishing observers with a complete recoverable account of its history.
+
+PART III. Agency and the Representation of the Future
+
+15. Agency does not require exemption from physics
+
+CTGP can accommodate conscious agency, where it exists, as a physically instantiated causal process rather than an extra-physical power that selects outcomes independently of physical laws.
+
+Thus:
+
+agency ≠ exemption from causality
+
+An agent can be physically constituted, influenced by earlier conditions, capable of deliberation, responsive to reasons, and causally effective.
+
+Reasoning, memories, values, emotions, interpretations, and decisions can participate in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
+
+The signal-based framework similarly allows creative thought to develop through ongoing recombination, evaluation, feedback, and modification rather than through the revelation of a fully formed idea existing beforehand.
+
+New configurations can arise through lawful physical processes.
+
+16. Memories and plans have different causal roles
+
+Under CTGP, memories and plans are presently existing physical and mental states representing events at other times.
+
+Their causal relationships differ.
+
+A memory ordinarily arises through an appropriate causal connection with an earlier experience. Its accuracy depends on correspondence with what happened, while its status as a genuine memory also depends on the relevant connection between the experience and the present memory.
+
+A plan represents a possible future and may help bring about what it represents.
+
+Thus:
+
+\* Memory: earlier experience → present representation.  
+\* Prediction: present representation → possible later correspondence.  
+\* Intention: present representation → action → possible later outcome.
+
+A forecast succeeds by accurately describing what occurs. An intention can succeed partly because it influences what occurs.
+
+This suggests a functional description of agency:
+
+An agent is a causal system whose representations of possible future states can participate in determining its subsequent behavior and outcomes.
+
+Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
+
+17. Representing alternatives does not require existing alternative futures
+
+An intelligent system can consider alternatives:
+
+“I could do A or B. If I do A, C may follow; if I do B, D may follow.”
+
+The represented alternatives exist as present informational or cognitive states. The alternative future events themselves need not exist.
+
+Therefore:
+
+possible future ≠ existing future
+
+Yet a representation of a possible future can be part of present causal reality.
+
 Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
 
 The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
@@ -82,105 +200,3 @@ If each successor was the original, transitivity seems to make the two successor
 
 This is the fission problem associated with Derek Parfit.
 
-The puzzle dissolves if identity holds at a stage, as on the occasional identity view defended by André Gallois (1998). Before the division there was one person, and each successor was that person; after it, they are two, and nothing later is identical to both. Transitivity holds at every stage; what fails is the assumption that an identity holding at one stage holds at every later one.
-The case does show that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity: a successor reconstructed from a representation of the original could be just as psychologically continuous without having been the original. A division by transformation, with nothing rebuilt from a representation, leaves each successor having been the original, and no condition excluding branching is needed.
-
-The quantum no-cloning theorem prohibits perfect copying of arbitrary unknown quantum states. It does not, by itself, establish that producing functionally or psychologically similar successors is impossible.
-
-Whether such duplication could ever be technologically achieved remains unknown.
-
-Under CTGP, each successor would possess its own present physical state and causal history. Records might establish which successor underwent which procedure, and whether a successor was the original depends on whether it continued from the original by transformation or was reconstructed from a representation.
-
-Even if every distinguishing record disappeared, that would not automatically erase the historical facts.
-
-23. Transformation versus reconstruction
-
-Continuity of activity is not identical to continuity of identity.
-
-During sleep or anesthesia, conscious experience may be absent or altered while the brain’s organized physical structure remains. Temporary suppression of detectable neural activity need not imply destruction of the individual.
-
-Ordinary biological replacement involves ongoing physical organization participating in its own maintenance.
-
-Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
-
-Consider a city reconstructed elsewhere from detailed plans. The new city may closely resemble the original without thereby being numerically identical to it.
-
-Similarly, reconstructing someone’s physical and psychological organization does not automatically establish preservation of that person’s numerical identity.
-
-The distinction motivates a candidate criterion:
-
-Personal identity consists in uninterrupted causal inheritance of an embodied organization, rather than reconstruction from a representation.
-
-This is a philosophical proposal, not an established theorem of physics.
-
-If adopted, it suggests:
-
-\* Sleep and anesthesia with continuing physical organization: identity preserved.  
-\* Gradual biological replacement within an ongoing organism: identity preserved.  
-\* Gradual synthetic replacement integrated into that organization: plausibly preserved.  
-\* Scan, destruction, and reconstruction elsewhere: identity not preserved under this criterion.  
-\* Reconstruction while the original survives: two distinct individuals.  
-\* Division by transformation, with nothing rebuilt from a representation: each successor was the original; afterward they are two distinct individuals.  
-\* Copying from stored information: creation of another individual.  
-\* Gradual repair of the Ship of Theseus: plausibly preservation of the original ship.
-
-Difficult cases remain. Replacing neurons individually with functional equivalents could be understood as continuing an organization or as successive local reconstructions.
-
-Potentially relevant features include locality, temporal continuity, preservation of causal organization, and informational bottlenecks.
-
-The framework has not established which combination is decisive. It identifies the unresolved identity conditions.
-
-24. Is the identity criterion discovered or chosen?
-
-Some disagreements concern unknown empirical facts. Others concern which criteria should determine the application of a concept.
-
-Personal identity may involve both.
-
-Physics could describe a reconstruction procedure in extraordinary detail without independently settling whether its result counts as the same person.
-
-That depends partly on the theory of persistence being applied.
-
-This does not prove that identity is merely conventional. It leaves open whether reality determines a unique identity relation or whether competing criteria capture different legitimate concerns.
-
-The central conclusion is:
-
-Preserving information about an individual does not, by itself, establish preservation of that individual’s numerical identity.
-
-A theory of identity must explain what kind of continuity, if any, makes a later individual the same person.
-
-PART V. Human Duplication as a Future Technology
-
-25. Clones and duplicates
-
-A biological clone is primarily a genetic copy, not a copy of an existing person’s memories and personality.
-
-A cloned human, if reproductive cloning became feasible, would ordinarily develop from an embryo rather than emerge as an adult duplicate.
-
-Mammalian cloning has been demonstrated since Dolly the sheep’s birth in 1996, and cloned macaques were reported in 2018.
-
-Human reproductive cloning is not an established technology and raises substantial safety and ethical concerns.
-
-A duplicate possessing someone’s detailed physical and mental organization would be a much more demanding achievement.
-
-26. Why full duplication remains remote
-
-The human brain contains approximately 86 billion neurons and an estimated hundreds of trillions of synaptic connections, depending on counting methods.
-
-Reconstructing a person’s memories and cognitive organization would likely require much more than a simple wiring diagram, including relevant synaptic strengths, molecular states, and other physiological features.
-
-A complete adult fruit-fly brain connectome, involving roughly 140,000 neurons and about 50 million synapses, was published in 2024 after extensive collaborative work.
-
-Current high-resolution connectomic methods generally require invasive tissue preparation and are not suitable for nondestructively scanning a living human brain at comparable detail.
-
-A 2025 survey of 312 neuroscientists reported substantial support for the role of neuronal connectivity and synaptic strengths in long-term memory, alongside disagreement about which details are essential.
-
-Its median estimate for the possible arrival of human whole-brain emulation was approximately 2125. This represents surveyed expectations, not a validated technological forecast.
-
-27. Degrees of technological plausibility
-
-Different kinds of copying require different capabilities.
-
-\* Genetically similar humans: biologically plausible in principle; human reproductive cloning remains unestablished and unsafe.  
-\* Engineered biological traits: active areas of research, subject to major technical and ethical constraints.  
-\* Detailed human brain-structure copying: far beyond current capabilities.  
-\* Reproducing memories and personality in another brain: unknown feasibility.  

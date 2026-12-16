@@ -1,3 +1,42 @@
+Interference between these alternatives can produce operational statistics incompatible with such a mixture. This is evidence of causal nonseparability at the level of the effective operations.
+However, causal nonseparability does not, by itself, establish that every underlying physical event lacks a definite causal relationship or that spacetime itself has no definite causal structure.
+Also, the standard quantum switch does not, by itself, violate a causal inequality. Causal nonseparability and causal-inequality violation are distinct properties.
+Recent device-independent tests certify the switch's indefinite order in a different way: they add a spacelike-separated party entangled with the switch and assume relativistic causality and free interventions, a Bell-type scenario rather than a standard causal inequality (van der Lugt, Barrett, and Chiribella 2023). Photonic experiments along these lines have been reported (Richter et al. 2026; Qu et al. 2025), with loopholes still open.
+2. How a definite underlying history can coexist with operational ICO
+Consider a quantum-switch experiment implemented using a coherent superposition of different paths through physical devices.
+At the effective level, operations A and B have no single classical order that adequately describes the process.
+At the more detailed physical level, however, the apparatus consists of interactions occurring in spacetime. A theory may assign definite causal relationships to these localized interactions while retaining the quantum coherence responsible for the operational statistics.
+Vilasini and Renner (2024) established an important result: under their assumptions, implementations of indefinite-order processes in a fixed classical spacetime that respect relativistic causality admit a finer-grained description with definite, acyclic causal order.
+This demonstrates that operational indefinite order can be compatible with a finer-grained, definite causal structure under those assumptions. It does not, by itself, establish a single objectively realized event history.
+The distinction matters because an effective operation is not necessarily identical to one uniquely localized spacetime event. It may represent a transformation implemented through multiple physical interactions or delocalized quantum degrees of freedom.
+Consequently, an underlying description with definite spacetime causal relationships need not imply that the effective operations admit a classical mixture of definite orders.
+This is not the same as saying that each run behaves like an A-before-B or a B-before-A circuit, with ordinary classical probabilities. That simpler explanation fails to reproduce quantum-switch interference, even in theories where some underlying variable, such as a particle’s path, does take one route.
+3. Examples from single-outcome quantum theories
+Two existing approaches illustrate how single-outcome ontologies can accommodate quantum interference without necessarily assigning a unique classical ordering to effective operations.
+Bohmian mechanics
+In Bohmian mechanics, particles have definite trajectories, while the guiding wave propagates through coherent alternatives.
+Consider a quantum switch implemented using a massive particle whose spatial path controls whether it encounters operation A or B first. Before the paths recombine, the particle follows one actual route, but the interference observed at the output depends on the guiding wave associated with both routes.
+Bohmian mechanics reproduces the standard quantum predictions for output-position measurements under quantum equilibrium.
+Thus, a definite underlying trajectory does not make the experiment equivalent to an ordinary classical mixture of definite-order circuits.
+GRW-type collapse theories
+GRW-type collapse theories provide another approach. In the flash ontology, the realized history consists of definite spacetime events called flashes.
+For a short experiment involving a microscopic particle, spontaneous collapses are extraordinarily unlikely, so quantum-switch interference can survive essentially unchanged.
+If no collapse occurs during the coherent dynamics, the collapse dynamics does not select either effective operational-order branch as uniquely realized. In the flash ontology, the history need not contain an event identifying one of those branches as the actual one.
+This does not mean that the history establishes that neither operation came first, or that the underlying localized interactions lack definite causal relationships. It means that a definite history of flashes need not determine a unique classical ordering of the effective operations.
+These examples distinguish definite realized events from definite classical orderings of effective operations. They illustrate possible single-outcome accounts, while a fully satisfactory relativistic implementation remains a further theoretical requirement.
+4. What a single-outcome theory must demonstrate
+Merely postulating one realized history is insufficient. A satisfactory theory must provide a consistent physical account of:
+How the underlying events and interactions are realized.
+How quantum coherence between alternative operational orders is preserved.
+How the observed interference and causal-nonseparability statistics arise.
+How the account remains consistent with relevant relativistic constraints and operational no-signaling.
+Why changing the effective description or quantum reference frame does not change which underlying history actually occurred.
+These are substantive mathematical and physical requirements, not automatic consequences of single-outcome realism.
+A definite history also need not mean that every pair of events is temporally ordered. In relativity, spacelike-separated events need not have an invariant before-and-after ordering. A history can be definite without possessing one universal total ordering of all events.
+5. What remains unresolved
+Experiments support operational ICO in engineered quantum systems, but they do not establish that fundamentally indefinite spacetime causal order occurs naturally.
+Nor do they establish that a definite underlying history is impossible.
+Some interpretations and models permit definite underlying events or causal structures; others treat indefinite order as more fundamental. Determining which description, if any, reflects the ultimate ontology requires additional theoretical assumptions and potentially new empirical tests.
 In particular, demonstrating that a fixed-spacetime implementation reproduces quantum-switch statistics is not equivalent to constructing a complete, relativistically consistent, single-outcome theory of all quantum phenomena.
 6. Bell’s theorem and Frauchiger–Renner
 Bell’s theorem rules out Bell-local explanations of certain quantum correlations under specified assumptions; it does not rule out every definite underlying event history. Nonlocal realist theories remain possible, although their compatibility with relativistic requirements raises additional challenges.
@@ -40,47 +79,3 @@ The minus outcome occurs with certainty. If A and B commute instead, the plus ou
 This is not something an ordinary classical random choice between the two orders reproduces. If the control is an incoherent mixture of |0⟩ and |1⟩, measuring it in the |±⟩ basis gives
 P(+) = P(−) = ½.
 If both branches instead perform the same operation sequence coherently, the control remains |+⟩, giving P(−) = 0.
-Notice the qualification, though. These calculations distinguish particular coherent and incoherent implementations. They do not, by themselves, rule out every conceivable definite-order quantum circuit. The stronger result comes from the theory of quantum supermaps and quantum circuits: under specified restrictions, including a single use of each unknown operation, the quantum switch can accomplish discrimination tasks that circuits with a fixed order or a classical mixture of orders cannot accomplish with the same resources. Chiribella’s 2012 work on perfect discrimination and the 2013 paper by Chiribella, D’Ariano, Perinotti and Valiron establish results of this kind.
-So when physicists call the quantum switch causally nonseparable, they’re making a precise statement. Within the relevant operational framework, the process cannot be decomposed into a probabilistic mixture of an A-before-B process and a B-before-A process.
-That does not mean all conceivable underlying descriptions of the experiment have been ruled out.
-This distinction matters when asking whether there’s “objectively no fact” about the order. In the standard operational quantum description, the process has no definite order of the relevant operations in the sense just explained. It’s not an ordinary unknown classical variable selecting one of two process orders. But interpreting that as a statement about every possible underlying physical fact is an additional step.
-There is a useful way to see why ordinary ignorance is inadequate. Suppose the two alternatives leave distinguishable records in the environment. Let |e_BA⟩ be the environmental state associated with the A-then-B branch, and |e_AB⟩ the state associated with the B-then-A branch. The joint state becomes
-(|0⟩ ⊗ BA|ψ⟩ ⊗ |e_BA⟩ + |1⟩ ⊗ AB|ψ⟩ ⊗ |e_AB⟩)/√2.
-The interference probabilities are then
-P(±) = ½[1 ± Re(⟨BAψ|ABψ⟩⟨e_BA|e_AB⟩)].
-The additional factor,
-⟨e_BA|e_AB⟩,
-is the overlap between the environmental states associated with the two alternatives.
-If those states are identical, their overlap has magnitude one and they carry no distinguishable which-order information. The interference can remain intact.
-If the environmental states are orthogonal,
-⟨e_BA|e_AB⟩ = 0,
-they are perfectly distinguishable. The interference term disappears, leaving
-P(+) = P(−) = ½.
-That’s decoherence. The environment has become correlated with the alternative orderings, and interference in the reduced system is lost.
-Nobody has to look at the environment for this to happen. The effect depends on physical entanglement and distinguishability, not on whether a human observer learns anything.
-There is a familiar quantitative relation here from Englert’s 1996 work on interference visibility and which-way information. For two equally weighted alternatives with pure environmental marker states, define the distinguishability as
-D = √(1 − |⟨e_BA|e_AB⟩|²).
-If V denotes the normalized interference visibility, then in the ideal pure-state case,
-V = |⟨e_BA|e_AB⟩|,
-and
-V² + D² = 1.
-More generally, the complementarity relation is
-V² + D² ≤ 1.
-This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.
-It also explains why maintaining coherence becomes difficult when many environmental degrees of freedom are involved.
-Suppose the environmental state factors into N components and each component acquires a tiny amount of information distinguishing the alternatives. The total overlap is
-⟨e_BA|e_AB⟩ = ∏ₖ ⟨eₖ,BA|eₖ,AB⟩.
-If each factor is approximately 1 − ε, then
-⟨e_BA|e_AB⟩ ≈ (1 − ε)ᴺ ≈ e^(−Nε).
-Take ε = 10⁻⁶ and N = 10⁸. Then
-e^(−Nε) = e^(−100) ≈ 3.7 × 10⁻⁴⁴.
-Each environmental component carries very little distinguishing information, yet the combined effect almost completely suppresses interference.
-This is why simply saying “nobody measured the order” isn’t enough. Environmental correlations can matter even when nobody deliberately measures or collects them.
-But I would be careful about turning that into the claim that indefinite order requires absolutely no physical trace anywhere. The precise requirement is that distinguishability of the relevant alternatives must not destroy the coherence needed for the particular interference effect. Partial distinguishability can coexist with partial interference. Correlations may also be manipulated or erased under suitable conditions, and the result depends on which degrees of freedom are included and which measurements are performed.
-More importantly, the absence of a distinguishable quantum record does not logically establish the absence of every conceivable underlying fact. That’s a philosophical inference, not a consequence of the overlap equation alone.
-Consider the possibility that there really is some deeper variable O specifying which operation occurred first.
-If O is an ordinary classical variable that selects A-before-B or B-before-A and the experiment is otherwise described by the usual fixed-order processes, then the resulting process belongs to the class that causal-nonseparability tests are designed to exclude. Simply adding ignorance about O won’t reproduce the coherent quantum-switch statistics.
-But that doesn’t mean every hidden-order theory is impossible.
-A deeper theory might contain additional variables, nonclassical dynamics, or contextual relationships between the hidden description and observed results. Bohmian mechanics is an instructive comparison. In Bohmian mechanics, particles have definite trajectories, even when the wavefunction follows multiple paths and produces interference. The particle’s trajectory is not necessarily something that can be reconstructed from the ordinary quantum measurement statistics.
-One could investigate analogous trajectory-based descriptions of quantum-switch implementations, including descriptions in which a particle follows one definite route through the apparatus while the wavefunction has support on multiple routes.
-That would not automatically give us a universal hidden definite causal order for arbitrary quantum processes. It would establish something more limited: that a definite particle trajectory can coexist with operational interference between different orderings in a particular implementation.

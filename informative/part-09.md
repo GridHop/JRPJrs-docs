@@ -1,3 +1,62 @@
+If we’re talking about effective operations acting on a quantum system, the order can be indefinite in the operational sense.
+If we’re talking about finer-grained physical interactions in a fixed spacetime, those interactions may have a definite causal organization.
+And if we’re talking about an even deeper ordering of physical reality, neither of those descriptions automatically settles whether such an ordering exists.
+So the two possibilities in the question aren’t necessarily mutually exclusive. There can be no definite operational order of A and B while a definite causal ordering exists in a finer-grained description of the apparatus.
+There’s another way to formulate the problem that doesn’t depend on photons traveling along different optical routes. It involves quantum clocks.
+Suppose two clocks, A and B, have a relative offset
+Δ = t_A − t_B.
+Let operation U_A occur when clock A reads τ_A, and operation U_B occur when clock B reads τ_B.
+Using clock A’s time coordinate, the second operation occurs at
+t_A = τ_B + Δ,
+whereas the first occurs at
+t_A = τ_A.
+The order therefore depends on the sign of
+τ_A − (τ_B + Δ).
+If the relative offset is a definite classical quantity, then for fixed intervention readings the order can be definite.
+But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ₁ and δ₂, chosen so that the operations occur in opposite orders.
+Schematically, the initial state might be
+(|f_δ₁⟩ + |f_δ₂⟩)/√2 ⊗ |ψ⟩.
+After the controlled interactions, it becomes
+(|f_δ₁⟩ ⊗ U_AU_B|ψ⟩ + |f_δ₂⟩ ⊗ U_BU_A|ψ⟩)/√2.
+Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
+Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
+P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).
+Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
+If the two offset states are orthogonal and we measure the clock in the superposition basis
+|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
+then the corresponding probabilities are
+P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
+Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
+For example, if the real part of the overlap is 0.854, then
+P(+) = ½(1 + 0.854) = 0.927.
+That numerical result is just an illustration of the formula, not a universal prediction about quantum clocks.
+There are several qualifications here. The clock states have to be defined consistently, the intervention model matters, and one must distinguish a genuine coherent measurement from merely reading out a classical clock value. The formula is an idealized two-branch model, not a general theorem covering every quantum-clock construction.
+This is relevant to quantum reference frames because different physical clocks need not supply identical descriptions of when an interaction occurs. Baumann and Lock investigated temporal localization and causality across quantum reference frames in 2026. Their analysis shows that consistent modeling of interventions across multiple clocks can require temporal delocalization, and that certain cases naturally lead to indefinite operational causal order.
+That still doesn’t mean different clocks literally create different objective histories. Nor does it prove that there’s one unique fundamental history. Those are further interpretive questions.
+It means that assuming every quantum-clock description can be reduced to one ordinary classical timeline may be too restrictive.
+Gravity makes the issue even more interesting.
+General relativity says that clocks tick at rates influenced by gravitational potential and spacetime geometry. If the source of the gravitational field is itself in a quantum superposition, one can investigate whether the relative timing of operations becomes correlated with different gravitational configurations.
+In a weak, approximately static gravitational field, the fractional proper-time difference associated with a gravitational-potential difference is approximately
+Δτ/τ ≈ ΔΦ/c².
+For a point mass M, the magnitude of the potential difference between distances r₁ and r₂ is
+|ΔΦ| = GM|1/r₁ − 1/r₂|.
+Therefore,
+|Δτ|/τ ≈ (GM/c²)|1/r₁ − 1/r₂|.
+To get an idea of the scale, imagine a 1 kg mass in a hypothetical superposition of configurations placing it 1 cm and 2 cm from a clock.
+Using
+G ≈ 6.67 × 10⁻¹¹ m³ kg⁻¹ s⁻²,
+we get
+|ΔΦ| ≈ (6.67 × 10⁻¹¹)(100 − 50)
+≈ 3.34 × 10⁻⁹ m²/s².
+Dividing by
+c² ≈ 9 × 10¹⁶ m²/s²
+gives
+|Δτ|/τ ≈ 3.7 × 10⁻²⁶.
+Over one second, the proper-time difference is therefore approximately
+|Δτ| ≈ 3.7 × 10⁻²⁶ s.
+That’s an extraordinarily small difference.
+If two operations are arranged so that their relative order depends on this gravitationally induced timing difference, the relevant timing must be controlled on a correspondingly demanding scale in this example.
+Of course, this isn’t a realistic experimental proposal. Maintaining a kilogram-scale object in the required spatial quantum superposition would be an enormous challenge, and the gravitational interaction, coherence, and clock dynamics would all have to be treated consistently.
 The calculation illustrates the difficulty of producing a gravitationally controlled change of operation order. It does not establish that nature cannot produce such effects or that every gravitational quantum-switch proposal requires exactly this timing precision.
 Environmental decoherence is one major obstacle.
 Joos and other researchers have studied how scattering by environmental particles and radiation can suppress coherence between spatially separated states. In simplified models, the off-diagonal coherence can decay approximately as
@@ -35,28 +94,3 @@ If that turned out to be correct at the level of fundamental spacetime structure
 But it wouldn’t necessarily mean that time doesn’t exist, that ordinary causality is an illusion, or that every event in the universe lacks a definite temporal relationship. A theory could have indefinite order in some circumstances while retaining well-defined causal relations in others.
 Another possibility is that operationally indefinite order emerges from a deeper physical description with definite ordering. That ordering might be expressed through finer-grained spacetime events, additional physical variables, or some structure not directly represented by the operational process.
 Such a theory would have to reproduce the observed interference and causal-correlation statistics. It couldn’t simply replace the quantum switch with an ordinary random choice between A-before-B and B-before-A.
-A third possibility is that our question about which operation “really happened first” isn’t well defined independently of the physical description being used. In that case, the problem may not be that a fact is hidden, but that we’re trying to assign a single ordering relation to objects that don’t possess one in the relevant theory.
-There is also an important distinction between temporal order and causal order. Special relativity already tells us that the chronological order of spacelike-separated events can depend on the reference frame, while their causal relationship remains constrained by the light-cone structure. Quantum indefinite causal order is not simply another name for relativity of simultaneity.
-And none of these results, by themselves, settles the philosophical debate between presentism and eternalism. A definite causal structure does not establish that only the present exists, just as an indefinite operational causal structure does not establish that past, present and future all exist equally.
-One could also consider a generative view of time in which physical reality has one realized history, produced through successive stages, while certain quantum operations lack a definite ordering at the operational level. That is a possible interpretive program, not an experimentally established conclusion. It would need to specify the underlying dynamics and show that they reproduce the relevant quantum predictions.
-This is close to the distinction between the physical state of a system and the truth of propositions about its history.
-Suppose a particular event happened but left no recoverable record. The fact that nobody could reconstruct it would not logically imply that it never happened or that there was no fact about it.
-Conversely, the mere logical possibility of such a hidden fact does not give us evidence that it exists.
-Those two points are easy to confuse when discussing quantum mechanics.
-The experiments tell us something definite about which operational descriptions fail. They do not automatically provide a complete ontology of time.
-So my answer would be that the two alternatives in the question are not necessarily exhaustive, and they aren’t always mutually exclusive.
-For the effective operations in a quantum switch, the process can be causally nonseparable. An ordinary classical mixture of definite operation orders is not an adequate explanation of its statistics.
-For the finer-grained interactions in the laboratory, a definite spacetime causal ordering can still exist.
-For a proposed deeper ordering of reality, the answer depends on the theory. Some possible underlying descriptions may preserve definite facts about trajectories or events; others may not. Whether those descriptions make distinct empirical predictions is a separate question.
-And for genuinely quantum spacetime, we don’t yet have the experimental evidence needed to decide whether fundamental causal order must be indefinite.
-What I wouldn’t conclude is that the absence of an operationally definite order proves there is no objective fact about any deeper ordering. Nor would I conclude that a definite underlying order must exist simply because ordinary experience presents events as happening successively.
-The strongest conclusion currently justified is narrower but still remarkable: quantum theory permits experimentally supported processes whose effective causal ordering cannot be reduced to an ordinary classical choice between two definite orders, even though known laboratory realizations can be understood within a finer-grained, definitely ordered spacetime description.
-Whether nature ever produces fundamentally indefinite spacetime causal order, and what that would mean for the ontology of time, remains open.
-
-Does "experiencing backwards (T1→T0)"="one's experiences reverse-propagate, one is 'passenger of experience' "observing 'already present-in-own-brain info'" via the 'outcome' arrives before the 'prediction', making authorship/evaluation impossible"?
-
-If "experiencing backwards (T1→T0)" means that conscious experience itself traverses an already-existing sequence of brain states in reverse order, then outcomes would indeed be encountered before predictions, conclusions before inferences, and answers before questions. In that sense, the experiencer would not be generating those outcomes within their experienced direction of time. They would encounter informational states that are already present in the brain state being traversed.
-However, saying that the experiencer is "observing already-present-in-own-brain information" may be too strong. Observation, evaluation, interpretation, deduction, and judgment are themselves cognitive processes. Under a strict reversal, those processes would not be experienced as constructive activities. The subject would not first receive information and then actively work on it. Rather, each instant would simply contain whatever conscious (if the "experiencing backwards (T1→T0)" setup even enables being conscious) content belongs to that instant's brain state.
-Likewise, saying that the outcome arrives before the prediction is broadly correct, but the reverse experiencer may not even experience these as an "outcome" and a "prediction." Those labels arise from relating multiple states across time. The reverse experiencer may lack access to the temporal organization needed to identify one state as the result of another.
-For the same reason, authorship would not merely become difficult; the ordinary experience of authorship could disappear altogether. Authorship normally involves experiencing oneself as contributing to the production of later states. In a reversed experiential sequence, later states are encountered first. The subject would not experience themselves as bringing them about.
-The same applies to evaluation. Evaluation is not simply hidden behind the outcome; evaluation itself is one of the states being traversed. The reverse experiencer would not necessarily experience evaluation as an activity occurring. They would merely pass through states that, from a forward-time description, correspond to stages of an evaluation process.
