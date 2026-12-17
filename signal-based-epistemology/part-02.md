@@ -1,6 +1,16 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 15 (1,792 words)
+Part 02 of 17 (1,795 words)
+
+compared. Convergence across independent channels increases reliability without requiring absolute
+
+certainty.
+
+
+
+3. Coherence and constraint
+
+
 
 Interpretations are evaluated based on their consistency with other well-supported interpretations
 
@@ -457,5 +467,3 @@ This leads to a key clarification:
 
 
 Scientific authority enables participation in the process, but does not guarantee truth.
-
-Historically, even highly respected scientists have advanced incorrect ideas. What corrects these

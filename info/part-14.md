@@ -1,6 +1,24 @@
 # Info
 
-Part 14 of 24 (1,793 words)
+Part 14 of 24 (1,784 words)
+
+• erasure of the person’s humanity
+
+
+
+This is why people sometimes say things like:
+
+
+
+• “I hate what you’ve become.”
+
+• “I hate you when you do this—but I still want you alive, safe, and better.”
+
+
+
+Clumsy language, but pointing at a real psychological state.
+
+
 
 1. The key fault line: person vs pattern
 
@@ -549,17 +567,3 @@ effect. Here’s why:
    could ignore conventional laws and directly impose gravitational pull without needing a massive
 
    object at the destination.
-
-4. Instantaneous or Gradual Effect – Depending on how precise the control is, the user could make
-
-   the pull immediate or gradual, affecting objects based on their mass, resistance, or other
-
-   factors.
-
-
-
-So, under the assumption that “gravity manipulation” can be applied in an unlimited manner, then
-
-yes, the described effect is completely possible.
-
-

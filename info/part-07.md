@@ -1,6 +1,14 @@
 # Info
 
-Part 07 of 24 (1,797 words)
+Part 07 of 24 (1,786 words)
+
+Organization – interactions are structured, not random
+
+
+
+Whole-level properties – the whole has behaviors that are not properties of any single part alone
+
+
 
 If any one of these fails, we do not call the thing a system.
 
@@ -707,17 +715,3 @@ Calling most everyday “knowledge” operational trust that usually works agree
 of testimony on one point: most of what anyone believes rests on other people’s reports rather than
 
 on personal checks. It parts ways on what to call that. Many accounts of testimony count a reliable
-
-report as knowledge of what it reports; the framework counts it as trust, and the reported claim
-
-becomes knowledge only once it is confirmed.
-
-
-
-3) Explanation as compression
-
-
-
-This isn’t just “communication is important”—it’s:
-
-

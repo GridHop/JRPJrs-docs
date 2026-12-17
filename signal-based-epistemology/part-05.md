@@ -1,6 +1,8 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 15 (1,798 words)
+Part 05 of 17 (1,785 words)
+
+focus sharpens further registering of that source, picking up finer detail and fainter signals, and
 
 the sharpened registering in turn shapes what is observed. Observing always yields at least one
 
@@ -170,7 +172,11 @@ when it registers with awareness. "Pattern matching" denotes the comparison of a
 
 with a held pattern, with or without awareness, and "recognition" denotes pattern matching that
 
-reaches awareness.
+reaches awareness. For a person or other animal, "system" denotes the whole individual, brain and
+
+body together (Section 10.4), not the brain alone; "the brain" is used where only its physical
+
+processing is meant.
 
 
 
@@ -200,7 +206,7 @@ interpretation of those impulses. The same holds for every sense. Light does not
 
 brain, and neither does warmth, pressure, or any other experienced quality. What arrives is signal,
 
-and what is experienced is the system's interpretation of it.
+and what the person experiences is the brain's interpretation of it.
 
 
 
@@ -321,13 +327,3 @@ only with what arrives. A cataract clouds the lens of the eye, so the signals th
 less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
 
 at its edges; hearing loss removes ranges of frequency; and a complete spinal cord injury stops
-
-signals from the parts of the body below the injury from reaching the brain at all. In each case the
-
-brain's interpreting may be working normally on signals that are lacking.
-
-
-
-On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
-
-pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are

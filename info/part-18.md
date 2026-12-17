@@ -1,6 +1,18 @@
 # Info
 
-Part 18 of 24 (1,789 words)
+Part 18 of 24 (1,788 words)
+
+ongoing, distributed control process rather than separate stages: The brain integrates sensory info,
+
+memories, emotions, and goals to form intentions (that’s will - the internal commitment to do
+
+something without immediate outside force pushing it). Volition involves evaluating options, picking
+
+one, and turning that intention into actual movement or speech through areas like the prefrontal
+
+cortex and motor pathways (with selection/execution outcomes looping back to inform ongoing
+
+computation/evaluation). Self-agency is the feeling and function of being the author of your
 
 actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a
 
@@ -10,39 +22,41 @@ sense of control and a feedback loop for adjusting on the fly.
 
 Even though everything here is caused by prior brain states, biology, memories, and limits on what
 
-we know, agency still feels genuine because your actions come from internal computation and self-
+we know, agency still feels genuine because your actions come from internal computation and
 
-referential processing rather than just straight stimulus-response. It’s like the system generates
+self-referential processing rather than just straight stimulus-response. It’s like the system
 
-directives through its own ongoing internal dynamics instead of being a puppet. This fits best with
+generates directives through its own ongoing internal dynamics instead of being a puppet. This
 
-“compatibilism: free will exists when you act according to your own internal decision-making, even
+fits best with “compatibilism: free will exists when you act according to your own internal
 
-if that system has causes behind it”. We don’t directly “see” our will but infer it from internal
+decision-making, even if that system has causes behind it”. We don’t directly “see” our will; we
 
-cues and results. Decisions unfold only in the present moment, and predictive brain mechanisms help
+form our intentions, and internal cues and results show how they’re playing out. Decisions unfold
 
-assemble thoughts. The “guiding, self-directed part” isn’t an extra ingredient on top of physics -
+only in the present moment, and predictive brain mechanisms help assemble thoughts. The “guiding,
 
-it’s the integrative architecture itself acting as a real causal handle. On an interventionist
+self-directed part” isn’t an extra ingredient on top of physics - it’s the integrative
 
-reading of higher-level causation, interventions at the level of intentions can track organizational
+architecture itself acting as a real causal handle. On an interventionist reading of higher-level
 
-structure that is not well described by isolating individual neurons, because the higher-level
+causation, interventions at the level of intentions can track organizational structure that is not
 
-organization constrains and stabilizes which lower-level trajectories are realized. That’s the work
+well described by isolating individual neurons, because the higher-level organization constrains
 
-the emergent layer is doing - no mystery spark required. So, self-agency can work as an emergent
+and stabilizes which lower-level trajectories are realized. That’s the work the emergent layer is
 
-layer in thought formation - it arises from earlier causes but then operates as a causal factor at
+doing - no mystery spark required. So, self-agency can work as an emergent layer in thought
 
-its own level, influencing what comes next. Volition acts as a selection-and-initiation process
+formation - it arises from earlier causes but then operates as a causal factor at its own level,
 
-embedded right in the causal chain, volition being both an effect of what came before and a cause
+influencing what comes next. Volition acts as a selection-and-initiation process embedded right in
 
-shaping future outcomes. This keeps things mechanistic without needing absolute freedom, while
+the causal chain, volition being both an effect of what came before and a cause shaping future
 
-leaving room for the brain’s integrated, anticipatory nature to generate real influence from within.
+outcomes. This keeps things mechanistic without needing absolute freedom, while leaving room for
+
+the brain’s integrated, anticipatory nature to generate real influence from within.
 
 
 
@@ -611,43 +625,5 @@ not necessarily its ultimate nature, but rather whether it enables:
 
 
 • Can it learn from feedback, reasons, or norms?
-
-
-
-If these capacities are present to a sufficient degree, accountability may be justified even if
-
-consciousness itself remains only partially understood.
-
-
-
-Your sports analogy fits here too.
-
-
-
-A child need not understand:
-
-
-
-• neurons,
-
-• qualia,
-
-• the neural correlates of consciousness,
-
-• the metaphysics of mind,
-
-
-
-to be accountable for intentionally breaking a rule during a game.
-
-
-
-Similarly, humanity may not fully understand consciousness yet still possess enough understanding of
-
-these relevant capacities for accountability to apply.
-
-
-
-So one possible answer to your question is:
 
 

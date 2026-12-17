@@ -1,6 +1,20 @@
 # Info
 
-Part 22 of 24 (1,792 words)
+Part 22 of 24 (1,798 words)
+
+The physical present Σ_σ advances irreversibly, and any conscious process at Σ_σ is part of that
+
+irreversible advance. In a digital AI, the “present” of the simulation can be halted while the
+
+underlying hardware is paused, revealing that the simulated present is not ontologically tied to the
+
+physical present of the universe.
+
+
+
+Thus, the AI’s sense of temporal passage would be represented rather than guaranteed by an
+
+uninterrupted process. The AI’s subjective continuity is a cleverly maintained internal model; the
 
 physical substrate that runs the model is itself part of the universe’s becoming, and whether its
 
@@ -371,23 +385,3 @@ after the Big Bang, there was no solar system in which life could arise. Even af
 formed, Earth likely remained lifeless for several hundred million years before conditions became
 
 suitable and life emerged, with the earliest evidence of life dating to at least about 3.5–3.8
-
-billion years ago.
-
-
-
-Would quantum physics still be a structure and behavior of the physical and natural world if mind,
-
-imagination, and consciousness never exist/existed?
-
-
-
-According to mainstream physics, yes. Quantum physics is currently understood as describing the
-
-behavior of physical systems rather than depending on the existence of minds, imagination, or
-
-consciousness. Under that view, stars, atoms, radiation, and quantum processes would still occur
-
-even in a universe that never contained conscious beings.
-
-

@@ -1,6 +1,26 @@
 # Info
 
-Part 24 of 24 (1,367 words)
+Part 24 of 24 (1,440 words)
+
+“experience without any raw what-it-is-likeness”, however, “observation & deliberative evaluation”
+
+capabilities intact, does the brain still have consciousness?
+
+
+
+I believe that “deliberative evaluation is part of what makes consciousness ‘consciousness’” even if
+
+such deliberative evaluation is most minimal/limited. Is deliberative evaluation part of what makes
+
+consciousness “consciousness” under your view?
+
+
+
+Do dust mites have DNA, and are dust mites capable of deliberative evaluation?
+
+
+
+If independent consciousness can emerge/arise from/“due to” representations/simulations, would that
 
 mean independent consciousness can emerge/arise from/“due to” one’s imaginings? Imaginings don’t
 

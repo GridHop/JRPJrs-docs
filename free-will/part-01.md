@@ -1,6 +1,6 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 3 (1,788 words)
+Part 01 of 3 (1,791 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
@@ -278,11 +278,11 @@ failure of the self-monitoring that normally marks self-generated activity as on
 
 Blakemore, & Wolpert, 2000). Conversely, electrical stimulation of the parietal cortex during awake
 
-brain surgery has produced a felt intention and desire to move that patients reported as their own
+brain surgery has produced a felt urge to move that patients reported as their own intention and
 
-(Desmurget et al., 2009). The felt sense of authorship is therefore evidence of functional
+desire to move (Desmurget et al., 2009). The felt sense of authorship is therefore evidence of
 
-authorship, not a guarantee of it. What grounds agency on this account is the functional
+functional authorship, not a guarantee of it. What grounds agency on this account is the functional
 
 organization, not the feeling that usually accompanies it.
 

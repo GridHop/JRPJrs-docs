@@ -1,6 +1,14 @@
 # Info
 
-Part 16 of 24 (1,797 words)
+Part 16 of 24 (1,786 words)
+
+requires autonomous control over one’s actions and adaptations. From a cognitive perspective, this
+
+means building internal models of the self and world for regulation, much like how feedback loops in
+
+engineering or biology enable self-correction. An interesting conclusion here is that autonomy
+
+flourishes through trial-and-error: observing effects, refining approaches, and learning from
 
 outcomes. In evolutionary terms, this helps explain why living beings persist and adapt without
 
@@ -603,19 +611,3 @@ A helpful way to visualize it
 Imagine physics as the rules of a game engine.
 
 
-
-Different players can tell very different stories about what the characters “really are,” yet the
-
-same engine runs all of them. The gameplay outcomes stay identical even if the narrative
-
-explanations differ.
-
-
-
-That’s essentially the situation: relativity restricts the engine, not the number of narratives
-
-built on top of it.
-
-
-
-“If a never-been-observed something fits all known mathematical & observational constraints & has

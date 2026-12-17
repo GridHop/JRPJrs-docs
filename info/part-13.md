@@ -1,6 +1,24 @@
 # Info
 
-Part 13 of 24 (1,796 words)
+Part 13 of 24 (1,797 words)
+
+• continuity
+
+• personal history
+
+
+
+Your sense of “I am still me” exists because:
+
+
+
+• your brain keeps re-landing in similar classical states
+
+• memories are redundantly encoded
+
+• noise washes out microscopic differences
+
+
 
 You are not a delicate quantum snowflake.
 
@@ -316,13 +334,15 @@ causal revelation but active invention.
 
 
 
-This doesn’t contradict the mediated nature of mental access—all origination is still inferred from
+This doesn’t contradict the mediated nature of mental access—all origination still takes place
 
-signals, not directly observed. You interpret the emerging character idea in real-time, without
+through signals and isn’t directly observed. You aren’t inferring the emerging character idea;
 
-infallible transparency, which is why revisions often happen: what starts as one concept evolves as
+you’re forming it in real time, without infallible transparency into the process that forms it,
 
-you volitionally tweak the signals.
+which is why revisions often happen: what starts as one concept evolves as you volitionally tweak
+
+the signals.
 
 
 
@@ -611,21 +631,3 @@ But it does not include:
 • desire for revenge
 
 • pleasure in suffering
-
-• erasure of the person’s humanity
-
-
-
-This is why people sometimes say things like:
-
-
-
-• “I hate what you’ve become.”
-
-• “I hate you when you do this—but I still want you alive, safe, and better.”
-
-
-
-Clumsy language, but pointing at a real psychological state.
-
-

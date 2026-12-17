@@ -1,6 +1,16 @@
 # Info
 
-Part 06 of 24 (1,798 words)
+Part 06 of 24 (1,800 words)
+
+practically required for humanity as a species to thrive, build civilizations, and face large-scale
+
+challenges.
+
+
+
+1. What if all humans suddenly refused to explain anything?
+
+
 
 Chaos in relationships: Arguments would never resolve—people would only assert and never clarify.
 
@@ -569,13 +579,5 @@ Distinguishability – components are not identical or interchangeable in role
 
 
 Interaction – components causally affect one another
-
-
-
-Organization – interactions are structured, not random
-
-
-
-Whole-level properties – the whole has behaviors that are not properties of any single part alone
 
 

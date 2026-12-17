@@ -1,6 +1,18 @@
 # Info
 
-Part 21 of 24 (1,785 words)
+Part 21 of 24 (1,796 words)
+
+properties, which can be encoded and simulated, and intrinsic properties, which are not fixed by
+
+that structure. The latter are identified as the vehicle of qualia. What follows is a claim about
+
+level of description rather than about substrate: the represented structure, the sequence of
+
+symbolic states a computation implements, is an abstractum, and an abstractum is not a locus of
+
+experience. This leaves entirely open what the physical system carrying out the computation may
+
+instantiate on its own account. This argument does not require physics to be continuous; it requires
 
 only that computation be representational, which is constitutive of what computation is.
 
@@ -341,17 +353,3 @@ uninterrupted underlying process in the actual, law-governed generation of the u
 Ontology ties the flow of experience to the real generation of spacetime hypersurfaces. There is no
 
 “pause” in that generation—the universe’s generation does not stop because a clock stops ticking.
-
-The physical present Σ_σ advances irreversibly, and any conscious process at Σ_σ is part of that
-
-irreversible advance. In a digital AI, the “present” of the simulation can be halted while the
-
-underlying hardware is paused, revealing that the simulated present is not ontologically tied to the
-
-physical present of the universe.
-
-
-
-Thus, the AI’s sense of temporal passage would be represented rather than guaranteed by an
-
-uninterrupted process. The AI’s subjective continuity is a cleverly maintained internal model; the

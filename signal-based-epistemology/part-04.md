@@ -1,6 +1,8 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 15 (1,799 words)
+Part 04 of 17 (1,800 words)
+
+true. On eternalist views, on which earlier, present, and later events are all real (Sider, 2001),
 
 and on growing-block views, on which earlier and present events are real but later ones are not
 
@@ -387,5 +389,3 @@ at all remains disputed; the chain does not depend on the answer.
 
 
 Observing is directed awareness: awareness turned toward something. Once awareness is directed,
-
-focus sharpens further registering of that source, picking up finer detail and fainter signals, and

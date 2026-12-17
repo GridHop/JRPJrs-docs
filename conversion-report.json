@@ -6,10 +6,10 @@
       "title": "Signal-Based Epistemology — Explained",
       "slug": "signal-based-epistemology",
       "source_filename": "Signal-Based_Epistemology_-_SBE_-_Explained.docx",
-      "source_paragraphs": 4980,
-      "published_paragraphs": 4980,
-      "words": 26714,
-      "parts": 15
+      "source_paragraphs": 5169,
+      "published_paragraphs": 5169,
+      "words": 28866,
+      "parts": 17
     },
     {
       "title": "Cosmic-Time Generative Presentism (CTGP) — Explained",
@@ -35,16 +35,16 @@
       "source_filename": "Free_Will_-_Humans_Might_Actually_Have_Will_Volition_and_Self-agency.docx",
       "source_paragraphs": 464,
       "published_paragraphs": 464,
-      "words": 4587,
+      "words": 4590,
       "parts": 3
     },
     {
       "title": "Info",
       "slug": "info",
       "source_filename": "Info.docx",
-      "source_paragraphs": 6445,
-      "published_paragraphs": 6445,
-      "words": 42638,
+      "source_paragraphs": 6449,
+      "published_paragraphs": 6449,
+      "words": 42684,
       "parts": 24
     },
     {
@@ -80,19 +80,19 @@
       "work": "signal-based-epistemology",
       "part": 1,
       "source_paragraph_start": 0,
-      "source_paragraph_end_exclusive": 231,
-      "paragraphs": 231,
-      "words": 1799,
-      "sha256_paragraph_sequence": "4dca6ed4c605bad02eb75952ce08731e2a615b22eec0a34f9f717e6f72875c6f"
+      "source_paragraph_end_exclusive": 227,
+      "paragraphs": 227,
+      "words": 1796,
+      "sha256_paragraph_sequence": "063aa456b45e20791a1dce01dbc0d3b949749e59658bcf371bc70ead44e4a08c"
     },
     {
       "work": "signal-based-epistemology",
       "part": 2,
-      "source_paragraph_start": 231,
+      "source_paragraph_start": 227,
       "source_paragraph_end_exclusive": 460,
-      "paragraphs": 229,
-      "words": 1792,
-      "sha256_paragraph_sequence": "b59d24b0cae53920a8f07475a88d1d5ef4b712608de09f88065b613b1c6ff7b5"
+      "paragraphs": 233,
+      "words": 1795,
+      "sha256_paragraph_sequence": "51c55bf5c0b53a79818e5a4119937e0cdb6284c5d429fa65571884433bb06109"
     },
     {
       "work": "signal-based-epistemology",
@@ -100,8 +100,8 @@
       "source_paragraph_start": 460,
       "source_paragraph_end_exclusive": 809,
       "paragraphs": 349,
-      "words": 1799,
-      "sha256_paragraph_sequence": "12bbbefc08ce540d8a42873b740293798762a19592662cef7784693b285d4ee1"
+      "words": 1795,
+      "sha256_paragraph_sequence": "2e087c870da7bdac4fee0bfbef0d8d839355f3943cad4a5a7d9fee31b2fafb48"
     },
     {
       "work": "signal-based-epistemology",
@@ -109,107 +109,125 @@
       "source_paragraph_start": 809,
       "source_paragraph_end_exclusive": 1003,
       "paragraphs": 194,
-      "words": 1799,
-      "sha256_paragraph_sequence": "3afc5378eba44c0875124349bc563e22f86328ac596e8f8578266dc48e211d23"
+      "words": 1800,
+      "sha256_paragraph_sequence": "694f4c2f6e7c5de8bbbeb8b274ffa536273a2503d0b2618b1344ee60432d8e8c"
     },
     {
       "work": "signal-based-epistemology",
       "part": 5,
       "source_paragraph_start": 1003,
-      "source_paragraph_end_exclusive": 1168,
-      "paragraphs": 165,
-      "words": 1798,
-      "sha256_paragraph_sequence": "97d5d478f88cbaed1f83ebb9087a01a4f7404f14ed9f52e58ead16eef0917d28"
+      "source_paragraph_end_exclusive": 1166,
+      "paragraphs": 163,
+      "words": 1785,
+      "sha256_paragraph_sequence": "9a1aeba6cc5dbc7e6eb57c81bd735f9d17c94418e7fcacd742cad83e27af91c8"
     },
     {
       "work": "signal-based-epistemology",
       "part": 6,
-      "source_paragraph_start": 1168,
-      "source_paragraph_end_exclusive": 1319,
-      "paragraphs": 151,
-      "words": 1800,
-      "sha256_paragraph_sequence": "eaffb23e05478ad6f6a71ef00bb6b2d6ed803e7ecf05d9f4f43f68b73b38fe82"
+      "source_paragraph_start": 1166,
+      "source_paragraph_end_exclusive": 1310,
+      "paragraphs": 144,
+      "words": 1792,
+      "sha256_paragraph_sequence": "65bf3e5fff6ad8164b75b06afbf5d410ba31d497f5d4fc902cbd1b5044dd90da"
     },
     {
       "work": "signal-based-epistemology",
       "part": 7,
-      "source_paragraph_start": 1319,
-      "source_paragraph_end_exclusive": 1649,
-      "paragraphs": 330,
-      "words": 1787,
-      "sha256_paragraph_sequence": "33f4df2fb9baf71674ad211dcbe626c500a2a112e2abd316fd3f63382f4eca56"
+      "source_paragraph_start": 1310,
+      "source_paragraph_end_exclusive": 1589,
+      "paragraphs": 279,
+      "words": 1794,
+      "sha256_paragraph_sequence": "ccbff7872f389d3f85317d53814eea4354dff47d2c2230faec1bf316a5571296"
     },
     {
       "work": "signal-based-epistemology",
       "part": 8,
-      "source_paragraph_start": 1649,
-      "source_paragraph_end_exclusive": 2006,
-      "paragraphs": 357,
-      "words": 1794,
-      "sha256_paragraph_sequence": "640e35c084f2ae03186688dcb6338b0f8c8075007877d50067aa07e75cccfec1"
+      "source_paragraph_start": 1589,
+      "source_paragraph_end_exclusive": 1908,
+      "paragraphs": 319,
+      "words": 1783,
+      "sha256_paragraph_sequence": "d0ca4c74448b7bfcb49bff6588f127d7a8e920473580b18df19c250bfde1dea0"
     },
     {
       "work": "signal-based-epistemology",
       "part": 9,
-      "source_paragraph_start": 2006,
-      "source_paragraph_end_exclusive": 2430,
-      "paragraphs": 424,
-      "words": 1793,
-      "sha256_paragraph_sequence": "57c62be61323650a853451c03b1adc970e3a50d2e2e919de46a7c5b08b7fd6fa"
+      "source_paragraph_start": 1908,
+      "source_paragraph_end_exclusive": 2320,
+      "paragraphs": 412,
+      "words": 1794,
+      "sha256_paragraph_sequence": "8c379cbdb995cbe2f8f45d8320766b6a83c4fac0536f2990aaf973c4b021e72d"
     },
     {
       "work": "signal-based-epistemology",
       "part": 10,
-      "source_paragraph_start": 2430,
-      "source_paragraph_end_exclusive": 2862,
-      "paragraphs": 432,
-      "words": 1794,
-      "sha256_paragraph_sequence": "4187889f93d4b955a83904bfdeffaca80f8f6071b6087cd251269ee49f86601b"
+      "source_paragraph_start": 2320,
+      "source_paragraph_end_exclusive": 2768,
+      "paragraphs": 448,
+      "words": 1790,
+      "sha256_paragraph_sequence": "735b12e1820dc2578025133a3ef107357d7b8c76e6afe54ccd02b37f8c67877d"
     },
     {
       "work": "signal-based-epistemology",
       "part": 11,
-      "source_paragraph_start": 2862,
-      "source_paragraph_end_exclusive": 3328,
-      "paragraphs": 466,
-      "words": 1795,
-      "sha256_paragraph_sequence": "ec3ab6482c8b4183dd3bde58d41af2f5f170251589447defd2926f594a768946"
+      "source_paragraph_start": 2768,
+      "source_paragraph_end_exclusive": 3197,
+      "paragraphs": 429,
+      "words": 1797,
+      "sha256_paragraph_sequence": "4a708c45a993d045be09fd587916c1049acce6762e1222856033bfdc328261de"
     },
     {
       "work": "signal-based-epistemology",
       "part": 12,
-      "source_paragraph_start": 3328,
-      "source_paragraph_end_exclusive": 3773,
-      "paragraphs": 445,
-      "words": 1796,
-      "sha256_paragraph_sequence": "e9ca10ed75ce031708d8b61759419b31c46967a9198513fa0951e4e3c3707372"
+      "source_paragraph_start": 3197,
+      "source_paragraph_end_exclusive": 3641,
+      "paragraphs": 444,
+      "words": 1790,
+      "sha256_paragraph_sequence": "c1377d6552c3e3cdfe524da53c93c8aad899c405e9629d75df15e05b1ec4b109"
     },
     {
       "work": "signal-based-epistemology",
       "part": 13,
-      "source_paragraph_start": 3773,
-      "source_paragraph_end_exclusive": 4220,
-      "paragraphs": 447,
-      "words": 1791,
-      "sha256_paragraph_sequence": "0a098fdfca9f09aa6766766a8fda1bfa23c8be3f94ece21260159eab20ec2b52"
+      "source_paragraph_start": 3641,
+      "source_paragraph_end_exclusive": 4038,
+      "paragraphs": 397,
+      "words": 1800,
+      "sha256_paragraph_sequence": "1e265fcbfb4d0611e0fc71b23adc4c7685672707d26762b6aa1074bce293e214"
     },
     {
       "work": "signal-based-epistemology",
       "part": 14,
-      "source_paragraph_start": 4220,
-      "source_paragraph_end_exclusive": 4662,
-      "paragraphs": 442,
-      "words": 1790,
-      "sha256_paragraph_sequence": "0d48c21d416a16491fb63782a0ef2dbeaf111317954af07cdb7469fb0787bd9e"
+      "source_paragraph_start": 4038,
+      "source_paragraph_end_exclusive": 4522,
+      "paragraphs": 484,
+      "words": 1792,
+      "sha256_paragraph_sequence": "2316120f5555df81e04df464e3c884beb764d9a5c3d0bebafe928507582e7b78"
     },
     {
       "work": "signal-based-epistemology",
       "part": 15,
-      "source_paragraph_start": 4662,
-      "source_paragraph_end_exclusive": 4980,
-      "paragraphs": 318,
-      "words": 1587,
-      "sha256_paragraph_sequence": "7612d265bb1e818cba7680669f1a0a3517923c637badcd25fc5289a6f080612e"
+      "source_paragraph_start": 4522,
+      "source_paragraph_end_exclusive": 4812,
+      "paragraphs": 290,
+      "words": 1790,
+      "sha256_paragraph_sequence": "cba46dd5d2d18dcd812115faff79a56c6ff348e028c062341bc67cd460f8bf68"
+    },
+    {
+      "work": "signal-based-epistemology",
+      "part": 16,
+      "source_paragraph_start": 4812,
+      "source_paragraph_end_exclusive": 5153,
+      "paragraphs": 341,
+      "words": 1798,
+      "sha256_paragraph_sequence": "502d4ef8db49709fa175d15f4810243545094e734ffd30ed9f3f29dd67de2232"
+    },
+    {
+      "work": "signal-based-epistemology",
+      "part": 17,
+      "source_paragraph_start": 5153,
+      "source_paragraph_end_exclusive": 5169,
+      "paragraphs": 16,
+      "words": 175,
+      "sha256_paragraph_sequence": "ab992880a62a0dcd1063d722ef7b990a28ca0024097fd9fe9dd7b6f7973c5835"
     },
     {
       "work": "ctgp-explained",
@@ -1414,8 +1432,8 @@
       "source_paragraph_start": 0,
       "source_paragraph_end_exclusive": 196,
       "paragraphs": 196,
-      "words": 1788,
-      "sha256_paragraph_sequence": "7a66fe5832f818900509d0406d9fcbfc5ffb0e4a28a694932fe1e46c37087821"
+      "words": 1791,
+      "sha256_paragraph_sequence": "5e56969b461ba44f33885d3d8ec5f2afc8f675aa407bdc4b22370be119adc72a"
     },
     {
       "work": "free-will",
@@ -1448,208 +1466,208 @@
       "work": "info",
       "part": 2,
       "source_paragraph_start": 174,
-      "source_paragraph_end_exclusive": 473,
-      "paragraphs": 299,
-      "words": 1797,
-      "sha256_paragraph_sequence": "68c137e9a7a9f4e69c24f4b98658b532d7e33da5344d10de3d9d9e250bfe4eef"
+      "source_paragraph_end_exclusive": 472,
+      "paragraphs": 298,
+      "words": 1789,
+      "sha256_paragraph_sequence": "2cafae265dd43283919d18a0858080aa2108f3deb26c861258693f859af96dfa"
     },
     {
       "work": "info",
       "part": 3,
-      "source_paragraph_start": 473,
-      "source_paragraph_end_exclusive": 690,
+      "source_paragraph_start": 472,
+      "source_paragraph_end_exclusive": 689,
       "paragraphs": 217,
-      "words": 1798,
-      "sha256_paragraph_sequence": "82af90217ee75a8ba9089dcc56b38cc4c7ecaee31c238efdb97fab069ec9965c"
+      "words": 1791,
+      "sha256_paragraph_sequence": "1c369f1f97853d3d07540862328554586c96e287f09d92f4e265a353d5ae7913"
     },
     {
       "work": "info",
       "part": 4,
-      "source_paragraph_start": 690,
-      "source_paragraph_end_exclusive": 1094,
-      "paragraphs": 404,
-      "words": 1799,
-      "sha256_paragraph_sequence": "a77201a42f832ca8ef2741f1b07afdadb7ee33349e05866e34aa025c411c3f1d"
+      "source_paragraph_start": 689,
+      "source_paragraph_end_exclusive": 1091,
+      "paragraphs": 402,
+      "words": 1798,
+      "sha256_paragraph_sequence": "2afcb2bc6b4127ff7eff9dd20e806350d02fe2413e2982755398547168bf67a0"
     },
     {
       "work": "info",
       "part": 5,
-      "source_paragraph_start": 1094,
-      "source_paragraph_end_exclusive": 1369,
-      "paragraphs": 275,
+      "source_paragraph_start": 1091,
+      "source_paragraph_end_exclusive": 1365,
+      "paragraphs": 274,
       "words": 1799,
-      "sha256_paragraph_sequence": "b242850c73f081408003f05e65640362cf4f155ffde26e16e07dc7492ccbcff1"
+      "sha256_paragraph_sequence": "371dc27c9d52e1908ad9f789217ec9361bccbfbaf3f8aec30fb50531f8dc0dcd"
     },
     {
       "work": "info",
       "part": 6,
-      "source_paragraph_start": 1369,
-      "source_paragraph_end_exclusive": 1658,
-      "paragraphs": 289,
-      "words": 1798,
-      "sha256_paragraph_sequence": "3ce521756391eb7c25b565651f4ded611f0cc07748a9b2bb38dda514902e9636"
+      "source_paragraph_start": 1365,
+      "source_paragraph_end_exclusive": 1655,
+      "paragraphs": 290,
+      "words": 1800,
+      "sha256_paragraph_sequence": "50a9fc5978a1584a00e44a9178445ed469fd3fcc7e9b692646f7f924225d1ee7"
     },
     {
       "work": "info",
       "part": 7,
-      "source_paragraph_start": 1658,
-      "source_paragraph_end_exclusive": 2018,
-      "paragraphs": 360,
-      "words": 1797,
-      "sha256_paragraph_sequence": "af82783092d973b0bcc56a6e555b3d9972be63261238dbce9e4b56b96d75c95e"
+      "source_paragraph_start": 1655,
+      "source_paragraph_end_exclusive": 2012,
+      "paragraphs": 357,
+      "words": 1786,
+      "sha256_paragraph_sequence": "c49a1eecbfec187ec8e88cee309709952acea5cf392e18590639efb772d64b94"
     },
     {
       "work": "info",
       "part": 8,
-      "source_paragraph_start": 2018,
-      "source_paragraph_end_exclusive": 2329,
-      "paragraphs": 311,
+      "source_paragraph_start": 2012,
+      "source_paragraph_end_exclusive": 2326,
+      "paragraphs": 314,
       "words": 1794,
-      "sha256_paragraph_sequence": "9fadd6de1177dd3dfc01ddf601b2c1035a54b419736f38169681dc4310c10b0a"
+      "sha256_paragraph_sequence": "ad5bf2be77228f6844f778adf8908a1b3a2cf3862dc5ccbcf3df7e4e0267f32d"
     },
     {
       "work": "info",
       "part": 9,
-      "source_paragraph_start": 2329,
-      "source_paragraph_end_exclusive": 2649,
-      "paragraphs": 320,
-      "words": 1797,
-      "sha256_paragraph_sequence": "59b1f72a046656f63a210b7c5ea1716da1e6883b220f5e916a2ba1c420cc2a66"
+      "source_paragraph_start": 2326,
+      "source_paragraph_end_exclusive": 2640,
+      "paragraphs": 314,
+      "words": 1800,
+      "sha256_paragraph_sequence": "7c1c59a2bf0eb00b1d48810a15fcd68a564ff59f58abfbc8ae9c91e00360a741"
     },
     {
       "work": "info",
       "part": 10,
-      "source_paragraph_start": 2649,
-      "source_paragraph_end_exclusive": 2952,
+      "source_paragraph_start": 2640,
+      "source_paragraph_end_exclusive": 2943,
       "paragraphs": 303,
-      "words": 1798,
-      "sha256_paragraph_sequence": "814fe7609e598c74e82a5c120a6df99d5ee096a8bac230be57b75081e83a7268"
+      "words": 1785,
+      "sha256_paragraph_sequence": "650ce5d28b6a2c22703a756e49971c8bb1b718486aca77d88e70be8eb2c4b6dc"
     },
     {
       "work": "info",
       "part": 11,
-      "source_paragraph_start": 2952,
-      "source_paragraph_end_exclusive": 3361,
-      "paragraphs": 409,
-      "words": 1793,
-      "sha256_paragraph_sequence": "8b1b3e94ea053fddda9c760d1f8d1960ee5bffd63a12d9a788b7bb05a1f2981a"
+      "source_paragraph_start": 2943,
+      "source_paragraph_end_exclusive": 3358,
+      "paragraphs": 415,
+      "words": 1800,
+      "sha256_paragraph_sequence": "cb384bda0d57c0070b744da12e3d4b0647887cc30fa480079c5a0e691f99ef13"
     },
     {
       "work": "info",
       "part": 12,
-      "source_paragraph_start": 3361,
-      "source_paragraph_end_exclusive": 3718,
-      "paragraphs": 357,
-      "words": 1796,
-      "sha256_paragraph_sequence": "fb333b9d1e421c5b71248cffe0b7aa24676086e1e857547fea132279552dde9b"
+      "source_paragraph_start": 3358,
+      "source_paragraph_end_exclusive": 3710,
+      "paragraphs": 352,
+      "words": 1799,
+      "sha256_paragraph_sequence": "643c6cdc13fec2da8ffd85d50833fd6bd67ba07c737c56193ee26602a011ec67"
     },
     {
       "work": "info",
       "part": 13,
-      "source_paragraph_start": 3718,
-      "source_paragraph_end_exclusive": 4032,
-      "paragraphs": 314,
-      "words": 1796,
-      "sha256_paragraph_sequence": "eb7b8169ebace4e59b14b9584a6107b4983255457432931975aedbb5f669f960"
+      "source_paragraph_start": 3710,
+      "source_paragraph_end_exclusive": 4025,
+      "paragraphs": 315,
+      "words": 1797,
+      "sha256_paragraph_sequence": "d3b9c1b08244f62cf79da9c0bb7cd0540722eee40f8340ea22d0b423202fce92"
     },
     {
       "work": "info",
       "part": 14,
-      "source_paragraph_start": 4032,
-      "source_paragraph_end_exclusive": 4313,
-      "paragraphs": 281,
-      "words": 1793,
-      "sha256_paragraph_sequence": "6e31dce0aaa538c7e85ff36ebaa16cd3575eb5035f0ff58c93923b36b5fd06c1"
+      "source_paragraph_start": 4025,
+      "source_paragraph_end_exclusive": 4308,
+      "paragraphs": 283,
+      "words": 1784,
+      "sha256_paragraph_sequence": "fec22dbe25e7f782fca458886e3879aa1981fc7b8980e0cf222846eaca607e43"
     },
     {
       "work": "info",
       "part": 15,
-      "source_paragraph_start": 4313,
-      "source_paragraph_end_exclusive": 4619,
-      "paragraphs": 306,
-      "words": 1788,
-      "sha256_paragraph_sequence": "a3c85da2c1b1e49136cf133905363e2ff8cda691afbabf9371831822961e5f7c"
+      "source_paragraph_start": 4308,
+      "source_paragraph_end_exclusive": 4617,
+      "paragraphs": 309,
+      "words": 1790,
+      "sha256_paragraph_sequence": "0f84606854c1eea9613a775ce67c3f157f230a7a8ab33d57daaf2f7d32faeb0e"
     },
     {
       "work": "info",
       "part": 16,
-      "source_paragraph_start": 4619,
-      "source_paragraph_end_exclusive": 4928,
-      "paragraphs": 309,
-      "words": 1797,
-      "sha256_paragraph_sequence": "b28327cfe4feed8f0315dead5f5b781b84cd7bdcbb62581acb86e209aec4c4b6"
+      "source_paragraph_start": 4617,
+      "source_paragraph_end_exclusive": 4922,
+      "paragraphs": 305,
+      "words": 1786,
+      "sha256_paragraph_sequence": "ec19a2d64338e91ee25f29aa8796775449febf40c1aced617bf38df6cdc55de7"
     },
     {
       "work": "info",
       "part": 17,
-      "source_paragraph_start": 4928,
-      "source_paragraph_end_exclusive": 5114,
-      "paragraphs": 186,
-      "words": 1786,
-      "sha256_paragraph_sequence": "2f5fe7089cf19bf195cc5bcbbb9c7ffa5960f521b317999bd6c201d112845b4e"
+      "source_paragraph_start": 4922,
+      "source_paragraph_end_exclusive": 5111,
+      "paragraphs": 189,
+      "words": 1789,
+      "sha256_paragraph_sequence": "ad61f12fa735d341531efdb4731b824468914c34eb55a34f1c2c45b0c07fb8b0"
     },
     {
       "work": "info",
       "part": 18,
-      "source_paragraph_start": 5114,
-      "source_paragraph_end_exclusive": 5439,
-      "paragraphs": 325,
-      "words": 1789,
-      "sha256_paragraph_sequence": "0fb50b62343b7c524b23b208bf242046915dcf73c730fbdf028add6cacf60d03"
+      "source_paragraph_start": 5111,
+      "source_paragraph_end_exclusive": 5424,
+      "paragraphs": 313,
+      "words": 1788,
+      "sha256_paragraph_sequence": "d53e5ae6237e1d12a44b517a2ec657f579d3ba50158830ce452caa69e1afa375"
     },
     {
       "work": "info",
       "part": 19,
-      "source_paragraph_start": 5439,
-      "source_paragraph_end_exclusive": 5601,
-      "paragraphs": 162,
-      "words": 1798,
-      "sha256_paragraph_sequence": "bf86f0e730f8154db6cbd4b343aad43594f5e542c08302bc2aa452776ff67d5d"
+      "source_paragraph_start": 5424,
+      "source_paragraph_end_exclusive": 5596,
+      "paragraphs": 172,
+      "words": 1794,
+      "sha256_paragraph_sequence": "488cc63a9f500fd0fdc3e974d75bc41a5daa13f88f0a30900c944e07418ec9ee"
     },
     {
       "work": "info",
       "part": 20,
-      "source_paragraph_start": 5601,
-      "source_paragraph_end_exclusive": 5780,
-      "paragraphs": 179,
-      "words": 1791,
-      "sha256_paragraph_sequence": "ea9664c9cd730b353114c6fd889c23c8e8efbd8b8230f3f6db604fd9a702ccc0"
+      "source_paragraph_start": 5596,
+      "source_paragraph_end_exclusive": 5778,
+      "paragraphs": 182,
+      "words": 1790,
+      "sha256_paragraph_sequence": "f2e01883eff3e1f2aea3e539b2a643d6de5c5aacf8a608c969d203116ab7d6f7"
     },
     {
       "work": "info",
       "part": 21,
-      "source_paragraph_start": 5780,
-      "source_paragraph_end_exclusive": 5957,
-      "paragraphs": 177,
-      "words": 1785,
-      "sha256_paragraph_sequence": "38b6ff6ef51f6bcff76220e74bad0a74b43c40bf264a99e90bf5457a68604b78"
+      "source_paragraph_start": 5778,
+      "source_paragraph_end_exclusive": 5954,
+      "paragraphs": 176,
+      "words": 1796,
+      "sha256_paragraph_sequence": "b454abc0a6d06594c1ae2600207be537363b22e6d34f266b641bc737b87c75da"
     },
     {
       "work": "info",
       "part": 22,
-      "source_paragraph_start": 5957,
-      "source_paragraph_end_exclusive": 6152,
-      "paragraphs": 195,
-      "words": 1792,
-      "sha256_paragraph_sequence": "fab44e35bed58ae897559f9c4cfa41c54b9b39777296931f3eb3b61cf104a477"
+      "source_paragraph_start": 5954,
+      "source_paragraph_end_exclusive": 6146,
+      "paragraphs": 192,
+      "words": 1798,
+      "sha256_paragraph_sequence": "219f548f0c82e30ef202899a25d95c72b4adbe60f70c6aa4846ce7366c2ab63a"
     },
     {
       "work": "info",
       "part": 23,
-      "source_paragraph_start": 6152,
-      "source_paragraph_end_exclusive": 6337,
+      "source_paragraph_start": 6146,
+      "source_paragraph_end_exclusive": 6331,
       "paragraphs": 185,
-      "words": 1798,
-      "sha256_paragraph_sequence": "c9e615498e254541b19f20037c89ae27cc5157b9245ca2f4532507d0fff13c24"
+      "words": 1799,
+      "sha256_paragraph_sequence": "d1a8b1f3b422e1fdb724db0a882bab3d26b1aec3a79e977599b8102051684a66"
     },
     {
       "work": "info",
       "part": 24,
-      "source_paragraph_start": 6337,
-      "source_paragraph_end_exclusive": 6445,
-      "paragraphs": 108,
-      "words": 1367,
-      "sha256_paragraph_sequence": "817ca48d6faacf49d572bbd58411d0f9db21fb9962bd67343453bff53499ffbe"
+      "source_paragraph_start": 6331,
+      "source_paragraph_end_exclusive": 6449,
+      "paragraphs": 118,
+      "words": 1440,
+      "sha256_paragraph_sequence": "64208768c695f764d676b6c87c1153a465949af6e6c2b45d8a0b23dd3188feff"
     },
     {
       "work": "more-info",
@@ -1676,7 +1694,7 @@
       "source_paragraph_end_exclusive": 600,
       "paragraphs": 198,
       "words": 1793,
-      "sha256_paragraph_sequence": "eeb1940c6a4ecdff4498251112b8bca099e117cf01fbefb7f3a360cbab5e9469"
+      "sha256_paragraph_sequence": "96f1dde0d1b6427a3816f2bcdc01efd4db2298fbed64418fe7ce67bbeba5543a"
     },
     {
       "work": "more-info",

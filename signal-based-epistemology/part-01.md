@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 15 (1,799 words)
+Part 01 of 17 (1,796 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -60,19 +60,21 @@ states, and internal mental phenomena—such as intentions, desires, and emotion
 
 signal-mediated processes that involve both interpretation and active generation, rather than direct
 
-observation. The framework also distinguishes the traces and records through which what occurred is
+observation, with one's own intentions, conceptualizations, structured emotions, and desires formed
 
-known from whatever makes it true that it occurred, a distinction that holds on presentist and non-
+rather than inferred. The framework also distinguishes the traces and records through which what
 
-presentist views of time alike. It treats the continuous stream of signals that a living system
+occurred is known from whatever makes it true that it occurred, a distinction that holds on
 
-receives, together with the signals it generates itself, within the same structure, and it finds no
+presentist and non-presentist views of time alike. It treats the continuous stream of signals that a
 
-intrinsic marker that separates perceived from imagined content, true from false memory, or
+living system receives, together with the signals it generates itself, within the same structure,
 
-artificially supplied signals from naturally arising ones; such differences are detected, when they
+and it finds no intrinsic marker that separates perceived from imagined content, true from false
 
-are detected at all, only by comparison.
+memory, or artificially supplied signals from naturally arising ones; such differences are detected,
+
+when they are detected at all, only by comparison.
 
 
 
@@ -453,13 +455,3 @@ single step but are progressively reduced through repeated cycles of detection a
 
 
 Independent sources of signals—whether from different observers, instruments, or methods—can be
-
-compared. Convergence across independent channels increases reliability without requiring absolute
-
-certainty.
-
-
-
-3. Coherence and constraint
-
-

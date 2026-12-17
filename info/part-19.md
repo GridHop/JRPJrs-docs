@@ -1,6 +1,44 @@
 # Info
 
-Part 19 of 24 (1,798 words)
+Part 19 of 24 (1,794 words)
+
+If these capacities are present to a sufficient degree, accountability may be justified even if
+
+consciousness itself remains only partially understood.
+
+
+
+Your sports analogy fits here too.
+
+
+
+A child need not understand:
+
+
+
+• neurons,
+
+• qualia,
+
+• the neural correlates of consciousness,
+
+• the metaphysics of mind,
+
+
+
+to be accountable for intentionally breaking a rule during a game.
+
+
+
+Similarly, humanity may not fully understand consciousness yet still possess enough understanding of
+
+these relevant capacities for accountability to apply.
+
+
+
+So one possible answer to your question is:
+
+
 
 Accountability may not require full knowledge of consciousness itself; it may require sufficient
 
@@ -307,21 +345,3 @@ person merely because their assertion happened to be accurate; punishing an inno
 strength of a sincere but inaccurate accusation; and treating someone’s confidence or credibility as
 
 confirmation of factual accuracy. Each error confuses distinct aspects of reality, and each results
-
-in holding people accountable for what they are not responsible for, or failing to hold them
-
-accountable for what they are responsible for.
-
-
-
-“Eternalism (the block-universe view) sounds paradoxical when it’s described as claiming that past,
-
-present, and future all exist simultaneously. ‘Simultaneously’ means ‘at the same time,’ but past,
-
-present, and future are different times, so that description makes eternalism sound like it’s saying
-
-all different times are the same exact time.” Isn’t that contradictory?
-
-
-
-Yes, that description would be contradictory, but it isn’t what eternalism claims. Eternalism (or

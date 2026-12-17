@@ -1,6 +1,8 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 15 (1,799 words)
+Part 03 of 17 (1,795 words)
+
+Historically, even highly respected scientists have advanced incorrect ideas. What corrects these
 
 errors is not authority, but the self-correcting structure of confirmation through evidence and
 
@@ -697,5 +699,3 @@ changes only what an observer can come to know.
 
 
 The framework does not depend on a particular account of what makes truths about earlier events
-
-true. On eternalist views, on which earlier, present, and later events are all real (Sider, 2001),

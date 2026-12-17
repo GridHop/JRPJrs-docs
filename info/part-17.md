@@ -1,6 +1,22 @@
 # Info
 
-Part 17 of 24 (1,786 words)
+Part 17 of 24 (1,789 words)
+
+Different players can tell very different stories about what the characters “really are,” yet the
+
+same engine runs all of them. The gameplay outcomes stay identical even if the narrative
+
+explanations differ.
+
+
+
+That’s essentially the situation: relativity restricts the engine, not the number of narratives
+
+built on top of it.
+
+
+
+“If a never-been-observed something fits all known mathematical & observational constraints & has
 
 not been disproved, whether it ‘can or can’t’ be ‘timely testable’, science does not rule it out,
 
@@ -258,15 +274,17 @@ between causation and agency.
 
 From a perspective that entails “accessing reality/etc. is via signal-based access”, one does not
 
-directly access one’s own will, but instead infers it through internal signals, decision processes,
+directly access one’s own will; one forms one’s intentions through one’s own decision processes, and
 
-and action outcomes. From a Presentism perspective, decisions occur only during the present, such
+internal signals and action outcomes then show how those intentions are being carried out. From a
 
-that agency participates in the ongoing causal generation of reality rather than selecting from a
+Presentism perspective, decisions occur only during the present, such that agency participates in
 
-pre-existing future. In condensed form, will, volition, and self-agency may be understood as the
+the ongoing causal generation of reality rather than selecting from a pre-existing future. In
 
-brain’s capacity to internally generate intentions, select among possible actions, and causally
+condensed form, will, volition, and self-agency may be understood as the person’s capacity, through
+
+the brain’s activity, to internally generate intentions, select among possible actions, and causally
 
 produce behavior in a way that is integrated, self-referential, and responsive to both internal
 
@@ -310,11 +328,11 @@ selection-&-initiation process within the chain itself, volition being both effe
 
 This is how I define free will: in my compatibilist view, free will isn’t absolute uncaused freedom
 
-or “breaking physics”. It’s the capacity of a brain to form intentions, evaluate options, select
+or “breaking physics”. It’s the capacity of a person, through the brain’s activity, to form
 
-actions, and initiate behavior through its own internally integrated, self-referential processes
+intentions, evaluate options, select actions, and initiate behavior through their own internally
 
-rather than through immediate external override.
+integrated, self-referential processes rather than through immediate external override.
 
 
 
@@ -361,15 +379,3 @@ affect future outcomes in non-trivial ways.
 Humans might actually have will, volition, and self-agency as real but fully physical emergent
 
 processes that emerge from brain activity. These are conceptually distinguishable aspects of an
-
-ongoing, distributed control process rather than separate stages: The brain integrates sensory info,
-
-memories, emotions, and goals to form intentions (that’s will - the internal commitment to do
-
-something without immediate outside force pushing it). Volition involves evaluating options, picking
-
-one, and turning that intention into actual movement or speech through areas like the prefrontal
-
-cortex and motor pathways (with selection/execution outcomes looping back to inform ongoing
-
-computation/evaluation). Self-agency is the feeling and function of being the author of your

@@ -1,6 +1,14 @@
 # Info
 
-Part 09 of 24 (1,797 words)
+Part 09 of 24 (1,800 words)
+
+• Meaning/intention are inferred from use under uncertainty.
+
+• Medium constraints decide what can interact, therefore what can be verified.
+
+• Past events are known through traces; what comes next is steerable within constraints.
+
+
 
 So the practical meta-takeaway is: if you want better beliefs, better coordination, better identity
 
@@ -619,25 +627,5 @@ If you want contact, you must expose your model to constraint.
 
 
 That applies to individuals, institutions, and digital systems alike.
-
-
-
-6) Digital ontology collapses into interface theory
-
-
-
-The medium-bound constraint replaces sci-fi intuitions with a technical claim:
-
-
-
-Shared coordinates ≠ shared causality.
-
-
-
-Data scoping ≠ ontological overlap.
-
-
-
-Existence-for-us requires signal exchange.
 
 

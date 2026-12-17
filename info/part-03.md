@@ -1,6 +1,10 @@
 # Info
 
-Part 03 of 24 (1,798 words)
+Part 03 of 24 (1,791 words)
+
+Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
+
+
 
 Every time you recall a memory:
 
@@ -431,7 +435,3 @@ avatars that visually appear as simulation-people on screen. These avatars are i
 of the simulation-universe program itself. The system includes ai programs that function as
 
 artificial thinking existences, each controlling a single avatar by interacting with the simulation-
-
-universe program through an Application Programming Interface (API). These ai programs are
-
-specifically configured so that these API interactions constitute their entire experiential range

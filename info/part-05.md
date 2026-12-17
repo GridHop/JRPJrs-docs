@@ -2,6 +2,14 @@
 
 Part 05 of 24 (1,799 words)
 
+• Voiceprint identification → acoustic signature.
+
+• Thermal imaging → heat signature.
+
+• Gait analysis → biomechanical signature.
+
+• Chemical fingerprinting → olfactory signature analog.
+
 • Neural or EM pattern scanning → bioelectric signature.
 
 
@@ -541,13 +549,3 @@ lost every generation.
 
 
 So while explanation isn’t strictly necessary for a lone human to stay alive for a while, it’s
-
-practically required for humanity as a species to thrive, build civilizations, and face large-scale
-
-challenges.
-
-
-
-1. What if all humans suddenly refused to explain anything?
-
-

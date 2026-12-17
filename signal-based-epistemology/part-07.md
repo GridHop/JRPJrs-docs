@@ -1,6 +1,32 @@
 # Signal-Based Epistemology — Explained
 
-Part 07 of 15 (1,787 words)
+Part 07 of 17 (1,794 words)
+
+reality is mediated through signals, then both external observation and internal cognition must
+
+operate within this constraint. The next section applies this framework to internal mental states,
+
+examining how intentions, desires, and emotions are known.
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+4. Mind and Internal States: Formation and Inference, Not Direct Access
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+4.1 Intentions, Desires, and Feelings
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Internal mental states—such as intentions, desires, and emotions—are often treated as though
+
+they are directly accessible, especially in everyday reasoning. However, under the signal-based
 
 framework, these states are not directly observable, even to the individual experiencing them in a
 
@@ -12,7 +38,7 @@ Instead, they are:
 
 
 
-• Internally generated processes within a system (e.g., a brain)
+• Internally generated, through processes of the individual's own brain
 
 
 
@@ -20,7 +46,7 @@ Instead, they are:
 
 
 
-• Interpreted through inference, not direct detection
+• Known to others only through inference from those signals, not through direct detection
 
 
 
@@ -34,11 +60,23 @@ through signal-mediated processes that involve both interpretation and active ge
 
 
 
-Even in first-person experience, what one calls an "intention" or "feeling" is the result of
+Even in first-person experience, these states are not directly observed, but neither are all of them
 
-interpreting internal signals (neural activity, bodily states, cognitive patterns), not of direct
+inferred. One does not infer one's own intentions and conceptualizations (the concepts, ideas, and
 
-observation.
+imagined content one puts together); one forms them, through processes of evaluation, selection, and
+
+internal organization that can be broken down step by step (Sections 4.4, X.4.3, and X.4.6). Nor
+
+does one infer one's own structured emotions or desires: one forms these too, though
+
+unintentionally, through one's own evaluations, and they include bodily changes that one registers
+
+as signals (Sections X.4.1.1 and X.4.2). Bodily feelings that arise without evaluation, such as
+
+hunger or pain, come largely from the brain's interpreting of internal signals (neural activity,
+
+bodily states), not from direct observation.
 
 
 
@@ -52,7 +90,9 @@ meaning-attribution (e.g., anxiety, worry, anticipation, regret). In many cases 
 
 interact. Thus, access to internal states may involve bodily-signal detection, interpretive
 
-processing, or a combination of both.
+processing, the person's own forming of the state (as with intentions, conceptualizations,
+
+structured emotions, and desires), or a combination of these.
 
 
 
@@ -62,9 +102,9 @@ processing, or a combination of both.
 
 
 
-Because internal states are not directly accessible, all knowledge of them—whether one's own or
+Because another's internal states are not directly accessible, knowledge of them depends on a shared
 
-another's—depends on a shared set of inferential tools.
+set of inferential tools.
 
 
 
@@ -143,6 +183,16 @@ volunteers performing the same tasks (Owen et al., 2006). Evidence of this kind,
 described in Section 4.3, depends on the person’s cooperation, and it remains inference from signals
 
 rather than direct access.
+
+
+
+The same tools can also be turned on oneself, as when a person discovers from their own conduct a
+
+bias they did not know they had, or works out which of their own evaluations, made without
+
+awareness, gave rise to an emotion. One's own intentions, conceptualizations, structured emotions,
+
+and desires, however, are not arrived at in this way, since one forms them (Section 4.4).
 
 
 
@@ -280,13 +330,13 @@ In first-person cases:
 
 
 
-The system participates in the generation of internal signals (e.g., neural activity, affective
+The person participates in the generation of internal signals (e.g., neural activity, affective
 
-states, cognitive processes)
+states, cognitive processes), which the person's own brain produces
 
 
 
-These internally generated signals are immediately available within the system's ongoing activity
+These internally generated signals are immediately available within the person's ongoing activity
 
 
 
@@ -304,11 +354,39 @@ Third-person access is indirect and inferential
 
 The immediacy of first-person experience arises not from fully transparent access to internal
 
-states, but from the fact that the system is directly involved in the generation and ongoing
+states, but from the fact that the person is directly involved in the generation and ongoing
 
-activity of the signals it interprets. In this sense, first-person awareness is not a detached
+activity of the signals being interpreted. In this sense, first-person awareness is not a detached
 
 observation, but a form of participatory access.
+
+
+
+This participation is clearest for intentions and conceptualizations. One does not infer one's own
+
+intention or conceptualization from signals, as an observer infers another's; one forms it. An
+
+intention forms as the person evaluates alternatives, selects among them, and commits to a course of
+
+action; a conceptualization forms as the person combines held patterns, recognized features, and
+
+self-generated signals such as imagery and inner speech into a structure that represents something
+
+(Sections X.4.3 and X.4.6). Where one is aware of such a state, that awareness comes with the
+
+forming of it, not from a later reading of signals it leaves behind. Structured emotions are formed
+
+by the person as well, though unintentionally: each arises as the person's reaction to their own
+
+evaluation of the significance of something, an evaluation that requires attention but not intention
+
+(Section X.3), and it is affected by what the person, through that evaluation, understands and
+
+agrees or disagrees with (Section X.4.1.1). Desires are formed in the same unintentional way, from
+
+the person's evaluation of something as wanted or needed (Section X.4.2). Both include bodily
+
+changes that the person registers as signals, and these are part of how they are felt.
 
 
 
@@ -320,11 +398,15 @@ Motives may be misidentified
 
 
 
-Emotions may be ambiguous or misinterpreted
+Emotions may be ambiguous, and the evaluations that gave rise to them may go unrecognized
 
 
 
-Intentions may conflict or remain unclear
+Intentions may conflict, or remain only partly formed
+
+
+
+Conceptualizations may be vague, incomplete, or mistaken about what they represent
 
 
 
@@ -456,7 +538,9 @@ The system does not contain an inner observer
 
 
 
-The system itself is the process of interpretation
+The system interprets through its own coordinated activity, with no part of it interpreting on
+
+behalf of the rest
 
 
 
@@ -466,198 +550,12 @@ states. Instead, it is:
 
 
 
-The emergent condition of a system actively generating, processing, and integrating its own signals
+A condition of the whole individual, emerging as the individual's brain actively generates,
+
+processes, and integrates its own signals
 
 
 
 This resolves the apparent regress:
-
-
-
-There is no need for an interpreter behind the interpreter
-
-
-
-Interpretation is identical with the system's ongoing activity
-
-
-
-Accordingly:
-
-
-
-The framework avoids the homunculus problem by treating interpretation as distributed, non-
-
-centralized, and emergent
-
-
-
-This account of first-person awareness corresponds to the awareness link in the layered chain of
-
-Section 3.6. Awareness depends on registering, is usually reached through attention, and is the
-
-condition under which observing and reflection become possible.
-
-
-
-4.5 Implications for Understanding Minds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-From this analysis, several implications follow:
-
-
-
-1.  Internal states are epistemically mediated, but not purely indirect in a passive sense. In
-
-   first-person cognition, access involves both interpretation of signals and active participation
-
-   in their generation. Thus, while internal states are not directly accessed,
-
-   they are not merely inferred in the same way as external states --- they are co-constructed
-
-   within the process of awareness.
-
-
-
-2.  All agents share the same epistemic tools
-
-
-
-> There is no privileged method for detecting intention versus desire versus emotion.
-
-
-
-3.  Interpretation is unavoidable
-
-
-
-> Even with advanced measurement, internal states must be inferred from patterns.
-
-
-
-4.  Uncertainty is intrinsic
-
-
-
-> Complete certainty about internal states—especially those of others—is unattainable.
-
-
-
-5.  Mental transparency is limited
-
-
-
-> Neither self-knowledge nor knowledge of others is absolute.
-
-
-
-4.6 Summary
-
-~~~~~~~~~~~
-
-
-
-The signal-based framework extends naturally from external observation to internal cognition:
-
-
-
-• Just as external reality is accessed through signals,
-
-
-
-• internal mental states are accessed through processes that involve both active generation and
-
-  interpretation of internal and external signals.
-
-
-
-There is no direct window into intention, desire, or emotion—as with external reality, knowledge
-
-of these arises from signal-mediated generation and interpretation rather than unmediated access.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All knowledge, whether of the external world or internal experience, is mediated through signals
-
-and constructed through processes of generation, detection, and interpretation.
-
-
-
-The next section builds on this foundation by examining memory, where the distinction between what
-
-actually occurred and what is reconstructed in the present becomes especially significant.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-5. Memory: Reconstruction, Not Recording
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-5.1 Biological Storage Mechanisms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Human memory is often intuitively treated as a form of recording—a stored replay of past events.
-
-However, neuroscientific evidence indicates that memory operates through a fundamentally different
-
-mechanism: distributed physical changes within neural networks.
-
-
-
-At the biological level, memories are encoded through processes collectively referred to as synaptic
-
-plasticity, including:
-
-
-
-• Long-Term Potentiation (LTP): strengthening of synaptic connections through repeated activation
-
-
-
-• Long-Term Depression (LTD): weakening of synaptic connections through reduced activation
-
-
-
-• Structural changes such as dendritic spine remodeling
-
-
-
-• Gene expression and protein-level modifications affecting neural responsiveness
-
-
-
-These changes do not store complete, self-contained representations of events. Instead, they encode
-
-patterns of relationships across vast networks of neurons.
-
-
-
-This leads to a crucial clarification:
-
-
-
-> Memory is not stored as a discrete "file," but as a distributed configuration of physical and
-
-electrochemical states.
-
-
-
-5.2 Reconstruction and Reconsolidation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

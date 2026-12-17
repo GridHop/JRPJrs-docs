@@ -1,6 +1,16 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 15 (1,800 words)
+Part 06 of 17 (1,792 words)
+
+signals from the parts of the body below the injury from reaching the brain at all. In each case the
+
+brain's interpreting may be working normally on signals that are lacking.
+
+
+
+On the side of interpreting, damage to or defects in the brain can weaken pattern processing,
+
+pattern matching, or registering even when the signals arrive intact. In prosopagnosia, faces are
 
 seen clearly but not recognized: the signals arrive and are processed, but matching them against
 
@@ -18,7 +28,7 @@ From the inside, the two sources can be indistinguishable, and a diminishment ca
 
 altogether. A person experiences only the result of interpreting, not the signals and processes
 
-behind it, and the system often fills gaps; the field loss of glaucoma frequently goes unnoticed
+behind it, and the brain often fills gaps; the field loss of glaucoma frequently goes unnoticed
 
 until it is advanced. Whether anything is diminished, and which source is responsible, can
 
@@ -132,87 +142,89 @@ the framework already implies, which is that signals carry no built-in label of 
 
 The same holds for signals the system generates itself. Inner speech and imagery are generated
 
-signals (Section X.1), and a system's sense that they are its own is itself a product of processing
+signals (Section X.1), and a person's sense that they are their own is itself a product of
 
-that can err. In auditory verbal hallucinations, a person's own inner speech can be experienced as
+processing in the brain that can err. In auditory verbal hallucinations, a person's own inner speech
 
-another's voice, which has been explained as a failure of the self-monitoring that normally marks
+can be experienced as another's voice, which has been explained as a failure of the self-monitoring
 
-self-generated activity as one's own (Frith, Blakemore, & Wolpert, 2000). In the other direction,
+that normally marks self-generated activity as one's own (Frith, Blakemore, & Wolpert, 2000). In the
 
-electrical stimulation of the parietal cortex during awake brain surgery has produced a felt
+other direction, electrical stimulation of the parietal cortex during awake brain surgery has
 
-intention and desire to move, which patients reported as their own (Desmurget et al., 2009). A
+produced a felt urge to move, which patients reported as their own intention and desire to move
 
-thought experiment combines the two: suppose that signals supplied from outside drove a person's own
+(Desmurget et al., 2009). A thought experiment combines the two: suppose that signals supplied from
 
-system to produce inner speech, without the preparation that accompanies speech the person composes.
+outside drove a person's own brain to produce inner speech, without the preparation that accompanies
 
-A person attending closely might notice that the words arrived without having been composed; a
+speech the person composes. A person attending closely might notice that the words arrived without
 
-person not attending might take them as self-generated. In neither case would the inner speech
+having been composed; a person not attending might take them as self-generated. In neither case
 
-itself carry a label of its source.
+would the inner speech itself carry a label of its source.
 
 
 
 Confirmation also differs according to what is being confirmed. That something is being experienced
 
-is available to the system immediately; what the experience resembles is established by recognition;
+is available to the individual immediately; what the experience resembles is established by
 
-whether it shows things as they are requires further signals; and what caused it requires ruling out
+recognition; whether it shows things as they are requires further signals; and what caused it
 
-competing sources. None of this requires language: a cat recognizes the feel of a full bladder from
+requires ruling out competing sources. None of this requires language: a cat recognizes the feel of
 
-signals within its own body, without any words for it. Establishing one of these does not establish
+a full bladder from signals within its own body, without any words for it. Establishing one of these
 
-the next. An experience can genuinely occur yet show something as other than it is, as when two
+does not establish the next. An experience can genuinely occur yet show something as other than it
 
-lines of equal length look unequal; and it can show something as it is yet come from a source other
+is, as when two lines of equal length look unequal; and it can show something as it is yet come from
 
-than the one it seems to come from, as when a recorded birdsong is taken to come from a bird singing
+a source other than the one it seems to come from, as when a recorded birdsong is taken to come from
 
-nearby.
+a bird singing nearby.
 
 
 
 What can expose a supplied stream from the inside is comparison, and the system's own generated
 
-signals supply much of what can be compared. The system predicts the sensory consequences of its own
+signals supply much of what can be compared. The brain predicts the sensory consequences of the
 
-activity, and signals that match those predictions are attenuated relative to signals that do not,
+individual's own actions, and signals that match those predictions are attenuated relative to
 
-which is why a person cannot effectively tickle themselves (Blakemore, Wolpert, & Frith, 1998). A
+signals that do not, which is why a person cannot effectively tickle themselves (Blakemore, Wolpert,
 
-supplied stream must therefore remain consistent not only with itself but with everything the system
+& Frith, 1998). A supplied stream must therefore remain consistent not only with itself but with
 
-generates, at every moment: with where attention is directed, with what movements are attempted, and
+everything the system generates, at every moment: with where attention is directed, with what
 
-with what is pictured or inwardly spoken. Deliberate action sharpens the comparison: a system that
+movements are attempted, and with what is pictured or inwardly spoken. Deliberate action sharpens
 
-varies what it does and checks whether what follows matches what it predicted tests the stream with
+the comparison: a person who varies what they do and checks whether what follows matches what they
 
-inputs of its own choosing, which a supplier would have to anticipate or track as they occur. A
+predicted tests the stream with inputs of their own choosing, which a supplier would have to
 
-system that cannot act on its surroundings, as in paralysis, has fewer such tests available:
+anticipate or track as they occur. A person who cannot act on their surroundings, as in paralysis,
 
-attention, imagery, inner speech, and attempted movements still generate predictions against which
+has fewer such tests available: attention, imagery, inner speech, and attempted movements still
 
-incoming signals can be compared, but fewer of its inputs are of its own choosing, and a supplied
+generate predictions against which incoming signals can be compared, but fewer of their inputs are
 
-stream has correspondingly fewer opportunities to be exposed. Each self-generated signal is a
+of their own choosing, and a supplied stream has correspondingly fewer opportunities to be exposed.
 
-further opportunity for a mismatch. A mismatch establishes only that what was registered differs
+Each self-generated signal is a further opportunity for a mismatch. A mismatch establishes only that
 
-from what was predicted, not why. The prediction may have been reasonable and the outcome genuinely
+what was registered differs from what was predicted, not why. The prediction may have been
 
-unexpected, or the mismatch may come from an ordinary perceptual error or a faulty prediction; a
+reasonable and the outcome genuinely unexpected, or the mismatch may come from an ordinary
 
-supplied source is only one candidate among these, to be weighed against the others by the criteria
+perceptual error or a faulty prediction; a supplied source is only one candidate among these, to be
 
-of Section 2.6. Such evidence is inferential and fallible, like all confirmation in this framework;
+weighed against the others by the criteria of Section 2.6. Such evidence is inferential and
 
-it is not the reading of a label, because there is no label to read.
+fallible, like all confirmation in this framework; it is not the reading of a label, because there
+
+is no label to read.
 
 
 
@@ -277,29 +289,3 @@ The signal-based model of reality access can be summarized as follows:
 
 
 This model establishes the structural foundation for the remainder of the paper. If all access to
-
-reality is mediated through signals, then both external observation and internal cognition must
-
-operate within this constraint. The next section applies this framework to internal mental states,
-
-examining how intentions, desires, and emotions are known.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-4. Mind and Internal States: Inference, Not Direct Access
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-4.1 Intentions, Desires, and Feelings
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Internal mental states—such as intentions, desires, and emotions—are often treated as though
-
-they are directly accessible, especially in everyday reasoning. However, under the signal-based

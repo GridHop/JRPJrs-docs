@@ -82,9 +82,9 @@ synonyms.
 
 
 
-The signal-based framework makes a related point about creativity. The brain need not manufacture a
+The signal-based framework makes a related point about creativity. An idea need not be manufactured
 
-finished idea somewhere “in advance” and then merely reveal it to consciousness; creative
+in finished form somewhere “in advance” and then merely revealed to consciousness; creative
 
 construction can occur through ongoing interaction, recombination, feedback, and modification in the
 

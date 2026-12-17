@@ -1,6 +1,26 @@
 # Info
 
-Part 10 of 24 (1,798 words)
+Part 10 of 24 (1,785 words)
+
+6) Digital ontology collapses into interface theory
+
+
+
+The medium-bound constraint replaces sci-fi intuitions with a technical claim:
+
+
+
+Shared coordinates ≠ shared causality.
+
+
+
+Data scoping ≠ ontological overlap.
+
+
+
+Existence-for-us requires signal exchange.
+
+
 
 In this framing, “realness” becomes operational:
 
@@ -585,25 +605,5 @@ Calling consciousness a whole-system property rather than a “thing” is backe
 • continuous interaction
 
 • integration into a control/model loop
-
-
-
-That matters because it names what must be organized, and how, for the property to appear, rather
-
-than using “emergence” as a label.
-
-
-
-This avoids:
-
-
-
-• “It’s just neurons firing” reductionism
-
-• “It’s an extra spooky substance” dualism
-
-
-
-and instead lands in mechanistic realism.
 
 

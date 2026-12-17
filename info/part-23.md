@@ -1,6 +1,26 @@
 # Info
 
-Part 23 of 24 (1,798 words)
+Part 23 of 24 (1,799 words)
+
+billion years ago.
+
+
+
+Would quantum physics still be a structure and behavior of the physical and natural world if mind,
+
+imagination, and consciousness never exist/existed?
+
+
+
+According to mainstream physics, yes. Quantum physics is currently understood as describing the
+
+behavior of physical systems rather than depending on the existence of minds, imagination, or
+
+consciousness. Under that view, stars, atoms, radiation, and quantum processes would still occur
+
+even in a universe that never contained conscious beings.
+
+
 
 Can our universe possibly currently simultaneously be “with finite information content, perfect
 
@@ -351,23 +371,3 @@ activity of observing/deliberating. Same person, different constraints.
 
 
 If a brain received signals for raw what-it-is-likeness experience, but is now limited to
-
-“experience without any raw what-it-is-likeness”, however, “observation & deliberative evaluation”
-
-capabilities intact, does the brain still have consciousness?
-
-
-
-I believe that “deliberative evaluation is part of what makes consciousness ‘consciousness’” even if
-
-such deliberative evaluation is most minimal/limited. Is deliberative evaluation part of what makes
-
-consciousness “consciousness” under your view?
-
-
-
-Do dust mites have DNA, and are dust mites capable of deliberative evaluation?
-
-
-
-If independent consciousness can emerge/arise from/“due to” representations/simulations, would that

@@ -1,6 +1,6 @@
 # Info
 
-Part 02 of 24 (1,797 words)
+Part 02 of 24 (1,789 words)
 
 • To keep it alive, surgeons would need to reconnect all major arteries and veins seamlessly in
 
@@ -580,7 +580,9 @@ However, even the first encoding is filtered through perception and attention:
 
 
 
-• You only notice what you were focused on.
+• You only notice what your attention was on, whether you directed it there or
+
+something captured it.
 
 • Your expectations shape what you think you saw or heard.
 
@@ -593,9 +595,5 @@ So even at creation, memory isn’t a perfect copy of reality — it’s your in
 
 
 Do they stay accurate over time?
-
-
-
-Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
 
 

@@ -1,6 +1,26 @@
 # Info
 
-Part 11 of 24 (1,793 words)
+Part 11 of 24 (1,800 words)
+
+That matters because it names what must be organized, and how, for the property to appear, rather
+
+than using “emergence” as a label.
+
+
+
+This avoids:
+
+
+
+• “It’s just neurons firing” reductionism
+
+• “It’s an extra spooky substance” dualism
+
+
+
+and instead lands in mechanistic realism.
+
+
 
 B. “Anchoring” is a constraint, not a metaphysical claim
 
@@ -811,11 +831,3 @@ But:
   consciousness, not no consciousness. But then “unity” becomes a spectrum, not a threshold. Where’s
 
   the line between “degraded unified model” and “multiple partial models running in parallel”?
-
-• Split-brain patients complicate this. When the corpus callosum is severed, you get two hemispheres
-
-  that can demonstrate different preferences, knowledge, and responses. Are there two conscious
-
-  streams? One fragmented consciousness? The framework doesn’t clearly predict which.
-
-

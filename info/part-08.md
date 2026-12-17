@@ -2,6 +2,20 @@
 
 Part 08 of 24 (1,794 words)
 
+report as knowledge of what it reports; the framework counts it as trust, and the reported claim
+
+becomes knowledge only once it is confirmed.
+
+
+
+3) Explanation as compression
+
+
+
+This isn’t just “communication is important”—it’s:
+
+
+
 explanation = transferring causal models instead of forcing rediscovery
 
 
@@ -615,11 +629,3 @@ If I compress the combined framework into one “interesting conclusion,” it�
 • Knowing is closed-loop error correction.
 
 • Civilization scales by sharing loops through explanation (compression).
-
-• Meaning/intention are inferred from use under uncertainty.
-
-• Medium constraints decide what can interact, therefore what can be verified.
-
-• Past events are known through traces; what comes next is steerable within constraints.
-
-

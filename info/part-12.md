@@ -1,6 +1,14 @@
 # Info
 
-Part 12 of 24 (1,796 words)
+Part 12 of 24 (1,799 words)
+
+• Split-brain patients complicate this. When the corpus callosum is severed, you get two hemispheres
+
+  that can demonstrate different preferences, knowledge, and responses. Are there two conscious
+
+  streams? One fragmented consciousness? The framework doesn’t clearly predict which.
+
+
 
 This isn’t fatal—it just means “unified” needs more precision to avoid becoming a “you know it when
 
@@ -697,21 +705,3 @@ Decoherence gives you:
 
 
 • separateness
-
-• continuity
-
-• personal history
-
-
-
-Your sense of “I am still me” exists because:
-
-
-
-• your brain keeps re-landing in similar classical states
-
-• memories are redundantly encoded
-
-• noise washes out microscopic differences
-
-

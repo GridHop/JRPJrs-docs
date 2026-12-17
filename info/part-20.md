@@ -1,6 +1,24 @@
 # Info
 
-Part 20 of 24 (1,791 words)
+Part 20 of 24 (1,790 words)
+
+in holding people accountable for what they are not responsible for, or failing to hold them
+
+accountable for what they are responsible for.
+
+
+
+“Eternalism (the block-universe view) sounds paradoxical when it’s described as claiming that past,
+
+present, and future all exist simultaneously. ‘Simultaneously’ means ‘at the same time,’ but past,
+
+present, and future are different times, so that description makes eternalism sound like it’s saying
+
+all different times are the same exact time.” Isn’t that contradictory?
+
+
+
+Yes, that description would be contradictory, but it isn’t what eternalism claims. Eternalism (or
 
 the “block universe” view) holds that all times exist tenselessly; it does not claim that past,
 
@@ -347,15 +365,3 @@ physical properties; a bit in a register is a representation of such an event. T
 not between fine-grained and coarse-grained physics but between instantiation and representation.
 
 Russellian monism makes this precise: physical processes have both structural (relational)
-
-properties, which can be encoded and simulated, and intrinsic properties, which are not fixed by
-
-that structure. The latter are identified as the vehicle of qualia. What follows is a claim about
-
-level of description rather than about substrate: the represented structure, the sequence of
-
-symbolic states a computation implements, is an abstractum, and an abstractum is not a locus of
-
-experience. This leaves entirely open what the physical system carrying out the computation may
-
-instantiate on its own account. This argument does not require physics to be continuous; it requires
