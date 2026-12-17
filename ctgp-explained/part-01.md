@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 01 of 63 (1,787 words)
+Part 01 of 64 (1,798 words)
 
 COSMIC-TIME GENERATIVE PRESENTISM (CTGP)
 
@@ -32,15 +32,19 @@ as present matter, fields, and records. Present systems therefore exhibit lawful
 
 and may bear transformed structures, causal records, and distributed consequences of earlier states,
 
-without preserving those earlier states themselves. Unlike static block-universe interpretations of
+without preserving those earlier states themselves. Put simply, an earlier state of the universe,
 
-relativity, CTGP treats spacetime as a continuously generated structure emerging through causal
+State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving
 
-propagation governed by physical law. The framework preserves relativistic causal structure while
+State A no longer existing. Unlike static block-universe interpretations of relativity, CTGP treats
 
-identifying cosmological time, which in FLRW models is the proper time of the cosmic matter flow, as
+spacetime as a continuously generated structure emerging through causal propagation governed by
 
-the natural parameter governing the progression of physical reality.
+physical law. The framework preserves relativistic causal structure while identifying cosmological
+
+time, which in FLRW models is the proper time of the cosmic matter flow, as the natural parameter
+
+governing the progression of physical reality.
 
 
 
@@ -337,9 +341,3 @@ approaches, causal set theory is a natural companion (§15.2).
 
 
 CTGP articulates this reading precisely and suggests that it satisfies all local relativistic
-
-constraints while sustaining an open-future ontology.
-
-
-
-The framework therefore pursues three interlocking goals: (a) preserving local relativistic

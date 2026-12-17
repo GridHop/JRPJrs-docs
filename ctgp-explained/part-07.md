@@ -1,6 +1,142 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 63 (1,792 words)
+Part 07 of 64 (1,800 words)
+
+realization of its pre-geometric generative structure. The novelty is not in modifying field
+
+equations but in restricting ontological commitment to the present state while using M(σ) as a
+
+formal representation of generated history.
+
+
+
+6.1 The Generated Domain and the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+
+
+
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+
+
+
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+
+the level sets of a geometric invariant, the cosmological time function.
+
+
+
+Definition (Generative present). For each event p, let the cosmological time be
+
+
+
+        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
+
+
+
+where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
+
+along every past-inextendible causal curve. CTGP identifies the generative present with the level
+
+sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+
+function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
+
+A.3.1).
+
+
+
+By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
+
+continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
+
+every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
+
+Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
+
+so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
+
+time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
+
+of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
+
+differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
+
+stays globally well defined through structure formation. At such points the level sets are achronal
+
+topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
+
+differentiable almost everywhere, and statements that use the unit normal of the foliation hold
+
+wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
+
+solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
+
+description breaks down while the present defined by τ does not (§11.4).
+
+
+
+Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
+
+surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
+
+domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
+
+or after a level set meets that level set, and nothing outside it can influence what comes after it.
+
+The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
+
+toward the past along every inextendible causal curve and increases strictly and continuously along
+
+it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
+
+otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
+
+causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
+
+hole, whose causal past contains the entire exterior, meets every later level set despite its finite
+
+proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
+
+Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
+
+level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
+
+the geometric condition that generation requires, and the geometry requires nothing more: a system
+
+whose worldline has ended at a singularity before a given stage is not among what exists at that
+
+stage, and every worldline that continues past a level set crosses it exactly once. The future
+
+Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
+
+the data on a level set actually determine their successors, or fix the probabilities of their
+
+successors, is a further, dynamical matter. It holds for general relativity and for relativistic
+
+field theories with well-posed initial-value formulations, given data of suitable regularity on
+
+smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
+
+would require a generalized formulation not established here; for the fundamental laws, including
+
+any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
+
+as a refutable commitment rather than as a consequence of the geometry.
+
+
+
+CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
+
+stated postulates rather than being adopted for convenience, and it matters which postulates deliver
+
+it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
+
+its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
 
 Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
 
@@ -143,145 +279,3 @@ the foliation is fixed by the level sets of cosmological time, of which σ is a 
 involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
 
 to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
-
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
-
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
-
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
-
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
-
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
-
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
-
-construction does not presuppose the idealized fundamental observers of standard cosmology: the
-
-maximizing geodesics of cosmological time play the role those observers would play, and they are
-
-fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
-
-
-
-This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
-
-M(σ). Figure 2 illustrates this structure.
-
-
-
-[FIGURE: Figure 2]
-
-  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
-
-  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part
-
-  of the domain. Lines are schematic level sets of σ, not independently existing slices.
-
-
-
-6.2 Causal-Theoretic Foundation of the Generation Parameter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP introduces a scalar parameter σ intended to index the growth of the generated spacetime domain
-
-M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
-
-ontological generation be determined by a particular scalar rather than another curvature invariant
-
-or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
-
-itself.
-
-
-
-The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
-
-suitably well-behaved relativistic spacetimes the chronological relation I⁺(p) — the set of events
-
-reachable from p by future-directed timelike curves — determines the conformal structure of the
-
-spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
-
-can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
-
-strengthened this result by indicating that the causal ordering relation alone suffices to determine
-
-the conformal metric structure under mild conditions. The philosophical significance is direct:
-
-temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
-
-the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
-
-imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
-
-already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
-
-Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
-
-future-directed causal curve and do not define Cauchy foliations; they fail the most basic
-
-requirement of a temporal ordering parameter.
-
-
-
-From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
-
-time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ be an
-
-invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along every
-
-future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
-
-define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
-
-This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
-
-of any interpretive choice.
-
-
-
-However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
-
-formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
-
-Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
-
-function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth
-
-spacelike Cauchy hypersurfaces, with M ≅ ℝ × Σ globally (Bernal and Sánchez 2003, 2005). The
-
-existence of time functions of this kind is therefore not an additional physical postulate but a
-
-consequence of the causal geometry of globally hyperbolic spacetimes. The logical structure is:
-
-causal ordering exists (HKM, Malament) → a continuous time function exists (Geroch) → a smooth
-
-Cauchy temporal function exists (Bernal–Sánchez) → CTGP selects, within the class of time functions,
-
-the one fixed by cosmological time (§6.3), which is smooth wherever τ is differentiable (§6.1).
-
-Where it is not, the two results divide the labor: the level sets of τ fix which events are co-
-
-present, and a smooth Cauchy temporal function of the kind Bernal and Sánchez guarantee supplies
-
-hypersurfaces on which the dynamics can be computed (§8).
-
-
-
-In the pre-geometric regime, Σ_σ denotes a generation stage within the causal ordering induced by σ.
-
-Only in the emergent geometric regime does Σ_σ admit representation as a smooth spacelike
-
-hypersurface.
-
-
-
-Two further lines of motivation indicate that the cosmological-time foliation is not an arbitrary
-
-representative of this class. First, in FLRW cosmologies the level sets of cosmological time
-
-coincide with the rest frame of the matter flow, along which entropy production supplies a natural

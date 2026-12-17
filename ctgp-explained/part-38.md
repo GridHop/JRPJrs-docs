@@ -1,6 +1,164 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 38 of 63 (1,790 words)
+Part 38 of 64 (1,785 words)
+
+Theorem 13.9 is exact within its model, and the numerical checks below only illustrate it. Exactness
+
+within a model is not physical completeness. The model assumes a fixed spacetime, a free field,
+
+externally specified couplings, and detectors with no internal Hamiltonian during the interaction,
+
+and these assumptions are central to the proof. A nonzero energy gap makes the coupled detector
+
+observable time-dependent, and the nonselective update then generally ceases to be diagonal on Weyl
+
+operators. The theorem is therefore not a claim about arbitrary relativistic detector measurements,
+
+realistic detector hardware, or interacting fields.
+
+
+
+Example 13.10 (Localized Kraus operators are not enough). Replace the detector at C by the unsharp
+
+Lüders instrument with Kraus operators √(g(φ(f_C))) and √(1 − g(φ(f_C))), where g(x) = (1 + tanh
+
+2x)/2. Its Kraus operators are bounded functions of the smeared field in C, so it satisfies (E2),
+
+and they commute with every operation localized in a region causally separated from C. But its
+
+nonselective update is not diagonal on Weyl operators:
+
+
+
+        Σ_s √(g_s(φ(f_C))) W(h) √(g_s(φ(f_C))) = W(h) Σ_s √(g_s(φ(f_C) + E(h, f_C))) √(g_s(φ(f_C))),
+
+
+
+with g_+ = g and g_− = 1 − g. The right-hand side is W(h) times a non-constant function of φ(f_C),
+
+which fails to commute with φ(f_A) when E(f_A, f_C) ≠ 0. An operation by Alice can therefore change
+
+Bob’s statistics through C even though A and B are causally separated. This is Sorkin’s problem. A
+
+numerical realization reproduces the commutation pattern of Sorkin’s configuration (E(f_A, f_B) = 0,
+
+E(f_A, f_C) = E(f_C, f_B) = 1) with two oscillator modes in the vacuum state, using λ_A = 0.9, λ_C =
+
+0.8, λ_B = 0.7, and a kick with α = 1.5 (Appendix B, item 17). With a gapless detector at C, Bob’s
+
+probability of reading 1 is 0.3665447170, equal to the formula of Theorem 13.9(c), and neither
+
+Alice’s detector nor her kick changes it by more than 10⁻¹⁵. With the unsharp Lüders instrument at
+
+C, Bob’s probability is 0.275038, and Alice’s detector shifts it by −0.021492 and her kick by
+
+−0.046628. These values change by less than 10⁻⁷ when the Fock cutoff is raised from 40 to 50 quanta
+
+per mode. Because Theorem 13.9(b) is state-independent and uses only the commutation relations, the
+
+two-mode realization is an exact test of the algebraic mechanism, not a computation in a particular
+
+spacetime.
+
+
+
+Example 13.10 shows why (E2) and (E3) must be kept separate. Localizing the Kraus operators of each
+
+operation is not enough. Causal admissibility is a property of the actual instruments and of their
+
+composition, and it must be proved for the class of operations in use; Theorem 13.9 proves it for
+
+gapless detector networks on a free field, and Theorem 13.13 for every network of Weyl-diagonal
+
+instruments.
+
+
+
+Connection to CTGP. In a gapless detector network the realized detector outcomes are Tier 1 events,
+
+and the complete present state on an admissible hypersurface consists of the field state together
+
+with the detectors’ records. For a specified network, the law of the next outcome depends only on
+
+that present state, so the network is generable in the sense of Definition 12.1, (A2)–(A5). The
+
+truth profile records the realized outcomes and is dynamically idle. Because cosmological time is in
+
+general only locally Lipschitz (§13.1), the construction is formulated for arbitrary admissible
+
+orderings. A generic globally hyperbolic spacetime also admits smooth Cauchy temporal functions
+
+(Bernal & Sánchez 2003, 2005). Whenever the coupling regions can be separated by level sets of the
+
+cosmological time T, ordering them by T is a linear extension of ≺, because T increases strictly
+
+along future-directed causal curves. CTGP’s generative order is then one of the admissible
+
+foliations, and by Theorem 13.9(a) and Corollary 13.5 the history law is the same for it as for any
+
+other. Three steps must be kept apart here. First, the network’s history law is independent of the
+
+admissible ordering of its regions; Theorem 13.9 establishes this. Second, the background spacetime
+
+admits a regular cosmological time whose level sets separate the regions; this is an assumption
+
+about the geometry. Third, those level sets are the ontological presents; this is CTGP’s
+
+interpretation. Theorem 13.9 supports only the first step, which is what makes the other two
+
+consistent with it. Within this class, then, the measurement-model version of Target 13.6 holds for
+
+finite networks: (i)–(v) are satisfied, with (iii) secured by part (b). What remains open is the
+
+spontaneous version, detectors with internal dynamics, interacting fields, and infinitely many or
+
+continuously distributed events, that is, (E4) and (E6).
+
+
+
+Q13.7 Toward Spontaneous Events: Weyl-Diagonal Collapse
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The proof of Theorem 13.9(b) uses one property of the gapless detector: its nonselective update
+
+multiplies every Weyl operator by a number. Inserting arbitrary stochastic collapses into the model
+
+would risk reintroducing the signaling of Example 13.10. The natural route toward spontaneous events
+
+is therefore to keep that property and ask which event-generating instruments have it.
+
+
+
+Definition 13.11 (Weyl-diagonal instrument). Let O be a bounded spacetime region and H_O a finite-
+
+dimensional space of real test functions supported in O. An instrument with finitely or continuously
+
+many outcomes is a Weyl-diagonal instrument localized in O if (i) its Kraus operators belong to the
+
+von Neumann algebra generated by the Weyl operators W(h), h ∈ H_O, and (ii) its nonselective update
+
+satisfies N*(W(g)) = c(g) W(g) for every test function g, for some function c.
+
+
+
+Examples are the gapless detector of Definition 13.8, with c(g) = cos(λ E(f, g)), and the unitary
+
+kick, with c(g) = e^{iαE(f,g)}. The random-displacement channel ρ ↦ ∫ W(h) ρ W(h)* dμ(h), with μ a
+
+probability measure on H_O, is also Weyl-diagonal, with c(g) = ∫ e^{iE(h,g)} dμ(h). The nonselective
+
+gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.
+
+
+
+Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in
+
+O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
+
+
 
         K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
 
@@ -137,183 +295,3 @@ requires, but its limitations are substantial and should be stated plainly.
 
 
     (L2) *Linear field observables.* The collapse localizes the value of a smeared field, which is
-
-    linear in φ. Collapse theories that localize matter act on mass density, which is quadratic in
-
-    the fields, and functions of quadratic observables are not Weyl-diagonal in general; Theorem
-
-    13.13 does not apply to them. A mathematically consistent stochastic update need not produce the
-
-    localization that an objective-collapse ontology requires, and whether field-linear collapse can
-
-    play that role is open.
-
-
-
-    (L3) *Energy.* As in collapse models generally, the collapses do not conserve the field’s
-
-    energy, because narrowing the distribution of φ(h) broadens that of its conjugate. Proposition
-
-    13.16 gives the exact, state-independent cost of each collapse. Any physical version must
-
-    respect the experimental bounds on such effects (Bassi et al. 2013).
-
-
-
-    (L4) *Free fields and fixed background.* Interacting fields, for which commutators of smeared
-
-    fields are not multiples of the identity, and dynamical geometry are not covered.
-
-
-
-The construction also illustrates Proposition 13.2 once more. The same random-displacement channel
-
-can be unraveled by unitary kicks, which localize nothing, by the cosine and sine operators of the
-
-gapless detector, which localize φ(f) only modulo π/λ, or by Gaussian collapses, which localize it
-
-around a single value. No-signaling depends only on the channel. Localization depends on the
-
-unravelling, which is the part that a collapse ontology must justify. Proposition 13.15 shows that
-
-the unread channel of a Gaussian collapse is itself a Gaussian mixture of unitary kicks.
-
-
-
-Q13.8 The Unread Collapse Channel: Random Kicks and Energy–Momentum Cost
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Conventions for continuous outcomes. From here on, an instrument with outcome space (Ω, 𝔉), a
-
-standard Borel space such as ℝ or ℝⁿ, is a map Δ ↦ I(Δ) from 𝔉 to normal completely positive maps on
-
-trace-class operators, countably additive in trace norm on every state, with I(Ω) trace-preserving.
-
-Its Heisenberg duals I*(Δ) are normal, and the dual N* = I*(Ω) of the unread channel is unital. The
-
-Gaussian collapse of Proposition 13.12 is such an instrument, with Ω = ℝ and I(Δ)(ρ) = ∫_Δ K_y ρ K_y
-
-dy, the integral converging in trace norm. All statements about continuous outcomes below are made
-
-in this sense.
-
-
-
-Proposition 13.15 (The unread Gaussian collapse is a random kick). Let A be a self-adjoint operator,
-
-possibly unbounded, σ > 0, and K_y = (2πσ²)^{−1/4} exp(−(A − y)²/(4σ²)) for y ∈ ℝ.
-
-
-
-    (a) The operators K_y are bounded, y ↦ K_y is strongly continuous, and ∫ K_y² dy = 1. The
-
-    outcome y is distributed as the Born-rule distribution of A convolved with a centered Gaussian
-
-    of variance σ².
-
-
-
-    (b) The unread channel is a Gaussian mixture of unitary kicks generated by A:
-
-
-
-        N(ρ) = ∫ K_y ρ K_y dy = ∫ γ(t) e^{−itA} ρ e^{itA} dt,     γ(t) = (2σ²/π)^{1/2} exp(−2σ²t²),
-
-
-
-    so the kick parameter t is centered Gaussian with variance 1/(4σ²). In a spectral representation
-
-    of A, N multiplies the kernel ρ(a, a′) by exp(−(a − a′)²/(8σ²)), the characteristic function of
-
-    γ evaluated at a − a′.
-
-
-
-Proof. (a) Boundedness and strong continuity follow from the functional calculus. For every vector ψ
-
-with spectral measure μ_ψ of A, ∫ ⟨ψ, K_y² ψ⟩ dy = ∫∫ (2πσ²)^{−1/2} exp(−(a − y)²/(2σ²)) dy dμ_ψ(a)
-
-= ‖ψ‖², and the same integrand, integrated over a only, is the convolution formula for the outcome
-
-density. (b) By the spectral theorem in multiplication form, the Hilbert space is L²(X, ν) with A
-
-acting as multiplication by a real function a. A trace-class ρ is Hilbert–Schmidt, with a kernel
-
-ρ(ξ, ξ′). The kernel of K_y ρ K_y is κ_y(a(ξ)) ρ(ξ, ξ′) κ_y(a(ξ′)), with κ_y(a) = (2πσ²)^{−1/4}
-
-exp(−(a − y)²/(4σ²)); completing the square as in the proof of Proposition 13.12 and integrating
-
-over y gives exp(−(a(ξ) − a(ξ′))²/(8σ²)) ρ(ξ, ξ′). The kernel of e^{−itA} ρ e^{itA} is e^{−it(a(ξ) −
-
-a(ξ′))} ρ(ξ, ξ′), and ∫ γ(t) e^{−itd} dt = exp(−d²/(8σ²)). The two trace-class operators therefore
-
-have the same kernel and coincide. □
-
-
-
-The selective instrument and its unread channel must be kept apart. Selectively, a collapse with
-
-outcome y multiplies the spectral amplitude of A by a Gaussian of width σ centered at y and
-
-genuinely narrows the distribution of A. The unread channel is a random-unitary channel, and it has
-
-a second unravelling in which the recorded outcome is the kick parameter t. That record is
-
-independent of the state, and each kick leaves the distribution of A unchanged. The two unravellings
-
-localize differently and have the same channel, which is Proposition 13.2 in its sharpest form. No-
-
-signaling, a property of the channel, can therefore be established in the random-kick picture, while
-
-localization, a property of the unravelling, cannot. For a free field, e^{itφ(h)} W(g) e^{−itφ(h)} =
-
-e^{−itE(h,g)} W(g), so each kick multiplies Weyl operators by phases. This is the mechanism behind
-
-Proposition 13.12, and it is what Theorem 13.17 below abstracts.
-
-
-
-Proposition 13.16 (Energy–momentum cost of Gaussian collapse). Let N be the unread channel of
-
-Proposition 13.15.
-
-
-
-    (a) *Position collapse of a particle.* Take one degree of freedom with [Q, P] = iħ and a real
-
-    potential V that is locally integrable and bounded below, and let H be the self-adjoint operator
-
-    of the closed quadratic form q(ψ) = ‖Pψ‖²/(2m) + ⟨ψ, Vψ⟩ on the form domain D(P) ∩ D(|V|^{1/2}).
-
-    Call a state ρ = Σ_i p_i |ψ_i⟩⟨ψ_i| of finite energy if every ψ_i lies in the form domain and
-
-    ℰ(ρ) = Σ_i p_i q(ψ_i) is finite. For A = Q, if ρ has finite energy, then so does N(ρ), and
-
-
-
-        ℰ(N(ρ)) − ℰ(ρ) = ħ² / (8mσ²),
-
-
-
-    independently of ρ and of V. Collapsing all three coordinates of a particle in three dimensions
-
-    costs 3ħ²/(8mσ²).
-
-
-
-    (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,
-
-    …, p_n), let H = ½ Rᵀ M R with M real, symmetric, and positive definite, and let A be linear in
-
-    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the
-
-    sense of (a),
-
-
-
-        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
-
-

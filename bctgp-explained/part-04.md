@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 70 (1,783 words)
+Part 04 of 70 (1,798 words)
+
+require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
+
+cosmological time, a classical geometric invariant, and is compatible with multiple quantum
+
+interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
+
+ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter
+
+system without requiring quantum indeterminacy as the mechanism of generation, while remaining
+
+compatible with objective-collapse, consistent-histories, and epistemic interpretations alike.
+
+
+
+The moving spotlight view occupies a different position: the present moves through a complete four-
+
+dimensional manifold. Skow (Skow 2015) argues that it is the strongest rival to the block universe,
+
+although he ultimately defends the block. CTGP rejects the moving spotlight framing because it
+
+presupposes the block and adds a moving 'now' to it — a double ontology that CTGP finds unmotivated.
+
+CTGP's ontological economy is greater: there is no pre-existing block; there is only the continually
+
+generated present state together with its inherited causal structure, formally represented by M(σ).
+
+
+
+4.4 The Mathematical Formalism Is Interpretation-Neutral
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+An important clarification: the four-dimensional mathematical formalism of GR is neutral among
 
 block-universe, growing-block, and presentist interpretations, including the generative presentism
 
@@ -196,29 +232,35 @@ generative stage n. Existence at that stage is P_n and nothing besides: P_{n−1
 
 as a state and P_{n+1} has not yet been generated. Generation carries P_n to P_{n+1}, at which point
 
-existence is P_{n+1}. The present is accordingly not a distinguished region within a larger existing
+existence is P_{n+1}. In the plainest terms, P_n is State A and P_{n+1} is State B: State A
 
-whole but the whole of what exists. Three clarifications prevent the obvious misreadings. First,
+physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
 
-that P_{n−1} has ceased to exist as a state does not mean it left nothing behind: its causal
+existing. The present is accordingly not a distinguished region within a larger existing whole but
 
-consequences are incorporated into P_n, and a subset of them remain organized as records (Postulate
+the whole of what exists. Three clarifications prevent the obvious misreadings. First, that P_{n−1}
 
-4, §14). Ceasing to exist and becoming irrelevant are different things. Second, the future is
+has ceased to exist as a state does not mean it left nothing behind: its causal consequences are
 
-unrealized rather than hidden: P_{n+1} is not an existing region we are unable to observe but a set
+incorporated into P_n, and a subset of them remain organized as records (Postulate 4, §14). Ceasing
 
-of potential successors, all of which are generated together when generation reaches the next stage:
+to exist and becoming irrelevant are different things. Second, the future is unrealized rather than
 
-one continues each present branch domain, and the others begin new branch domains (Postulate 6,
+hidden: P_{n+1} is not an existing region we are unable to observe but a set of potential
 
-§5.5). Third, the integer index is expository only. In the continuum, stages are labeled by σ, and
+successors, all of which are generated together when generation reaches the next stage: one
 
-because cosmological time is continuous, the stages form an unbroken succession: between any two
+continues each present branch domain, and the others begin new branch domains (Postulate 6, §5.5).
 
-stages lie stages for every intermediate value of σ, so generation passes through no gap (§3.2,
+Third, the integer index is expository only. In the continuum, stages are labeled by σ, and because
 
-§5.4).
+cosmological time is continuous, the stages form an unbroken succession: between any two stages lie
+
+stages for every intermediate value of σ, so generation passes through no gap (§3.2, §5.4). State A
+
+and State B can accordingly be any two stages, however close together, and State A turns into State
+
+B by passing through every stage between them.
 
 
 
@@ -263,33 +305,3 @@ beyond what is already present in standard cosmology.
 
 
 Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
-
-cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and ρ_c := T_{μν}
-
-u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is the family of
-
-worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the maximizing
-
-geodesics that define cosmological time (§6.3). It is not used to define co-presence, and no
-
-postulate requires a physical system to belong to it in order to occupy a generative stage. The
-
-distinction is developed in §9.4.1. Throughout, “frame” means a reference frame: a standard relative
-
-to which events are described, such as an observer’s rest frame, the matter frame, or the CMB frame.
-
-A frame is not a slice of time, and the level sets of cosmological time are not frames in the sense
-
-of a film’s frames, separated by gaps. Where film frames are mentioned (§1, §3.2, §4.2, §4.5), it is
-
-only to contrast them with CTGP’s continuous, gapless generation.
-
-
-
-State. The state of a system, or of the universe as a whole, is its complete physical condition at
-
-one value of cosmological time: how its constituents are arranged (its configuration), together with
-
-how they are changing at that time. In general relativity the universe’s state at a stage is
-
-represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the

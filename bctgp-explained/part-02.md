@@ -1,6 +1,14 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 70 (1,800 words)
+Part 02 of 70 (1,794 words)
+
+dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
+
+how or why any part of that structure would constitute or generate the felt succession of 'nows'
+
+that characterizes conscious experience.
+
+
 
 CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
 
@@ -105,6 +113,24 @@ discrete approaches to quantum gravity are compatible with CTGP as possible disc
 its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
 
 picture is a continuously advancing generative flow, not a sequence of discrete frames.
+
+
+
+Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally
+
+turns into a later state, State B, leaving State A no longer existing. An everyday case shows the
+
+same thing on a small scale. A cup of coffee at 80 °C (State A) cools to 60 °C (State B), passing
+
+through every temperature in between with no jumps. Once it is at 60 °C, there is no 80 °C coffee
+
+still existing anywhere: the coffee that was at 80 °C is now at 60 °C, and the heat it gave off, now
+
+warming the surrounding air, is among the physical consequences of State A that remain. The earlier
+
+state is gone; the coffee, and what State A led to, are not. CTGP says the same of the universe as a
+
+whole.
 
 
 
@@ -297,43 +323,3 @@ articulate the physically instantiated criterion that distinguishes ontological 
 computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
 
 causal and metric structure already present in general relativity and introduces no new propagating
-
-degrees of freedom in the configuration λ = 0 adopted in §6.9.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-3. Phenomenology of Temporal Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-3.1 The Phenomenological Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
-
-explain, rather than explain away, the felt asymmetry between past and future — the sense that one
-
-is moving through time from a fixed past into an open future, that the present is where things are
-
-'happening,' and that the past is closed while the future is not. This is not merely an intuitive or
-
-folk-psychological datum; it is a structural feature of experience that any reductive or eliminative
-
-account must engage.
-
-
-
-CTGP argues that the block universe does not meet this constraint in the sense sought here — not
-
-because it gives the wrong answer, but because its ontology supplies no becoming for the
-
-phenomenology to track. On the block view, all events are equally real and equally fixed. The
-
-subjective sense of temporal flow becomes at best an illusion — a feature of how observers represent

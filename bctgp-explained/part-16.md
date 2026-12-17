@@ -1,6 +1,188 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 70 (1,797 words)
+Part 16 of 70 (1,798 words)
+
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, comprising the present stages of all
+
+branch domains at one value of cosmological time, all currently being generated. Once the generative
+
+ontology is adopted, the universe-wide present is therefore not an additional structure appended to
+
+the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
+
+The posit is the generative ontology itself, not a privileged surface added on top of it. A system
+
+undergoing no change is included on the same terms, its transition being to a qualitatively
+
+identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
+
+whether or not any observer selects a slicing. It does not by itself establish either that those
+
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+
+the conditions under which local generative transitions are consistent with those in neighboring
+
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
+
+advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
+
+admit many-fingered time: different choices of lapse and shift foliate the same spacetime
+
+differently while describing identical physics. What selects one foliation among these is
+
+cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
+
+constitutive argument therefore answers why there is a cosmic present; cosmological time answers
+
+which one it is. Presenting either as discharging both burdens would overstate the case.
+
+
+
+The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
+
+CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
+
+unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
+
+and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
+
+no time function of the required kind exists on them. The solution space of GR is a space of
+
+mathematical objects, most of which are not realized. What CTGP holds is that physically realized
+
+spacetime — the actual history generated in each branch domain — possesses such a present, and that
+
+the solutions lacking one are for that reason not candidate histories.
+
+
+
+The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
+
+ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
+
+spacetime structure rather than a feature added to a spacetime already given. A solution with closed
+
+timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
+
+sequence of generative stages could produce, since producing it would require an event to be among
+
+the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
+
+drawn around the theory to protect it; it is what the theory says about which geometries can be
+
+real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
+
+also uses the requirement that each stage suffice for its successors and the ordering by regular
+
+cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
+
+requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
+
+(§13).
+
+
+
+This also disposes of a question sometimes raised as though it bore on the matter: whether current
+
+physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
+
+next, and whether such absolute stasis has been shown impossible. Neither has been established, and
+
+neither needs to be. An absence of known examples together with an absence of a proof of
+
+impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
+
+in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
+
+not to be regenerated, and nothing that persists is exempt from generation. An unchanging
+
+configuration is one whose successively generated states are qualitatively identical, not one
+
+standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
+
+a describable condition within it.
+
+
+
+9.5 Foliation in Strong-Curvature Regimes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
+
+and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
+
+topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
+
+undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
+
+framework:
+
+
+
+Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
+
+cosmological time. This is the primary intended domain of the framework. It is not confined to
+
+regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
+
+surfaces through strong anisotropy and collapsed structure, where only their smoothness fails (§6.1;
+
+§11.4).
+
+
+
+Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
+
+breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
+
+boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
+
+must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
+
+
+
+Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
+
+or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
+
+may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
 
 generative structure applies to the exterior region, and the interior is flagged as a domain
 
@@ -137,219 +319,3 @@ may produce, through its large-scale dynamics:
 
 
 1. the CMB rest frame as the dynamically selected preferred frame;
-
-2. the σ ordering as the physically realized temporal ordering;
-
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
-
-   problem.
-
-
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-9.7 Branch Domains as a Branching Spacetime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
-
-General relativity admits such structures. A manifold in which two regions share a common past and
-
-then separate fails the Hausdorff property: points just above the branching surface in different
-
-domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
-
-the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
-
-solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
-
-extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
-
-structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
-
-
-
-Philosophers of physics have examined whether such manifolds can be physically reasonable and how
-
-they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
-
-with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
-
-Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
-
-multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
-
-Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
-
-and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
-
-deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
-
-stochastic transition events of §Q4.1, not by any failure of the field equations.
-
-
-
-Two differences from the known general-relativistic examples should be stated. First, in Misner and
-
-Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
-
-already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
-
-cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
-
-The examples show that the structure is admissible in general relativity, not that it arises in the
-
-way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
-
-Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
-
-unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
-
-generative law is not deterministic at branching events. Branching thus presupposes exactly the
-
-indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
-
-
-
-Einstein’s equations hold unchanged in every lineage (Proposition 17.31). They are local, and every
-
-point of the branching spacetime has a neighborhood lying within a single lineage, so no point
-
-carries modified field equations. The equations do not themselves say which regions exist or when;
-
-that is supplied by CTGP’s ontological layer (§4.4). Postulate 6 belongs to that layer: above a
-
-branching level set several regions exist, and the equations hold in each.
-
-
-
-Cosmological time and co-presence across domains. On each lineage, cosmological time τ_b is defined
-
-as in §6.3. At a point of the shared past every past-directed causal curve stays in the shared past,
-
-so all lineages through that point assign it the same value of τ. Sibling domains therefore inherit
-
-a common zero, and equal τ defines co-presence across the whole tree (Definition 17.25, Proposition
-
-17.27). This realizes the outcome “a common ordering exists” of the two-geometry test problem
-
-(§Q15.5, (G3)) in the case where each domain’s geometry is definite: τ itself, with the identity
-
-relabeling in every domain, is a branch-independent ordering that reduces to each domain’s own
-
-cosmological time. The open part of that problem, superpositions of geometry within a single domain
-
-before a branching event, is unchanged.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10. Quantum Compatibility and Pre-Geometric Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
-
-causal structure and (ii) the open-future ontology at the global level. The layered structure of
-
-causality that makes this possible is stated in the Layered Causality Principle (§10.4).
-
-
-
-10.1 Interpretive Routes
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
-
-observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
-
-one. Decoherence provides an account of why interference between macroscopically distinct states
-
-becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
-
-not select an outcome, however, so this route inherits the measurement problem rather than solving
-
-it, and it secures CTGP’s unique factual past within each branch domain only by assumption. CTGP
-
-treats the realized quasiclassical trajectory as generated stage by stage along n^μ.
-
-
-
-(Q2) Objective collapse models (e.g., CSL): Collapse provides a physically real stochastic
-
-actualization mechanism aligned with CTGP's ontological edge. σ can be treated as indexing collapse-
-
-updated hypersurfaces. This route has the virtue of providing an explicit physical mechanism for
-
-'selection' as generation proceeds.
-
-
-
-        dρ/dt = −(i/ħ)[H, ρ] − (λ_{CSL}/2) ∫ d³x [A(x), [A(x), ρ]]
-
-
-
-Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
-
-collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
-
-with the growth of M(σ).
-
-
-
-(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
-
-ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
-
-epistemic facts about the actual generated structure, not additional ontological elements. Like
-
-decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
-
-unique factual past within each branch domain only by assumption; collapse models and foliation-
-
-dependent hidden-variable theories supply that uniqueness through their dynamics. Relational
-
-interpretations, which make facts relative to observers, conflict with a unique factual past and are
-
-not among CTGP’s available routes.
-
-
-
-CTGP does not require a specific quantum interpretation, but it is most naturally aligned with

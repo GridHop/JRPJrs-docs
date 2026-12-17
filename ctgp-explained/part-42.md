@@ -1,6 +1,154 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 42 of 63 (1,791 words)
+Part 42 of 64 (1,795 words)
+
+    13.17, which concerns linear maps, would then no longer apply, and such rules are not pursued
+
+    here.
+
+
+
+The CTGP-specific conclusion should be stated carefully. Route (v) uses only structure that CTGP
+
+already posits, and §13.11 shows that it addresses both obstructions consistently: the resulting
+
+dynamics is complete and normalized on every domain of finite four-volume, it can be generated
+
+forward along cosmological time in its free-field representation, and it admits no signaling between
+
+causally separated regions for the operations it covers. But it gives cosmological time a dynamical
+
+role. The collapse law, and in principle its observable consequences, would then refer to the
+
+generative foliation, which would change from empirically invisible, as in Corollary 13.5, to a
+
+physical hypothesis subject to test, the dynamical case of §14.6. The same holds for thinning in
+
+generative order in route (iii). Whether CTGP should accept such a role is a decision about the
+
+framework, not a result. Section 13.11 therefore develops route (v) as an explicitly labeled
+
+candidate extension, so that what it would assert and predict can be assessed, and does not adopt
+
+it. Without it, the remaining covariant options are routes (iv) and (vi) and a formulation of local
+
+collapse that does not attach an extended region to a point. None of these has yet been given for
+
+fields in a form that CTGP can adopt.
+
+
+
+The numerical checks (Appendix C.1, item C3) use a massless field in 1 + 1 dimensions, with causal
+
+diamonds of half-size 0.5 as regions. For these smearings the causal propagator can be computed
+
+exactly, and it vanishes exactly for causally separated regions. Poisson counts have mean 96.00 and
+
+variance 96.35 at expected value 96. At intensity 1.5, the fraction of admissible configurations
+
+falls from 0.599 to 0.015 as the box side grows from 1 to 2.5, below the bound of Proposition 13.22
+
+throughout. Over 300 admissible configurations, with 1265 collapses and 1176 distinct linear
+
+extensions, the outcome covariances agree to 1.8 × 10⁻¹⁵. In direct Hilbert-space computations for
+
+three-collapse configurations, the history laws of different linear extensions agree to 4.8 × 10⁻¹⁶,
+
+and the characteristic function matches the closed form to 1.8 × 10⁻¹⁴. For two overlapping regions,
+
+the variance shift is E(h_1, h_2)²/(4σ_1²) to ten digits, and the two orders differ in total
+
+variation by 0.057.
+
+
+
+Q13.11 A Candidate Extension: Collapse Guided by Cosmological Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This subsection develops route (v) of Remark 13.25 as a candidate extension of CTGP. It is not
+
+adopted. It gives cosmological time a role in the collapse law, which CTGP’s postulates do not
+
+contain, and accepting that role would be a decision about the framework (§14.6). The purpose is to
+
+state exactly what the extension would assert, what can be proved about it, what it would predict,
+
+and how far it can be realized by a physical coupling.
+
+
+
+Lemma 13.26 (Cosmological-time order and causal order). Let T be a time function, and suppose that
+
+every collapse region lies in a slab of cosmological time around its center, O_x ⊆ { p : |T(p) −
+
+T(x)| ≤ τ }.
+
+
+
+    (a) If T(x_j) − T(x_i) > 2τ, then O_i does not meet the causal future of O_j. Ordering collapses
+
+    by the cosmological time of their centers therefore agrees with causal precedence for every pair
+
+    whose centers differ in cosmological time by more than 2τ.
+
+
+
+    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
+
+    region that is symmetric under time reflection about its center. If O_j meets the causal future
+
+    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
+
+    every admissible configuration, ordering by the times of the centers is a linear extension of
+
+    the causal order.
+
+
+
+Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has T ≤
+
+T(x_i) + τ < T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write vectors as
+
+a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
+
+O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
+
+meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
+
+−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
+
+a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
+
+contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
+
+− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
+
+A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
+
+regions is one-way, and the causal order is the transitive closure of these relations, so it
+
+increases the time of the centers. □
+
+
+
+Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
+
+spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
+
+the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
+
+of §13.6. The candidate is stated for this class only. For other spacetimes with regular
+
+cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
+
+
+
+    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
+
+    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
 
     recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
 
@@ -139,137 +287,3 @@ Proposition 13.28 (Properties of the candidate extension).
     set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and
 
     no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is
-
-    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique
-
-    probability measure on the corresponding histories of marked centers, finite or infinite, whose
-
-    marginal on the centers and outcomes in each D_t is the law of part (a) for the domain D_t. This
-
-    projective consistency holds for the nested past regions D_t. It does not hold for an arbitrary
-
-    subdomain D of finite four-volume: collapses outside D that precede some of those in D change
-
-    the state before them, so the marginal of the global law on D differs in general from the law of
-
-    part (a) for D, which applies only the collapses in D. If these regions have infinite four-
-
-    volume, as in spatially infinite FLRW spacetimes, every slab of cosmological time contains
-
-    infinitely many centers almost surely, so its collapses cannot be applied one after another in
-
-    order of T, and the existence of a global process is open.
-
-
-
-Proof. (a) A finite sequence of normalized instruments composes to a normalized instrument. (b)
-
-Lemma 13.26 and Theorem 13.21(a). (c) Theorem 13.17 with Corollary 13.18; the conditions of the
-
-theorem do not depend on how the order of the operations was chosen. (d) For a free field on a
-
-globally hyperbolic spacetime, φ(h) = ∫_Σ ((Eh) ∇_{nφ} − φ ∇_n(Eh)) dΣ for every Cauchy surface Σ,
-
-up to a sign fixed by the convention for E (Wald 1994), and the level sets of T are Cauchy surfaces
-
-by assumption. The statement about the centers is Theorem 13.21(e). (e) Proposition 13.16(c) and
-
-(d), the rotational symmetry of h_x, and Campbell’s formula give the energy–momentum. The unread
-
-channels commute because each multiplies every Weyl operator by a number, so their duals commute on
-
-the Weyl operators and, being normal, on the von Neumann algebra those operators generate, which
-
-contains every observable of the field. The order dependence of the joint outcome law is Proposition
-
-13.23. (f) Since Vol_g(D_t) is finite, the Poisson count in D_t is finite almost surely, and since
-
-level sets have four-volume zero, ties in T have probability zero. Given the past, the next center
-
-is the first Poisson point above the current value of T, by the complete independence of the Poisson
-
-process, or there is no further center, an outcome of probability exp(−λ v(t′)) at the current value
-
-t′, where v(t′) is the four-volume of the part of the region of centers with T > t′; this
-
-probability is positive when v(t′) is finite. Including that terminal state, both the kernel for the
-
-next center and the Born-rule kernel for the next outcome are measurable on standard Borel spaces,
-
-and the Ionescu-Tulcea theorem gives a unique measure on histories with these kernels. Its marginal
-
-on D_t is the law of part (a) for D_t, because every collapse in D_t precedes every collapse outside
-
-it, and the later collapses, with their outcomes summed over, are trace-preserving. For an arbitrary
-
-subdomain this argument fails at its first step, since collapses outside the subdomain can precede
-
-collapses inside it. A Poisson process of infinite intensity measure on a slab has infinitely many
-
-points there almost surely. □
-
-
-
-In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
-
-is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
-
-Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
-
-law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
-
-the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
-
-unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated
-
-from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
-
-shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
-
-rule produces no signaling for the specified interventions. The Lüders control shows that this
-
-conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
-
-channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
-
-although the joint laws of their outcomes differ.
-
-
-
-Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
-
-present Cauchy data, not physical causal locality. A smeared free-field observable can always be
-
-rewritten through the causal propagator as an observable on a single Cauchy surface, but the
-
-collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time T(x) +
-
-τ, so its physical localization is extended in time, and a fully local dynamical implementation of
-
-the center-time rule, for instance through a coupled field, has not been given; Propositions 13.29
-
-and 13.31 below examine two alternatives. Second, part (c) covers the stated class of operations. It
-
-does not show that arbitrary physically implementable interventions can be inserted without
-
-detectable effects of the ordering rule: an intervention whose region interferes, within 2τ in
-
-cosmological time, with a law collapse is ordered relative to it by the rule, and the joint
-
-statistics can then depend on that order, as in Proposition 13.23. In the realization of Proposition
-
-13.31, where the law’s collapses and the interventions are all realized by gapless pointers, no rule
-
-orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
-
-statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
-
-event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
-
-violation. By part (e), no unconditioned statistic of other operations reveals the order of law
-
-collapses among themselves, so whether these correlations induce operationally detectable signatures
-
-requires an explicit account of how collapse outcomes are recorded in accessible observables. The
-
-candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)

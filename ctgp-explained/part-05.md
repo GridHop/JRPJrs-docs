@@ -1,6 +1,72 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 63 (1,795 words)
+Part 05 of 64 (1,800 words)
+
+states persist in the present state, carried by lawful, continuous transformations of matter,
+
+energy, fields, and information-bearing structures. Certain aspects of those consequences remain
+
+organized as causal records that encode information about past events, while other aspects become
+
+distributed, transformed, or effectively unrecoverable. Such records include radiation fields,
+
+particle distributions, gravitational structures, and cosmological relics, the most extensive of
+
+which are the cosmic microwave background and the neutral hydrogen observed through the 21 cm line
+
+(§14). The signal exists now; the emitting matter existed earlier; the earlier state itself no
+
+longer exists. What remains is not the earlier organization but its physical consequences, carried
+
+by the present configuration, one subset of which functions as a causal record. When State A turns
+
+into State B, State B carries State A’s physical consequences, some of them organized as records of
+
+State A, but not State A itself. Formally, a record in State B is a present quantity r whose value
+
+depends, through the laws, on features of State A, so that those features can be inferred from r;
+
+State B contains r, not State A.
+
+
+
+5.2.1 Persistence and the Truth of the Past
+
+
+
+While CTGP holds that earlier states do not persist as independently existing regions of spacetime,
+
+the causal consequences of those states persist within the present state through ongoing temporal
+
+and generative progression. Some of those consequences remain organized as causal encodings and
+
+records accessible in the present. This should not be taken to imply that present encodings exhaust
+
+all truths about the past.
+
+
+
+CTGP distinguishes between:
+
+
+
+    (i) ontological persistence, which is limited to present physical structures and their encoded
+
+    causal records, and
+
+
+
+    (ii) truth about past events, which may extend beyond what is currently encoded.
+
+
+
+On this view, past events were fully real at their corresponding present stage and remain
+
+determinately true as events that occurred, even if aspects of those events are no longer physically
+
+encoded or recoverable in the present state of the universe.
+
+
 
 Present encodings therefore function as partial physical persistence and evidential traces, not as
 
@@ -229,47 +295,3 @@ acquired the past-tensed property of having been, at that stage, such that the s
 state. When a system’s atoms break apart and disperse, by contrast, an organization ceases (item
 
 (iii) above), and the system ends with it only if that organization is among its conditions of
-
-persistence. Temporal and generative progression alone ends no system and no constituent of one; it
-
-ends only the earlier state.
-
-
-
-An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
-
-interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
-
-that persist, and its shape stands for their state; the clay in its current shape is the present
-
-stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
-
-or changes its own form for as long as its conditions of persistence hold. On a block reading, every
-
-shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
-
-only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
-
-had it has not, and what the earlier shape left behind is carried by the current shape itself:
-
-impressions and traces, some of which are records from which the earlier shape can partly be
-
-inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
-
-acting on it admit. Representations of past or future shapes, whether records, memories, or a
-
-complete mathematical description, are real as information held in present systems, but they are not
-
-further shapes, and nothing they describe exists anywhere else.
-
-
-
-The analogy has one main limit. Clay changes shape within a time and space that exist independently
-
-of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
-
-generative progression is itself the temporal ordering of what exists, and the time that tracks it
-
-belongs to the universe itself: cosmological time, a global time defined at every event by the
-
-geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial

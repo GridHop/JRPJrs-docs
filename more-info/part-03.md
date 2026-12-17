@@ -1,6 +1,20 @@
 # More Info
 
-Part 03 of 6 (1,793 words)
+Part 03 of 6 (1,791 words)
+
+reconstructed afterward as a continuous chain even though nothing within it possessed foreknowledge
+
+of how it would end.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+14. A complete causal history without a complete history book
+
+----------------------------------------------------------------------------------------------------
+
+
 
 Suppose the history from A to E was entirely lawful, and afterward all evidence distinguishing A
 
@@ -344,17 +358,21 @@ Under CTGP only the present exists, but what has ceased to exist is the person�
 
 the person. A person persists for as long as the conditions of persistence for persons are
 
-satisfied, while each earlier state ceases. The claim “I am the same person I was ten years ago”
+satisfied, while each earlier state ceases. Put simply, the person’s earlier state, State A,
 
-therefore says that the presently existing individual is the one who was in that earlier state. The
+physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no
 
-same resources that answer the general question about past truths answer this one: that this
+longer existing, while the person who was in State A is the person now in State B. The claim “I am
 
-individual was in that state is grounded in the present world’s past-tensed properties. The person’s
+the same person I was ten years ago” therefore says that the presently existing individual is the
 
-history is also physically written into the person now, as memory, neural structure, habits,
+one who was in that earlier state. The same resources that answer the general question about past
 
-dispositions, and commitments.
+truths answer this one: that this individual was in that state is grounded in the present world’s
+
+past-tensed properties. The person’s history is also physically written into the person now, as
+
+memory, neural structure, habits, dispositions, and commitments.
 
 
 
@@ -383,17 +401,3 @@ Three different continuities are easily run together:
 
 
 These can come apart. A hard drive can preserve informational continuity without experiential
-
-continuity; a sleeping person can have reduced conscious activity while preserving physical and
-
-informational continuity; and a perfect duplicate could share information and conscious organization
-
-while still raising the question of numerical identity. CTGP’s extension to consciousness treats
-
-causal continuity as one necessary condition for qualia-capable processes, while explicitly not
-
-claiming to solve the hard problem of consciousness. In ordinary life the three continuities
-
-coincide, which is why their distinctness is rarely noticed:
-
-

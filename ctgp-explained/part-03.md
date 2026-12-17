@@ -1,6 +1,26 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 63 (1,795 words)
+Part 03 of 64 (1,793 words)
+
+flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
+
+n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
+
+by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
+
+neither is what produces it, since generation itself is primitive (§6.12). The differential notation
+
+Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
+
+between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
+
+history of the universe up to the present flow parameter σ, while only the present state possesses
+
+ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
+
+M(σ) should accordingly be read as a formal representation of causal ancestry and generative
+
+ordering, not as a collection of simultaneously existing historical states; the symbol organizes the
 
 lawful sequence of generation, it does not store the generated stages as though they existed
 
@@ -305,21 +325,3 @@ one.
 
 
 The point can be put more sharply. Einstein’s field equations are local relations between geometry
-
-and matter: wherever there is spacetime, they constrain how its curvature is related to its matter
-
-content. They do not say which regions of spacetime exist, nor when any region exists. Because
-
-physical interaction is local, nothing interacts directly with an earlier or later event, and access
-
-to earlier events runs only through present records and signals; but the equations do not say
-
-whether that is because earlier and later events lie elsewhere in an existing spacetime or because
-
-they do not exist. A block reading answers both questions one way: every region exists tenselessly,
-
-so earlier and later events exist elsewhere in time. CTGP answers them another way: only the present
-
-stage exists, earlier stages have ceased to exist, and later stages come into existence as they are
-
-generated. Either answer is added to the equations rather than read off from them, which is why the

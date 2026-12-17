@@ -1,6 +1,244 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 70 (1,800 words)
+Part 37 of 70 (1,793 words)
+
+Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
+
+configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
+
+Define
+
+
+
+        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
+
+
+
+        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
+
+
+
+Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
+
+P_{ij}(r) depends only on a separation. So H and W are invariant.
+
+
+
+Q7.2 The Flash Instrument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
+
+
+
+        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
+
+
+
+where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
+
+stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
+
+with Kraus operators
+
+
+
+        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
+
+
+
+Event (i, j, d) is a relational flash: an objective event centered on the separation d between
+
+particles i and j. Completeness holds because Σ_d w(r−d) = 1 for every r, so Σ_d F_{(i,j,d)}†
+
+F_{(i,j,d)} = (λ/3) · 1 for each pair, and the three pairs together with F_∅ sum to the identity.
+
+Every F_k is invariant, since it is a function of separations. Because w(r) > 0 for every r and λ <
+
+1, every F_k is invertible, so Proposition 4.12 applies. The sharp limit s → 0 gives w(r) = δ_{r,0},
+
+in which a flash projects exactly onto separation d and is no longer invertible.
+
+
+
+Q7.3 Frame Forms
+
+~~~~~~~~~~~~~~~~
+
+
+
+In frame A the relational projectors take the forms P_{AB}(r) → [x = r], P_{AC}(r) → [y = r],
+
+P_{BC}(r) → [y − x = r]; in frame B they become [u = −r], [v − u = r], [v = r]. Appendix A lists all
+
+three frames. Hopping of the frame particle itself appears as a joint shift of all relative
+
+coordinates: in frame A, moving A one site to the right lowers both x and y by one. This is how
+
+“motion of the reference frame” appears inside the frame’s own description. By Lemma 3.7, each of
+
+these forms is the conjugate of the others by the appropriate V, so the frame-relative laws satisfy
+
+Definition 5.11.
+
+
+
+Q7.4 Why the Flashes Must Be Relational
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Suppose one tried to use an absolute collapse operator, for example the projector P_{abs} onto “C is
+
+at site 0”. P_{abs} is not invariant. Applied to any Ψ ∈ H_{phys}, it produces a vector supported on
+
+configurations with c = 0, and its translation-averaged part has squared norm only 1/N of the total,
+
+because the N translates of that support are mutually orthogonal and only the untranslated term
+
+contributes. Hence
+
+
+
+        ‖(1 − Π) P_{abs} Ψ‖ / ‖P_{abs} Ψ‖ = √(1 − 1/N)
+
+
+
+for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
+
+state lies outside the physical space, so an absolute collapse operator does not carry physical
+
+states to physical states.
+
+
+
+The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
+
+into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
+
+with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
+
+physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
+
+be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
+
+invariant, relational operator does.
+
+
+
+Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
+
+Other formulations require only that an instrument be covariant as a whole, with the symmetry
+
+permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+
+this kind. In such formulations the averaged channel can preserve the physical sector even though
+
+individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
+
+an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
+
+uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+
+densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+
+whether CSL must be so reformulated depends on the formulation and would require further argument.
+
+What the present construction establishes is sufficiency: invariant relational collapse operators
+
+provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
+
+proved above concerns the action of an operator on physical states; it does not show that every
+
+physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
+
+which is one realization among others.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q8. The Criteria in the Model, With Numerical Checks
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q8.1 Generative Law and Single Outcome
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
+
+‖F_k W Ψ_σ‖² and updates the state. Within a branch domain, the realized history is a single
+
+sequence of events. Sequences not realized in that domain are not facts of it: they have kernel
+
+probabilities before the transition and no Had-properties in that domain afterward. Under Postulate
+
+6, each alternative event is realized in a branch domain of its own, whose present world acquires
+
+its Had-property. This is single-outcome realism (C-d) at the level of the primitive ontology.
+
+Macroscopic outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-
+
+particle model, each flash is already an event.
+
+
+
+Q8.2 Weak Non-Supervenience in the Sharp Regime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
+
+exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
+
+Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
+
+The histories
+
+
+
+        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
+
+
+
+both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
+
+resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
+
+(A,C,3)) under ω*.
+
+
+
+Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
+
+P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
+
+rank-one projector
+
+
+
+        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
+
+
+
+With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
+
+e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
+
+therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
+
+⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
 
 above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
 
@@ -111,233 +349,3 @@ Absolute collapse leakage                      | §7.4        | 0.894 = √(1 �
 Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
 
 Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
-
-Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
-
-Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
-
-History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
-
-History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
-
-Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
-
-Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
-
-No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
-
-Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
-
-Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
-
-Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
-
-Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
-
-Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
-
-Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
-
-Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
-
-
-
-Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
-
-result that each check instantiates.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q9. Continuous-Time Embedding and the Status of Generative Stages
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q9.1 The Question
-
-~~~~~~~~~~~~~~~~~
-
-
-
-CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
-
-stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
-
-selected stages of a continuous process, but it does not by itself establish compatibility with a
-
-continuous generative ontology. This section gives a continuous-time version of the model, proves
-
-that it has the properties of Part VI, and states precisely what remains a postulate.
-
-
-
-Q9.2 A Relational Jump Process
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
-
-§7.1, let Λ > 0 be a hit rate, and define jump operators
-
-
-
-        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
-
-
-
-The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
-
-the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability ‖J_k
-
-ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
-
-
-
-This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
-
-proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2) Σ_k J_k†
-
-J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
-
-a uniform decay of norm, and the hit times are independent of the state. This is precisely the
-
-structure of the original GRW model, here with relational jump operators.
-
-
-
-Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
-
-a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
-
-surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
-
-(iii) Its ensemble average ρ(t) obeys the Lindblad equation
-
-
-
-        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
-
-
-
-which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
-
-processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
-
-every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
-
-ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
-
-
-
-Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
-
-construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
-
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
-
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
-
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
-
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
-
-exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
-
-state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
-
-over hits gives the state relation, as in Theorem 5.12. □
-
-
-
-Q9.3 Continuous-Time Histories as Marked Point Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In continuous time a history consists of event labels together with their times, and the truth
-
-profile contains a continuum of state propositions. Both must be defined explicitly.
-
-
-
-Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
-
-sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
-
-space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
-
-measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
-
-ω, the state at time s ∈ [0, t] is the normalized vector
-
-
-
-        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
-
-
-
-        for t_j ≤ s < t_{j+1},
-
-
-
-with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
-
-
-
-Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
-
-to the reference measure,
-
-
-
-        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
-
-
-
-The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
-
-
-
-Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
-
-(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
-
-where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
-
-Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
-
-squared norm of the unnormalized vector shown. □
-
-
-
-Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
-
-of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
-
-k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
-
-
-
-        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
-
-
-
-An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
-
-state, which is right-continuous.
-
-
-
-Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
-
-apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign

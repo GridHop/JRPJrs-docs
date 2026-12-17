@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 63 (1,787 words)
+Part 06 of 64 (1,793 words)
+
+persistence. Temporal and generative progression alone ends no system and no constituent of one; it
+
+ends only the earlier state.
+
+
+
+An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
+
+interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
+
+that persist, and its shape stands for their state; the clay in its current shape is the present
+
+stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
+
+or changes its own form for as long as its conditions of persistence hold. On a block reading, every
+
+shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
+
+only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
+
+had it has not, and what the earlier shape left behind is carried by the current shape itself:
+
+impressions and traces, some of which are records from which the earlier shape can partly be
+
+inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
+
+acting on it admit. Representations of past or future shapes, whether records, memories, or a
+
+complete mathematical description, are real as information held in present systems, but they are not
+
+further shapes, and nothing they describe exists anywhere else.
+
+
+
+The analogy has one main limit. Clay changes shape within a time and space that exist independently
+
+of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
+
+generative progression is itself the temporal ordering of what exists, and the time that tracks it
+
+belongs to the universe itself: cosmological time, a global time defined at every event by the
+
+geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
 
 singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
 
@@ -91,6 +135,82 @@ replacement but the gapless temporal and generative progression of physical real
 Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
 
 becomes what it next is, in accordance with physical law.
+
+
+
+The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
+
+universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
+
+supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
+
+
+
+        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
+
+
+
+These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
+
+
+
+        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
+
+
+
+Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
+
+gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
+
+turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
+
+every intermediate σ, State A turns into State B by passing through every state between them.
+
+Because a state includes how the universe is changing at its stage (§5.1), each state already
+
+carries the rate at which it is turning into later states: in general relativity, the extrinsic
+
+curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
+
+that rate itself changes (§7, §8). Under stochastic laws, State A fixes not a single State B but the
+
+probabilities Pr(P(σ_B) | P(σ_A)) of the possible ones; these transition probabilities compose in
+
+the same way (the Chapman–Kolmogorov relation), and only one of the possible States B is realized
+
+(single-outcome realism, §10.1). In every case, existence follows the present stage: writing σ_now
+
+for the present stage, only P(σ_now) exists, and as σ_now advances from σ_A to σ_B, what exists
+
+passes from State A, through every intermediate state, to State B, never including two of them at
+
+once. Nor need the change be noticeable: over a short enough interval, State B can be all but
+
+indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
+
+
+
+Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
+
+transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
+
+a self-transition that can involve change but does not have to. The only change every such
+
+transition involves is temporal: State B lies at a later value of cosmological time than State A.
+
+Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
+
+can occur but need not, and a system can remain physically unchanged over an interval while its
+
+state at the later stage is still a later state. For the universe as a whole, a condition that never
+
+changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
+
+spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
+
+condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
+
+other things, is a fact about its physics, not a requirement of becoming.
 
 
 
@@ -191,139 +311,3 @@ The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν
 fields as an effective low-energy description valid in the regime where classical geometry has
 
 emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
-
-realization of its pre-geometric generative structure. The novelty is not in modifying field
-
-equations but in restricting ontological commitment to the present state while using M(σ) as a
-
-formal representation of generated history.
-
-
-
-6.1 The Generated Domain and the Generative Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
-
-
-
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
-
-
-
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
-
-the level sets of a geometric invariant, the cosmological time function.
-
-
-
-Definition (Generative present). For each event p, let the cosmological time be
-
-
-
-        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
-
-
-
-where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
-
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
-
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
-
-function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
-
-A.3.1).
-
-
-
-By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
-
-continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
-
-every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
-
-Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
-
-so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
-
-time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
-
-of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
-
-differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
-
-stays globally well defined through structure formation. At such points the level sets are achronal
-
-topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
-
-differentiable almost everywhere, and statements that use the unit normal of the foliation hold
-
-wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
-
-solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
-
-description breaks down while the present defined by τ does not (§11.4).
-
-
-
-Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
-
-surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
-
-domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
-
-or after a level set meets that level set, and nothing outside it can influence what comes after it.
-
-The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
-
-toward the past along every inextendible causal curve and increases strictly and continuously along
-
-it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
-
-otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
-
-causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
-
-hole, whose causal past contains the entire exterior, meets every later level set despite its finite
-
-proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
-
-Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
-
-level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
-
-the geometric condition that generation requires, and the geometry requires nothing more: a system
-
-whose worldline has ended at a singularity before a given stage is not among what exists at that
-
-stage, and every worldline that continues past a level set crosses it exactly once. The future
-
-Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
-
-the data on a level set actually determine their successors, or fix the probabilities of their
-
-successors, is a further, dynamical matter. It holds for general relativity and for relativistic
-
-field theories with well-posed initial-value formulations, given data of suitable regularity on
-
-smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
-
-would require a generalized formulation not established here; for the fundamental laws, including
-
-any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
-
-as a refutable commitment rather than as a consequence of the geometry.
-
-
-
-CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
-
-stated postulates rather than being adopted for convenience, and it matters which postulates deliver
-
-it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
-
-its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de

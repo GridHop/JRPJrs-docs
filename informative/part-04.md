@@ -1,3 +1,9 @@
+Even the reader’s memory could disappear without undoing those consequences.
+
+This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
+
+Under CTGP, present physical reality may bear consequences of earlier events without containing enough information to reconstruct those events.
+
 A present consequence is not necessarily a record of its cause.
 
 12. The present physical basis of future causation
@@ -197,6 +203,4 @@ The duplicate need not be considered unreal or inferior. If conscious, it would 
 Suppose one person divides into two psychologically continuous successors, each possessing the original memories and personality.
 
 If each successor was the original, transitivity seems to make the two successors identical to each other, despite their being two distinct individuals.
-
-This is the fission problem associated with Derek Parfit.
 

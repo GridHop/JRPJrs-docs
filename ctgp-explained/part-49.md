@@ -1,6 +1,180 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 49 of 63 (1,798 words)
+Part 49 of 64 (1,790 words)
+
+B-time −1.0, because in part of the offset distribution the interaction has begun. For these
+
+instruments, the event, its probability, and its instrument are the same in both descriptions; only
+
+its temporal localization differs. With one interaction keyed to each clock and the offset in an
+
+equal superposition of two wave packets centered at −1.6 and +1.6, the record law is 0.706791827009
+
+in all three descriptions. This equals the equal-weight mixture of the two definite-order values,
+
+0.868488 and 0.545095.
+
+
+
+Part (e) answers the question that part (d) leaves open: whether the superposition of orders has
+
+operational consequences. It does, for an observable that measures the clocks’ relative offset in a
+
+coherent basis. In the numerical check, this probability is 0.926776695297 in the clock-neutral
+
+description and in both reductions, equal to ½(1 + Re⟨W_{1ψ}, W_{2ψ}⟩), whereas an incoherent
+
+mixture of the two offsets gives exactly ½. The statistic depends jointly on both orders. It is
+
+reproduced neither by one definite order common to both offsets, which would give 1, nor by an order
+
+correlated classically with the offset, which would give ½. This is a calculation within the model,
+
+not a device-independent certification of indefinite causal order, which would require a causal
+
+witness in the sense of Araújo et al. (2015).
+
+
+
+For CTGP, parts (d) and (e) have a specific lesson. The order of unitary interactions keyed to
+
+different clocks can be indefinite, with operational consequences, as in the analyses of Castro-Ruiz
+
+et al. (2020) and Baumann and Lock (2026). The realized events, the record outcomes and the outcome
+
+of an offset-coherent measurement, nevertheless have clock-neutral identities, probabilities, and
+
+instruments. CTGP’s definite-ordering commitment (C-e) concerns stages and the realized events
+
+located in them, not unitary couplings, so parts (d) and (e) do not conflict with it. What
+
+Proposition 14.5 does not supply is a generative order of the record events. Their instruments
+
+commute, so every order gives the same law, and designating one order as generative is interpretive
+
+in the sense of §14.6. The proposition is also limited by its idealizations. Ideal clocks have
+
+Hamiltonians unbounded below, and for clocks with bounded Hamiltonians the reductions are no longer
+
+unitary (Höhn, Smith & Lock 2021). Events that occur while interactions are active, and
+
+interventions that do not single out one clock, are not covered.
+
+
+
+Q14.6 The Possible Obstruction
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A fully relational quantum theory may treat all clock choices as physically equivalent and deny that
+
+any further, objective generative ordering exists. CTGP could then still be added as an ontological
+
+interpretation, but the added structure would have to be compatible with the theory’s constraints
+
+and gauge symmetries. Two cases must be distinguished. If the added ordering has no physical
+
+effects, it is interpretive rather than a new physical variable. If it affects event probabilities,
+
+it is a physical hypothesis subject to empirical test. Section 13.10 meets the same alternative from
+
+the side of collapse dynamics: cosmological time could fix the local frame and the order of
+
+conflicting collapses covariantly, but only as a dynamical ordering (Remark 13.25).
+
+
+
+Recent work sharpens the problem. Baumann and Lock (2026) report that, of the ways of modeling
+
+interventions within relational dynamics, only one that builds the interventions into the constraint
+
+remains causally consistent across multiple clocks, that it requires some temporal delocalization,
+
+and that it naturally describes indefinite causal order. CTGP cannot simply stipulate that every
+
+clock-relative temporal ordering is the same. It must identify which physical ordering is
+
+ontologically fundamental and prove that legitimate temporal descriptions can be related to it. If
+
+indefinite causal order turned out to be fundamental, rather than a feature of clock-relative
+
+descriptions, CTGP’s primitive ordering would require generalization (C-e; Parts I–IV, §6.4).
+
+
+
+Three claims must be kept apart in assessing this possibility. (i) Every effective quantum operation
+
+has a definite classical order. The quantum switch (Chiribella, D’Ariano, Perinotti & Valiron 2013)
+
+is the standard example of a process for which this fails, and photonic quantum-switch experiments
+
+(Procopio et al. 2015) support processes whose effective operations cannot be represented as
+
+ordinary probabilistic mixtures of fixed orders within the relevant operational framework. (ii) The
+
+finer-grained physical interactions have a definite causal order. A failure of (i) does not
+
+establish a failure of (ii): for realizations in a classical background spacetime, and under
+
+specified assumptions about relativistic causality and the spacetime localization of systems,
+
+Vilasini and Renner (2024) show that such processes admit a fine-grained description with a definite
+
+acyclic causal order. This is not a general theorem that every quantum process has a definite
+
+underlying causal order, and it does not address superpositions of spacetime geometry (§15.1). (iii)
+
+A single history of physical events is realized. Neither (i) nor (ii) supplies this; it requires
+
+single-outcome realism (C-d). In suitable models, Bohmian mechanics supplies definite trajectories
+
+and thereby one realized history; a GRW flash ontology supplies definite flashes, but those flashes
+
+need not identify which effective operation order was realized. These are illustrations, not
+
+established relativistic solutions. CTGP’s definite-ordering commitment (C-e) concerns stages and
+
+the realized events located in them, so operational causal nonseparability alone neither establishes
+
+nor refutes CTGP. The generalization contemplated above would be needed only if indefinite order
+
+proved fundamental, at the level of (ii) or of the generative ordering itself, rather than a feature
+
+of effective operations or clock-relative descriptions.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q15. Quantum Gravity
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q15.1 Fundamental Generative Order Versus Classical Cosmological Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In the classical regime, CTGP identifies the present with a level set of the cosmological time
+
+T_g(p) = sup { L_g(γ) : γ a past-directed causal curve from p }, subject to the regularity
+
+conditions of §13.1. A fundamental quantum theory of gravity may have no single classical metric. A
+
+state of the schematic form α|g_1⟩ + β|g_2⟩, with g_1 and g_2 inducing different cosmological-time
+
+functions, has no unique classical T. The program therefore distinguishes
+
+
+
+        fundamental generative order  ≠  classical cosmological-time function.
+
+
 
 The two must agree in the appropriate classical limit, but they need not coincide at the fundamental
 
@@ -197,261 +371,3 @@ theory. Each is a target, not a result.
     an adaptation rather than as a new theorem. CTGP’s contribution would be ontological: whether
 
     one birth order can be real while its labeling is unobservable. That reading faces a genuine
-
-    tension. If the birth orders of unrelated elements are pure gauge, asserting that one of them is
-
-    physically real adds structure that the invariant theory cannot detect. That may be acceptable
-
-    as empirically inaccessible ontology, the interpretive case of §14.6, but it requires a
-
-    principled defense.
-
-
-
-    (G2) *A finite quantum-geometry model.* Take finitely many geometric configurations q, a
-
-    physical state Σ_q c_q |q⟩, and an instrument representing geometry-related events. Prove that
-
-    each update maps physical states to physical states, that outcome probabilities are gauge-
-
-    invariant, that the law generates one realized history without a future boundary condition, and
-
-    that the history measure is consistent under admissible changes of description. Such a model
-
-    would be a controlled finite analogue, not compatibility with an established theory of quantum
-
-    gravity.
-
-
-
-    (G3) *Two semiclassical branches.* Take a state concentrated on two classical geometries whose
-
-    cosmological-time functions T_1 and T_2 differ, without assuming that any cosmological time
-
-    exists on the superposition. Ask whether one branch-independent ordering of events can be
-
-    defined that reduces in each branch i to F_i(T_i), with F_i increasing, wherever T_i is regular.
-
-    The possible outcomes are that a common ordering exists, that it exists only approximately, that
-
-    an additional physical clock or reference field such as Brown–Kuchař dust is needed, or that the
-
-    construction fails. A failure would be informative, since it would identify a genuine
-
-    incompatibility between a particular formulation of CTGP and a particular model of quantum
-
-    geometry.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q16. Roadmap
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Stage                           | Goal and deliverable            | Status in this preprint
-
---------------------------------+---------------------------------+---------------------------------
-
-1. Formal specification         | Definitions, conditions,        | Done for the finite domain
-
-                                | exclusions; L and S related     | (Parts VI–VIII, §12)
-
-                                | precisely                       |
-
-
-
-2. Relativistic toy model       | Regulated single-outcome model  | Discrete analogues (Thm 13.4,
-
-                                | on a fixed background:          | Prop. 13.7); free-field
-
-                                | normalization, history          | detectors (Thm 13.9); fixed-
-
-                                | consistency, covariance         | region Gaussian collapse (Cor.
-
-                                |                                 | 13.14) and its energy cost
-
-                                |                                 | (Prop. 13.16); Poisson
-
-                                |                                 | locations, conditional (Thm
-
-                                |                                 | 13.21); obstructions to full
-
-                                |                                 | covariance (Props 13.22–13.24);
-
-                                |                                 | candidate cosmic-time completion
-
-                                |                                 | and its gapless-pointer variant
-
-                                |                                 | (§13.11), not adopted
-
-
-
-3. Temporal QRFs                | Clock reductions from a neutral | Distinctions and Prop. 14.2;
-
-                                | description; event identity     | late-record instruments with
-
-                                | across clock changes            | ideal clocks (Prop. 14.5);
-
-                                |                                 | Conjecture 14.4 open
-
-
-
-4. Interacting, curved quantum  | Interactions, regularization,   | Sufficient condition (Thm
-
-field theory                    | continuum limits, curved        | 13.17); probe test (Target
-
-                                | backgrounds                     | 13.19) open
-
-
-
-5. Quantum geometry             | Constrained or pre-geometric    | Test problems G1–G3 (§15.5);
-
-                                | model; event ontology;          | open
-
-                                | semiclassical limit             |
-
-
-
-Table Q4. A staged program, with the status of each stage.
-
-
-
-Each stage should be independently publishable if it yields a substantive result. Failure at a stage
-
-would also be informative: it would identify either a needed refinement of CTGP or a genuine
-
-incompatibility, rather than leaving the question open. CTGP does not need to abandon its continuous
-
-global generation, its rejection of density-weighted generation, or its unique factual past to
-
-pursue this program. It does need to keep a clear line between its foundational ontology and any
-
-particular quantum implementation.
-
-
-
-====================================================================================================
-
-PART X. Results and Outlook
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q17. Scope, Results, and Open Problems
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q17.1 What Kind of Result This Is
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The preprint establishes an existence result, conditional on the CTGP interpretation: at least one
-
-well-defined model, within an explicitly specified class, has a structure that jointly satisfies the
-
-formal counterparts of CTGP’s quantum commitments. The mathematics establishes the structure;
-
-reading that structure as one realized present grounded in primitive past-tensed properties is
-
-CTGP’s interpretation (Ontological Reading 4.3, Thesis 5.10, §5.7), and mathematical consistency is
-
-not metaphysical vindication. It does not establish general compatibility, which would require
-
-showing that every physically admissible QRF theory can accommodate those commitments. It does not
-
-establish physical adequacy, which would require reproducing the relevant features of established
-
-quantum physics, including relativistic quantum field theory, and of general relativity. Existence
-
-results of this kind are a standard and useful form of progress: they show that a set of commitments
-
-is consistent and provide a concrete object on which objections can be tested. In the terms of Table
-
-3, the finite model establishes mathematical compatibility on its own domain. Part IX establishes
-
-finite-dimensional analogues of the relativistic and temporal results it requires, and states the
-
-rest as targets.
-
-
-
-Q17.2 Established
-
-~~~~~~~~~~~~~~~~~
-
-
-
-Within the class of models of Part VI (finite symmetry group, regular representations, invariant
-
-unitary-plus-instrument dynamics) and its continuous-time form (§9), and in the explicit instance of
-
-Part VII:
-
-
-
-    (1) Two frame descriptions describe one complete state iff they satisfy Criterion 5.5, iff they
-
-    lie in one description orbit; the orbits partition the frame descriptions (Theorem 5.6,
-
-    Proposition 5.8). Ontological identity of the represented world is the further interpretive
-
-    Thesis 5.10.
-
-
-
-    (2) Admissible truth profiles are characterized exactly (Theorem 4.8).
-
-
-
-    (3) State correspondence does not settle identity of history (Proposition 5.9); for invertible
-
-    laws, every present ray is reachable along every finite event sequence from a suitably chosen
-
-    initial ray (Proposition 4.12).
-
-
-
-    (4) Determinacy is frame-independent, with a three-tier criterion in which primitive events,
-
-    distinguished from sharp values, carry single-outcome realism (Definition 5.1, Propositions 4.4
-
-    and 5.2).
-
-
-
-    (5) Valid frame changes intertwine the generative law: the measure over histories, the
-
-    conditional independence of future from past given the present, and the truth of every
-
-    determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
-
-    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
-
-    (Corollary 5.13).
-
-
-
-    (6) Ontological identity, physical equivalence, and observational indistinguishability are
-
-    distinct relations, ordered by strict implication (Proposition 5.19).
-
-
-
-    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
-
-    idle (Theorem 5.20).
-
-
-
-    (8) The model has a continuous-time form, with histories as marked point processes, for which

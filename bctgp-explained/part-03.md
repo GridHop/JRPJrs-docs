@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 70 (1,794 words)
+Part 03 of 70 (1,788 words)
+
+degrees of freedom in the configuration λ = 0 adopted in §6.9.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+3. Phenomenology of Temporal Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+3.1 The Phenomenological Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
+
+explain, rather than explain away, the felt asymmetry between past and future — the sense that one
+
+is moving through time from a fixed past into an open future, that the present is where things are
+
+'happening,' and that the past is closed while the future is not. This is not merely an intuitive or
+
+folk-psychological datum; it is a structural feature of experience that any reductive or eliminative
+
+account must engage.
+
+
+
+CTGP argues that the block universe does not meet this constraint in the sense sought here — not
+
+because it gives the wrong answer, but because its ontology supplies no becoming for the
+
+phenomenology to track. On the block view, all events are equally real and equally fixed. The
+
+subjective sense of temporal flow becomes at best an illusion — a feature of how observers represent
 
 their situation from inside the block — and at worst an inexplicable brute fact about certain
 
@@ -293,39 +333,3 @@ that spacetime crystallizes from an uncertain quantum future into a determinate 
 indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
 
 commitment to objective temporal becoming but differs in several respects. First, CTGP does not
-
-require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
-
-cosmological time, a classical geometric invariant, and is compatible with multiple quantum
-
-interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
-
-ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter
-
-system without requiring quantum indeterminacy as the mechanism of generation, while remaining
-
-compatible with objective-collapse, consistent-histories, and epistemic interpretations alike.
-
-
-
-The moving spotlight view occupies a different position: the present moves through a complete four-
-
-dimensional manifold. Skow (Skow 2015) argues that it is the strongest rival to the block universe,
-
-although he ultimately defends the block. CTGP rejects the moving spotlight framing because it
-
-presupposes the block and adds a moving 'now' to it — a double ontology that CTGP finds unmotivated.
-
-CTGP's ontological economy is greater: there is no pre-existing block; there is only the continually
-
-generated present state together with its inherited causal structure, formally represented by M(σ).
-
-
-
-4.4 The Mathematical Formalism Is Interpretation-Neutral
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-An important clarification: the four-dimensional mathematical formalism of GR is neutral among

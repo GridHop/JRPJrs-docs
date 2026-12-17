@@ -1,6 +1,226 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 43 of 70 (1,786 words)
+Part 43 of 70 (1,791 words)
+
+probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for k
+
+= 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order
+
+compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every
+
+initial segment is an order ideal, and every element is eventually listed. Sequential generation
+
+along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and
+
+hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of
+
+P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □
+
+
+
+Proposition 13.7 removes the finiteness of the event set while keeping discreteness: countably many
+
+slots, finitely many outcomes per slot, and bounded operators. It constructs a probability measure
+
+over infinite histories; it does not assert that the conditional quantum state converges to a limit
+
+after infinitely many events. Past-finiteness is natural in regulated models, and it is the defining
+
+property of causal sets grown from a beginning, whose generative orders are the natural labelings of
+
+the growth process (§15.2(iii)). In the numerical check (Appendix B, item 14), the law on an order
+
+ideal computed from that ideal’s instruments alone agrees with the marginal of the full law to
+
+within 1.1 × 10⁻¹⁶, as part (a) requires.
+
+
+
+A relativistic extension of Theorem 13.4 must supply, in addition, at least the following.
+
+
+
+    (E1) *Localization.* Instruments attached to spacetime regions rather than to abstract slots,
+
+    with continuous outcome spaces handled by measure-valued instruments.
+
+
+
+    (E2) *Causal locality of operations.* The Kraus operators by which events update the state must
+
+    be localized in the corresponding regions, so that, by microcausality, those attached to
+
+    spacelike-separated regions commute. This is a requirement on the operators themselves. It does
+
+    not by itself make the instruments causally admissible (Example 13.10).
+
+
+
+    (E3) *Operational causal order.* The predecessor relation must coincide with the causal
+
+    precedence that is relevant to signaling, and the actual instruments and their compositions must
+
+    be shown not to signal outside it. Commutativity of field observables and localization of Kraus
+
+    operators are not enough for this (Example 13.10). For extended regions it requires a
+
+    measurement framework that excludes Sorkin-type signaling, such as the probe-based schemes of
+
+    Fewster and Verch (2020) and Polo-Gómez, Garay and Martín-Martínez (2022); Theorem 13.9 verifies
+
+    it for gapless detector networks on a free field.
+
+
+
+    (E4) *Continuum limit.* A limit in which the countable, past-finite slot structure is replaced
+
+    by spacetime regions, with the history measure surviving the limit as a point process or
+
+    measure-valued construction.
+
+
+
+    (E5) *Generative hypersurfaces.* The level sets of cosmological time (§13.1) must define order
+
+    ideals of the event structure. This requires a convention for events whose regions straddle a
+
+    level set, and, for generability, a physically instantiated present state on each level set.
+
+    Proposition 13.7 does not derive a preferred cosmic-time slicing; it shows only that any
+
+    generative order of the events yields the same history measure.
+
+
+
+    (E6) *Interactions and renormalization.* The instruments must arise from an interacting,
+
+    renormalized field dynamics rather than being posited.
+
+
+
+Proposition 13.7 settles none of (E1)–(E6). It shows that the step from finitely many to countably
+
+many events, with a single history measure independent of the generative order, raises no difficulty
+
+of its own. Section 13.6 shows that a finite network of gapless detectors on a free relativistic
+
+field satisfies (E1)–(E3), and (E5) when its coupling regions are separated by level sets of
+
+cosmological time, and §13.7 extends this to spontaneous Gaussian collapses of smeared fields on a
+
+fixed family of regions. Section 13.10 extends it further to collapses at Poisson-distributed
+
+locations, conditionally on causal orderability, and §13.9 gives a sufficient condition for (E3)
+
+that does not depend on free fields. (E4) and (E6) remain open.
+
+
+
+Q13.6 A Relativistic Construction: Gapless Detectors on a Free Field
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The requirements (E1)–(E3) and (E5) can be met exactly in one relativistic setting: finite networks
+
+of gapless two-level detectors coupled linearly to a free scalar field on a fixed globally
+
+hyperbolic spacetime. In this measurement model the realized events are detector outcomes triggered
+
+by specified couplings, not spontaneous flashes; the spontaneous version is discussed in §13.7.
+
+
+
+Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (M, g), obeying a
+
+linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy [φ(f),
+
+φ(h)] = i E(f, h), where E is the causal propagator, the difference of the advanced and retarded
+
+fundamental solutions (sign conventions aside). Its key property is that E(f, h) = 0 whenever no
+
+causal curve joins the supports of f and h (Wald 1994; Hollands & Wald 2015). Write W(f) = exp(i
+
+φ(f)) for the Weyl operators, which satisfy
+
+
+
+        W(f) W(h) = e^{−(i/2) E(f,h)} W(f + h),     W(−h) W(g) W(h) = e^{i E(h,g)} W(g).
+
+
+
+The field may be in any state ω; where a formula needs one, ω is a quasi-free state with vanishing
+
+one-point function, such as the vacuum, for which ω(W(g)) = exp(−½ ω(φ(g)²)).
+
+
+
+Definition 13.8 (Gapless detector network). A gapless detector network consists of finitely many
+
+two-level detectors j = 1, …, n. Detector j has a coupling region O_j, a real test function f_j
+
+(smooth and compactly supported) with support in O_j, and a coupling constant λ_j. It starts in the
+
+state |0⟩, interacts through the unitary U_j = exp(i λ_j σ_x^{(j)} ⊗ φ(f_j)), and is then read out
+
+by a projective measurement of σ_z^{(j)}. The regions are causally orderable: the transitive closure
+
+≺ of the relation “O_i meets the causal future of O_j”, for i ≠ j, is a strict partial order.
+
+
+
+Gapless means that the detector has no internal Hamiltonian while it interacts. The time-ordered
+
+propagator generated by a coupling λ_j χ_j(t) σ_x ∫ F_j φ then differs from U_j only by a phase,
+
+because the commutators of the interaction at different times are multiples of σ_x² = 1. Since U_j =
+
+cos(λ_j φ(f_j)) + i σ_x sin(λ_j φ(f_j)), the instrument induced on the field by detector j has Kraus
+
+operators
+
+
+
+        K^j_0 = cos(λ_j φ(f_j)),     K^j_1 = i sin(λ_j φ(f_j)),
+
+
+
+which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K^j_0 + (K^j_1)† K^j_1
+
+= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
+
+
+
+        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
+
+
+
+This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
+
+each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
+
+W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
+
+
+
+Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
+
+state of the field:
+
+
+
+    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
+
+    corresponding conditional state, are the same for every foliation, that is, for every linear
+
+    extension of ≺.
+
+
+
+    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
+
+    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
 
     no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
 
@@ -95,205 +315,5 @@ field’s initial conditions faster than light. The conclusion agrees with detec
 theory, in which updates induced by local probe couplings avoid Sorkin-type signaling (Polo-Gómez,
 
 Garay & Martín-Martínez 2022; compare Fewster & Verch 2020).
-
-
-
-Three things should be distinguished in interpreting the theorem: the spacetime support O_j of the
-
-detector–field interaction; the location and timing of the detector’s readout; and the effective
-
-instrument on the field obtained by conditioning on that readout. Theorem 13.9 concerns the third.
-
-It proves causal properties of the effective field instruments of the network, assuming that each
-
-detector is read out after its interaction and treating the detector as an idealized probe. When a
-
-coupling region is extended, a fully spacetime-local implementation of the detector together with
-
-its readout would require further modeling of the probe itself. This qualification concerns physical
-
-realization; it does not affect the algebraic proof.
-
-
-
-Theorem 13.9 is exact within its model, and the numerical checks below only illustrate it. Exactness
-
-within a model is not physical completeness. The model assumes a fixed spacetime, a free field,
-
-externally specified couplings, and detectors with no internal Hamiltonian during the interaction,
-
-and these assumptions are central to the proof. A nonzero energy gap makes the coupled detector
-
-observable time-dependent, and the nonselective update then generally ceases to be diagonal on Weyl
-
-operators. The theorem is therefore not a claim about arbitrary relativistic detector measurements,
-
-realistic detector hardware, or interacting fields.
-
-
-
-Example 13.10 (Localized Kraus operators are not enough). Replace the detector at C by the unsharp
-
-Lüders instrument with Kraus operators √(g(φ(f_C))) and √(1 − g(φ(f_C))), where g(x) = (1 + tanh
-
-2x)/2. Its Kraus operators are bounded functions of the smeared field in C, so it satisfies (E2),
-
-and they commute with every operation localized in a region causally separated from C. But its
-
-nonselective update is not diagonal on Weyl operators:
-
-
-
-        Σ_s √(g_s(φ(f_C))) W(h) √(g_s(φ(f_C))) = W(h) Σ_s √(g_s(φ(f_C) + E(h, f_C))) √(g_s(φ(f_C))),
-
-
-
-with g_+ = g and g_− = 1 − g. The right-hand side is W(h) times a non-constant function of φ(f_C),
-
-which fails to commute with φ(f_A) when E(f_A, f_C) ≠ 0. An operation by Alice can therefore change
-
-Bob’s statistics through C even though A and B are causally separated. This is Sorkin’s problem. A
-
-numerical realization reproduces the commutation pattern of Sorkin’s configuration (E(f_A, f_B) = 0,
-
-E(f_A, f_C) = E(f_C, f_B) = 1) with two oscillator modes in the vacuum state, using λ_A = 0.9, λ_C =
-
-0.8, λ_B = 0.7, and a kick with α = 1.5 (Appendix B, item 17). With a gapless detector at C, Bob’s
-
-probability of reading 1 is 0.3665447170, equal to the formula of Theorem 13.9(c), and neither
-
-Alice’s detector nor her kick changes it by more than 10⁻¹⁵. With the unsharp Lüders instrument at
-
-C, Bob’s probability is 0.275038, and Alice’s detector shifts it by −0.021492 and her kick by
-
-−0.046628. These values change by less than 10⁻⁷ when the Fock cutoff is raised from 40 to 50 quanta
-
-per mode. Because Theorem 13.9(b) is state-independent and uses only the commutation relations, the
-
-two-mode realization is an exact test of the algebraic mechanism, not a computation in a particular
-
-spacetime.
-
-
-
-Example 13.10 shows why (E2) and (E3) must be kept separate. Localizing the Kraus operators of each
-
-operation is not enough. Causal admissibility is a property of the actual instruments and of their
-
-composition, and it must be proved for the class of operations in use; Theorem 13.9 proves it for
-
-gapless detector networks on a free field, and Theorem 13.13 for every network of Weyl-diagonal
-
-instruments.
-
-
-
-Connection to CTGP. In a gapless detector network the realized detector outcomes are Tier 1 events,
-
-and the complete present state on an admissible hypersurface consists of the field state together
-
-with the detectors’ records. For a specified network, the law of the next outcome depends only on
-
-that present state, so the network is generable in the sense of Definition 12.1, (A2)–(A5). The
-
-truth profile records the realized outcomes and is dynamically idle. Because cosmological time is in
-
-general only locally Lipschitz (§13.1), the construction is formulated for arbitrary admissible
-
-orderings. A generic globally hyperbolic spacetime also admits smooth Cauchy temporal functions
-
-(Bernal & Sánchez 2003, 2005). Whenever the coupling regions can be separated by level sets of the
-
-cosmological time T, ordering them by T is a linear extension of ≺, because T increases strictly
-
-along future-directed causal curves. CTGP’s generative order is then one of the admissible
-
-foliations, and by Theorem 13.9(a) and Corollary 13.5 the history law is the same for it as for any
-
-other. Three steps must be kept apart here. First, the network’s history law is independent of the
-
-admissible ordering of its regions; Theorem 13.9 establishes this. Second, the background spacetime
-
-admits a regular cosmological time whose level sets separate the regions; this is an assumption
-
-about the geometry. Third, those level sets are the ontological presents; this is CTGP’s
-
-interpretation. Theorem 13.9 supports only the first step, which is what makes the other two
-
-consistent with it. Within this class, then, the measurement-model version of Target 13.6 holds for
-
-finite networks: (i)–(v) are satisfied, with (iii) secured by part (b). What remains open is the
-
-spontaneous version, detectors with internal dynamics, interacting fields, and infinitely many or
-
-continuously distributed events, that is, (E4) and (E6).
-
-
-
-Q13.7 Toward Spontaneous Events: Weyl-Diagonal Collapse
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The proof of Theorem 13.9(b) uses one property of the gapless detector: its nonselective update
-
-multiplies every Weyl operator by a number. Inserting arbitrary stochastic collapses into the model
-
-would risk reintroducing the signaling of Example 13.10. The natural route toward spontaneous events
-
-is therefore to keep that property and ask which event-generating instruments have it.
-
-
-
-Definition 13.11 (Weyl-diagonal instrument). Let O be a bounded spacetime region and H_O a finite-
-
-dimensional space of real test functions supported in O. An instrument with finitely or continuously
-
-many outcomes is a Weyl-diagonal instrument localized in O if (i) its Kraus operators belong to the
-
-von Neumann algebra generated by the Weyl operators W(h), h ∈ H_O, and (ii) its nonselective update
-
-satisfies N*(W(g)) = c(g) W(g) for every test function g, for some function c.
-
-
-
-Examples are the gapless detector of Definition 13.8, with c(g) = cos(λ E(f, g)), and the unitary
-
-kick, with c(g) = e^{iαE(f,g)}. The random-displacement channel ρ ↦ ∫ W(h) ρ W(h)* dμ(h), with μ a
-
-probability measure on H_O, is also Weyl-diagonal, with c(g) = ∫ e^{iE(h,g)} dμ(h). The nonselective
-
-gapless detector is exactly the random displacement by +λf or −λf, each with probability 1/2.
-
-
-
-Proposition 13.12 (Gaussian collapse of a smeared field). Let h be a real test function supported in
-
-O and σ > 0. The instrument with outcome y ∈ ℝ and Kraus operators
-
-
-
-        K_y = (2πσ²)^{−1/4} exp(−(φ(h) − y)² / (4σ²))
-
-
-
-is normalized, ∫ K_y† K_y dy = 1, and Weyl-diagonal, with
-
-
-
-        N*(W(g)) = exp(−E(h, g)² / (8σ²)) W(g).
-
-
-
-Its outcome y is distributed by the Born rule for φ(h) smoothed at width σ, and the selective update
-
-multiplies the spectral amplitude of φ(h) by a Gaussian of width σ centered at y. It is a collapse
-
-of the smeared field φ(h) around the realized value y. Combining it with a hit probability p, so
-
-that with probability 1 − p nothing happens, gives the Weyl-diagonal instrument with c(g) = 1 − p +
-
-p exp(−E(h, g)² / (8σ²)).
 
 

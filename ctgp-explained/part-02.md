@@ -1,6 +1,12 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 63 (1,788 words)
+Part 02 of 64 (1,796 words)
+
+constraints while sustaining an open-future ontology.
+
+
+
+The framework therefore pursues three interlocking goals: (a) preserving local relativistic
 
 constraints, (b) articulating a global ontology in which only the present physical state exists,
 
@@ -55,6 +61,24 @@ discrete approaches to quantum gravity are compatible with CTGP as possible disc
 its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
 
 picture is a continuously advancing generative flow, not a sequence of discrete frames.
+
+
+
+Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally
+
+turns into a later state, State B, leaving State A no longer existing. An everyday case shows the
+
+same thing on a small scale. A cup of coffee at 80 °C (State A) cools to 60 °C (State B), passing
+
+through every temperature in between with no jumps. Once it is at 60 °C, there is no 80 °C coffee
+
+still existing anywhere: the coffee that was at 80 °C is now at 60 °C, and the heat it gave off, now
+
+warming the surrounding air, is among the physical consequences of State A that remain. The earlier
+
+state is gone; the coffee, and what State A led to, are not. CTGP says the same of the universe as a
+
+whole.
 
 
 
@@ -307,23 +331,3 @@ ontologically real. That is the philosophical disagreement at issue.
 
 
 CTGP's generative ontology provides the required apparatus. Reality advances as a continuously
-
-flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
-
-n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
-
-by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
-
-neither is what produces it, since generation itself is primitive (§6.12). The differential notation
-
-Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
-
-between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
-
-history of the universe up to the present flow parameter σ, while only the present state possesses
-
-ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
-
-M(σ) should accordingly be read as a formal representation of causal ancestry and generative
-
-ordering, not as a collection of simultaneously existing historical states; the symbol organizes the

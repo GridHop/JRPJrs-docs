@@ -1,3 +1,5 @@
+This is the fission problem associated with Derek Parfit.
+
 The puzzle dissolves if identity holds at a stage, as on the occasional identity view defended by André Gallois (1998). Before the division there was one person, and each successor was that person; after it, they are two, and nothing later is identical to both. Transitivity holds at every stage; what fails is the assumption that an identity holding at one stage holds at every later one.
 The case does show that unrestricted psychological continuity cannot, by itself, serve as a sufficient criterion of numerical identity: a successor reconstructed from a representation of the original could be just as psychologically continuous without having been the original. A division by transformation, with nothing rebuilt from a representation, leaves each successor having been the original, and no condition excluding branching is needed.
 

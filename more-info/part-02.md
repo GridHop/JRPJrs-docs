@@ -1,6 +1,6 @@
 # More Info
 
-Part 02 of 6 (1,791 words)
+Part 02 of 6 (1,789 words)
 
 • Structurally unknowable: the necessary information can never reach the relevant observer or
 
@@ -134,7 +134,11 @@ fields, and records and continue to propagate through later structures. Present 
 
 exhibit lawful physical continuity and may bear transformed structures, causal records, and
 
-distributed consequences of earlier states, without preserving those earlier states themselves.
+distributed consequences of earlier states, without preserving those earlier states themselves. Put
+
+simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally
+
+turns into a later state, State B, leaving State A no longer existing.
 
 
 
@@ -397,17 +401,3 @@ require causelessness.
 
 
 Coherence can also be retrospective without being prescient. A completed causal process can be
-
-reconstructed afterward as a continuous chain even though nothing within it possessed foreknowledge
-
-of how it would end.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-14. A complete causal history without a complete history book
-
-----------------------------------------------------------------------------------------------------
-
-

@@ -1,3 +1,6 @@
+This matters because people often describe themselves as having confirmed an entire explanation when they have actually confirmed only some of its components.
+"For example:
+'You observe a correlation, but that doesn’t establish causation.
 You observe behavior, but that doesn’t establish the exact intention behind it.
 You observe a physical representation, but that doesn’t establish that the representation is identical to what it represents.
 You observe that a claim is widely accepted, but that doesn’t establish its truth.'"
@@ -96,7 +99,7 @@ PART II. Causation, Time, and Becoming
 
 Cosmic-Time Generative Presentism (CTGP) proposes that only the currently generated state of the universe exists. Earlier states do not persist as independently real regions of spacetime. What ceases to exist is each earlier state itself; the systems that were in those states may persist, subject to their own conditions of persistence.
 
-The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves.
+The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves. Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no longer existing.
 
 The present is not merely whichever coordinate is labeled “now.” Under CTGP, it has ontological significance as the currently generated reality.
 
@@ -137,10 +140,4 @@ causal influence ≠ surviving information ≠ recoverability
 Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
 
 For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
-
-Even the reader’s memory could disappear without undoing those consequences.
-
-This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
-
-Under CTGP, present physical reality may bear consequences of earlier events without containing enough information to reconstruct those events.
 

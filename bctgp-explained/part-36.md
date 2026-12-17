@@ -1,6 +1,230 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 36 of 70 (1,790 words)
+Part 36 of 70 (1,785 words)
+
+records are erased or never formed, the question has an answer that no one may be able to learn.
+
+This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
+
+boundary of fact (Parts I–IV, §5.2.1).
+
+
+
+Q5.6 Where L Sits Relative to the Quantum State (Task T4)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preceding results can be collected into a single statement.
+
+
+
+Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
+
+
+
+    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
+
+    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
+
+    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
+
+
+
+    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
+
+    Theorem 4.8.
+
+
+
+    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
+
+    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
+
+    of S (Proposition 4.12).
+
+
+
+    (iv) L is accurate. Together with the law, L fixes S at every stage after the first (Proposition
+
+    4.11), and Had(σ″, φ) ∈ L_σ iff φ was the case at σ″.
+
+
+
+    (v) L is frame-covariant. Its frame-relative forms are related by the translations τ_{A→B}, and
+
+    identity of history across frames is exactly agreement of L modulo translation (Proposition
+
+    5.8).
+
+
+
+    (vi) L carries no extra dynamical assumptions. No law refers to L, so including L in the
+
+    complete ontology adds no variable that affects successor generation, and it does not require
+
+    any past-tensed property to correspond to a measurable quantum observable.
+
+
+
+Point (vi) answers the concern that including past-tensed properties in the complete ontology might
+
+require treating them as additional variables that influence the dynamics, or might require every
+
+ontologically real property to have an independently measurable observable. Neither follows. Tier 1
+
+truths about which events occurred are not eigenvalues of any present observable: by Proposition
+
+4.12, no present measurement can distinguish the complete histories that end in a given state. They
+
+are nonetheless facts, and they are the facts that distinguish those histories.
+
+
+
+Schematically, the order of determination at one transition is:
+
+
+
+        S_σ  ──K──▶  k  ──▶  S_{σ′} = [F_k W Ψ_σ]   and   ΔL_{σ→σ′} = { Had(σ, S_σ), Had(σ→σ′, k) }.
+
+
+
+The kernel produces the event. The event, together with the law, produces the next state and the
+
+next past-tensed truths. Nothing flows from L back into K.
+
+
+
+Q5.7 Why a Primitive Lucretian Profile Rather Than an Encoding of the Event History
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural question remains. Why should the truth profile be regarded as a primitive ontological
+
+feature of the present world, rather than as a formal encoding of the realized event history, as it
+
+would be in an ordinary single-outcome flash ontology that simply associates historical propositions
+
+with earlier events? The mathematics cannot answer this question, and it is important to see why.
+
+
+
+Proposition 5.21 (Formal equivalence). For fixed law and initial state, the map ω ↦ L(ω) is a
+
+bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
+
+
+
+Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
+
+4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
+
+states by R_A. □
+
+
+
+Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
+
+this preprint could be restated with the realized sequence of events in place of L. The difference
+
+between the two readings is not structural but concerns where the truthmakers for past-tense truths
+
+are located, and that is fixed by the background ontology of time.
+
+
+
+On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
+
+they are the truthmakers for propositions about them; nothing in the present need do that work. A
+
+growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
+
+events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
+
+truths: what is true about the past must be grounded in what exists, and on presentism only the
+
+present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
+
+unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
+
+that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
+
+make past-tense propositions true, and the options are limited.
+
+
+
+    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
+
+    rules this out within the model: the present physical state is reachable along every event
+
+    sequence from a suitable initial state, so no function of the present physical state, and hence
+
+    no record contained in it, fixes the complete past. Grounding past truths in records would leave
+
+    many of them without truthmakers, and it would make the past revisable whenever records degrade,
+
+    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
+
+
+
+    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
+
+    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
+
+    representation is formally the event history again. It still requires a fact that selects which
+
+    abstract history is the actual one, and on presentism that fact must be a fact about the
+
+    present. Supplying it is exactly what a Lucretian property does.
+
+
+
+    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
+
+    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
+
+    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
+
+    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
+
+
+
+The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
+
+presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
+
+realized events true: what the eternalist locates in existing past flashes, the presentist locates
+
+in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
+
+profile carries the same structure as the history it grounds, located in the present rather than
+
+spread across existing times. Within the formalism the profile does two further jobs that any
+
+adequate ontology must assign to something: it settles identity of history across frames when the
+
+present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
+
+
+
+The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
+
+present, and future times exist simultaneously, which would identify distinct times with one time.
+
+In its standard sense, it holds that entities and events located at different times exist
+
+tenselessly, each at its own time, and their equal ontological status does not make those times
+
+simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
+
+different times into one. It is that CTGP denies that past and future stages exist alongside the
+
+present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
+
+longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
 
 properties, and the future becomes actual only through generation. This ontological question is
 
@@ -163,241 +387,3 @@ Q7.1 Deterministic Part
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
-
-configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
-
-Define
-
-
-
-        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
-
-
-
-        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
-
-
-
-Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
-
-P_{ij}(r) depends only on a separation. So H and W are invariant.
-
-
-
-Q7.2 The Flash Instrument
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
-
-
-
-        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
-
-
-
-where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
-
-stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
-
-with Kraus operators
-
-
-
-        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
-
-
-
-Event (i, j, d) is a relational flash: an objective event centered on the separation d between
-
-particles i and j. Completeness holds because Σ_d w(r−d) = 1 for every r, so Σ_d F_{(i,j,d)}†
-
-F_{(i,j,d)} = (λ/3) · 1 for each pair, and the three pairs together with F_∅ sum to the identity.
-
-Every F_k is invariant, since it is a function of separations. Because w(r) > 0 for every r and λ <
-
-1, every F_k is invertible, so Proposition 4.12 applies. The sharp limit s → 0 gives w(r) = δ_{r,0},
-
-in which a flash projects exactly onto separation d and is no longer invertible.
-
-
-
-Q7.3 Frame Forms
-
-~~~~~~~~~~~~~~~~
-
-
-
-In frame A the relational projectors take the forms P_{AB}(r) → [x = r], P_{AC}(r) → [y = r],
-
-P_{BC}(r) → [y − x = r]; in frame B they become [u = −r], [v − u = r], [v = r]. Appendix A lists all
-
-three frames. Hopping of the frame particle itself appears as a joint shift of all relative
-
-coordinates: in frame A, moving A one site to the right lowers both x and y by one. This is how
-
-“motion of the reference frame” appears inside the frame’s own description. By Lemma 3.7, each of
-
-these forms is the conjugate of the others by the appropriate V, so the frame-relative laws satisfy
-
-Definition 5.11.
-
-
-
-Q7.4 Why the Flashes Must Be Relational
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Suppose one tried to use an absolute collapse operator, for example the projector P_{abs} onto “C is
-
-at site 0”. P_{abs} is not invariant. Applied to any Ψ ∈ H_{phys}, it produces a vector supported on
-
-configurations with c = 0, and its translation-averaged part has squared norm only 1/N of the total,
-
-because the N translates of that support are mutually orthogonal and only the untranslated term
-
-contributes. Hence
-
-
-
-        ‖(1 − Π) P_{abs} Ψ‖ / ‖P_{abs} Ψ‖ = √(1 − 1/N)
-
-
-
-for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
-
-state lies outside the physical space, so an absolute collapse operator does not carry physical
-
-states to physical states.
-
-
-
-The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
-
-into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
-
-with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
-
-physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
-
-be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
-
-invariant, relational operator does.
-
-
-
-Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
-
-Other formulations require only that an instrument be covariant as a whole, with the symmetry
-
-permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
-
-this kind. In such formulations the averaged channel can preserve the physical sector even though
-
-individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
-
-an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
-
-uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
-
-densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
-
-whether CSL must be so reformulated depends on the formulation and would require further argument.
-
-What the present construction establishes is sufficiency: invariant relational collapse operators
-
-provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
-
-proved above concerns the action of an operator on physical states; it does not show that every
-
-physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
-
-which is one realization among others.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q8. The Criteria in the Model, With Numerical Checks
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q8.1 Generative Law and Single Outcome
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
-
-‖F_k W Ψ_σ‖² and updates the state. Within a branch domain, the realized history is a single
-
-sequence of events. Sequences not realized in that domain are not facts of it: they have kernel
-
-probabilities before the transition and no Had-properties in that domain afterward. Under Postulate
-
-6, each alternative event is realized in a branch domain of its own, whose present world acquires
-
-its Had-property. This is single-outcome realism (C-d) at the level of the primitive ontology.
-
-Macroscopic outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-
-
-particle model, each flash is already an event.
-
-
-
-Q8.2 Weak Non-Supervenience in the Sharp Regime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
-
-exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
-
-Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
-
-The histories
-
-
-
-        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
-
-
-
-both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
-
-resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
-
-(A,C,3)) under ω*.
-
-
-
-Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
-
-P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
-
-rank-one projector
-
-
-
-        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
-
-
-
-With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
-
-e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
-
-therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
-
-⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity

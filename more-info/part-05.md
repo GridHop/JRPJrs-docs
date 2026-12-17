@@ -1,6 +1,36 @@
 # More Info
 
-Part 05 of 6 (1,794 words)
+Part 05 of 6 (1,790 words)
+
+Personal identity is not preserved merely by preserving information. It is preserved by the kind of causal continuity through which one presently existing individual develops into its next state. A representation can preserve everything needed to describe an individual without becoming that individual.
+
+
+
+Whether reality uniquely dictates that criterion, or whether it is the convention that best captures
+
+the distinctions that matter, remains an open question.
+
+
+
+====================================================================================================
+
+PART V. Human Duplication as a Future Technology
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+25. Clones and duplicates
+
+----------------------------------------------------------------------------------------------------
+
+
+
+A biological clone is only a genetic copy. It begins as an embryo and is born as a baby with no
+
+memories, much like an identical twin born later. Mammalian cloning has been demonstrated since the
 
 birth of Dolly the sheep in 1996, and macaque monkeys were cloned in 2018, but human reproductive
 
@@ -377,31 +407,3 @@ PART VII. Fiction as a Laboratory for Philosophy
 Worldbuilding can do what philosophers and theoretical scientists do: it changes one foundational
 
 assumption and follows the consequences. If consciousness cannot simply cease, rules for death are
-
-needed. If identity survives bodily transformation, duplication becomes a problem. If private
-
-thoughts cannot be punished, justice must operate on observable conduct. If magic exists, it needs
-
-constraints, or it destroys causal and narrative coherence. If artificial general intelligences
-
-genuinely experience existence, “artificial” does not settle questions of meaning or personhood. A
-
-fictional world can turn these questions into permanent world rules rather than convenient plot
-
-devices, and can make its justice system explicitly non-omniscient, so that judgments rest on
-
-observable evidence and human inference rather than supernatural certainty. Fiction can serve this
-
-purpose honestly because it states what is not so without deceiving anyone: its statements are not
-
-offered as assertions about the actual world.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-35. Outcomes without foreknowledge
-
-----------------------------------------------------------------------------------------------------
-
-

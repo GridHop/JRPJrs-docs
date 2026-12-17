@@ -1,6 +1,194 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 70 (1,788 words)
+Part 12 of 70 (1,792 words)
+
+dynamics of its own — density-dependent generation rates and soft completions of the norm condition
+
+— are analyzed in §11; none survives the consistency requirements while producing an observable
+
+effect.
+
+
+
+Covariance and compatibility with General Relativity. All quantities introduced in the CTGP
+
+framework are constructed from the metric, its causal structure, and scalar invariants.
+
+Consequently, the theory remains invariant under arbitrary spacetime diffeomorphisms. The Einstein
+
+field equations G_{μν} = 8πG T_{μν} are unchanged (§9.1), and the generative dynamics operate only
+
+at the level of the ontological realization of spacetime events rather than modifying the local
+
+gravitational field equations. In this sense CTGP extends the interpretation of the temporal
+
+progression of spacetime without altering the empirically verified structure of General Relativity.
+
+Within the emergent geometric regime, σ is represented by cosmological time, a geometric scalar, and
+
+therefore transforms covariantly under diffeomorphisms. Fundamentally, however, σ is interpreted as
+
+a pre-geometric generative ordering parameter rather than as a scalar field defined on a pre-
+
+existing manifold. This covariance is guaranteed by construction and does not require additional
+
+assumptions.
+
+
+
+6.9 Status of the Lagrange Multiplier λ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
+
+
+
+        ∇_μσ ∇^μσ = −f(σ).
+
+
+
+Variation with respect to σ gives the propagation equation
+
+
+
+        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
+
+
+
+which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f
+
+is constant. Given σ, it transports λ along the generation flow from its value on an initial
+
+surface.
+
+
+
+The multiplier is physically meaningful. Variation with respect to the metric shows that, on the
+
+constraint surface, λ contributes the stress-energy T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ (Proposition 17.7): a
+
+pressureless fluid moving along the generation flow, with energy density proportional to λf. This is
+
+the structure of mimetic gravity (Chamseddine and Mukhanov 2013), in which such a component mimics
+
+cold dark matter; like any pressureless fluid, it develops caustics where its flow lines cross.
+
+
+
+CTGP sets λ = 0 on an initial surface. The propagation equation then keeps λ = 0 everywhere, the
+
+constraint sector contributes no stress-energy, and the Einstein–matter system is exactly that of
+
+general relativity. This choice reflects the division of labor in the framework: the Layer 2 present
+
+is defined by cosmological time (§6.1) and needs no dynamical support from λ. A nonzero λ would be a
+
+Layer 3 hypothesis — a dark-matter-like component carried by the generation flow — degenerate at the
+
+background level with ordinary cold dark matter and subject to the caustic problem discussed in
+
+§11.4. CTGP therefore adopts none of the phenomenology associated with mimetic gravity: no dust-like
+
+component, no modification of the expansion history, and no new propagating degree of freedom. The
+
+resemblance is structural only, and it is confined to the form of the constraint.
+
+
+
+6.10 Non-Arbitrariness of the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Theorem (Uniqueness of the Cosmological-Time Foliation). Let (M, g) be a spacetime with regular
+
+cosmological time τ. Then the foliation by the level sets of τ is uniquely determined: its leaves
+
+are the level sets of τ, which are future Cauchy surfaces (Theorem 17.4), and every admissible
+
+generation parameter has the form σ = F(τ) with F strictly increasing. No choice of coordinates,
+
+observers, or matter calibration enters, because τ is defined from the causal and metric structure
+
+alone and is preserved by isometries (Proposition 17.8).
+
+
+
+The “arbitrary scalar” objection therefore does not apply. Of the many time functions that a
+
+globally hyperbolic spacetime admits, the generative present is the unique one defined by maximal
+
+elapsed proper time, up to relabeling of its values. The logical chain is: causal geometry →
+
+cosmological time → a distinguished foliation → CTGP’s interpretation of that foliation as
+
+ontological co-presence. The first three links are results of general relativity; the last is CTGP’s
+
+interpretive thesis, not a theorem. Geometric naturalness does not by itself confer ontological
+
+privilege: the geometry makes the identification non-arbitrary, sparing the presentist a choice
+
+among admissible foliations by fiat, but the identification itself is a primitive posit of the
+
+ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
+
+formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
+
+finite proper time, and past-eternal, bouncing, cyclic, and emergent cosmologies lie outside its
+
+scope. §6.10.1 extends the construction to universes with a single uniform bounce; the remaining
+
+cases would require a further generalization. This limitation concerns the continuum representative,
+
+not the ontology. Cosmological time is CTGP’s realization of the primitive generative ordering in
+
+the emergent geometric regime (§10.3), not the ultimate source of that ordering; a generalized
+
+construction would replace it while leaving the ordering itself intact.
+
+
+
+6.10.1 Extension Through a Bounce
+
+
+
+Cosmological time fails in a bouncing universe without a beginning for a precise reason. (A bounce
+
+whose contracting phase itself began at an earlier singularity still has regular cosmological time,
+
+measured from that singularity.) If the contracting phase extends indefinitely into the past, causal
+
+curves continue through the bounce instead of ending at a past boundary, so τ is infinite everywhere
+
+and both regularity conditions of Theorem 17.4 fail. The construction can nevertheless be extended
+
+when the spacetime supplies a distinguished Cauchy surface to play the role of the initial
+
+singularity.
+
+
+
+Definition (Surface-relative time). Let S be a spacelike Cauchy surface. For an event p, let
+
+
+
+        τ_S(p) = ± sup { L(γ) : γ a causal curve between S and p },  τ_S = 0 on S,
+
+
+
+with the positive sign when p lies to the future of S and the negative sign when it lies to the
+
+past. The sign is fixed by the spacetime’s time orientation, not by an additional convention. On
+
+each side of S, τ_S is cosmological time with S in place of the initial singularity. The one-sided
+
+analogues of the regularity conditions of Theorem 17.4 — τ_S finite, and τ_S → 0 along every causal
+
+curve approaching S — are not additional physical assumptions: in a globally hyperbolic spacetime
 
 they follow from S being a Cauchy surface, since every past-inextendible causal curve on the future
 
@@ -143,215 +331,3 @@ Label each branch domain b by the finite sequence of branching events that separ
 domain, the domain that contains the earliest stages; the root has the empty label. The lineage of b
 
 is the chain of domains from the root to b, each the parent of the next. Write Σ_{σ,b} for the stage
-
-at σ of the member of b’s lineage that is present at σ: b itself after b begins, and the relevant
-
-ancestor of b before. The generated domain of b at stage σ is
-
-
-
-        M(σ, b) = ⋃_{σ′ < σ} Σ_{σ′, b}
-
-
-
-It is the formal representation of the past carried by b’s present stage, exactly as M(σ) is in
-
-§6.1, and it contains the shared past below b’s branching stage together with b’s own stages since.
-
-The generated domains of two branch domains coincide below their last common stage and are disjoint
-
-above it. The current hypersurface of reality at σ is
-
-
-
-        ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
-
-
-
-where 𝔅(σ) is the set of branch domains present at σ. ℛ_σ takes the place of “the present
-
-hypersurface” wherever CTGP speaks of the whole of what exists, and Σ_{σ,b} takes its place wherever
-
-CTGP speaks of one domain.
-
-
-
-Terminology. CTGP already uses “generated domain” for M(σ), the formal representation of the
-
-present’s past. A branch domain is something else: a numerically distinct region of the branching
-
-spacetime, continuing from a shared past. The two terms are kept apart throughout: “generated
-
-domain” always means M(σ, b), and in passages about branching “domain” alone means a branch domain.
-
-Other established uses of the word, such as the domain of dependence, the domain of the action, and
-
-the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is
-
-also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
-
-quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
-
-denote whole sets of decohering coarse-grained alternatives rather than single regions (Gell-Mann
-
-and Hartle 1994).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-7. General Relativity as Initial-Value Generation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Einstein's equations can be written as a well-posed initial-value problem (under standard
-
-conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
-
-to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
-
-interprets this structure as ontological generation: the next hypersurface is not pre-existing but
-
-is computed from the present one by lawful dynamics.
-
-
-
-        G_{μν} = 8πG T_{μν}
-
-
-
-The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation
-
-is not a constraint on a pre-existing four-dimensional structure but a production rule: given Σ_σ,
-
-it tells us what Σ_{σ+Δσ} is. The hyperbolic character of the equations — their dependence on
-
-initial data rather than boundary data in the future — supports this reading structurally.
-
-
-
-Becoming as primitive. Generation is not an ordinary relation between two coexisting states.
-
-Predecessor and successor are never present together, so there is no stage at which both exist and
-
-one produces the other. On CTGP, generation is primitive and tensed: the present has come to be from
-
-what was present. The division of labor is exact. Cosmological time supplies the ordering and co-
-
-presence of stages (§6.1), and the initial-value formulation supplies the lawful connection between
-
-successive stages. Neither supplies becoming itself, which is the posit that CTGP adds to both.
-
-
-
-[FIGURE: Figure 4]
-
-  Figure 4. Minkowski spacetime diagram with the light cone of an event p and simultaneity slices of
-
-  two inertial frames, illustrating the causal structure (I⁺, I⁻) underlying CTGP’s notion of
-
-  generation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-8. ADM Decomposition and Hypersurface Dynamics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-In ADM form, the spacetime metric is decomposed into lapse N, shift N^i, and the induced 3-metric
-
-h_{ij} on Σ_t. The extrinsic curvature K_{ij} encodes how Σ_t is embedded in the ambient spacetime:
-
-
-
-        g_{μν} → (h_{ij}, N, N^i)
-
-
-
-        K_{ij} = (1/2N)(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
-
-
-
-The dynamical equations and constraints provide a natural slice-to-slice picture. CTGP maps this to
-
-an ontological claim: Σ_σ is literally produced from Σ_{σ−Δσ} by lawful dynamics, without reference
-
-to a pre-existing future slice. The ADM decomposition presupposes a smooth foliation. The
-
-cosmological foliation is smooth wherever its maximizing geodesics form a single-valued congruence;
-
-where they cross and the level sets acquire corners, the dynamics are computed in a smooth foliation
-
-instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
-
-Because the field equations are covariant, the development they determine does not depend on the
-
-slicing used to compute it, so this changes nothing about which events are co-present: the level
-
-sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
-
-computing the development. The stronger claim that the data on a cornered level set by themselves
-
-determine what comes after it would require an initial-value formulation for nonsmooth
-
-hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
-
-
-
-The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
-
-consistent with the field equations. These constraints are not boundary conditions from the future
-
-but internal consistency requirements on the present slice, further supporting the generative
-
-interpretation.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-9. Action Principle on Generated Domains and Cosmological Foliation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-9.1 Action Principle
-
-~~~~~~~~~~~~~~~~~~~~
-
-
-
-The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
-
-principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
-
-stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
-
-the stationary-action condition δS = 0, where the action is taken to be:
-
-
-
-        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-where L_{GR} = (R − 2Λ)/16πG + L_{matter} is the Einstein–Hilbert Lagrangian density with matter, λ
-
-is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice σ =
-
-τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
-
-future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
-
-Variation with respect to the fields yields the constraint and propagation relations below.
-
-
-
-This action and all subsequent variational results are valid within the emergent geometric regime (ρ

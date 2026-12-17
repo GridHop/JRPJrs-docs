@@ -1,12 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 70 (1,791 words)
+Part 05 of 70 (1,788 words)
+
+cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and ρ_c := T_{μν}
+
+u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is the family of
+
+worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the maximizing
+
+geodesics that define cosmological time (§6.3). It is not used to define co-presence, and no
+
+postulate requires a physical system to belong to it in order to occupy a generative stage. The
+
+distinction is developed in §9.4.1. Throughout, “frame” means a reference frame: a standard relative
+
+to which events are described, such as an observer’s rest frame, the matter frame, or the CMB frame.
+
+A frame is not a slice of time, and the level sets of cosmological time are not frames in the sense
+
+of a film’s frames, separated by gaps. Where film frames are mentioned (§1, §3.2, §4.2, §4.5), it is
+
+only to contrast them with CTGP’s continuous, gapless generation.
+
+
+
+State. The state of a system, or of the universe as a whole, is its complete physical condition at
+
+one value of cosmological time: how its constituents are arranged (its configuration), together with
+
+how they are changing at that time. In general relativity the universe’s state at a stage is
+
+represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
 
 condition of something at a time, not an entity: it does not persist, though what it is a state of
 
-may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
+may. This fixes what it means for State A to turn into State B: the universe, which was in State A,
 
-profile to the physical state.
+is now in State B. State A, being only the universe’s condition at an earlier stage, does not
+
+survive inside State B in altered form; what continues is the universe whose state it was. The
+
+complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian profile
+
+to the physical state.
 
 
 
@@ -36,7 +72,15 @@ which are the cosmic microwave background and the neutral hydrogen observed thro
 
 longer exists. What remains is not the earlier organization but its physical consequences, carried
 
-by the present configuration, one subset of which functions as a causal record.
+by the present configuration, one subset of which functions as a causal record. When State A turns
+
+into State B, State B carries State A’s physical consequences, some of them organized as records of
+
+State A, but not State A itself. Formally, a record in State B is a present quantity r whose value
+
+depends, through the laws, on features of State A, so that those features can be inferred from r;
+
+State B contains r, not State A.
 
 
 
@@ -255,51 +299,3 @@ CTGP distinguishes a state from what it is a state of. An earlier state, as the 
 ceases to exist, even when successive stages produce a qualitatively identical state; the system
 
 whose state it was persists for as long as its conditions of persistence are satisfied, that is,
-
-unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
-
-is, not by the cosmological foliation, which settles only which configurations are co-present and
-
-how stages are ordered: an organism, a hurricane, and a field have different conditions of
-
-persistence, and a system incapable of ending has no termination condition. Changes in composition,
-
-organization, or other properties therefore need not end the system that undergoes them; the
-
-cessation of an earlier state is not the cessation of what it was a state of.
-
-
-
-A state is not a part of the system whose state it is. A persisting system has no earlier temporal
-
-parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
-
-earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
-
-persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
-
-rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
-
-temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
-
-temporal parts: a system that is straight and was bent is straight, and the present world has the
-
-past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
-
-nothing has incompatible properties. Under Postulate 6 the same holds of each version within its
-
-branch domain (§5.2.3). A version is not a part of anything that spans domains: it is a whole
-
-system, wholly present on its own domain’s stage, and the versions in different domains are
-
-numerically distinct systems that are co-present at each value of cosmological time (Definition
-
-17.25) without composing a further system.
-
-
-
-A stage is not a setting in which systems persist: it is the whole of what exists in its branch
-
-domain at one value of cosmological time, persisting systems included, so no stage persists, and a
-
-later stage, however similar, is a different stage. Where successive states of a system are

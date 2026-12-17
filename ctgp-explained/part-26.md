@@ -1,6 +1,244 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 63 (1,794 words)
+Part 26 of 64 (1,800 words)
+
+    (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
+
+    still affect the future must already be physically instantiated in the present; two present
+
+    states that agree in every physically instantiated respect have futures governed identically by
+
+    the laws, whatever their histories.
+
+
+
+    (C-h) *Continuous generation (Parts I–IV, Abstract and §5.4).* Generation is a continuous
+
+    causal-temporal progression, not a succession of disconnected states.
+
+
+
+    (C-i) *Truth versus recoverability (Parts I–IV, §§5.2.1 and 14.6).* Whether something happened
+
+    is settled by the present world’s past-tensed profile; whether anyone can establish that it
+
+    happened depends on surviving records and available signals. Some truths may be structurally
+
+    unknowable.
+
+
+
+    (C-j) *Relational descriptive freedom.* Different valid reference frames, clocks, and
+
+    formulations may describe the same physical history differently; CTGP requires one history, not
+
+    one description of it. This includes the frame-relative simultaneity surfaces of relativistic
+
+    observers: each remains a valid way of labeling events, while what exists of any of them is only
+
+    its overlap with the current stage (C-a, C-k).
+
+
+
+    (C-k) *Emergent classical cosmic time (Parts I–IV, §6).* In the general-relativistic regime,
+
+    where the structure exists, the generative present is identified with the level sets of a
+
+    regular cosmological time function. This commitment is conditional on the classical spacetime
+
+    admitting that structure; §13.1 states the regularity results precisely.
+
+
+
+    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions
+
+    become real at rates set by local matter density fail CTGP’s consistency analysis; the
+
+    generation rate may vary with cosmic epoch but not across space.
+
+
+
+One terminological point prevents a misunderstanding. The model below uses relational quantities:
+
+the transition events concern separations between particles, not positions relative to an external
+
+origin. This is not a relational interpretation in the sense rejected by (C-d). Whether a given
+
+event occurred is an absolute, frame-independent fact; what is relational is the quantity the event
+
+concerns, in the same way that “the distance between two stones is one meter” is an absolute fact
+
+about a relational quantity. A second terminological point concerns the word “frame.” Throughout, a
+
+frame is a reference frame: a system, clock, or observer relative to which other systems are
+
+described. A frame is never a time slice or a stage. Changing frames redescribes one stage without
+
+moving between stages (Proposition 10.1), and the discrete stages of Part VI sample a gapless
+
+generative progression rather than asserting jumps (§9.5).
+
+
+
+====================================================================================================
+
+PART VI. The Formalism
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q3. Kinematics: Perspective-Neutral States and Frame Reductions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q3.1 The Perspective-Neutral State Space
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let G be a finite group with identity e. Consider M + 1 subsystems labeled 0, 1, …, M, each with
+
+Hilbert space ℓ²(G), the space of complex functions on G, with orthonormal basis {|g⟩ : g ∈ G}. The
+
+basis state |g⟩ represents the subsystem having “orientation” g, for example being at site g of a
+
+lattice. This setting is chosen because every statement in it can be proved exactly.
+
+
+
+Definition 3.1 (QRF system). The kinematical space is H_{kin} = ℓ²(G)^{⊗(M+1)}. The group acts
+
+diagonally by
+
+
+
+        U_h |g_0, g_1, …, g_M⟩ = |h g_0, h g_1, …, h g_M⟩,
+
+
+
+and the physical, or perspective-neutral, space is the invariant subspace
+
+
+
+        H_{phys} = { Ψ ∈ H_{kin} : U_h Ψ = Ψ for all h ∈ G },  with projector  Π = (1/|G|) Σ_{h∈G} U_h.
+
+
+
+A state Ψ in H_{phys} assigns amplitudes only to relations among subsystems: its wave function
+
+satisfies Ψ(h g_0, …, h g_M) = Ψ(g_0, …, g_M) for all h.
+
+
+
+Q3.2 Frame Reductions
+
+~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 3.2 (Frame reduction). Choosing subsystem A as the reference frame, the frame-relative
+
+space is H_A = ℓ²(G)^{⊗M}, describing the other M subsystems relative to A. The reduction map R_A :
+
+H_{phys} → H_A conditions the frame on the identity orientation and rescales:
+
+
+
+        (R_A Ψ)(x_1, …, x_M) = √|G| · Ψ(e, x_1, …, x_M)       (frame A taken as subsystem 0).
+
+
+
+Its inverse embeds a frame-relative state into the invariant sector:
+
+
+
+        R_A^{−1} φ = |G|^{−1/2} Σ_{a∈G} Σ_x φ(x_1, …, x_M) |a, a x_1, …, a x_M⟩.
+
+
+
+The same definitions apply with any other subsystem as the frame, with the remaining subsystems
+
+listed in a fixed order.
+
+
+
+Proposition 3.3 (Reductions are unitary). For every subsystem A, R_A is a unitary map from H_{phys}
+
+onto H_A, with inverse given above.
+
+
+
+Proof. Let Ψ ∈ H_{phys}. Invariance gives Ψ(g_0, g_1, …, g_M) = Ψ(e, g_0^{−1} g_1, …, g_0^{−1} g_M).
+
+Write φ(x) = Ψ(e, x_1, …, x_M). Then ‖Ψ‖² = Σ_{g₀} Σ_x |φ(x)|² = |G| ‖φ‖², so ‖R_A Ψ‖ = √|G| ‖φ‖ =
+
+‖Ψ‖. Conversely, for any φ ∈ H_A the vector R_A^{−1} φ defined above is invariant (left
+
+multiplication by h permutes the summation index a), and R_A R_A^{−1} φ = φ by direct substitution.
+
+Hence R_A is an isometry onto H_A, that is, unitary. □
+
+
+
+Definition 3.4 (Valid frame change). For frames A and B, the frame change is
+
+
+
+        V_{A→B} = R_B R_A^{−1} : H_A → H_B.
+
+
+
+Proposition 3.5 (Groupoid law). V_{A→B} is unitary; V_{A→A} = 1; V_{B→A} = V_{A→B}^{−1}; and V_{B→C}
+
+V_{A→B} = V_{A→C}.
+
+
+
+Proof. Immediate from Proposition 3.3 and Definition 3.4: V_{B→C} V_{A→B} = R_C R_B^{−1} R_B
+
+R_A^{−1} = R_C R_A^{−1}. □
+
+
+
+Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are x_j = g_0^{−1}
+
+g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1} and g_1^{−1} g_j
+
+= x_1^{−1} x_j, so
+
+
+
+        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
+
+
+
+where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
+
+basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
+
+frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
+
+frame-B entangled state (§6.3).
+
+
+
+Q3.3 Invariant Operators and Their Frame Forms
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
+
+to itself.
+
+
 
 Definition 3.6 (Frame form). The frame-A form of an invariant operator O is O^A = R_A O|_{Hphys}
 
@@ -165,195 +403,3 @@ in L and carried forward causally through its effect on Ψ. Macroscopic facts, s
 pointer points, are patterns of transition events.
 
 
-
-This is the flash ontology of GRW-type theories, with the wave function read realistically as part
-
-of the present physical state. An alternative reading treats the wave function as nomological, so
-
-that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
-
-(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
-
-every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
-
-present physical state governing successor generation (C-f).
-
-
-
-Q4.3 Primitive Events Versus Sharp Relational Properties
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Each transition event k has an associated effect
-
-
-
-        E_k = F_k† F_k,
-
-
-
-which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |
-
-Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect is part
-
-of the law. The event is an additional fact: that, of all the events the law made possible, this one
-
-occurred. That additional fact is what single-outcome realism (C-d) asserts and what Everettian
-
-ontology denies.
-
-
-
-In particular, an event concerning a relational quantity need not be the possession of a sharp value
-
-of that quantity. In the model of Part VII, an event (i, j, d) is a flash centered on the separation
-
-d between particles i and j, with finite width s. Its occurrence does not make the proposition “the
-
-separation of i and j is d” true.
-
-
-
-Proposition 4.4 (Finite-width events do not create sharp values). Let F_k = Σ_r c_k(r) P(r) where
-
-{P(r)} is a complete family of orthogonal invariant projectors and c_k(r) ≠ 0 for every r. If,
-
-before the event, W Ψ_σ is not an eigenvector of a given P(r), then after the event Ψ_{σ′} is not an
-
-eigenvector of P(r) either.
-
-
-
-Proof. Since F_k is diagonal in the decomposition {P(r)} with nonzero coefficients, P(r′) Ψ_{σ′} ∝
-
-c_k(r′) P(r′) W Ψ_σ is nonzero exactly when P(r′) W Ψ_σ is nonzero. The set of r′ with nonzero
-
-component is therefore unchanged by the event, and a vector is an eigenvector of P(r) (with
-
-eigenvalue 1 or 0) exactly when that set is {r} or omits r. □
-
-
-
-So in the finite-width model the event is a Tier 1 fact, while the sharp-value proposition about
-
-separation remains without a determinate value (Tier 3 of §5.1). The sharp limit s → 0, in which
-
-c_k(r) vanishes for r ≠ d, is the special case in which an event does produce a sharp value. This
-
-distinction answers the objection that a flash ontology merely renames a measurement outcome: the
-
-event is not the readout of a pre-existing value, and not the acquisition of a sharp one, but a
-
-primitive occurrence whose probability the law fixes.
-
-
-
-Q4.4 The Complete Ontological State and the Truth Profile
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 4.5 (Complete ontological state). The complete ontological state at stage σ is
-
-
-
-        Ω_σ = (S_σ, L_σ),
-
-
-
-where S_σ = [Ψ_σ] is the ray of the perspective-neutral state, and L_σ, the Lucretian truth profile,
-
-is a set of past-tensed propositions of two kinds:
-
-
-
-    Had(σ″, [Ψ_{σ″}]), read “at stage σ″ the state was [Ψ_{σ″}]”, for σ″ < σ;
-
-
-
-    Had(σ″ → σ‴, k), read “in the generation of σ‴ from σ″, transition event k occurred”, for σ‴ ≤
-
-    σ.
-
-
-
-The second kind extends the stage-indexed properties Had(σ′, φ) of Parts I–IV (Definition 17.20) to
-
-transitions. This adds no commitment: a transition from σ″ to σ‴ is something that occurred, and the
-
-present world can have been such that it occurred.
-
-
-
-Definition 4.6 (Truth-profile update). When the transition σ → σ′ realizes event k,
-
-
-
-        L_{σ′} = L_σ ∪ ΔL_{σ→σ′},     ΔL_{σ→σ′} = { Had(σ, [Ψ_σ]), Had(σ → σ′, k) }.
-
-
-
-The truths acquired in a transition are exactly two: the state that was present has become past, and
-
-the event that occurred in the transition is something that was the case. The initial condition is
-
-L_{σ₀} = ∅ and S_{σ₀} = [Ψ_{σ₀}].
-
-
-
-Q4.5 Admissible Histories
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The truth profile is not an arbitrary set of past-tensed propositions. It ranges over a space fixed
-
-by the law.
-
-
-
-Histories, actuality, and futurity. Three uses of the word history must be kept apart, because the
-
-mathematics speaks of histories in a sense that carries no ontological commitment. The actual past
-
-history at a stage consists of the states and events that have occurred and are now past. Past
-
-stages do not continue to exist; truths about them are grounded in the present world’s Lucretian
-
-profile. The actual history through the present, where that phrase is needed, adds the presently
-
-existing state to its past; it does not mean that the present has already become past. An admissible
-
-history, by contrast, is a mathematical object: a possible sequence of events permitted by the law,
-
-an element of the probability space defined below. The set of admissible histories lists the
-
-alternatives the law permits. It does not represent alternative histories that exist side by side,
-
-and a probability measure on future trajectories describes possible continuations of the present,
-
-not an existing future.
-
-
-
-Within CTGP no state or event exists as future. Each state first exists as the present, and each
-
-realized transition becomes part of the actual past only after it has occurred. The actual past is
-
-therefore not a completed structure containing future events: it grows as successive presents are
-
-generated, without revision of what has occurred. What has occurred cannot later become something
-
-else (C-b), although records, memories, and evidence about it can change, which is the distinction
-
-between truth and recoverability (C-i). Only one history is ever realized. At each stage its actual
-
-past consists exclusively of events that have already occurred, and the other admissible histories
-
-are possibilities represented by the law, not additional existing histories. When the text speaks of
-
-a complete history, completeness is relative to a specified finite stage, or to a trajectory used in

@@ -1,6 +1,220 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 47 of 63 (1,790 words)
+Part 47 of 64 (1,793 words)
+
+triggered by specified couplings. A spontaneous relativistic model would replace them by events
+
+prescribed by the law itself, with a conditional intensity λ(x | S_Σ) defined from the present
+
+state, together with the state update associated with each event. Such a law must be covariant
+
+across admissible hypersurface descriptions, well defined on a regulated field state space, causally
+
+admissible in the sense of (E3), normalized and free of pathological accumulation of events, and
+
+generable from the physically instantiated present state. This is the relativistic objective-
+
+collapse realization that CTGP contemplates. Section 13.7 constructs a regulated version, Gaussian
+
+collapse of smeared fields on a fixed family of regions (Corollary 13.14), and §13.10 lets a
+
+covariant Poisson law choose the locations (Theorem 13.21) and identifies the obstructions to a
+
+fully covariant version (Propositions 13.22–13.24). A covariant version that localizes matter,
+
+rather than linear field observables, remains open.
+
+
+
+Bohmian dynamics. A second route keeps a definite configuration rather than collapsing the quantum
+
+state: the present state is S_Σ = (Ψ_Σ, Q_Σ), with Q_Σ a particle or field configuration on the
+
+hypersurface, and the dynamics is a guidance law. Such a theory already contains one actual
+
+configuration and therefore one realized history. Relativistic Bohmian theories typically require a
+
+distinguished foliation (Dürr, Goldstein, Münch-Berndl & Zanghì 1999), and the foliation may itself
+
+be determined covariantly, for instance by the wave function (Dürr, Goldstein, Norsen, Struyve &
+
+Zanghì 2014). CTGP’s cosmological-time foliation is a natural candidate. It must be shown that the
+
+resulting predictions remain compatible with relativistic observations.
+
+
+
+Success in either route would mean that at least one mathematically consistent single-outcome
+
+relativistic quantum model can be equipped with CTGP’s ontology and its generability requirement
+
+without unacceptable observational effects. It would not mean that every relativistic quantum field
+
+theory or every interpretation is compatible with CTGP.
+
+
+
+Q13.13 Eight Distinctions Any Extension Must Respect
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+    (D1) *Geometric covariance versus physical foliation independence.* A foliation defined
+
+    covariantly from the metric is not arbitrary, but a quantum dynamics built around it may still
+
+    produce physically detectable preferred-frame effects. Theorem 13.4 identifies, for finite event
+
+    structures, one sufficient condition under which it does not: causal locality of the realized-
+
+    event dynamics, relative to an order that must itself be shown to be the operationally relevant
+
+    causal order.
+
+
+
+    (D2) *Ensemble consistency versus realized-history consistency.* A covariant master equation
+
+    does not by itself supply a covariant stochastic ontology (Proposition 13.2).
+
+
+
+    (D3) *Clock neutrality versus absence of ontological ordering.* A constrained quantum theory can
+
+    lack a preferred clock variable while still admitting an additional generative interpretation;
+
+    whether that interpretation is consistent must be proved (§14).
+
+
+
+    (D4) *Conditional compatibility propositions versus completed existence theorems.* The
+
+    Tomonaga–Schwinger and continuum-limit results of Parts I–IV (Proposition 17.16 and Theorem
+
+    17.17) are conditional, and their operator-theoretic and stochastic assumptions require further
+
+    justification before they can count as existence theorems.
+
+
+
+    (D5) *Selective versus unread updates.* Operational no-signaling concerns the unconditioned
+
+    statistics of target outcomes, with the outcomes of all other operations summed over.
+
+    Conditioning on an intermediate outcome is a different question, and Theorem 13.17 does not
+
+    address it.
+
+
+
+    (D6) *Covariance of a law versus invariance of a realization.* A Poisson law for collapse
+
+    centers can be covariant under every isometry, although no realized configuration is invariant,
+
+    and a covariant law for locations does not by itself supply covariant extended events (Theorem
+
+    13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
+
+    experimenter are spontaneous whether or not their locations have a covariant law.
+
+
+
+    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
+
+    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
+
+    localization is an independent obligation of physical adequacy (L2).
+
+
+
+    (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
+
+    superluminal signaling.* A law can be covariant under all isometries while depending on
+
+    background structure such as cosmological time; such structure can produce preferred-frame
+
+    effects, which are measurable only if an operational prediction shows how they reach a record;
+
+    and a theory with preferred-frame effects need not permit superluminal signaling (§13.11). Each
+
+    of the four must be established or excluded separately.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q14. Temporal Quantum Reference Frames
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q14.1 Clock-Neutral Descriptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A temporal quantum reference frame is not merely a coordinate clock. It is a quantum subsystem whose
+
+correlations with the rest define the dynamics of another subsystem. In a constrained system,
+
+physical states satisfy Ĉ Ψ_{phys} = 0, and such a state is clock-neutral: it is not yet a
+
+description relative to any particular clock. Choosing clock A yields a conditional description
+
+ψ^{(A)}(τ_A) of the remaining degrees of freedom; choosing clock B yields ψ^{(B)}(τ_B). Höhn, Smith
+
+and Lock (2021) show, for a class of constrained systems whose constraint is a sum of clock and
+
+system Hamiltonians, that three formulations of relational dynamics are equivalent (clock-neutral
+
+relational observables, Page–Wootters conditional states, and quantum deparametrization), and they
+
+develop transformations between temporal frames.
+
+
+
+The spatial construction of Part VI transfers only in part. Temporal reduction maps R_A and R_B can
+
+be defined, and where their inverses exist on the relevant sectors one can form V_{A→B} = R_B
+
+R_A^{−1}. For realistic clocks, however, these maps involve conditional states, clock POVMs, and
+
+sector restrictions, and they are not in general global unitaries of the kind used in Proposition
+
+3.3. For ideal clocks they are unitary (Proposition 14.5).
+
+
+
+Q14.2 Generation, Clock Readings, and Clock-Conditional Descriptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
+
+
+
+    (i) The generative succession is the order of stages, or of event slots, in which the history is
+
+    generated.
+
+
+
+    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
+
+    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
+
+
+
+    (iii) A clock-conditional description is a description of the rest of the world conditioned on
+
+    the readings of a chosen clock.
+
+
 
 CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
 
@@ -125,187 +339,3 @@ propagator. The computation is item 16 of Appendix B. □
 Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
 
 model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that
-
-clock-relative localization and ordering can differ from generative order without contradiction. It
-
-does not derive a definite generative order from clock-neutral data. That is the task of
-
-§§14.4–14.6.
-
-
-
-Q14.4 A Proposed Temporal Identification Criterion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 14.3 (Temporal cross-frame identification; a proposal). A clock-relative description
-
-consists of a valid clock reduction, which may be partial, state-dependent, or defined only on a
-
-subspace, together with its domain of physical states. Two clock-relative descriptions identify the
-
-same CTGP history when (i) the physical state lies in both domains, (ii) they arise from the same
-
-realized event history, and (iii) they agree on every clock-neutral event proposition, that is,
-
-every Tier 1 proposition stated without reference to clock readings, that can be evaluated in both.
-
-A family of clock-relative descriptions is consistent when every pair satisfies (i)–(iii) on the
-
-intersection of their domains, and when, wherever three descriptions share a domain, the
-
-correspondences between events that they induce compose.
-
-
-
-The criterion deliberately does not require that two clocks assign the same time coordinates to
-
-events, nor that their conditional state vectors coincide. It is the temporal counterpart of
-
-Criterion 5.5, with clock-neutral event propositions in place of the translated truth profile.
-
-Criterion 5.5 identifies descriptions through a single global orbit, which presupposes globally
-
-defined unitary reductions. Definition 14.3 replaces that orbit by a family of overlapping
-
-admissible descriptions with consistency conditions on their common domains, which is what is needed
-
-when temporal reductions are partial, state-dependent, or available only locally (§14.1).
-
-
-
-Conjecture 14.4 (Clock-neutral realized-history equivalence). For a specified class of constrained
-
-systems with two admissible quantum clocks, possibly imperfect, and a clock-neutral normalized event
-
-instrument whose interventions are represented within the constraint, all valid clock reductions
-
-assign the same probabilities to corresponding finite realized-event histories. Moreover, on the
-
-domains of the reductions, the clock-neutral instrument intertwines with clock-relative instruments,
-
-R_A ∘ ℐ^{phys} = ℐ^A ∘ R_A and R_B ∘ ℐ^{phys} = ℐ^B ∘ R_B, for compositions of events as well as
-
-single events. This holds although the two descriptions can assign different temporal localizations,
-
-and different orderings, to the events.
-
-
-
-A statement of the conjecture for a given class must specify the domains of the reductions and what
-
-makes events in two descriptions correspond. Agreement of probabilities is not enough, because one
-
-physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore
-
-concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is
-
-possible: a clock-relative description may admit no globally valid ordering of the events. Section
-
-14.5 proves it for one family of instruments, late-record projective measurements, in a model with
-
-two ideal clocks. A proof for a broader class would establish a realized-history measure shared
-
-across clocks. It would not show that the events are generated in a fundamental succession, which
-
-requires an ordering compatible with the constraint and its gauge symmetries (§14.6).
-
-
-
-Q14.5 Two Ideal Clocks With the Interventions in the Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The construction of this subsection removes the external stage index of Proposition 14.2. The
-
-interventions are part of the constraint, and the events, their probabilities, and their instruments
-
-are defined on the physical Hilbert space.
-
-
-
-Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonical pair (T, P) with [T,
-
-P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
-
-Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
-
-switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock, c(k) ∈
-
-{A, B}. The constraint is
-
-
-
-        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
-
-
-
-Proposition 14.5 (Two ideal clocks and record events).
-
-
-
-    (a) *Physical states and reductions.* In the representation in which T_A and T_B act by
-
-    multiplication, ĈΨ = 0 is the transport equation i(∂_{tA} + ∂_{tB})Ψ = H_Δ(t_A)Ψ along the lines
-
-    of constant offset Δ = t_A − t_B, where
-
-
-
-        H_Δ(s) = H_S + Σ_{c(k)=A} g_k(s) V_k + Σ_{c(k)=B} g_k(s − Δ) V_k.
-
-
-
-    Its solutions are Ψ(t_A, t_B) = U_Δ(t_A) χ(Δ), with U_Δ(s) the unitary propagator of H_Δ from a
-
-    fixed initial value s_0 and χ: ℝ → K. With the inner product ⟨Ψ, Ψ′⟩ = ∫ ⟨χ(Δ), χ′(Δ)⟩ dΔ, the
-
-    physical Hilbert space is H_{phys} ≅ L²(ℝ, K). The offset T_A − T_B commutes with Ĉ. For every
-
-    pair of readings τ and τ′, the reductions R_A(τ): Ψ ↦ Ψ(τ, ·) and R_B(τ′): Ψ ↦ Ψ(·, τ′) are
-
-    unitary from H_{phys} onto L²(ℝ, K).
-
-
-
-    (b) *Temporal localization.* Relative to clock A, interactions keyed to A act at the definite
-
-    A-times [a_k, b_k], and interactions keyed to B act at the A-times [a_k + Δ, b_k + Δ], which are
-
-    spread according to the distribution of the offset in the state. Relative to clock B the roles
-
-    are exchanged.
-
-
-
-    (c) *Record events.* Let E_1, …, E_n be commuting projections on K, each commuting with H_S. Let
-
-    H_{phys}^I be the subspace of physical states whose offsets lie in a bounded interval I = [δ_−,
-
-    δ_+], and let s* be an A-time after every interaction for every Δ ∈ I, that is, s* ≥ b_k for
-
-    interactions keyed to A and s* ≥ b_k + δ_+ for those keyed to B. Then the operators O_j =
-
-    U_Δ(s*)† E_j U_Δ(s*), acting pointwise in Δ, are commuting projections on H_{phys}^I, and
-
-
-
-        R_A(τ) O_j = E_j R_A(τ)  for τ ≥ s*,     R_B(τ′) O_j = E_j R_B(τ′)  for τ′ ≥ s* − δ_−.
-
-
-
-    Every finite history of record outcomes therefore has the same probability in the clock-neutral
-
-    description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
-
-    O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
-
-    compose in any order.
-
-
-
-    (d) *Superposed order.* If an interaction keyed to A and one keyed to B have non-commuting

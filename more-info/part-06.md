@@ -1,6 +1,34 @@
 # More Info
 
-Part 06 of 6 (657 words)
+Part 06 of 6 (779 words)
+
+needed. If identity survives bodily transformation, duplication becomes a problem. If private
+
+thoughts cannot be punished, justice must operate on observable conduct. If magic exists, it needs
+
+constraints, or it destroys causal and narrative coherence. If artificial general intelligences
+
+genuinely experience existence, “artificial” does not settle questions of meaning or personhood. A
+
+fictional world can turn these questions into permanent world rules rather than convenient plot
+
+devices, and can make its justice system explicitly non-omniscient, so that judgments rest on
+
+observable evidence and human inference rather than supernatural certainty. Fiction can serve this
+
+purpose honestly because it states what is not so without deceiving anyone: its statements are not
+
+offered as assertions about the actual world.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+35. Outcomes without foreknowledge
+
+----------------------------------------------------------------------------------------------------
+
+
 
 A recurring creative principle is that an author does not need to know a story’s outcome for that
 

@@ -1,6 +1,272 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 70 (1,791 words)
+Part 63 of 70 (1,800 words)
+
+continuity of physical processes relates to phenomenal experience.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
+
+----------------------------------------------------------------------------------------------------
+
+
+
+SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
+
+Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
+
+is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
+
+block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
+
+law be generable from the present (§12.2). The role of the supernova here is narrower and still
+
+worth filling: it shows that CTGP’s account of access to the past — never retrieval, only
+
+inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.
+
+
+
+E.1 Distant Is Not the Same as Spacelike
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This distinction is stated first, because every confusion about the case descends from conflating
+
+the two. The interval between two events is not classified by spatial distance alone. A signal that
+
+crosses between them disqualifies the pair from being spacelike, however far apart they are.
+
+
+
+Pair of events                  | Interval                        | Significance for CTGP
+
+--------------------------------+---------------------------------+---------------------------------
+
+Collapse → photon detection     | Null                            | Ordinary causal propagation
+
+(1987)                          |                                 |
+
+
+
+Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
+
+                                | (ultrarelativistic; strictly    |
+
+                                | timelike, since neutrinos are   |
+
+                                | massive)                        |
+
+
+
+Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
+
+Earth-state                     |                                 | “contemporaneous”
+
+
+
+1987 detection → Earth now      | Timelike                        | Ordinary causal succession
+
+
+
+Table E.1. Interval classification of the event pairs relevant to SN1987A.
+
+
+
+The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
+
+inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
+
+simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
+
+with us; §E.5 concerns that pair alone.
+
+
+
+E.2 The Event in CTGP’s Tenses
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
+
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
+
+hours.
+
+
+
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
+
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
+
+out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
+
+indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
+
+description is as follows.
+
+
+
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
+
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
+
+  field configurations, in unbroken causal continuity.
+
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
+
+  present-state field whose organization is a lawful transformation of the organization the source
+
+  had when the source was present.
+
+• There is no retrieval across time. There is only inheritance within the present.
+
+
+
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
+
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
+
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+
+point does a photon carry a preserved fragment of the source stage forward as an existing past
+
+object.
+
+
+
+E.3 The Event’s Reality Did Not Depend on Being Observed
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The independence of the event from its observation is CTGP-consistent: the collapse was a generative
+
+stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
+
+channels, emitted under different source conditions, arrived in the order and with the separation
+
+that source physics dictates. An observation-constituted event would owe no such debt to stellar-
+
+interior physics that had, on that view, never occurred.
+
+
+
+The claim that distant events are not real until observed is not a position any serious
+
+interpretation holds, and refuting it carries little weight. The live alternatives to CTGP and BCTGP
+
+are eternalism and the growing block, neither of which this argument touches.
+
+
+
+E.4 What “Cosmic Receipts” May and May Not Mean
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
+
+repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
+
+
+
+Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
+
+organization whose structure is a lawful transformation of an earlier organization that no longer
+
+exists. Some consequences stay organized as records; others become distributed and effectively
+
+unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
+
+
+
+Stated carefully, the metaphor says this: the present carries forward organized consequences from
+
+which earlier stages can be reconstructed, because the transformations were lawful and partially
+
+information-preserving. The universe does not keep books. The universe is the current page, written
+
+by the previous page, with the previous page gone.
+
+
+
+E.5 Co-presence: What Is Entailed and What Is Selected
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+
+one of which is contested.
+
+
+
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+
+
+
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+
+incoherent rather than merely unsupported.
+
+
+
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
+
+lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
+
+hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
+
+still being carried forward — so its reality is independently attested, not inferred from the
+
+supernova.
+
+
+
+This follows from Postulate 1 together with the reality of the event. It does not require the
+
+supernova’s light, and it is not something the light could have established.
+
+
+
+E.5.2 Which Earth-Stage It Was Requires the Foliation
+
+
+
+What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
+
+cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
+
+pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
+
+subtraction, and the subtraction requires a slicing.
+
+
+
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
 
 and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
 
@@ -149,229 +415,3 @@ E.8 Summary
 ~~~~~~~~~~~
 
 
-
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
-
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
-
-stage; those messengers propagated as present-state configurations through every intervening stage;
-
-and their present organization is structured enough that the source stage can be reconstructed from
-
-it, consistently across independent channels. That a co-present terrestrial stage existed follows
-
-from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
-
-time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
-
-supernova does not.
-
-
-
-The past is gone. Its consequences are here, organized well enough to read — and the reading is
-
-nearly independent of reference frame, because we are nearly comoving.
-
-
-
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
-
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
-
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
-
-the objection that the framework reads its own ontology into evidence that does not select for it.
-
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
-
-harder to dislodge.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QA. Frame-Relative Forms in the Ring Model
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
-
-(p, q) = (a−c, b−c).
-
-
-
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
-
----------------------+---------------------+---------------------+--------------------
-
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
-
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
-
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
-
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
-
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
-
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
-
-
-
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
-
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
-
-
-
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
-
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QB. Verification Script and Output
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The following Python script builds the model of Part VII in the kinematical space, constructs the
-
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
-
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
-
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
-
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
-
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
-
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
-
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
-
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
-
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
-
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
-
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
-
-collapse at C (Proposition 13.12, Corollary 13.14).
-
-
-
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
-
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
-
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
-
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
-
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
-
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
-
-0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
-
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
-
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
-
-p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
-
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
-
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
-
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
-
-centered at separation d. Analytical results are proved in the text; the script checks them
-
-numerically to double-precision tolerance.
-
-
-
-# Numerical checks for the Z_N three-particle QRF model with
-
-# flash-type stochastic collapse (companion to Parts V–X of
-
-# "Branching Cosmic-Time Generative Presentism").
-
-import itertools
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-N = 5                      # sites on the ring Z_N
-
-lam = 0.6                  # hit probability per stage
-
-s = 0.8                    # flash width (in lattice units)
-
-Jhop, g, tau = 0.7, 0.9, 0.5
-
-rng = np.random.default_rng(7)
-
-
-
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
-
-def ridx(x, y): return (x % N) * N + (y % N)
-
-D, d2 = N**3, N**2
-
-
-
-# global translation U_g and projector onto the invariant (physical) sector
-
-def U(gg):
-
-    M = np.zeros((D, D))
-
-    for a, b, c in itertools.product(range(N), repeat=3):
-
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
-
-    return M
-
-Pi = sum(U(gg) for gg in range(N)) / N
-
-
-
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
-
-def J(frame):
-
-    M = np.zeros((D, d2))
-
-    for f in range(N):
-
-        for x, y in itertools.product(range(N), repeat=2):
-
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
-
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
-
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
-
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
-
-    return M
-
-JA, JB, JC = J('A'), J('B'), J('C')
-
-for M in (JA, JB, JC):
-
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)

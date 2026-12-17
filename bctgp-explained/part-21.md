@@ -1,6 +1,196 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 70 (1,793 words)
+Part 21 of 70 (1,799 words)
+
+existing past state is not there to be observed; the notion of observing one is incoherent within
+
+the ontology. The same holds for the future, which a present observer can predict or represent but
+
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
+
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
+
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
+
+records present there. Neither ontology allows an observer to observe another time as present. They
+
+differ only over whether the unobserved earlier events exist, and present records — the same under
+
+both — cannot decide that. A theory that did allow observation of another time as present would be
+
+different physics, with different records, and would fall under §§12.2–12.3 rather than under this
+
+proposition.
+
+
+
+Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
+
+the realized history as one member of the ensemble, weighted by μ; P represents it as generated
+
+stage by stage with the same transition probabilities. The observable statistics coincide.
+
+
+
+Remark (scope). The proposition assumes that every observation, including an observer’s reports
+
+about experience, is a physical record. First-person temporal phenomenology is not observable in
+
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
+
+Principle (§4.5), not as experimental evidence.
+
+
+
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
+
+bearing on it must come either from constraints the ontology places on which physics is possible
+
+(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
+
+indirectly on the ontology.
+
+
+
+12.2 The Generability Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
+
+the same demands on what that content can be. If only the present exists, each new state must be
+
+producible from the current one alone: the fundamental dynamics must admit a generative initial-
+
+value formulation relative to the existing present, with no dependence on future boundary data and
+
+no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
+
+such requirement. A block universe can contain initial-value laws, but it can equally contain laws
+
+with future boundary conditions, final-state constraints, or self-consistency conditions on closed
+
+causal loops.
+
+
+
+Let G denote the proposition that the fundamental laws are generable in this sense. Because
+
+generability is part of what CTGP means by presentism, a confirmed failure of G would directly
+
+contradict the ontology, whereas eternalism merely permits generable laws. Finding that our best
+
+theories admit generative initial-value formulations is therefore evidence the ontology could have
+
+failed and did not.
+
+
+
+The criterion stated precisely. Generability requires a state S_σ on each level set and a law fixing
+
+the transition probabilities P(S_{σ′} | S_σ) for σ′ > σ — a point mass in the deterministic case —
+
+without reference to data on later level sets. Future dependence counts against generability only if
+
+no empirically equivalent formulation of this kind exists. Enlarging the state space is legitimate
+
+only if the added variables are physically instantiated on Σ_σ and have dynamics of their own, not
+
+if they are defined by reference to later data; without that restriction, any history could be made
+
+generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
+
+law with no legitimate generative formulation can. Conditioning a stochastic process on a later
+
+event of nonzero probability can, under suitable assumptions, yield a forward transition law through
+
+a Doob h-transform (Doob 1957). Consequently, the appearance of a future condition in one
+
+mathematical representation does not establish that the corresponding physical dynamics requires a
+
+future boundary condition as an independent input. Equally, the existence of a forward
+
+representation of the resulting probabilities does not, by itself, establish the physical adequacy
+
+of that representation as a fundamental generative law. In particular, equivalence of conditional
+
+trajectory probabilities need not establish equivalence under all admissible interventions or
+
+compatibility with the constraints of relativistic quantum dynamics. CTGP therefore distinguishes
+
+mathematical forward representability from physical generability. Neither, in turn, establishes
+
+ontological generation: generability is necessary for CTGP, but an eternalist model can contain
+
+generable laws. Where alternative formulations are operationally equivalent, their different
+
+ontological interpretations cannot be distinguished by those operational predictions alone. Global
+
+formulations do not count against generability when they are equivalent to a well-posed initial-
+
+value problem: general relativity can be derived from an action over spacetime, but its classical
+
+content is captured by the Cauchy problem of §7.
+
+
+
+Laws and the present. The phrase “from the current one alone” should be read ontologically. Since
+
+only the present exists, the laws that govern generation are not an additional resource standing
+
+alongside the present; they obtain in it. The initial-value formalism separates a mathematical
+
+specification of the state from the equations applied to it, but that separation is a feature of the
+
+formalism, not a second ontological ingredient. What generability excludes is dependence on an
+
+independently existing future, not indeterminacy. The reading carries a commitment: laws must be
+
+grounded in the present rather than supervening on the whole spacetime mosaic, as Humean accounts of
+
+laws hold. A presentist must therefore take laws to govern rather than merely summarize. Stated
+
+precisely, the present world comprises its categorical physical state S_σ, its primitive past-tensed
+
+properties (§5.2.1), and the primitive generative laws that obtain in it (Postulate 5; §10.4). Those
+
+laws are neither further existents alongside the present nor derivable from S_σ alone; they are a
+
+primitive nomic aspect of the present world, distinct from its categorical configuration. Effective
+
+laws likewise obtain in the present insofar as its physical structure supports their stable
+
+realization (§10.2). Every law that obtains, obtains in the present: the present world includes the
+
+laws, although the present categorical state does not by itself entail them. The phrase should also
+
+be read as concerning the categorical physical state. The state S_σ in the criterion above is the
+
+configuration of fields and matter on Σ_σ, including any physically instantiated variables the
+
+dynamics require, such as definite measurement outcomes or a Bohmian configuration. The past-tensed
+
+properties of §5.2.1 are acquired through generation but are not inputs to it: two presents alike in
+
+every categorical respect have the same successors, or the same transition probabilities to their
+
+successors, whatever their pasts. A law that consulted past-tensed properties not carried by present
+
+categorical variables would involve the irreducible dependence on earlier states that generability
+
+excludes (§13, Objection O10). Past-tensed properties therefore do grounding work for truths about
+
+the past and no dynamical work.
+
+
+
+No particular probability is assigned here to generable laws on the eternalist view; the point is
+
+only that presentism is exposed to this evidence where eternalism is not.
+
+
 
 This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
 
@@ -123,205 +313,3 @@ standard. Either would contradict the requirement that each present be generated
 ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
 
 delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
-
-among present records, not persisting links across time.
-
-
-
-Other observations would change the cost of holding the ontology without deciding it. A physically
-
-preferred global foliation, whether detected as preferred-frame effects or required by an
-
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
-
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
-
-confirmed to ever deeper levels raises the cost without refuting the view.
-
-
-
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
-
-local physics. Because the generative present is defined by cosmological time and introduces no new
-
-field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
-
-For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
-
-produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
-
-timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
-
-and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
-
-spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
-
-Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
-
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
-
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
-
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
-
-extension of CTGP that would give the generation flow independent dynamics. The two halves of this
-
-claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
-
-it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
-
-results above bear on the first half, not the second, and no measurement of local physics could bear
-
-on the second.
-
-
-
-12.4 Operational Locatability of the Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generative present is not a posit beyond the reach of measurement. The universe contains nearly
-
-universal reference structures through which it becomes measurable: the CMB, the most comprehensive
-
-cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
-
-redshift and motion across cosmological distances (since reionization carried mainly by neutral
-
-hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
-
-observable. Any observer can determine the cosmic time of their own stage from the local CMB
-
-temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
-
-cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
-
-stage of the cosmic present am I in” therefore has an operational answer, and the correction it
-
-requires can be computed in practice: for SN1987A the difference between the cosmological-time
-
-placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
-
-(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
-
-discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
-
-their own present real is guaranteed under both readings, since every observation occurs at the
-
-observer’s stage; it therefore confirms physical instantiation without bearing on ontological
-
-exclusivity.
-
-
-
-12.5 Summary of Empirical Standing
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Level                 | Claim                                | Empirical status
-
-----------------------+--------------------------------------+--------------------------------------
-
-Ontology              | Only the present exists              | Not observable (Proposition 12.1)
-
-
-
-Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
-
-                      | the present (entailed by CTGP,       | consistent with current physics
-
-                      | merely permitted by eternalism)      | (§12.2)
-
-
-
-Physical realization  | Generation law, couplings, and       | Ordinary empirical hypotheses;
-
-                      | signatures of σ                      | density-weighted forms excluded (§11)
-
-
-
-Three outcomes are possible for any physical realization of CTGP. If the added physics fails, as
-
-density-weighted generation does, that refutes the realization, not the ontology. If the added
-
-physics succeeds but is observationally equivalent to its rivals, CTGP is a physically coherent
-
-formulation of presentism without experimental discrimination. If it succeeds and yields
-
-observations its rivals do not naturally reproduce, the support runs along a chain: the observation
-
-supports a physical theory, the theory supports objective becoming, and becoming lends indirect
-
-support to presentism. At no step does an observation verify the ontology directly. CTGP does not
-
-seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
-
-objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
-
-
-
-12.6 Empirical Standing of Branching
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 has no observational consequences of its own. Along any branch domain’s main line the
-
-law of transition events is the single-domain law, and no causal curve connects distinct domains, so
-
-no record in one domain bears on another (Corollary 17.32). With the branch weights defined below,
-
-BCTGP and single-domain CTGP assign the same probability to every pattern of records an observer can
-
-hold (Proposition 17.36), just as presentist and eternalist readings of identical physics do
-
-(§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2 generally.
-
-
-
-The generative law that supplies branching events is exposed to experiment, and its exposure is
-
-shared with single-domain CTGP on the collapse route. Underground searches for collapse-induced
-
-radiation excluded the parameter-free Diósi–Penrose model (Donadi et al. 2021). XENONnT tightened
-
-the limits on continuous spontaneous localization (CSL) by about two orders of magnitude and on the
-
-Diósi–Penrose model by about a factor of five, reporting that, for the Markovian CSL model, values
-
-in the originally proposed parameter ranges are excluded for the first time (XENON Collaboration
-
-2026). A further underground analysis reports excluding a generalized Károlyházy model and an
-
-associated non-Markovian form of CSL (Bortolotti et al. 2026, not yet peer reviewed), and atom
-
-interferometry continues to tighten CSL limits (Zhu et al. 2026). A 16-microgram mechanical
-
-oscillator has been prepared in a Schrödinger-cat state (Bild et al. 2023), so branching events must
-
-not destroy superpositions at that scale within the experiment’s timescale. The law of Parts V–X
-
-fixes no collapse parameters; these results narrow the region in which a collapse-type generative
-
-law can operate without excluding the route.
-
-
-
-Three further results bear on the branching framework. The Born rule has been tested directly: a
-
-triple-slit experiment found no interference beyond that allowed by squared amplitudes (Sinha et al.
-
-2010), which supports the use of Born probabilities as the chances of main-line continuation.
-
-Quantum jumps observed in the laboratory are continuous, coherent processes that can be caught and
-
-reversed mid-flight (Minev et al. 2019). This supports CTGP’s gaplessness and fixes where branching
-
-is located: at the generative law’s own transition events, not at the observed completion of a jump.
-
-Loophole-free Bell tests (Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015) establish

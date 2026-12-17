@@ -1,6 +1,236 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 70 (1,786 words)
+Part 38 of 70 (1,795 words)
+
+Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
+
+Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
+
+Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
+
+History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
+
+History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
+
+Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
+
+Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
+
+No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
+
+Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
+
+Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
+
+Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
+
+Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
+
+Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
+
+Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
+
+Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
+
+
+
+Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
+
+result that each check instantiates.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q9. Continuous-Time Embedding and the Status of Generative Stages
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q9.1 The Question
+
+~~~~~~~~~~~~~~~~~
+
+
+
+CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
+
+stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
+
+selected stages of a continuous process, but it does not by itself establish compatibility with a
+
+continuous generative ontology. This section gives a continuous-time version of the model, proves
+
+that it has the properties of Part VI, and states precisely what remains a postulate.
+
+
+
+Q9.2 A Relational Jump Process
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
+
+§7.1, let Λ > 0 be a hit rate, and define jump operators
+
+
+
+        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
+
+
+
+The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
+
+the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability ‖J_k
+
+ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
+
+
+
+This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
+
+proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2) Σ_k J_k†
+
+J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
+
+a uniform decay of norm, and the hit times are independent of the state. This is precisely the
+
+structure of the original GRW model, here with relational jump operators.
+
+
+
+Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
+
+a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
+
+surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
+
+(iii) Its ensemble average ρ(t) obeys the Lindblad equation
+
+
+
+        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
+
+
+
+which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
+
+processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
+
+every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
+
+ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
+
+
+
+Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
+
+construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
+
+any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
+
+are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
+
+follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
+
+with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
+
+conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
+
+exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
+
+state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
+
+over hits gives the state relation, as in Theorem 5.12. □
+
+
+
+Q9.3 Continuous-Time Histories as Marked Point Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In continuous time a history consists of event labels together with their times, and the truth
+
+profile contains a continuum of state propositions. Both must be defined explicitly.
+
+
+
+Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
+
+sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
+
+space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
+
+measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
+
+ω, the state at time s ∈ [0, t] is the normalized vector
+
+
+
+        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
+
+
+
+        for t_j ≤ s < t_{j+1},
+
+
+
+with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
+
+
+
+Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
+
+to the reference measure,
+
+
+
+        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
+
+
+
+The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
+
+
+
+Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
+
+(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
+
+where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
+
+Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
+
+squared norm of the unnormalized vector shown. □
+
+
+
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
+
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
+
+k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
+
+
+
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
+
+
+
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
+
+state, which is right-continuous.
+
+
+
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
+
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
 
 a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
 
@@ -77,229 +307,3 @@ Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω �
 S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
 
 in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
-
-events and the corresponding jump operators.
-
-
-
-Proof. Definition 9.3, applied from time s rather than time 0. □
-
-
-
-Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous
-
-time: any earlier time s, together with the events since s, suffices.
-
-
-
-Proposition 9.9 (Dynamical idleness in continuous time). For t < t′, the conditional law of the
-
-record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is e^{−Λ(t′
-
-− t)} ‖J_{kᵣ} e^{−iH(tᵣ − tᵣ₋₁)} ⋯ J_{kₘ₊₁} e^{−iH(tₘ₊₁ − t)} Ψ_t‖², where (t_{m+1}, k_{m+1}), …,
-
-(t_r, k_r) are the events in (t, t′].
-
-
-
-Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0
-
-to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B Ψ_0‖² = ‖A Ψ_t‖²
-
-‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The density on [0, t′]
-
-therefore factorizes into the density on [0, t] and the stated factor, which depends on the past
-
-only through Ψ_t. □
-
-
-
-Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,
-
-let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps Had(s,
-
-[Ψ]) to Had(s, [R_A Ψ]) and Had(s, k) to Had(s, k, E^A_k). Then:
-
-
-
-    (a) For every record ω, the densities computed in frame A, in frame B, and in the neutral
-
-    description coincide, so the sets 𝒜_t of admissible records coincide in all frames.
-
-
-
-    (b) Along every ω ∈ 𝒜_t, the frame states satisfy [R_B Ψ_s(ω)] = [V_{A→B} R_A Ψ_s(ω)] for all s
-
-    ∈ [0, t].
-
-
-
-    (c) Criterion 5.5, with stage replaced by time, Theorem 5.6, and Proposition 5.8 hold for
-
-    continuous-time descriptions, and if the descriptions of two frames correspond at time 0, the
-
-    descriptions generated from them correspond at every later time along every admissible record.
-
-
-
-    (d) Truth preservation (Theorem 5.16) and no revision across frames (Proposition 5.17) hold at
-
-    every time.
-
-
-
-Proof. (a) By Lemma 3.7, R_A J_k = J^A_k R_A and R_A e^{−iHs} = e^{−iHᴬ s} R_A on H_{phys}. Hence
-
-the frame-A unnormalized vector of Proposition 9.4, applied to R_A Ψ_0, equals R_A applied to the
-
-neutral one, and its norm is the same because R_A is unitary; likewise for frame B. (b) The same
-
-identities show that the frame-A state at time s is proportional to R_A Ψ_s(ω), and R_B = V_{A→B}
-
-R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the unitarity of the
-
-reductions and the bijectivity of the translations, both of which hold here; preservation of
-
-correspondence follows from (a) and (b), because both frames add, at each time, the translations of
-
-the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17 carry over
-
-verbatim, using (c) and the nesting in Theorem 9.7. □
-
-
-
-The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B
-
-with common random numbers: the 1,158 events, and their times, were identical in the two frames, and
-
-the final states were related by V_{A→B} to machine precision.
-
-
-
-The resulting picture matches CTGP’s description of generation: continuous generative progression of
-
-the present state, punctuated by discrete primitive events, with each moment’s state and each event
-
-becoming part of the past-tensed profile.
-
-
-
-Q9.4 What Is Postulated: The Identification of t With Cosmic Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The continuous parameter t in Definition 9.1 is the time variable of a non-relativistic dynamics.
-
-Identifying it with CTGP’s generation parameter σ, which in the emergent geometric regime is the
-
-cosmological time function (Parts I–IV, §6), is a postulate of the application, not a result.
-
-Nothing in the model derives cosmic time. What the model shows is conditional: if the generation
-
-parameter is a global time with respect to which the present state is generated by a law of this
-
-form, then the continuous-time model has every property established in Part VI and §9.3. Deriving
-
-the identification would require at least a relativistic version of the dynamics and an account of
-
-how its time parameter is fixed by the cosmological matter distribution; these are the subjects of
-
-§13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the
-
-identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in
-
-general, and Cauchy surfaces under the condition of Proposition 13.1.
-
-
-
-Q9.5 The Discrete Stages as a Coarse-Grained Description
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The discrete-stage model of Part VI is a coarse-grained description of the continuous one. With
-
-stage duration τ and λ = 1 − e^{−Λτ}, the probability of at least one hit in a stage is the same in
-
-both models. The discrete model differs in two respects: it allows at most one event per stage, and
-
-it places each event at the end of its stage. The probability of two or more hits in one stage is of
-
-order (Λτ)², so the discrete model approximates the continuous one when Λτ is small. The discrete
-
-stages are therefore not a claim that generation proceeds in jumps; they are a sampling of a
-
-continuous process, used in Part VI because finite induction makes every proof exact.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q10. CTGP’s Further Requirements (Task T5)
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Cross-frame consistency is not the whole of CTGP’s demands. A QRF-compatible single-outcome model
-
-must also satisfy definite generative ordering and generability. This section checks these and
-
-related requirements.
-
-
-
-Q10.1 Definite Generative Ordering
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 10.1 (Frame changes act within stages and commute with generation). For every admissible
-
-law, every pair of frames, and every event k, the frame-A and frame-B single-step maps G^A_k(ψ) =
-
-F^A_k W^A ψ / ‖F^A_k W^A ψ‖ and G^B_k satisfy V_{A→B} ∘ G^A_k ≐ G^B_k ∘ V_{A→B}. The stage index is
-
-unchanged by every frame change. The same holds in continuous time, with hit times unchanged.
-
-
-
-Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a
-
-fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of
-
-freedom. □
-
-
-
-The linear order of stages, and the order of events within a history, are therefore the same in
-
-every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
-
-superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
-
-should be stated plainly. The ordering is preserved because the stage or time index is a parameter
-
-on which frame changes do not act. That is an assumption of the class of models, not a derivation of
-
-definite order from more basic principles. Whether a definite order can be maintained when the
-
-reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
-
-
-
-Q10.2 Generability
-
-~~~~~~~~~~~~~~~~~~
-
-
-
-The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
-
-next state and event from the present state alone. They use no data from later stages, no final-
-
-state condition, and no global self-consistency condition, so the model is generable in exactly the

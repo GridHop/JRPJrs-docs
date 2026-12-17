@@ -1,6 +1,20 @@
 # More Info
 
-Part 04 of 6 (1,789 words)
+Part 04 of 6 (1,800 words)
+
+continuity; a sleeping person can have reduced conscious activity while preserving physical and
+
+informational continuity; and a perfect duplicate could share information and conscious organization
+
+while still raising the question of numerical identity. CTGP’s extension to consciousness treats
+
+causal continuity as one necessary condition for qualia-capable processes, while explicitly not
+
+claiming to solve the hard problem of consciousness. In ordinary life the three continuities
+
+coincide, which is why their distinctness is rarely noticed:
+
+
 
     persistence of organization ≠ persistence of information ≠ persistence of experience
 
@@ -196,6 +210,16 @@ reconstruct someone can survive without the individual whose information it is.
 
 
 
+In transformation, the earlier state physically, gaplessly, lawfully, and causally turns into the
+
+later state, leaving the earlier state no longer existing, while the system whose states they are
+
+continues throughout. In reconstruction, the new system’s state is not what the earlier state turned
+
+into: the new system is built from information about the earlier state.
+
+
+
 One candidate criterion is therefore:
 
 
@@ -311,33 +335,3 @@ are satisfied, and those conditions depend on the kind of system it is. What the
 a person is the question at issue. The best summary is therefore:
 
 
-
-Personal identity is not preserved merely by preserving information. It is preserved by the kind of causal continuity through which one presently existing individual develops into its next state. A representation can preserve everything needed to describe an individual without becoming that individual.
-
-
-
-Whether reality uniquely dictates that criterion, or whether it is the convention that best captures
-
-the distinctions that matter, remains an open question.
-
-
-
-====================================================================================================
-
-PART V. Human Duplication as a Future Technology
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-25. Clones and duplicates
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A biological clone is only a genetic copy. It begins as an embryo and is born as a baby with no
-
-memories, much like an identical twin born later. Mammalian cloning has been demonstrated since the

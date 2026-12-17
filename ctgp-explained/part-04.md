@@ -1,6 +1,24 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 63 (1,794 words)
+Part 04 of 64 (1,792 words)
+
+and matter: wherever there is spacetime, they constrain how its curvature is related to its matter
+
+content. They do not say which regions of spacetime exist, nor when any region exists. Because
+
+physical interaction is local, nothing interacts directly with an earlier or later event, and access
+
+to earlier events runs only through present records and signals; but the equations do not say
+
+whether that is because earlier and later events lie elsewhere in an existing spacetime or because
+
+they do not exist. A block reading answers both questions one way: every region exists tenselessly,
+
+so earlier and later events exist elsewhere in time. CTGP answers them another way: only the present
+
+stage exists, earlier stages have ceased to exist, and later stages come into existence as they are
+
+generated. Either answer is added to the equations rather than read off from them, which is why the
 
 choice between them is interpretive and why CTGP can adopt the equations without modification. The
 
@@ -152,25 +170,31 @@ generative stage n. Existence at that stage is P_n and nothing besides: P_{n−1
 
 as a state and P_{n+1} has not yet been generated. Generation carries P_n to P_{n+1}, at which point
 
-existence is P_{n+1}. The present is accordingly not a distinguished region within a larger existing
+existence is P_{n+1}. In the plainest terms, P_n is State A and P_{n+1} is State B: State A
 
-whole but the whole of what exists. Three clarifications prevent the obvious misreadings. First,
+physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
 
-that P_{n−1} has ceased to exist as a state does not mean it left nothing behind: its causal
+existing. The present is accordingly not a distinguished region within a larger existing whole but
 
-consequences are incorporated into P_n, and a subset of them remain organized as records (Postulate
+the whole of what exists. Three clarifications prevent the obvious misreadings. First, that P_{n−1}
 
-4, §14). Ceasing to exist and becoming irrelevant are different things. Second, the future is
+has ceased to exist as a state does not mean it left nothing behind: its causal consequences are
 
-unrealized rather than hidden: P_{n+1} is not an existing region we are unable to observe but a set
+incorporated into P_n, and a subset of them remain organized as records (Postulate 4, §14). Ceasing
 
-of potential successors of which one is generated. Third, the integer index is expository only. In
+to exist and becoming irrelevant are different things. Second, the future is unrealized rather than
 
-the continuum, stages are labeled by σ, and because cosmological time is continuous, the stages form
+hidden: P_{n+1} is not an existing region we are unable to observe but a set of potential successors
 
-an unbroken succession: between any two stages lie stages for every intermediate value of σ, so
+of which one is generated. Third, the integer index is expository only. In the continuum, stages are
 
-generation passes through no gap (§3.2, §5.4).
+labeled by σ, and because cosmological time is continuous, the stages form an unbroken succession:
+
+between any two stages lie stages for every intermediate value of σ, so generation passes through no
+
+gap (§3.2, §5.4). State A and State B can accordingly be any two stages, however close together, and
+
+State A turns into State B by passing through every stage between them.
 
 
 
@@ -248,9 +272,15 @@ represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state
 
 condition of something at a time, not an entity: it does not persist, though what it is a state of
 
-may. The complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian
+may. This fixes what it means for State A to turn into State B: the universe, which was in State A,
 
-profile to the physical state.
+is now in State B. State A, being only the universe’s condition at an earlier stage, does not
+
+survive inside State B in altered form; what continues is the universe whose state it was. The
+
+complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian profile
+
+to the physical state.
 
 
 
@@ -263,61 +293,3 @@ profile to the physical state.
 Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
 
 universe no longer exist as independent regions of spacetime, the physical consequences of those
-
-states persist in the present state, carried by lawful, continuous transformations of matter,
-
-energy, fields, and information-bearing structures. Certain aspects of those consequences remain
-
-organized as causal records that encode information about past events, while other aspects become
-
-distributed, transformed, or effectively unrecoverable. Such records include radiation fields,
-
-particle distributions, gravitational structures, and cosmological relics, the most extensive of
-
-which are the cosmic microwave background and the neutral hydrogen observed through the 21 cm line
-
-(§14). The signal exists now; the emitting matter existed earlier; the earlier state itself no
-
-longer exists. What remains is not the earlier organization but its physical consequences, carried
-
-by the present configuration, one subset of which functions as a causal record.
-
-
-
-5.2.1 Persistence and the Truth of the Past
-
-
-
-While CTGP holds that earlier states do not persist as independently existing regions of spacetime,
-
-the causal consequences of those states persist within the present state through ongoing temporal
-
-and generative progression. Some of those consequences remain organized as causal encodings and
-
-records accessible in the present. This should not be taken to imply that present encodings exhaust
-
-all truths about the past.
-
-
-
-CTGP distinguishes between:
-
-
-
-    (i) ontological persistence, which is limited to present physical structures and their encoded
-
-    causal records, and
-
-
-
-    (ii) truth about past events, which may extend beyond what is currently encoded.
-
-
-
-On this view, past events were fully real at their corresponding present stage and remain
-
-determinately true as events that occurred, even if aspects of those events are no longer physically
-
-encoded or recoverable in the present state of the universe.
-
-

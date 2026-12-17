@@ -1,6 +1,218 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 70 (1,792 words)
+Part 52 of 70 (1,798 words)
+
+pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
+
+collapse reading of the construction therefore needs, in addition, a primitive single-outcome
+
+postulate for the pointers.
+
+
+
+    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
+
+    y has the Born-rule probability density of q_k in the present state of the field and the
+
+    pointers, conditioned on the readings already made, and the event replaces that state by the
+
+    normalized conditional state, given y, of the field and the other pointers, together with the
+
+    record y.
+
+
+
+The state after a reading can be stated exactly. Write the present state as a density operator ρ on
+
+L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
+
+and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
+
+weights w_i ≥ 0 summing to 1 and unit vectors Φ_i ∈ L²(ℝ, H_r), and for almost every y the operator
+
+ρ(y) = Σ_i w_i |Φ_i(y)⟩⟨Φ_i(y)| on H_r is positive and trace-class, with trace p(y), the Born-rule
+
+density of the reading, since Σ_i w_i ∫ ‖Φ_i(y)‖² dy = 1. For every such y with p(y) > 0, the post-
+
+reading state is the normalized density operator ρ(y)/p(y) on H_r together with the record y. The
+
+pointer that has been read does not enter this state as a quantum system: it takes no further part
+
+in the dynamics, and its idealized position eigenvector, which is not normalizable, is not needed.
+
+The present physical state after a reading is therefore well defined, as generability requires, for
+
+every reading outside a set of probability zero.
+
+
+
+Three achievements should be kept apart.
+
+
+
+    (i) Deriving the Gaussian measurement statistics, the effective field instruments, and their
+
+    causal properties from local coupling densities: established in the stated free-field model
+
+    (Proposition 13.31(a)–(e)).
+
+
+
+    (ii) Constructing a consistent probability law for the pointer records, including infinitely
+
+    many centers: established under the stated assumptions (Lemma 13.30, Proposition 13.31(f)), as a
+
+    law of records rather than a global present state; it does not establish infinite-volume
+
+    generability.
+
+
+
+    (iii) Deriving objectively definite, spontaneous pointer outcomes without a further postulate:
+
+    not established. The local unitary coupling does not select a single outcome, and the
+
+    construction relies on postulate (R) instead.
+
+
+
+Postulate (R) is of the same kind as the event law of the finite model (Definition 4.1) and as the
+
+collapse law of Candidate extension 13.27: in each, the occurrence of a definite event, with
+
+probabilities fixed by the law, is primitive. What the pointer variant changes is where the
+
+postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
+
+postulates readings of pointers and derives the instrument on the field. It thus relocates the
+
+collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
+
+three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
+
+labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
+
+in the dynamics and serves afterwards as the record of y, and the present physical state after the
+
+reading is the normalized conditional state of the field and the other pointers together with that
+
+record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
+
+belong to the present physical state: during its coupling a pointer is part of that state, and the
+
+law of its reading depends only on that state, so the variant is generable for finite configurations
+
+(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
+
+pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
+
+pre-chirped state, and what physical system carries its record. Without such an account, the pointer
+
+variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
+
+from the field to the pointers rather than solving it.
+
+
+
+Which properties survive. Measured against the six parts of Proposition 13.28, the three
+
+implementations compare as follows.
+
+
+
+    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
+
+    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
+
+    (Proposition 13.31(a)–(b)), and needs no ordering rule.
+
+
+
+    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
+
+    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
+
+    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
+
+    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
+
+    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
+
+    13.31(b).
+
+
+
+    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
+
+    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
+
+    region does not meet the causal past of the targets, on every configuration (Proposition
+
+    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
+
+    arise for such operations, since no rule orders them.
+
+
+
+    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
+
+    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
+
+    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
+
+    configurations and given postulate (R), by forward generation through a local coupling, each
+
+    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
+
+    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
+
+    constructed.
+
+
+
+    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
+
+    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
+
+    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
+
+    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
+
+    correlations depend on the cosmic frame only through the smearings.
+
+
+
+    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
+
+    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
+
+    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
+
+    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
+
+    present state containing infinitely many pointers, and it does not establish the generation of
+
+    those records in an infinite volume.
+
+
+
+What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
+
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
+
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
+
+ordering rule.
+
+
+
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
+
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
 
 the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
 
@@ -101,255 +313,3 @@ fixed number of non-interacting distinguishable particles (Tumulka 2006). Its la
 hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
 
 frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
-
-continuous generative present can contain a locally finite set of discrete flash events, so discrete
-
-flashes do not imply discrete ontological time. The open questions are whether the flash law can be
-
-represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
-
-instantiated present state on each, and whether the construction extends to interacting fields,
-
-particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
-
-quantum field theory is a much harder target than a non-interacting model.
-
-
-
-Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
-
-triggered by specified couplings. A spontaneous relativistic model would replace them by events
-
-prescribed by the law itself, with a conditional intensity λ(x | S_Σ) defined from the present
-
-state, together with the state update associated with each event. Such a law must be covariant
-
-across admissible hypersurface descriptions, well defined on a regulated field state space, causally
-
-admissible in the sense of (E3), normalized and free of pathological accumulation of events, and
-
-generable from the physically instantiated present state. This is the relativistic objective-
-
-collapse realization that CTGP contemplates. Section 13.7 constructs a regulated version, Gaussian
-
-collapse of smeared fields on a fixed family of regions (Corollary 13.14), and §13.10 lets a
-
-covariant Poisson law choose the locations (Theorem 13.21) and identifies the obstructions to a
-
-fully covariant version (Propositions 13.22–13.24). A covariant version that localizes matter,
-
-rather than linear field observables, remains open.
-
-
-
-Bohmian dynamics. A second route keeps a definite configuration rather than collapsing the quantum
-
-state: the present state is S_Σ = (Ψ_Σ, Q_Σ), with Q_Σ a particle or field configuration on the
-
-hypersurface, and the dynamics is a guidance law. Such a theory already contains one actual
-
-configuration and therefore one realized history. Relativistic Bohmian theories typically require a
-
-distinguished foliation (Dürr, Goldstein, Münch-Berndl & Zanghì 1999), and the foliation may itself
-
-be determined covariantly, for instance by the wave function (Dürr, Goldstein, Norsen, Struyve &
-
-Zanghì 2014). CTGP’s cosmological-time foliation is a natural candidate. It must be shown that the
-
-resulting predictions remain compatible with relativistic observations.
-
-
-
-Success in either route would mean that at least one mathematically consistent single-outcome
-
-relativistic quantum model can be equipped with CTGP’s ontology and its generability requirement
-
-without unacceptable observational effects. It would not mean that every relativistic quantum field
-
-theory or every interpretation is compatible with CTGP.
-
-
-
-Q13.13 Eight Distinctions Any Extension Must Respect
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    (D1) *Geometric covariance versus physical foliation independence.* A foliation defined
-
-    covariantly from the metric is not arbitrary, but a quantum dynamics built around it may still
-
-    produce physically detectable preferred-frame effects. Theorem 13.4 identifies, for finite event
-
-    structures, one sufficient condition under which it does not: causal locality of the realized-
-
-    event dynamics, relative to an order that must itself be shown to be the operationally relevant
-
-    causal order.
-
-
-
-    (D2) *Ensemble consistency versus realized-history consistency.* A covariant master equation
-
-    does not by itself supply a covariant stochastic ontology (Proposition 13.2).
-
-
-
-    (D3) *Clock neutrality versus absence of ontological ordering.* A constrained quantum theory can
-
-    lack a preferred clock variable while still admitting an additional generative interpretation;
-
-    whether that interpretation is consistent must be proved (§14).
-
-
-
-    (D4) *Conditional compatibility propositions versus completed existence theorems.* The
-
-    Tomonaga–Schwinger and continuum-limit results of Parts I–IV (Proposition 17.16 and Theorem
-
-    17.17) are conditional, and their operator-theoretic and stochastic assumptions require further
-
-    justification before they can count as existence theorems.
-
-
-
-    (D5) *Selective versus unread updates.* Operational no-signaling concerns the unconditioned
-
-    statistics of target outcomes, with the outcomes of all other operations summed over.
-
-    Conditioning on an intermediate outcome is a different question, and Theorem 13.17 does not
-
-    address it.
-
-
-
-    (D6) *Covariance of a law versus invariance of a realization.* A Poisson law for collapse
-
-    centers can be covariant under every isometry, although no realized configuration is invariant,
-
-    and a covariant law for locations does not by itself supply covariant extended events (Theorem
-
-    13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
-
-    experimenter are spontaneous whether or not their locations have a covariant law.
-
-
-
-    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
-
-    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
-
-    localization is an independent obligation of physical adequacy (L2).
-
-
-
-    (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
-
-    superluminal signaling.* A law can be covariant under all isometries while depending on
-
-    background structure such as cosmological time; such structure can produce preferred-frame
-
-    effects, which are measurable only if an operational prediction shows how they reach a record;
-
-    and a theory with preferred-frame effects need not permit superluminal signaling (§13.11). Each
-
-    of the four must be established or excluded separately.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q14. Temporal Quantum Reference Frames
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q14.1 Clock-Neutral Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A temporal quantum reference frame is not merely a coordinate clock. It is a quantum subsystem whose
-
-correlations with the rest define the dynamics of another subsystem. In a constrained system,
-
-physical states satisfy Ĉ Ψ_{phys} = 0, and such a state is clock-neutral: it is not yet a
-
-description relative to any particular clock. Choosing clock A yields a conditional description
-
-ψ^{(A)}(τ_A) of the remaining degrees of freedom; choosing clock B yields ψ^{(B)}(τ_B). Höhn, Smith
-
-and Lock (2021) show, for a class of constrained systems whose constraint is a sum of clock and
-
-system Hamiltonians, that three formulations of relational dynamics are equivalent (clock-neutral
-
-relational observables, Page–Wootters conditional states, and quantum deparametrization), and they
-
-develop transformations between temporal frames.
-
-
-
-The spatial construction of Part VI transfers only in part. Temporal reduction maps R_A and R_B can
-
-be defined, and where their inverses exist on the relevant sectors one can form V_{A→B} = R_B
-
-R_A^{−1}. For realistic clocks, however, these maps involve conditional states, clock POVMs, and
-
-sector restrictions, and they are not in general global unitaries of the kind used in Proposition
-
-3.3. For ideal clocks they are unitary (Proposition 14.5).
-
-
-
-Q14.2 Generation, Clock Readings, and Clock-Conditional Descriptions
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 14.1 (Three temporal notions). In a CTGP model with clock subsystems:
-
-
-
-    (i) The generative succession is the order of stages, or of event slots, in which the history is
-
-    generated.
-
-
-
-    (ii) A clock reading is the value of a clock observable of a physical subsystem at a stage. It
-
-    is a Tier 3 proposition (§5.1) unless a recording event makes it a Tier 1 fact.
-
-
-
-    (iii) A clock-conditional description is a description of the rest of the world conditioned on
-
-    the readings of a chosen clock.
-
-
-
-CTGP identifies the ontological order of existence with (i) alone. A clock reading is physically
-
-instantiated information about a process, in the sense of the signal-based epistemology of Palin
-
-(2026a), not automatically the fundamental ordering of existence.
-
-
-
-Q14.3 A Worked Model With Imperfect Clocks
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 14.2 (Imperfect clocks in a generative model). Consider a model of the kind defined in
-
-Part VI whose physical state includes one or more clock subsystems.
-
-
-
-    (a) *Clock-independence of event identity and probability.* The measure over histories of Tier 1

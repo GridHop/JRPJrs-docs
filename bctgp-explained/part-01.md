@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 70 (1,799 words)
+Part 01 of 70 (1,792 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -30,21 +30,23 @@ present state lawfully emerges from immediately preceding states. Earlier states
 
 independently real regions of spacetime; their causal consequences persist as present matter,
 
-fields, and records. In the emergent geometric regime, the generative present is identified with the
+fields, and records. Put simply, an earlier state of the universe, State A, physically, gaplessly,
 
-level sets of the cosmological time function, the maximal proper time elapsed since the initial
+lawfully, and causally turns into a later state, State B, leaving State A no longer existing. In the
 
-singularity, which by a theorem of Andersson, Galloway, and Howard are future Cauchy surfaces
+emergent geometric regime, the generative present is identified with the level sets of the
 
-whenever cosmological time is regular. Identifying these level sets with the present is an
+cosmological time function, the maximal proper time elapsed since the initial singularity, which by
 
-interpretive posit rather than a theorem, and CTGP applies insofar as the actual universe is
+a theorem of Andersson, Galloway, and Howard are future Cauchy surfaces whenever cosmological time
 
-globally hyperbolic with regular cosmological time. The generation parameter σ is a monotone
+is regular. Identifying these level sets with the present is an interpretive posit rather than a
 
-relabeling of cosmological time and can optionally be expressed through a constrained action that
+theorem, and CTGP applies insofar as the actual universe is globally hyperbolic with regular
 
-leaves the Einstein equations unchanged.
+cosmological time. The generation parameter σ is a monotone relabeling of cosmological time and can
+
+optionally be expressed through a constrained action that leaves the Einstein equations unchanged.
 
 
 
@@ -321,11 +323,3 @@ the mathematical convenience of four-dimensional spacetime descriptions and (ii)
 of temporal passage and the asymmetry between past and future. The second, and less often
 
 foregrounded, is the explanatory gap between block universe ontology and the very existence of
-
-dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
-
-how or why any part of that structure would constitute or generate the felt succession of 'nows'
-
-that characterizes conscious experience.
-
-

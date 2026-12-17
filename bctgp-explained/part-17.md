@@ -1,6 +1,222 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 70 (1,800 words)
+Part 17 of 70 (1,786 words)
+
+2. the σ ordering as the physically realized temporal ordering;
+
+3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
+
+   problem.
+
+
+
+These structures are emergent in the technical sense: they are not present in the Einstein equations
+
+as written, but they arise from the physical solution. The selection runs through the geometry: the
+
+matter distribution shapes the metric through the Einstein equations, and the metric fixes
+
+cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
+
+emerged, they are law-selecting: they determine which temporal framework applies and which temporal
+
+ordering is physically operative.
+
+
+
+This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
+
+a physical thesis about how the universe's matter content, through the geometry it produces, gives
+
+rise to its own temporal structure. Physicists who would be skeptical of the former are often
+
+already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
+
+structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
+
+then the cosmological matter distribution can select an effective temporal structure for the
+
+universe as a whole.
+
+
+
+9.7 Branch Domains as a Branching Spacetime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
+
+General relativity admits such structures. A manifold in which two regions share a common past and
+
+then separate fails the Hausdorff property: points just above the branching surface in different
+
+domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
+
+the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
+
+solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
+
+extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
+
+structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
+
+
+
+Philosophers of physics have examined whether such manifolds can be physically reasonable and how
+
+they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
+
+with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
+
+Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
+
+multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
+
+Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
+
+and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
+
+deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
+
+stochastic transition events of §Q4.1, not by any failure of the field equations.
+
+
+
+Two differences from the known general-relativistic examples should be stated. First, in Misner and
+
+Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
+
+already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
+
+cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
+
+The examples show that the structure is admissible in general relativity, not that it arises in the
+
+way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
+
+Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
+
+unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
+
+generative law is not deterministic at branching events. Branching thus presupposes exactly the
+
+indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
+
+
+
+Einstein’s equations hold unchanged in every lineage (Proposition 17.31). They are local, and every
+
+point of the branching spacetime has a neighborhood lying within a single lineage, so no point
+
+carries modified field equations. The equations do not themselves say which regions exist or when;
+
+that is supplied by CTGP’s ontological layer (§4.4). Postulate 6 belongs to that layer: above a
+
+branching level set several regions exist, and the equations hold in each.
+
+
+
+Cosmological time and co-presence across domains. On each lineage, cosmological time τ_b is defined
+
+as in §6.3. At a point of the shared past every past-directed causal curve stays in the shared past,
+
+so all lineages through that point assign it the same value of τ. Sibling domains therefore inherit
+
+a common zero, and equal τ defines co-presence across the whole tree (Definition 17.25, Proposition
+
+17.27). This realizes the outcome “a common ordering exists” of the two-geometry test problem
+
+(§Q15.5, (G3)) in the case where each domain’s geometry is definite: τ itself, with the identity
+
+relabeling in every domain, is a branch-independent ordering that reduces to each domain’s own
+
+cosmological time. The open part of that problem, superpositions of geometry within a single domain
+
+before a branching event, is unchanged.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+10. Quantum Compatibility and Pre-Geometric Ontology
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
+
+causal structure and (ii) the open-future ontology at the global level. The layered structure of
+
+causality that makes this possible is stated in the Layered Causality Principle (§10.4).
+
+
+
+10.1 Interpretive Routes
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
+
+observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
+
+one. Decoherence provides an account of why interference between macroscopically distinct states
+
+becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
+
+not select an outcome, however, so this route inherits the measurement problem rather than solving
+
+it, and it secures CTGP’s unique factual past within each branch domain only by assumption. CTGP
+
+treats the realized quasiclassical trajectory as generated stage by stage along n^μ.
+
+
+
+(Q2) Objective collapse models (e.g., CSL): Collapse provides a physically real stochastic
+
+actualization mechanism aligned with CTGP's ontological edge. σ can be treated as indexing collapse-
+
+updated hypersurfaces. This route has the virtue of providing an explicit physical mechanism for
+
+'selection' as generation proceeds.
+
+
+
+        dρ/dt = −(i/ħ)[H, ρ] − (λ_{CSL}/2) ∫ d³x [A(x), [A(x), ρ]]
+
+
+
+Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
+
+collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
+
+with the growth of M(σ).
+
+
+
+(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
+
+ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
+
+epistemic facts about the actual generated structure, not additional ontological elements. Like
+
+decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
+
+unique factual past within each branch domain only by assumption; collapse models and foliation-
+
+dependent hidden-variable theories supply that uniqueness through their dynamics. Relational
+
+interpretations, which make facts relative to observers, conflict with a unique factual past and are
+
+not among CTGP’s available routes.
+
+
+
+CTGP does not require a specific quantum interpretation, but it is most naturally aligned with
 
 approaches that provide definite macroscopic outcomes at the present edge — collapse models and
 
@@ -137,221 +353,3 @@ Thermodynamics         | Statistical             | Emergent                | Aft
 The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
 
 present and active at all stages, while every other level of law acquires its formal machinery only
-
-after the conditions for that level have been realized. GR is therefore never retroactively applied
-
-to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
-
-table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
-
-unrestricted.
-
-
-
-10.3 Pre-Geometric Ontology
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
-
-generative ordering, of which classical spacetime geometry is an effective continuum approximation.
-
-The principles that govern this relationship are stated below and in §10.4.
-
-
-
-Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
-
-effective low-energy description of underlying generative and causal relations. Diffeomorphism
-
-invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
-
-feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
-
-should therefore be interpreted as an effective low-energy action valid after the emergence of
-
-classical geometry, not as a fundamental statement about pre-geometric structure.
-
-
-
-Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
-
-causal relations and generative ordering. This principle connects naturally to the
-
-Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
-
-that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
-
-strengthens these results from a mathematical convenience into an ontological commitment: geometry
-
-is not prior to causality but is derived from it. The generative ordering therefore takes
-
-ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
-
-
-
-Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
-
-priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
-
-
-
-        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
-
-
-
-Each step in this chain has associated formal conditions for when the transition becomes valid. The
-
-step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
-
-theory. The step from conformal geometry to full metric requires specifying a volume element (in
-
-causal-set theory, this is supplied by the counting measure). The step from full metric to GR
-
-dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
-
-ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
-
-strictly one-directional. This provides the formal grounding for the claim that GR cannot be
-
-“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
-
-been completed.
-
-
-
-Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
-
-sufficient physical structure to support reproducible signal propagation and dynamical constraints.
-
-This links directly to the signal-based epistemological dimension of CTGP: the observability of
-
-physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
-
-the universe supports the propagation and persistence of the signals required to reveal those
-
-regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
-
-threshold.
-
-
-
-10.4 Pre-Geometric Consistency Principles
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The continuum formalism of Part II is an effective description, and a small set of interpretive
-
-principles governs how its language is to be read across the pre-geometric and emergent regimes.
-
-They are collected here so that each can be cited by name. Together they fix the framework’s
-
-ontological commitments: the metric is emergent, general relativity is effective, and σ is
-
-fundamentally a pre-geometric ordering parameter.
-
-
-
-Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
-
-on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
-
-reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
-
-scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
-
-scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
-
-becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
-
-“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
-
-exclusively within the emergent geometric regime. At the fundamental level, the correct
-
-characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
-
-representation is a smooth scalar field.
-
-
-
-Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
-
-never be conflated. The following table defines the regime-appropriate interpretation for every
-
-context in which σ is invoked:
-
-
-
-Regime             | Interpretation of σ
-
--------------------+-------------------------------------------------------------------------
-
-Pre-geometric      | Generative ordering parameter (no manifold assumed)
-
-Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
-
-Cosmological limit | Cosmic proper time t of FLRW
-
-Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
-
-
-
-Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
-
-boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
-
-the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
-
-stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
-
-become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
-
-the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”
-
-in this paper apply in the emergent geometric regime. Three items should be kept apart. Σ_σ is a
-
-region: an achronal three-dimensional hypersurface, spacelike wherever τ is differentiable, that
-
-cuts across every system at once, not the region occupied by any particular one. The state at a
-
-generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
-
-metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
-
-constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
-
-the physical state that these data describe: the configuration of fields and matter, together with
-
-how they are changing. In pre-geometric contexts, the phrase should be read as “the present
-
-generation stage Σ_σ.”
-
-
-
-Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
-
-are generated” is to be interpreted as shorthand for “the present boundary advances continuously
-
-along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
-
-representation of this continuous flow, available only in the emergent geometric regime.” The
-
-fundamental process is the continuous propagation of generative flow; the hypersurface description
-
-is a representation that becomes available after geometry emerges. This reading applies globally and
-
-does not require case-by-case annotation at each occurrence.
-
-
-
-Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
-
-conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
-
-directional structure from which reality’s generative sequence is constituted. Classical causality
-
-consists of light cones and relativistic propagation: an effective representation that becomes valid
