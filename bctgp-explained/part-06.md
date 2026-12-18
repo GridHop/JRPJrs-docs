@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 70 (1,786 words)
+Part 06 of 70 (1,791 words)
+
+    even when no localized or practically recoverable record remains. Questions regarding the
+
+    ultimate conservation of information depend upon the relevant physical domain and remain
+
+    distinct from questions of record formation.
+
+
+
+    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
+
+    correlations may cease to exist even while the physical constituents involved continue in
+
+    transformed states. CTGP identifies the loss of present existence with the cessation of the
+
+    earlier state itself, which may or may not involve a change in its specific organization, not
+
+    with any lapse in physical reality.
+
+
+
+    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
+
+    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
+
+    epistemic accessibility are distinct. Something may continue to exist in transformed or
+
+    distributed form while becoming effectively unrecoverable as a coherent record.
+
+
+
+Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
+
+vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
+
+and each present state arises from immediately preceding states through lawful temporal and
+
+generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
+
+abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
+
+generation. What ceases to exist is the earlier state itself, not necessarily the physical
+
+constituents or systems that were in that state; whether those persist depends on their own
+
+conditions of persistence.
+
+
+
+CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
+
+ceases to exist, even when successive stages produce a qualitatively identical state; the system
+
+whose state it was persists for as long as its conditions of persistence are satisfied, that is,
 
 unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
 
@@ -211,45 +265,3 @@ stage is identical to both. Transitivity therefore holds at every stage. From �
 C was the person” it follows that B was C, which BCTGP accepts; it does not follow that B is C,
 
 since that would carry an identity from an earlier stage to a later one. This is the occasional
-
-identity view defended by Gallois (1998), on which identity can hold at one time and fail at
-
-another.
-
-
-
-Its cost is the denial that identity is permanent, and critics argue that a relation which holds at
-
-one time and fails at another is not identity, since it is not transitive across times (Bader 2012).
-
-Presentism removes the cross-time relation that objection concerns. The shared stage no longer
-
-exists, so identity across a branching is not a relation that links present things to an earlier
-
-stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
-
-the past-tensed property of having been, on the shared stage, such that each version was that
-
-person, and every identity that holds, holds among things on one stage. The alternatives cost more.
-
-A condition excluding branching would end every person at every branching, and branching is
-
-ubiquitous; a criterion on which neither version was the original has the same result. Both conflict
-
-with Postulate 4, since no system undergoes any process at a branching. BCTGP thus takes a definite
-
-position on whether branching ends personal identity: it does not.
-
-
-
-Two clarifications fix what a version is. First, each version of a person has their own mind and
-
-their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
-
-experiences of different versions, so no mechanism of shared awareness across domains is implied;
-
-the locus of experience remains the present stage of each domain (Appendix D). Second, each version
-
-is an entity: a non-abstract existence, which in the case of a person can intentionally act within
-
-their domain. A person includes their mind, the ongoing activity of their brain, without being that

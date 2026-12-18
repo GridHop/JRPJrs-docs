@@ -1,6 +1,74 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 27 of 64 (1,794 words)
+Part 27 of 64 (1,797 words)
+
+The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
+
+Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
+
+e^{iθ} Ψ.
+
+
+
+A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
+
+Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
+
+Ψ_{σ₀}‖².
+
+
+
+Q4.2 Primitive Ontology: What Exists at a Stage
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic outcome label is not by itself an ontology. The following reading states what the
+
+formalism is taken to represent.
+
+
+
+Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
+
+
+
+    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
+
+    probabilities of all future events, but it is not itself material stuff located in space; it is
+
+    a holistic state of the relational degrees of freedom;
+
+
+
+    (ii) the present world’s past-tensed profile L_σ (§4.4);
+
+
+
+    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
+
+    a primitive nomic aspect of the present world: not a further existent alongside the present, and
+
+    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
+
+    the law only because the formalism separates a state from the law applied to it; that separation
+
+    is formal, not a second ontological ingredient.
+
+
+
+The material ontology consists of transition events. A transition event is a primitive occurrence:
+
+something that happens, once, in the generation of a stage from its predecessor. When it occurs it
+
+is part of the generating present; at every later stage it is something that was the case, recorded
+
+in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
+
+pointer points, are patterns of transition events.
+
+
 
 This is the flash ontology of GRW-type theories, with the wave function read realistically as part
 
@@ -289,65 +357,3 @@ reading off the event proposition for each transition gives a unique sequence ω
 (c) and (d), induction on m shows that the state proposition for σ_m is Had(σ_m, [Ψ_m(ω)]) and that
 
 each factor of Pr(ω | Ψ_{σ₀}) is nonzero, so ω ∈ ℋ_n. By (o), every element of L is a state or
-
-transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
-
-its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
-
-exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
-
-ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
-
-defining L(ω). □
-
-
-
-Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
-
-permitted forms only, exactly one realized event per transition, state propositions only about past
-
-stages and consistent with the law, no incompatible state assignments, preservation of acquired
-
-truths, and no claim that an unrealized future event has occurred. The restriction of state
-
-propositions to past stages matters: the present state is part of S, not of the past-tensed profile
-
-L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
-
-other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
-
-consistent interpretation of the model’s realized histories. It does not establish that Lucretian
-
-properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
-
-coherent.
-
-
-
-Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
-
-= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
-
-
-
-Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
-
-
-
-Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
-
-denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
-
-a random variable. Then for every admissible Ω_σ,
-
-
-
-        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
-
-

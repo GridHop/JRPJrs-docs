@@ -1,6 +1,74 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 64 (1,792 words)
+Part 21 of 64 (1,787 words)
+
+universe: dense, strongly interacting regions both create and scramble records rapidly, while near-
+
+vacuum regions transmit signals over long distances with little distortion. The fidelity with which
+
+information about prior events is carried forward is therefore not uniform across spacetime.
+
+
+
+(1) Finite Encoding Capacity. The amount of information about Σ_{σ′} that the state on Σ_σ can carry
+
+is limited by the physical degrees of freedom of intervening fields and their dynamics. Processes
+
+such as thermalization, decoherence, gravitational mixing, and nonlinear interactions progressively
+
+degrade fine-grained information. CTGP therefore suggests that most microphysical details of earlier
+
+stages will not be recoverable at later stages, even in principle, because their causal imprints are
+
+dispersed below any reconstructible threshold.
+
+
+
+(2) Coarse-Graining and Record Formation. What Σ_σ carries is not a full record of prior microstates
+
+but a set of coarse-grained invariants—stable, redundantly encoded features of the dynamics.
+
+Cosmological relics such as the cosmic microwave background, large-scale structure correlations, and
+
+conserved quantities function as high-fidelity carriers of such information.
+
+
+
+(3) Local Variability of Epistemic Access. Because record formation depends on local physical
+
+conditions, the efficiency of causal encoding varies across spacetime. Matter-dense regions may both
+
+generate and rapidly scramble information, while near-vacuum regions can preserve signals over long
+
+distances with minimal distortion. The epistemic accessibility of past events is therefore spatially
+
+heterogeneous, reflecting underlying physical conditions rather than any global indeterminacy.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+15. Relationship to Causal Set Theory and Growing-Block Models
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The conceptual structure of Cosmic-Time Generative Presentism shares significant similarities with
+
+several existing approaches in the foundations of spacetime physics while also differing from them
+
+in important respects. Understanding these relationships clarifies CTGP’s position within the
+
+broader landscape of temporal ontologies.
+
+
+
+15.1 Growing-Block Universe Models
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Growing block models propose that the past and present exist while the future does not yet exist,
 
@@ -132,15 +200,15 @@ already measures, without introducing a preferred frame beyond what is already p
 
 cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
 
-records embedded in successive present states provides a precise mechanism for how the past remains
+records embedded in successive present states provides a precise mechanism for how what was the case
 
-accessible despite no longer existing as an independent spacetime region. Together these components
+remains accessible, although the past is not, and never was, an independently existing spacetime
 
-provide a framework in which temporal passage, causal structure, and cosmic expansion are treated as
+region. Together these components provide a framework in which temporal passage, causal structure,
 
-aspects of a single underlying generative process rather than as separate explananda requiring
+and cosmic expansion are treated as aspects of a single underlying generative process rather than as
 
-separate theoretical treatments.
+separate explananda requiring separate theoretical treatments.
 
 
 
@@ -257,49 +325,3 @@ physically, gaplessly, lawfully, and causally turns into a later state, State B,
 longer existing; State B carries State A’s consequences and records, not State A itself. The
 
 framework preserves local relativistic physics while interpreting GR’s initial-value structure as
-
-genuine becoming. It begins from a phenomenological constraint — that an adequate ontology of time
-
-must sustain the conditions under which genuine temporal becoming is possible — and develops this
-
-constraint into a formal framework grounded in cosmological time and the ADM dynamics.
-
-
-
-CTGP provides a unified ontological account of three classes of phenomena that static spacetime
-
-ontologies explain through separate structures. First, experiential temporal flow: the felt
-
-asymmetry between past and future, the sense of genuine succession, and the directedness of
-
-conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
-
-propagation of the present boundary along n^μ — rather than being explained away as cognitive
-
-artifacts of observer perspective within a completed block. Second, cosmological time: the natural
-
-temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
-
-merely a convenient coordinate choice but a physical expression of the generation parameter σ that
-
-parameterizes the progression of the present boundary. Third, the persistence of physical records:
-
-the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
-
-relics function as causal records embedded in successive present states — present physical
-
-structures whose organization is a lawful transformation of earlier stages represented in M(σ).
-
-
-
-The theory reframes spacetime not as a static block in which past, present, and future co-exist as
-
-equally real regions of a completed manifold, but as a continuously generated causal structure whose
-
-present boundary advances through cosmological time. This reframing is not a modification of the
-
-Einstein field equations but a different ontological interpretation of the same mathematical
-
-formalism — one that accounts for the phenomenological datum of temporal experience that the block
-
-universe leaves unexplained, and whose empirical exposure lies in a structural constraint on the

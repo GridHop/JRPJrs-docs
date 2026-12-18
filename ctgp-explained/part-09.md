@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 64 (1,790 words)
+Part 09 of 64 (1,797 words)
+
+quantum gravity may ultimately require the abandonment of causality. CTGP regards this conclusion as
+
+interpretive rather than established.
+
+
+
+Within CTGP, causality is a structural feature of the generated domain M(σ). Every event contained
+
+within the present possesses a causal past that is likewise contained within M(σ). This follows from
+
+the causal structure of globally hyperbolic spacetimes (Theorem 17.1) and does not depend on whether
+
+the underlying microphysics is deterministic or indeterministic.
+
+
+
+Current quantum theory does not require the conclusion that causal ordering is absent. Bell
+
+experiments constrain local hidden-variable theories but do not uniquely determine the metaphysical
+
+status of causality. Multiple interpretations of quantum mechanics remain compatible with
+
+relativistic causal structure and with all presently available observations.
+
+
+
+CTGP is therefore fully compatible with standard relativistic quantum field theory in its
+
+experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
+
+primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
+
+read as the continuum description of a deeper causal ordering whose directionality is preserved even
+
+where continuum spacetime ceases to apply.
+
+
+
+CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
+
+fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
+
+known determining cause for a particular outcome does not imply the absence of prerequisite physical
+
+structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
+
+require strict determinism; it requires only that present reality emerges from prior generated
+
+reality through lawful physical processes, and that no confirmed observation presently requires the
+
+existence of causal influence entirely disconnected from the dynamics of physical states.
+
+
+
+CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
+
+determining cause while still requiring a pre-existing physical framework, lawful constraints, and
 
 generated domain within which the event occurs. No confirmed observation presently requires the
 
@@ -277,47 +335,3 @@ None of these roles makes σ the source of temporal progression. In each, σ con
 generated stages, not their production: lawful dynamics connect those stages, and generation itself,
 
 the coming-to-be of each present state from what was present, is primitive (§6.12). The deepest
-
-ontological commitment of CTGP is not that a fundamental scalar field generates reality, but that
-
-primitive generative ordering and its associated causal relations, together with minimal generative
-
-laws, constitute the minimal lawful structure required for the succession of physical states and for
-
-the emergence of effective physical laws.
-
-
-
-At the level of continuum dynamics, σ is fixed by the geometry: cosmological time is a functional of
-
-the metric, so σ carries no initial data of its own. The action of §9.1 encodes σ through a Lagrange
-
-multiplier λ enforcing the norm condition ∇_μσ ∇^μσ = −f(σ). The multiplier sector is not inert in
-
-general: as in mimetic gravity, λ contributes a pressureless, dust-like stress-energy whose
-
-amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
-
-and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
-
-2 present is defined by cosmological time without reference to λ.
-
-
-
-This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
-
-Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
-
-vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
-
-content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
-
-they are constructed from the stress-energy tensor and thermodynamic state variables, track the
-
-causal direction of physical processes, and do not add new fields to the theory. York time in
-
-canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
-
-certain foliations — provides perhaps the closest structural analog: it is extracted from the
-
-existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation

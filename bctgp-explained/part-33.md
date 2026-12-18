@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 33 of 70 (1,789 words)
+Part 33 of 70 (1,797 words)
+
+    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
+
+    a primitive nomic aspect of the present world: not a further existent alongside the present, and
+
+    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
+
+    the law only because the formalism separates a state from the law applied to it; that separation
+
+    is formal, not a second ontological ingredient.
+
+
+
+The material ontology consists of transition events. A transition event is a primitive occurrence:
+
+something that happens, once, in the generation of a stage from its predecessor. When it occurs it
+
+is part of the generating present; at every later stage it is something that was the case, recorded
+
+in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
+
+pointer points, are patterns of transition events.
+
+
+
+This is the flash ontology of GRW-type theories, with the wave function read realistically as part
+
+of the present physical state. An alternative reading treats the wave function as nomological, so
+
+that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
+
+(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
+
+every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
+
+present physical state governing successor generation (C-f).
+
+
+
+Q4.3 Primitive Events Versus Sharp Relational Properties
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each transition event k has an associated effect
+
+
+
+        E_k = F_k† F_k,
+
+
+
+which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |
 
 Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect is part
 
@@ -283,59 +337,3 @@ Theorem 4.8 makes precise the requirements that a truth profile must meet: propo
 permitted forms only, exactly one realized event per transition, state propositions only about past
 
 stages and consistent with the law, no incompatible state assignments, preservation of acquired
-
-truths, and no claim that an unrealized future event has occurred. The restriction of state
-
-propositions to past stages matters: the present state is part of S, not of the past-tensed profile
-
-L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
-
-other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
-
-consistent interpretation of the model’s realized histories. It does not establish that Lucretian
-
-properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
-
-coherent.
-
-
-
-Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
-
-= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
-
-
-
-Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
-
-
-
-Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
-
-denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
-
-a random variable. Then for every admissible Ω_σ,
-
-
-
-        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
-
-
-
-Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
-
-on the preceding state (Proposition 4.9); the full trajectory measure is determined by its finite
-
-segments. □
-
-
-
-The measure in Corollary 4.10 is a probability measure over possible continuations of the present
-
-state. Defining it does not presuppose that any future trajectory exists: exactly one continuation

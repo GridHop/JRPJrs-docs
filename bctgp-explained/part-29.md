@@ -1,6 +1,68 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 29 of 70 (1,797 words)
+Part 29 of 70 (1,799 words)
+
+Proposition 17.19 (Bridge-Model Identifiability Conditions). Let q = Θ F(X) represent a candidate
+
+mapping from physiological state vector X to phenomenological proxy q. The mapping is empirically
+
+meaningful for CTGP’s psychophysical research program only if: (1) it generalizes to held-out
+
+subjects not used in fitting; (2) it remains predictive after nuisance regression controlling for
+
+arousal, task difficulty, medication status, and global signal; (3) it retains predictive power
+
+under causal perturbation (TMS, anesthesia, sleep-stage shifts, focal lesions); (4) nested model
+
+comparison suggests CTGP-style substrate-sensitive models outperform purely functional baselines;
+
+(5) a primary endpoint is pre-registered. These criteria convert the mapping problem from an
+
+unfalsifiable metaphysical claim into a testable research program. Note that identifiability in this
+
+strong sense is required for the psychophysical extension of Appendix D but is not a prerequisite
+
+for the core spacetime ontology of the main text, which stands on its own physics and philosophy-of-
+
+physics merits. □
+
+
+
+Definition 17.20 (Tense Semantics). Let W_σ denote the present world at stage σ, and for σ′ < σ let
+
+Had(σ′, φ) denote the primitive property *having been, at stage σ′, such that φ* (§5.2.1), where φ
+
+ranges over non-tensed propositions.
+
+
+
+    (a) *Truth condition.* “At σ′ it was the case that φ” is true at σ iff W_σ instantiates Had(σ′,
+
+    φ).
+
+
+
+    (b) *Accuracy condition.* For every σ′ < σ, W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
+
+
+
+    (c) *Representation.* M(σ) = ⋃_{σ′<σ} Σ_{σ′} is the formal representation of the history carried
+
+    by the present world’s past-tensed profile. For each σ′ < σ, the represented stage Σ_{σ′}
+
+    satisfies φ in M(σ) exactly when W_σ instantiates Had(σ′, φ).
+
+
+
+    (d) *Asymmetry.* W_σ instantiates no property grounded in a future stage, since no stage Σ_{σ″}
+
+    with σ″ > σ exists.
+
+
+
+Corollary 17.21 (Nesting). For σ < σ″, M(σ) ⊂ M(σ″).
+
+
 
 Proof. Every stage in ⋃_{σ′<σ} Σ_{σ′} also lies in ⋃_{σ′<σ″} Σ_{σ′}. Nesting is a property of the
 
@@ -245,45 +307,3 @@ domains, and each was the system itself at σ_b; identity holds at a stage (§5.
 
 
 Proposition 17.34 (Domains and admissible histories). In the discrete model of §Q4, with initial
-
-state Ψ_{σ₀} on the root, the only domain present at σ₀, the map that sends each domain present at
-
-σ_n to the sequence of transition events along its lineage is a bijection from 𝔅(σ_n) onto ℋ_n
-
-(Definition Q4.7).
-
-
-
-Proof. By induction on n. At σ₀ the root is the only domain, and ℋ_0 contains only the empty
-
-history. Suppose the claim holds at σ_n, and let b be the domain present at σ_n with history ω. At
-
-the transition to σ_{n+1}, b generates one successor for each k with Pr(k | Ψ_n(ω)) > 0 (Proposition
-
-17.30): the main-line event continues b, and each other event founds a new domain. The lineage
-
-histories of these successors are the sequences ωk, each obtained once, and they are exactly the
-
-elements of ℋ_{n+1} that extend ω. Distinct histories have disjoint sets of extensions, so the map
-
-at σ_{n+1} is again a bijection. □
-
-
-
-Definition 17.35 (Branch weight). In the setting of Proposition 17.34, the branch weight of a domain
-
-b present at σ_n is w(b) = Pr(ω_b | Ψ_{σ₀}), where ω_b is the sequence of transition events along
-
-b’s lineage. For a set A of domains present at σ_n, w(A) = Σ_{b ∈ A} w(b).
-
-
-
-Proposition 17.36 (Properties of branch weight). In the setting of Proposition 17.34: (i) w(𝔅(σ_n))
-
-= 1 for every n. (ii) If b is present at σ_n, the domains present at σ_{n+1} whose lineages contain
-
-b’s stage at σ_n have total weight w(b), and the one among them whose last event is k has weight
-
-w(b) Pr(k | Ψ_n(ω_b)). (iii) For every past-tensed proposition φ concerning stages up to σ_m, the
-
-weight of the domains present at σ_n in which φ holds is the same for every n ≥ m and equals the

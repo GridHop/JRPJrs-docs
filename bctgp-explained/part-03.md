@@ -1,6 +1,8 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 70 (1,788 words)
+Part 03 of 70 (1,790 words)
+
+causal and metric structure already present in general relativity and introduces no new propagating
 
 degrees of freedom in the configuration λ = 0 adopted in §6.9.
 
@@ -126,9 +128,11 @@ encodes a complete structure that is merely revealed as playback proceeds, while
 
 is actually created as it unfolds. At the formal level, CTGP’s M(σ) structure makes the asymmetry
 
-mathematically precise: the present is ontologically real, the past is historically real but no
+mathematically precise: the present is ontologically real; the past is historically real, in that
 
-longer existent, and the future is excluded from realization.
+what was the case at earlier presents remains determinately true, though the past as such never
+
+existed; and the future is excluded from realization.
 
 
 
@@ -329,7 +333,3 @@ history leading to the present state, not a restriction over a pre-existing comp
 Ellis and Rothman (2010)'s 'crystallizing block universe' provides the closest prior art. They argue
 
 that spacetime crystallizes from an uncertain quantum future into a determinate past, using quantum
-
-indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
-
-commitment to objective temporal becoming but differs in several respects. First, CTGP does not

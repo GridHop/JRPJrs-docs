@@ -1,3 +1,5 @@
+In an idealized FLRW universe, cosmic time is the proper time measured along the worldlines of comoving observers. Events assigned the same cosmic-time value belong to the same cosmological time slice. Other observers can use different coordinates and different simultaneity conventions without invalidating that geometrical description.
+The cosmic microwave background gives us an observable cosmological rest-frame reference. Its near-isotropy can be used to identify motion relative to the large-scale cosmological matter-radiation distribution. But that measurable frame should not automatically be identified with a uniquely existing present, nor assumed to coincide exactly with every proposed cosmological-time slicing in an inhomogeneous universe.
 A more general construction is the cosmological time function studied by Lars Andersson, Gregory Galloway, and Ralph Howard.
 It can be written as:
 τ(p) = sup { L(γ) : γ is a past-directed causal curve starting at p }

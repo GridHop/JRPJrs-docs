@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 69 of 70 (1,799 words)
+Part 69 of 70 (1,792 words)
+
+rho[0, 0] = 1
+
+A2 = cu[1] * qo + cw[1] * po
+
+rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
+
+var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
+
+var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
+
+print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
+
+print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
+
+      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
+
+l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
+
+print('       binned joint laws for the two orders: total-variation distance %.4f'
+
+      % (0.5 * np.abs(l12 - l21).sum()))
+
+A1 = cu[0] * qo + cw[0] * po
+
+r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
+
+r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
+
+print('       unread channels in the two orders: max difference of the final states %.1e'
+
+      % np.abs(r12 - r21).max())
+
+eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
+
+while nbad < 300:
+
+    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = np.full(n, 0.8)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    o1 = list(np.argsort(pts[:, 0]))
 
     o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
 
@@ -407,51 +459,3 @@ C1. Random-kick form of the unread Gaussian collapse channel
    Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
 
 C2. Energy-momentum cost
-
-   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
-
-   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
-
-   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
-
-       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
-
-C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
-
-   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
-
-   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
-
-                                              1.0   0.59905       0.79757
-
-                                              1.5   0.25833       0.60115
-
-                                              2.0   0.08060       0.40465
-
-                                              2.5   0.01510       0.24325
-
-   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
-
-       max covariance difference between linear extensions 1.8e-15
-
-   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:
-
-       characteristic function, direct vs closed form: max dev 1.8e-14
-
-       64-cell binned history laws: max difference between linear extensions 4.8e-16,
-
-       normalization error 3.1e-14
-
-   (e) overlapping pair, E(h1, h2) = 1.099141:
-
-       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385
-
-       binned joint laws for the two orders: total-variation distance 0.0570
-
-       unread channels in the two orders: max difference of the final states 6.8e-15
-
-   (f) 300 non-orderable configurations ordered by centre time in two frames

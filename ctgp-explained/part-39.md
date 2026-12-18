@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 39 of 64 (1,790 words)
+Part 39 of 64 (1,781 words)
+
+Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
+
+the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
+
+resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
+
+the law, not by an experimenter. It has foliation-independent history probabilities, its event
+
+statistics in any set of regions do not depend on operations in causally separated regions,
+
+including in Sorkin’s configuration, and it is generable from the present field state together with
+
+the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
+
+Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
+
+regions.
+
+
+
+Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
+
+
+
+In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
+
+intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
+
+0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
+
+values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector
+
+nor her kick changes them by more than 10⁻¹³ (Appendix B, item 18).
+
+
+
+Corollary 13.14 is a first construction of spontaneous relativistic events with the properties CTGP
+
+requires, but its limitations are substantial and should be stated plainly.
+
+
+
+    (L1) *Fixed regions.* The family of collapse regions is fixed in advance. This is a
+
+    regularization and is not Lorentz-invariant. Section 13.10 lets a covariant Poisson law choose
+
+    the centers, proves what then holds exactly, and identifies the obstructions to a fully
+
+    covariant version.
+
+
+
+    (L2) *Linear field observables.* The collapse localizes the value of a smeared field, which is
 
     linear in φ. Collapse theories that localize matter act on mass density, which is quadratic in
 
@@ -255,39 +309,3 @@ the field by the classical solution −t Eh. Under a displacement by a classical
 energy, the normal-ordered generators transform as P^μ ↦ P^μ + t L^μ + t² P^μ[u], with L^μ linear in
 
 the creation and annihilation operators and P^μ[u] the classical energy–momentum of u. Because ω_k ≥
-
-|k^i| mode by mode, −H ≤ P^i ≤ H as quadratic forms, so a state of finite energy has finite
-
-expectations of all four generators, and N(ρ) again has finite energy. The linear terms have the
-
-form L^μ = a(g_μ) + a(g_μ)*, with ω^{−1/2} g_μ square-integrable because ĥ decays rapidly on the
-
-mass shell, and the bound |Tr(ρ a(g))| ≤ ‖ω^{−1/2} g‖ Tr(ρ H)^{1/2} makes their expectations finite.
-
-Averaging over t therefore gives ΔP^μ = P^μ[Eh]/(4σ²). In the mode expansion, φ(h) = ∫ dμ_m(k)
-
-(ĥ(k)* a_k + ĥ(k) a_k†) with [a_k, a_q†] = (2π)³ 2ω_k δ³(k − q), and the same computation gives the
-
-stated integral. Translating h multiplies ĥ by a phase. Since ĥ ∘ Λ^{−1} is the transform of h ∘
-
-Λ^{−1} and dμ_m is Lorentz-invariant, ΔP transforms as a four-vector. The Fourier transform of Eh is
-
-proportional to ĥ on the mass shell, so Eh ≠ 0 exactly when ĥ is not identically zero there. Then ΔP
-
-is an integral of future-directed causal vectors with a nonnegative weight that is not almost
-
-everywhere zero. For m > 0 these vectors are timelike. For m = 0 they are null, but ĥ is real-
-
-analytic and the future light cone in 3 + 1 dimensions, with its vertex removed, is connected, so ĥ
-
-is nonzero on an open subset of the cone containing non-parallel null directions, and their sum is
-
-timelike. (d) By Proposition 13.12, ω_N(W(f)) = exp(−E(h, f)²/(8σ²)) ω(W(f)). Differentiating
-
-ω_N(W(sf + tg)) twice at s = t = 0 shows that the symmetrized two-point function changes by E(h, f)
-
-E(h, g)/(4σ²), whose integral kernel is (Eh)(x)(Eh)(y)/(4σ²), a smooth function because Eh is a
-
-smooth solution; the antisymmetric part, iE/2, is unchanged. Adding a smooth symmetric kernel
-
-preserves the wavefront-set condition that defines Hadamard states. In Hadamard point-splitting, the

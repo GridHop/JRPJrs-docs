@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 10 of 64 (1,792 words)
+Part 10 of 64 (1,793 words)
+
+ontological commitment of CTGP is not that a fundamental scalar field generates reality, but that
+
+primitive generative ordering and its associated causal relations, together with minimal generative
+
+laws, constitute the minimal lawful structure required for the succession of physical states and for
+
+the emergence of effective physical laws.
+
+
+
+At the level of continuum dynamics, σ is fixed by the geometry: cosmological time is a functional of
+
+the metric, so σ carries no initial data of its own. The action of §9.1 encodes σ through a Lagrange
+
+multiplier λ enforcing the norm condition ∇_μσ ∇^μσ = −f(σ). The multiplier sector is not inert in
+
+general: as in mimetic gravity, λ contributes a pressureless, dust-like stress-energy whose
+
+amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
+
+and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
+
+2 present is defined by cosmological time without reference to λ.
+
+
+
+This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
+
+Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
+
+vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
+
+content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
+
+they are constructed from the stress-energy tensor and thermodynamic state variables, track the
+
+causal direction of physical processes, and do not add new fields to the theory. York time in
+
+canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
+
+certain foliations — provides perhaps the closest structural analog: it is extracted from the
+
+existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
 
 without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
 
@@ -265,65 +309,3 @@ universe with an Einstein-static past has zero mean curvature on every slice, so
 distinguished S. These cases remain outside the present continuum representative. As before, the
 
 limitation concerns the representative, not the ontology: replacing τ by τ_S where S exists is a
-
-change of representative, not of the Layer 2 claim.
-
-
-
-6.11 Admissible Generation Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The kinematic structure of CTGP — a foliation by the level sets of cosmological time, aligned with
-
-matter in cosmology — rests on established results: the causal-structure theorems of Appendix B, the
-
-cosmological time function, and the observed CMB rest frame. The generation law is the one element
-
-that could in principle carry new physics: the function f that fixes how fast σ advances.
-
-
-
-This freedom is narrower than it appears. Any generation law in which f carries spatial matter
-
-dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
-
-(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
-
-structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
-
-Within the local, stable classes analyzed in §11, the viable generation laws are those of the form f
-
-= f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
-
-epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
-
-constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
-
-aligned with matter.
-
-
-
-6.12 Succession of Hypersurfaces
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
-
-this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
-
-understood as successive generative stages of the causal ordering:
-
-
-
-        Σ_σ → Σ_{σ+Δσ}
-
-
-
-Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
-
-data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the

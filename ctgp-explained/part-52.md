@@ -1,6 +1,70 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 52 of 64 (1,792 words)
+Part 52 of 64 (1,787 words)
+
+                                             | overlapping descriptions (Def. 14.3), proved for
+
+                                             | late-record instruments with ideal clocks (Prop.
+
+                                             | 14.5); imperfect clocks open (Conj. 14.4).
+
+
+
+Quantum gravity?                             | Generative order distinguished from classical cosmic
+
+                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
+
+                                             | problems G1–G3 (§15).
+
+
+
+Table Q5. The open questions and where they are answered.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q19. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The present world is represented here by a perspective-neutral quantum state together with a
+
+Lucretian truth profile drawn from an exactly specified space of admissible histories. The
+
+generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
+
+relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
+
+probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
+
+reductions of the neutral state, and two descriptions describe one complete state exactly when they
+
+lie in one description orbit. The interpretive thesis that such an orbit is one realized world with
+
+one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
+
+
+
+The truth profile does work that the quantum state cannot do. With finite-width collapse, any
+
+present state can be reached along any sequence of events from a suitable initial state, so nothing
+
+in the present physical state settles what happened; what settles it is what the present world has
+
+been. That is the Lucretian thesis, given an exact form. The same results separate what is true
+
+about the past from what can be recovered about it and from what still influences the future: the
+
+past is definite, it may be unrecoverable, and it acts on the future only through the present.
+
+
+
+Beyond the finite model, the same structure points to a definite program. The distinction that
+
+matters most is between agreement about states and agreement about realized histories: theories can
 
 agree on every density operator and still disagree about what happened, so single-outcome
 
@@ -413,91 +477,5 @@ Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopi
 Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
 
     physical laws in quantum reference frames. Nature Communications, 10, 494.
-
-
-
-Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
-
-    Reviews of Modern Physics, 21, 447–450.
-
-
-
-Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
-
-    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
-
-
-
-Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
-
-    Energy Physics, 2004(03), 026.
-
-
-
-Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
-
-    2960–2975.
-
-
-
-Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
-
-    University Press.
-
-
-
-Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
-
-    incorporates the causal, differential, and conformal structures. Journal of Mathematical
-
-    Physics, 17(2), 174–181.
-
-
-
-Hayward, S. A. (1994). General laws of black-hole dynamics. Physical Review D, 49, 6467.
-
-
-
-Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
-
-
-
-Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
-
-    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
-
-    Astrophysical Journal, 699, 985–989.
-
-
-
-Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
-
-    Physical Review D, 104, 066001.
-
-
-
-Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
-
-
-
-Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
-
-
-
-Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
-
-    2004(02), 008.
-
-
-
-Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
-
-    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
-
-    Kluwer.
-
-
-
-Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
 
 

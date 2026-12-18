@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 29 of 64 (1,787 words)
+Part 29 of 64 (1,795 words)
+
+        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
+
+
+
+Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
+
+belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
+
+orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
+
+equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
+
+that admissible complete state.
+
+
+
+Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
+
+description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
+
+that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
+
+of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
+
+definition of the orbit. □
+
+
+
+Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
+
+not (C3); they describe different realized histories with the same present state. More precisely:
+
+
+
+    (a) For complete histories, in which the initial condition counts as part of the past, such
+
+    pairs exist for every invertible law.
+
+
+
+    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
+
+    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
+
+
+
+Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
+
+initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
+
+profiles, since their transition propositions differ. Take the frame-A description of one and the
+
+frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
+
+to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
+
+
 
 Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
 
@@ -311,61 +369,3 @@ consists of the outcomes of measurements on the present state.
     (i) ∼_{hist} implies ∼_{phys}, by accuracy (Proposition 4.11; for n ≥ 1).
 
 
-
-    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
-
-    yield identical statistics for every measurement, so no procedure does better than guessing.
-
-
-
-    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
-
-
-
-    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
-
-    then with equal prior probabilities no measurement on the present state discriminates them with
-
-    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
-
-    close are therefore observationally nearly indistinguishable even when they are not physically
-
-    equivalent.
-
-
-
-Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
-
-equal priors. □
-
-
-
-The relations are thus nested in one direction and strictly separated in the other: same history
-
-implies same present, which implies indistinguishability by present observation, and neither
-
-converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
-
-state can be reached along every event sequence from some initial state, so for present-state
-
-observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
-
-record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
-
-histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
-
-error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
-
-though they are different histories.
-
-
-
-This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
-
-model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
-
-inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
-
-decision procedure. Agents in different frames check correspondence through records: present
-
-physical structures that carry evidence about which events occurred. Agreement of records,

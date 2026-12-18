@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 48 of 64 (1,786 words)
+Part 48 of 64 (1,791 words)
+
+    depend on the preparation and recording procedure: a clock not recorded at the first event, an
+
+    unsharp recording, or a comparison across more than one transition gives different values.
+
+
+
+Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present
+
+state as input; the choice of a subsystem as clock for purposes of description is not an input to
+
+the law. If a clock interacts with the system, event probabilities depend on the clock’s physical
+
+state, but that is a dependence on the present physical state, not on the choice of description. (b)
+
+and (c) follow from the definitions. (d) The first recording projects the clock onto a position
+
+eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated
+
+propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on
+
+the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the
+
+ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all
+
+displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)
+
+with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice
+
+values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives
+
+Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0
+
+gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site
+
+propagator. The computation is item 16 of Appendix B. □
+
+
+
+Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
+
+model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that
 
 clock-relative localization and ordering can differ from generative order without contradiction. It
 
@@ -251,43 +293,3 @@ same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (rel
 U_Δ(s*), and E_j commutes with the first factor. For τ ≥ s* this gives U_Δ(τ) O_j(Δ) = E_j U_Δ(τ),
 
 pointwise in t_B = τ − Δ, which is the first identity. For τ′ ≥ s* − δ_−, every point t_A = τ′ + Δ
-
-with Δ ∈ I satisfies t_A ≥ s*, and the same computation gives the second. The O_j are projections
-
-that commute because the E_j do, and they preserve H_{phys}^I because they act pointwise in Δ.
-
-Probabilities agree because the reductions are unitary. (d) Each O_j acts pointwise in Δ, so ‖Π_j
-
-O_j^{(αⱼ)} Ψ‖² = ∫ ‖Π_j O_j^{(αⱼ)}(Δ) χ(Δ)‖² dΔ. (e) The probability is ⟨χ, 𝒰*† F_+ 𝒰* χ⟩ = ‖F_+ 𝒰*
-
-χ‖², in which the propagator 𝒰* is applied once, to the initial data χ = f_+ ⊗ ψ. By construction
-
-𝒰*χ = (f(· − δ_1) W_{1ψ} + f(· − δ_2) W_{2ψ})/√2, so F_+ 𝒰*χ = f_+ ⊗ (W_{1ψ} + W_{2ψ})/2, whose
-
-squared norm is ½(1 + Re⟨W_{1ψ}, W_{2ψ}⟩). Since H_S = 0, U_Δ(s) = U_Δ(s*) for s ≥ s*, so at late
-
-readings R_A(τ) and R_B(τ′) differ from 𝒰* only by relabeling the offset as a reading of the other
-
-clock, which gives the stated forms. For a mixture, each branch has overlap ½ with f_+. □
-
-
-
-Proposition 14.5 proves clock-neutral equivalence for a specified family of instruments, late-record
-
-projective measurements built from commuting projections, together with the offset-coherent
-
-projection of part (e), in an ideal two-clock constrained model. It is the ideal-clock case of
-
-Conjecture 14.4 for this family only. It does not establish equivalence for arbitrary clock-neutral
-
-instruments, for events that occur while interactions are active, or for an indefinitely extended
-
-succession of physically generated records, and it is not a general solution of temporal-QRF
-
-compatibility. In the numerical check (Appendix C.2), a record written by an interaction keyed to A,
-
-with the offset spread over [0.06, 1.64], has probability 0.139627690767 in the clock-neutral
-
-description and in both reductions at late readings. Relative to A, the record probability is
-
-exactly zero before A-time 0, the start of the interaction. Relative to B, it is already 0.021 at

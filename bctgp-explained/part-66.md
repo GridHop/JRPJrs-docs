@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 70 (1,794 words)
+Part 66 of 70 (1,795 words)
+
+print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
+
+      f"max diff = {devI:.1e}")
+
+# counterexample: two 'spacelike' slots acting on overlapping qubits
+
+where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
+
+o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
+
+j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
+
+tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
+
+print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
+
+
+
+# ---- 15. equal ensembles, different realized-history measures (two unravellings)
+
+plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
+
+I1 = [np.diag([1, 0]), np.diag([0, 1])]
+
+I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
+
+Xm = [np.outer(plus, plus), np.outer(minus, minus)]
+
+rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
+
+rho = rho @ rho.conj().T; rho /= np.trace(rho)
+
+ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
+
+same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
+
+def jd(I):
+
+    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
+
+J1, J2 = jd(I1), jd(I2)
+
+def mi(Jm):
+
+    pa, pb = Jm.sum(1), Jm.sum(0)
+
+    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
+
+               if Jm[i, j] > 1e-15)
 
 print(f"15. same channel: {same_channel}; joint law of (first event, later X outcome):")
 
@@ -383,57 +433,3 @@ C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴ 
 
 
 C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
-
-      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
-
-      | two orders; unread channels in   |                                   |
-
-      | either order give the same state |                                   |
-
-
-
-C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
-
-      | ordered by center time in two    |                                   |
-
-      | frames                           |                                   |
-
-
-
-C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
-
-      | extension of the causal order,   |                                   |
-
-      | 300 admissible configurations    |                                   |
-
-
-
-C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
-
-      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
-
-      | configuration: target law with   |                                   |
-
-      | and without a causally separated |                                   |
-
-      | kick, collapse, or Lüders        |                                   |
-
-      | instrument; Lüders negative      |                                   |
-
-      | control                          |                                   |
-
-
-
-C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
-
-      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
-
-      | coupling along two foliations,   |                                   |
-
-      | and its approach to Γ            |                                   |
-
-
-
-C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
-
-      | pair: characteristic function vs |                                   |

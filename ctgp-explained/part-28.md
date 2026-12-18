@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 64 (1,796 words)
+Part 28 of 64 (1,794 words)
+
+transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
+
+its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
+
+exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
+
+ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
+
+defining L(ω). □
+
+
+
+Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
+
+permitted forms only, exactly one realized event per transition, state propositions only about past
+
+stages and consistent with the law, no incompatible state assignments, preservation of acquired
+
+truths, and no claim that an unrealized future event has occurred. The restriction of state
+
+propositions to past stages matters: the present state is part of S, not of the past-tensed profile
+
+L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
+
+other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
+
+consistent interpretation of the model’s realized histories. It does not establish that Lucretian
+
+properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
+
+coherent.
+
+
+
+Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
+
+= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
+
+
+
+Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
+
+
+
+Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
+
+denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
+
+a random variable. Then for every admissible Ω_σ,
+
+
+
+        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
+
+
 
 Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
 
@@ -291,63 +353,5 @@ The content of Theorem 5.6 is clearest when stated in terms of orbits.
 Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state Ω_σ
 
 = (S_σ, L_σ), its description orbit is
-
-
-
-        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
-
-
-
-Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
-
-belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
-
-orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
-
-equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
-
-that admissible complete state.
-
-
-
-Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
-
-description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
-
-that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
-
-of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
-
-definition of the orbit. □
-
-
-
-Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
-
-not (C3); they describe different realized histories with the same present state. More precisely:
-
-
-
-    (a) For complete histories, in which the initial condition counts as part of the past, such
-
-    pairs exist for every invertible law.
-
-
-
-    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
-
-    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
-
-
-
-Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
-
-initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
-
-profiles, since their transition propositions differ. Take the frame-A description of one and the
-
-frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
-
-to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
 
 

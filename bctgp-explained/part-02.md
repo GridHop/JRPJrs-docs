@@ -2,6 +2,8 @@
 
 Part 02 of 70 (1,794 words)
 
+foregrounded, is the explanatory gap between block universe ontology and the very existence of
+
 dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
 
 how or why any part of that structure would constitute or generate the felt succession of 'nows'
@@ -321,5 +323,3 @@ associated with experience and develops the implications for philosophy of mind.
 articulate the physically instantiated criterion that distinguishes ontological generation from
 
 computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
-
-causal and metric structure already present in general relativity and introduces no new propagating

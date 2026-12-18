@@ -1,6 +1,36 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 70 (1,798 words)
+Part 52 of 70 (1,797 words)
+
+commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
+
+overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
+
+Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
+
+sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
+
+rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
+
+10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
+
+function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
+
+regions in which one meets the causal future of the other but not conversely, the pointer law equals
+
+that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
+
+the pointer law differs from the law of collapses in center-time order: the variances of the two
+
+readings are larger by 0.0011 and 0.0537.
+
+
+
+Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
+
+local coupling densities. It does not derive that the readings have definite values. The coupled
+
+propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
 
 pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
 
@@ -271,45 +301,3 @@ the cosmic frame and, at the scales τ and ℓ, order effects for interfering in
 frame-dependent correlations among collapse outcomes. The last two arise from the ordering rule and
 
 are absent in the gapless-pointer form, whose outcome correlations depend on the cosmic frame only
-
-through the smearings. None of these effects has yet been turned into an operational prediction for
-
-an apparatus; any that become observable must respect the experimental bounds on collapse effects
-
-(Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell 2011), whereas a fully
-
-covariant model predicts no such frame dependence. In localization, both leave open how matter,
-
-rather than a field amplitude, is localized (L2, D7).
-
-
-
-Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
-
-collapse law, and the generative foliation would become empirically accessible in principle. In the
-
-gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
-
-whose consequences become testable once its predicted preferred-frame effects are turned into
-
-operational predictions. It is recorded here as a candidate, with its law, its variants, and its
-
-predicted signatures stated, and it is not adopted.
-
-
-
-Q13.12 Candidate Relativistic Realizations
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
-
-as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
-
-fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
-
-hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
-
-frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A

@@ -2,6 +2,58 @@
 
 Part 68 of 70 (1,798 words)
 
+H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+
+H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+
+av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+
+A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+
+rng = np.random.default_rng(32)
+
+psi = np.zeros(nc * nc, complex)
+
+for n1 in range(3):
+
+    for n2 in range(3):
+
+        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+
+psi /= np.linalg.norm(psi)
+
+vac = np.zeros(nc * nc)
+
+vac[0] = 1
+
+pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
+
+res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
+
+       for v in (vac, psi)]
+
+print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
+
+# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
+
+Nl, mf, sig = 48, 0.6, 0.9
+
+Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
+
+Kl = mf**2 * np.eye(Nl) + Lap
+
+ev, Ev = eigh(Kl)
+
+Om = np.sqrt(ev)
+
+tn, tw = np.polynomial.legendre.leggauss(200)
+
+T0 = 2.5
+
+ts, tw = T0 * tn, T0 * tw
+
+xs = np.arange(Nl)
+
 hx = bump((xs - 24) / 3.0)
 
 avec, bvec = np.zeros(Nl), np.zeros(Nl)
@@ -455,55 +507,3 @@ eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
 sg = np.array([0.8, 0.9])
 
 rho = np.zeros((ncut, ncut), complex)
-
-rho[0, 0] = 1
-
-A2 = cu[1] * qo + cw[1] * po
-
-rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
-
-var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
-
-var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
-
-print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
-
-print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
-
-      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
-
-l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
-
-print('       binned joint laws for the two orders: total-variation distance %.4f'
-
-      % (0.5 * np.abs(l12 - l21).sum()))
-
-A1 = cu[0] * qo + cw[0] * po
-
-r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
-
-r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
-
-print('       unread channels in the two orders: max difference of the final states %.1e'
-
-      % np.abs(r12 - r21).max())
-
-eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
-
-while nbad < 300:
-
-    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
-
-    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
-
-        continue
-
-    n = len(pts)
-
-    R, E = geometry(pts, dl, scale)
-
-    sg = np.full(n, 0.8)
-
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
-
-    o1 = list(np.argsort(pts[:, 0]))

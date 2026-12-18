@@ -1,6 +1,72 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 31 of 70 (1,794 words)
+Part 31 of 70 (1,798 words)
+
+standard Everettian ontology, and it rejects relational interpretations on which facts are relative
+
+to observers (Parts I–IV, §10.1).
+
+
+
+Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-
+
+Ruiz & Brukner 2019; Vanrietvelde, Höhn, Giacomini & Castro-Ruiz 2020; de la Hamette & Galley 2020),
+
+there is no external classical reference frame: a physical system is described relative to another
+
+quantum system. A system in a definite position relative to one frame can be in a superposition, and
+
+entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?
+
+If two frames describe the present differently, what makes them descriptions of one present and one
+
+history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has
+
+many frame-relative descriptions?
+
+
+
+A prior analysis of these questions proposed the schematic representation
+
+
+
+        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
+
+
+
+in which S_σ is the present physical state governing successor-state generation, L_σ is the present
+
+world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
+
+represents the truths newly acquired about what occurred during the transition. It drew a key
+
+distinction: CTGP’s unique factual history in each branch domain must be grounded in the chosen
+
+single-outcome quantum ontology, and L represents truths about the history actually generated rather
+
+than serving as an independent mechanism that determines which history occurs. It identified four
+
+tasks:
+
+
+
+    (T1) Which propositions are determinate under the chosen quantum ontology.
+
+
+
+    (T2) How corresponding physical facts are identified across quantum reference frames.
+
+
+
+    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.
+
+
+
+    (T4) How Lucretian past-tensed properties relate to the physical quantum state without
+
+    introducing unjustified dynamical assumptions.
+
+
 
 It added a fifth requirement: a QRF-compatible single-outcome model must also satisfy CTGP’s
 
@@ -277,63 +343,3 @@ The following CTGP commitments are used below, cited to Parts I–IV. Under Post
     precedes the other.
 
 
-
-    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
-
-    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
-
-    legitimate only if the added variables are physically instantiated on the present stage and have
-
-    dynamics of their own.
-
-
-
-    (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
-
-    still affect the future must already be physically instantiated in the present; two present
-
-    states that agree in every physically instantiated respect have futures governed identically by
-
-    the laws, whatever their histories.
-
-
-
-    (C-h) *Continuous generation (Parts I–IV, Abstract and §5.4).* Generation is a continuous
-
-    causal-temporal progression, not a succession of disconnected states.
-
-
-
-    (C-i) *Truth versus recoverability (Parts I–IV, §§5.2.1 and 14.6).* Whether something happened
-
-    is settled by the present world’s past-tensed profile; whether anyone can establish that it
-
-    happened depends on surviving records and available signals. Some truths may be structurally
-
-    unknowable.
-
-
-
-    (C-j) *Relational descriptive freedom.* Different valid reference frames, clocks, and
-
-    formulations may describe the same physical history differently; CTGP requires one history in
-
-    each branch domain, not one description of it. This includes the frame-relative simultaneity
-
-    surfaces of relativistic observers: each remains a valid way of labeling events, while what
-
-    exists of any of them is only its overlap with the current stage (C-a, C-k).
-
-
-
-    (C-k) *Emergent classical cosmic time (Parts I–IV, §6).* In the general-relativistic regime,
-
-    where the structure exists, the generative present is identified with the level sets of a
-
-    regular cosmological time function. This commitment is conditional on the classical spacetime
-
-    admitting that structure; §13.1 states the regularity results precisely.
-
-
-
-    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions

@@ -2,6 +2,48 @@
 
 Part 61 of 70 (1,794 words)
 
+empirically idle: neither the alternative branch domains nor which successor continues each domain
+
+makes any difference to any record within any domain (Corollary 17.32; §12.6), so the branching
+
+thesis cannot be confirmed or refuted by observation at fixed physics and stands or falls on
+
+explanatory grounds, as the presentist thesis does. The second is that BCTGP’s expectations for
+
+records rest on the Weight Principle (§12.6), a norm connecting branch weight to credence that is
+
+adopted rather than derived; proportions of domains by count would contradict observed Born
+
+frequencies (Proposition 17.37). BCTGP inherits the exposure of the collapse-type generative law to
+
+experiment (§12.6) and the open coupling of gravity to collapse (§10.6). Its distinctive structural
+
+requirements, slice-wide branching on regular level sets of cosmological time and the sharing
+
+condition of Postulate 6(v), are stated for the instrument networks of Part IX but have no complete
+
+relativistic realization.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix D. CTGP and Conscious Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The relationship between CTGP's temporal ontology and the philosophy of mind is among the
+
+framework's most distinctive contributions. This appendix develops the connection systematically.
+
+
+
+Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
+
+separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
+
 the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
 
 is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
@@ -323,31 +365,3 @@ structure itself: actual causal events are generated sequentially, each inheriti
 intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
 
 discreteness: a finite state machine manipulates representations of structure according to rules,
-
-without thereby instantiating the intrinsic properties of the system it represents. Whether the
-
-computing hardware has experiential properties of its own is a separate question this criterion
-
-leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
-
-such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
-
-so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
-
-system lacking those capacities could not have psychological pain, whatever it computes or
-
-represents. Having them would be necessary but not sufficient, and whether any artificial system has
-
-them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
-
-a genuine event with intrinsic physical properties; a bit in a register is a representation of such
-
-an event. The distinction is not between fine-grained and coarse-grained physics but between
-
-instantiation and representation. Russellian monism makes this precise: physical processes have both
-
-structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
-
-which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
-
-follows is a claim about level of description rather than about substrate: the represented structure

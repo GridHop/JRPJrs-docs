@@ -1,6 +1,54 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 20 of 64 (1,798 words)
+Part 20 of 64 (1,793 words)
+
+regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
+
+whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
+
+model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
+
+construction selects nothing, is an idealization of those spacetimes rather than a model of the
+
+universe as a whole. That it depends on the actual solution rather than on the laws is the first of
+
+the costs acknowledged in §16.
+
+
+
+Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+
+depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
+
+Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
+
+earlier. The present state therefore seems insufficient without the past.
+
+
+
+Reply: The history such systems depend on is carried by present physical variables, here the
+
+ferromagnet’s present magnetization, which is a spatially extended present state. Generation
+
+requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
+
+lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
+
+present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
+
+hysteresis and other familiar memory effects are not of that kind.
+
+
+
+Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
+
+marks one level set as the present one.
+
+
+
+Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
+
+not which stage is present. On an eternalist reading every level set exists, and something further
 
 would be needed to single one out. On CTGP no such selection problem arises: only the configuration
 
@@ -281,71 +329,3 @@ redundant, and degradable (§14.6).
 Crucially, causal propagation is selective and lossy. Record formation is governed by local physical
 
 dynamics — decoherence, amplification, thermalization — whose rates vary enormously across the
-
-universe: dense, strongly interacting regions both create and scramble records rapidly, while near-
-
-vacuum regions transmit signals over long distances with little distortion. The fidelity with which
-
-information about prior events is carried forward is therefore not uniform across spacetime.
-
-
-
-(1) Finite Encoding Capacity. The amount of information about Σ_{σ′} that the state on Σ_σ can carry
-
-is limited by the physical degrees of freedom of intervening fields and their dynamics. Processes
-
-such as thermalization, decoherence, gravitational mixing, and nonlinear interactions progressively
-
-degrade fine-grained information. CTGP therefore suggests that most microphysical details of earlier
-
-stages will not be recoverable at later stages, even in principle, because their causal imprints are
-
-dispersed below any reconstructible threshold.
-
-
-
-(2) Coarse-Graining and Record Formation. What Σ_σ carries is not a full record of prior microstates
-
-but a set of coarse-grained invariants—stable, redundantly encoded features of the dynamics.
-
-Cosmological relics such as the cosmic microwave background, large-scale structure correlations, and
-
-conserved quantities function as high-fidelity carriers of such information.
-
-
-
-(3) Local Variability of Epistemic Access. Because record formation depends on local physical
-
-conditions, the efficiency of causal encoding varies across spacetime. Matter-dense regions may both
-
-generate and rapidly scramble information, while near-vacuum regions can preserve signals over long
-
-distances with minimal distortion. The epistemic accessibility of past events is therefore spatially
-
-heterogeneous, reflecting underlying physical conditions rather than any global indeterminacy.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-15. Relationship to Causal Set Theory and Growing-Block Models
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The conceptual structure of Cosmic-Time Generative Presentism shares significant similarities with
-
-several existing approaches in the foundations of spacetime physics while also differing from them
-
-in important respects. Understanding these relationships clarifies CTGP’s position within the
-
-broader landscape of temporal ontologies.
-
-
-
-15.1 Growing-Block Universe Models
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 64 (1,800 words)
+Part 05 of 64 (1,798 words)
+
+Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
+
+universe no longer exist as independent regions of spacetime, the physical consequences of those
 
 states persist in the present state, carried by lawful, continuous transformations of matter,
 
@@ -74,11 +78,53 @@ the total grounding of all past truths. Nor is the past only the past of things 
 
 organism that has died, a star that has ceased to exist, or any system that has undergone its end
 
-also genuinely had a past. Within CTGP, the past is what actually occurred during earlier present
+also genuinely had a past.
 
-stages of reality, regardless of whether the systems involved still exist; the currently existing
 
-universe has that past, without the earlier states themselves needing to coexist with it.
+
+Within CTGP, “the past” refers to what was the case — every event that occurred and every condition
+
+that obtained — at any earlier present, at any span or selection of earlier presents (such as a
+
+particular era), or at all earlier presents taken together, regardless of whether the systems
+
+involved still exist. The past as such does not exist and never did: each earlier present existed,
+
+but none existed as past. The past, then, is what the term “the past” refers to, not the term or
+
+concept itself. The term and the concept it expresses exist as abstractions that let language refer
+
+to what was the case; what they refer to does not exist, yet it is factual. The currently existing
+
+universe has that past, without the earlier states themselves needing to coexist with it, and its
+
+past-tensed properties, set out below, make truths about the past true whether or not any record of
+
+them remains.
+
+
+
+Formally, let T be any nonempty set of earlier stages, T ⊆ {σ′ : σ′ < σ}. The part of the past that
+
+T picks out is represented by
+
+
+
+        M_T(σ) = ⋃_{σ′ ∈ T} Σ_{σ′}
+
+
+
+T = {σ′} picks out a single earlier present; an interval T = [σ_1, σ_2] with σ_2 < σ picks out a
+
+span; any other choice of T picks out a selection; and T = {σ′ : σ′ < σ} picks out all earlier
+
+presents together, for which M_T(σ) = M(σ) (§6.1). A selection leaves stages out of what is referred
+
+to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ) is a representation,
+
+not an existing region: it represents what was the case at the stages in T, and what makes that true
+
+is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
 
 
 
@@ -255,43 +301,3 @@ how stages are ordered: an organism, a hurricane, and a field have different con
 persistence, and a system incapable of ending has no termination condition. Changes in composition,
 
 organization, or other properties therefore need not end the system that undergoes them; the
-
-cessation of an earlier state is not the cessation of what it was a state of.
-
-
-
-A state is not a part of the system whose state it is. A persisting system has no earlier temporal
-
-parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
-
-earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
-
-persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
-
-rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
-
-temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
-
-temporal parts: a system that is straight and was bent is straight, and the present world has the
-
-past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
-
-nothing has incompatible properties.
-
-
-
-A stage is not a setting in which systems persist: it is the whole of what exists at one value of
-
-cosmological time, persisting systems included, so no stage persists, and a later stage, however
-
-similar, is a different stage. Where successive states of a system are qualitatively identical,
-
-nothing in the system has changed; the earlier state is still a different state, because it was the
-
-system’s state at an earlier stage, and that stage is no longer present. The present world has
-
-acquired the past-tensed property of having been, at that stage, such that the system was in that
-
-state. When a system’s atoms break apart and disperse, by contrast, an organization ceases (item
-
-(iii) above), and the system ends with it only if that organization is among its conditions of

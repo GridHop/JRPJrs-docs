@@ -190,19 +190,21 @@ causal structure, conservation laws, and the observed matter-frame and CMB struc
 
 CTGP’s ontological interpretation, which is the framework’s distinctive philosophical claim: only
 
-the current generative state exists, the past possesses causal but not ontological persistence, and
+the current generative state exists; each earlier state existed when it was present and does not
 
-the future is genuinely ungenerated. Layer 3 comprises physical hypotheses about how the generation
+persist, though its causal consequences persist within the present state; and the future is
 
-parameter is realized in the continuum: the form of the generation law, any coupling it has to
+genuinely ungenerated. Layer 3 comprises physical hypotheses about how the generation parameter is
 
-matter, and any observable consequences. Layer 1 is not at issue. Layer 2 is argued on grounds of
+realized in the continuum: the form of the generation law, any coupling it has to matter, and any
 
-explanatory economy and carries one structural empirical commitment, that physical law be generable
+observable consequences. Layer 1 is not at issue. Layer 2 is argued on grounds of explanatory
 
-from the present. Layer 3 is where physical hypotheses can fail, and §11 shows that one natural
+economy and carries one structural empirical commitment, that physical law be generable from the
 
-family of them does. Objections directed at one layer should not be taken to bear on another.
+present. Layer 3 is where physical hypotheses can fail, and §11 shows that one natural family of
+
+them does. Objections directed at one layer should not be taken to bear on another.
 
 
 
@@ -339,5 +341,3 @@ single-outcome requirement excludes standard Everettian ontology, and among quan
 approaches, causal set theory is a natural companion (§15.2).
 
 
-
-CTGP articulates this reading precisely and suggests that it satisfies all local relativistic

@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 37 of 64 (1,793 words)
+Part 37 of 64 (1,789 words)
+
+    finite order ideal I is the law P_I(α_I) = ‖v_I(α_I)‖² of Theorem 13.4.
+
+
+
+    (b) E admits generative orders, that is, enumerations x_1, x_2, … in which every initial segment
+
+    is an order ideal. Sequential generation along any generative order reproduces P, so P does not
+
+    depend on which generative order is chosen.
+
+
+
+    (c) For every finite set X ⊆ E, the marginal of P on X depends only on the instruments in the
+
+    finite predecessor set ↓X.
+
+
+
+Proof. Theorem 13.4 and its proof apply verbatim to bounded Kraus operators on an arbitrary Hilbert
+
+space, since they use only finite products of operators and the completeness relation. (a) If I ⊆ J
+
+are finite order ideals, I is an order ideal of the finite structure J, so by Theorem 13.4(b) the
+
+marginal of P_J on I is P_I. Every finite set X lies in the finite order ideal ↓X, and finite order
+
+ideals are closed under finite unions, so {P_I} is a consistent family indexed by a directed set
+
+that exhausts E. Since every A_x is finite, the Kolmogorov extension theorem yields a unique
+
+probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for k
+
+= 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order
+
+compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every
+
+initial segment is an order ideal, and every element is eventually listed. Sequential generation
+
+along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and
+
+hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of
 
 P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □
 
@@ -277,49 +319,3 @@ exp(−2 λ_B² ω(φ(f_B)²)). □
 Part (b) is the statement that matters for CTGP, and its scope should be stated exactly. It is
 
 state-independent; it holds for arbitrary smooth, compactly supported real smearings within finite,
-
-causally orderable networks, under the free-field and gapless-detector assumptions; and it holds in
-
-Sorkin’s configuration. There, Alice’s region A is causally separated from Bob’s region B, while an
-
-intermediate region C overlaps the causal future of A and the causal past of B. A gapless detector
-
-at C cannot carry Alice’s choice to Bob, because its nonselective update multiplies each Weyl
-
-operator by a number instead of spreading it. Part (c) makes this explicit: Bob’s statistics depend
-
-on a preceding detector only through the factor cos(2 λ_B λ_j E(f_j, f_B)), which equals 1 for every
-
-detector causally separated from B. The essential property is that the nonselective update is
-
-diagonal on Weyl operators. It holds for gapless linear couplings with any such smearing. It can
-
-fail for detectors with internal dynamics during the interaction, and de Ramón, Papageorgiou and
-
-Martín-Martínez (2021) find that spatially extended non-relativistic detector models can propagate a
-
-field’s initial conditions faster than light. The conclusion agrees with detector-based measurement
-
-theory, in which updates induced by local probe couplings avoid Sorkin-type signaling (Polo-Gómez,
-
-Garay & Martín-Martínez 2022; compare Fewster & Verch 2020).
-
-
-
-Three things should be distinguished in interpreting the theorem: the spacetime support O_j of the
-
-detector–field interaction; the location and timing of the detector’s readout; and the effective
-
-instrument on the field obtained by conditioning on that readout. Theorem 13.9 concerns the third.
-
-It proves causal properties of the effective field instruments of the network, assuming that each
-
-detector is read out after its interaction and treating the detector as an idealized probe. When a
-
-coupling region is extended, a fully spacetime-local implementation of the detector together with
-
-its readout would require further modeling of the probe itself. This qualification concerns physical
-
-realization; it does not affect the algebraic proof.
-
-

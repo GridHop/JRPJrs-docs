@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 58 of 70 (1,794 words)
+Part 58 of 70 (1,799 words)
+
+                                             | overlapping descriptions (Def. 14.3), proved for
+
+                                             | late-record instruments with ideal clocks (Prop.
+
+                                             | 14.5); imperfect clocks open (Conj. 14.4).
+
+
+
+Quantum gravity?                             | Generative order distinguished from classical cosmic
+
+                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
+
+                                             | problems G1–G3 (§15).
+
+
+
+Table Q5. The open questions and where they are answered.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q19. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The present world is represented here by a perspective-neutral quantum state together with a
+
+Lucretian truth profile drawn from an exactly specified space of admissible histories. The
+
+generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
+
+relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
+
+probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
+
+reductions of the neutral state, and two descriptions describe one complete state exactly when they
+
+lie in one description orbit. The interpretive thesis that such an orbit is one realized branch
+
+domain with one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
+
+
+
+The truth profile does work that the quantum state cannot do. With finite-width collapse, any
+
+present state can be reached along any sequence of events from a suitable initial state, so nothing
+
+in the present physical state settles what happened; what settles it is what the present world has
 
 been. That is the Lucretian thesis, given an exact form. The same results separate what is true
 
@@ -417,79 +469,3 @@ Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Boh
 
 
 Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
-
-    148, 443–468.
-
-
-
-Earman, J. (2008). Pruning some branches from “branching spacetimes.” In D. Dieks (Ed.), The
-
-    Ontology of Spacetime II. Elsevier.
-
-
-
-Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
-
-    der Wissenschaften.
-
-
-
-Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
-
-    New York Academy of Sciences, 1326, 26–41.
-
-
-
-Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
-
-    University Press.
-
-
-
-Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
-
-    International Journal of Theoretical Physics, 49, 988–1003.
-
-
-
-Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
-
-    cosmic microwave background. Physical Review D, 78, 083012.
-
-
-
-Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
-
-    29, 454–462.
-
-
-
-Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
-
-    Mathematical Physics, 378, 851–889.
-
-
-
-Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
-
-    11, 127–138.
-
-
-
-Gallois, A. (1998). Occasions of Identity: A Study in the Metaphysics of Persistence, Change, and
-
-    Sameness. Clarendon Press.
-
-
-
-Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
-
-    219–225.
-
-
-
-Gell-Mann, M., & Hartle, J. B. (1994). Equivalent sets of histories and multiple quasiclassical
-
-    realms. arXiv:gr-qc/9404013.
-
-

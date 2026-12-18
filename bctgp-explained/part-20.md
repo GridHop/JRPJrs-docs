@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 70 (1,792 words)
+Part 20 of 70 (1,795 words)
+
+matter (§§11.1–11.2); its stable soft completions force a uniform rate inside bound structures and
+
+suppress any cosmological effect far below observability (§11.3). Within the local, stable classes
+
+analyzed, the viable generation laws reduce to functions of σ alone (§6.11), and their residual
+
+caustic problem is resolved at Layer 2 by cosmological time (§11.4). Finally, no admissible law
+
+yields an intrinsic cosmological axis (§11.5). Within those classes, the results hold for general f
+
+and apply to every increasing density dependence, not only to particular choices.
+
+
+
+11.1 The Conformal Form of the Norm Condition
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 11.1 (Conformal form). If g^{μν}∂_μσ∂_νσ = −f with f > 0, then σ has unit-norm gradient
+
+in the conformally related metric g̃ = f g. The normalized generation flow n_μ = −∂_μσ/√f has
+
+acceleration
+
+
+
+        a_μ = n^ν∇_ν n_μ = −D_μ ln √f,
+
+
+
+where D_μ = (δ_μ^ν + n_μ n^ν)∂_ν is the derivative projected orthogonally to n.
+
+
+
+Proof. Using the symmetry of ∇_μ∂_νσ and n^μ n_μ = −1, one finds n^μ∇_ν∂_μσ = ∂_ν√f, and hence
+
+n^μ∇_μ n_ν = −∂_ν ln√f − n_ν n^μ∂_μ ln√f = −D_ν ln√f. □
+
+
+
+Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
+
+If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
+
+flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
+
+the effective potential
+
+
+
+        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
+
+
+
+On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/aH)², and
+
+inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
 
 therefore responds to matter density far more strongly than to gravity.
 
@@ -293,57 +353,3 @@ alone does not single out a spatial direction in a homogeneous, isotropic univer
 
 
 ----------------------------------------------------------------------------------------------------
-
-12. Empirical Standing of the Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-This section states precisely what observation can and cannot establish about CTGP’s ontology. The
-
-results are general: they apply to any presentist reading of physics, not only to CTGP.
-
-
-
-12.1 Observational Equivalence
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
-
-(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
-
-g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
-
-quantity *observable* if it is a function of the physical records present to an observer at the
-
-stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
-
-Then every observable has the same probability distribution under P and under E, and no experiment
-
-can discriminate between them.
-
-
-
-Proof. An observation is a physical process, and its outcome is a function of the records present at
-
-the stage where it occurs. Both readings assign the same admissible histories and the same measure
-
-μ, and hence the same distribution of present records at every stage, so each observable has the
-
-same distribution — the pushforward of μ — under both. □
-
-
-
-Remark (what is observed). Every observation available to an observer is an observation of present
-
-records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
-
-information about an earlier state, but information about another time is not the existence of that
-
-time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
-
-a presently existing state — not as a limitation of instruments but because, under CTGP, a presently

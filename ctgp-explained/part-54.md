@@ -1,6 +1,88 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 54 of 64 (1,796 words)
+Part 54 of 64 (1,799 words)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Substituting ∂_t = F′ ∂_σ into the ADM equations, with the lapse normalized to cosmic time:
+
+
+
+        ∂_σ h_{ij} = (2N/F′) K_{ij} + (1/F′)(∇_i N_j + ∇_j N_i)
+
+
+
+        ∂_σ K_{ij} = (1/F′)(standard ADM right-hand side)
+
+
+
+A.5 Expansion Scalar and Raychaudhuri Calibration
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let u^μ be the timelike unit vector field aligned with the matter congruence. The expansion scalar θ
+
+= ∇_μu^μ satisfies θ = d(ln √h)/dτ, measuring the fractional rate of local volume change of the
+
+foliation along the congruence. Its rate of change is governed by the Raychaudhuri equation:
+
+
+
+        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} + ω_{μν}ω^{μν} - R_{μν}u^μu^ν + ∇_μa^μ
+
+
+
+In the irrotational, geodesic cosmological limit (ω_{μν} = 0, a^μ = 0) this reduces to:
+
+
+
+        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} - R_{μν}u^μu^ν
+
+
+
+CTGP uses this result to interpret geometric growth in terms of foliation expansion rather than as a
+
+derivative dM/dσ of the generated domain treated as a scalar quantity. The expansion scalar θ
+
+provides the GR-native local measure of how the present hypersurface is extending relative to
+
+neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
+
+Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
+
+through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix B. Causal Structure Theorems and Their Application to CTGP
+
+----------------------------------------------------------------------------------------------------
+
+
+
+B.1 Global Hyperbolicity and Causal Order
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
+
+intersected exactly once by every inextendible causal curve. This property is widely believed to
+
+hold for our universe on cosmological scales (Hawking and Ellis 1973).
+
+
+
+Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
+
+chronological relation I⁺(p) — the set of events reachable from p by future-directed timelike curves
 
 — determines the conformal structure of the spacetime metric. The topology and light-cone structure
 
@@ -291,85 +373,5 @@ differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is gen
 deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
 
 continuous causal history, not isolated events.
-
-
-
-These three stages together produce the physical conditions under which determinate experiential
-
-states are possible. CTGP does not claim that classicalization provides an account of why there is
-
-experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
-
-architecture necessary for the qualia-capable processes that CTGP posits.
-
-
-
-D.3 Necessary Conditions for Qualia on Σσ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
-
-vehicle of qualia:
-
-
-
-• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
-
-  negligible at the relevant scale.
-
-• Organized integration: the process must integrate information across multiple degrees of freedom
-
-  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
-
-  below.)
-
-• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
-
-  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
-
-• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
-
-  not the structure that a description or simulation represents. This condition excludes represented
-
-  structure as a locus of experience; it does not by itself exclude any physical system, including
-
-  the physical system carrying out a simulation. See §D.4.
-
-
-
-D.4 Domain-Relative Instantiation Criterion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-D.4.1 Operational Clarification of the Physically Instantiated Criterion
-
-
-
-The physically instantiated criterion should not be interpreted as a presently established empirical
-
-discriminator between conscious and non-conscious systems. Rather, it functions as a research
-
-hypothesis concerning the relationship between phenomenal experience and physical realization.
-
-
-
-Formally, CTGP distinguishes three claims:
-
-
-
-    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
-
-    implement isomorphic computational structures.
-
-
-
-    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
-
-    realized causal dynamics.
 
 

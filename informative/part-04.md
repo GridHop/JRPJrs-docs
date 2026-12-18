@@ -1,3 +1,13 @@
+Nevertheless, D may have its particular properties partly because A occurred.
+
+Three notions must remain distinct:
+
+causal influence ≠ surviving information ≠ recoverability
+
+Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
+
+For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
+
 Even the reader’s memory could disappear without undoing those consequences.
 
 This does not mean information loss is always causally irrelevant. Erasing information can change a system’s subsequent behavior. The point is that losing evidence of an earlier cause does not retroactively undo its effects.
@@ -195,12 +205,4 @@ The duplicate’s memories are not necessarily causally disconnected from the or
 But causal ancestry alone does not establish numerical identity. A child is causally descended from a parent without being that parent.
 
 An identity theory must specify which causal relationships constitute continuation of an individual rather than production of another.
-
-The duplicate need not be considered unreal or inferior. If conscious, it would be a real individual whose psychological state includes information derived from another person’s experiences.
-
-22. Branching and psychological continuity
-
-Suppose one person divides into two psychologically continuous successors, each possessing the original memories and personality.
-
-If each successor was the original, transitivity seems to make the two successors identical to each other, despite their being two distinct individuals.
 

@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 32 of 70 (1,786 words)
+Part 32 of 70 (1,796 words)
+
+    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
+
+    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
+
+    legitimate only if the added variables are physically instantiated on the present stage and have
+
+    dynamics of their own.
+
+
+
+    (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
+
+    still affect the future must already be physically instantiated in the present; two present
+
+    states that agree in every physically instantiated respect have futures governed identically by
+
+    the laws, whatever their histories.
+
+
+
+    (C-h) *Continuous generation (Parts I–IV, Abstract and §5.4).* Generation is a continuous
+
+    causal-temporal progression, not a succession of disconnected states.
+
+
+
+    (C-i) *Truth versus recoverability (Parts I–IV, §§5.2.1 and 14.6).* Whether something happened
+
+    is settled by the present world’s past-tensed profile; whether anyone can establish that it
+
+    happened depends on surviving records and available signals. Some truths may be structurally
+
+    unknowable.
+
+
+
+    (C-j) *Relational descriptive freedom.* Different valid reference frames, clocks, and
+
+    formulations may describe the same physical history differently; CTGP requires one history in
+
+    each branch domain, not one description of it. This includes the frame-relative simultaneity
+
+    surfaces of relativistic observers: each remains a valid way of labeling events, while what
+
+    exists of any of them is only its overlap with the current stage (C-a, C-k).
+
+
+
+    (C-k) *Emergent classical cosmic time (Parts I–IV, §6).* In the general-relativistic regime,
+
+    where the structure exists, the generative present is identified with the level sets of a
+
+    regular cosmological time function. This commitment is conditional on the classical spacetime
+
+    admitting that structure; §13.1 states the regularity results precisely.
+
+
+
+    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions
 
     become real at rates set by local matter density fail CTGP’s consistency analysis; the
 
@@ -341,57 +401,3 @@ Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world con
     (ii) the present world’s past-tensed profile L_σ (§4.4);
 
 
-
-    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
-
-    a primitive nomic aspect of the present world: not a further existent alongside the present, and
-
-    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
-
-    the law only because the formalism separates a state from the law applied to it; that separation
-
-    is formal, not a second ontological ingredient.
-
-
-
-The material ontology consists of transition events. A transition event is a primitive occurrence:
-
-something that happens, once, in the generation of a stage from its predecessor. When it occurs it
-
-is part of the generating present; at every later stage it is something that was the case, recorded
-
-in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
-
-pointer points, are patterns of transition events.
-
-
-
-This is the flash ontology of GRW-type theories, with the wave function read realistically as part
-
-of the present physical state. An alternative reading treats the wave function as nomological, so
-
-that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
-
-(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
-
-every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
-
-present physical state governing successor generation (C-f).
-
-
-
-Q4.3 Primitive Events Versus Sharp Relational Properties
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Each transition event k has an associated effect
-
-
-
-        E_k = F_k† F_k,
-
-
-
-which is a positive operator on H_{phys}. The effect determines the probability of the event: Pr(k |

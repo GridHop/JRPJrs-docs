@@ -1,3 +1,8 @@
+Again, the observation is real. The interpretation is not thereby established.
+This gives us a useful distinction:
+Observing something, correctly identifying what was observed, and correctly explaining why it occurred are three different achievements that are not guaranteed to be achieved.
+Even when an observation is accurate, the explanation can be mistaken.
+And even when an explanation is plausible, it can remain unconfirmed.
 This matters because people often describe themselves as having confirmed an entire explanation when they have actually confirmed only some of its components.
 "For example:
 'You observe a correlation, but that doesn’t establish causation.
@@ -130,14 +135,4 @@ What happened is not identical to what can presently be established about what h
 11. Causal influence, surviving information, and recoverability
 
 Suppose A causes B, B causes C, and C causes D. When D exists, A may no longer exist, and no observer may be able to reconstruct A from surviving evidence.
-
-Nevertheless, D may have its particular properties partly because A occurred.
-
-Three notions must remain distinct:
-
-causal influence ≠ surviving information ≠ recoverability
-
-Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
-
-For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
 

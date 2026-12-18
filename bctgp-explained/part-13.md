@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 70 (1,793 words)
+Part 13 of 70 (1,788 words)
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
+
+same region, which leaves the development, and therefore which events are co-present, unchanged
+
+(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
+
+lived flow of time tracks.
+
+
+
+[FIGURE: Figure 3]
+
+  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
+
+  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
+
+  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
+
+  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
+
+
+
+6.13 The Branching Generated Domain
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Under Postulate 6 the generated domain of §6.1 is indexed by branch domain as well as by stage.
+
+Label each branch domain b by the finite sequence of branching events that separate it from the root
+
+domain, the domain that contains the earliest stages; the root has the empty label. The lineage of b
+
+is the chain of domains from the root to b, each the parent of the next. Write Σ_{σ,b} for the stage
 
 at σ of the member of b’s lineage that is present at σ: b itself after b begins, and the relevant
 
@@ -297,57 +347,3 @@ does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and i
 advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
 
 the formal representation of the history generated up to the present stage, and the field equations
-
-are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
-
-not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
-
-over which the laws are defined, not their local form. A completed block would serve as the domain
-
-for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
-
-formalized in Theorem 17.9 (§17).
-
-
-
-9.2 Domain of Validity and the Extended Action
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
-
-geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
-
-is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
-
-where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
-
-are themselves emergent structures that cannot be taken as primitive inputs to the variational
-
-principle. The two regimes and their respective formal machinery are distinguished as follows:
-
-
-
-• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
-
-  causal ordering is the operative structure.
-
-• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
-
-  applies.
-
-
-
-The transition between regimes is not a discontinuity but a crossover parameterized by the
-
-dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
-
-a density-dependent suppression factor α(ρ) on the GR Lagrangian:
-
-
-
-        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-

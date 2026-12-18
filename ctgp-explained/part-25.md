@@ -1,6 +1,72 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 64 (1,799 words)
+Part 25 of 64 (1,792 words)
+
+5.10). They are what CTGP adds to the mathematics, and they are argued for rather than derived. The
+
+spaces of histories and the probability measures over future trajectories used throughout are
+
+mathematical representations of possibilities; they do not assert that past or future stages exist
+
+(§4.5).
+
+
+
+Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism
+
+for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and
+
+continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP
+
+adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic
+
+quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)
+
+states the scope of the results and the open problems, and maps the results back to the original
+
+questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the
+
+verification script for the model and the finite theorems, with its output and the information
+
+needed to reproduce it, and Appendix C contains separate scripts for the results of §§13.8–13.11 and
+
+§14.5.
+
+
+
+Parts V–X add no postulates to those of Parts I–IV, and nothing here is an empirical result. The aim
+
+is to replace schematic statements about CTGP and quantum theory with definitions precise enough to
+
+be proved or refuted.
+
+
+
+====================================================================================================
+
+PART V. The Problem
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q1. Introduction
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP claims that the present stage of the universe is all that exists, that it is generated from the
+
+preceding stage by physical law, and that truths about the past are grounded Lucretian-style in the
+
+present world’s primitive past-tensed properties: the present world has the property *having been,
+
+at stage σ′, such that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique
+
+factual past, CTGP requires single-outcome realism in quantum theory, which excludes the standard
 
 Everettian ontology, and it rejects relational interpretations on which facts are relative to
 
@@ -267,81 +333,3 @@ the Born rule, and hits occur at the times of a Poisson process. Bell (1987) pro
 events themselves, the “flashes”, as the primitive ontology: the material world consists of the
 
 flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
-
-version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
-
-primitive-ontology theories.
-
-
-
-The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
-
-applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
-
-updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
-
-only on the current state, which is the form of law required by CTGP’s generability constraint
-
-(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
-
-on later stages.
-
-
-
-Q2.3 The CTGP Commitments Used Here
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following CTGP commitments are used below, cited to Parts I–IV.
-
-
-
-    (C-a) *Ontological primacy of the present (Postulate 1).* Only the current stage exists.
-
-
-
-    (C-b) *Lucretian truthmakers (Parts I–IV, §5.2.1; Definition 17.20).* “At σ′ it was the case
-
-    that φ” is true at σ iff the present world W_σ instantiates the primitive property Had(σ′, φ).
-
-    The accuracy condition requires that W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ, and past-tensed
-
-    properties, once acquired, are retained (Parts I–IV, Proposition 17.22, No Revision of the
-
-    Past).
-
-
-
-    (C-c) *Non-supervenience.* Past-tensed properties do not supervene on the present’s categorical
-
-    physical configuration: two present states could agree in every categorical respect while
-
-    differing in their pasts (Parts I–IV, §5.2.1).
-
-
-
-    (C-d) *Single-outcome realism (Parts I–IV, §10.1).* At each stage, each measurement has exactly
-
-    one realized macroscopic outcome. Relational interpretations that make facts relative to
-
-    observers are not available to CTGP.
-
-
-
-    (C-e) *Definite generative ordering (Parts I–IV, §6.4).* Of two causally related stages, one
-
-    precedes the other.
-
-
-
-    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
-
-    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
-
-    legitimate only if the added variables are physically instantiated on the present stage and have
-
-    dynamics of their own.
-
-

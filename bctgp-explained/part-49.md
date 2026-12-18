@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 49 of 70 (1,789 words)
+Part 49 of 70 (1,794 words)
+
+    the centers in each successive slab of cosmological time are drawn from that slab alone. The
+
+    process is generated forward along cosmological time from the present field state and the
+
+    realized events, with no future input. This is forward generation of the mathematical
+
+    description; it is not a fully local dynamical implementation, because the support of h_x
+
+    extends to T(x) + τ.
+
+
+
+    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
+
+    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
+
+    about the comoving worldline through x. In the flat local model with rotation-invariant
+
+    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
+
+    vector at rest in the cosmic frame. This is a property of field expectation values and a
+
+    theoretical prediction of the free-field model, not by itself a measurable signature (see the
+
+    discussion of measurable signatures below). The order that the rule assigns to law collapses
+
+    among themselves, by contrast, affects only the joint law of their outcomes: their unread
+
+    channels commute, so reordering law collapses among themselves, without changing their positions
+
+    relative to other operations, leaves every unconditioned statistic of those other operations
+
+    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
+
+    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological
 
     time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames
 
@@ -223,43 +259,3 @@ the same holds for the other effects named in the third limit.
 
 
 Timing and physical realization. The first limit raises the question whether the collapses can be
-
-timed or realized differently. Three implementations can be compared. Center-time ordering, rule
-
-(iii) of Candidate extension 13.27, applies each collapse when the generative present reaches the
-
-center of its region. Completion-time ordering applies it only when the whole region lies in the
-
-generated past. A physical realization replaces each postulated instrument by the reading of a probe
-
-coupled locally to the field and derives the instrument from the coupled dynamics. Propositions
-
-13.29 and 13.31 state what holds for the second and the third.
-
-
-
-Proposition 13.29 (Completion-time ordering). In Candidate extension 13.27, replace rule (iii) by
-
-the rule that the collapse at x is applied when the generative present reaches T(x) + τ, the largest
-
-value of T on its support, collapses being applied in order of increasing T(x) + τ.
-
-
-
-    (a) *Same law.* Because every smearing has the same half-width τ, the completion-time order of
-
-    every configuration is its center-time order. The two rules therefore define the same joint law
-
-    of centers and outcomes on every domain of finite four-volume, and the same measure on infinite
-
-    histories in the setting of Proposition 13.28(f).
-
-
-
-    (b) *Surviving properties.* Parts (a), (b), (c), (e), and (f) of Proposition 13.28 hold for the
-
-    completion-time rule, with the same proofs.
-
-
-
-    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support

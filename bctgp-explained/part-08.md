@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 70 (1,793 words)
+Part 08 of 70 (1,795 words)
+
+follows the present stage: writing σ_now for the present stage, only P(σ_now), the union of the
+
+stages of all branch domains at σ_now, exists, and as σ_now advances from σ_A to σ_B, what exists
+
+passes from State A, through every intermediate state, to State B, never including two of them at
+
+once. Nor need the change be noticeable: over a short enough interval, State B can be all but
+
+indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
+
+
+
+Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
+
+transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
+
+a self-transition that can involve change but does not have to. The only change every such
+
+transition involves is temporal: State B lies at a later value of cosmological time than State A.
+
+Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
+
+can occur but need not, and a system can remain physically unchanged over an interval while its
+
+state at the later stage is still a later state. For the universe as a whole, a condition that never
+
+changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
+
+spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
+
+condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
+
+other things, is a fact about its physics, not a requirement of becoming.
+
+
+
+Present physical records are instantiated in finite substrates and are therefore constrained by
+
+entropy production, decoherence, noise, and storage limitations. Record formation depends on
 
 amplification and stabilization of correlations; record persistence depends on resistance to
 
@@ -243,81 +283,3 @@ domain and the law, the set of branch domains a transition generates is fully de
 of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
 
 which continuation is the main line, not in what exists. Second, the realization of the alternatives
-
-makes no difference to any record within any domain (Corollary 17.32). The postulate is an
-
-ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
-
-grounds rather than by measurement (§12.6).
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
-
-realization of its pre-geometric generative structure. The novelty is not in modifying field
-
-equations but in restricting ontological commitment to the present state while using M(σ) as a
-
-formal representation of generated history.
-
-
-
-6.1 The Generated Domain and the Generative Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
-
-
-
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
-
-
-
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
-
-the level sets of a geometric invariant, the cosmological time function.
-
-
-
-Definition (Generative present). For each event p, let the cosmological time be
-
-
-
-        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
-
-
-
-where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
-
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
-
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
-
-function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
-
-A.3.1).
-
-

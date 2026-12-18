@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 70 (1,798 words)
+Part 24 of 70 (1,789 words)
+
+Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+
+depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
+
+Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
+
+earlier. The present state therefore seems insufficient without the past.
+
+
+
+Reply: The history such systems depend on is carried by present physical variables, here the
+
+ferromagnet’s present magnetization, which is a spatially extended present state. Generation
+
+requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
+
+lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
+
+present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
+
+hysteresis and other familiar memory effects are not of that kind.
+
+
+
+Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
+
+marks one level set as the present one.
+
+
+
+Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
+
+not which stage is present. On an eternalist reading every level set exists, and something further
+
+would be needed to single one out. On CTGP no such selection problem arises: only the configurations
+
+on one level set of cosmological time exist, one in each branch domain, and the other level sets
+
+appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
+
+the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
+
+
+
+Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
+
+difference. They are idle.
+
+
+
+Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
 
 presentist thesis relative to eternalism (§12.1): an ontological thesis is not idle merely because
 
@@ -253,61 +305,3 @@ inflation-era phase transitions, and potentially the causal growth process of th
 itself. Detected gravitational wave signals from binary black hole and neutron star mergers are
 
 present field configurations carrying information about events billions of years earlier. Within
-
-CTGP, a gravitational wave signal detected on the present hypersurface is the causal encoding of a
-
-merger event that occurred at an earlier stage represented in M(σ) — a record of causal activity
-
-persisting in the radiation field of spacetime geometry itself. The cosmic gravitational wave
-
-background, expected to be detectable by next-generation space-based observatories, would constitute
-
-an even richer causal record: a superposition of gravitational-wave signals from astrophysical and
-
-cosmological sources across the history of the generated universe.
-
-
-
-14.3 Large-Scale Structure Formation as Causal Continuity
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The filamentary large-scale structure of galaxies and clusters observed in surveys such as the Sloan
-
-Digital Sky Survey and the Dark Energy Spectroscopic Instrument represents the gravitational
-
-amplification of density fluctuations seeded in the early universe. These fluctuations, encoded in
-
-the CMB anisotropy field, grew through gravitational dynamics across cosmic history to produce the
-
-cosmic web observed today. This growth is a paradigm case of causal continuity: the present
-
-distribution of matter in the universe is the direct causal consequence of initial conditions at
-
-recombination, mediated by gravity, dark matter, and baryonic physics across billions of years of
-
-generated cosmic time. The correspondence between CMB anisotropies and present-day structure —
-
-quantitatively verified to high precision — indicates that the universe’s causal records are not
-
-merely qualitative but are precisely encoded and propagated. Within CTGP, this causal continuity
-
-between early and late cosmic states is not merely an empirical pattern but a structural consequence
-
-of how successive hypersurfaces are generated from prior ones through hyperbolic dynamics.
-
-
-
-14.4 Supernova Neutrinos and Relic Backgrounds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The neutrino burst from Supernova 1987A, detected hours before the optical signal (Appendix E),
-
-provided a direct confirmation that neutrinos propagate causally from their source event, existing
-
-as present field configurations at every intervening stage. The diffuse supernova neutrino

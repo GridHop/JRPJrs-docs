@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 45 of 70 (1,800 words)
+Part 45 of 70 (1,794 words)
+
+Corollary 13.14 (A regulated spontaneous-collapse network). Fix a finite, causally orderable family
+
+of bounded regions O_k, with smearings h_k supported in O_k, hit probabilities p_k, and widths σ_k.
+
+Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
+
+the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
+
+resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
+
+the law, not by an experimenter. It has foliation-independent history probabilities, its event
+
+statistics in any set of regions do not depend on operations in causally separated regions,
+
+including in Sorkin’s configuration, and it is generable from the present field state together with
+
+the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
+
+Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
+
+regions.
+
+
+
+Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
+
+
+
+In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
+
+intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
+
+0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
+
+values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector
 
 nor her kick changes them by more than 10⁻¹³ (Appendix B, item 18).
 
@@ -275,29 +311,3 @@ For real t, e^{itφ(h)} φ(f) e^{−itφ(h)} = φ(f) − t E(h, f), so conjugati
 the field by the classical solution −t Eh. Under a displacement by a classical solution u of finite
 
 energy, the normal-ordered generators transform as P^μ ↦ P^μ + t L^μ + t² P^μ[u], with L^μ linear in
-
-the creation and annihilation operators and P^μ[u] the classical energy–momentum of u. Because ω_k ≥
-
-|k^i| mode by mode, −H ≤ P^i ≤ H as quadratic forms, so a state of finite energy has finite
-
-expectations of all four generators, and N(ρ) again has finite energy. The linear terms have the
-
-form L^μ = a(g_μ) + a(g_μ)*, with ω^{−1/2} g_μ square-integrable because ĥ decays rapidly on the
-
-mass shell, and the bound |Tr(ρ a(g))| ≤ ‖ω^{−1/2} g‖ Tr(ρ H)^{1/2} makes their expectations finite.
-
-Averaging over t therefore gives ΔP^μ = P^μ[Eh]/(4σ²). In the mode expansion, φ(h) = ∫ dμ_m(k)
-
-(ĥ(k)* a_k + ĥ(k) a_k†) with [a_k, a_q†] = (2π)³ 2ω_k δ³(k − q), and the same computation gives the
-
-stated integral. Translating h multiplies ĥ by a phase. Since ĥ ∘ Λ^{−1} is the transform of h ∘
-
-Λ^{−1} and dμ_m is Lorentz-invariant, ΔP transforms as a four-vector. The Fourier transform of Eh is
-
-proportional to ĥ on the mass shell, so Eh ≠ 0 exactly when ĥ is not identically zero there. Then ΔP
-
-is an integral of future-directed causal vectors with a nonnegative weight that is not almost
-
-everywhere zero. For m > 0 these vectors are timelike. For m = 0 they are null, but ĥ is real-
-
-analytic and the future light cone in 3 + 1 dimensions, with its vertex removed, is connected, so ĥ

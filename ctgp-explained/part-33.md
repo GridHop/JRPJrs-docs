@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 64 (1,780 words)
+Part 33 of 64 (1,796 words)
+
+times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
+
+none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
+
+record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
+
+proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t
+
+≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then
+
+ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
+
+
+
+Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
+
+admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
+
+anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =
+
+p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t. Restriction preserves
+
+the event propositions with times up to t and the states at all times before t, so every element of
+
+L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the state proposition at
+
+time t, which is why the inclusion can be strict. □
+
+
+
+Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
+
+S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
+
+in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
+
+events and the corresponding jump operators.
+
+
+
+Proof. Definition 9.3, applied from time s rather than time 0. □
+
+
+
+Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous
 
 time: any earlier time s, together with the events since s, suffices.
 
@@ -305,75 +351,3 @@ Generability (C-f)              | The law is a Markov kernel on   | Laws dependi
 
 
 Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all
-
-                                | transition; Theorem 4.8(a)      | branches are realized
-
-
-
-Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
-
-(C-d)                           | under all frame changes; Prop.  | frame-relative facts
-
-                                | 5.2, Thm 5.16                   |
-
-
-
-No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
-
-                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
-
-
-
-Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
-
-                                | invariant under frame changes;  | order at the level of stages
-
-                                | Prop. 10.1                      |
-
-
-
-Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
-
-                                | accurate; Theorem 4.8, Prop.    | the law
-
-                                | 4.11                            |
-
-
-
-Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
-
-
-
-Generability needs the most care, because a law that looks future-dependent may have an equivalent
-
-forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
-
-against generability only if no empirically equivalent generable formulation exists. Three cases
-
-must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
-
-boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
-
-admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
-
-the third by Example 11.3.
-
-
-
-Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and n ≥
-
-1 a stage with Pr(k_n = E | Ψ_{σ₀}) > 0. For m < n define h_m(Ψ) as the probability that k_n = E
-
-given state Ψ at stage σ_m, computed from the kernel K. The measure over histories conditioned on
-
-k_n = E is generated forward by the stage-dependent kernel
-
-
-
-        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m < n−1,
-
-
-
-        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),
-
-

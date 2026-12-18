@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 50 of 64 (1,788 words)
+Part 50 of 64 (1,789 words)
+
+The classical-limit requirement can be written schematically as 𝒬_{CTGP} → (M, g, Σ_{Tg}) in the
+
+appropriate semiclassical limit, where 𝒬_{CTGP} denotes a hypothetical completed quantum-generative
+
+theory. The arrow represents a research objective, not an existing derivation.
+
+
+
+Q15.4 What Would, and What Would Not, Rule Out Compatibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following would be genuinely problematic for CTGP:
+
+
+
+    (R1) a fundamental theory that requires independent final boundary conditions which cannot be
+
+    replaced by legitimate present-state dynamics;
+
+
+
+    (R2) a theory in which no invariant notion of realized physical history can be defined;
+
+
+
+    (R3) a quantum-gravity framework whose physical predictions necessarily depend on mutually
+
+    incompatible fundamental generative orderings;
+
+
+
+    (R4) a demonstrated impossibility of recovering CTGP’s classical cosmic-time structure in the
+
+    domain where CTGP claims to apply.
+
+
+
+By contrast, indefinite causal order, timeless constraint equations, and quantum superpositions of
+
+geometries are not by themselves sufficient to establish any of these conclusions. They are reasons
+
+to investigate, not refutations.
+
+
+
+Q15.5 First Test Problems
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Three finite problems would test the quantum-gravity conditions without attempting a complete
+
+theory. Each is a target, not a result.
+
+
+
+    (G1) *Label-invariant realized causal-set histories.* Define a stochastic growth law on labeled
+
+    causal sets, in which each step adds one element to the future of some of the existing ones,
+
+    with a quantum-instrument version in which operations at unrelated elements commute. Impose a
+
+    discrete form of general covariance and prove that the probabilities of unlabeled completed
+
+    causal sets do not depend on the natural labeling used to compute them. For a fixed causal order
+
+    this is Theorem 13.4 and Proposition 13.7. For growth models it adapts the discrete general
+
+    covariance of classical sequential growth (Rideout & Sorkin 2000), and it should be presented as
+
+    an adaptation rather than as a new theorem. CTGP’s contribution would be ontological: whether
+
+    one birth order can be real while its labeling is unobservable. That reading faces a genuine
 
     tension. If the birth orders of unrelated elements are pure gauge, asserting that one of them is
 
@@ -365,63 +443,3 @@ Part VII:
 
 
     (18) The unread Gaussian collapse channel is a Gaussian mixture of unitary kicks. Position
-
-    collapse of a particle injects exactly ħ²/(8mσ²), whatever the potential, and Gaussian collapse
-
-    of a smeared free field in 3 + 1 dimensions injects a state-independent, future-timelike
-
-    energy–momentum equal to that of the classical solution Eh divided by 4σ². On a curved
-
-    background it changes the renormalized stress–energy of a Hadamard state by the classical
-
-    stress–energy of Eh divided by 4σ² (Propositions 13.15 and 13.16).
-
-
-
-    (19) If the operations performed between a tested operation and the targets preserve an algebra
-
-    on which the tested operation acts trivially, the tested operation cannot signal to the targets,
-
-    whatever the field theory; microcausality supplies only the second condition (Theorem 13.17,
-
-    Corollary 13.18).
-
-
-
-    (20) For Gaussian collapses at Poisson-distributed locations with a covariant law, histories are
-
-    foliation-independent and non-signaling conditionally on causally orderable configurations,
-
-    which is not yet an unconditional collapse law (Theorem 13.21). Orderability fails in large
-
-    volumes, the order of interfering collapses then matters physically, and no Lorentz-invariant
-
-    law for point-centered smearings exists (Propositions 13.22–13.24). Covariant repairs require
-
-    additional structure at each event, and those that use cosmological time would give the
-
-    generative order a dynamical role (Remark 13.25).
-
-
-
-    (21) For two ideal clocks with the interventions in the constraint, a family of late-record
-
-    projective instruments has clock-neutral identities, probabilities, and instruments, which
-
-    intertwine with both reductions, while temporal localization differs between the clocks. When
-
-    the order of interactions depends on the clock offset, an offset-coherent observable exhibits
-
-    interference between the orders (Proposition 14.5).
-
-
-
-    (22) A candidate extension, not adopted, in which cosmological time fixes the smearing and the
-
-    order of collapses, is complete and normalized on every domain of finite four-volume, and on
-
-    infinite histories when cosmological-time slabs have finite volume; it can be generated forward
-
-    along cosmological time in its free-field representation and admits no signaling between
-
-    causally separated regions for the operations it covers. It agrees with the causal-order

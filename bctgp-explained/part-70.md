@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 70 of 70 (1,478 words)
+Part 70 of 70 (1,692 words)
+
+   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
+
+   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
+
+   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
+
+       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
+
+C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
+
+   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
+
+   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
+
+                                              1.0   0.59905       0.79757
+
+                                              1.5   0.25833       0.60115
+
+                                              2.0   0.08060       0.40465
+
+                                              2.5   0.01510       0.24325
+
+   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
+
+       max covariance difference between linear extensions 1.8e-15
+
+   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:
+
+       characteristic function, direct vs closed form: max dev 1.8e-14
+
+       64-cell binned history laws: max difference between linear extensions 4.8e-16,
+
+       normalization error 3.1e-14
+
+   (e) overlapping pair, E(h1, h2) = 1.099141:
+
+       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385
+
+       binned joint laws for the two orders: total-variation distance 0.0570
+
+       unread channels in the two orders: max difference of the final states 6.8e-15
+
+   (f) 300 non-orderable configurations ordered by centre time in two frames
 
        (relative rapidity 0.6): laws differ in 234, max covariance difference 0.701
 

@@ -1,6 +1,64 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 40 of 70 (1,795 words)
+Part 40 of 70 (1,800 words)
+
+                                | present physical states; Cor.   | carried by the present state
+
+                                | 4.10, Cor. 5.14                 | (Example 11.3)
+
+
+
+Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all
+
+                                | transition within each branch   | outcomes are realized in one
+
+                                | domain; Theorem 4.8(a)          | state on a single stage
+
+
+
+Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
+
+(C-d)                           | under all frame changes; Prop.  | frame-relative facts
+
+                                | 5.2, Thm 5.16                   |
+
+
+
+No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
+
+                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
+
+
+
+Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
+
+                                | invariant under frame changes;  | order at the level of stages
+
+                                | Prop. 10.1                      |
+
+
+
+Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
+
+                                | accurate; Theorem 4.8, Prop.    | the law
+
+                                | 4.11                            |
+
+
+
+Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
+
+
+
+Generability needs the most care, because a law that looks future-dependent may have an equivalent
+
+forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
+
+against generability only if no empirically equivalent generable formulation exists. Three cases
+
+must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
+
+boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
 
 admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
 
@@ -263,53 +321,3 @@ adjoining a memory bit. What CTGP adds is the requirement that the enlarged stat
 instantiated in the present, rather than serve as a bookkeeping variable that records the past.
 
 
-
-Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
-
-construction. First, requiring every realized event to carry physical states to physical states
-
-makes each collapse operator act on physical states as an invariant, relational operator does
-
-(§7.4). This constrains how a collapse realization of CTGP acts on physical states within the
-
-construction; it does not single out the particular flash ontology of §7.2. Second, for invertible
-
-single-outcome laws the complete past is not a function of the present state (Proposition 4.12),
-
-which gives CTGP’s acknowledged cost (C-c) an exact form.
-
-
-
-The answer to the skeptic, then, is that CTGP picks out a proper subclass of QRF-covariant single-
-
-outcome models: those whose laws are Markov kernels on the present physical state, whose determinacy
-
-is frame-invariant, whose truth profiles are admissible and nested, whose events are definitely
-
-ordered, and, within the perspective-neutral construction, whose collapse operators act on physical
-
-states as relational operators do. The model of Part VII shows that this subclass is not empty.
-
-
-
-====================================================================================================
-
-PART IX. A Compatibility Program: Quantum Fields, Quantum Clocks, and Quantum Gravity
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q12. The CTGP Admissibility Criterion
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Parts VI–VIII establish compatibility for a finite, non-relativistic model with spatial quantum
-
-reference frames. Part IX asks how the same commitments can be carried toward relativistic quantum
-
-field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign

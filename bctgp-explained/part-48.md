@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 70 (1,790 words)
+Part 48 of 70 (1,793 words)
+
+    center only if its region does not conflict with one already kept, is generable and produces
+
+    admissible configurations by construction. But which collapses occur then depends on the
+
+    generative order.
+
+
+
+    (iv) *Structure carried by realized events.* In Tumulka’s rGRWf, the law for each flash refers
+
+    to hyperboloids centered on the same particle’s previous flash (Tumulka 2006). The local frame
+
+    is then supplied covariantly by an earlier realized event rather than by a background. For CTGP
+
+    the law would depend on the location of a past event, so causal inheritance (C-g) requires that
+
+    location to be physically instantiated in the present state; whether rGRWf admits such a
+
+    representation is the open question noted in §13.12.
+
+
+
+    (v) *Cosmological structure.* Where cosmological time T is regular, it is defined by the metric
+
+    alone, so T ∘ ψ = T for every time-orientation-preserving isometry ψ. A smearing rule built only
+
+    from T and g is then covariant under the entire isometry group. In an FLRW spacetime, for
+
+    example, h_x can be the product of a function of T(p) − T(x) and a function of the distance from
+
+    the comoving worldline through x, measured within the level set of p, with support small enough
+
+    for that function to be smooth (Candidate extension 13.27). In FLRW spacetimes with a big-bang
+
+    singularity the isometries fixing a point form a compact group, the rotations about the comoving
 
     worldline through it, so the obstruction of Proposition 13.24 does not arise. By symmetry, the
 
@@ -255,39 +291,3 @@ Proposition 13.28 (Properties of the candidate extension).
     φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the
 
     level set T = T(x). It can therefore be applied when the generative present reaches T(x), and
-
-    the centers in each successive slab of cosmological time are drawn from that slab alone. The
-
-    process is generated forward along cosmological time from the present field state and the
-
-    realized events, with no future input. This is forward generation of the mathematical
-
-    description; it is not a fully local dynamical implementation, because the support of h_x
-
-    extends to T(x) + τ.
-
-
-
-    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
-
-    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
-
-    about the comoving worldline through x. In the flat local model with rotation-invariant
-
-    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
-
-    vector at rest in the cosmic frame. This is a property of field expectation values and a
-
-    theoretical prediction of the free-field model, not by itself a measurable signature (see the
-
-    discussion of measurable signatures below). The order that the rule assigns to law collapses
-
-    among themselves, by contrast, affects only the joint law of their outcomes: their unread
-
-    channels commute, so reordering law collapses among themselves, without changing their positions
-
-    relative to other operations, leaves every unconditioned statistic of those other operations
-
-    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
-
-    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological

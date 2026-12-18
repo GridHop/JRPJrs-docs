@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 11 of 64 (1,796 words)
+Part 11 of 64 (1,798 words)
+
+change of representative, not of the Layer 2 claim.
+
+
+
+6.11 Admissible Generation Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The kinematic structure of CTGP — a foliation by the level sets of cosmological time, aligned with
+
+matter in cosmology — rests on established results: the causal-structure theorems of Appendix B, the
+
+cosmological time function, and the observed CMB rest frame. The generation law is the one element
+
+that could in principle carry new physics: the function f that fixes how fast σ advances.
+
+
+
+This freedom is narrower than it appears. Any generation law in which f carries spatial matter
+
+dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
+
+(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
+
+structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
+
+Within the local, stable classes analyzed in §11, the viable generation laws are those of the form f
+
+= f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
+
+epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
+
+constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
+
+aligned with matter.
+
+
+
+6.12 Succession of Hypersurfaces
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
 
 same region, which leaves the development, and therefore which events are co-present, unchanged
 
@@ -291,59 +353,3 @@ is a valid continuum approximation. Outside this domain — specifically in the 
 where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
 
 are themselves emergent structures that cannot be taken as primitive inputs to the variational
-
-principle. The two regimes and their respective formal machinery are distinguished as follows:
-
-
-
-• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
-
-  causal ordering is the operative structure.
-
-• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
-
-  applies.
-
-
-
-The transition between regimes is not a discontinuity but a crossover parameterized by the
-
-dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
-
-a density-dependent suppression factor α(ρ) on the GR Lagrangian:
-
-
-
-        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
-
-
-
-The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
-
-and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
-
-is retained at all densities, reflecting the fact that the generative ordering structure of σ is
-
-active across both regimes — it is never suppressed, because it is the structure from which the
-
-geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
-
-gives a smooth crossover centered at ρ = ρ_P.
-
-
-
-An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
-
-the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
-
-interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
-
-reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
-
-approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
-
-an effective field theory expression whose UV completion lies in the pre-geometric structure. Under

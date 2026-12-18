@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 22 of 64 (1,794 words)
+Part 22 of 64 (1,796 words)
+
+genuine becoming. It begins from a phenomenological constraint — that an adequate ontology of time
+
+must sustain the conditions under which genuine temporal becoming is possible — and develops this
+
+constraint into a formal framework grounded in cosmological time and the ADM dynamics.
+
+
+
+CTGP provides a unified ontological account of three classes of phenomena that static spacetime
+
+ontologies explain through separate structures. First, experiential temporal flow: the felt
+
+asymmetry between past and future, the sense of genuine succession, and the directedness of
+
+conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
+
+propagation of the present boundary along n^μ — rather than being explained away as cognitive
+
+artifacts of observer perspective within a completed block. Second, cosmological time: the natural
+
+temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
+
+merely a convenient coordinate choice but a physical expression of the generation parameter σ that
+
+parameterizes the progression of the present boundary. Third, the persistence of physical records:
+
+the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
+
+relics function as causal records embedded in successive present states — present physical
+
+structures whose organization is a lawful transformation of earlier stages represented in M(σ).
+
+
+
+The theory reframes spacetime not as a static block in which past, present, and future co-exist as
+
+equally real regions of a completed manifold, but as a continuously generated causal structure whose
+
+present boundary advances through cosmological time. This reframing is not a modification of the
+
+Einstein field equations but a different ontological interpretation of the same mathematical
+
+formalism — one that accounts for the phenomenological datum of temporal experience that the block
+
+universe leaves unexplained, and whose empirical exposure lies in a structural constraint on the
 
 form of physical law rather than in any measurement of the ontology itself.
 
@@ -257,53 +303,3 @@ together with the chain rule gives the norm condition wherever τ is differentia
 everywhere. The two results are distinct: the variational one shows that the norm condition is
 
 required by stationarity of the action with respect to the multiplier, while the geometric one shows
-
-that cosmological time satisfies it. The generative present itself does not depend on the action,
-
-since cosmological time fixes it (§6.3). Consider the CTGP action
-
-
-
-        S[g_{μν}, σ, λ] = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-where λ(x) is a Lagrange multiplier scalar field and f(σ) > 0 is the generation law. Because M(σ) is
-
-itself defined through σ, the variation is taken on a fixed domain: the region and its boundary are
-
-held fixed while the fields vary, and variations vanish on the boundary. The three Euler–Lagrange
-
-conditions are as follows.
-
-
-
-    (i) Variation with respect to λ: δS/δλ = 0 gives ∇_μσ ∇^μσ + f(σ) = 0, i.e., ∇_μσ ∇^μσ = −f(σ).
-
-    This is the norm condition, established as a necessary condition for stationarity of S.
-
-
-
-    (ii) Variation with respect to σ: since ∂/∂σ of the Lagrangian is λf′(σ) and ∂/∂(∂_μσ) is
-
-    2λ∇^μσ, integrating by parts and discarding the boundary term, which vanishes for such
-
-    variations, yields the propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ). It is linear and homogeneous
-
-    in λ, reduces to a conservation law for the current λ∇^μσ when f is constant, and transports λ
-
-    along the generation flow; λ = 0 on an initial surface therefore implies λ ≡ 0.
-
-
-
-    (iii) Variation with respect to g^{μν}: the L_{GR} term yields G_{μν} = 8πG T_{μν} as usual. The
-
-    constraint term contributes T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ − λg_{μν}(∇_ρσ∇^ρσ + f), up to the sign
-
-    convention adopted for T_{μν}. On the constraint surface the second term vanishes, leaving
-
-    T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ: a pressureless fluid flowing along ∇^μσ with energy density
-
-    proportional to λf — the structure familiar from mimetic gravity (Chamseddine and Mukhanov
-
-    2013). Because f depends only on σ, no term couples the constraint sector to the matter

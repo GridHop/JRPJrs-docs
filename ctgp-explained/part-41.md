@@ -1,6 +1,58 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 41 of 64 (1,799 words)
+Part 41 of 64 (1,791 words)
+
+h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,
+
+continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ
+
+on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent
+
+Poisson variables whose means are λ times the four-volumes of the sets (Last & Penrose 2017). A
+
+realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x₁}, …, O_{xₙ} are causally
+
+orderable in the sense of Definition 13.8. At each center of an admissible configuration a Gaussian
+
+collapse of φ(h_{xᵢ}) with width σ occurs (Proposition 13.12), in any order compatible with the
+
+causal order of the regions. The realized history is the finite marked configuration {(x_i, y_i)} of
+
+centers and outcomes.
+
+
+
+The location of each collapse is fixed by the law, independently of the field state; only its
+
+outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a
+
+Poisson process independently with probability p yields a Poisson process of intensity pλ.
+
+
+
+Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20
+
+defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define
+
+the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full
+
+Poisson configuration space. Within that scope:
+
+
+
+    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law
+
+    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,
+
+    and it depends measurably on ξ.
+
+
+
+    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of
+
+    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the
+
+    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on
 
     𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.
 
@@ -237,59 +289,3 @@ Remark 13.25 (Repairs and their costs).
     admissible configurations receive different laws in two frames of relative rapidity 0.6
 
     (Appendix C.1, item C3(f)). A thinning rule applied in generative order, which keeps a candidate
-
-    center only if its region does not conflict with one already kept, is generable and produces
-
-    admissible configurations by construction. But which collapses occur then depends on the
-
-    generative order.
-
-
-
-    (iv) *Structure carried by realized events.* In Tumulka’s rGRWf, the law for each flash refers
-
-    to hyperboloids centered on the same particle’s previous flash (Tumulka 2006). The local frame
-
-    is then supplied covariantly by an earlier realized event rather than by a background. For CTGP
-
-    the law would depend on the location of a past event, so causal inheritance (C-g) requires that
-
-    location to be physically instantiated in the present state; whether rGRWf admits such a
-
-    representation is the open question noted in §13.12.
-
-
-
-    (v) *Cosmological structure.* Where cosmological time T is regular, it is defined by the metric
-
-    alone, so T ∘ ψ = T for every time-orientation-preserving isometry ψ. A smearing rule built only
-
-    from T and g is then covariant under the entire isometry group. In an FLRW spacetime, for
-
-    example, h_x can be the product of a function of T(p) − T(x) and a function of the distance from
-
-    the comoving worldline through x, measured within the level set of p, with support small enough
-
-    for that function to be smooth (Candidate extension 13.27). In FLRW spacetimes with a big-bang
-
-    singularity the isometries fixing a point form a compact group, the rotations about the comoving
-
-    worldline through it, so the obstruction of Proposition 13.24 does not arise. By symmetry, the
-
-    stress–energy injected by a collapse then singles out the cosmic rest frame. Cosmological time
-
-    could also fix the order of conflicting collapses covariantly.
-
-
-
-    (vi) *A mediating field.* Bedingham (2011) obtains a Lorentz-covariant collapse dynamics free of
-
-    the divergences of point-like collapse by letting the collapse act through an additional
-
-    relativistic field. Whether a construction of this kind can be represented generably on CTGP’s
-
-    hypersurfaces is open.
-
-
-
-    (vii) State-dependent smearings would make the unread dynamics nonlinear in the state. Theorem

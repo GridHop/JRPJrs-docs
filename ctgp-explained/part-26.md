@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 64 (1,800 words)
+Part 26 of 64 (1,799 words)
+
+version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
+
+primitive-ontology theories.
+
+
+
+The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
+
+applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
+
+updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
+
+only on the current state, which is the form of law required by CTGP’s generability constraint
+
+(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
+
+on later stages.
+
+
+
+Q2.3 The CTGP Commitments Used Here
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following CTGP commitments are used below, cited to Parts I–IV.
+
+
+
+    (C-a) *Ontological primacy of the present (Postulate 1).* Only the current stage exists.
+
+
+
+    (C-b) *Lucretian truthmakers (Parts I–IV, §5.2.1; Definition 17.20).* “At σ′ it was the case
+
+    that φ” is true at σ iff the present world W_σ instantiates the primitive property Had(σ′, φ).
+
+    The accuracy condition requires that W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ, and past-tensed
+
+    properties, once acquired, are retained (Parts I–IV, Proposition 17.22, No Revision of the
+
+    Past).
+
+
+
+    (C-c) *Non-supervenience.* Past-tensed properties do not supervene on the present’s categorical
+
+    physical configuration: two present states could agree in every categorical respect while
+
+    differing in their pasts (Parts I–IV, §5.2.1).
+
+
+
+    (C-d) *Single-outcome realism (Parts I–IV, §10.1).* At each stage, each measurement has exactly
+
+    one realized macroscopic outcome. Relational interpretations that make facts relative to
+
+    observers are not available to CTGP.
+
+
+
+    (C-e) *Definite generative ordering (Parts I–IV, §6.4).* Of two causally related stages, one
+
+    precedes the other.
+
+
+
+    (C-f) *Generability (Parts I–IV, §12.2).* There is a state S_σ on each stage and a law fixing
+
+    P(S_{σ′} | S_σ) for σ′ > σ without reference to later data. Enlarging the state space is
+
+    legitimate only if the added variables are physically instantiated on the present stage and have
+
+    dynamics of their own.
+
+
 
     (C-g) *Causal inheritance (Parts I–IV, §12.2 and Objection O10).* Whatever part of history can
 
@@ -333,73 +411,5 @@ random pair (k, Ψ_{σ′}) with
 
 
         Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
-
-
-
-The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
-
-Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written Ψ ≐
-
-e^{iθ} Ψ.
-
-
-
-A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
-
-Ψ_{σ₀} is the product of the successive transition probabilities, equivalently ‖F_{kₙ} W ⋯ F_{k₁} W
-
-Ψ_{σ₀}‖².
-
-
-
-Q4.2 Primitive Ontology: What Exists at a Stage
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic outcome label is not by itself an ontology. The following reading states what the
-
-formalism is taken to represent.
-
-
-
-Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
-
-
-
-    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
-
-    probabilities of all future events, but it is not itself material stuff located in space; it is
-
-    a holistic state of the relational degrees of freedom;
-
-
-
-    (ii) the present world’s past-tensed profile L_σ (§4.4);
-
-
-
-    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
-
-    a primitive nomic aspect of the present world: not a further existent alongside the present, and
-
-    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
-
-    the law only because the formalism separates a state from the law applied to it; that separation
-
-    is formal, not a second ontological ingredient.
-
-
-
-The material ontology consists of transition events. A transition event is a primitive occurrence:
-
-something that happens, once, in the generation of a stage from its predecessor. When it occurs it
-
-is part of the generating present; at every later stage it is something that was the case, recorded
-
-in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
-
-pointer points, are patterns of transition events.
 
 

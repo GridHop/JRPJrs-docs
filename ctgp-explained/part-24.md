@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 24 of 64 (1,799 words)
+Part 24 of 64 (1,794 words)
+
+on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
+
+not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
+
+superluminal signaling is introduced. CTGP requires only collapse densities built from local
+
+commuting field polynomials or smeared number/energy densities with spacelike-separated supports
+
+commuting in the AQFT sense; this admissible class satisfies the conditions above, making
+
+hypersurface-path independence a conditional theorem rather than an assumed property. □
+
+
+
+Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
+
+generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
+
+Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2) ∑_α L_α† L_α ≤ c_1 H_0
+
++ c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated semigroups e^{tℒ(n)} are
+
+CPTP; (4) initial states satisfy Tr(ρ H_0) < ∞. Then for each finite interval [0,T]: sup_{t ≤ T}
+
+‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 → 0 as n → ∞. The error bound is ‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 ≤ C_T(ε_n(ρ) +
+
+δ_n), where ε_n(ρ) = Tr(ρ Π_{>Λn}) is the UV tail measure and δ_n is the truncation error. The
+
+theorem gives the finite-mode-to-continuum passage the form of a trace-norm convergence statement,
+
+supplying the reference Hamiltonian, common domain, UV tail parameter, and finite-time control that
+
+make the claim a genuine mathematical program. □
+
+
+
+Proposition 17.18 (Emergent Status of σ Near Planck Scale). For curvature invariants satisfying
+
+|R_{μνρσ}| ≪ M_{Pl}^2, σ exists as a time function whose level sets are future Cauchy surfaces,
+
+given by cosmological time as in §§6.1–6.3, and it is a smooth temporal scalar field wherever the
+
+maximizing congruence is single-valued. Near Planck curvature, the smooth representation may break
+
+down; CTGP then treats σ as the continuum image of an underlying growth ordering variable, with
 
 causal-set counting as the preferred candidate discrete realization. CTGP is therefore fundamental
 
@@ -293,69 +339,3 @@ are mathematical consequences of the definitions. The claims that the perspectiv
 the truth profile represent what exists, and that each orbit of frame descriptions represents one
 
 realized present with one history, are interpretive theses (Ontological Reading 4.3 and Thesis
-
-5.10). They are what CTGP adds to the mathematics, and they are argued for rather than derived. The
-
-spaces of histories and the probability measures over future trajectories used throughout are
-
-mathematical representations of possibilities; they do not assert that past or future stages exist
-
-(§4.5).
-
-
-
-Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism
-
-for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and
-
-continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP
-
-adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic
-
-quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)
-
-states the scope of the results and the open problems, and maps the results back to the original
-
-questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the
-
-verification script for the model and the finite theorems, with its output and the information
-
-needed to reproduce it, and Appendix C contains separate scripts for the results of §§13.8–13.11 and
-
-§14.5.
-
-
-
-Parts V–X add no postulates to those of Parts I–IV, and nothing here is an empirical result. The aim
-
-is to replace schematic statements about CTGP and quantum theory with definitions precise enough to
-
-be proved or refuted.
-
-
-
-====================================================================================================
-
-PART V. The Problem
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q1. Introduction
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP claims that the present stage of the universe is all that exists, that it is generated from the
-
-preceding stage by physical law, and that truths about the past are grounded Lucretian-style in the
-
-present world’s primitive past-tensed properties: the present world has the property *having been,
-
-at stage σ′, such that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique
-
-factual past, CTGP requires single-outcome realism in quantum theory, which excludes the standard

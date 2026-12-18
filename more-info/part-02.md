@@ -300,21 +300,21 @@ Combined with the doctrine of causal inheritance, generability yields a sharp pr
 
 
 
-Otherwise a past that no longer exists would have to reach forward and do additional causal work.
+Otherwise earlier states, which no longer exist, would have to reach forward and do additional
 
-Two consequences follow. First, if two present states agreed in every physically instantiated
+causal work. Two consequences follow. First, if two present states agreed in every physically
 
-respect, their futures would be governed identically by the laws, whatever their histories; history
+instantiated respect, their futures would be governed identically by the laws, whatever their
 
-that left no physical trace in the present retains its truth, through past-tensed properties, but
+histories; history that left no physical trace in the present retains its truth, through past-tensed
 
-has no further causal leverage. Second, “instantiated in the present” does not mean “decodable by an
+properties, but has no further causal leverage. Second, “instantiated in the present” does not mean
 
-observer.” Causal inheritance can be scrambled, distributed, thermodynamically degraded, or
+“decodable by an observer.” Causal inheritance can be scrambled, distributed, thermodynamically
 
-computationally unrecoverable. Something can be causally preserved while being informationally
+degraded, or computationally unrecoverable. Something can be causally preserved while being
 
-unrecoverable.
+informationally unrecoverable.
 
 
 

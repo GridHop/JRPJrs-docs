@@ -1,3 +1,5 @@
+Oreshkov’s 2019 work on time-delocalized quantum subsystems and operations develops precisely this sort of idea. Paunković and Vojinović, in their 2020 paper on causal orders, quantum circuits and spacetime, discuss why it matters when interpreting experimental claims about indefinite causal order.
+The important point is that we have to specify what the supposed ordering relation is between.
 If we’re talking about effective operations acting on a quantum system, the order can be indefinite in the operational sense.
 If we’re talking about finer-grained physical interactions in a fixed spacetime, those interactions may have a definite causal organization.
 And if we’re talking about an even deeper ordering of physical reality, neither of those descriptions automatically settles whether such an ordering exists.
@@ -92,5 +94,3 @@ This brings us back to the question about time itself.
 One possibility is that indefinite operational causal order reflects something genuinely fundamental. Perhaps there is no deeper fact specifying which of two operations came first, because the physical theory simply does not contain such a fact.
 If that turned out to be correct at the level of fundamental spacetime structure, it would challenge the idea that every physical event belongs to one universally definite causal ordering.
 But it wouldn’t necessarily mean that time doesn’t exist, that ordinary causality is an illusion, or that every event in the universe lacks a definite temporal relationship. A theory could have indefinite order in some circumstances while retaining well-defined causal relations in others.
-Another possibility is that operationally indefinite order emerges from a deeper physical description with definite ordering. That ordering might be expressed through finer-grained spacetime events, additional physical variables, or some structure not directly represented by the operational process.
-Such a theory would have to reproduce the observed interference and causal-correlation statistics. It couldn’t simply replace the quantum switch with an ordinary random choice between A-before-B and B-before-A.

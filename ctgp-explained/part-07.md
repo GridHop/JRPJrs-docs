@@ -1,6 +1,72 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 64 (1,800 words)
+Part 07 of 64 (1,792 words)
+
+symmetries; an expanding universe, for example, conserves no global energy in general. What holds
+
+generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
+
+Matter distributions, field configurations, and organizational structures may change, or cease to
+
+exist in their earlier form, while still participating in lawful transformations constrained by
+
+local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
+
+succession but lawful progression constrained by invariant structures inherited from spacetime and
+
+dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
+
+independent physical support for its continuity claims.
+
+
+
+Conservation laws govern physical quantities, not particular arrangements. The continued
+
+conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
+
+persistence of earlier physical organizations; conserved quantities remain embedded within
+
+continuously changing physical processes whose specific configurations change through time. CTGP
+
+therefore interprets conservation as evidence of lawful continuity across temporal and generative
+
+progression rather than as evidence that earlier states remain ontologically present. This refines
+
+item (i) of the conservation/organization/recoverability distinction above: physical existence
+
+continues through temporal and generative progression under symmetry-constrained laws, while what
+
+does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
+
+may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
+
+the persistence of causal influence reflects lawful causal continuity governed by conserved
+
+structure, not the continued existence of earlier states.
+
+
+
+====================================================================================================
+
+PART II. Formal Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. Mathematical Framework
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
+
+fields as an effective low-energy description valid in the regime where classical geometry has
+
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
 
 realization of its pre-geometric generative structure. The novelty is not in modifying field
 
@@ -231,51 +297,3 @@ carry the physics of black-hole growth, including the increase of horizon area a
 against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
 
 Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
-
-the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
-
-black-hole boundary that exists when that stage is present.
-
-
-
-Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
-
-implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
-
-Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
-
-progression, not something freestanding that reality simply “is.” The hypersurfaces function
-
-analogously to the instantaneous configurations used in classical mechanics or field theory: useful
-
-analytical cross-sections of a continuous process, not independently existing states stacked one
-
-against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
-
-generated history and should not be interpreted as an ontological accumulation of independently
-
-existing temporal slices; it represents a single, continuous causal-temporal process viewed through
-
-a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
-
-uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
-
-describes one continuous process of becoming, not a series of separately existing states.
-
-
-
-Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
-
-hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
-
-Because σ admits representation as a scalar field in this regime, this construction is covariant
-
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
-
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
-
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
-
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
-
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since

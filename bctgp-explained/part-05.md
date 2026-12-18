@@ -1,6 +1,14 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 70 (1,788 words)
+Part 05 of 70 (1,796 words)
+
+geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
+
+beyond what is already present in standard cosmology.
+
+
+
+Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
 
 cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and ρ_c := T_{μν}
 
@@ -128,11 +136,53 @@ the total grounding of all past truths. Nor is the past only the past of things 
 
 organism that has died, a star that has ceased to exist, or any system that has undergone its end
 
-also genuinely had a past. Within CTGP, the past is what actually occurred during earlier present
+also genuinely had a past.
 
-stages of reality, regardless of whether the systems involved still exist; the currently existing
 
-universe has that past, without the earlier states themselves needing to coexist with it.
+
+Within CTGP, “the past” refers to what was the case — every event that occurred and every condition
+
+that obtained — at any earlier present, at any span or selection of earlier presents (such as a
+
+particular era), or at all earlier presents taken together, regardless of whether the systems
+
+involved still exist. The past as such does not exist and never did: each earlier present existed,
+
+but none existed as past. The past, then, is what the term “the past” refers to, not the term or
+
+concept itself. The term and the concept it expresses exist as abstractions that let language refer
+
+to what was the case; what they refer to does not exist, yet it is factual. The currently existing
+
+universe has that past, without the earlier states themselves needing to coexist with it, and its
+
+past-tensed properties, set out below, make truths about the past true whether or not any record of
+
+them remains.
+
+
+
+Formally, let T be any nonempty set of earlier stages, T ⊆ {σ′ : σ′ < σ}. The part of the past that
+
+T picks out is represented by
+
+
+
+        M_T(σ) = ⋃_{σ′ ∈ T} Σ_{σ′}
+
+
+
+T = {σ′} picks out a single earlier present; an interval T = [σ_1, σ_2] with σ_2 < σ picks out a
+
+span; any other choice of T picks out a selection; and T = {σ′ : σ′ < σ} picks out all earlier
+
+presents together, for which M_T(σ) = M(σ) (§6.1). A selection leaves stages out of what is referred
+
+to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ) is a representation,
+
+not an existing region: it represents what was the case at the stages in T, and what makes that true
+
+is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
 
 
 
@@ -245,57 +295,3 @@ CTGP distinguishes four separate concepts that are often conflated:
 
 
     (ii) Conservation of information. Information may persist in transformed or distributed forms
-
-    even when no localized or practically recoverable record remains. Questions regarding the
-
-    ultimate conservation of information depend upon the relevant physical domain and remain
-
-    distinct from questions of record formation.
-
-
-
-    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
-
-    correlations may cease to exist even while the physical constituents involved continue in
-
-    transformed states. CTGP identifies the loss of present existence with the cessation of the
-
-    earlier state itself, which may or may not involve a change in its specific organization, not
-
-    with any lapse in physical reality.
-
-
-
-    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
-
-    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
-
-    epistemic accessibility are distinct. Something may continue to exist in transformed or
-
-    distributed form while becoming effectively unrecoverable as a coherent record.
-
-
-
-Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
-
-vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
-
-and each present state arises from immediately preceding states through lawful temporal and
-
-generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
-
-abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
-
-generation. What ceases to exist is the earlier state itself, not necessarily the physical
-
-constituents or systems that were in that state; whether those persist depends on their own
-
-conditions of persistence.
-
-
-
-CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
-
-ceases to exist, even when successive stages produce a qualitatively identical state; the system
-
-whose state it was persists for as long as its conditions of persistence are satisfied, that is,

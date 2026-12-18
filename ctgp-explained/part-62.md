@@ -1,6 +1,88 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 62 of 64 (1,794 words)
+Part 62 of 64 (1,800 words)
+
+print('   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22')
+
+for side in (1.0, 1.5, 2.0, 2.5):
+
+    ok = 0
+
+    for _ in range(40000):
+
+        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))
+
+        ok += topo(relation(pts, dl)) is not None
+
+    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2
+
+    print('                                              %.1f   %.5f       %.5f'
+
+          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))
+
+lam_c, side = 0.4, 4.0
+
+nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0
+
+while nconf < 300:
+
+    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = rng.uniform(0.5, 1.2, size=n)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    orders = {tuple(topo(R, rng)) for _ in range(40)}
+
+    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
+
+    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
+
+    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
+
+    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
+
+print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
+
+      % (nconf, nev, next_))
+
+print('       max covariance difference between linear extensions %.1e' % worst)
+
+
+
+def realize(E):
+
+    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
+
+    T, Z = schur(E, output='real')
+
+    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
+
+    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
+
+    if b < 0:
+
+        b, uu, ww = -b, ww, uu
+
+    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
+
+    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
+
+    return cu, cw
+
+
+
+ncut = 140
+
+a = ladder(ncut)
 
 qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
 
@@ -385,81 +467,3 @@ def ordered_sums(pts, dl, scale, nn, eta):
                 dv = nodes[k][1][c:c + 512, None] - nodes[l][1][None, :]
 
                 later = np.cosh(eta) * (du + dv) - np.sinh(eta) * (dv - du) > 0
-
-                Ev = np.where(later, -(np.sign(du) + np.sign(dv)) / 4, 0.0)
-
-                T[k, l] += w[c:c + 512] @ Ev @ w
-
-    return T
-
-
-
-def coherent_states(alphas, nc):
-
-    C = np.zeros((len(alphas), nc), complex)
-
-    C[:, 0] = np.exp(-np.abs(alphas)**2 / 2)
-
-    for n in range(1, nc):
-
-        C[:, n] = C[:, n - 1] * alphas / np.sqrt(n)
-
-    return C
-
-
-
-dp, npg = 0.12, 81
-
-pg = (np.arange(npg) - npg // 2) * dp
-
-
-
-def pointer_states(cu, cw, M, sg, chirp):
-
-    """field vector for each pair of pointer momenta after the coupling U, pointers prepared
-
-    in Gaussians of widths sg, pre-chirped by exp(i M_kk p_k^2/2) if chirp"""
-
-    P = np.stack([a.ravel() for a in np.meshgrid(pg, pg, indexing='ij')], 1)
-
-    amp = np.prod((2 * sg**2 / np.pi)**0.25 * np.exp(-sg**2 * P**2), axis=1)
-
-    ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
-
-    alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
-
-    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
-
-
-
-def chi_pointer(F, n1, n2):
-
-    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
-
-    G = F.reshape(npg, npg, -1)
-
-    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
-
-    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
-
-    return np.sum(A.conj() * B) * dp * dp
-
-
-
-def chi_sequential(order, eigs, sg, s):
-
-    def ms(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-    return run_order(order, eigs, ms)
-
-
-
-shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
-
-sg = np.array([0.8, 0.9])
-
-res = {}

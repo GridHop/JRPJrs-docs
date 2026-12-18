@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 70 (1,792 words)
+Part 01 of 70 (1,791 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -202,23 +202,25 @@ causal structure, conservation laws, the observed matter-frame and CMB structure
 
 neutral framework for quantum reference frames, and quantum instruments. Layer 2 is the ontological
 
-interpretation: only the current generative stages exist, the past possesses causal but not
+interpretation: only the current generative stages exist; each earlier stage existed when it was
 
-ontological persistence, the future is genuinely ungenerated, and, distinctively in BCTGP, every
+present and does not persist, though its causal consequences persist within the present stages; the
 
-alternative the generative law admits at a transition is generated in its own branch domain. Layer 3
+future is genuinely ungenerated; and, distinctively in BCTGP, every alternative the generative law
 
-comprises physical hypotheses about how generation is realized: the form of the generation law, any
+admits at a transition is generated in its own branch domain. Layer 3 comprises physical hypotheses
 
-coupling it has to matter, and the collapse-type law that supplies branching events. Layer 1 is not
+about how generation is realized: the form of the generation law, any coupling it has to matter, and
 
-at issue. Layer 2 is argued on grounds of explanatory economy and coherence and carries the
+the collapse-type law that supplies branching events. Layer 1 is not at issue. Layer 2 is argued on
 
-structural empirical commitment that physical law be generable from the present. Layer 3 is where
+grounds of explanatory economy and coherence and carries the structural empirical commitment that
 
-physical hypotheses can fail, and §11 shows that one natural family of them does. Objections
+physical law be generable from the present. Layer 3 is where physical hypotheses can fail, and §11
 
-directed at one layer should not be taken to bear on another.
+shows that one natural family of them does. Objections directed at one layer should not be taken to
+
+bear on another.
 
 
 
@@ -321,5 +323,3 @@ CTGP begins from two distinct sources of friction. The first is the well-known t
 the mathematical convenience of four-dimensional spacetime descriptions and (ii) the phenomenology
 
 of temporal passage and the asymmetry between past and future. The second, and less often
-
-foregrounded, is the explanatory gap between block universe ontology and the very existence of

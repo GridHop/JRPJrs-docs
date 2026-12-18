@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 28 of 70 (1,788 words)
+Part 28 of 70 (1,798 words)
+
+(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard
+
+variational framework without altering the Einstein–matter dynamics, since λ = 0. Because the domain
+
+is held fixed during variation, the action also does not select the boundary of M(σ) or derive its
+
+advance; it implements constraints on a domain already specified. Which surface is present is fixed
+
+by cosmological time (§6.1), and that the present advances is CTGP's ontological posit (§7), not a
+
+consequence of the action. □
+
+
+
+Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
+
+isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
+
+generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
+
+the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
+
+present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
+
+
+
+Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
+
+defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
+
+
+
+Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
+
+action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
+
+hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for σ′ <
+
+σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism therefore
+
+represents reality stage-relatively, without modifying the field equations. This representation is
+
+not by itself inequivalent to a completed manifold: a block theorist may read each M(σ) as a region
+
+of a pre-existing spacetime. Whether the nested family represents a history generated stage by stage
 
 or a sequence of regions of a fixed whole is settled by an ontological assumption about the
 
@@ -239,67 +285,5 @@ representation rather than breakdown of temporal ordering itself. This avoids a 
 between “σ is fundamental as a smooth field everywhere” and “CTGP fails wherever classical GR
 
 fails.” □
-
-
-
-Proposition 17.19 (Bridge-Model Identifiability Conditions). Let q = Θ F(X) represent a candidate
-
-mapping from physiological state vector X to phenomenological proxy q. The mapping is empirically
-
-meaningful for CTGP’s psychophysical research program only if: (1) it generalizes to held-out
-
-subjects not used in fitting; (2) it remains predictive after nuisance regression controlling for
-
-arousal, task difficulty, medication status, and global signal; (3) it retains predictive power
-
-under causal perturbation (TMS, anesthesia, sleep-stage shifts, focal lesions); (4) nested model
-
-comparison suggests CTGP-style substrate-sensitive models outperform purely functional baselines;
-
-(5) a primary endpoint is pre-registered. These criteria convert the mapping problem from an
-
-unfalsifiable metaphysical claim into a testable research program. Note that identifiability in this
-
-strong sense is required for the psychophysical extension of Appendix D but is not a prerequisite
-
-for the core spacetime ontology of the main text, which stands on its own physics and philosophy-of-
-
-physics merits. □
-
-
-
-Definition 17.20 (Tense Semantics). Let W_σ denote the present world at stage σ, and for σ′ < σ let
-
-Had(σ′, φ) denote the primitive property *having been, at stage σ′, such that φ* (§5.2.1), where φ
-
-ranges over non-tensed propositions.
-
-
-
-    (a) *Truth condition.* “At σ′ it was the case that φ” is true at σ iff W_σ instantiates Had(σ′,
-
-    φ).
-
-
-
-    (b) *Accuracy condition.* For every σ′ < σ, W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
-
-
-
-    (c) *Representation.* M(σ) = ⋃_{σ′<σ} Σ_{σ′} is the formal representation of the history carried
-
-    by the present world’s past-tensed profile. For each σ′ < σ, the represented stage Σ_{σ′}
-
-    satisfies φ in M(σ) exactly when W_σ instantiates Had(σ′, φ).
-
-
-
-    (d) *Asymmetry.* W_σ instantiates no property grounded in a future stage, since no stage Σ_{σ″}
-
-    with σ″ > σ exists.
-
-
-
-Corollary 17.21 (Nesting). For σ < σ″, M(σ) ⊂ M(σ″).
 
 

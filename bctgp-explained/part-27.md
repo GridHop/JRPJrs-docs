@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 27 of 70 (1,794 words)
+Part 27 of 70 (1,789 words)
+
+within a light-crossing time of any structure, and their stable completions suppress every
+
+cosmological signature below observability. Second, no measurement can distinguish presentism from
+
+eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
+
+it stands.
+
+
+
+The costs of the view are explicit. It gives ontological significance to a foliation selected by the
+
+actual solution rather than by the laws; it applies only to globally hyperbolic spacetimes with
+
+regular cosmological time; it posits primitive past-tensed properties; it takes laws to govern
+
+rather than merely summarize; and it requires single-outcome realism in quantum theory within each
+
+branch domain. Cosmological time supplies the ordering of the present and general relativity its
+
+lawful succession, but becoming itself remains the posit that CTGP adds to both.
+
+
+
+BCTGP adds one postulate and one cost. Postulate 6 generates every alternative the law admits, each
+
+in its own branch domain, and the rest of CTGP holds within each domain under a single scope rule.
+
+The present of reality as a whole is the union of all domains’ stages at a common value of
+
+cosmological time; co-presence across domains is equality of cosmological time, made well defined by
+
+the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
+
+through branching as numerically distinct versions, each of which was the person on the shared
+
+stage. The added cost is that neither the alternative branch domains nor which successor continues
+
+each domain makes any difference to any record within any domain, so the branching thesis, like the
+
+presentist thesis itself, can be assessed only on explanatory grounds. Its open problems are those
+
+of single-domain CTGP on the collapse route, chiefly a relativistic generative law and the coupling
+
+of gravity to collapse, together with one of its own: a relativistic implementation of slice-wide
 
 branching with the sharing condition of Postulate 6(v).
 
@@ -257,49 +303,3 @@ constraint exactly, so that the condition follows from stationarity of the actio
 added separately; it does not by itself explain why that constraint, or that action, should be
 
 selected. The justification for the norm condition is geometric: cosmological time satisfies it
-
-(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard
-
-variational framework without altering the Einstein–matter dynamics, since λ = 0. Because the domain
-
-is held fixed during variation, the action also does not select the boundary of M(σ) or derive its
-
-advance; it implements constraints on a domain already specified. Which surface is present is fixed
-
-by cosmological time (§6.1), and that the present advances is CTGP's ontological posit (§7), not a
-
-consequence of the action. □
-
-
-
-Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
-
-isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
-
-generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
-
-the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
-
-present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
-
-
-
-Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
-
-defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
-
-
-
-Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
-
-action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
-
-hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for σ′ <
-
-σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism therefore
-
-represents reality stage-relatively, without modifying the field equations. This representation is
-
-not by itself inequivalent to a completed manifold: a block theorist may read each M(σ) as a region
-
-of a pre-existing spacetime. Whether the nested family represents a history generated stage by stage

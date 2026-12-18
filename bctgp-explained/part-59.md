@@ -1,6 +1,82 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 59 of 70 (1,795 words)
+Part 59 of 70 (1,796 words)
+
+    148, 443–468.
+
+
+
+Earman, J. (2008). Pruning some branches from “branching spacetimes.” In D. Dieks (Ed.), The
+
+    Ontology of Spacetime II. Elsevier.
+
+
+
+Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
+
+    der Wissenschaften.
+
+
+
+Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
+
+    New York Academy of Sciences, 1326, 26–41.
+
+
+
+Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
+
+    University Press.
+
+
+
+Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
+
+    International Journal of Theoretical Physics, 49, 988–1003.
+
+
+
+Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
+
+    cosmic microwave background. Physical Review D, 78, 083012.
+
+
+
+Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
+
+    29, 454–462.
+
+
+
+Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
+
+    Mathematical Physics, 378, 851–889.
+
+
+
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
+
+    11, 127–138.
+
+
+
+Gallois, A. (1998). Occasions of Identity: A Study in the Metaphysics of Persistence, Change, and
+
+    Sameness. Clarendon Press.
+
+
+
+Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
+
+    219–225.
+
+
+
+Gell-Mann, M., & Hartle, J. B. (1994). Equivalent sets of histories and multiple quasiclassical
+
+    realms. arXiv:gr-qc/9404013.
+
+
 
 Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
 
@@ -463,75 +539,5 @@ Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in 
 
 
 Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
-
-
-
-Tilloy, A., & Diósi, L. (2016). Sourcing semiclassical gravity from spontaneously localized quantum
-
-    matter. Physical Review D, 93, 024026.
-
-
-
-Tobar, G., Aspelmeyer, M., & Zych, M. (2026). Testing gravitationally-induced-entanglement with
-
-    massive particles and quantum clocks. arXiv:2611.08313.
-
-
-
-Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
-
-    fields. Progress of Theoretical Physics, 1, 27–42.
-
-
-
-Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
-
-    Bulletin, 215, 216–242.
-
-
-
-Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
-
-    Statistical Physics, 125, 821–840.
-
-
-
-Vaidman, L. (1998). On schizophrenic experiences of the neutron or why we should believe in the
-
-    many-worlds interpretation of quantum theory. International Studies in the Philosophy of
-
-    Science, 12(3), 245–261.
-
-
-
-Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
-
-    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
-
-
-
-Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
-
-    Physical Review Letters, 133, 080201.
-
-
-
-Wald, R. M. (1984). General Relativity. University of Chicago Press.
-
-
-
-Wald, R. M. (1994). Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics.
-
-    University of Chicago Press.
-
-
-
-Wallace, D. (2012). The Emergent Multiverse. Oxford University Press.
-
-
-
-Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in
-
-    Relativity, 17, 4.
 
 

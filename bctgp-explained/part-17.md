@@ -1,6 +1,78 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 70 (1,786 words)
+Part 17 of 70 (1,790 words)
+
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
+
+globally hyperbolic development of generic initial data is expected to admit no extension whose
+
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
+
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
+
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
+
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
+
+beyond the inner horizon is physically realized, although it does not by itself establish that no
+
+continuation is possible. These three anchors ground the three-option framework in established GR
+
+results.
+
+
+
+9.6 Emergent but Law-Selecting Structures
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
+
+activate effective physical constraints. This framing positions CTGP within emergent-law physics
+
+rather than metaphysics.
+
+
+
+The key idea is that certain large-scale physical structures — while not themselves fundamental —
+
+nonetheless select which effective laws govern the system. Consider the following canonical
+
+examples:
+
+
+
+Emergent structure               | Effective law selected
+
+---------------------------------+-------------------------------
+
+Fluid phase                      | Navier–Stokes equations
+
+Superconductivity (Cooper pairs) | London equations
+
+Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
+
+
+
+In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
+
+relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
+
+the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
+
+effective structure that constrains physical law at the relevant scale.
+
+
+
+CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
+
+may produce, through its large-scale dynamics:
+
+
+
+1. the CMB rest frame as the dynamically selected preferred frame;
 
 2. the σ ordering as the physically realized temporal ordering;
 
@@ -287,69 +359,3 @@ The earliest regime of the universe is governed by the minimal generative struct
 Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
 
 smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
-
-may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
-
-coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
-
-generative structure, not as a law that held unmodified from the initial singularity. This alignment
-
-places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
-
-emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
-
-without committing CTGP to any one of them.
-
-
-
-The following table formalizes the domain of validity for each ontological level and its associated
-
-formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
-
-the column “Status” specifies the ontological category per Postulate 5.
-
-
-
-Level                  | Description             | Status (per Postulate   | Formal domain
-
-                       |                         | 5)                      |
-
------------------------+-------------------------+-------------------------+------------------------
-
-σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
-
-                       | ordering parameter      |                         | geometric and emergent)
-
-
-
-Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
-
-                       | generative stages       | hybrid                  | representation valid
-
-                       |                         |                         | only post-emergence
-
-
-
-General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
-
-(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
-
-
-
-QFT                    | Relativistic quantum    | Effective               | Emergent geometric
-
-                       | field dynamics          |                         | regime only
-
-
-
-Thermodynamics         | Statistical             | Emergent                | After sufficient
-
-                       | regularities from       |                         | decoherence and coarse-
-
-                       | coarse-graining         |                         | graining
-
-
-
-The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
-
-present and active at all stages, while every other level of law acquires its formal machinery only

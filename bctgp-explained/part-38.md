@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 70 (1,795 words)
+Part 38 of 70 (1,797 words)
+
+Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
+
+precision arithmetic. The script, its output, the software versions, and the random seeds are in
+
+Appendix B.
+
+
+
+Check                                          | Status      | Result
+
+-----------------------------------------------+-------------+--------------------------------------
+
+R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
+
+V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
+
+Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
+
+Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
+
+V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
+
+Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
+
+Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
+
+States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
+
+Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
+
+Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
+
+Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
+
+Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
+
+Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
+
+Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
 
 Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
 
@@ -275,35 +315,3 @@ event proposition Had(s, k) with s > 0; (a) the event propositions are finitely 
 times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
 
 none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
-
-record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
-
-proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if t
-
-≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t), then
-
-ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
-
-
-
-Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
-
-admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
-
-anything else. For nesting, the factorization in the proof of Proposition 9.9 gives p_{t′}(ω′) =
-
-p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t. Restriction preserves
-
-the event propositions with times up to t and the states at all times before t, so every element of
-
-L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the state proposition at
-
-time t, which is why the inclusion can be strict. □
-
-
-
-Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
-
-S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
-
-in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those

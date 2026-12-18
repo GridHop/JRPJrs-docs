@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 45 of 64 (1,782 words)
+Part 45 of 64 (1,786 words)
+
+    linear extension of the causal order; in particular, in a quasi-free state, the law of the
+
+    readings is the law Q_ξ of Theorem 13.21. If the configuration is not admissible, Γ_{kl} and
+
+    Γ_{lk} can both be nonzero, and the law of part (b) then differs in general from the law of the
+
+    collapses applied in order of their centers.
+
+
+
+    (e) *No signaling without an ordering rule.* For a set S of pointers, let S⁻ be the set of
+
+    pointers whose regions meet the causal past of some O_k with k ∈ S. The joint law of the
+
+    readings in S depends only on the values ω(W(g)) for g in the span of the h_k with k ∈ S, and on
+
+    the smearings and states of the pointers in S and in S⁻. It is therefore unchanged by adding,
+
+    removing, re-preparing, or reading any further pointer, or by coupling the field to a classical
+
+    source, which acts as a kick, provided that its region does not meet the causal past of any O_k
+
+    with k ∈ S, in particular when that region is causally separated from all of them. This holds
+
+    for every configuration, admissible or not, including Sorkin’s. Part (e) concerns the modeled
+
+    operations, namely gapless pointers and classical sources. It is not a statement about arbitrary
+
+    interventions, such as operations involving interacting matter, probes with internal dynamics,
+
+    or measurements that such pointers do not realize.
+
+
+
+    (f) *A law of records for infinite configurations.* Let the centers form the Poisson process of
+
+    Candidate extension 13.27, with the smearings of its item (ii) and pre-chirped pointers of width
+
+    σ, on any FLRW spacetime of that class, whether its spatial sections are closed, flat, or open,
+
+    and let ω be quasi-free. Almost surely S⁻ is finite for every finite set S of centers, and there
+
+    is a unique probability law on the readings of all centers whose marginal on every finite set S
 
     is the law of part (b) for the configuration S ∪ S⁻. Averaged over the Poisson process, it gives
 
@@ -181,53 +225,3 @@ them almost surely. □
 
 
 Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
-
-commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
-
-overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
-
-Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
-
-sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
-
-rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
-
-10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
-
-function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
-
-regions in which one meets the causal future of the other but not conversely, the pointer law equals
-
-that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
-
-the pointer law differs from the law of collapses in center-time order: the variances of the two
-
-readings are larger by 0.0011 and 0.0537.
-
-
-
-Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
-
-local coupling densities. It does not derive that the readings have definite values. The coupled
-
-propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
-
-pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
-
-collapse reading of the construction therefore needs, in addition, a primitive single-outcome
-
-postulate for the pointers.
-
-
-
-    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
-
-    y has the Born-rule probability density of q_k in the present state of the field and the
-
-    pointers, conditioned on the readings already made, and the event replaces that state by the
-
-    normalized conditional state, given y, of the field and the other pointers, together with the
-
-    record y.
-
-

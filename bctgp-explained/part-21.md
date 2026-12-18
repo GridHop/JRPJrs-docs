@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 70 (1,799 words)
+Part 21 of 70 (1,795 words)
+
+12. Empirical Standing of the Ontology
+
+----------------------------------------------------------------------------------------------------
+
+
+
+This section states precisely what observation can and cannot establish about CTGP’s ontology. The
+
+results are general: they apply to any presentist reading of physics, not only to CTGP.
+
+
+
+12.1 Observational Equivalence
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
+
+(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
+
+g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
+
+quantity *observable* if it is a function of the physical records present to an observer at the
+
+stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
+
+Then every observable has the same probability distribution under P and under E, and no experiment
+
+can discriminate between them.
+
+
+
+Proof. An observation is a physical process, and its outcome is a function of the records present at
+
+the stage where it occurs. Both readings assign the same admissible histories and the same measure
+
+μ, and hence the same distribution of present records at every stage, so each observable has the
+
+same distribution — the pushforward of μ — under both. □
+
+
+
+Remark (what is observed). Every observation available to an observer is an observation of present
+
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
+
+information about an earlier state, but information about another time is not the existence of that
+
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
+
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
 
 existing past state is not there to be observed; the notion of observing one is incoherent within
 
@@ -261,55 +315,3 @@ see Gottesman and Preskill 2004), would therefore count against CTGP only if its
 physical requirements could not be accommodated by an adequate forward-generative account.
 
 
-
-In classical stochastic models, conditioning on a later event of nonzero probability can yield a
-
-forward law for a specified experimental arrangement. However, reproducing the predictions for each
-
-fixed arrangement does not necessarily establish a single forward-generative account valid across
-
-freely chosen later interventions. The relevant empirical question is whether the statistics of
-
-earlier outcomes in unselected experiments depend on those later interventions, after accounting for
-
-common causes and ordinary post-selection. Such dependence, if established as a genuine physical
-
-effect rather than a selection artifact, would be the interventionist retrocausal dependence of
-
-§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
-
-across admissible interventions requires separate analysis.
-
-
-
-A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
-
-would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
-
-hole evaporation through ordinary initial-value dynamics would count as a survived risk.
-
-
-
-12.3 Refuting Observations and Preferred-Frame Tests
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Two kinds of observation would count directly against the ontology: a confirmed physically realized
-
-closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
-
-do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
-
-in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
-
-retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
-
-standard. Either would contradict the requirement that each present be generated from its past alone
-
-(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
-
-ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
-
-delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations

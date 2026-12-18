@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 70 (1,798 words)
+Part 65 of 70 (1,800 words)
+
+dN = record_dist(JA @ phiA0, W, F, n)
+
+maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
+
+maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
+
+maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
+
+print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
+
+      f"max |p_A-p_neutral| = {maxdpN:.2e}")
+
+print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
+
+      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
+
+
+
+# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
+
+dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
+
+tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
+
+print(f"5. naive same-form frame-B rule: total-variation distance "
+
+      f"from correct record measure = {tv:.3f}")
+
+
+
+# non-injectivity: same present state, different histories (sharp flashes, no hopping)
+
+Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+Wd = red(expm(-1j*tau*Hd), JA)
+
+Fs = {k: red(K, JA) for k, K in kraus(0).items()}
+
+def run(psi, hist):
+
+    for k in hist:
+
+        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
+
+    return psi
+
+h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
+
+s1, s2 = run(phiA0, h1), run(phiA0, h2)
+
+print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
+
+
+
+# frame-relative product state becomes entangled in the other frame
 
 def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
 
@@ -425,53 +481,3 @@ for oI in itertools.product((0, 1), repeat=len(I_ideal)):
              if tuple(o[x] for x in I_ideal) == oI)
 
     devI = max(devI, abs(pI - pm))
-
-print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
-
-      f"max diff = {devI:.1e}")
-
-# counterexample: two 'spacelike' slots acting on overlapping qubits
-
-where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
-
-o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
-
-j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
-
-tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
-
-print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
-
-
-
-# ---- 15. equal ensembles, different realized-history measures (two unravellings)
-
-plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
-
-I1 = [np.diag([1, 0]), np.diag([0, 1])]
-
-I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
-
-Xm = [np.outer(plus, plus), np.outer(minus, minus)]
-
-rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
-
-rho = rho @ rho.conj().T; rho /= np.trace(rho)
-
-ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
-
-same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
-
-def jd(I):
-
-    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
-
-J1, J2 = jd(I1), jd(I2)
-
-def mi(Jm):
-
-    pa, pb = Jm.sum(1), Jm.sum(0)
-
-    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
-
-               if Jm[i, j] > 1e-15)

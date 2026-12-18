@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 70 (1,785 words)
+Part 60 of 70 (1,795 words)
+
+Tilloy, A., & Diósi, L. (2016). Sourcing semiclassical gravity from spontaneously localized quantum
+
+    matter. Physical Review D, 93, 024026.
+
+
+
+Tobar, G., Aspelmeyer, M., & Zych, M. (2026). Testing gravitationally-induced-entanglement with
+
+    massive particles and quantum clocks. arXiv:2611.08313.
+
+
+
+Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
+
+    fields. Progress of Theoretical Physics, 1, 27–42.
+
+
+
+Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
+
+    Bulletin, 215, 216–242.
+
+
+
+Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
+
+    Statistical Physics, 125, 821–840.
+
+
+
+Vaidman, L. (1998). On schizophrenic experiences of the neutron or why we should believe in the
+
+    many-worlds interpretation of quantum theory. International Studies in the Philosophy of
+
+    Science, 12(3), 245–261.
+
+
+
+Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
+
+    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
+
+
+
+Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
+
+    Physical Review Letters, 133, 080201.
+
+
+
+Wald, R. M. (1984). General Relativity. University of Chicago Press.
+
+
+
+Wald, R. M. (1994). Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics.
+
+    University of Chicago Press.
+
+
+
+Wallace, D. (2012). The Emergent Multiverse. Oxford University Press.
+
+
+
+Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in
+
+    Relativity, 17, 4.
+
+
 
 Wilson, A. (2020). The Nature of Contingency: Quantum Physics as Modal Realism. Oxford University
 
@@ -389,45 +459,3 @@ commitment through which the ontology remains exposed to evidence.
 
 
 Branching adds two vulnerabilities and inherits the rest. The first is that Postulate 6 is
-
-empirically idle: neither the alternative branch domains nor which successor continues each domain
-
-makes any difference to any record within any domain (Corollary 17.32; §12.6), so the branching
-
-thesis cannot be confirmed or refuted by observation at fixed physics and stands or falls on
-
-explanatory grounds, as the presentist thesis does. The second is that BCTGP’s expectations for
-
-records rest on the Weight Principle (§12.6), a norm connecting branch weight to credence that is
-
-adopted rather than derived; proportions of domains by count would contradict observed Born
-
-frequencies (Proposition 17.37). BCTGP inherits the exposure of the collapse-type generative law to
-
-experiment (§12.6) and the open coupling of gravity to collapse (§10.6). Its distinctive structural
-
-requirements, slice-wide branching on regular level sets of cosmological time and the sharing
-
-condition of Postulate 6(v), are stated for the instrument networks of Part IX but have no complete
-
-relativistic realization.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix D. CTGP and Conscious Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The relationship between CTGP's temporal ontology and the philosophy of mind is among the
-
-framework's most distinctive contributions. This appendix develops the connection systematically.
-
-
-
-Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
-
-separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,

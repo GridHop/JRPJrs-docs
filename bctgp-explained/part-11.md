@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 70 (1,795 words)
+Part 11 of 70 (1,798 words)
+
+structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
+
+require strict determinism; it requires only that present reality emerges from prior generated
+
+reality through lawful physical processes, and that no confirmed observation presently requires the
+
+existence of causal influence entirely disconnected from the dynamics of physical states.
+
+
+
+CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
+
+determining cause while still requiring a pre-existing physical framework, lawful constraints, and
+
+generated domain within which the event occurs. No confirmed observation presently requires the
+
+existence of events that occur independently of all prerequisite physical structure.
+
+
+
+Retrocausality is a speculative interpretive option rather than a settled feature of quantum
+
+physics, and it would conflict with CTGP’s postulate that the future is ontologically absent; CTGP
+
+does not require it. Singularities — black hole interiors and the Big Bang — mark the breakdown of
+
+the smooth continuum description, not the breakdown of causal ordering itself.
+
+
+
+One assumption deserves explicit statement. CTGP’s primitive ordering is definite: of two causally
+
+related stages, one precedes the other. Quantum processes with indefinite causal order, such as the
+
+quantum switch (Chiribella et al. 2013), which has been realized in photonic experiments (Procopio
+
+et al. 2015), superpose the order in which operations act on a target system. Their effective
+
+operations are causally nonseparable: they cannot be represented as a classical mixture of fixed
+
+operation orders. This does not by itself show that the underlying interactions lack definite causal
+
+relations; in fixed-spacetime implementations, a suitably fine-grained description has a definite
 
 acyclic causal order (Vilasini and Renner 2024). A definite causal structure is not, however, a
 
@@ -281,43 +325,3 @@ Proper time τ along a worldline is a derived scalar fixed by the metric and the
 vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
 
 content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
-
-they are constructed from the stress-energy tensor and thermodynamic state variables, track the
-
-causal direction of physical processes, and do not add new fields to the theory. York time in
-
-canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
-
-certain foliations — provides perhaps the closest structural analog: it is extracted from the
-
-existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
-
-without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
-
-physically calibrated member of the class of time functions that every globally hyperbolic spacetime
-
-possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
-
-and smooth wherever τ is differentiable.
-
-
-
-The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
-
-formalism. A new field modifies GR by adding independent degrees of freedom whose dynamics can
-
-diverge from those of the Einstein–matter system; scalar–tensor theories (Brans–Dicke), f(R)
-
-gravity, and quintessence models all do this. σ does not: it is fixed by the metric through
-
-cosmological time, and with λ = 0 the constraint sector carries no stress-energy. CTGP’s ontological
-
-claim — that σ indexes genuine spacetime generation — is interpretive, not dynamical. The physics is
-
-unmodified; the ontological reading of the physics is what CTGP proposes.
-
-
-
-In summary, with λ = 0 (§6.9) the continuum generation parameter introduces no new propagating
-
-degrees of freedom and modifies no gravitational dynamics. Physical hypotheses that would give σ

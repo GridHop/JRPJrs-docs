@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 26 of 70 (1,794 words)
+Part 26 of 70 (1,797 words)
+
+physically instantiated, their occurrence belongs to the physical reality that exists at the
+
+corresponding generative stage, so the experiences occurring now belong to the currently generated
+
+state. Earlier conscious experiences genuinely occurred when their respective stages were present,
+
+but those earlier experiential states no longer exist as currently occurring experiences. The
+
+systems that underwent them may still exist, since a system can persist while its earlier states do
+
+not (§5.2.2), and present conscious systems may bear physical records and other consequences of
+
+earlier experiences without those earlier experiences themselves remaining instantiated. The past is
+
+therefore what actually occurred during earlier stages, not a collection of experiences that must
+
+still exist for their occurrence to remain true, and that an experience occurred does not depend on
+
+whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
+
+temporal ontology together with the physical instantiation of the experiences concerned. It does not
+
+depend on settling whether nonphysical forms of consciousness are possible, and it does not by
+
+itself establish that every possible experience is physical. This connects physics and phenomenology
+
+in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
+
+frameworks describe how causal structure grows, while CTGP also specifies where, within that
+
+structure, physically instantiated experience occurs. It does not explain why physically
+
+instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
+
+framework solves neither the hard problem nor the mapping problem, and the core ontology does not
+
+depend on it.
+
+
+
+The connection between the growth edge and the experiential edge is not a separate postulate layered
+
+onto the physics but a consequence of what the growth edge is. In CTGP, the present hypersurface Σ_σ
+
+is distinguished from all past hypersurfaces by a single structural fact: it is the only stratum at
 
 which causal dynamics are actively instantiated rather than recorded. Past hypersurfaces are
 
@@ -289,49 +335,3 @@ inaccessible, and no retrocausal influences are required or predicted by the fra
 Two results of the paper deserve emphasis because they are negative. First, the rate of generation
 
 cannot be tied to local matter density: such laws break the alignment of the present with matter
-
-within a light-crossing time of any structure, and their stable completions suppress every
-
-cosmological signature below observability. Second, no measurement can distinguish presentism from
-
-eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
-
-it stands.
-
-
-
-The costs of the view are explicit. It gives ontological significance to a foliation selected by the
-
-actual solution rather than by the laws; it applies only to globally hyperbolic spacetimes with
-
-regular cosmological time; it posits primitive past-tensed properties; it takes laws to govern
-
-rather than merely summarize; and it requires single-outcome realism in quantum theory within each
-
-branch domain. Cosmological time supplies the ordering of the present and general relativity its
-
-lawful succession, but becoming itself remains the posit that CTGP adds to both.
-
-
-
-BCTGP adds one postulate and one cost. Postulate 6 generates every alternative the law admits, each
-
-in its own branch domain, and the rest of CTGP holds within each domain under a single scope rule.
-
-The present of reality as a whole is the union of all domains’ stages at a common value of
-
-cosmological time; co-presence across domains is equality of cosmological time, made well defined by
-
-the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
-
-through branching as numerically distinct versions, each of which was the person on the shared
-
-stage. The added cost is that neither the alternative branch domains nor which successor continues
-
-each domain makes any difference to any record within any domain, so the branching thesis, like the
-
-presentist thesis itself, can be assessed only on explanatory grounds. Its open problems are those
-
-of single-domain CTGP on the collapse route, chiefly a relativistic generative law and the coupling
-
-of gravity to collapse, together with one of its own: a relativistic implementation of slice-wide

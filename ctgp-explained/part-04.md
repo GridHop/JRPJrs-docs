@@ -1,6 +1,14 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 64 (1,792 words)
+Part 04 of 64 (1,795 words)
+
+structure and the phenomenological constraint — to prefer its generative reading over the static
+
+one.
+
+
+
+The point can be put more sharply. Einstein’s field equations are local relations between geometry
 
 and matter: wherever there is spacetime, they constrain how its curvature is related to its matter
 
@@ -289,7 +297,3 @@ to the physical state.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
-
-universe no longer exist as independent regions of spacetime, the physical consequences of those

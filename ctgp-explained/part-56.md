@@ -1,6 +1,66 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 64 (1,794 words)
+Part 56 of 64 (1,788 words)
+
+permit. Differently constituted systems therefore differ in their participatory capacities — in what
+
+they can receive, register, and enter into — and their experiential ranges, including the scope,
+
+integration, persistence, and contents of awareness, are correspondingly not identical. These
+
+constraints are specifiable in physical terms, whereas experiential range is not; the former
+
+constrains the latter without determining or revealing it. The criterion asserts the non-identity of
+
+ranges; it does not specify the content of any range, and it does not hold that experience is
+
+available only to non-digital substrates. The third concerns realization: within a shared
+
+experiential category, each experiencer instantiates that experience in a way particular to itself —
+
+a point holding between any two experiencers and implying nothing about substrate in particular.
+
+
+
+D.5 Substrate-Sensitivity and the Mapping Problem
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
+
+necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
+
+substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
+
+and causally continues information — shape the character of experience. This is the mapping problem,
+
+explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
+
+instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
+
+quale mapping. That mapping requires additional theoretical work.
+
+
+
+Three bridge principle options are available:
+
+
+
+• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
+
+  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
+
+  CTGP's temporal ontology.
+
+• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
+
+  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
+
+  successor theory provides the specific mapping.
+
+• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
 
   present-slice structure constrains — into macro-experiential properties. CTGP's physically
 
@@ -369,71 +429,3 @@ unrecoverable. SN1987A is a case in which several stayed organized and mutually 
 Stated carefully, the metaphor says this: the present carries forward organized consequences from
 
 which earlier stages can be reconstructed, because the transformations were lawful and partially
-
-information-preserving. The universe does not keep books. The universe is the current page, written
-
-by the previous page, with the previous page gone.
-
-
-
-E.5 Co-presence: What Is Entailed and What Is Selected
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
-
-one of which is contested.
-
-
-
-E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
-
-
-
-If the collapse was generated at all, the stage it belonged to was generated — and generation is not
-
-selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
-
-collapse to have been real while our own concurrent existence was somehow in abeyance, which is
-
-incoherent rather than merely unsupported.
-
-
-
-The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
-
-then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
-
-the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
-
-lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
-
-hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
-
-still being carried forward — so its reality is independently attested, not inferred from the
-
-supernova.
-
-
-
-This follows from Postulate 1 together with the reality of the event. It does not require the
-
-supernova’s light, and it is not something the light could have established.
-
-
-
-E.5.2 Which Earth-Stage It Was Requires the Foliation
-
-
-
-What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
-
-cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
-
-pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
-
-subtraction, and the subtraction requires a slicing.
-
-

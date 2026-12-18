@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 70 (1,792 words)
+Part 12 of 70 (1,788 words)
+
+they are constructed from the stress-energy tensor and thermodynamic state variables, track the
+
+causal direction of physical processes, and do not add new fields to the theory. York time in
+
+canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
+
+certain foliations — provides perhaps the closest structural analog: it is extracted from the
+
+existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
+
+without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
+
+physically calibrated member of the class of time functions that every globally hyperbolic spacetime
+
+possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
+
+and smooth wherever τ is differentiable.
+
+
+
+The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
+
+formalism. A new field modifies GR by adding independent degrees of freedom whose dynamics can
+
+diverge from those of the Einstein–matter system; scalar–tensor theories (Brans–Dicke), f(R)
+
+gravity, and quintessence models all do this. σ does not: it is fixed by the metric through
+
+cosmological time, and with λ = 0 the constraint sector carries no stress-energy. CTGP’s ontological
+
+claim — that σ indexes genuine spacetime generation — is interpretive, not dynamical. The physics is
+
+unmodified; the ontological reading of the physics is what CTGP proposes.
+
+
+
+In summary, with λ = 0 (§6.9) the continuum generation parameter introduces no new propagating
+
+degrees of freedom and modifies no gravitational dynamics. Physical hypotheses that would give σ
 
 dynamics of its own — density-dependent generation rates and soft completions of the norm condition
 
@@ -281,53 +321,3 @@ aligned with matter.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
-
-this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
-
-understood as successive generative stages of the causal ordering:
-
-
-
-        Σ_σ → Σ_{σ+Δσ}
-
-
-
-Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
-
-data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
-
-same region, which leaves the development, and therefore which events are co-present, unchanged
-
-(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
-
-lived flow of time tracks.
-
-
-
-[FIGURE: Figure 3]
-
-  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
-
-  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
-
-  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
-
-  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
-
-
-
-6.13 The Branching Generated Domain
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Under Postulate 6 the generated domain of §6.1 is indexed by branch domain as well as by stage.
-
-Label each branch domain b by the finite sequence of branching events that separate it from the root
-
-domain, the domain that contains the earliest stages; the root has the empty label. The lineage of b
-
-is the chain of domains from the root to b, each the parent of the next. Write Σ_{σ,b} for the stage

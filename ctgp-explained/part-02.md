@@ -1,6 +1,8 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 64 (1,796 words)
+Part 02 of 64 (1,797 words)
+
+CTGP articulates this reading precisely and suggests that it satisfies all local relativistic
 
 constraints while sustaining an open-future ontology.
 
@@ -329,5 +331,3 @@ ontologically real. That is the philosophical disagreement at issue.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-CTGP's generative ontology provides the required apparatus. Reality advances as a continuously

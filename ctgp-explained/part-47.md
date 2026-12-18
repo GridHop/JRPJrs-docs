@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 47 of 64 (1,793 words)
+Part 47 of 64 (1,794 words)
+
+through the smearings. None of these effects has yet been turned into an operational prediction for
+
+an apparatus; any that become observable must respect the experimental bounds on collapse effects
+
+(Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell 2011), whereas a fully
+
+covariant model predicts no such frame dependence. In localization, both leave open how matter,
+
+rather than a field amplitude, is localized (L2, D7).
+
+
+
+Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
+
+collapse law, and the generative foliation would become empirically accessible in principle. In the
+
+gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
+
+whose consequences become testable once its predicted preferred-frame effects are turned into
+
+operational predictions. It is recorded here as a candidate, with its law, its variants, and its
+
+predicted signatures stated, and it is not adopted.
+
+
+
+Q13.12 Candidate Relativistic Realizations
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
+
+as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
+
+fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
+
+hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
+
+frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
+
+continuous generative present can contain a locally finite set of discrete flash events, so discrete
+
+flashes do not imply discrete ontological time. The open questions are whether the flash law can be
+
+represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
+
+instantiated present state on each, and whether the construction extends to interacting fields,
+
+particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
+
+quantum field theory is a much harder target than a non-interacting model.
+
+
+
+Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
 
 triggered by specified couplings. A spontaneous relativistic model would replace them by events
 
@@ -297,45 +355,3 @@ Part VI whose physical state includes one or more clock subsystems.
     have total probability below 10⁻⁸, so any comparison convention that agrees with this one on
 
     displacements of fewer than eight sites gives the same values to that accuracy. The values do
-
-    depend on the preparation and recording procedure: a clock not recorded at the first event, an
-
-    unsharp recording, or a comparison across more than one transition gives different values.
-
-
-
-Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present
-
-state as input; the choice of a subsystem as clock for purposes of description is not an input to
-
-the law. If a clock interacts with the system, event probabilities depend on the clock’s physical
-
-state, but that is a dependence on the present physical state, not on the choice of description. (b)
-
-and (c) follow from the definitions. (d) The first recording projects the clock onto a position
-
-eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated
-
-propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on
-
-the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the
-
-ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all
-
-displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)
-
-with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice
-
-values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives
-
-Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0
-
-gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site
-
-propagator. The computation is item 16 of Appendix B. □
-
-
-
-Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
-
-model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that

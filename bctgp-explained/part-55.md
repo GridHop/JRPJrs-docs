@@ -2,6 +2,34 @@
 
 Part 55 of 70 (1,800 words)
 
+with Δ ∈ I satisfies t_A ≥ s*, and the same computation gives the second. The O_j are projections
+
+that commute because the E_j do, and they preserve H_{phys}^I because they act pointwise in Δ.
+
+Probabilities agree because the reductions are unitary. (d) Each O_j acts pointwise in Δ, so ‖Π_j
+
+O_j^{(αⱼ)} Ψ‖² = ∫ ‖Π_j O_j^{(αⱼ)}(Δ) χ(Δ)‖² dΔ. (e) The probability is ⟨χ, 𝒰*† F_+ 𝒰* χ⟩ = ‖F_+ 𝒰*
+
+χ‖², in which the propagator 𝒰* is applied once, to the initial data χ = f_+ ⊗ ψ. By construction
+
+𝒰*χ = (f(· − δ_1) W_{1ψ} + f(· − δ_2) W_{2ψ})/√2, so F_+ 𝒰*χ = f_+ ⊗ (W_{1ψ} + W_{2ψ})/2, whose
+
+squared norm is ½(1 + Re⟨W_{1ψ}, W_{2ψ}⟩). Since H_S = 0, U_Δ(s) = U_Δ(s*) for s ≥ s*, so at late
+
+readings R_A(τ) and R_B(τ′) differ from 𝒰* only by relabeling the offset as a reading of the other
+
+clock, which gives the stated forms. For a mixture, each branch has overlap ½ with f_+. □
+
+
+
+Proposition 14.5 proves clock-neutral equivalence for a specified family of instruments, late-record
+
+projective measurements built from commuting projections, together with the offset-coherent
+
+projection of part (e), in an ideal two-clock constrained model. It is the ideal-clock case of
+
+Conjecture 14.4 for this family only. It does not establish equivalence for arbitrary clock-neutral
+
 instruments, for events that occur while interactions are active, or for an indefinitely extended
 
 succession of physically generated records, and it is not a general solution of temporal-QRF
@@ -305,69 +333,3 @@ A candidate quantum-gravity theory would have to answer five questions affirmati
     ordering dynamics must avoid experimentally excluded effects.
 
 
-
-The classical-limit requirement can be written schematically as 𝒬_{CTGP} → (M, g, Σ_{Tg}) in the
-
-appropriate semiclassical limit, where 𝒬_{CTGP} denotes a hypothetical completed quantum-generative
-
-theory. The arrow represents a research objective, not an existing derivation.
-
-
-
-Q15.4 What Would, and What Would Not, Rule Out Compatibility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following would be genuinely problematic for CTGP:
-
-
-
-    (R1) a fundamental theory that requires independent final boundary conditions which cannot be
-
-    replaced by legitimate present-state dynamics;
-
-
-
-    (R2) a theory in which no invariant notion of realized physical history can be defined;
-
-
-
-    (R3) a quantum-gravity framework whose physical predictions necessarily depend on mutually
-
-    incompatible fundamental generative orderings;
-
-
-
-    (R4) a demonstrated impossibility of recovering CTGP’s classical cosmic-time structure in the
-
-    domain where CTGP claims to apply.
-
-
-
-By contrast, indefinite causal order, timeless constraint equations, and quantum superpositions of
-
-geometries are not by themselves sufficient to establish any of these conclusions. They are reasons
-
-to investigate, not refutations.
-
-
-
-Q15.5 First Test Problems
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three finite problems would test the quantum-gravity conditions without attempting a complete
-
-theory. Each is a target, not a result.
-
-
-
-    (G1) *Label-invariant realized causal-set histories.* Define a stochastic growth law on labeled
-
-    causal sets, in which each step adds one element to the future of some of the existing ones,
-
-    with a quantum-instrument version in which operations at unrelated elements commute. Impose a

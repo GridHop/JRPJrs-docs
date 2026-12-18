@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 30 of 70 (1,794 words)
+Part 30 of 70 (1,800 words)
+
+state Ψ_{σ₀} on the root, the only domain present at σ₀, the map that sends each domain present at
+
+σ_n to the sequence of transition events along its lineage is a bijection from 𝔅(σ_n) onto ℋ_n
+
+(Definition Q4.7).
+
+
+
+Proof. By induction on n. At σ₀ the root is the only domain, and ℋ_0 contains only the empty
+
+history. Suppose the claim holds at σ_n, and let b be the domain present at σ_n with history ω. At
+
+the transition to σ_{n+1}, b generates one successor for each k with Pr(k | Ψ_n(ω)) > 0 (Proposition
+
+17.30): the main-line event continues b, and each other event founds a new domain. The lineage
+
+histories of these successors are the sequences ωk, each obtained once, and they are exactly the
+
+elements of ℋ_{n+1} that extend ω. Distinct histories have disjoint sets of extensions, so the map
+
+at σ_{n+1} is again a bijection. □
+
+
+
+Definition 17.35 (Branch weight). In the setting of Proposition 17.34, the branch weight of a domain
+
+b present at σ_n is w(b) = Pr(ω_b | Ψ_{σ₀}), where ω_b is the sequence of transition events along
+
+b’s lineage. For a set A of domains present at σ_n, w(A) = Σ_{b ∈ A} w(b).
+
+
+
+Proposition 17.36 (Properties of branch weight). In the setting of Proposition 17.34: (i) w(𝔅(σ_n))
+
+= 1 for every n. (ii) If b is present at σ_n, the domains present at σ_{n+1} whose lineages contain
+
+b’s stage at σ_n have total weight w(b), and the one among them whose last event is k has weight
+
+w(b) Pr(k | Ψ_n(ω_b)). (iii) For every past-tensed proposition φ concerning stages up to σ_m, the
+
+weight of the domains present at σ_n in which φ holds is the same for every n ≥ m and equals the
 
 single-domain CTGP probability that φ holds. (iv) For every set R ⊆ ℋ_n, the weight of the domains
 
@@ -279,69 +321,3 @@ primitive past-tensed properties: the present world has the property *having bee
 that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique factual past within
 
 each branch domain, CTGP requires single-outcome realism in quantum theory, which excludes the
-
-standard Everettian ontology, and it rejects relational interpretations on which facts are relative
-
-to observers (Parts I–IV, §10.1).
-
-
-
-Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-
-
-Ruiz & Brukner 2019; Vanrietvelde, Höhn, Giacomini & Castro-Ruiz 2020; de la Hamette & Galley 2020),
-
-there is no external classical reference frame: a physical system is described relative to another
-
-quantum system. A system in a definite position relative to one frame can be in a superposition, and
-
-entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?
-
-If two frames describe the present differently, what makes them descriptions of one present and one
-
-history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has
-
-many frame-relative descriptions?
-
-
-
-A prior analysis of these questions proposed the schematic representation
-
-
-
-        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
-
-
-
-in which S_σ is the present physical state governing successor-state generation, L_σ is the present
-
-world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
-
-represents the truths newly acquired about what occurred during the transition. It drew a key
-
-distinction: CTGP’s unique factual history in each branch domain must be grounded in the chosen
-
-single-outcome quantum ontology, and L represents truths about the history actually generated rather
-
-than serving as an independent mechanism that determines which history occurs. It identified four
-
-tasks:
-
-
-
-    (T1) Which propositions are determinate under the chosen quantum ontology.
-
-
-
-    (T2) How corresponding physical facts are identified across quantum reference frames.
-
-
-
-    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.
-
-
-
-    (T4) How Lucretian past-tensed properties relate to the physical quantum state without
-
-    introducing unjustified dynamical assumptions.
-
-

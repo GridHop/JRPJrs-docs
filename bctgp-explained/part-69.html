@@ -1,4 +1,30 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 69 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 69 of 70 · 1,799 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-69.md">Raw Markdown</a><a href="part-68.html">Previous part</a><a href="part-70.html">Next part</a></nav><main class="source"><div>    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 69 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 69 of 70 · 1,792 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-69.md">Raw Markdown</a><a href="part-68.html">Previous part</a><a href="part-70.html">Next part</a></nav><main class="source"><div>rho[0, 0] = 1</div>
+<div>A2 = cu[1] * qo + cw[1] * po</div>
+<div>rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])</div>
+<div>var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real</div>
+<div>var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real</div>
+<div>print(&#x27;   (e) overlapping pair, E(h1, h2) = %.6f:&#x27; % E[0, 1])</div>
+<div>print(&#x27;       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f&#x27;</div>
+<div>      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))</div>
+<div>l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)</div>
+<div>print(&#x27;       binned joint laws for the two orders: total-variation distance %.4f&#x27;</div>
+<div>      % (0.5 * np.abs(l12 - l21).sum()))</div>
+<div>A1 = cu[0] * qo + cw[0] * po</div>
+<div>r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])</div>
+<div>r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])</div>
+<div>print(&#x27;       unread channels in the two orders: max difference of the final states %.1e&#x27;</div>
+<div>      % np.abs(r12 - r21).max())</div>
+<div>eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0</div>
+<div>while nbad &lt; 300:</div>
+<div>    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))</div>
+<div>    if len(pts) &lt; 2 or topo(relation(pts, dl)) is not None:</div>
+<div>        continue</div>
+<div>    n = len(pts)</div>
+<div>    R, E = geometry(pts, dl, scale)</div>
+<div>    sg = np.full(n, 0.8)</div>
+<div>    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)</div>
+<div>    o1 = list(np.argsort(pts[:, 0]))</div>
+<div>    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))</div>
 <div>    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()</div>
 <div>    nbad, nchg, maxd = nbad + 1, nchg + (dC &gt; 1e-12), max(maxd, dC)</div>
 <div>print(&#x27;   (f) %d non-orderable configurations ordered by centre time in two frames&#x27; % nbad)</div>
@@ -200,28 +226,4 @@
 <div>C1. Random-kick form of the unread Gaussian collapse channel</div>
 <div>   Kraus integral over y vs exact multiplier:     max dev 2.4e-14</div>
 <div>   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16</div>
-<div>C2. Energy-momentum cost</div>
-<div>   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010</div>
-<div>   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010</div>
-<div>   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500</div>
-<div>   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16</div>
-<div>   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932</div>
-<div>       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16</div>
-<div>C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions</div>
-<div>   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)</div>
-<div>   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22</div>
-<div>                                              1.0   0.59905       0.79757</div>
-<div>                                              1.5   0.25833       0.60115</div>
-<div>                                              2.0   0.08060       0.40465</div>
-<div>                                              2.5   0.01510       0.24325</div>
-<div>   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:</div>
-<div>       max covariance difference between linear extensions 1.8e-15</div>
-<div>   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:</div>
-<div>       characteristic function, direct vs closed form: max dev 1.8e-14</div>
-<div>       64-cell binned history laws: max difference between linear extensions 4.8e-16,</div>
-<div>       normalization error 3.1e-14</div>
-<div>   (e) overlapping pair, E(h1, h2) = 1.099141:</div>
-<div>       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385</div>
-<div>       binned joint laws for the two orders: total-variation distance 0.0570</div>
-<div>       unread channels in the two orders: max difference of the final states 6.8e-15</div>
-<div>   (f) 300 non-orderable configurations ordered by centre time in two frames</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-69.md">Raw Markdown</a><a href="part-68.html">Previous part</a><a href="part-70.html">Next part</a></nav></body></html>
+<div>C2. Energy-momentum cost</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-69.md">Raw Markdown</a><a href="part-68.html">Previous part</a><a href="part-70.html">Next part</a></nav></body></html>

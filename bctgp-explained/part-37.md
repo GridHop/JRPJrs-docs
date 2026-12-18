@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 70 (1,793 words)
+Part 37 of 70 (1,790 words)
+
+        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
+
+
+
+Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
+
+separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
+
+Applying V_{A→B} gives
+
+
+
+        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
+
+
+
+so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
+
+one bit of entanglement.
+
+
+
+Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
+
+0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
+
+determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
+
+correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
+
+it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
+
+determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
+
+from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
+
+Proposition 5.2 requires, even though one frame represents the situation as a product state and the
+
+other as an entangled state.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q7. Dynamics: Relational Flashes
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q7.1 Deterministic Part
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
 
@@ -309,43 +365,3 @@ the separate settings stated in Appendix B. The checks of §§13.8–13.11 and �
 separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
 
 specific instance and guard against sign and ordering errors; they are not independent proofs.
-
-Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
-
-precision arithmetic. The script, its output, the software versions, and the random seeds are in
-
-Appendix B.
-
-
-
-Check                                          | Status      | Result
-
------------------------------------------------+-------------+--------------------------------------
-
-R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
-
-V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
-
-Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
-
-Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
-
-V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
-
-Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
-
-Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
-
-States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
-
-Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
-
-Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
-
-Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
-
-Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
-
-Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶

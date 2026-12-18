@@ -1,6 +1,60 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 67 of 70 (1,797 words)
+Part 67 of 70 (1,798 words)
+
+      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
+
+      | two orders; unread channels in   |                                   |
+
+      | either order give the same state |                                   |
+
+
+
+C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
+
+      | ordered by center time in two    |                                   |
+
+      | frames                           |                                   |
+
+
+
+C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
+
+      | extension of the causal order,   |                                   |
+
+      | 300 admissible configurations    |                                   |
+
+
+
+C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
+
+      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
+
+      | configuration: target law with   |                                   |
+
+      | and without a causally separated |                                   |
+
+      | kick, collapse, or Lüders        |                                   |
+
+      | instrument; Lüders negative      |                                   |
+
+      | control                          |                                   |
+
+
+
+C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
+
+      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
+
+      | coupling along two foliations,   |                                   |
+
+      | and its approach to Γ            |                                   |
+
+
+
+C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
+
+      | pair: characteristic function vs |                                   |
 
       | closed form, with and without    |                                   |
 
@@ -315,55 +369,3 @@ for nc in (140, 180):
 nc, sig = 24, 0.8
 
 Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
-
-H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
-
-H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
-
-av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
-
-A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
-
-rng = np.random.default_rng(32)
-
-psi = np.zeros(nc * nc, complex)
-
-for n1 in range(3):
-
-    for n2 in range(3):
-
-        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
-
-psi /= np.linalg.norm(psi)
-
-vac = np.zeros(nc * nc)
-
-vac[0] = 1
-
-pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
-
-res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
-
-       for v in (vac, psi)]
-
-print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
-
-# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
-
-Nl, mf, sig = 48, 0.6, 0.9
-
-Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
-
-Kl = mf**2 * np.eye(Nl) + Lap
-
-ev, Ev = eigh(Kl)
-
-Om = np.sqrt(ev)
-
-tn, tw = np.polynomial.legendre.leggauss(200)
-
-T0 = 2.5
-
-ts, tw = T0 * tn, T0 * tw
-
-xs = np.arange(Nl)

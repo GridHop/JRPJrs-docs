@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 70 (1,794 words)
+Part 22 of 70 (1,786 words)
+
+In classical stochastic models, conditioning on a later event of nonzero probability can yield a
+
+forward law for a specified experimental arrangement. However, reproducing the predictions for each
+
+fixed arrangement does not necessarily establish a single forward-generative account valid across
+
+freely chosen later interventions. The relevant empirical question is whether the statistics of
+
+earlier outcomes in unselected experiments depend on those later interventions, after accounting for
+
+common causes and ordinary post-selection. Such dependence, if established as a genuine physical
+
+effect rather than a selection artifact, would be the interventionist retrocausal dependence of
+
+§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
+
+across admissible interventions requires separate analysis.
+
+
+
+A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
+
+would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
+
+hole evaporation through ordinary initial-value dynamics would count as a survived risk.
+
+
+
+12.3 Refuting Observations and Preferred-Frame Tests
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Two kinds of observation would count directly against the ontology: a confirmed physically realized
+
+closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
+
+do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
+
+in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
+
+retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
+
+standard. Either would contradict the requirement that each present be generated from its past alone
+
+(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
+
+ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
+
+delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
 
 among present records, not persisting links across time.
 
@@ -265,43 +317,3 @@ than derived from the dynamics. Three features favor weight over count. First, w
 every admissible generative law, including instruments with countably infinite outcome sets
 
 (Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
-
-weight of the domains in which a given event occurred is fixed when the event occurs and is retained
-
-at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
-
-later stages according to how much branching follows in the domains concerned, although nothing
-
-about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
-
-the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
-
-confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
-
-that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
-
-in any domain should expect Born frequencies in its own records, with the same confidence as an
-
-observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
-
-among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
-
-person facing a measurement has the same expectations as in single-domain CTGP.
-
-
-
-Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
-
-admissible event does, so the comparison with the Principal Principle turns on what a version can be
-
-ignorant of. It is not which event occurred, since each did, but which of the present domains it
-
-occupies, a present fact about itself that its records may not yet settle. Credence about that fact
-
-is subject to a separability condition: a version’s credence that a given event occurred in its
-
-lineage should not depend on how much branching follows that event in other domains, since such
-
-branching changes nothing about the event and makes no difference to anything the version could
-
-detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a

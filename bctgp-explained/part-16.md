@@ -1,6 +1,44 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 70 (1,798 words)
+Part 16 of 70 (1,796 words)
+
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
+
+equally valid as time: global time settles which events are co-present, and local time is the time
+
+each system's own physical processes run on. Time itself can be pictured as the length of a chain of
+
+events ordered by cause and effect: a clock measures the chain its own system's history follows,
+
+cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
+
+which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
+
+
+
+9.4.2 Why There Is Always a Present
+
+
+
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
 
 another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
 
@@ -247,75 +285,3 @@ Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead rea
 horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
 
 every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
-
-through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
-
-globally hyperbolic development of generic initial data is expected to admit no extension whose
-
-metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
-
-weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
-
-perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
-
-therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
-
-beyond the inner horizon is physically realized, although it does not by itself establish that no
-
-continuation is possible. These three anchors ground the three-option framework in established GR
-
-results.
-
-
-
-9.6 Emergent but Law-Selecting Structures
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
-
-activate effective physical constraints. This framing positions CTGP within emergent-law physics
-
-rather than metaphysics.
-
-
-
-The key idea is that certain large-scale physical structures — while not themselves fundamental —
-
-nonetheless select which effective laws govern the system. Consider the following canonical
-
-examples:
-
-
-
-Emergent structure               | Effective law selected
-
----------------------------------+-------------------------------
-
-Fluid phase                      | Navier–Stokes equations
-
-Superconductivity (Cooper pairs) | London equations
-
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
-
-
-
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
-
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
-
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
-
-effective structure that constrains physical law at the relevant scale.
-
-
-
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
-
-may produce, through its large-scale dynamics:
-
-
-
-1. the CMB rest frame as the dynamically selected preferred frame;

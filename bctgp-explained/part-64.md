@@ -1,6 +1,82 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 64 of 70 (1,794 words)
+Part 64 of 70 (1,793 words)
+
+synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+
+generative stage.
+
+
+
+E.6 Against Retrofitting
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+
+detection was constrained by conditions at the source stage, whose consequences propagated through
+
+an unbroken chain of lawful transformations, with no point at which the chain could have been
+
+inserted after the fact. The present inherited the causal consequences of the past; it did not
+
+author them.
+
+
+
+E.7 What SN1987A Bears On
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Claim                                        | Does SN1987A bear on it?
+
+---------------------------------------------+------------------------------------------------------
+
+“Only the local now is real”                 | Yes. A reconstructible distant event with a
+
+                                             | determinate σ-placement is incompatible with a purely
+
+                                             | local-bubble ontology.
+
+
+
+“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+
+
+
+“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
+
+                                             | low value.
+
+
+
+“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
+
+                                             | cross-validating given a foliation; the case cannot
+
+                                             | select the foliation.
+
+
+
+“The block universe is false”                | No. Nothing here discriminates between CTGP and
+
+                                             | eternalism.
+
+
+
+Table E.2. The bearing of SN1987A on claims about time and co-presence.
+
+
+
+E.8 Summary
+
+~~~~~~~~~~~
+
+
 
 Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
 
@@ -347,59 +423,3 @@ n = 3
 dA = record_dist(phiA0, WA, FA, n)
 
 dB = record_dist(V_AB @ phiA0, WB, FB, n)
-
-dN = record_dist(JA @ phiA0, W, F, n)
-
-maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
-
-maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
-
-maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
-
-print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
-
-      f"max |p_A-p_neutral| = {maxdpN:.2e}")
-
-print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
-
-      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
-
-
-
-# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
-
-dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
-
-tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
-
-print(f"5. naive same-form frame-B rule: total-variation distance "
-
-      f"from correct record measure = {tv:.3f}")
-
-
-
-# non-injectivity: same present state, different histories (sharp flashes, no hopping)
-
-Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
-
-Wd = red(expm(-1j*tau*Hd), JA)
-
-Fs = {k: red(K, JA) for k, K in kraus(0).items()}
-
-def run(psi, hist):
-
-    for k in hist:
-
-        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
-
-    return psi
-
-h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
-
-s1, s2 = run(phiA0, h1), run(phiA0, h2)
-
-print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
-
-
-
-# frame-relative product state becomes entangled in the other frame

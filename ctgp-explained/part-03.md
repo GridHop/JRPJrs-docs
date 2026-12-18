@@ -1,6 +1,8 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 64 (1,793 words)
+Part 03 of 64 (1,790 words)
+
+CTGP's generative ontology provides the required apparatus. Reality advances as a continuously
 
 flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
 
@@ -66,9 +68,11 @@ encodes a complete structure that is merely revealed as playback proceeds, while
 
 is actually created as it unfolds. At the formal level, CTGP’s M(σ) structure makes the asymmetry
 
-mathematically precise: the present is ontologically real, the past is historically real but no
+mathematically precise: the present is ontologically real; the past is historically real, in that
 
-longer existent, and the future is excluded from realization.
+what was the case at earlier presents remains determinately true, though the past as such never
+
+existed; and the future is excluded from realization.
 
 
 
@@ -317,11 +321,3 @@ of CTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, det
 solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive, not
 
 that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-value
-
-structure and the phenomenological constraint — to prefer its generative reading over the static
-
-one.
-
-
-
-The point can be put more sharply. Einstein’s field equations are local relations between geometry

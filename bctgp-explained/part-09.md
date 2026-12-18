@@ -1,6 +1,84 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 70 (1,795 words)
+Part 09 of 70 (1,800 words)
+
+makes no difference to any record within any domain (Corollary 17.32). The postulate is an
+
+ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
+
+grounds rather than by measurement (§12.6).
+
+
+
+====================================================================================================
+
+PART II. Formal Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. Mathematical Framework
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
+
+fields as an effective low-energy description valid in the regime where classical geometry has
+
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
+
+realization of its pre-geometric generative structure. The novelty is not in modifying field
+
+equations but in restricting ontological commitment to the present state while using M(σ) as a
+
+formal representation of generated history.
+
+
+
+6.1 The Generated Domain and the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+
+
+
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+
+
+
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+
+the level sets of a geometric invariant, the cosmological time function.
+
+
+
+Definition (Generative present). For each event p, let the cosmological time be
+
+
+
+        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
+
+
+
+where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
+
+along every past-inextendible causal curve. CTGP identifies the generative present with the level
+
+sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+
+function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
+
+A.3.1).
+
+
 
 By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
 
@@ -219,47 +297,3 @@ describes one continuous process of becoming, not a series of separately existin
 Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
 
 hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
-
-Because σ admits representation as a scalar field in this regime, this construction is covariant
-
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
-
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
-
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
-
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
-
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
-
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
-
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
-
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
-
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
-
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
-
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
-
-construction does not presuppose the idealized fundamental observers of standard cosmology: the
-
-maximizing geodesics of cosmological time play the role those observers would play, and they are
-
-fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
-
-
-
-This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
-
-M(σ). Figure 2 illustrates this structure.
-
-
-
-[FIGURE: Figure 2]
-
-  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
-
-  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part

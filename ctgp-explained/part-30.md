@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 64 (1,800 words)
+Part 30 of 64 (1,794 words)
+
+    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
+
+    yield identical statistics for every measurement, so no procedure does better than guessing.
+
+
+
+    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
+
+
+
+    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
+
+    then with equal prior probabilities no measurement on the present state discriminates them with
+
+    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
+
+    close are therefore observationally nearly indistinguishable even when they are not physically
+
+    equivalent.
+
+
+
+Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
+
+equal priors. □
+
+
+
+The relations are thus nested in one direction and strictly separated in the other: same history
+
+implies same present, which implies indistinguishability by present observation, and neither
+
+converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
+
+state can be reached along every event sequence from some initial state, so for present-state
+
+observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
+
+record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
+
+histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
+
+error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
+
+though they are different histories.
+
+
+
+This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
+
+model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
+
+inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
+
+decision procedure. Agents in different frames check correspondence through records: present
+
+physical structures that carry evidence about which events occurred. Agreement of records,
 
 translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
 
@@ -307,85 +365,5 @@ uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The redu
 
 
         (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
-
-
-
-By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
-
-
-
-        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
-
-
-
-The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
-
-−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
-
-
-
-Q6.3 A Worked Example of Frame-Relative Form
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let the frame-A description be
-
-
-
-        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
-
-
-
-Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
-
-separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
-
-Applying V_{A→B} gives
-
-
-
-        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
-
-
-
-so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
-
-one bit of entanglement.
-
-
-
-Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
-
-0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
-
-determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
-
-correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
-
-it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
-
-determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
-
-from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
-
-Proposition 5.2 requires, even though one frame represents the situation as a product state and the
-
-other as an entangled state.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q7. Dynamics: Relational Flashes
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q7.1 Deterministic Part
-
-~~~~~~~~~~~~~~~~~~~~~~~
 
 

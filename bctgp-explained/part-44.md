@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 44 of 70 (1,798 words)
+Part 44 of 70 (1,793 words)
+
+exp(−2 λ_B² ω(φ(f_B)²)). □
+
+
+
+Part (b) is the statement that matters for CTGP, and its scope should be stated exactly. It is
+
+state-independent; it holds for arbitrary smooth, compactly supported real smearings within finite,
+
+causally orderable networks, under the free-field and gapless-detector assumptions; and it holds in
+
+Sorkin’s configuration. There, Alice’s region A is causally separated from Bob’s region B, while an
+
+intermediate region C overlaps the causal future of A and the causal past of B. A gapless detector
+
+at C cannot carry Alice’s choice to Bob, because its nonselective update multiplies each Weyl
+
+operator by a number instead of spreading it. Part (c) makes this explicit: Bob’s statistics depend
+
+on a preceding detector only through the factor cos(2 λ_B λ_j E(f_j, f_B)), which equals 1 for every
+
+detector causally separated from B. The essential property is that the nonselective update is
+
+diagonal on Weyl operators. It holds for gapless linear couplings with any such smearing. It can
+
+fail for detectors with internal dynamics during the interaction, and de Ramón, Papageorgiou and
+
+Martín-Martínez (2021) find that spatially extended non-relativistic detector models can propagate a
+
+field’s initial conditions faster than light. The conclusion agrees with detector-based measurement
+
+theory, in which updates induced by local probe couplings avoid Sorkin-type signaling (Polo-Gómez,
+
+Garay & Martín-Martínez 2022; compare Fewster & Verch 2020).
+
+
 
 Three things should be distinguished in interpreting the theorem: the spacetime support O_j of the
 
@@ -255,39 +291,3 @@ so N_j*(W(g)) = W(g) Σ K† K = W(g). The update of j thus acts as the identity
 out of the joint law of X. □
 
 
-
-Corollary 13.14 (A regulated spontaneous-collapse network). Fix a finite, causally orderable family
-
-of bounded regions O_k, with smearings h_k supported in O_k, hit probabilities p_k, and widths σ_k.
-
-Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
-
-the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
-
-resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
-
-the law, not by an experimenter. It has foliation-independent history probabilities, its event
-
-statistics in any set of regions do not depend on operations in causally separated regions,
-
-including in Sorkin’s configuration, and it is generable from the present field state together with
-
-the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
-
-Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
-
-regions.
-
-
-
-Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
-
-
-
-In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
-
-intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
-
-0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
-
-values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector

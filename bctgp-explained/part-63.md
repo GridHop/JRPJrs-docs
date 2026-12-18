@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 70 (1,800 words)
+Part 63 of 70 (1,796 words)
+
+subjective continuity. From its internal perspective the process may appear continuous even though
+
+the underlying physical process is discontinuous. This suggests that experienced continuity does not
+
+strictly track uninterrupted physical process continuity.
+
+
+
+Within CTGP, this distinction is taken to support the view that the physical instantiation of
+
+processes—rather than their abstract functional structure alone—plays a role in determining whether
+
+experience occurs. The framework does not claim that all paused systems lack experience; instead,
+
+the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
+
+nature of a process’s physical unfolding, including its causal continuity, may be relevant to
+
+whether it is associated with experience.
+
+
+
+D.9 Process Continuity vs. Experienced Continuity
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This section contrasts process continuity with experienced continuity. A thought experiment in which
+
+a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
+
+guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
+
+arise from representational mechanisms even when physical becoming is intermittent.
+
+
+
+CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
+
+present edge Σ_σ—may be required for processes to be associated with experience. This argument does
+
+not prove that paused systems lack experience; rather, it underscores the open question of how the
 
 continuity of physical processes relates to phenomenal experience.
 
@@ -339,79 +383,3 @@ It follows, to the extent supported, that the relevant σ-stage was co-present w
 terrestrial history falling well within the span of anatomically modern humans in Africa. This is
 
 co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
-
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
-
-generative stage.
-
-
-
-E.6 Against Retrofitting
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
-
-detection was constrained by conditions at the source stage, whose consequences propagated through
-
-an unbroken chain of lawful transformations, with no point at which the chain could have been
-
-inserted after the fact. The present inherited the causal consequences of the past; it did not
-
-author them.
-
-
-
-E.7 What SN1987A Bears On
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Claim                                        | Does SN1987A bear on it?
-
----------------------------------------------+------------------------------------------------------
-
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
-
-                                             | determinate σ-placement is incompatible with a purely
-
-                                             | local-bubble ontology.
-
-
-
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
-
-
-
-“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
-
-                                             | low value.
-
-
-
-“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
-
-                                             | cross-validating given a foliation; the case cannot
-
-                                             | select the foliation.
-
-
-
-“The block universe is false”                | No. Nothing here discriminates between CTGP and
-
-                                             | eternalism.
-
-
-
-Table E.2. The bearing of SN1987A on claims about time and co-presence.
-
-
-
-E.8 Summary
-
-~~~~~~~~~~~
-
-

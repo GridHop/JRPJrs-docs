@@ -1,3 +1,11 @@
+The duplicate need not be considered unreal or inferior. If conscious, it would be a real individual whose psychological state includes information derived from another person’s experiences.
+
+22. Branching and psychological continuity
+
+Suppose one person divides into two psychologically continuous successors, each possessing the original memories and personality.
+
+If each successor was the original, transitivity seems to make the two successors identical to each other, despite their being two distinct individuals.
+
 This is the fission problem associated with Derek Parfit.
 
 The puzzle dissolves if identity holds at a stage, as on the occasional identity view defended by André Gallois (1998). Before the division there was one person, and each successor was that person; after it, they are two, and nothing later is identical to both. Transitivity holds at every stage; what fails is the assumption that an identity holding at one stage holds at every later one.
@@ -169,6 +177,4 @@ When it comes to experimentally established physics and mathematical description
 I think the first thing to distinguish is physical interaction from causal connection. By direct physical interaction, I mean a physical coupling between specified entities, rather than merely a causal relationship established through intermediate physical carriers or processes. I’m not assuming in advance that direct coupling must occur at a single spacetime event, because that would partly settle the question by definition.
 
 Take light emitted by a distant star and subsequently detected here. The detector interacts with the electromagnetic field physically available at the detection event. The star’s earlier emission is causally relevant, but that doesn’t establish that the detector directly interacts with the star as it was at the earlier stage. In the standard description, the field mediates the relationship. The detector doesn’t need the star’s earlier configuration to exist alongside it for the detection to occur.
-
-This also matters for what I mean by signals being made available, received, and/or acted upon. Making a signal available doesn’t automatically mean interacting with some particular future recipient, and receiving one doesn’t automatically mean directly interacting with its original source. Those are physical activities involving signals, but whether two specified entities directly interact is a further question. Requiring all three activities, or allowing any one of them, doesn’t change that distinction.
 

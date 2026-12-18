@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 64 (1,793 words)
+Part 06 of 64 (1,789 words)
+
+cessation of an earlier state is not the cessation of what it was a state of.
+
+
+
+A state is not a part of the system whose state it is. A persisting system has no earlier temporal
+
+parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
+
+earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
+
+persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
+
+rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
+
+temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
+
+temporal parts: a system that is straight and was bent is straight, and the present world has the
+
+past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
+
+nothing has incompatible properties.
+
+
+
+A stage is not a setting in which systems persist: it is the whole of what exists at one value of
+
+cosmological time, persisting systems included, so no stage persists, and a later stage, however
+
+similar, is a different stage. Where successive states of a system are qualitatively identical,
+
+nothing in the system has changed; the earlier state is still a different state, because it was the
+
+system’s state at an earlier stage, and that stage is no longer present. The present world has
+
+acquired the past-tensed property of having been, at that stage, such that the system was in that
+
+state. When a system’s atoms break apart and disperse, by contrast, an organization ceases (item
+
+(iii) above), and the system ends with it only if that organization is among its conditions of
 
 persistence. Temporal and generative progression alone ends no system and no constituent of one; it
 
@@ -245,69 +285,3 @@ configurations: time-translation symmetry yields energy conservation, spatial-tr
 momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
 
 however, these global conservation laws hold only where the spacetime possesses the corresponding
-
-symmetries; an expanding universe, for example, conserves no global energy in general. What holds
-
-generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
-
-Matter distributions, field configurations, and organizational structures may change, or cease to
-
-exist in their earlier form, while still participating in lawful transformations constrained by
-
-local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
-
-succession but lawful progression constrained by invariant structures inherited from spacetime and
-
-dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
-
-independent physical support for its continuity claims.
-
-
-
-Conservation laws govern physical quantities, not particular arrangements. The continued
-
-conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
-
-persistence of earlier physical organizations; conserved quantities remain embedded within
-
-continuously changing physical processes whose specific configurations change through time. CTGP
-
-therefore interprets conservation as evidence of lawful continuity across temporal and generative
-
-progression rather than as evidence that earlier states remain ontologically present. This refines
-
-item (i) of the conservation/organization/recoverability distinction above: physical existence
-
-continues through temporal and generative progression under symmetry-constrained laws, while what
-
-does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
-
-may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
-
-the persistence of causal influence reflects lawful causal continuity governed by conserved
-
-structure, not the continued existence of earlier states.
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic

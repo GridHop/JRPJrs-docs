@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 70 (1,791 words)
+Part 07 of 70 (1,797 words)
+
+identity view defended by Gallois (1998), on which identity can hold at one time and fail at
+
+another.
+
+
+
+Its cost is the denial that identity is permanent, and critics argue that a relation which holds at
+
+one time and fails at another is not identity, since it is not transitive across times (Bader 2012).
+
+Presentism removes the cross-time relation that objection concerns. The shared stage no longer
+
+exists, so identity across a branching is not a relation that links present things to an earlier
+
+stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
+
+the past-tensed property of having been, on the shared stage, such that each version was that
+
+person, and every identity that holds, holds among things on one stage. The alternatives cost more.
+
+A condition excluding branching would end every person at every branching, and branching is
+
+ubiquitous; a criterion on which neither version was the original has the same result. Both conflict
+
+with Postulate 4, since no system undergoes any process at a branching. BCTGP thus takes a definite
+
+position on whether branching ends personal identity: it does not.
+
+
+
+Two clarifications fix what a version is. First, each version of a person has their own mind and
+
+their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
+
+experiences of different versions, so no mechanism of shared awareness across domains is implied;
+
+the locus of experience remains the present stage of each domain (Appendix D). Second, each version
+
+is an entity: a non-abstract existence, which in the case of a person can intentionally act within
+
+their domain. A person includes their mind, the ongoing activity of their brain, without being that
 
 activity, and after a branching each version of a person is a person with exactly one mind, their
 
@@ -263,43 +305,3 @@ possible successors of State A, and these transition probabilities compose in th
 Chapman–Kolmogorov relation); within each branch domain the sampled successor continues the domain,
 
 while under Postulate 6 each alternative begins a new branch domain (§5.5). In every case, existence
-
-follows the present stage: writing σ_now for the present stage, only P(σ_now), the union of the
-
-stages of all branch domains at σ_now, exists, and as σ_now advances from σ_A to σ_B, what exists
-
-passes from State A, through every intermediate state, to State B, never including two of them at
-
-once. Nor need the change be noticeable: over a short enough interval, State B can be all but
-
-indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
-
-
-
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
-
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
-
-a self-transition that can involve change but does not have to. The only change every such
-
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
-
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
-
-can occur but need not, and a system can remain physically unchanged over an interval while its
-
-state at the later stage is still a later state. For the universe as a whole, a condition that never
-
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
-
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
-
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
-
-other things, is a fact about its physics, not a requirement of becoming.
-
-
-
-Present physical records are instantiated in finite substrates and are therefore constrained by
-
-entropy production, decoherence, noise, and storage limitations. Record formation depends on

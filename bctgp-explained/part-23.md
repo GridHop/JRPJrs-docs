@@ -2,6 +2,46 @@
 
 Part 23 of 70 (1,790 words)
 
+weight of the domains in which a given event occurred is fixed when the event occurs and is retained
+
+at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
+
+later stages according to how much branching follows in the domains concerned, although nothing
+
+about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
+
+the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
+
+confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
+
+that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
+
+in any domain should expect Born frequencies in its own records, with the same confidence as an
+
+observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
+
+among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
+
+person facing a measurement has the same expectations as in single-domain CTGP.
+
+
+
+Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
+
+admissible event does, so the comparison with the Principal Principle turns on what a version can be
+
+ignorant of. It is not which event occurred, since each did, but which of the present domains it
+
+occupies, a present fact about itself that its records may not yet settle. Credence about that fact
+
+is subject to a separability condition: a version’s credence that a given event occurred in its
+
+lineage should not depend on how much branching follows that event in other domains, since such
+
+branching changes nothing about the event and makes no difference to anything the version could
+
+detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a
+
 past-tensed proposition holds is the same at every later stage (Proposition 17.36(iii)); count fails
 
 it, because the proportion of such domains shifts with the branching that follows. The condition
@@ -283,55 +323,3 @@ universe as a whole. That it depends on the actual solution rather than on the l
 the costs acknowledged in §16.
 
 
-
-Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
-
-depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
-
-Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
-
-earlier. The present state therefore seems insufficient without the past.
-
-
-
-Reply: The history such systems depend on is carried by present physical variables, here the
-
-ferromagnet’s present magnetization, which is a spatially extended present state. Generation
-
-requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
-
-lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
-
-present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
-
-hysteresis and other familiar memory effects are not of that kind.
-
-
-
-Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
-
-marks one level set as the present one.
-
-
-
-Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
-
-not which stage is present. On an eternalist reading every level set exists, and something further
-
-would be needed to single one out. On CTGP no such selection problem arises: only the configurations
-
-on one level set of cosmological time exist, one in each branch domain, and the other level sets
-
-appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
-
-the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
-
-
-
-Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
-
-difference. They are idle.
-
-
-
-Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
