@@ -1,6 +1,40 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 03 of 3 (1,142 words)
+Part 03 of 3 (1,496 words)
+
+Impairment. Suppose, finally, that a captor keeps a person from sleeping for days and holds them
+
+under prolonged threat, and then presents a choice. Here the manipulation neither goes around the
+
+agent's evaluation nor merely controls what it receives; it degrades the architecture that
+
+evaluates. Sleep deprivation impairs decision making, especially where plans must be revised or the
+
+unexpected handled (Harrison & Horne, 2000), and even mild uncontrollable stress can rapidly impair
+
+prefrontal function, while prolonged stress alters the structure of prefrontal neurons (Arnsten,
+
+2009). An action taken in that condition still issues from the agent's own architecture, but from
+
+one whose capacity to evaluate, to detect conflicts among its own states, and to revise them has
+
+been reduced. Accountability is reduced to the extent that this capacity is actually impaired, and
+
+whoever imposed the conditions is accountable for imposing them.
+
+
+
+Coercion and ordinary influence. Most influence on what people do involves no special technology:
+
+threats, lies, persuasion, flattery, appeals to emotion, and the repeated denial of what a person
+
+perceived. Such influence reaches the agent only as signals, and signals carry no meaning of their
+
+own. A signal can act on the body without being interpreted at all, as when a sudden loud sound
+
+triggers a startle reflex, and that route is bypass. What the agent takes a threat, a lie, or an
+
+argument to convey, however, is constructed by the agent's own interpreting, drawing on meanings
 
 learned for particular sounds, shapes, and gestures and on built-in biases toward some of them, so
 
@@ -186,6 +220,14 @@ microstimulation of human somatosensory cortex. Science Translational Medicine, 
 
 
 
+Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C.,
+
+Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes
+
+tactile sensations improves robotic arm control. Science, 372(6544), 831–836.
+
+
+
 Frankfurt, H. G. (1969). Alternate possibilities and moral responsibility. Journal of Philosophy,
 
 66(23), 829–839.
@@ -236,6 +278,14 @@ Phenomenological Research, 77(1), 142–159.
 
 
 
+Pascual-Leone, A., Dang, N., Cohen, L. G., Brasil-Neto, J. P., Cammarota, A., & Hallett, M. (1995).
+
+Modulation of muscle responses evoked by transcranial magnetic stimulation during the acquisition of
+
+new fine motor skills. Journal of Neurophysiology, 74(3), 1037–1045.
+
+
+
 Pereboom, D. (2001). Living without free will. Cambridge University Press.
 
 
@@ -259,3 +309,11 @@ van Inwagen, P. (1983). An essay on free will. Clarendon Press.
 
 
 Woodward, J. (2003). Making things happen: A theory of causal explanation. Oxford University Press.
+
+
+
+Xu, T., Yu, X., Perlik, A. J., Tobin, W. F., Zweig, J. A., Tennant, K., Jones, T., & Zuo, Y. (2009).
+
+Rapid formation and selective stabilization of synapses for enduring motor memories. Nature,
+
+462(7275), 915–919.

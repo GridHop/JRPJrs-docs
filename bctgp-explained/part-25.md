@@ -1,6 +1,98 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 25 of 73 (1,789 words)
+Part 25 of 73 (1,798 words)
+
+at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
+
+later stages according to how much branching follows in the domains concerned, although nothing
+
+about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
+
+the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
+
+confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
+
+that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
+
+in any domain should expect Born frequencies in its own records, with the same confidence as an
+
+observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
+
+among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
+
+person facing a measurement has the same expectations as in single-domain CTGP.
+
+
+
+Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
+
+admissible event does, so the comparison with the Principal Principle turns on what a version can be
+
+ignorant of. It is not which event occurred, since each did, but which of the present domains it
+
+occupies, a present fact about itself that its records may not yet settle. Credence about that fact
+
+is subject to a separability condition: a version’s credence that a given event occurred in its
+
+lineage should not depend on how much branching follows that event in other domains, since such
+
+branching changes nothing about the event and makes no difference to anything the version could
+
+detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a
+
+past-tensed proposition holds is the same at every later stage (Proposition 17.36(iii)); count fails
+
+it, because the proportion of such domains shifts with the branching that follows. The condition
+
+parallels the epistemic separability principle of Sebens and Carroll (2018). It does not by itself
+
+single out weight among all measures that later branching leaves unchanged, but of the two measures
+
+BCTGP’s physics supplies, count from the structure of the tree and weight from the generative law,
+
+only weight meets it; any other would have to be imposed from outside the physics, with nothing in
+
+the law to fix its values.
+
+
+
+Evidence for the measure. Born frequencies in an observer’s records do not by themselves favor
+
+weight over count, since by count most domains do record non-Born frequencies (Proposition 17.37).
+
+What record statistics test is BCTGP together with a measure. Paired with count, BCTGP predicts that
+
+an observer’s records should almost certainly depart from Born frequencies, and observed records
+
+refute that pairing; paired with weight, it predicts Born frequencies exactly as single-domain CTGP
+
+does, and the same records confirm it to the same degree (Greaves and Myrvold 2010). The third
+
+feature is therefore a condition of BCTGP’s empirical adequacy, while the case that weight is the
+
+rational measure rests on the first two features and the separability condition.
+
+
+
+Expectation before a transition. The uncertainty the Weight Principle governs arises only after a
+
+transition. Before it there is one person, and every admissible event will occur, each in a domain
+
+whose version was that person (§5.2.3). Which event continues the person’s own domain is settled by
+
+chance, but no record bears on it (Proposition 17.30) and no version is privileged by it, so it does
+
+not bear on what the person should expect to find. BCTGP therefore locates the uncertainty in each
+
+version, after the transition and before its records bear on the event, when each version occupies a
+
+definite domain without knowing which (Vaidman 1998; Sebens and Carroll 2018). The person’s
+
+expectations before a measurement are these credences, known in advance: every version will hold
+
+Born credences until its records settle the event, and a choice that maximizes Born-weighted
+
+expected value is one that every version, judging by those credences, will endorse. This is the
 
 sense in which a person facing a measurement has the same expectations as in single-domain CTGP.
 
@@ -233,109 +325,3 @@ the costs acknowledged in §16.
 Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
 
 depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
-
-Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
-
-earlier. The present state therefore seems insufficient without the past.
-
-
-
-Reply: The history such systems depend on is carried by present physical variables, here the
-
-ferromagnet’s present magnetization, which is a spatially extended present state. Generation
-
-requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
-
-lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
-
-present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
-
-hysteresis and other familiar memory effects are not of that kind.
-
-
-
-Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
-
-marks one level set as the present one.
-
-
-
-Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
-
-not which stage is present. On an eternalist reading every level set exists, and something further
-
-would be needed to single one out. On CTGP no such selection problem arises: only the configurations
-
-on one level set of cosmological time exist, one in each branch domain, and the other level sets
-
-appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
-
-the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
-
-
-
-Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
-
-difference. They are idle.
-
-
-
-Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
-
-presentist thesis relative to eternalism (§12.1): an ontological thesis is not idle merely because
-
-records cannot decide it. What Postulate 6 changes is where chance lies. In single-domain CTGP
-
-chance settles what exists; in BCTGP what exists is fixed by the present stage and the law, and
-
-chance settles only which continuation is the main line (Proposition 17.30). That chance is not
-
-idle. It is the single-outcome generative dynamics of single-domain CTGP, running unchanged in every
-
-domain: the law samples one event at each transition, the sampled event continues the domain, and
-
-deleting Postulate 6 leaves exactly that dynamics. It makes Born probabilities chances of which
-
-event continues a domain, not only weights over domains, and which event the law sampled at each
-
-branching is a past-tensed fact of every successor domain (§5.2.5), though no record bears on it
-
-(§12.6). Whether that structural gain outweighs the added ontology is a question of the kind CTGP
-
-already treats on explanatory grounds. Measured by the criteria for adjudicating between competing
-
-interpretations in Palin (2026a), the two frameworks tie on predictive power and reproducibility,
-
-single-domain CTGP is the more economical, and BCTGP’s case rests on whether the structural gain
-
-adds enough coherence across domains to offset its lower economy. The cost is real and is listed
-
-among the costs of the view (§16), and single-domain CTGP, obtained by deleting Postulate 6, remains
-
-available to anyone who judges otherwise.
-
-
-
-Objection O13 (Physical duplication): No known law or biological process duplicates a person or a
-
-universe, and nothing is observed to duplicate.
-
-
-
-Reply: Nothing is duplicated by any process within a domain. No matter is moved, assembled, or
-
-copied; no cell divides; no energy is transferred. Within each domain every process proceeds exactly
-
-as in single-domain CTGP, and each domain conserves what single-domain CTGP conserves. The
-
-generation of a new branch domain is a feature of the generative law, at the same level as the
-
-generation of each successor stage in CTGP, which is likewise not a process occurring within a
-
-stage. That no duplication is observed is predicted, since no record in one domain bears on another.
-
-The objection is right that no established law requires Postulate 6, and BCTGP does not claim that
-
-any does (§12.6).
-
-

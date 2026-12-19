@@ -1,6 +1,194 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 59 of 66 (1,783 words)
+Part 59 of 67 (1,785 words)
+
+This distinction is stated first, because every confusion about the case descends from conflating
+
+the two. The interval between two events is not classified by spatial distance alone. A signal that
+
+crosses between them disqualifies the pair from being spacelike, however far apart they are.
+
+
+
+Pair of events                  | Interval                        | Significance for CTGP
+
+--------------------------------+---------------------------------+---------------------------------
+
+Collapse → photon detection     | Null                            | Ordinary causal propagation
+
+(1987)                          |                                 |
+
+
+
+Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
+
+                                | (ultrarelativistic; strictly    |
+
+                                | timelike, since neutrinos are   |
+
+                                | massive)                        |
+
+
+
+Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
+
+Earth-state                     |                                 | “contemporaneous”
+
+
+
+1987 detection → Earth now      | Timelike                        | Ordinary causal succession
+
+
+
+Table E.1. Interval classification of the event pairs relevant to SN1987A.
+
+
+
+The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
+
+inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
+
+simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
+
+with us; §E.5 concerns that pair alone.
+
+
+
+E.2 The Event in CTGP’s Tenses
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
+
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
+
+hours.
+
+
+
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
+
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
+
+out of the photosphere. Both messengers then crossed some 168,000 light-years of intervening space,
+
+taking some 168,000 years to do so, at or indistinguishably near the speed of light. Nothing outran
+
+anything. Under CTGP the correct tensed description is as follows.
+
+
+
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
+
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
+
+  field configurations, in unbroken causal continuity.
+
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
+
+  present-state field whose organization is a lawful transformation of the organization the source
+
+  had when the source was present.
+
+• There is no retrieval across time. There is only inheritance within the present.
+
+
+
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
+
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
+
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+
+point does a photon carry a preserved fragment of the source stage forward as an existing past
+
+object.
+
+
+
+E.2.1 The Light in Transit
+
+
+
+The supernova’s light makes the account of motion and movement in §5.5 concrete. Let τ_c be the
+
+cosmological time of the collapse, and measure distances from the explosion site in the matter
+
+frame. Neglecting the small peculiar velocities of the Large Magellanic Cloud and the Milky Way, and
+
+the small gravitational delays of the light along its path, which together alter the timing by a
+
+negligible fraction of the total, the outgoing light at cosmological time τ occupied a thin
+
+spherical shell centered on the explosion site, of radius
+
+
+
+        r(τ) = c(τ − τ_c),    τ ≥ τ_c.
+
+
+
+This holds at every value of τ, not at a sequence of sampled values. At each value the universe was
+
+in one state, and in that state the light was at one radius and at no other. Its state there
+
+included not only where it was but how it was changing: the electromagnetic field on that stage
+
+fixed the direction and rate of the light’s energy flow, through the Poynting vector
+
+
+
+        S = (1/μ_0) E × B,    |S| = c u,
+
+
+
+where u is the energy density of the radiation, with S pointing radially outward. At each stage,
+
+then, the light was mid-flight: at one place, and moving outward at c. Here “the light” means the
+
+outgoing radiation, whose quanta are photons. Photons have no sharply defined positions, and the
+
+place of the light at a stage is the place of its wave packets, which is sharp on astronomical
+
+scales.
+
+
+
+Between any two such stages there were others, since the progression is gapless, and r(τ) is
+
+continuous. The radius therefore passed through every value from zero to the distance D of the
+
+Earth: for every r between 0 and D there was a stage at which the shell had that radius, and at no
+
+stage did the light pass from one radius to another without passing through those between. It
+
+reached the Earth’s distance at the stage τ_{1987} fixed by
+
+
+
+        r(τ_{1987}) = D  ⟹  τ_{1987} − τ_c = D/c ≈ 1.68 × 10⁵ yr,
+
+
+
+for D ≈ 51.4 kpc ≈ 1.68 × 10⁵ light-years (§E.5.3). At every stage of the crossing the light was co-
+
+present with the Earth’s stage at the same value of cosmological time (§E.5): as the shell moved
+
+outward, the Earth moved too, along its orbit and with the rotation of the Galaxy, in the same
+
+succession of presents.
+
+
+
+None of the stages of the crossing exists now, and neither does the light that the detectors of 1987
+
+absorbed: its energy went into the detectors, and what remains of it is the records it formed. Light
+
+from the supernova that met no detector and no other absorber still exists, and it is still moving.
+
+The part of the shell that passed the Earth is now beyond it, on the side facing away from the Large
 
 Magellanic Cloud, about one light-year farther from the Earth for every year since February 1987.
 
@@ -167,205 +355,3 @@ CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than fro
 cosmological time fixes which stages are co-present, and in our universe it approximately coincides
 
 with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
-
-does not select the foliation, and it could not. Presenting it as doing so would invite a
-
-circularity objection against something the framework already supplies independently.
-
-
-
-E.5.3 The Placement
-
-
-
-The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
-
-approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
-
-peculiar velocity and the relevant gravitational potential differences are small; cosmological time
-
-is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
-
-
-
-One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
-
-a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
-
-is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
-
-asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
-
-to, and that is a claim about the foliation. The figure also carries an observational spread of a
-
-few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova
-
-(Panagia 1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc
-
-(Pietrzyński et al. 2019), corresponds to about 162,000 light-years. None of the argument turns on
-
-which value is correct.
-
-
-
-The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
-
-relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
-
-subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
-
-and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
-
-which CTGP points, not a coincidence.
-
-
-
-It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
-
-terrestrial history falling well within the span of anatomically modern humans in Africa. This is
-
-co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
-
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
-
-generative stage.
-
-
-
-E.6 Against Retrofitting
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
-
-detection was constrained by conditions at the source stage, whose consequences propagated through
-
-an unbroken chain of lawful transformations, with no point at which the chain could have been
-
-inserted after the fact. The present inherited the causal consequences of the past; it did not
-
-author them.
-
-
-
-E.7 What SN1987A Bears On
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Claim                                        | Does SN1987A bear on it?
-
----------------------------------------------+------------------------------------------------------
-
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
-
-                                             | determinate σ-placement is incompatible with a purely
-
-                                             | local-bubble ontology.
-
-
-
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
-
-
-
-“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
-
-                                             | low value.
-
-
-
-“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
-
-                                             | cross-validating given a foliation; the case cannot
-
-                                             | select the foliation.
-
-
-
-“The block universe is false”                | No. Nothing here discriminates between CTGP and
-
-                                             | eternalism.
-
-
-
-Table E.2. The bearing of SN1987A on claims about time and co-presence.
-
-
-
-E.8 Summary
-
-~~~~~~~~~~~
-
-
-
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
-
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
-
-stage; those messengers propagated as present-state configurations through every intervening stage,
-
-at a different place at each stage and moving at each (§E.2.1); and their present organization is
-
-structured enough that the source stage can be reconstructed from it, consistently across
-
-independent channels. That a co-present terrestrial stage existed follows from the event being
-
-generated at all. Which terrestrial stage it was follows from the cosmological-time foliation —
-
-which the universe’s own geometry, shaped by its matter distribution, supplies; the supernova does
-
-not.
-
-
-
-The past is gone. Its consequences are here, organized well enough to read — and the reading is
-
-nearly independent of reference frame, because we are nearly comoving.
-
-
-
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
-
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
-
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
-
-the objection that the framework reads its own ontology into evidence that does not select for it.
-
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
-
-harder to dislodge.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QA. Frame-Relative Forms in the Ring Model
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
-
-(p, q) = (a−c, b−c).
-
-
-
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
-
----------------------+---------------------+---------------------+--------------------
-
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
-
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
-
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
-
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
-
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1

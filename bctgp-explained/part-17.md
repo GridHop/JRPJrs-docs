@@ -1,6 +1,86 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 73 (1,797 words)
+Part 17 of 73 (1,793 words)
+
+Both facts hold at once, and neither displaces the other. The value co-present events share is
+
+itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
+
+accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
+
+proper time of comoving observers; beyond FLRW the identification holds only approximately, under
+
+the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
+
+general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
+
+and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
+
+accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
+
+carry non-identical local times simultaneously. More generally, global time and local time are
+
+always co-present. Global time is universal cosmological time; local time is the proper time each
+
+system carries; and while a system’s local time continues, every event on its worldline lies on a
+
+level set of cosmological time and so occurs at that level set’s global time. This introduces no
+
+second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
+
+cosmological time and local time are both time and equally valid as time: neither is a lesser or
+
+conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
+
+the cosmic value is the congruence along which it is measured and the fact that its level sets
+
+foliate the spacetime, not that it is a different sort of thing.
+
+
+
+This is why the matter-frame congruence enters as a realization rather than as a criterion of
+
+membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
+
+comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
+
+Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
+
+parameter; it does not impose a shared clock on the events the parameter orders.
+
+
+
+This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
+
+change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
+
+still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Being part of the
+
+advancing present is not conditional on possessing a changing state variable: under Postulate 2, a
+
+persisting system continues through the gapless generation of its successive states. What is
+
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+
+(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+
+whose successively generated states are qualitatively identical, not one standing outside the
+
+succession.
+
+
+
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
+
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
 
 value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
 
@@ -153,87 +233,3 @@ each system's own physical processes run on. Time itself can be pictured as the 
 events ordered by cause and effect: a clock measures the chain its own system's history follows,
 
 cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
-
-which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
-
-anywhere can be designed to track local time, global time, or both, wherever it is located: to track
-
-global time, it sets itself from the local cosmic microwave background temperature and corrects its
-
-rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
-
-are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
-
-never signal each other, and their local times don't agree, but they still belong to the same stage
-
-of the present. Think of a computer’s shared system time, with each program showing its own timer —
-
-except that no clock anywhere keeps the present; the universe’s own structure does.
-
-
-
-9.4.2 Why There Is Always a Present
-
-
-
-Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
-
-is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
-
-not a synchronization procedure — simply that reality has a current state, which is succeeded by
-
-another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
-
-which side of this dispute is the revisionary one. The block universe does not merely add a claim to
-
-ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
-
-ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
-
-assumption, not to motivate the assumption itself.
-
-
-
-The present also need not be postulated as an additional structure laid over spacetime. On this
-
-framework it is constituted. At any generative stage, every physical system in the universe is in
-
-transition from its present state to its next. This is CTGP’s ontological premise and is not
-
-established by general relativity, which describes lawful succession without asserting that later
-
-states are brought into existence; what follows here is what that premise yields, not a derivation
-
-of it. Take the totality of those transitions — one per system, across the whole universe — and that
-
-totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
-
-privileged; it is the present state of the universe as a whole, comprising the present stages of all
-
-branch domains at one value of cosmological time, all currently being generated. Once the generative
-
-ontology is adopted, the universe-wide present is therefore not an additional structure appended to
-
-the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
-
-The posit is the generative ontology itself, not a privileged surface added on top of it. A system
-
-undergoing no change is included on the same terms, its transition being to a qualitatively
-
-identical state (§9.4.1).
-
-
-
-Two things must be kept apart here, because the constitutive account establishes less than it may
-
-appear to. It establishes that there is a present: the totality of transitions is well defined
-
-whether or not any observer selects a slicing. It does not by itself establish either that those
-
-transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
-
-first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
-
-the conditions under which local generative transitions are consistent with those in neighboring
-
-regions, so the transitions cohere into a surface rather than fragmenting into unrelated local

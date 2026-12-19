@@ -1,6 +1,82 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 73 (1,794 words)
+Part 06 of 73 (1,793 words)
+
+has. Since past-tensed properties are properties of P_n itself, this account adds no independently
+
+existing past object or historical stage to the present ontology.
+
+
+
+This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the formal representation of
+
+the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
+
+semantics of tense can be applied. The ground is the present, and the history is its representation.
+
+CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
+
+a growing block, and it does not leave past truths ungrounded. The formal semantics
+
+(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
+
+as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
+
+
+
+The cost should be stated. Past-tensed properties do not supervene on the present’s categorical
+
+physical configuration, since two present states could agree in every categorical respect while
+
+differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
+
+(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
+
+grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
+
+If past truths supervened on present categorical structure, then losing a record would change what
+
+happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
+
+argument of §3.4: the economy claimed there is unification of the arrows of time under one
+
+mechanism, not parsimony of ontology, and the primitive properties posited here count against the
+
+latter. Because past-tensed properties are acquired through generation rather than consulted by it,
+
+the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
+
+therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
+
+in irreducible past-tensed properties of what presently exists. The ontology is leaner than
+
+eternalism in what exists, not in what is fundamental.
+
+
+
+Past, history, and Lucretian properties. For a person, and likewise for any system, three
+
+expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
+
+Lucretian properties. The person’s past is what was the case concerning that person. The person’s
+
+history, in the sense of what happened rather than an account of it, is that same past taken in
+
+order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
+
+that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
+
+the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
+
+property of the present universe that makes it true:
+
+
+
+        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
+
+
+
+By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each
 
 σ′ < σ and each φ about x, W_σ instantiates Had(σ′, φ) if and only if W_{σ′} ⊨ φ. Nothing that was
 
@@ -217,69 +293,3 @@ constituents or systems that were in that state; whether those persist depends o
 conditions of persistence.
 
 
-
-CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
-
-ceases to exist, even when successive stages produce a qualitatively identical state; the system
-
-whose state it was persists for as long as its conditions of persistence are satisfied, that is,
-
-unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
-
-is, not by the cosmological foliation, which settles only which configurations are co-present and
-
-how stages are ordered: an organism, a hurricane, and a field have different conditions of
-
-persistence, and a system incapable of ending has no termination condition. Changes in composition,
-
-organization, or other properties therefore need not end the system that undergoes them; the
-
-cessation of an earlier state is not the cessation of what it was a state of.
-
-
-
-A state is not a part of the system whose state it is. A persisting system has no earlier temporal
-
-parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
-
-earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
-
-persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
-
-rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
-
-temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
-
-temporal parts: a system that is straight and was bent is straight, and the present world has the
-
-past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
-
-nothing has incompatible properties. Under Postulate 6 the same holds of each version within its
-
-branch domain (§5.2.3). A version is not a part of anything that spans domains: it is a whole
-
-system, wholly present on its own domain’s stage, and the versions in different domains are
-
-numerically distinct systems that are co-present at each value of cosmological time
-
-(Definition 17.25) without composing a further system.
-
-
-
-A stage is not a setting in which systems persist: it is the whole of what exists in its branch
-
-domain at one value of cosmological time, persisting systems included, so no stage persists, and a
-
-later stage, however similar, is a different stage. Where successive states of a system are
-
-qualitatively identical, nothing in the system has changed; the earlier state is still a different
-
-state, because it was the system’s state at an earlier stage, and that stage is no longer present.
-
-The present world has acquired the past-tensed property of having been, at that stage, such that the
-
-system was in that state. When a system’s atoms break apart and disperse, by contrast, an
-
-organization ceases (item (iii) above), and the system ends with it only if that organization is
-
-among its conditions of persistence. Temporal and generative progression alone ends no system and no

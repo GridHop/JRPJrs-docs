@@ -1,4 +1,63 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 32 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 32 of 73 · 1,790 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-32.md">Raw Markdown</a><a href="part-31.html">Previous part</a><a href="part-33.html">Next part</a></nav><main class="source"><div>proposition φ,</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 32 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 32 of 73 · 1,791 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-32.md">Raw Markdown</a><a href="part-31.html">Previous part</a><a href="part-33.html">Next part</a></nav><main class="source"><div>b’s stage at σ, is the single-domain CTGP law. No record in one domain depends on the state of</div>
+<div>another.</div>
+<div>&nbsp;</div>
+<div>Proof. The first claim follows from Postulate 6(ii) and (iv) and Proposition 17.30, since the main</div>
+<div>line’s events are sampled by the single-domain kernel. The second follows from Proposition 17.28. □</div>
+<div>&nbsp;</div>
+<div>Definition 17.33 (Branching persistence). A system persists through a branching with branching value</div>
+<div>σ_b if it exists on the shared stage at σ_b. Its version in a successor domain is the system in that</div>
+<div>domain whose configuration is the immediate lawful successor of its configuration on the shared</div>
+<div>stage. The versions are numerically distinct from one another, none is a part of a system spanning</div>
+<div>domains, and each was the system itself at σ_b; identity holds at a stage (§5.2.3).</div>
+<div>&nbsp;</div>
+<div>Proposition 17.34 (Domains and admissible histories). In the discrete model of §Q4, with initial</div>
+<div>state Ψ_{σ_0} on the root, the only domain present at σ_0, the map that sends each domain present at</div>
+<div>σ_n to the sequence of transition events along its lineage is a bijection from 𝔅(σ_n) onto ℋ_n</div>
+<div>(Definition Q4.7).</div>
+<div>&nbsp;</div>
+<div>Proof. By induction on n. At σ_0 the root is the only domain, and ℋ_0 contains only the empty</div>
+<div>history. Suppose the claim holds at σ_n, and let b be the domain present at σ_n with history ω. At</div>
+<div>the transition to σ_{n+1}, b generates one successor for each k with Pr(k | Ψ_n(ω)) &gt; 0</div>
+<div>(Proposition 17.30): the main-line event continues b, and each other event founds a new domain. The</div>
+<div>lineage histories of these successors are the sequences ωk, each obtained once, and they are exactly</div>
+<div>the elements of ℋ_{n+1} that extend ω. Distinct histories have disjoint sets of extensions, so the</div>
+<div>map at σ_{n+1} is again a bijection. □</div>
+<div>&nbsp;</div>
+<div>Definition 17.35 (Branch weight). In the setting of Proposition 17.34, the branch weight of a domain</div>
+<div>b present at σ_n is w(b) = Pr(ω_b | Ψ_{σ_0}), where ω_b is the sequence of transition events along</div>
+<div>b’s lineage. For a set A of domains present at σ_n, w(A) = Σ_{b ∈ A} w(b).</div>
+<div>&nbsp;</div>
+<div>Proposition 17.36 (Properties of branch weight). In the setting of Proposition 17.34: (i)</div>
+<div>w(𝔅(σ_n)) = 1 for every n. (ii) If b is present at σ_n, the domains present at σ_{n+1} whose</div>
+<div>lineages contain b’s stage at σ_n have total weight w(b), and the one among them whose last event is</div>
+<div>k has weight w(b) Pr(k | Ψ_n(ω_b)). (iii) For every past-tensed proposition φ concerning stages up</div>
+<div>to σ_m, the weight of the domains present at σ_n in which φ holds is the same for every n ≥ m and</div>
+<div>equals the single-domain CTGP probability that φ holds. (iv) For every set R ⊆ ℋ_n, the weight of</div>
+<div>the domains present at σ_n whose lineage histories lie in R equals Pr(R | Ψ_{σ_0}), the probability</div>
+<div>that single-domain CTGP assigns to R.</div>
+<div>&nbsp;</div>
+<div>Proof. (iv) follows from Proposition 17.34 and Definition 17.35, and (i) is (iv) with R = ℋ_n. For</div>
+<div>(ii), Pr(ω_b k | Ψ_{σ_0}) = Pr(ω_b | Ψ_{σ_0}) Pr(k | Ψ_n(ω_b)), and the probabilities</div>
+<div>Pr(k | Ψ_n(ω_b)) sum to 1 because W is unitary and Σ_k F_k† F_k = 1. For (iii), φ holds in a domain</div>
+<div>present at σ_n if and only if it holds in the member of that domain’s lineage present at σ_m</div>
+<div>(Propositions 17.22 and 17.26), so the domains in question are the descendants at σ_n of the domains</div>
+<div>present at σ_m in which φ holds; applying (ii) n − m times shows that their weight equals the weight</div>
+<div>of the latter, which by (iv) is the single-domain probability of φ. □</div>
+<div>&nbsp;</div>
+<div>Proposition 17.37 (Count and weight in repeated trials). In the setting of Proposition 17.34,</div>
+<div>suppose that each of the first n transitions admits, in every domain, exactly two events, with</div>
+<div>probabilities p and 1 − p, where 0 &lt; p &lt; 1 and p ≠ 1/2. Fix ε with 0 &lt; ε &lt; |p − 1/2|, and let A_n be</div>
+<div>the set of domains present at σ_n whose lineages realize the first event in a fraction of the n</div>
+<div>transitions that lies within ε of p. Then |A_n| / 2^n → 0, while w(A_n) → 1, as n → ∞.</div>
+<div>&nbsp;</div>
+<div>Proof. By Proposition 17.34 the 2^n domains present at σ_n correspond one-to-one with the 2^n event</div>
+<div>sequences, so |A_n| / 2^n is the probability, in n independent trials with probability 1/2 each,</div>
+<div>that the relative frequency of the first event lies within ε of p. This tends to 0 by the weak law</div>
+<div>of large numbers, since |p − 1/2| &gt; ε. By Proposition 17.36(iv), w(A_n) is the probability of the</div>
+<div>same event in n independent trials with probability p each, which tends to 1 by the same law. □</div>
+<div>&nbsp;</div>
+<div>Proposition 17.38 (Past-tensed properties cannot be copied). Let σ′ &lt; σ_c ≤ σ. For every non-tensed</div>
+<div>proposition φ,</div>
 <div>&nbsp;</div>
 <div>        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ′} ⊨ φ.</div>
 <div>&nbsp;</div>
@@ -89,89 +148,8 @@
 <div>(§§10.3–10.4). Within Parts V–X, unprefixed section, result, equation, table, and appendix numbers</div>
 <div>refer to Parts V–X, and references to Parts I–IV are marked as such.</div>
 <div>&nbsp;</div>
-<div>Three layers of claim run through this preprint and should be kept distinct. Layer 1 is established</div>
-<div>mathematics adopted without modification: the perspective-neutral framework for quantum reference</div>
-<div>frames with a finite symmetry group, quantum instruments (Kraus operators) for stochastic single-</div>
-<div>outcome dynamics, and piecewise-deterministic quantum jump processes in continuous time. Layer 2</div>
-<div>consists of the definitions proposed here: the complete ontological state, the space of admissible</div>
-<div>histories, the determinacy criterion, the cross-frame identification criterion, and the validity</div>
-<div>condition for frame-relative laws. Layer 3 is the concrete model of Part VII, which shows that the</div>
-<div>Layer 2 definitions are jointly satisfiable by an explicit dynamics. Part IX adds a further kind of</div>
-<div>material, a research program, whose items are labeled by status: proved theorems and propositions,</div>
-<div>definitions offered as proposals, and conjectures or targets that remain open.</div>
-<div>&nbsp;</div>
-<div>Three kinds of result should likewise be kept apart. An existence result says that at least one</div>
-<div>model in a specified class satisfies a given set of commitments. A general compatibility result</div>
-<div>would say that every physically admissible QRF theory can accommodate those commitments. A physical</div>
-<div>adequacy result would say that the model reproduces the relevant features of established quantum</div>
-<div>physics and relativity. This preprint establishes an existence result. It does not establish the</div>
-<div>other two, and §17 states precisely why not.</div>
-<div>&nbsp;</div>
-<div>Interpretation enters at identifiable points, and those points are flagged in the text. The theorems</div>
-<div>are mathematical consequences of the definitions. The claims that the perspective-neutral state and</div>
-<div>the truth profile represent what exists, and that each orbit of frame descriptions represents one</div>
-<div>realized present with one history in its branch domain, are interpretive theses (Ontological Reading</div>
-<div>4.3 and Thesis 5.10). They are what CTGP adds to the mathematics, and they are argued for rather</div>
-<div>than derived. The spaces of histories and the probability measures over future trajectories used</div>
-<div>throughout are mathematical representations of possibilities; they do not assert that past or future</div>
-<div>stages exist (§4.5).</div>
-<div>&nbsp;</div>
-<div>Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism</div>
-<div>for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and</div>
-<div>continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP</div>
-<div>adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic</div>
-<div>quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)</div>
-<div>states the scope of the results and the open problems, and maps the results back to the original</div>
-<div>questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the</div>
-<div>verification script for the model and the finite theorems, with its output and the information</div>
-<div>needed to reproduce it, and Appendix C contains separate scripts for the results of §§13.8–13.11 and</div>
-<div>§14.5.</div>
-<div>&nbsp;</div>
-<div>Parts V–X add no postulates, Postulate 6 enters only through the generative law (§4.1), and nothing</div>
-<div>here is an empirical result. The aim is to replace schematic statements about CTGP and quantum</div>
-<div>theory with definitions precise enough to be proved or refuted.</div>
-<div>&nbsp;</div>
-<div>====================================================================================================</div>
-<div>PART V. The Problem</div>
-<div>====================================================================================================</div>
-<div>&nbsp;</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>Q1. Introduction</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>&nbsp;</div>
-<div>CTGP claims that the present is all that exists—the present stages of all branch domains at one</div>
-<div>value of cosmological time (Parts I–IV, §5.5)—that each stage is generated from its preceding stage</div>
-<div>by physical law, and that truths about the past are grounded Lucretian-style in the present world’s</div>
-<div>primitive past-tensed properties: the present world has the property *having been, at stage σ′, such</div>
-<div>that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique factual past within</div>
-<div>each branch domain, CTGP requires single-outcome realism in quantum theory, which excludes the</div>
-<div>standard Everettian ontology, and it rejects relational interpretations on which facts are relative</div>
-<div>to observers (Parts I–IV, §10.1).</div>
-<div>&nbsp;</div>
-<div>Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-</div>
-<div>Ruiz &amp; Brukner 2019; Vanrietvelde, Höhn, Giacomini &amp; Castro-Ruiz 2020; de la Hamette &amp; Galley 2020),</div>
-<div>there is no external classical reference frame: a physical system is described relative to another</div>
-<div>quantum system. A system in a definite position relative to one frame can be in a superposition, and</div>
-<div>entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?</div>
-<div>If two frames describe the present differently, what makes them descriptions of one present and one</div>
-<div>history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has</div>
-<div>many frame-relative descriptions?</div>
-<div>&nbsp;</div>
-<div>A prior analysis of these questions proposed the schematic representation</div>
-<div>&nbsp;</div>
-<div>        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},</div>
-<div>&nbsp;</div>
-<div>in which S_σ is the present physical state governing successor-state generation, L_σ is the present</div>
-<div>world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}</div>
-<div>represents the truths newly acquired about what occurred during the transition. It drew a key</div>
-<div>distinction: CTGP’s unique factual history in each branch domain must be grounded in the chosen</div>
-<div>single-outcome quantum ontology, and L represents truths about the history actually generated rather</div>
-<div>than serving as an independent mechanism that determines which history occurs. It identified four</div>
-<div>tasks:</div>
-<div>&nbsp;</div>
-<div>    (T1) Which propositions are determinate under the chosen quantum ontology.</div>
-<div>&nbsp;</div>
-<div>    (T2) How corresponding physical facts are identified across quantum reference frames.</div>
-<div>&nbsp;</div>
-<div>    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.</div>
-<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-32.md">Raw Markdown</a><a href="part-31.html">Previous part</a><a href="part-33.html">Next part</a></nav></body></html>
+<div>Three layers of claim run through this preprint, each built on the one before it. Layer 1 is</div>
+<div>established mathematics, adopted in full and without modification: the perspective-neutral framework</div>
+<div>for quantum reference frames with a finite symmetry group, quantum instruments (Kraus operators) for</div>
+<div>stochastic single-outcome dynamics, and piecewise-deterministic quantum jump processes in continuous</div>
+<div>time. Layer 2 consists of the definitions proposed here: the complete ontological state, the space</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-32.md">Raw Markdown</a><a href="part-31.html">Previous part</a><a href="part-33.html">Next part</a></nav></body></html>

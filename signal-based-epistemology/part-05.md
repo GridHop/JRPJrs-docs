@@ -1,6 +1,22 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 17 (1,784 words)
+Part 05 of 17 (1,789 words)
+
+much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and
+
+learned significance are still minimal, this weighting comes mostly from built-in biases and bodily
+
+state. Caregivers supplement it from outside: exaggerated faces, sing-song speech, and responses
+
+timed to the infant's own actions make certain signals more likely to gain attention and teach which
+
+signals matter. A newborn's preference for its mother's voice, acquired through sound registered
+
+before birth, shows that registering and the learning of held patterns begin before birth (DeCasper
+
+& Fifer, 1980).
+
+
 
 Attention can be drawn to signals that never reach awareness, a point accepted even by researchers
 
@@ -307,27 +323,3 @@ corresponds to anything outside the system.
 Because pattern processing and pattern matching do not require awareness, what reaches awareness has
 
 usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems simply
-
-to be heard, already meaningful, rather than assembled; the assembling took place below awareness.
-
-This is the immediacy of first-person awareness described in Section 4.4: immediate, but not a view
-
-of the signals themselves.
-
-
-
-This account says where subjective experience comes from and what it depends on: signals, and a
-
-system's interpreting of them. It does not explain why interpreting that registers with awareness is
-
-subjectively experienced at all; that question remains open, consistent with the scope of this
-
-framework.
-
-
-
-3.6.2 Diminished Signals and Diminished Interpreting
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

@@ -1,6 +1,72 @@
 # Signal-Based Epistemology — Explained
 
-Part 12 of 17 (1,788 words)
+Part 12 of 17 (1,795 words)
+
+while still preserving distinct identity.
+
+
+
+10.3 Functional Autonomy Under Shared Constraints
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A useful formulation of independence is:
+
+
+
+> Functional autonomy under shared constraints
+
+
+
+This means that multiple entities can:
+
+
+
+• Exist within the same environment
+
+
+
+• Obey the same physical laws
+
+
+
+• Interact causally
+
+
+
+while maintaining:
+
+
+
+• Separate internal states
+
+
+
+• Independent processes
+
+
+
+• Distinct identities
+
+
+
+For example:
+
+
+
+• Multiple computers on a network
+
+
+
+• Animals within an ecosystem
+
+
+
+• Individuals within a society
+
+
 
 Each system operates independently, even though they are embedded within a shared context.
 
@@ -221,6 +287,48 @@ These criteria suit systems such as persons and organisms; conditions of persist
 kind of entity. In every case, a change in a system's state does not by itself end the system whose
 
 state it is.
+
+
+
+Some of these changes are brought about by the person whose state changes. Self-generated signals
+
+are not only interpreted; they also leave lasting changes in the person who generates them,
+
+strengthening some connections, weakening others, and forming new ones (Xu et al., 2009). Mentally
+
+rehearsing a piano exercise, for example, reshapes the motor cortex and improves performance, though
+
+less than physical practice does (Pascual-Leone et al., 1995). In this way a person can use their
+
+own signals to develop their abilities, which requires that the person already exist and already
+
+have the abilities being built on.
+
+
+
+An artificial component becomes part of the body a person controls and feels to the degree that it
+
+is joined into the person's own signal loop: moved by signals the person generates, and returning
+
+signals the person interprets as coming from their own body. In one case, sensors on a brain-
+
+controlled robotic hand produced touch that its user, a man with paralysis, felt in his own palm and
+
+fingers (Flesher et al., 2021). Amputees given nerve-connected prostheses with touch feedback for
+
+home use came to use them readily as hands rather than as occasional tools (Graczyk et al., 2018).
+
+Such joining is still partial: the control and feeling these devices provide remain far from those
+
+of a natural limb. The component is new, but it becomes part of a person who already exists. Being
+
+joined into that loop is not the only way to be part of a body: an abnormal growth such as a tumor
+
+is physically part of the body, grown from the person's own cells and kept alive by the person's
+
+blood supply, yet it is not under the person's control and does not serve the body's coordinated
+
+functioning, since it grows outside the body's normal regulation.
 
 
 
@@ -727,169 +835,5 @@ At the core of the framework is a multi-stage process:
 
 
 2.  Detection
-
-
-
-• A system (biological or technological) receives these signals, processes and matches them, and
-
-  registers those that processing and matching single out from baseline and noise
-
-
-
-• Detection is constrained by the system's capabilities
-
-
-
-3.  Inference
-
-
-
-• The system interprets the detected signals
-
-
-
-• Meaning is constructed based on available data and internal models
-
-
-
-This can be summarized as:
-
-
-
-> Reality → Signal → Internal Generation ↔ Detection ↔ Iteration → Interpretation → Knowledge
-
-
-
-At no point does the observer access reality directly; all access is mediated through this chain.
-
-
-
-Internal generation here denotes the system's own active production of internal signals—predictions,
-
-internal states, and interpretive structures—which interacts iteratively with detection. On the
-
-observer's side, the movement from detection through interpretation to knowledge has the layered
-
-structure set out in Section 3.6:
-
-
-
-> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
-
-pattern matching → registering + awareness → focused registering + observing + recognition →
-
-reflection → reflective confirmation (a comparison) → knowledge
-
-
-
-12.3 External and Internal Domains Unified
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A key result of this framework is the unification of external and internal knowledge processes.
-
-
-
-External Domain
-
-
-
-• Observation of objects, events, and environments
-
-
-
-• Measurement through instruments
-
-
-
-• Scientific experimentation
-
-
-
-Internal Domain
-
-
-
-• Memory reconstruction
-
-
-
-• Formation of intentions and conceptualizations
-
-
-
-• Unintentional formation of emotions and desires through the person's own evaluations
-
-
-
-• Interpretation of bodily states
-
-
-
-• Self-awareness and introspection
-
-
-
-• Active generation and iterative modification of mental content
-
-
-
-In both domains:
-
-
-
-• Signals are generated and detected
-
-
-
-• Patterns are iteratively constructed and interpreted
-
-
-
-• Knowledge is dynamically formed
-
-
-
-Thus:
-
-
-
-> There is no fundamental epistemic divide between "outer reality" and "inner experience"---both are
-
-known through signal-mediated processes, although one's own intentions, conceptualizations,
-
-structured emotions, and desires are formed rather than inferred.
-
-
-
-12.4 Persistence and the Past
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The framework also clarifies the status of the past:
-
-
-
-• Past events are not directly accessible
-
-
-
-• Access to them depends on causal traces encoded in present structures
-
-
-
-• Memory, records, and environmental imprints serve as carriers of this information
-
-
-
-This leads to a refined understanding:
-
-
-
-> The past is not observed—it is reconstructed from present signals.
 
 

@@ -1,6 +1,34 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 73 (1,791 words)
+Part 04 of 73 (1,793 words)
+
+produced. CTGP's M(σ) formalism makes this precise: the domain formally represents the generated
+
+history leading to the present state, not a restriction over a pre-existing complete block.
+
+
+
+4.3 What CTGP Inherits from Growing-Block Models, and Where It Departs
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Ellis and Rothman (2010)'s 'crystallizing block universe' provides the closest prior art. They argue
+
+that spacetime crystallizes from an uncertain quantum future into a determinate past, using quantum
+
+indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
+
+commitment to objective temporal becoming but differs in several respects. First, CTGP does not
+
+require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
+
+cosmological time, a classical geometric invariant, and is compatible with multiple quantum
+
+interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
+
+ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter
 
 system without requiring quantum indeterminacy as the mechanism of generation, while remaining
 
@@ -34,13 +62,13 @@ block-universe, growing-block, and presentist interpretations, including the gen
 
 of CTGP and BCTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether
 
-the solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive,
+the solution represents a pre-existing structure or a generated one. CTGP adopts that mathematics in
 
-not that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-
+full and does not claim that any of it is wrong; its claim concerns what the solutions represent.
 
-value structure and the phenomenological constraint — to prefer its generative reading over the
+What CTGP adds is a principled reason — grounded in the initial-value structure and the
 
-static one.
+phenomenological constraint — to prefer its generative reading over the static one.
 
 
 
@@ -50,9 +78,9 @@ and matter: wherever there is spacetime, they constrain how its curvature is rel
 
 content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
-physical interaction is local, nothing interacts directly with an earlier or later event, and access
+physical interaction is local, nothing interacts directly with an earlier or later event, and what
 
-to earlier events runs only through present records and signals; but the equations do not say
+occurred earlier is known only through present records and signals; but the equations do not say
 
 whether that is because earlier and later events lie elsewhere in an existing spacetime or because
 
@@ -279,27 +307,3 @@ parameterized by cosmological time. In the big-bang-origin formulation used here
 maximal proper time elapsed since the initial singularity (§6.1); a surface-relative generalization
 
 for bouncing spacetimes is given in §6.10.1. In the emergent geometric regime, the generation
-
-parameter σ is a monotone relabeling of this function (Appendix A.3). This provides a physically
-
-grounded temporal ordering of successive states of reality and resolves objections based on the
-
-relativity of simultaneity. In FLRW solutions, cosmological time is the familiar cosmic time t,
-
-equal to the proper time along the comoving matter congruence. That is how the parameter is realized
-
-and measured, not what defines it (§6.3). Prior to geometric emergence, σ functions as a pre-
-
-geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
-
-beyond what is already present in standard cosmology.
-
-
-
-Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
-
-cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and
-
-ρ_c := T_{μν} u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is
-
-the family of worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the

@@ -1,6 +1,40 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 66 (1,795 words)
+Part 05 of 67 (1,788 words)
+
+of a film’s frames, separated by gaps. Where film frames are mentioned (§1, §3.2, §4.2, §4.5), it is
+
+only to contrast them with CTGP’s continuous, gapless generation.
+
+
+
+State. The state of a system, or of the universe as a whole, is its complete physical condition at
+
+one value of cosmological time: how its constituents are arranged (its configuration), together with
+
+how they are changing at that time. In general relativity the universe’s state at a stage is
+
+represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
+
+condition of something at a time, not an entity: it does not persist, though what it is a state of
+
+may. This fixes what it means for State A to turn into State B: the universe, which was in State A,
+
+is now in State B. State A, being only the universe’s condition at an earlier stage, does not
+
+survive inside State B in altered form; what continues is the universe whose state it was. The
+
+complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian profile
+
+to the physical state.
+
+
+
+5.2 Postulate 4: Persistence Through Causal Continuity and Records
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
 
@@ -84,7 +118,7 @@ also genuinely had a past.
 
 Within CTGP, “the past” refers to what was the case — every event that occurred and every condition
 
-that obtained — at any earlier present, at any span or selection of earlier presents (such as a
+that held — at any earlier present, at any span or selection of earlier presents (such as a
 
 particular era), or at all earlier presents taken together, regardless of whether the systems
 
@@ -125,6 +159,50 @@ to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ
 not an existing region: it represents what was the case at the stages in T, and what makes that true
 
 is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
+
+
+
+Within CTGP, “the future” refers to what will be the case — every event that will occur and every
+
+condition that will hold — at any later present (any present to be), at any span or selection of
+
+later presents (such as a particular era), or at all later presents taken together, regardless of
+
+whether the systems involved currently exist. The future as such does not exist and never will: each
+
+present to be will exist once generated, but none will exist as future. The future, then, is what
+
+the term “the future” refers to, not the term or concept itself. The term and the concept it
+
+expresses exist as abstractions that let language refer to what will be the case; what they refer to
+
+is not yet generated and so does not exist, and, unlike the past, it is not yet factual, since the
+
+currently existing universe has no future-tensed properties to make statements about later presents
+
+true or false. What is settled now is present: the present state and the law fix which continuations
+
+are possible and how probable each is, and plans, predictions, and expectations are present states.
+
+Where the law admits more than one continuation, which one will be generated is not merely unknown
+
+but not yet settled; where it admits only one, that continuation still does not yet exist.
+
+
+
+Formally, M(σ) = ⋃_{σ′ < σ} Σ_{σ′} contains no later stage. A complete solution of the field
+
+equations also has level sets Σ_{σ″} with σ″ > σ, but on CTGP these describe continuations the
+
+dynamics would generate, not anything that exists or is yet the case, and no statement about them is
+
+determinate at σ (Definition Q5.1). Terms such as “future-directed,” “causal future,” “future Cauchy
+
+surface,” and “future boundary,” like “past-directed” and “causal past,” express order relations
+
+within the formal description; they do not refer to the future or the past in the senses defined
+
+here.
 
 
 
@@ -203,81 +281,3 @@ If past truths supervened on present categorical structure, then losing a record
 happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
 
 argument of §3.4: the economy claimed there is unification of the arrows of time under one
-
-mechanism, not parsimony of ontology, and the primitive properties posited here count against the
-
-latter. Because past-tensed properties are acquired through generation rather than consulted by it,
-
-the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
-
-therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
-
-in irreducible past-tensed properties of what presently exists. The ontology is leaner than
-
-eternalism in what exists, not in what is fundamental.
-
-
-
-Past, history, and Lucretian properties. For a person, and likewise for any system, three
-
-expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
-
-Lucretian properties. The person’s past is what was the case concerning that person. The person’s
-
-history, in the sense of what happened rather than an account of it, is that same past taken in
-
-order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
-
-that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
-
-the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
-
-property of the present universe that makes it true:
-
-
-
-        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
-
-
-
-By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each
-
-σ′ < σ and each φ about x, W_σ instantiates Had(σ′, φ) if and only if W_{σ′} ⊨ φ. Nothing that was
-
-the case concerning the person lacks a corresponding property, and no such property lacks something
-
-that was the case. The three expressions therefore differ in what they present, not in what they
-
-cover: “past” and “history” present what was the case, and “Lucretian properties” presents the
-
-present universe’s having been that way. Of the three, only the properties exist. The person’s past
-
-and history do not exist, yet they are factual, and the properties are what make them so; since a
-
-persisting system has no earlier temporal parts (§5.2.2), no part of the person could be the
-
-person’s past. Because the properties belong to the universe as a whole rather than to the person,
-
-the correspondence holds just as fully for a person who has died: the profile retains every property
-
-concerning that person at every later stage.
-
-
-
-Two further uses of “history” fall outside this correspondence. A history in the sense of a record,
-
-such as a medical history, a diary, or a biography, is a present physical configuration: it can be
-
-degraded, erased, or copied (§14.6; §5.2.3), and it can be inaccurate, whereas no Lucretian property
-
-can be any of these (Definition 17.20(b)). The formal history M_σ is a representation of the profile
-
-(Definition 17.20(c)), not a further thing alongside it.
-
-
-
-The correspondence of terms is not peculiar to CTGP. On any theory of time, a person’s past is
-
-whatever past-tense truths about the person are true in virtue of, and “past,” “history,” and talk
-
-of what a person has been all answer to that one role. Theories differ over what fills it (§Q5.7).

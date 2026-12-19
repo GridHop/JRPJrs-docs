@@ -1,6 +1,30 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 17 (1,784 words)
+Part 06 of 17 (1,789 words)
+
+to be heard, already meaningful, rather than assembled; the assembling took place below awareness.
+
+This is the immediacy of first-person awareness described in Section 4.4: immediate, but not a view
+
+of the signals themselves.
+
+
+
+This account says where subjective experience comes from and what it depends on: signals, and a
+
+system's interpreting of them. It does not explain why interpreting that registers with awareness is
+
+subjectively experienced at all; that question remains open, consistent with the scope of this
+
+framework.
+
+
+
+3.6.2 Diminished Signals and Diminished Interpreting
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Because experience depends both on the signals a system receives and on its interpreting of them, it
 
@@ -255,13 +279,3 @@ fulfill every expectation the system generates; it could escape exposure from th
 everything the system can check, it remained indistinguishable from a stream arising in the ordinary
 
 way, including in how it responds to the system's own activity and in the ways it departs from the
-
-system's predictions. Self-generated signals make that condition very difficult to meet, since the
-
-supplier would have to track or anticipate the system's own activity as it occurs and respond to it
-
-as an ordinary source would, and the longer a supply must be sustained, the more opportunities for a
-
-telling discrepancy arise. A supply that met the condition could not be exposed from the inside,
-
-because no signal available to the system would distinguish it from an ordinary stream; this is an

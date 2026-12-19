@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 17 (1,790 words)
+Part 01 of 17 (1,787 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -78,7 +78,17 @@ as a literal recording but as reconstruction from present neural states, and the
 
 which what occurred is known are distinguished from whatever makes it true that it occurred, a
 
-distinction that holds on presentist and non-presentist views of time alike.
+distinction that holds on presentist and non-presentist views of time alike. Self-generated signals
+
+also leave lasting changes in the person who generates them, so a person who already exists can
+
+develop their own abilities. Being part of the body is also a matter of degree: an artificial
+
+component joins the body a person controls and feels insofar as it enters that person's own signal
+
+loop, as some brain- and nerve-connected prostheses already partly do, while a tumor is physically
+
+part of the body yet not under the person's control.
 
 
 
@@ -152,7 +162,7 @@ everyday reasoning:
 
 
 
-• How do we access past events if only present evidence is available?
+• How do we know about past events if only present evidence is available?
 
 
 
@@ -202,17 +212,17 @@ necessary condition for knowledge, since knowledge requires some form of signal-
 
 and that implicit forms of confirmation are a foundational condition of cognition itself. Second, it
 
-entails that access to the past is indirect, limited to present-day traces and encodings rather than
+entails that knowledge of the past is indirect, drawn only from present-day traces and encodings
 
-preserved, co-existing records. Third, it establishes that internal mental states—whether one's own
+rather than from preserved, co-existing records. Third, it establishes that internal mental states—
 
-or another's—are not directly observable: another's are known by inference from signals, while
+whether one's own or another's—are not directly observable: another's are known by inference from
 
-awareness of one's own arises within one's own generating and interpreting of signals. Finally, it
+signals, while awareness of one's own arises within one's own generating and interpreting of
 
-suggests that there are structural limits to knowledge, not merely practical or technological ones,
+signals. Finally, it suggests that there are structural limits to knowledge, not merely practical or
 
-rooted in what signals can exist and be detected.
+technological ones, rooted in what signals can exist and be detected.
 
 
 
@@ -395,43 +405,5 @@ no paradox arises. Not all forms of awareness depend on reflective confirmation;
 aspects of cognition, though they rest on implicit confirmation, operate prior to and independently
 
 of reflective confirmation (Section 3.6).
-
-
-
-Thus, while confirmation is required for knowledge claims, the capacity to confirm is itself
-
-limited, both by the structure of reality and by the structure of cognition.
-
-
-
-2.2.1 Reflexivity and the Stability of Confirmation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The requirement that knowledge depends on confirmation raises a potential regress problem:
-
-
-
-• Knowledge requires confirmation
-
-
-
-• Confirmation requires detectable signals
-
-
-
-• Signals must be interpreted
-
-
-
-• Interpretation itself would seem to require confirmation
-
-
-
-This appears to generate an infinite regress, in which each level of validation demands further
-
-validation.
 
 

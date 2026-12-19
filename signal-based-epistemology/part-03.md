@@ -1,6 +1,48 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 17 (1,791 words)
+Part 03 of 17 (1,792 words)
+
+An accurate account of what one knows therefore distinguishes what one has confirmed from what one
+
+has been told, what one has inferred, and what one relies on, and keeps each within the scope of the
+
+grounds behind it.
+
+
+
+2.3 Science as Structured Confirmation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Science can be understood as the most refined system humanity has developed for formalizing
+
+confirmation. Rather than relying on isolated observation or authority, science imposes a structured
+
+process:
+
+
+
+• Observation of phenomena
+
+
+
+• Formulation of testable hypotheses
+
+
+
+• Experimental testing
+
+
+
+• Independent replication
+
+
+
+• Peer evaluation
+
+
 
 • Continuous revision based on evidence
 
@@ -671,37 +713,3 @@ These include:
 • Footprints, wear patterns, and physical deformations
 
 
-
-• Thermal residues (e.g., heat left on a surface)
-
-
-
-• Chemical traces (e.g., scent trails, molecular residue)
-
-
-
-• Radiation relics (e.g., cosmic background radiation)
-
-
-
-• Recorded data (e.g., images, logs, measurements)
-
-
-
-Such traces function as environmental imprints—present-day structures that encode information
-
-about past events.
-
-
-
-This leads to an important principle:
-
-
-
-> Access to the past is mediated through present signals.
-
-
-
-We do not observe past events directly; we observe the current state of systems that carry
-
-information about those events. Our present access to past events depends on their causal

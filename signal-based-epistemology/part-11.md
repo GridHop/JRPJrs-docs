@@ -1,6 +1,34 @@
 # Signal-Based Epistemology — Explained
 
-Part 11 of 17 (1,798 words)
+Part 11 of 17 (1,796 words)
+
+• A scientific instrument may detect radiation patterns beyond biological perception
+
+
+
+Thus:
+
+
+
+> What is detectable depends on the observer's detection capabilities.
+
+
+
+This reinforces the broader theme that knowledge is constrained by available signals and
+
+interpretive capacity.
+
+
+
+Beneath these differences lies each observer's built-in capacity—the physical tuning of its sensors
+
+and its innate biases—which determines which signatures can be received as signals for it at all
+
+(Section 3.6).
+
+
+
+8.7 Unified Principle of Detection
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -851,71 +879,5 @@ This definition allows for:
 
 
 • Mutual influence
-
-
-
-while still preserving distinct identity.
-
-
-
-10.3 Functional Autonomy Under Shared Constraints
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A useful formulation of independence is:
-
-
-
-> Functional autonomy under shared constraints
-
-
-
-This means that multiple entities can:
-
-
-
-• Exist within the same environment
-
-
-
-• Obey the same physical laws
-
-
-
-• Interact causally
-
-
-
-while maintaining:
-
-
-
-• Separate internal states
-
-
-
-• Independent processes
-
-
-
-• Distinct identities
-
-
-
-For example:
-
-
-
-• Multiple computers on a network
-
-
-
-• Animals within an ecosystem
-
-
-
-• Individuals within a society
 
 

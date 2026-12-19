@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 66 (1,794 words)
+Part 15 of 67 (1,799 words)
+
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+
+(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+
+whose successively generated states are qualitatively identical, not one standing outside the
+
+succession.
+
+
+
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
+
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
+
+value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
+
+time since the initial singularity. The converse does not hold. A worldline that falls into a black
+
+hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
+
+proper time and at a finite value of τ, so it meets no later level set, although later level sets
+
+are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
+
+end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
+
+finite, but where cosmological time has no end, τ increases without bound along it, so it meets
+
+every later level set. In both cases local time ends after a finite proper time while cosmological
+
+time continues, so an end of local time does not imply an end of cosmological time.
+
+
+
+Time as the length of a causal chain. Time can be defined as “the length of a chain of events
+
+ordered by causality.” This is a valid working definition of time, compatible with block-universe,
+
+growing-block, and CTGP readings alike, because it states what time measures, not which events of a
+
+chain exist. Because “a chain” is generic, the definition covers every chain, and each chain has its
+
+own length; this is why different chains between the same two events can have different times. The
+
+definition applies alike to past, present, and future times, and these readings differ only over
+
+which events of a chain exist: in the block universe, all of them; in the growing block, the past
+
+and present ones; in CTGP, the present ones, with earlier events having existed and any later events
+
+yet to exist. Under CTGP, the present time is the length of the chains that end at present events, a
+
+past time is the length a chain had up to an event that occurred, and any future time is the length
+
+a chain will have up to an event yet to be generated.
+
+
+
+Both terms of the definition are standard. A chain is a set of events in which every pair is
+
+causally ordered. In the continuum, a causal curve is such a chain, with every event along it and
+
+none missing, so the chain is gapless, and its length is the proper time along it: for a causal
+
+curve γ(λ) with tangent ẋ^μ = dx^μ/dλ, L(γ) = ∫ √(−g_{μν} ẋ^μ ẋ^ν) dλ, in signature −+++ and units
+
+with c = 1. CTGP is formulated in the continuum, and causal-set models are possible discrete
+
+realizations of it rather than its foundation. In such a realization the same definition is read
 
 discretely: the length of a chain is its number of links, a link being, in the established usage of
 
@@ -161,99 +239,3 @@ transition being to a qualitatively identical state (§9.4.1).
 Two things must be kept apart here, because the constitutive account establishes less than it may
 
 appear to. It establishes that there is a present: the totality of transitions is well defined
-
-whether or not any observer selects a slicing. It does not by itself establish either that those
-
-transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
-
-first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
-
-the conditions under which local generative transitions are consistent with those in neighboring
-
-regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
-
-advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
-
-admit many-fingered time: different choices of lapse and shift foliate the same spacetime
-
-differently while describing identical physics. What selects one foliation among these is
-
-cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
-
-constitutive argument therefore answers why there is a cosmic present; cosmological time answers
-
-which one it is. Presenting either as discharging both burdens would overstate the case.
-
-
-
-The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
-
-CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
-
-unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
-
-and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
-
-no time function of the required kind exists on them. The solution space of GR is a space of
-
-mathematical objects, most of which are not realized. What CTGP holds is that physically realized
-
-spacetime — the actual history that is generated — possesses such a present, and that the solutions
-
-lacking one are for that reason not candidate histories.
-
-
-
-The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
-
-ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
-
-spacetime structure rather than a feature added to a spacetime already given. A solution with closed
-
-timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
-
-sequence of generative stages could produce, since producing it would require an event to be among
-
-the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
-
-drawn around the theory to protect it; it is what the theory says about which geometries can be
-
-real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
-
-also uses the requirement that each stage suffice for its successors and the ordering by regular
-
-cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
-
-requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
-
-(§13).
-
-
-
-This also disposes of a question sometimes raised as though it bore on the matter: whether current
-
-physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
-
-next, and whether such absolute stasis has been shown impossible. Neither has been established, and
-
-neither needs to be. An absence of known examples together with an absence of a proof of
-
-impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
-
-in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
-
-not to be regenerated, and nothing that persists is exempt from generation. An unchanging
-
-configuration is one whose successively generated states are qualitatively identical, not one
-
-standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
-
-a describable condition within it.
-
-
-
-9.5 Foliation in Strong-Curvature Regimes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

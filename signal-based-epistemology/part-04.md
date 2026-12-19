@@ -1,6 +1,40 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 17 (1,798 words)
+Part 04 of 17 (1,797 words)
+
+• Thermal residues (e.g., heat left on a surface)
+
+
+
+• Chemical traces (e.g., scent trails, molecular residue)
+
+
+
+• Radiation relics (e.g., cosmic background radiation)
+
+
+
+• Recorded data (e.g., images, logs, measurements)
+
+
+
+Such traces function as environmental imprints—present-day structures that encode information
+
+about past events.
+
+
+
+This leads to an important principle:
+
+
+
+> Knowledge of the past is mediated through present signals.
+
+
+
+We do not observe past events directly; we observe the current state of systems that carry
+
+information about those events. What we can know of past events depends on their causal
 
 consequences, including detectable traces and records. These traces are not the past events
 
@@ -373,19 +407,3 @@ and unexpectedness—a mismatch with what the system predicted—all increase th
 gaining attention. On the side of the system, current goals, learned significance, matching
 
 sensitivity, bodily state, and emotional relevance weight the competition among registered signals,
-
-much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and
-
-learned significance are still minimal, this weighting comes mostly from built-in biases and bodily
-
-state. Caregivers supplement it from outside: exaggerated faces, sing-song speech, and responses
-
-timed to the infant's own actions make certain signals more likely to gain attention and teach which
-
-signals matter. A newborn's preference for its mother's voice, acquired through sound registered
-
-before birth, shows that registering and the learning of held patterns begin before birth (DeCasper
-
-& Fifer, 1980).
-
-

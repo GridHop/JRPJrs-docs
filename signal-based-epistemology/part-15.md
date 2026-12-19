@@ -1,6 +1,204 @@
 # Signal-Based Epistemology — Explained
 
-Part 15 of 17 (1,788 words)
+Part 15 of 17 (1,800 words)
+
+• Dependent on physical systems for representation and use
+
+
+
+This position avoids two extremes:
+
+
+
+• It does not treat abstractions as independent physical objects
+
+
+
+• It does not dismiss them as meaningless or unreal
+
+
+
+Instead:
+
+
+
+> Abstractions are real as informational or relational structures, but they are not physical
+
+substances.
+
+
+
+They exist:
+
+
+
+• In minds (as interpreted structures)
+
+
+
+• In systems (as encoded representations)
+
+
+
+• In shared frameworks (e.g., mathematics, language)
+
+
+
+A.7 Dependence on Physical Instantiation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Although abstractions are non-physical, they are:
+
+
+
+• Accessed through physical systems
+
+
+
+• Represented by physical states
+
+
+
+• Transmitted via physical signals
+
+
+
+For example:
+
+
+
+• A mathematical equation exists as an abstract relation
+
+
+
+• But it is written as symbols (physical) or stored in memory (physical encoding)
+
+
+
+Thus:
+
+
+
+> Abstractions require physical instantiation for access, but are not identical to those
+
+physical instantiations.
+
+
+
+A.8 Sensory Inaccessibility of Abstractions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Because abstractions lack physical properties:
+
+
+
+• They cannot be directly detected by sensory systems
+
+
+
+• They cannot be seen, heard, or tasted in themselves
+
+
+
+What is detected instead are:
+
+
+
+• Representations (words, symbols, neural activity)
+
+
+
+• Which are then interpreted as abstract meaning
+
+
+
+Thus:
+
+
+
+> We never perceive abstractions directly—we perceive physical representations and interpret them.
+
+
+
+A.9 Summary
+
+~~~~~~~~~~~
+
+
+
+This section clarifies the relationship between abstraction and physical reality:
+
+
+
+• Sensory systems (including taste) require physical interaction
+
+
+
+• Abstractions lack the physical properties required for such interaction
+
+
+
+• Therefore, abstractions cannot be directly sensed
+
+
+
+At the same time:
+
+
+
+• Emotions, language, and memory involve both physical processes and abstract interpretations
+
+
+
+• Abstractions are real as informational structures, but non-physical in nature
+
+
+
+• They depend on physical systems for representation, but are not reducible to those systems
+
+
+
+Thus:
+
+
+
+> Abstractions are non-physical structures that become accessible only through their physical
+
+representations and the interpretive processes applied to them.
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+Appendix A.10 Remembering and Imagining as Self-Generated Experience
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+A.10.1 The Appearance of Directness
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+It is often assumed that one's own memories and imaginings are directly given. When one recalls an
+
+event or forms a mental image, the experience can feel immediate and self-evident, as though one is
+
+"seeing" or "revisiting" something internally.
+
+
+
+However, within the signal-based framework, this appearance requires clarification:
+
+
 
 > Even one's own memories and imaginings are not directly given—they are internally generated
 
@@ -10,7 +208,9 @@ signals that are interpreted in the present.
 
 The sense of directness arises from the fact that both the generation and interpretation of these
 
-signals occur within the same person, giving the impression of unmediated access.
+signals occur within the same person, giving the impression that what is remembered or imagined is
+
+directly given.
 
 
 
@@ -276,7 +476,7 @@ This analysis leads to several implications:
 
 
 
-1.  Self-perception is mediated
+1. Awareness of one's own mental content is signal-based
 
 
 
@@ -322,9 +522,7 @@ A.10.8 Summary
 
 
 
-Perceiving one's own memories and imaginings does not involve directly observing anything stored or
-
-external. Instead:
+Remembering and imagining do not involve observing anything stored or external. Instead:
 
 
 
@@ -344,7 +542,7 @@ Thus:
 
 
 
-> Even self-perception of mental content follows the same signal-based structure: generation,
+> Even awareness of one's own mental content follows the same signal-based structure: generation,
 
 detection, and interpretation within the present.
 
@@ -653,131 +851,3 @@ X.4.1 Emotions
     conscious or subconscious,
 
 
-
-    rapid or extended,
-
-
-
-    deliberate or instinctive,
-
-
-
-    verbal or nonverbal.
-
-
-
-    Thus:
-
-
-
-    The immediacy of emotional experience reflects rapid or automatic evaluative processing, not
-
-    passive reception of externally contained emotion.
-
-
-
-X.4.1.1 Raw Affect vs Structured Emotion
-
-
-
-    A distinction may be drawn between:
-
-
-
-    Raw Affect:
-
-
-
-    Basic experiential valence or arousal, such as discomfort, pleasure, agitation, tension, or
-
-    generalized unease.
-
-
-
-    Structured Emotion:
-
-
-
-    Organized affective states directed toward interpreted circumstances, objects, or meanings
-
-    (e.g., fear of danger, anger at wrongdoing, shame over failure).
-
-
-
-    Raw affect may arise from:
-
-
-
-    physiological shifts,
-
-
-
-    chemical states,
-
-
-
-    hormonal fluctuation,
-
-
-
-    reflexive bodily activation.
-
-
-
-    Structured emotions, however, involve:
-
-
-
-    Affective states organized in response to interpretive evaluation, directed toward some
-
-    perceived or inferred object/circumstance.
-
-
-
-    Thus:
-
-
-
-    While not every affective sensation requires complex evaluative structuring, full emotions
-
-    involve interpretive/evaluative organization.
-
-
-
-    Each of an individual's structured emotions originates as one of that individual's reactions to
-
-    their own evaluation (conscious or not, rapid or deliberate) of the significance of something,
-
-    whether external, bodily, remembered, or imagined. That evaluation is part of what causes the
-
-    emotion but is not part of the emotion itself.
-
-
-
-    Structured emotions are therefore formed by the individual, though not intentionally. The
-
-    individual does not choose an emotion, and does not infer from signals that they have one; the
-
-    emotion arises because of what the individual understands through their own evaluation, which
-
-    requires attention but not intention, since attention can be captured without being directed
-
-    (Section X.3). For the same reason, an emotion is affected by what the individual, through that
-
-    evaluation, agrees or disagrees with: the same remark can give rise to satisfaction in a
-
-    listener who agrees with it and to irritation in one who disagrees, because each reacts to their
-
-    own evaluation of the remark rather than to the remark alone. An individual can intentionally
-
-    reconsider something, and the reconsidered evaluation can give rise to a different emotion, but
-
-    the emotion still arises as a reaction rather than as a choice.
-
-
-
-    Structured emotions are no less physical than raw affect. Each includes bodily changes that the
-
-    individual's own body produces, such as a quickened heartbeat, altered breathing, goosebumps, or
-
-    chills, and these changes are themselves signals, which the individual registers and feels as

@@ -1,10 +1,174 @@
 # Signal-Based Epistemology — Explained
 
-Part 13 of 17 (1,791 words)
+Part 13 of 17 (1,800 words)
+
+• A system (biological or technological) receives these signals, processes and matches them, and
+
+  registers those that processing and matching single out from baseline and noise
+
+
+
+• Detection is constrained by the system's capabilities
+
+
+
+3.  Inference
+
+
+
+• The system interprets the detected signals
+
+
+
+• Meaning is constructed based on available data and internal models
+
+
+
+This can be summarized as:
+
+
+
+> Reality → Signal → Internal Generation ↔ Detection ↔ Iteration → Interpretation → Knowledge
+
+
+
+At no point does the observer access reality directly; all access is mediated through this chain.
+
+
+
+Internal generation here denotes the system's own active production of internal signals—predictions,
+
+internal states, and interpretive structures—which interacts iteratively with detection. On the
+
+observer's side, the movement from detection through interpretation to knowledge has the layered
+
+structure set out in Section 3.6:
+
+
+
+> built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing →
+
+pattern matching → registering + awareness → focused registering + observing + recognition →
+
+reflection → reflective confirmation (a comparison) → knowledge
+
+
+
+12.3 External and Internal Domains Unified
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A key result of this framework is the unification of external and internal knowledge processes.
+
+
+
+External Domain
+
+
+
+• Observation of objects, events, and environments
+
+
+
+• Measurement through instruments
+
+
+
+• Scientific experimentation
+
+
+
+Internal Domain
+
+
+
+• Memory reconstruction
+
+
+
+• Formation of intentions and conceptualizations
+
+
+
+• Unintentional formation of emotions and desires through the person's own evaluations
+
+
+
+• Interpretation of bodily states
+
+
+
+• Self-awareness and introspection
+
+
+
+• Active generation and iterative modification of mental content
+
+
+
+In both domains:
+
+
+
+• Signals are generated and detected
+
+
+
+• Patterns are iteratively constructed and interpreted
+
+
+
+• Knowledge is dynamically formed
+
+
+
+Thus:
+
+
+
+> There is no fundamental epistemic divide between "outer reality" and "inner experience"---both are
+
+known through signal-mediated processes, although one's own intentions, conceptualizations,
+
+structured emotions, and desires are formed rather than inferred.
+
+
+
+12.4 Persistence and the Past
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework also clarifies the status of the past:
+
+
+
+• Past events are known only indirectly
+
+
+
+• Knowledge of them depends on causal traces encoded in present structures
+
+
+
+• Memory, records, and environmental imprints serve as carriers of this information
+
+
+
+This leads to a refined understanding:
+
+
+
+> The past is not observed—it is reconstructed from present signals.
+
+
 
 Importantly, this does not imply that past events did not happen; they genuinely occurred, and
 
-access to them is indirect and incomplete.
+knowledge of them is indirect and incomplete.
 
 
 
@@ -224,7 +388,7 @@ The framework can be summarized through the following core principles:
 
 
 
-> The past is accessed only through present traces.
+> The past is known only through the traces it has left in the present.
 
 
 
@@ -665,235 +829,3 @@ This leads to a refined understanding:
 
 
 > Scientific knowledge is constrained not only by current technology, but by what signals can exist
-
-and be detected.
-
-
-
-Additionally:
-
-
-
-• Competing theories may explain the same signals
-
-
-
-• Interpretation plays a central role in theory selection
-
-
-
-• Absolute certainty is not attainable—only increasing levels of confidence
-
-
-
-13.3 Implications for Human Certainty and Belief
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The framework highlights a gap between subjective certainty and epistemic reliability.
-
-
-
-Humans often:
-
-
-
-• Experience strong confidence in beliefs
-
-
-
-• Treat perception or memory as direct access to truth
-
-
-
-• Rely on intuition or authority
-
-
-
-However:
-
-
-
-• Confidence does not guarantee correctness
-
-
-
-• Memory is reconstructive
-
-
-
-• Perception is mediated and limited
-
-
-
-Thus:
-
-
-
-> Certainty is a psychological state, not a guarantee of truth.
-
-
-
-This has implications for:
-
-
-
-• Critical thinking
-
-
-
-• Evaluation of evidence
-
-
-
-• Interpretation of personal experience
-
-
-
-13.4 Implications for Knowledge Limits
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A central consequence of the framework is the recognition that:
-
-
-
-> Some truths may be permanently unknowable.
-
-
-
-This follows from:
-
-
-
-• Signal absence (no detectable trace)
-
-
-
-• Signal loss (information degraded or destroyed)
-
-
-
-• Detection limits (signals exist but cannot be observed)
-
-
-
-• Interpretive limits (signals cannot be fully understood)
-
-
-
-Examples include:
-
-
-
-• Fine-grained details of past events with no surviving traces
-
-
-
-• Internal mental processes not externally expressed
-
-
-
-• Hypothetical domains that do not interact with observable reality
-
-
-
-This reframes ignorance:
-
-
-
-• Not all unknowns are temporary
-
-
-
-• Some are structurally inaccessible
-
-
-
-• Others are knowable, but too costly for a given system to confirm (Section 2.2.3)
-
-
-
-13.5 Implications for Simulation and Digital Systems
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The distinction between representation and instantiation has practical consequences:
-
-
-
-• Simulations provide informational models, not physical realization
-
-
-
-• Digital systems can approximate behavior without reproducing underlying processes
-
-
-
-• Claims about equivalence between simulated and biological systems must be carefully evaluated
-
-
-
-This impacts discussions of:
-
-
-
-• Artificial consciousness
-
-
-
-• Virtual environments
-
-
-
-• Mind uploading
-
-
-
-Thus:
-
-
-
-> Simulation expands representation, but does not eliminate substrate constraints.
-
-
-
-13.6 Implications for Communication and Society
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because knowledge depends on signal interpretation:
-
-
-
-• Communication becomes essential for shared understanding
-
-
-
-• Explanation is required to structure and transmit knowledge
-
-
-
-• Miscommunication leads to divergence in interpretation
-
-
-
-This implies:
-
-
-
-• Societal knowledge depends on effective signal transmission and interpretation
-
-
-
-• Errors can propagate through flawed or incomplete signals
-
-

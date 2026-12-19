@@ -1,8 +1,6 @@
 # Info
 
-Part 18 of 25 (1,790 words)
-
-Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
+Part 18 of 25 (1,793 words)
 
 remain incomplete; however, regarding the origin of such directive components, that incompleteness
 
@@ -537,5 +535,15 @@ humans.
 
 
 That suggests an important principle:
+
+
+
+Complete understanding of consciousness is not necessary for accountability to be justifiedly
+
+applied.
+
+
+
+The question then becomes:
 
 

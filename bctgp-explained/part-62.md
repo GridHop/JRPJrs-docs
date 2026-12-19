@@ -1,6 +1,260 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 62 of 73 (1,796 words)
+Part 62 of 73 (1,795 words)
+
+Lewis, D. (1980). A subjectivist’s guide to objective chance. In R. C. Jeffrey (Ed.), Studies in
+
+    Inductive Logic and Probability, Vol. II (pp. 263–293). University of California Press.
+
+
+
+Lewis, D. (1986). On the Plurality of Worlds. Blackwell.
+
+
+
+Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
+
+    Mathematical Physics, 48, 119–130.
+
+
+
+Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
+
+    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
+
+
+
+Luc, J., & Placek, T. (2020). Interpreting non-Hausdorff (generalized) manifolds in general
+
+    relativity. Philosophy of Science, 87, 21–42.
+
+
+
+Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
+
+    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
+
+
+
+Marletto, C., & Vedral, V. (2017). Gravitationally induced entanglement between two massive
+
+    particles is sufficient evidence of quantum effects in gravity. Physical Review Letters, 119,
+
+    240402.
+
+
+
+Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
+
+
+
+Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
+
+
+
+Merricks, T. (2007). Truth and Ontology. Oxford University Press.
+
+
+
+Minev, Z. K., Mundhada, S. O., Shankar, S., Reinhold, P., Gutiérrez-Jáuregui, R., Schoelkopf, R. J.,
+
+    Mirrahimi, M., Carmichael, H. J., & Devoret, M. H. (2019). To catch and reverse a quantum jump
+
+    mid-flight. Nature, 570, 200–204.
+
+
+
+Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
+
+
+
+Müller, T. (2013). A generalized manifold topology for branching space-times. Philosophy of Science,
+
+    80(5).
+
+
+
+Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
+
+
+
+Page, D. N., & Geilker, C. D. (1981). Indirect evidence for quantum gravity. Physical Review
+
+    Letters, 47, 979–982.
+
+
+
+Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
+
+    observables. Physical Review D, 27(12), 2885–2892.
+
+
+
+Palin, J. R., Jr. (2026a). A Signal-Based Epistemology. Preprint, PhilArchive.
+
+
+
+Palin, J. R., Jr. (2026b). Free Will, Volition, and Self-Agency as Emergent Control Processes: A
+
+    Compatibilist Account. Preprint, PhilArchive.
+
+
+
+Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
+
+    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
+
+
+
+Parfit, D. (1984). Reasons and Persons. Oxford University Press.
+
+
+
+Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
+
+    localization. Physical Review A, 39, 2277–2289.
+
+
+
+Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
+
+
+
+Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
+
+    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
+
+
+
+Placek, T., & Belnap, N. (2012). Indeterminism is a modal notion: Branching spacetimes and Earman’s
+
+    pruning. Synthese, 187.
+
+
+
+Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
+
+    Astronomy & Astrophysics, 641, A1.
+
+
+
+Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
+
+    Astrophysics, 641, A6.
+
+
+
+Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
+
+    Astronomy & Astrophysics, 641, A7.
+
+
+
+Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
+
+    quantum field theory. Physical Review D, 105, 065003.
+
+
+
+Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
+
+    Aristotelian Society, 113, 321–363.
+
+
+
+Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
+
+
+
+Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
+
+    Communications, 6, 7913.
+
+
+
+Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
+
+
+
+Rickles, D. (2016). Philosophy of Physics. Polity Press.
+
+
+
+Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
+
+    Physical Review D, 61, 024002.
+
+
+
+Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
+
+    Astronomical Journal, 116, 1009–1038.
+
+
+
+Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
+
+    relativity. Philosophy of Science, 33(4), 341–344.
+
+
+
+Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
+
+
+
+Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.
+
+
+
+Saunders, S. (2010). Chance in the Everett interpretation. In S. Saunders, J. Barrett, A. Kent, & D.
+
+    Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
+
+
+
+Savitt, S. F. (2009). The transient nows. In W. C. Myrvold & J. Christian (Eds.), Quantum Reality,
+
+    Relativistic Causality, and Closing the Epistemic Circle. Springer.
+
+
+
+Schwinger, J. (1948). Quantum electrodynamics. I. A covariant formulation. Physical Review, 74,
+
+    1439–1461.
+
+
+
+Sebens, C. T., & Carroll, S. M. (2018). Self-locating uncertainty and the origin of probability in
+
+    Everettian quantum mechanics. British Journal for the Philosophy of Science, 69(1), 25–74.
+
+
+
+Shalm, L. K., et al. (2015). Strong loophole-free test of local realism. Physical Review Letters,
+
+    115, 250402.
+
+
+
+Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford University Press.
+
+
+
+Sinha, U., Couteau, C., Jennewein, T., Laflamme, R., & Weihs, G. (2010). Ruling out multi-order
+
+    interference in quantum mechanics. Science, 329, 418–421.
+
+
+
+Skow, B. (2015). Objective Becoming. Oxford University Press.
+
+
+
+Smolin, L. (2013). Time Reborn. Houghton Mifflin Harcourt.
+
+
+
+Sorkin, R. D. (1993). Impossible measurements on quantum fields. In B. L. Hu & T. A. Jacobson
 
     (Eds.), Directions in General Relativity, Vol. 2 (pp. 293–305). Cambridge University Press.
 
@@ -176,7 +430,7 @@ A.1 ADM Variables and Constraints
 
 
 
-        g_{μν} → (h_{ij}, N, N^i);  K_{ij} = (1/(2N))(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+        g_{μν} → (h_{ij}, N, N^i); K_{ij} = −(1/(2N))(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
 
 
 
@@ -202,7 +456,7 @@ A.2 Dynamical Equations
 
 
 
-        ∂_t h_{ij} = 2N K_{ij} + ∇_i N_j + ∇_j N_i
+        ∂_t h_{ij} = −2N K_{ij} + ∇_i N_j + ∇_j N_i
 
 
 
@@ -277,199 +531,3 @@ For reference, the chain from geometry to foliation is as follows: g_{μν} → 
 the maximal elapsed proper time, defined without choice → Σ_τ, future Cauchy surfaces when τ is
 
 regular → σ = F(τ), a labeling convention. The matter congruence enters only as a consequence: in
-
-cosmology, the maximizing geodesics are the comoving worldlines.
-
-
-
-A.4 ADM Equations Parameterized by σ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Substituting ∂_t = F′ ∂_σ into the ADM equations, with the lapse normalized to cosmic time:
-
-
-
-        ∂_σ h_{ij} = (2N/F′) K_{ij} + (1/F′)(∇_i N_j + ∇_j N_i)
-
-
-
-        ∂_σ K_{ij} = (1/F′)(standard ADM right-hand side)
-
-
-
-A.5 Expansion Scalar and Raychaudhuri Calibration
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let u^μ be the timelike unit vector field aligned with the matter congruence. The expansion scalar
-
-θ = ∇_μu^μ satisfies θ = d(ln √h)/dτ, measuring the fractional rate of local volume change of the
-
-foliation along the congruence. Its rate of change is governed by the Raychaudhuri equation:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} + ω_{μν}ω^{μν} - R_{μν}u^μu^ν + ∇_μa^μ
-
-
-
-In the irrotational, geodesic cosmological limit (ω_{μν} = 0, a^μ = 0) this reduces to:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} - R_{μν}u^μu^ν
-
-
-
-CTGP uses this result to interpret geometric growth in terms of foliation expansion rather than as a
-
-derivative dM/dσ of the generated domain treated as a scalar quantity. The expansion scalar θ
-
-provides the GR-native local measure of how the present hypersurface is extending relative to
-
-neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
-
-Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
-
-through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix B. Causal Structure Theorems and Their Application to CTGP
-
-----------------------------------------------------------------------------------------------------
-
-
-
-B.1 Global Hyperbolicity and Causal Order
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
-
-intersected exactly once by every inextendible causal curve. This property is widely believed to
-
-hold for our universe on cosmological scales (Hawking and Ellis 1973).
-
-
-
-Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
-
-chronological relation I^+(p) — the set of events reachable from p by future-directed timelike
-
-curves — determines the conformal structure of the spacetime metric. The topology and light-cone
-
-structure can be reconstructed uniquely up to an overall conformal factor from knowledge of the
-
-chronological order alone.
-
-
-
-Theorem B.2 (Malament, 1977). The causal ordering relation alone suffices to determine the conformal
-
-metric structure of relativistic spacetime under mild conditions. Temporal precedence is not a
-
-coordinate convention but a geometric fact encoded in causal relations.
-
-
-
-Theorem B.3 (Geroch, 1970). In a globally hyperbolic spacetime there exists a continuous time
-
-function — a function that strictly increases along every future-directed causal curve. Moreover,
-
-M ≅ ℝ × Σ, where each slice is a Cauchy hypersurface. This splitting is not imposed but follows from
-
-the causal structure.
-
-
-
-Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacetime, there exists a
-
-smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
-
-spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
-
-two smooth Cauchy foliations can be smoothly deformed into each other.
-
-
-
-B.2 Application to CTGP
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
-
-present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
-
-This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
-
-reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
-
-ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
-
-progressive generation of spacetime structure: at stage σ, only the present slice exists; the
-
-hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
-
-while mathematically definable within the full spacetime manifold, are not part of the generated
-
-domain.
-
-
-
-The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
-
-smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
-
-functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
-
-matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
-
-cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
-
-object introduced by CTGP; it is a distinguished time function that general relativity already
-
-provides.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix C. Vulnerability Assessment
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
-
-respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
-
-developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
-
-
-
-After these responses, the residual severity of each vulnerability is as follows. The foliation
-
-criticism is answered: the present is geometrically unique wherever cosmological time is regular,
-
-aligned with matter in cosmology, and globally defined through structure formation; the open cases
-
-are past-eternal, cyclic, and emergent cosmologies and non-uniform bounces, with single uniform
-
-bounces covered by §6.10.1. The underdetermination criticism is correct and is accepted in its
-
-precise form: the ontology is observationally equivalent to eternalism for fixed physics, and its
-
-empirical exposure is structural rather than observational (§12). The preferred-frame criticism is

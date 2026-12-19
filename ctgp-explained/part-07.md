@@ -1,6 +1,80 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 66 (1,792 words)
+Part 07 of 67 (1,799 words)
+
+acquired the past-tensed property of having been, at that stage, such that the system was in that
+
+state. When a system’s atoms break apart and disperse, by contrast, an organization ceases (item
+
+(iii) above), and the system ends with it only if that organization is among its conditions of
+
+persistence. Temporal and generative progression alone ends no system and no constituent of one; it
+
+ends only the earlier state.
+
+
+
+An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
+
+interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
+
+that persist, and its shape stands for their state; the clay in its current shape is the present
+
+stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
+
+or changes its own form for as long as its conditions of persistence hold. On a block reading, every
+
+shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
+
+only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
+
+had it has not, and what the earlier shape left behind is carried by the current shape itself:
+
+impressions and traces, some of which are records from which the earlier shape can partly be
+
+inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
+
+acting on it admit. Representations of past or future shapes, whether records, memories, or a
+
+complete mathematical description, are real as information held in present systems, but they are not
+
+further shapes, and nothing they describe exists anywhere else.
+
+
+
+The analogy has one main limit. Clay changes shape within a time and space that exist independently
+
+of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
+
+generative progression is itself the temporal ordering of what exists, and the time that tracks it
+
+belongs to the universe itself: cosmological time, a global time defined at every event by the
+
+geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
+
+singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
+
+matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
+
+anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
+
+FLRW models a clock comoving with the cosmic matter tracks it without correction.
+
+
+
+5.2.3 Lucretian Properties Cannot Be Copied
+
+
+
+Records can be copied; past-tensed properties cannot. The difference does not lie in the limits of
+
+any copying technique but in what each of them is. A record is a present physical configuration —
+
+the shape of a fossil, the grains of a photographic emulsion, the pattern of synaptic strengths that
+
+carries a memory — and a present configuration can, in principle, be reproduced: scanned, cast, or
+
+matched by a duplicate assembled for the purpose. A Lucretian property is not a configuration. It is
 
 a property of having been: having been, at stage σ′, such that φ (§5.2.1). Copying is a physical
 
@@ -209,83 +283,3 @@ carries the rate at which it is turning into later states: in general relativity
 curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
 
 that rate itself changes (§7, §8). Under stochastic laws, State A fixes not a single State B but the
-
-probabilities Pr(P(σ_B) | P(σ_A)) of the possible ones; these transition probabilities compose in
-
-the same way (the Chapman–Kolmogorov relation), and only one of the possible States B is realized
-
-(single-outcome realism, §10.1). In every case, existence follows the present stage: writing σ_now
-
-for the present stage, only P(σ_now) exists, and as σ_now advances from σ_A to σ_B, what exists
-
-passes from State A, through every intermediate state, to State B, never including two of them at
-
-once. Nor need the change be noticeable: over a short enough interval, State B can be all but
-
-indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
-
-
-
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
-
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
-
-a self-transition that can involve change but does not have to. The only change every such
-
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
-
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
-
-can occur but need not, and a system can remain physically unchanged over an interval while its
-
-state at the later stage is still a later state. For the universe as a whole, a condition that never
-
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
-
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
-
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
-
-other things, is a fact about its physics, not a requirement of becoming.
-
-
-
-Present physical records are instantiated in finite substrates and are therefore constrained by
-
-entropy production, decoherence, noise, and storage limitations. Record formation depends on
-
-amplification and stabilization of correlations; record persistence depends on resistance to
-
-thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
-
-incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
-
-that the universe’s accessible causal archive is finite and continually changing, without implying
-
-that all past truths are stored or that failure of record formation carries a Landauer cost.
-
-
-
-CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
-
-the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
-
-question for any presentist framework is what grounds physical continuity if earlier states do not
-
-persist. The structure of modern physics provides part of the answer. Conserved quantities arise
-
-from symmetries of physical law rather than from the persistence of particular physical
-
-configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
-
-momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
-
-however, these global conservation laws hold only where the spacetime possesses the corresponding
-
-symmetries; an expanding universe, for example, conserves no global energy in general. What holds
-
-generally is local conservation, ∇_μ T^{μν} = 0, and that local lawful continuity is what CTGP
-
-requires. Matter distributions, field configurations, and organizational structures may change, or
-
-cease to exist in their earlier form, while still undergoing lawful transformations constrained by

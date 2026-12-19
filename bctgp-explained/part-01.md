@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 73 (1,792 words)
+Part 01 of 73 (1,794 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -40,9 +40,9 @@ identified with the level sets of the cosmological time function, the maximal pr
 
 since the initial singularity, which are future Cauchy surfaces whenever cosmological time is
 
-regular. The identification is an interpretive posit, and the generation parameter σ is a monotone
+regular. The identification is an interpretive posit that rests on these results of general
 
-relabeling of cosmological time.
+relativity, and the generation parameter σ is a monotone relabeling of cosmological time.
 
 
 
@@ -52,17 +52,21 @@ inaccurate, but by the present universe’s past-tensed (Lucretian) properties: 
 
 material aspects of the present universe, acquired only through generation, that can be neither
 
-copied nor degraded. A system’s motion belongs to its present state; its movement over a span of
+copied nor degraded. The future, by contrast, is not yet generated: the present universe has no
 
-time is a matter of those past-tensed properties. The natural hypothesis that generation proceeds
+future-tensed properties, so statements about later stages of any branch domain are not yet true or
 
-faster where matter is denser fails in every class of laws analyzed, so the generation rate may vary
+false. A system’s motion belongs to its present state; its movement over a span of time is a matter
 
-with cosmic epoch but not across space. Presentist and eternalist readings of identical physics are
+of those past-tensed properties. The natural hypothesis that generation proceeds faster where matter
 
-observationally equivalent, yet the ontology is empirically exposed: it requires the fundamental
+is denser fails in every class of laws analyzed, so the generation rate may vary with cosmic epoch
 
-laws to be generable from the present state, a commitment that a confirmed chronology violation,
+but not across space. Presentist and eternalist readings of identical physics are observationally
+
+equivalent, yet the ontology is empirically exposed: it requires the fundamental laws to be
+
+generable from the present state, a commitment that a confirmed chronology violation,
 
 interventionist retrocausal dependence, or an indispensable future boundary condition or global
 
@@ -178,35 +182,39 @@ READER’S GUIDE
 
 
 
-Three layers of claim run through this preprint and should be kept distinct when assessing it. Layer
+Three layers of claim run through this preprint, each built on the one before it, and an assessment
 
-1 is established physics and mathematics adopted without modification: the initial-value formulation
+is clearest when each is weighed on its own terms. Layer 1 is established physics and mathematics,
 
-of general relativity, global hyperbolicity where applicable, cosmological proper time, relativistic
+adopted in full and without modification, on which the other two layers are built: the initial-value
 
-causal structure, conservation laws, the observed matter-frame and CMB structure, the perspective-
+formulation of general relativity, global hyperbolicity where applicable, cosmological proper time,
 
-neutral framework for quantum reference frames, and quantum instruments. Layer 2 is the ontological
+relativistic causal structure, conservation laws, the observed matter-frame and CMB structure, the
 
-interpretation: only the current generative stages exist; each earlier stage existed when it was
+perspective-neutral framework for quantum reference frames, and quantum instruments. Layer 2 is the
 
-present and does not persist, though its causal consequences persist within the present stages; the
+ontological interpretation of that physics and mathematics: only the current generative stages
 
-future is genuinely ungenerated; and, distinctively in BCTGP, every alternative the generative law
+exist; each earlier stage existed when it was present and does not persist, though its causal
 
-admits at a transition is generated in its own branch domain. Layer 3 comprises physical hypotheses
+consequences persist within the present stages; the future is genuinely ungenerated; and,
 
-about how generation is realized: the form of the generation law, any coupling it has to matter, and
+distinctively in BCTGP, every alternative the generative law admits at a transition is generated in
 
-the collapse-type law that supplies branching events. Layer 1 is not at issue. Layer 2 is argued on
+its own branch domain. Layer 3 comprises physical hypotheses about how generation is realized: the
 
-grounds of explanatory economy and coherence and carries the structural empirical commitment that
+form of the generation law, any coupling it has to matter, and the collapse-type law that supplies
 
-physical law be generable from the present. Layer 3 is where physical hypotheses can fail, and §11
+branching events. Layer 1 is not at issue. Layer 2 is argued on grounds of explanatory economy and
 
-shows that one natural family of them does. Objections directed at one layer should not be taken to
+coherence and carries the structural empirical commitment that physical law be generable from the
 
-bear on another.
+present. Layer 3 is where physical hypotheses can fail, and §11 shows that one natural family of
+
+them does. An objection to a Layer 3 hypothesis leaves Layers 1 and 2 untouched, and an objection to
+
+the ontological reading of Layer 2 leaves the established physics of Layer 1 untouched.
 
 
 
@@ -313,17 +321,3 @@ CTGP begins from two distinct sources of friction. The first is the well-known t
 the mathematical convenience of four-dimensional spacetime descriptions and (ii) the phenomenology
 
 of temporal passage and the asymmetry between past and future. The second, and less often
-
-foregrounded, is the explanatory gap between block universe ontology and the very existence of
-
-dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
-
-how or why any part of that structure would constitute or generate the felt succession of 'nows'
-
-that characterizes conscious experience.
-
-
-
-CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
-
-‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a

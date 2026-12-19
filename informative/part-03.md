@@ -1,3 +1,7 @@
+The child really did observe the Moon being in the sky. But the conclusion that the Moon is flying in the sky goes beyond what the observation itself establishes.
+Or suppose a child notices that their shadow follows them wherever they go and concludes that the shadow likes to follow them.
+Again, the observation is real. The interpretation is not thereby established.
+This gives us a useful distinction:
 Observing something, correctly identifying what was observed, and correctly explaining why it occurred are three different achievements that are not guaranteed to be achieved.
 Even when an observation is accurate, the explanation can be mistaken.
 And even when an explanation is plausible, it can remain unconfirmed.
@@ -127,16 +131,4 @@ CTGP accepts a metaphysical cost: primitive past-tensed properties need not supe
 This invites the familiar objection that Lucretian properties are metaphysically unilluminating or “cheat,” associated with critics such as Sider.
 
 The central distinction remains:
-
-What happened is not identical to what can presently be established about what happened.
-
-11. Causal influence, surviving information, and recoverability
-
-Suppose A causes B, B causes C, and C causes D. When D exists, A may no longer exist, and no observer may be able to reconstruct A from surviving evidence.
-
-Nevertheless, D may have its particular properties partly because A occurred.
-
-Three notions must remain distinct:
-
-causal influence ≠ surviving information ≠ recoverability
 

@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 66 (1,798 words)
+Part 02 of 67 (1,799 words)
+
+while effective low-energy laws (GR, QFT) govern the detailed dynamics realized upon generated
+
+hypersurfaces.
+
+
+
+References to the “σ field” denote the effective continuum representation of the primitive
+
+generative ordering parameter σ (§10.4).
+
+
+
+The generative reading of general relativity advanced here is not known to conflict with tested
+
+quantum physics, and it is compatible with several, though not necessarily all, current approaches
+
+to quantum gravity. Relativistic quantum field theory preserves relativistic causal structure at all
+
+experimentally tested scales, while decoherence explains the emergence of classical behavior without
+
+requiring fundamental retrocausality or the abandonment of causal ordering. Several interpretations
+
+of quantum mechanics remain compatible with a causally ordered ontology (§10.1), although CTGP’s
+
+single-outcome requirement excludes standard Everettian ontology, and among quantum-gravity
 
 approaches, causal set theory is a natural companion (§15.2).
 
@@ -54,19 +80,27 @@ continuous framework. Its core mathematical structures — the timelike gradient
 
 flow vector n^μ, smooth scalar-field representations, continuous propagation equations, a foliation
 
-by future Cauchy surfaces that is smooth wherever cosmological time is differentiable, and the ADM
+by future Cauchy surfaces that is smooth wherever the maximizing geodesics of cosmological time form
 
-dynamics — are all continuously defined. Continuity here refers to the generative ordering, not to
+a single-valued congruence, and the ADM dynamics — are all continuously defined. Continuity here
 
-the smoothness of every hypersurface: inside collapsed structure, the level sets of cosmological
+refers to the generative ordering, not to the smoothness of every hypersurface: inside collapsed
 
-time can acquire corners while remaining future Cauchy surfaces (§6.1). Causal-set models and other
+structure, the level sets of cosmological time can acquire corners while remaining future Cauchy
 
-discrete approaches to quantum gravity are compatible with CTGP as possible discrete realizations of
+surfaces (§6.1). Causal-set models and other discrete approaches to quantum gravity are compatible
 
-its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
+with CTGP as possible discrete realizations of its generative-ordering principles, but they are not
 
-picture is a continuously advancing generative flow, not a sequence of discrete frames.
+its ontological foundation. CTGP’s fundamental picture is a continuously advancing generative flow,
+
+not a sequence of discrete frames. Continuity of the progression does not require every physical
+
+quantity to change continuously: in the stochastic single-outcome dynamics of Parts V–X, the quantum
+
+state changes discontinuously at a collapse event, which occurs at an instant of the gapless
+
+progression, not in a gap between instants.
 
 
 
@@ -301,31 +335,3 @@ Any adequate theory of time must satisfy what we call the phenomenological const
 explain, rather than explain away, the felt asymmetry between past and future — the sense that one
 
 is moving through time from a fixed past into an open future, that the present is where things are
-
-'happening,' and that the past is closed while the future is not. This is not merely an intuitive or
-
-folk-psychological datum; it is a structural feature of experience that any reductive or eliminative
-
-account must engage.
-
-
-
-CTGP argues that the block universe does not meet this constraint in the sense sought here — not
-
-because it gives the wrong answer, but because its ontology supplies no becoming for the
-
-phenomenology to track. On the block view, all events are equally real and equally fixed. The
-
-subjective sense of temporal flow becomes at best an illusion — a feature of how observers represent
-
-their situation from inside the block — and at worst an inexplicable brute fact about certain
-
-classes of mathematical structures. The eternalist can reply that thermodynamics, memory formation,
-
-and the architecture of cognition explain why observers have this phenomenology; CTGP’s counter is
-
-that such mechanisms explain why an observer has the experience of passage, not whether passage is
-
-ontologically real. That is the philosophical disagreement at issue.
-
-

@@ -1,6 +1,134 @@
 # Signal-Based Epistemology — Explained
 
-Part 16 of 17 (1,795 words)
+Part 16 of 17 (1,799 words)
+
+    rapid or extended,
+
+
+
+    deliberate or instinctive,
+
+
+
+    verbal or nonverbal.
+
+
+
+    Thus:
+
+
+
+    The immediacy of emotional experience reflects rapid or automatic evaluative processing, not
+
+    passive reception of externally contained emotion.
+
+
+
+X.4.1.1 Raw Affect vs Structured Emotion
+
+
+
+    A distinction may be drawn between:
+
+
+
+    Raw Affect:
+
+
+
+    Basic experiential valence or arousal, such as discomfort, pleasure, agitation, tension, or
+
+    generalized unease.
+
+
+
+    Structured Emotion:
+
+
+
+    Organized affective states directed toward interpreted circumstances, objects, or meanings
+
+    (e.g., fear of danger, anger at wrongdoing, shame over failure).
+
+
+
+    Raw affect may arise from:
+
+
+
+    physiological shifts,
+
+
+
+    chemical states,
+
+
+
+    hormonal fluctuation,
+
+
+
+    reflexive bodily activation.
+
+
+
+    Structured emotions, however, involve:
+
+
+
+    Affective states organized in response to interpretive evaluation, directed toward some
+
+    perceived or inferred object/circumstance.
+
+
+
+    Thus:
+
+
+
+    While not every affective sensation requires complex evaluative structuring, full emotions
+
+    involve interpretive/evaluative organization.
+
+
+
+    Each of an individual's structured emotions originates as one of that individual's reactions to
+
+    their own evaluation (conscious or not, rapid or deliberate) of the significance of something,
+
+    whether external, bodily, remembered, or imagined. That evaluation is part of what causes the
+
+    emotion but is not part of the emotion itself.
+
+
+
+    Structured emotions are therefore formed by the individual, though not intentionally. The
+
+    individual does not choose an emotion, and does not infer from signals that they have one; the
+
+    emotion arises because of what the individual understands through their own evaluation, which
+
+    requires attention but not intention, since attention can be captured without being directed
+
+    (Section X.3). For the same reason, an emotion is affected by what the individual, through that
+
+    evaluation, agrees or disagrees with: the same remark can give rise to satisfaction in a
+
+    listener who agrees with it and to irritation in one who disagrees, because each reacts to their
+
+    own evaluation of the remark rather than to the remark alone. An individual can intentionally
+
+    reconsider something, and the reconsidered evaluation can give rise to a different emotion, but
+
+    the emotion still arises as a reaction rather than as a choice.
+
+
+
+    Structured emotions are no less physical than raw affect. Each includes bodily changes that the
+
+    individual's own body produces, such as a quickened heartbeat, altered breathing, goosebumps, or
+
+    chills, and these changes are themselves signals, which the individual registers and feels as
 
     part of the emotion. What distinguishes a structured emotion from raw affect is therefore not
 
@@ -495,179 +623,3 @@ X.5.3 Reflexive and Pre-Interpretive Responses
     understanding something as funny. When stimulation produced both laughter and mirth in another
 
     patient, she each time took something present to be funny, such as a picture she was naming or
-
-    the people in the room (Fried et al., 1998).
-
-
-
-    Thus:
-
-
-
-    The existence of reflexive reactions does not undermine the Generated-State Constraint, as
-
-    reflexes need not qualify as structured internal mental states in the relevant epistemic sense.
-
-
-
-    Within the layered chain of Section 3.6, purely reflexive reactions correspond to reception
-
-    followed directly by a response, without the structured pattern processing, pattern matching,
-
-    recognition, and interpretation through which generated internal states arise.
-
-
-
-X.5.4 Physical Realization
-
-
-
-    All generated internal states are physically instantiated through underlying physical processes
-
-    (e.g., neural activity, biochemical activity, computational states).
-
-
-
-    "Generation" refers to:
-
-
-
-    the process by which the state arises,
-
-
-
-    not:
-
-
-
-    the absence of physical realization.
-
-
-
-    Thus:
-
-
-
-    Generated internal states remain fully physically instantiated despite being constructively
-
-    formed.
-
-
-
-X.6 Implications
-
-~~~~~~~~~~~~~~~~
-
-
-
-    This framework yields several implications:
-
-
-
-    No Direct Transfer of Internal States
-
-
-
-    Emotions, desires, beliefs, and intentions cannot be directly transmitted between individuals;
-
-    only signals can be transmitted.
-
-
-
-    Interpretation Is Constitutive
-
-
-
-    Internal states are not merely influenced by interpretation—they are constituted by it.
-
-
-
-    Variability Across Individuals
-
-
-
-    Different individuals may generate different internal states from identical signals due to
-
-    differing interpretive structures.
-
-
-
-    Limits of Self-Knowledge and Other-Knowledge
-
-
-
-    Knowledge of internal states, one's own or another's, remains mediated and interpretive rather
-
-    than perfectly transparent.
-
-
-
-    Emotion Is Not Arbitrary Feeling
-
-
-
-    Structured emotion reflects evaluative significance-assignment rather than mere undirected
-
-    sensation.
-
-
-
-X.7 Summary Statement
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    Within a signal-mediated epistemic framework, all structured internal mental states—including
-
-    emotions, desires, intentions, beliefs, conceptualizations, and perceived meanings—are generated
-
-    by the individual through interpretive processing applied to signals.
-
-
-
-    External inputs constrain and trigger such processes but do not themselves contain or transmit
-
-    the resulting internal states.
-
-
-
-    Interpretive processing may occur consciously or subconsciously, verbally or nonverbally,
-
-    deliberately or automatically.
-
-
-
-    Accordingly:
-
-
-
-    Internal mental states are not passively received from reality but actively generated by
-
-    individuals through structured evaluative and interpretive processing of signals.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-References
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-Anderson, B. A., Laurent, P. A., & Yantis, S. (2011). Value-driven attentional capture. Proceedings
-
-    of the National Academy of Sciences, 108(25), 10367–10371.
-
-
-
-Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
-
-
-
-Blakemore, S.-J., Wolpert, D. M., & Frith, C. D. (1998). Central cancellation of self-produced
-
-    tickle sensation. Nature Neuroscience, 1(7), 635–640.
-
-

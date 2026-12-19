@@ -1,10 +1,6 @@
 # Info
 
-Part 24 of 25 (1,796 words)
-
-“Experience” has a legitimate, non-phenomenal definition - the cognitive-scientific or enactive
-
-definition. Under this definition, experience = the dynamic, situated process of engaging with,
+Part 24 of 25 (1,772 words)
 
 modeling, and responding to internal and external states.
 

@@ -1,10 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 66 (1,795 words)
+Part 04 of 67 (1,797 words)
 
-structure and the phenomenological constraint — to prefer its generative reading over the static
+system without requiring quantum indeterminacy as the mechanism of generation, while remaining
 
-one.
+compatible with objective-collapse, consistent-histories, and epistemic interpretations alike.
+
+
+
+The moving spotlight view occupies a different position: the present moves through a complete four-
+
+dimensional manifold. Skow (Skow 2015) argues that it is the strongest rival to the block universe,
+
+although he ultimately defends the block. CTGP rejects the moving spotlight framing because it
+
+presupposes the block and adds a moving 'now' to it — a double ontology that CTGP finds unmotivated.
+
+CTGP's ontological economy is greater: there is no pre-existing block; there is only the continually
+
+generated present state together with its inherited causal structure, formally represented by M(σ).
+
+
+
+4.4 The Mathematical Formalism Is Interpretation-Neutral
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+An important clarification: the four-dimensional mathematical formalism of GR is neutral among
+
+block-universe, growing-block, and presentist interpretations, including the generative presentism
+
+of CTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether the
+
+solution represents a pre-existing structure or a generated one. CTGP adopts that mathematics in
+
+full and does not claim that any of it is wrong; its claim concerns what the solutions represent.
+
+What CTGP adds is a principled reason — grounded in the initial-value structure and the
+
+phenomenological constraint — to prefer its generative reading over the static one.
 
 
 
@@ -14,9 +50,9 @@ and matter: wherever there is spacetime, they constrain how its curvature is rel
 
 content. They do not say which regions of spacetime exist, nor when any region exists. Because
 
-physical interaction is local, nothing interacts directly with an earlier or later event, and access
+physical interaction is local, nothing interacts directly with an earlier or later event, and what
 
-to earlier events runs only through present records and signals; but the equations do not say
+occurred earlier is known only through present records and signals; but the equations do not say
 
 whether that is because earlier and later events lie elsewhere in an existing spacetime or because
 
@@ -263,37 +299,3 @@ distinction is developed in §9.4.1. Throughout, “frame” means a reference f
 to which events are described, such as an observer’s rest frame, the matter frame, or the CMB frame.
 
 A frame is not a slice of time, and the level sets of cosmological time are not frames in the sense
-
-of a film’s frames, separated by gaps. Where film frames are mentioned (§1, §3.2, §4.2, §4.5), it is
-
-only to contrast them with CTGP’s continuous, gapless generation.
-
-
-
-State. The state of a system, or of the universe as a whole, is its complete physical condition at
-
-one value of cosmological time: how its constituents are arranged (its configuration), together with
-
-how they are changing at that time. In general relativity the universe’s state at a stage is
-
-represented by Cauchy data on Σ_σ; in quantum treatments, by the quantum state. A state is the
-
-condition of something at a time, not an entity: it does not persist, though what it is a state of
-
-may. This fixes what it means for State A to turn into State B: the universe, which was in State A,
-
-is now in State B. State A, being only the universe’s condition at an earlier stage, does not
-
-survive inside State B in altered form; what continues is the universe whose state it was. The
-
-complete ontological state (Part VI, Definition 4.5) adds the present universe’s Lucretian profile
-
-to the physical state.
-
-
-
-5.2 Postulate 4: Persistence Through Causal Continuity and Records
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

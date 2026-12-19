@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 73 (1,800 words)
+Part 03 of 73 (1,789 words)
+
+ontology; CTGP treats the present edge Σ_σ as a natural locus for the ongoing physical processes
+
+associated with experience and develops the implications for philosophy of mind. Third, they do not
+
+articulate the physically instantiated criterion that distinguishes ontological generation from
+
+computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
+
+causal and metric structure already present in general relativity and introduces no new propagating
+
+degrees of freedom in the configuration λ = 0 adopted in §6.9.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+3. Phenomenology of Temporal Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+3.1 The Phenomenological Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
+
+explain, rather than explain away, the felt asymmetry between past and future — the sense that one
 
 is moving through time from a fixed past into an open future, that the present is where things are
 
@@ -42,31 +74,31 @@ CTGP's generative ontology provides the required apparatus. Reality advances as 
 
 flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
 
-n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
+n^μ, a timelike field defined almost everywhere and smooth wherever the maximizing geodesics of
 
-by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
+cosmological time form a single-valued congruence (§6.6), rather than frame-by-frame. The flow
 
-neither is what produces it, since generation itself is primitive (§6.12). The differential notation
+vector gives only the direction of this progression, and σ only indexes it; neither is what produces
 
-Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
+it, since generation itself is primitive (§6.12). The differential notation Σ_σ → Σ_{σ+dσ}
 
-between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
+represents an infinitesimal increment of this continuous flow, not a discrete jump between fixed
 
-history of the universe up to the present flow parameter σ, while only the present state possesses
+stages. This flow is asymmetric by design: M(σ) formally represents the generated history of the
 
-ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
+universe up to the present flow parameter σ, while only the present state possesses ontological
 
-M(σ) should accordingly be read as a formal representation of causal ancestry and generative
+existence, and Σ_σ is the advancing edge at which new structure continuously emerges. M(σ) should
 
-ordering, not as a collection of simultaneously existing historical states; the symbol organizes the
+accordingly be read as a formal representation of causal ancestry and generative ordering, not as a
 
-lawful sequence of generation, it does not store the generated stages as though they existed
+collection of simultaneously existing historical states; the symbol organizes the lawful sequence of
 
-together. The experienced sense of temporal flow corresponds to this actual, continuously unfolding
+generation, it does not store the generated stages as though they existed together. The experienced
 
-generative process — not a sequence of discrete snapshots, but a river whose front perpetually
+sense of temporal flow corresponds to this actual, continuously unfolding generative process — not a
 
-advances.
+sequence of discrete snapshots, but a river whose front perpetually advances.
 
 
 
@@ -293,31 +325,3 @@ This is not merely a metaphor. The formal claim is that the GR initial-value str
 generatively, produces Σ_{σ+Δσ} from Σ_σ by lawful dynamics without consulting any pre-existing
 
 future state. The 'next slice' is not selected from an already-complete manifold but is genuinely
-
-produced. CTGP's M(σ) formalism makes this precise: the domain formally represents the generated
-
-history leading to the present state, not a restriction over a pre-existing complete block.
-
-
-
-4.3 What CTGP Inherits from Growing-Block Models, and Where It Departs
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Ellis and Rothman (2010)'s 'crystallizing block universe' provides the closest prior art. They argue
-
-that spacetime crystallizes from an uncertain quantum future into a determinate past, using quantum
-
-indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
-
-commitment to objective temporal becoming but differs in several respects. First, CTGP does not
-
-require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
-
-cosmological time, a classical geometric invariant, and is compatible with multiple quantum
-
-interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
-
-ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter

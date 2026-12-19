@@ -1,6 +1,30 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 73 (1,790 words)
+Part 05 of 73 (1,794 words)
+
+parameter σ is a monotone relabeling of this function (Appendix A.3). This provides a physically
+
+grounded temporal ordering of successive states of reality and resolves objections based on the
+
+relativity of simultaneity. In FLRW solutions, cosmological time is the familiar cosmic time t,
+
+equal to the proper time along the comoving matter congruence. That is how the parameter is realized
+
+and measured, not what defines it (§6.3). Prior to geometric emergence, σ functions as a pre-
+
+geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
+
+beyond what is already present in standard cosmology.
+
+
+
+Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
+
+cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and
+
+ρ_c := T_{μν} u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is
+
+the family of worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the
 
 maximizing geodesics that define cosmological time (§6.3). It is not used to define co-presence, and
 
@@ -128,7 +152,7 @@ also genuinely had a past.
 
 Within CTGP, “the past” refers to what was the case — every event that occurred and every condition
 
-that obtained — at any earlier present, at any span or selection of earlier presents (such as a
+that held — at any earlier present, at any span or selection of earlier presents (such as a
 
 particular era), or at all earlier presents taken together, regardless of whether the systems
 
@@ -172,6 +196,54 @@ is the present universe’s past-tensed properties (Definition 17.20), not M_T(�
 
 
 
+Within CTGP, “the future” refers to what will be the case — every event that will occur and every
+
+condition that will hold — at any later present (any present to be), in any branch domain that will
+
+descend from the present one, at any span or selection of later presents (such as a particular era),
+
+or at all later presents taken together, regardless of whether the systems involved currently exist.
+
+The future as such does not exist and never will: each present to be will exist once generated, but
+
+none will exist as future. The future, then, is what the term “the future” refers to, not the term
+
+or concept itself. The term and the concept it expresses exist as abstractions that let language
+
+refer to what will be the case; what they refer to is not yet generated and so does not exist, and,
+
+unlike the past, it is not yet factual, since the currently existing universe has no future-tensed
+
+properties to make statements about later presents true or false. What is settled now is present:
+
+the present state and the law fix which continuations are possible and how probable each is, and
+
+plans, predictions, and expectations are present states. Under Postulate 6, every continuation the
+
+law admits will be generated in its own branch domain, and which of them will be the main line is
+
+not merely unknown but not yet settled; no later present of any branch domain exists before it is
+
+generated.
+
+
+
+Formally, M(σ) = ⋃_{σ′ < σ} Σ_{σ′} contains no later stage. A complete solution of the field
+
+equations also has level sets Σ_{σ″} with σ″ > σ, but on CTGP these describe continuations the
+
+dynamics would generate, not anything that exists or is yet the case, and no statement about them is
+
+determinate at σ (Definition Q5.1). Terms such as “future-directed,” “causal future,” “future Cauchy
+
+surface,” and “future boundary,” like “past-directed” and “causal past,” express order relations
+
+within the formal description; they do not refer to the future or the past in the senses defined
+
+here.
+
+
+
 The grounding objection. A standard objection to presentism asks what makes past-tense statements
 
 true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
@@ -209,79 +281,3 @@ profile of properties of the present universe, not a region of spacetime: the ea
 themselves no longer exist. This is the precise sense in which the present lawfully descends from
 
 earlier stages: descent is not a relation to something that still exists but a property the present
-
-has. Since past-tensed properties are properties of P_n itself, this account adds no independently
-
-existing past object or historical stage to the present ontology.
-
-
-
-This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the formal representation of
-
-the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
-
-semantics of tense can be applied. The ground is the present, and the history is its representation.
-
-CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
-
-a growing block, and it does not leave past truths ungrounded. The formal semantics
-
-(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
-
-as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
-
-
-
-The cost should be stated. Past-tensed properties do not supervene on the present’s categorical
-
-physical configuration, since two present states could agree in every categorical respect while
-
-differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
-
-(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
-
-grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
-
-If past truths supervened on present categorical structure, then losing a record would change what
-
-happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
-
-argument of §3.4: the economy claimed there is unification of the arrows of time under one
-
-mechanism, not parsimony of ontology, and the primitive properties posited here count against the
-
-latter. Because past-tensed properties are acquired through generation rather than consulted by it,
-
-the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
-
-therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
-
-in irreducible past-tensed properties of what presently exists. The ontology is leaner than
-
-eternalism in what exists, not in what is fundamental.
-
-
-
-Past, history, and Lucretian properties. For a person, and likewise for any system, three
-
-expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
-
-Lucretian properties. The person’s past is what was the case concerning that person. The person’s
-
-history, in the sense of what happened rather than an account of it, is that same past taken in
-
-order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
-
-that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
-
-the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
-
-property of the present universe that makes it true:
-
-
-
-        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
-
-
-
-By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each

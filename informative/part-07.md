@@ -1,3 +1,4 @@
+Yes, in principle, in suitable theoretical settings. A definite underlying event history and an indefinite operational causal order are not necessarily contradictory. The crucial distinction is between the physical events that actually occur and the effective quantum operations used to describe an experiment.
 In nonrelativistic settings, single-outcome theories such as Bohmian mechanics and GRW-type collapse theories already derive definite trajectories or events from their dynamics while retaining quantum interference (section 3). However, these examples do not, by themselves, establish a complete relativistic theory deriving a single realized history for all operational indefinite-causal-order phenomena.
 1. What indefinite causal order (ICO) experiments establish
 In a quantum switch, two operations, A and B, can be coherently controlled so that the experiment cannot generally be represented as an ordinary probabilistic mixture of the fixed orders A-before-B and B-before-A.
@@ -75,7 +76,3 @@ That inner product measures the interference between the two possible orderings.
 For a particularly simple example, choose A = X and B = Z, the Pauli matrices. They anticommute:
 XZ = −ZX.
 Consequently,
-⟨BAψ|ABψ⟩ = −1,
-and therefore
-P(−) = 1, P(+) = 0.
-The minus outcome occurs with certainty. If A and B commute instead, the plus outcome occurs with certainty.

@@ -1,6 +1,6 @@
 # Info
 
-Part 12 of 25 (1,800 words)
+Part 12 of 25 (1,799 words)
 
 your cells are replaced over time, and even long-lived cells, such as most of your neurons,
 
@@ -214,7 +214,7 @@ The framework requires *continuous internal interaction* among subsystems. But:
 
 
 
-• What about extremely simple conscious experiences? Pure pain with no self-model, no memory access,
+• What about extremely simple conscious experiences? Pure pain with no self-model, no remembering,
 
   no conceptual overlay—just *hurts*. Does that require multiplicity and interaction, or could
 

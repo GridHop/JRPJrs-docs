@@ -1,6 +1,44 @@
 # Signal-Based Epistemology — Explained
 
-Part 09 of 17 (1,788 words)
+Part 09 of 17 (1,800 words)
+
+    Within this framework, not all internally generated experiences that resemble recollection
+
+    qualify as memory.
+
+
+
+    Memory is defined as:
+
+
+
+    A reconstruction constrained by prior physical encoding resulting from actual past interaction
+
+
+
+    This distinguishes memory from:
+
+
+
+    Imagination (generation that need not be constrained by a specific past event)
+
+
+
+    Fantasy (generation unconstrained by actual past events)
+
+
+
+    Thus:
+
+
+
+    The subjective experience of "remembering" is not sufficient for memory
+
+
+
+    An internally generated experience qualifies as memory only if:
+
+
 
     It is causally linked to prior encoded interaction with reality
 
@@ -108,15 +146,15 @@ This leads to a general principle:
 
 
 
-> Access to the past is not direct—it is mediated through present reconstructions based on
+> Knowledge of the past is not direct—it is mediated through present reconstructions based on
 
 surviving signals.
 
 
 
-The past is not available as a stored, accessible domain. Access to it depends on the effects past
+The past is not available as a stored domain. What is known of it depends on the effects past events
 
-events have left on current systems.
+have left on current systems.
 
 
 
@@ -138,7 +176,7 @@ Memory exemplifies the central thesis of this paper:
 
 
 
-• It is accessible, but only through reconstruction
+• It can be recalled, but only through reconstruction
 
 
 
@@ -749,11 +787,3 @@ This yields a further distinction:
 representations.
 
 
-
-The distinction concerns what is represented, not the system doing the representing. A person who
-
-imagines rain produces a representation of rain, and no rain occurs, yet the imagining is a real
-
-process that the person undergoes. The same holds for a digital system. What a simulation represents
-
-is not thereby instantiated, but the system running it undergoes real physical processes: its states

@@ -2,6 +2,120 @@
 
 Part 23 of 73 (1,789 words)
 
+results are general: they apply to any presentist reading of physics, not only to CTGP.
+
+
+
+12.1 Observational Equivalence
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
+
+(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
+
+g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
+
+quantity *observable* if it is a function of the physical records present to an observer at the
+
+stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
+
+Then every observable has the same probability distribution under P and under E, and no experiment
+
+can discriminate between them.
+
+
+
+Proof. An observation is a physical process, and its outcome is a function of the records present at
+
+the stage where it occurs. Both readings assign the same admissible histories and the same measure
+
+μ, and hence the same distribution of present records at every stage, so each observable has the
+
+same distribution — the pushforward of μ — under both. □
+
+
+
+Remark (what is observed). Every observation available to an observer is an observation of present
+
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
+
+information about an earlier state, but information about another time is not the existence of that
+
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
+
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
+
+existing past state is not there to be observed; the notion of observing one is incoherent within
+
+the ontology. The same holds for the future, which a present observer can predict or represent but
+
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
+
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
+
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
+
+records present there. Neither ontology allows an observer to observe another time as present. They
+
+differ only over whether the unobserved earlier events exist, and present records — the same under
+
+both — cannot decide that. A theory that did allow observation of another time as present would be
+
+different physics, with different records, and would fall under §§12.2–12.3 rather than under this
+
+proposition.
+
+
+
+Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
+
+the realized history as one member of the ensemble, weighted by μ; P represents it as generated
+
+stage by stage with the same transition probabilities. The observable statistics coincide.
+
+
+
+Remark (scope). The proposition assumes that every observation, including an observer’s reports
+
+about experience, is a physical record. First-person temporal phenomenology is not observable in
+
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
+
+Principle (§4.5), not as experimental evidence.
+
+
+
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
+
+bearing on it must come either from constraints the ontology places on which physics is possible
+
+(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
+
+indirectly on the ontology.
+
+
+
+12.2 The Generability Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
+
+the same demands on what that content can be. If only the present exists, each new state must be
+
+producible from the current one alone: the fundamental dynamics must admit a generative initial-
+
+value formulation relative to the existing present, with no dependence on future boundary data and
+
+no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
+
+such requirement. A block universe can contain initial-value laws, but it can equally contain laws
+
 with future boundary conditions, final-state constraints, or self-consistency conditions on closed
 
 causal loops.
@@ -72,7 +186,7 @@ Laws and the present. The phrase “from the current one alone” should be read
 
 only the present exists, the laws that govern generation are not an additional resource standing
 
-alongside the present; they obtain in it. The initial-value formalism separates a mathematical
+alongside the present; they hold in it. The initial-value formalism separates a mathematical
 
 specification of the state from the equations applied to it, but that separation is a feature of the
 
@@ -86,15 +200,15 @@ laws hold. A presentist must therefore take laws to govern rather than merely su
 
 precisely, the present world comprises its categorical physical state S_σ, its primitive past-tensed
 
-properties (§5.2.1), and the primitive generative laws that obtain in it (Postulate 5; §10.4). Those
+properties (§5.2.1), and the primitive generative laws that hold in it (Postulate 5; §10.4). Those
 
 laws are neither further existents alongside the present nor derivable from S_σ alone; they are a
 
 primitive nomic aspect of the present world, distinct from its categorical configuration. Effective
 
-laws likewise obtain in the present insofar as its physical structure supports their stable
+laws likewise hold in the present insofar as its physical structure supports their stable
 
-realization (§10.2). Every law that obtains, obtains in the present: the present world includes the
+realization (§10.2). Every law that holds, holds in the present: the present world includes the
 
 laws, although the present categorical state does not by itself entail them. The phrase should also
 
@@ -195,117 +309,3 @@ physical requirements could not be accommodated by an adequate forward-generativ
 
 
 In classical stochastic models, conditioning on a later event of nonzero probability can yield a
-
-forward law for a specified experimental arrangement. However, reproducing the predictions for each
-
-fixed arrangement does not necessarily establish a single forward-generative account valid across
-
-freely chosen later interventions. The relevant empirical question is whether the statistics of
-
-earlier outcomes in unselected experiments depend on those later interventions, after accounting for
-
-common causes and ordinary post-selection. Such dependence, if established as a genuine physical
-
-effect rather than a selection artifact, would be the interventionist retrocausal dependence of
-
-§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
-
-across admissible interventions requires separate analysis.
-
-
-
-A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
-
-would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
-
-hole evaporation through ordinary initial-value dynamics would count as a survived risk.
-
-
-
-12.3 Refuting Observations and Preferred-Frame Tests
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Two kinds of observation would count directly against the ontology: a confirmed physically realized
-
-closed timelike curve, and a retrocausal dependence in the interventionist sense,
-
-P(O_t | do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-
-
-selection in the analysis of data, and cannot be eliminated by an empirically equivalent formulation
-
-without retrocausation. Time-symmetric descriptions and correlations with later variables do not
-
-meet this standard. Either would contradict the requirement that each present be generated from its
-
-past alone (§9.4.2; §13). No maintained physical connection between the present and a past or future
-
-moment has ever been observed; phenomena that suggest one — entanglement between photons that never
-
-coexisted, delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish
-
-correlations among present records, not persisting links across time.
-
-
-
-Other observations would change the cost of holding the ontology without deciding it. A physically
-
-preferred global foliation, whether detected as preferred-frame effects or required by an
-
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
-
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
-
-confirmed to ever deeper levels raises the cost without refuting the view.
-
-
-
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
-
-local physics. Because the generative present is defined by cosmological time and introduces no new
-
-field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
-
-For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
-
-produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
-
-timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
-
-and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
-
-spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
-
-Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
-
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
-
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
-
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
-
-extension of CTGP that would give the generation flow independent dynamics. The two halves of this
-
-claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
-
-it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
-
-results above bear on the first half, not the second, and no measurement of local physics could bear
-
-on the second.
-
-
-
-12.4 Operational Locatability of the Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generative present is not a posit beyond the reach of measurement. The universe contains nearly
-
-universal reference structures through which it becomes measurable: the CMB, the most comprehensive
-
-cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for

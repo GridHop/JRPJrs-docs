@@ -1,6 +1,48 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 02 of 3 (1,791 words)
+Part 02 of 3 (1,794 words)
+
+organism itself performs the relevant computation, evaluation, prediction, and behavioral
+
+integration in real time. The organism need not have created its own architecture ex nihilo for
+
+those processes to count as genuinely its own.
+
+
+
+6. The Consequence Argument
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A different objection targets the ability to do otherwise. The consequence argument holds that if
+
+determinism is true, every act is a consequence of the laws of nature together with events in the
+
+remote past; no one has any choice about the laws of nature or about the remote past; and so no one
+
+has any choice about their consequences, including their own acts (van Inwagen, 1983). If the
+
+argument is sound, no one in a deterministic world could ever have done otherwise than they did,
+
+holding fixed the past and the laws.
+
+
+
+The account developed here does not need to dispute that conclusion. It does not locate free will in
+
+the ability to act differently given exactly the same past and laws. It locates free will in how
+
+actions are produced: through an internally integrated architecture that evaluates options, predicts
+
+consequences, and selects among them. Fischer and Ravizza (1998) call this guidance control, as
+
+distinct from the regulative control of genuinely open alternatives, and argue that responsibility
+
+requires only the former. Frankfurt (1969) gives the classic reason for thinking so. An agent can
+
+act on their own deliberation even when, unknown to them, a mechanism stood ready to bring about the
 
 same action had they shown any inclination to act otherwise. The unused mechanism removes the
 
@@ -275,37 +317,3 @@ their own all along. The capacity to detect and revise what was installed, not t
 was installed, is what distinguishes an agent from a puppet.
 
 
-
-Impairment. Suppose, finally, that a captor keeps a person from sleeping for days and holds them
-
-under prolonged threat, and then presents a choice. Here the manipulation neither goes around the
-
-agent's evaluation nor merely controls what it receives; it degrades the architecture that
-
-evaluates. Sleep deprivation impairs decision making, especially where plans must be revised or the
-
-unexpected handled (Harrison & Horne, 2000), and even mild uncontrollable stress can rapidly impair
-
-prefrontal function, while prolonged stress alters the structure of prefrontal neurons (Arnsten,
-
-2009). An action taken in that condition still issues from the agent's own architecture, but from
-
-one whose capacity to evaluate, to detect conflicts among its own states, and to revise them has
-
-been reduced. Accountability is reduced to the extent that this capacity is actually impaired, and
-
-whoever imposed the conditions is accountable for imposing them.
-
-
-
-Coercion and ordinary influence. Most influence on what people do involves no special technology:
-
-threats, lies, persuasion, flattery, appeals to emotion, and the repeated denial of what a person
-
-perceived. Such influence reaches the agent only as signals, and signals carry no meaning of their
-
-own. A signal can act on the body without being interpreted at all, as when a sudden loud sound
-
-triggers a startle reflex, and that route is bypass. What the agent takes a threat, a lie, or an
-
-argument to convey, however, is constructed by the agent's own interpreting, drawing on meanings

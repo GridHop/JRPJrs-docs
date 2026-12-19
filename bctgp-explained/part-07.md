@@ -1,6 +1,72 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 73 (1,787 words)
+Part 07 of 73 (1,788 words)
+
+CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
+
+ceases to exist, even when successive stages produce a qualitatively identical state; the system
+
+whose state it was persists for as long as its conditions of persistence are satisfied, that is,
+
+unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
+
+is, not by the cosmological foliation, which settles only which configurations are co-present and
+
+how stages are ordered: an organism, a hurricane, and a field have different conditions of
+
+persistence, and a system incapable of ending has no termination condition. Changes in composition,
+
+organization, or other properties therefore need not end the system that undergoes them; the
+
+cessation of an earlier state is not the cessation of what it was a state of.
+
+
+
+A state is not a part of the system whose state it is. A persisting system has no earlier temporal
+
+parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
+
+earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
+
+persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
+
+rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
+
+temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
+
+temporal parts: a system that is straight and was bent is straight, and the present world has the
+
+past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
+
+nothing has incompatible properties. Under Postulate 6 the same holds of each version within its
+
+branch domain (§5.2.3). A version is not a part of anything that spans domains: it is a whole
+
+system, wholly present on its own domain’s stage, and the versions in different domains are
+
+numerically distinct systems that are co-present at each value of cosmological time
+
+(Definition 17.25) without composing a further system.
+
+
+
+A stage is not a setting in which systems persist: it is the whole of what exists in its branch
+
+domain at one value of cosmological time, persisting systems included, so no stage persists, and a
+
+later stage, however similar, is a different stage. Where successive states of a system are
+
+qualitatively identical, nothing in the system has changed; the earlier state is still a different
+
+state, because it was the system’s state at an earlier stage, and that stage is no longer present.
+
+The present world has acquired the past-tensed property of having been, at that stage, such that the
+
+system was in that state. When a system’s atoms break apart and disperse, by contrast, an
+
+organization ceases (item (iii) above), and the system ends with it only if that organization is
+
+among its conditions of persistence. Temporal and generative progression alone ends no system and no
 
 constituent of one; it ends only the earlier state.
 
@@ -187,89 +253,3 @@ Two clarifications fix what a version is. First, each version of a person has th
 their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
 
 experiences of different versions, so no mechanism of shared awareness across domains is implied;
-
-the locus of experience remains the present stage of each domain (Appendix D). Second, each version
-
-is an entity: a non-abstract existence, which in the case of a person can intentionally act within
-
-their domain. A person includes their mind, the ongoing activity of their brain, without being that
-
-activity, and after a branching each version of a person is a person with exactly one mind, their
-
-own.
-
-
-
-5.2.4 Agency Across Branching
-
-
-
-On the compatibilist account of agency adopted here, agency is the capacity of an integrated control
-
-system to model possible future states, evaluate them, and select and initiate actions, so that its
-
-present representations of possible futures help determine what occurs; it requires no exemption
-
-from physics (Palin 2026b). Postulate 6 leaves this account intact within each branch domain.
-
-Deliberation is a physical process in the agent’s present stage, and the action it produces in each
-
-domain is produced by that process there. What branching realizes is every alternative transition
-
-event that the generative law admits, not every option an agent considered: an option that the
-
-agent’s deliberation rules out is not thereby realized in some other domain.
-
-
-
-Where a decision is settled by the effectively deterministic dynamics of the brain, all versions
-
-decide alike, because the alternatives that found new domains are microscopic events whose effects
-
-the deliberating system absorbs. Where a microscopic event is amplified into a different action, the
-
-versions act differently, but the difference is due to that event, not to a difference in
-
-deliberation, and on the compatibilist account a difference produced purely by stochastic
-
-fluctuation carries no additional authorship or control (Palin 2026b). Each version is the author of
-
-its own action in the same sense in which a person is the author of an action in single-domain CTGP.
-
-Possibilities that the agent represents but does not act on remain representations in the present
-
-stage; they do not become branch domains.
-
-
-
-5.2.5 Lucretian Profiles Across Branching
-
-
-
-The Lucretian account of §5.2.1 holds within each branch domain (Proposition 17.26), and Postulate 6
-
-fixes how the profiles of different domains relate. The universe as a whole, whose present is the
-
-union of all domains’ present stages, has a Lucretian profile indexed by branch domain: the part
-
-concerning a domain’s lineage is borne by that domain’s present stage, and the profile of the whole
-
-is the totality of these parts.
-
-
-
-Every domain’s profile covers its entire lineage, including the stages before each branching in it.
-
-Those stages occurred once. After a branching there are several present bearers of past-tensed
-
-properties about them, not several pasts.
-
-
-
-A branching adds two kinds of past-tensed property to each successor domain. The first concerns what
-
-occurred: having been such that the transition generated a successor for each event it admitted, and
-
-such that this domain’s own first event occurred. The second concerns the law’s selection: having
-
-been such that the law sampled a particular one of those events. For the domain whose first event is

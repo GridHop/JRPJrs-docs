@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 01 of 66 (1,796 words)
+Part 01 of 67 (1,798 words)
 
 COSMIC-TIME GENERATIVE PRESENTISM (CTGP)
 
@@ -48,19 +48,19 @@ surfaces whenever cosmological time is regular, so the present remains globally 
 
 where the matter flow develops caustics inside collapsed structures. The identification is an
 
-interpretive posit rather than a theorem; it applies insofar as the universe is globally hyperbolic
+interpretive posit that rests on these results of general relativity rather than a further theorem;
 
-with regular cosmological time, and the present can be located without reference to the future. The
+it applies insofar as the universe is globally hyperbolic with regular cosmological time, and the
 
-generation parameter σ is a monotone relabeling of cosmological time that introduces no new field
+present can be located without reference to the future. The generation parameter σ is a monotone
 
-and leaves the Einstein equations unchanged. Special relativity’s symmetries select no frame, so the
+relabeling of cosmological time that introduces no new field and leaves the Einstein equations
 
-present is not derived from them; it is fixed by the cosmological structure of the actual universe,
+unchanged. Special relativity’s symmetries select no frame, so the present is not derived from them;
 
-while every special-relativistic law and effect, including the relativity of simultaneity for clocks
+it is fixed by the cosmological structure of the actual universe, while every special-relativistic
 
-and frames, holds unchanged.
+law and effect, including the relativity of simultaneity for clocks and frames, holds unchanged.
 
 
 
@@ -72,13 +72,17 @@ inaccurate; Lucretian properties can be none of these. They are primitive, non-m
 
 the present universe, physical in content and acquired only through generation, and each is retained
 
-unchanged at every later stage, so losing a record never changes what happened. A system’s motion
+unchanged at every later stage, so losing a record never changes what happened. The future, by
 
-belongs to its present state, while its movement over a span of time is a matter of those past-
+contrast, is not yet generated: the present universe has no future-tensed properties, so statements
 
-tensed properties: the light of Supernova 1987A crossed some 168,000 light-years at a different
+about later presents are not yet true or false, and the present state and the law fix only which
 
-place at each stage, moving at each.
+continuations are possible and how probable each is. A system’s motion belongs to its present state,
+
+while its movement over a span of time is a matter of those past-tensed properties: the light of
+
+Supernova 1987A crossed some 168,000 light-years at a different place at each stage, moving at each.
 
 
 
@@ -90,19 +94,21 @@ matter within a light-crossing time of any structure, and every stable soft comp
 
 uniform generation rate inside bound structures, suppressing any density-weighted cosmological
 
-effect below one part in 10⁴⁰. The generation rate may therefore vary with cosmic epoch but not
+effect far below observability: below one part in 10⁴⁰ when the weighting goes as the square of the
 
-across space, and CTGP predicts no intrinsic cosmological axis. Presentist and eternalist readings
+density, and below one part in 10²² even when it is linear. The generation rate may therefore vary
 
-of identical physics are observationally equivalent, so the ontology cannot be verified by
+with cosmic epoch but not across space, and CTGP predicts no intrinsic cosmological axis. Presentist
 
-measurement at fixed physics. It remains empirically exposed: presentism requires the fundamental
+and eternalist readings of identical physics are observationally equivalent, so the ontology cannot
 
-laws to be generable from the present state, meaning that the present state alone suffices to
+be verified by measurement at fixed physics. It remains empirically exposed: presentism requires the
 
-generate its successor, with no dependence on future boundary data and no global consistency
+fundamental laws to be generable from the present state, meaning that the present state alone
 
-conditions imposed on the whole of spacetime at once. A confirmed chronology violation,
+suffices to generate its successor, with no dependence on future boundary data and no global
+
+consistency conditions imposed on the whole of spacetime at once. A confirmed chronology violation,
 
 interventionist retrocausal dependence, or an indispensable future boundary condition or global
 
@@ -182,31 +188,37 @@ READER’S GUIDE
 
 
 
-Three layers of claim run through this preprint and should be kept distinct when assessing it. Layer
+Three layers of claim run through this preprint, each built on the one before it, and an assessment
 
-1 is established physics that CTGP adopts without modification: the initial-value formulation of
+is clearest when each is weighed on its own terms. Layer 1 is established physics that CTGP adopts
 
-general relativity, global hyperbolicity where applicable, cosmological proper time, relativistic
+in full and without modification, and on which the other two layers are built: the initial-value
 
-causal structure, conservation laws, and the observed matter-frame and CMB structure. Layer 2 is
+formulation of general relativity, global hyperbolicity where applicable, cosmological proper time,
 
-CTGP’s ontological interpretation, which is the framework’s distinctive philosophical claim: only
+relativistic causal structure, conservation laws, and the observed matter-frame and CMB structure.
 
-the current generative state exists; each earlier state existed when it was present and does not
+Layer 2 is CTGP’s ontological interpretation of that physics, which is the framework’s distinctive
 
-persist, though its causal consequences persist within the present state; and the future is
+philosophical claim: only the current generative state exists; each earlier state existed when it
 
-genuinely ungenerated. Layer 3 comprises physical hypotheses about how the generation parameter is
+was present and does not persist, though its causal consequences persist within the present state;
 
-realized in the continuum: the form of the generation law, any coupling it has to matter, and any
+and the future is genuinely ungenerated. Layer 3 comprises physical hypotheses about how the
 
-observable consequences. Layer 1 is not at issue. Layer 2 is argued on grounds of explanatory
+generation parameter is realized in the continuum: the form of the generation law, any coupling it
 
-economy and carries one structural empirical commitment, that physical law be generable from the
+has to matter, and any observable consequences. Layer 1 is not at issue. Layer 2 is argued on
 
-present. Layer 3 is where physical hypotheses can fail, and §11 shows that one natural family of
+grounds of explanatory economy and carries one structural empirical commitment, that physical law be
 
-them does. Objections directed at one layer should not be taken to bear on another.
+generable from the present. Layer 3 is where physical hypotheses can fail, and §11 shows that one
+
+natural family of them does. An objection to a Layer 3 hypothesis leaves Layers 1 and 2 untouched,
+
+and an objection to the ontological reading of Layer 2 leaves the established physics of Layer 1
+
+untouched.
 
 
 
@@ -315,29 +327,3 @@ lawlike rules governing a continuously advancing generative flow, whose state at
 hypersurface descriptions in the emergent-geometric limit. More precisely, minimal generative laws
 
 govern the continuous propagation of the present boundary Σ_σ along the generation flow vector n^μ,
-
-while effective low-energy laws (GR, QFT) govern the detailed dynamics realized upon generated
-
-hypersurfaces.
-
-
-
-References to the “σ field” denote the effective continuum representation of the primitive
-
-generative ordering parameter σ (§10.4).
-
-
-
-The generative reading of general relativity advanced here is not known to conflict with tested
-
-quantum physics, and it is compatible with several, though not necessarily all, current approaches
-
-to quantum gravity. Relativistic quantum field theory preserves relativistic causal structure at all
-
-experimentally tested scales, while decoherence explains the emergence of classical behavior without
-
-requiring fundamental retrocausality or the abandonment of causal ordering. Several interpretations
-
-of quantum mechanics remain compatible with a causally ordered ontology (§10.1), although CTGP’s
-
-single-outcome requirement excludes standard Everettian ontology, and among quantum-gravity

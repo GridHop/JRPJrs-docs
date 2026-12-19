@@ -1,6 +1,44 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 17 (1,797 words)
+Part 02 of 17 (1,791 words)
+
+Thus, while confirmation is required for knowledge claims, the capacity to confirm is itself
+
+limited, both by the structure of reality and by the structure of cognition.
+
+
+
+2.2.1 Reflexivity and the Stability of Confirmation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The requirement that knowledge depends on confirmation raises a potential regress problem:
+
+
+
+• Knowledge requires confirmation
+
+
+
+• Confirmation requires detectable signals
+
+
+
+• Signals must be interpreted
+
+
+
+• Interpretation itself would seem to require confirmation
+
+
+
+This appears to generate an infinite regress, in which each level of validation demands further
+
+validation.
+
+
 
 Within this framework, this regress is not resolved by identifying an absolute, self-justifying
 
@@ -427,47 +465,5 @@ Accordingly:
 results associated with it, and confirming the outcome of a series of processes does not confirm the
 
 processes that produced it.
-
-
-
-An accurate account of what one knows therefore distinguishes what one has confirmed from what one
-
-has been told, what one has inferred, and what one relies on, and keeps each within the scope of the
-
-grounds behind it.
-
-
-
-2.3 Science as Structured Confirmation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Science can be understood as the most refined system humanity has developed for formalizing
-
-confirmation. Rather than relying on isolated observation or authority, science imposes a structured
-
-process:
-
-
-
-• Observation of phenomena
-
-
-
-• Formulation of testable hypotheses
-
-
-
-• Experimental testing
-
-
-
-• Independent replication
-
-
-
-• Peer evaluation
 
 

@@ -1,6 +1,20 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 73 (1,783 words)
+Part 02 of 73 (1,788 words)
+
+foregrounded, is the explanatory gap between block universe ontology and the very existence of
+
+dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
+
+how or why any part of that structure would constitute or generate the felt succession of 'nows'
+
+that characterizes conscious experience.
+
+
+
+CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
+
+‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
 
 generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
 
@@ -88,19 +102,27 @@ continuous framework. Its core mathematical structures — the timelike gradient
 
 flow vector n^μ, smooth scalar-field representations, continuous propagation equations, a foliation
 
-by future Cauchy surfaces that is smooth wherever cosmological time is differentiable, and the ADM
+by future Cauchy surfaces that is smooth wherever the maximizing geodesics of cosmological time form
 
-dynamics — are all continuously defined. Continuity here refers to the generative ordering, not to
+a single-valued congruence, and the ADM dynamics — are all continuously defined. Continuity here
 
-the smoothness of every hypersurface: inside collapsed structure, the level sets of cosmological
+refers to the generative ordering, not to the smoothness of every hypersurface: inside collapsed
 
-time can acquire corners while remaining future Cauchy surfaces (§6.1). Causal-set models and other
+structure, the level sets of cosmological time can acquire corners while remaining future Cauchy
 
-discrete approaches to quantum gravity are compatible with CTGP as possible discrete realizations of
+surfaces (§6.1). Causal-set models and other discrete approaches to quantum gravity are compatible
 
-its generative-ordering principles, but they are not its ontological foundation. CTGP’s fundamental
+with CTGP as possible discrete realizations of its generative-ordering principles, but they are not
 
-picture is a continuously advancing generative flow, not a sequence of discrete frames.
+its ontological foundation. CTGP’s fundamental picture is a continuously advancing generative flow,
+
+not a sequence of discrete frames. Continuity of the progression does not require every physical
+
+quantity to change continuously: in the stochastic single-outcome dynamics of Parts V–X, the quantum
+
+state changes discontinuously at a collapse event, which occurs at an instant of the gapless
+
+progression, not in a gap between instants.
 
 
 
@@ -301,35 +323,3 @@ from the rest frame of the cosmic background radiation. CTGP identifies the grow
 cosmological time, a geometric invariant fixed by the causal and metric structure of the spacetime
 
 (§6.1). Second, they do not engage the phenomenology of conscious experience as a constraint on the
-
-ontology; CTGP treats the present edge Σ_σ as a natural locus for the ongoing physical processes
-
-associated with experience and develops the implications for philosophy of mind. Third, they do not
-
-articulate the physically instantiated criterion that distinguishes ontological generation from
-
-computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
-
-causal and metric structure already present in general relativity and introduces no new propagating
-
-degrees of freedom in the configuration λ = 0 adopted in §6.9.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-3. Phenomenology of Temporal Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-3.1 The Phenomenological Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
-
-explain, rather than explain away, the felt asymmetry between past and future — the sense that one

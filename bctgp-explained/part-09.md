@@ -1,6 +1,100 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 73 (1,796 words)
+Part 09 of 73 (1,784 words)
+
+of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+
+fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
+
+are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
+
+Within the emergent geometric regime, the generative ordering is represented by cosmological time
+
+and adds no dynamics to general relativity, which is used without modification; the “σ-generation
+
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
+
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
+
+effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
+
+energy field behavior — emerge progressively as physical conditions permit their stable realization.
+
+CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
+
+governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
+
+as a continuum approximation.
+
+
+
+Together these postulates define a model in which spacetime is not a static four-dimensional block
+
+but a dynamically generated causal structure whose present boundary advances through cosmological
+
+time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
+
+structure required for the existence of physical succession is the primitive generative ordering
+
+that σ indexes, together with its causal relations and the minimal generative laws that connect its
+
+stages. In the emergent geometric regime, the σ field and its constraint equations represent this
+
+ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
+
+physical laws are effective or emergent within this hierarchy.
+
+
+
+5.4 Continuous Causal Becoming and Conservation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
+
+disappearing independently. Rather, each present state emerges from immediately preceding states in
+
+unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
+
+of physical becoming, in which later states arise from prior states and inherit their consequences
+
+through lawful causal continuity.
+
+
+
+Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
+
+replacement but the gapless temporal and generative progression of physical reality itself.
+
+Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
+
+becomes what it next is, in accordance with physical law.
+
+
+
+The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
+
+universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
+
+supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
+
+
+
+        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
+
+
+
+These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
+
+
+
+        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
+
+
+
+Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
 
 gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
 
@@ -203,79 +297,3 @@ Clause (ii) gives every transition a continuation. The sampled event is the main
 in which the transition occurs, and that domain continues as the same branch domain. A new branch
 
 domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),
-
-every new domain has a main line of its own and serves as the trunk for its own later branchings, so
-
-the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
-
-one way only. A branch domain is accordingly not a system that persists through branchings but the
-
-region generated along one succession of events that the law samples: the root domain’s succession
-
-runs from the earliest stages, and every other domain’s runs from its founding event. The systems in
-
-a domain persist through a branching as §5.2.3 describes, each continuing in every successor domain,
-
-and every successor domain’s lineage contains the whole shared past; the main line concerns only
-
-which successor’s first event the law sampled. Nor is a new domain a copy of its parent. Its first
-
-stage is generated from the shared stage by the same law, exactly as the parent’s next stage is, and
-
-nothing in it is built from the parent’s stages. Successor domains begin to differ only at their
-
-first events. From there, the differences spread through those events’ future light cones, where any
-
-later event can differ between the domains, since the law generates each later transition from a
-
-causal past that now differs; outside those light cones the domains remain exactly alike (clause
-
-(v); Proposition 17.29). Some differences remain microscopic, and others are amplified, by measuring
-
-instruments or by chaotic dynamics, into macroscopic ones, and either kind can shape every later
-
-event in that region.
-
-
-
-Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
-
-the level set of cosmological time through the branching event, the same level sets CTGP already
-
-identifies with the present (§6.3). Branching is therefore global on the slice even though its
-
-source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
-
-cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
-
-provides.
-
-
-
-Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
-
-influence. A new domain differs from its parent at the branching event and, by causal continuity,
-
-only within that event’s future light cone. Outside it, the two domains realize the same events,
-
-because they agree on the causal past of every transition there and the law’s probabilities for such
-
-a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
-
-branch domains are numerically distinct and exactly alike until signals from the branching event
-
-could reach them. Proposition 17.29 states this precisely.
-
-
-
-Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
-
-tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
-
-states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
-
-present is the current hypersurface of reality: the union of all branch domains’ stages at one value
-
-of cosmological time (§6.13).
-
-

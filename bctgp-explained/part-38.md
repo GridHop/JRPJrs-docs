@@ -1,6 +1,190 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 73 (1,797 words)
+Part 38 of 73 (1,793 words)
+
+fails in general. Section 8 gives an instance with total-variation distance 0.180 between the two
+
+measures over histories. □
+
+
+
+Corollary 5.13 shows what “valid transformation” excludes: it is not enough for each frame to use a
+
+law that looks natural from its own point of view; the laws must be related by the frame-change
+
+unitary. This is the QRF analogue of requiring that a law be written in covariant form.
+
+
+
+Corollary 5.14 (Covariant generability). In every frame A, the future is conditionally independent
+
+of the past given the present:
+
+
+
+        Pr^A(𝔉^+_σ | ψ^A_σ, L^A_σ) = Pr^A(𝔉^+_σ | ψ^A_σ),
+
+
+
+and this conditional distribution is the image under the frame change of the corresponding
+
+distribution in any other frame B, with event labels unchanged and states mapped by V_{A→B}.
+
+
+
+Proof. Apply Corollary 4.10 to the frame-A law, which is an admissible law on H_A because W^A is
+
+unitary and the F^A_k form an instrument (Lemma 3.7). The relation between frames follows from
+
+Theorem 5.12(a)–(b), applied from stage σ onward with initial states ψ^A_σ and
+
+ψ^B_σ ≐ V_{A→B} ψ^A_σ. □
+
+
+
+Corollary 5.14 connects CTGP’s generability and causal-inheritance commitments directly to the QRF
+
+formalism. It is not merely that the operators transform covariantly: the very property that makes
+
+the law generable from the present, and that makes the past causally idle beyond what the present
+
+carries, holds in every frame and is preserved by every valid frame change.
+
+
+
+Q5.4 Truth Preservation (Task T3)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
+
+belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
+
+about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
+
+at the relevant stage.
+
+
+
+Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
+
+frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the
+
+same truth value. Moreover, under the generative law, truth preservation continues to hold at every
+
+later stage of every realized history.
+
+
+
+Proof. For members of L, (C3) gives p ∈ L^A iff τ_{A→B}(p) ∈ L^B. For present-stage Tier 2
+
+propositions, (C2) gives [ψ^A] = [φ] iff [V_{A→B} ψ^A] = [V_{A→B} φ]. For Tier 3, Q^A ψ^A = ψ^A iff
+
+(V Q^A V^{−1})(V ψ^A) = V ψ^A, and V Q^A V^{−1} = Q^B by Lemma 3.7. The final clause follows from
+
+Theorem 5.12(c). □
+
+
+
+Proposition 5.17 (No revision across frames). For σ < σ″ and any frame A, a past-tensed frame-A
+
+proposition about a stage before σ is true in D^A_σ iff it is true in D^A_{σ″}. The same holds for
+
+its translation into any other frame.
+
+
+
+Proof. Admissible profiles are nested (Theorem 4.8), and τ_A is applied element-wise. Combine with
+
+Theorem 5.16. □
+
+
+
+Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
+
+changing frames does not revise the past any more than the passage of stages does.
+
+
+
+Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+If L is dynamically idle and corresponds to no present observable, how could anyone determine which
+
+history occurred? The answer requires separating three relations that are easily run together.
+
+
+
+Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
+
+stage σ_n, h = (Ψ_{σ_0}, ω), consists of an initial state and an admissible event sequence of length
+
+n, so that it specifies everything from the initial state through σ_n; write S(h) for its present
+
+state and L(h) for its truth profile. For two complete finite histories h_1 and h_2 of the same
+
+length:
+
+
+
+    h_1 ∼_{phys} h_2 (same present physical state) iff S(h_1) = S(h_2);
+
+
+
+    h_1 ∼_{hist} h_2 (same realized history) iff L(h_1) = L(h_2);
+
+
+
+    h_1 ∼_{obs} h_2 relative to a class 𝒪 of observers and a tolerance ε (observationally
+
+    indistinguishable) iff no procedure available to 𝒪 discriminates h_1 from h_2, given equal prior
+
+    probabilities, with error probability below ε.
+
+
+
+Proposition 5.19 (How the relations are ordered). Let 𝒪 be any class of observers whose evidence
+
+consists of the outcomes of measurements on the present state.
+
+
+
+    (i) ∼_{hist} implies ∼_{phys}, by accuracy (Proposition 4.11; for n ≥ 1).
+
+
+
+    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
+
+    yield identical statistics for every measurement, so no procedure does better than guessing.
+
+
+
+    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
+
+
+
+    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
+
+    then with equal prior probabilities no measurement on the present state discriminates them with
+
+    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
+
+    close are therefore observationally nearly indistinguishable even when they are not physically
+
+    equivalent.
+
+
+
+Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
+
+equal priors. □
+
+
 
 The relations are thus nested in one direction and strictly separated in the other: same history
 
@@ -191,187 +375,3 @@ make past-tense propositions true, and the options are limited.
     (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
 
     rules this out within the model: the present physical state is reachable along every event
-
-    sequence from a suitable initial state, so no function of the present physical state, and hence
-
-    no record contained in it, fixes the complete past. Grounding past truths in records would leave
-
-    many of them without truthmakers, and it would make the past revisable whenever records degrade,
-
-    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
-
-
-
-    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
-
-    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
-
-    representation is formally the event history again. It still requires a fact that selects which
-
-    abstract history is the actual one, and on presentism that fact must be a fact about the
-
-    present. Supplying it is exactly what a Lucretian property does.
-
-
-
-    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
-
-    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
-
-    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
-
-    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
-
-
-
-The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
-
-presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
-
-realized events true: what the eternalist locates in existing past flashes, the presentist locates
-
-in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
-
-profile carries the same structure as the history it grounds, located in the present rather than
-
-spread across existing times. Within the formalism the profile does two further jobs that any
-
-adequate ontology must assign to something: it settles identity of history across frames when the
-
-present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
-
-
-
-The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
-
-present, and future times exist simultaneously, which would identify distinct times with one time.
-
-In its standard sense, it holds that entities and events located at different times exist
-
-tenselessly, each at its own time, and their equal ontological status does not make those times
-
-simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
-
-different times into one. It is that CTGP denies that past and future stages exist alongside the
-
-present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
-
-longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
-
-properties, and the future becomes actual only through generation. This ontological question is
-
-distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
-
-tense, and of how objects persist through time.
-
-
-
-Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
-
-the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
-
-§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
-
-constraint, and the generability commitment that presentism makes and eternalism does not (Parts
-
-I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
-
-consistent, precisely specified, and costs nothing empirically.
-
-
-
-====================================================================================================
-
-PART VII. A Concrete Single-Outcome Model
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q6. Three Particles on a Ring: Kinematics
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q6.1 The Model
-
-~~~~~~~~~~~~~~
-
-
-
-Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
-
-at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
-
-the global translation is
-
-
-
-        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
-
-
-
-H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
-
-only the separations b−a, c−a, and c−b are physical.
-
-
-
-Q6.2 Frames and Frame Changes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
-
-uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
-
-
-
-        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
-
-
-
-        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
-
-
-
-By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
-
-
-
-        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
-
-
-
-The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
-
-−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
-
-
-
-Q6.3 A Worked Example of Frame-Relative Form
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let the frame-A description be
-
-
-
-        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
-
-
-
-Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
-
-separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
-
-Applying V_{A→B} gives
-
-

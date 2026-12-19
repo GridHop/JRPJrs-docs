@@ -1,6 +1,6 @@
 # Info
 
-Part 17 of 25 (1,789 words)
+Part 17 of 25 (1,795 words)
 
 interpretations/models/worldviews are able to be compatible with physics and relativity?
 
@@ -400,23 +400,21 @@ between causation and agency.
 
 
 
-From a perspective that entails “accessing reality/etc. is via signal-based access”, one does not
+From a perspective that entails “accessing reality/etc. is via signal-based access”, one forms one’s
 
-directly access one’s own will; one forms one’s intentions through one’s own decision processes, and
+intentions through one’s own decision processes, and internal signals and action outcomes then show
 
-internal signals and action outcomes then show how those intentions are being carried out. From a
+how those intentions are being carried out. From a Presentism perspective, decisions occur only
 
-Presentism perspective, decisions occur only during the present, such that agency plays a causal
+during the present, such that agency plays a causal role in the ongoing generation of reality rather
 
-role in the ongoing generation of reality rather than selecting from a pre-existing future. In
+than selecting from a pre-existing future. In condensed form, will, volition, and self-agency may be
 
-condensed form, will, volition, and self-agency may be understood as the person’s capacity, through
+understood as the person’s capacity, through the brain’s activity, to internally generate
 
-the brain’s activity, to internally generate intentions, select among possible actions, and causally
+intentions, select among possible actions, and causally produce behavior in a way that is
 
-produce behavior in a way that is integrated, self-referential, and responsive to both internal
-
-states and external inputs.
+integrated, self-referential, and responsive to both internal states and external inputs.
 
 
 
@@ -435,3 +433,5 @@ Predictive and self-organizing mechanisms may explain how parts of thought are p
 formally assembled, but they may not by themselves fully explain the origin of the emergent self-
 
 generated directive component(s) that help(s) determine what is being articulated or aimed toward.
+
+Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts

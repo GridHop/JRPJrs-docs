@@ -1,6 +1,82 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 73 (1,796 words)
+Part 10 of 73 (1,795 words)
+
+every new domain has a main line of its own and serves as the trunk for its own later branchings, so
+
+the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
+
+one way only. A branch domain is accordingly not a system that persists through branchings but the
+
+region generated along one succession of events that the law samples: the root domain’s succession
+
+runs from the earliest stages, and every other domain’s runs from its founding event. The systems in
+
+a domain persist through a branching as §5.2.3 describes, each continuing in every successor domain,
+
+and every successor domain’s lineage contains the whole shared past; the main line concerns only
+
+which successor’s first event the law sampled. Nor is a new domain a copy of its parent. Its first
+
+stage is generated from the shared stage by the same law, exactly as the parent’s next stage is, and
+
+nothing in it is built from the parent’s stages. Successor domains begin to differ only at their
+
+first events. From there, the differences spread through those events’ future light cones, where any
+
+later event can differ between the domains, since the law generates each later transition from a
+
+causal past that now differs; outside those light cones the domains remain exactly alike (clause
+
+(v); Proposition 17.29). Some differences remain microscopic, and others are amplified, by measuring
+
+instruments or by chaotic dynamics, into macroscopic ones, and either kind can shape every later
+
+event in that region.
+
+
+
+Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
+
+the level set of cosmological time through the branching event, the same level sets CTGP already
+
+identifies with the present (§6.3). Branching is therefore global on the slice even though its
+
+source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
+
+cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
+
+provides.
+
+
+
+Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
+
+influence. A new domain differs from its parent at the branching event and, by causal continuity,
+
+only within that event’s future light cone. Outside it, the two domains realize the same events,
+
+because they agree on the causal past of every transition there and the law’s probabilities for such
+
+a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
+
+branch domains are numerically distinct and exactly alike until signals from the branching event
+
+could reach them. Proposition 17.29 states this precisely.
+
+
+
+Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
+
+tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
+
+states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
+
+present is the current hypersurface of reality: the union of all branch domains’ stages at one value
+
+of cosmological time (§6.13).
+
+
 
 Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
 
@@ -227,83 +303,3 @@ formal representation of generated history.
 Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
 
 
-
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
-
-
-
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
-
-the level sets of a geometric invariant, the cosmological time function.
-
-
-
-Definition (Generative present). For each event p, let the cosmological time be
-
-
-
-        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
-
-
-
-where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
-
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
-
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
-
-function F; only the level sets are physical, and the choice of F is a labeling convention
-
-(Appendix A.3.1).
-
-
-
-By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
-
-continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
-
-every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
-
-Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
-
-so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
-
-time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
-
-of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
-
-differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
-
-stays globally well defined through structure formation. At such points the level sets are achronal
-
-topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
-
-differentiable almost everywhere, and statements that use the unit normal of the foliation hold
-
-wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
-
-solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
-
-description breaks down while the present defined by τ does not (§11.4).
-
-
-
-Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
-
-surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
-
-domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
-
-or after a level set meets that level set, and nothing outside it can influence what comes after it.
-
-The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
-
-toward the past along every inextendible causal curve and increases strictly and continuously along
-
-it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
-
-otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
-
-causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
-
-hole, whose causal past contains the entire exterior, meets every later level set despite its finite

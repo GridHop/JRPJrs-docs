@@ -1,6 +1,8 @@
 # More Info
 
-Part 06 of 6 (793 words)
+Part 06 of 6 (806 words)
+
+Worldbuilding can do what philosophers and theoretical scientists do: it changes one foundational
 
 assumption and follows the consequences. If consciousness cannot simply cease, rules for death are
 

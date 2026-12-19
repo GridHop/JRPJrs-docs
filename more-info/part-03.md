@@ -300,13 +300,13 @@ Memory carries much of a person’s accumulated history: experiences, relationsh
 
 commitments, preferences, beliefs, decisions, and self-understanding. It is nonetheless not what
 
-identity consists in. A person can lack access to memories, temporarily or permanently, without
+identity consists in. A person can be unable to recall memories, temporarily or permanently, without
 
 becoming numerically different, and losing a memory does not make the remembered event cease to have
 
-happened or cease to have been part of that person’s history. What changes is present access to part
+happened or cease to have been part of that person’s history. What changes is the person’s present
 
-of that history.
+ability to recall part of that history.
 
 
 
@@ -332,11 +332,13 @@ Three continuities are therefore involved, and only the last is what personal id
 
   personality, without stopping it.
 
-• Memory continuity: the storage of, and access to, the person’s accumulated history. Amnesia can
+• Memory continuity: the retention of the person’s accumulated history in memory, and the person’s
 
-  affect either: some memories become inaccessible and later return as the person recovers, others
+  ability to recall it. Amnesia can affect either: some memories cannot be recalled for a time and
 
-  are lost, and some forms of amnesia prevent new memories from forming at all.
+  return as the person recovers, others are lost, and some forms of amnesia prevent new memories
+
+  from forming at all.
 
 • Causal continuity: the actual chain connecting the person’s earlier states to later ones, which
 
@@ -399,5 +401,3 @@ Three different continuities are easily run together:
 • Experiential continuity: successive conscious states belong to one stream of experience.
 
 
-
-These can come apart. A hard drive can preserve informational continuity without experiential

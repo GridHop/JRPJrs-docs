@@ -1,6 +1,188 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 73 (1,793 words)
+Part 60 of 73 (1,791 words)
+
+    (Definition 14.3), its proof for late-record instruments with ideal clocks and the interventions
+
+    in the constraint (Proposition 14.5), and a target for imperfect clocks (Conjecture 14.4). The
+
+    construction here assumes a shared stage or time index, and Proposition 10.1 preserves it
+
+    because frame changes act only on spatial relational degrees of freedom. Temporal QRFs, in which
+
+    a quantum clock is the frame (Page & Wootters 1983; Höhn, Smith & Lock 2021), can assign
+
+    superposed readings to one clock relative to another and can make the temporal localization of
+
+    events indefinite (Castro-Ruiz, Giacomini, Belenchia & Brukner 2020). Two structures must then
+
+    be distinguished: the ontological generation order, which CTGP requires to be definite, and
+
+    quantum-clock relational time, the readings of physical clock subsystems relative to one
+
+    another. CTGP does not require quantum clocks to reveal a preferred cosmic time. It requires an
+
+    account of how relational clock descriptions correspond to an underlying generative order, if
+
+    there is one. The research question is whether a temporally relational model can be constructed
+
+    with a definite underlying order of events that remains invariant under every admissible clock-
+
+    frame transformation, without that order being assumed and then merely preserved. One candidate
+
+    route is to add a quantum clock subsystem to the ring model: clock-relative descriptions would
+
+    assign superpositions of readings to events, while the order of events in the record is fixed by
+
+    generation. A second is a material reference system of the Brown–Kuchař dust type (Brown &
+
+    Kuchař 1995), whose proper time could serve as a physically instantiated cosmic time akin to
+
+    CTGP’s matter-frame cosmological time. Both are conjectures, and the result of Baumann and Lock
+
+    (2026) on causal consistency across clocks (§14.6) indicates that temporal delocalization, and
+
+    possibly indefinite causal order, must be expected in clock-relative descriptions.
+
+
+
+    (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
+
+    gravity requires indefinite causal order at the level of spacetime itself, CTGP’s primitive
+
+    ordering would require generalization. Proposition 10.1 holds for the class of models here but
+
+    says nothing about such theories. Section 15 distinguishes fundamental generative order from
+
+    classical cosmological time, sets out three pathways, and lists the conditions a quantum-gravity
+
+    theory would have to meet (Q1–Q5) and the findings that would rule out compatibility (R1–R4),
+
+    and §15.5 states three finite test problems.
+
+
+
+    (O5) *Records.* The model has no record subsystems; evidence about the past is whatever the
+
+    present state encodes. Adding pointer or environment systems would allow a formal treatment of
+
+    how records serve as evidence for L across frames, of how records degrade while L does not
+
+    (Parts I–IV, §14.6), and of observers with access to records rather than to the full present
+
+    state.
+
+
+
+    (O6) *Weak non-supervenience at generic parameters.* Whether two distinct histories from a fixed
+
+    initial state can end in exactly the same present state for generic finite-width parameters is
+
+    open (§8.3). It is not needed for CTGP, which requires only strong non-supervenience
+
+    (Proposition 4.12).
+
+
+
+    (O7) *Empirical parameters.* The parameters used here are illustrative. Real collapse models are
+
+    tightly constrained by experiment (Bassi et al. 2013), and a relational collapse model must
+
+    respect the same bounds.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q18. Answers to the Original Questions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Question                                     | Answer in this preprint
+
+---------------------------------------------+------------------------------------------------------
+
+(T1) Which propositions are determinate?     | Three tiers (Def. 5.1): events, states, sharp
+
+                                             | properties; events are not sharp values (Prop. 4.4).
+
+                                             | Determinacy is frame-independent (Prop. 5.2).
+
+
+
+(T2) How are facts identified across QRFs?   | Criterion 5.5 ⇔ one description orbit (Thm 5.6, Prop.
+
+                                             | 5.8); identity of the world is Thesis 5.10. State
+
+                                             | alone is insufficient (Prop. 5.9).
+
+
+
+(T3) Do valid QRF changes preserve truth?    | Yes (Thm 5.16), and preservation persists under
+
+                                             | generation (Thm 5.12).
+
+
+
+(T4) Where does L sit relative to the state? | Generated, admissible, not a function of S, accurate,
+
+                                             | frame-covariant, dynamically idle (Thm 5.20).
+
+
+
+(T5) Generative ordering and generability?   | Order shared by all frames (Prop. 10.1); generable in
+
+                                             | every frame (Cor. 5.14); continuous form (§9).
+
+
+
+Same history, or merely assumed?             | Exact criterion (C3) that can fail and is preserved
+
+                                             | by the dynamics; checkable only through records, and
+
+                                             | possibly unknowable (Prop. 5.19).
+
+
+
+Does CTGP add anything beyond covariance?    | Yes: it excludes otherwise QRF-covariant models, e.g.
+
+                                             | history-dependent laws (Prop. 11.4), and, within the
+
+                                             | construction, requires collapse operators that act
+
+                                             | relationally on physical states (§7.4, §11).
+
+
+
+Why a primitive profile, not an encoding?    | Formally interchangeable (Prop. 5.21); given CTGP’s
+
+                                             | truthmaker principle and the non-existence of past
+
+                                             | events, the profile supplies the present ground for
+
+                                             | past-tense truths (§5.7).
+
+
+
+Concrete single-outcome model?               | Three particles on ℤ_N, relational flashes (§§6–9).
+
+
+
+Relativistic quantum field theory?           | Admissibility criterion (Def. 12.1); ensembles do not
+
+                                             | fix histories (Prop. 13.2); finite realized-history
+
+                                             | consistency (Thm 13.4, Prop. 13.7); free-field
+
+                                             | detectors with no-signaling (Thm 13.9); Gaussian
+
+                                             | collapse on fixed regions (Cor. 13.14), its energy
+
+                                             | cost (Prop. 13.16), and at Poisson locations,
+
+                                             | conditionally (Thm 13.21), with the obstructions to
 
                                              | full covariance (Props 13.22–13.24); no-signaling by
 
@@ -217,257 +399,5 @@ Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across t
 
 
 Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
-
-
-
-Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
-
-    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
-
-    Unspeakable in Quantum Mechanics.
-
-
-
-Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
-
-
-
-Belnap, N. (1992). Branching space-time. Synthese, 92, 385–434.
-
-
-
-Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
-
-    Communications in Mathematical Physics, 243(3), 461–470.
-
-
-
-Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
-
-    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
-
-
-
-Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
-
-
-
-Bigelow, J., & Pargetter, R. (1989). Vectors and change. British Journal for the Philosophy of
-
-    Science, 40(3), 289–306.
-
-
-
-Bild, M., Fadel, M., Yang, Y., von Lüpke, U., Martin, P., Bruno, A., & Chu, Y. (2023). Schrödinger
-
-    cat states of a 16-microgram mechanical oscillator. Science, 380, 274–278.
-
-
-
-Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
-
-    Physical Review, 85, 166–179; 180–193.
-
-
-
-Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
-
-    Review Letters, 59(5), 521–524.
-
-
-
-Bong, K.-W., Utreras-Alarcón, A., Ghafari, F., Liang, Y.-C., Tischler, N., Cavalcanti, E. G., Pryde,
-
-    G. J., & Wiseman, H. M. (2020). A strong no-go theorem on the Wigner’s friend paradox. Nature
-
-    Physics, 16, 1199–1205.
-
-
-
-Bortolotti, N., Piscicchia, K., Laubenstein, M., Manti, S., Marcianò, A., Nola, F., & Curceanu, C.
-
-    (2026). Experimental exclusion of a generalized Károlyházy gravity-induced decoherence model.
-
-    arXiv:2601.00651.
-
-
-
-Bose, S., Mazumdar, A., Morley, G. W., Ulbricht, H., Toroš, M., Paternostro, M., Geraci, A. A.,
-
-    Barker, P. F., Kim, M. S., & Milburn, G. (2017). Spin entanglement witness for quantum gravity.
-
-    Physical Review Letters, 119, 240401.
-
-
-
-Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
-
-    apparatus. Physical Review D, 103, 025017.
-
-
-
-Bourne, C. (2006). A Future for Presentism. Oxford University Press.
-
-
-
-Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
-
-    Press.
-
-
-
-Bricker, P. (2006). Absolute actuality and the plurality of worlds. Philosophical Perspectives, 20,
-
-    41–76.
-
-
-
-Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
-
-    Letters, 66, 260–263.
-
-
-
-Broad, C. D. (1923). Scientific Thought. Routledge.
-
-
-
-Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
-
-    University Press.
-
-
-
-Brown, H. R., & Wallace, D. (2005). Solving the measurement problem: De Broglie–Bohm loses out to
-
-    Everett. Foundations of Physics, 35, 517–540.
-
-
-
-Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
-
-    gravity. Physical Review D, 51, 5600–5629.
-
-
-
-Callender, C. (2017). What Makes Time Special? Oxford University Press.
-
-
-
-Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
-
-    Wesley.
-
-
-
-Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
-
-
-
-Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
-
-    localisability of events in the presence of gravitating quantum systems. Nature Communications,
-
-    11, 2672.
-
-
-
-Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
-
-
-
-Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
-
-    2013(11), 135.
-
-
-
-Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
-
-    definite causal structure. Physical Review A, 88, 022318.
-
-
-
-Choquet-Bruhat, Y., & Geroch, R. (1969). Global aspects of the Cauchy problem in general relativity.
-
-    Communications in Mathematical Physics, 14, 329–335.
-
-
-
-Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
-
-    Society.
-
-
-
-Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
-
-    Physical Review D, 58, 116002.
-
-
-
-Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
-
-
-
-Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
-
-
-
-Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
-
-    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
-
-
-
-Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
-
-    quantum optics. Physical Review Letters, 68, 580–583.
-
-
-
-Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
-
-    in Mathematical Physics, 17, 239–260.
-
-
-
-de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
-
-    Quantum, 4, 367.
-
-
-
-de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
-
-    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
-
-    103, 085002.
-
-
-
-Dehaene, S. (2014). Consciousness and the Brain. Viking.
-
-
-
-Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
-
-    on the Present. Philosophia Verlag.
-
-
-
-Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
-
-
-
-Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M., & Bassi, A. (2021).
-
-    Underground test of gravity-related wave function collapse. Nature Physics, 17, 74–78.
-
-
-
-Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
-
-    Bulletin de la Société Mathématique de France, 85, 431–458.
 
 

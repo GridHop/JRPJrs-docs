@@ -1,6 +1,6 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 3 (1,794 words)
+Part 01 of 3 (1,799 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
@@ -44,29 +44,35 @@ incompatibilism, it argues that authorship is online rather than original: what 
 
 agent's present architecture performs the evaluation, not that the agent created that architecture.
 
-It grants the conclusion of the consequence argument without giving up free will, locating free will
+No one could have done that: a person who already exists cannot create that same person, and one who
 
-in guidance control rather than in the ability to do otherwise, and it explains why quantum
+does not yet exist is not there to create anything. A person can, however, develop the architecture
 
-indeterminacy alone adds no authorship or control. Reasons-responsive control is argued to ground
+they have, so later choices increasingly flow from structure their own earlier evaluating and
 
-moral responsibility in the form of accountability, without requiring basic desert. Manipulation
+choosing helped shape. It grants the conclusion of the consequence argument without giving up free
 
-arguments, including the four-case argument, are answered by distinguishing manipulation that
+will, locating free will in guidance control rather than in the ability to do otherwise, and it
 
-bypasses an agent's evaluative architecture, manipulation that controls what that architecture
+explains why quantum indeterminacy alone adds no authorship or control. Reasons-responsive control
 
-receives, manipulation that installs its values, and manipulation that impairs it; the capacity to
+is argued to ground moral responsibility in the form of accountability, without requiring basic
 
-detect and revise one's own states, not the origin of those states, is what separates an agent from
+desert. Manipulation arguments, including the four-case argument, are answered by distinguishing
 
-a puppet. Coercion by threat works through the agent's evaluation rather than overriding it, so the
+manipulation that bypasses an agent's evaluative architecture, manipulation that controls what that
 
-agent who complies remains accountable for the choice; deception bears on accountability through
+architecture receives, manipulation that installs its values, and manipulation that impairs it; the
 
-what the agent could reasonably have been expected to check; and conditions that impair evaluation
+capacity to detect and revise one's own states, not the origin of those states, is what separates an
 
-reduce accountability to the extent of the impairment.
+agent from a puppet. Coercion by threat works through the agent's evaluation rather than overriding
+
+it, so the agent who complies remains accountable for the choice; deception bears on accountability
+
+through what the agent could reasonably have been expected to check; and conditions that impair
+
+evaluation reduce accountability to the extent of the impairment.
 
 
 
@@ -324,13 +330,41 @@ and prior brain states all contribute to the organism's structure.
 
 
 
-This objection only succeeds if agency requires ultimate self-creation. That standard is implausibly
+This objection only succeeds if agency requires ultimate self-creation. But ultimate self-creation
 
-strong. No physically instantiated system could satisfy it. Any causal system embedded within
+is impossible for anyone or anything: a person who already exists cannot create that same person,
 
-reality necessarily depends on prior conditions. If ultimate origination were required for agency,
+since whatever was created would be a separate copy, and a person who does not yet exist is not
 
-then agency would be impossible for any physical being whatsoever.
+there to do any creating. Physically instantiated systems face a further obstacle as well: any
+
+causal system embedded within reality necessarily depends on prior conditions. If ultimate
+
+origination were required for agency, then agency would be impossible for any being whatsoever.
+
+
+
+What a person can do is develop themselves. A person who already exists, and who has the capacities
+
+development requires, can bring about new skills, knowledge, and strength in themselves through
+
+their own activity, by strengthening some existing connections, weakening others, forming new ones,
+
+and removing old ones (Xu et al., 2009). Self-generated activity such as mental rehearsal can by
+
+itself reshape the motor cortex (Pascual-Leone et al., 1995). Development need not stay within the
+
+body a person started with: someone who has lost limbs can build or obtain artificial ones, even
+
+with features they never had, and learn to control them through their own signals, as people already
+
+do through brain–computer interfaces (Flesher et al., 2021). Each such change can extend the
+
+capacities available for the next, so although no one creates the makeup they start with, a person's
+
+later decisions increasingly flow from structure their own earlier evaluating and choosing helped
+
+shape.
 
 
 
@@ -341,45 +375,3 @@ itself, but whether actions emerge from the organism's current evaluative, predi
 regulating processes. Authorship in this framework is online — occurring within the organism's
 
 ongoing real-time evaluative and control processes — rather than original. What matters is that the
-
-organism itself performs the relevant computation, evaluation, prediction, and behavioral
-
-integration in real time. The organism need not have created its own architecture ex nihilo for
-
-those processes to count as genuinely its own.
-
-
-
-6. The Consequence Argument
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A different objection targets the ability to do otherwise. The consequence argument holds that if
-
-determinism is true, every act is a consequence of the laws of nature together with events in the
-
-remote past; no one has any choice about the laws of nature or about the remote past; and so no one
-
-has any choice about their consequences, including their own acts (van Inwagen, 1983). If the
-
-argument is sound, no one in a deterministic world could ever have done otherwise than they did,
-
-holding fixed the past and the laws.
-
-
-
-The account developed here does not need to dispute that conclusion. It does not locate free will in
-
-the ability to act differently given exactly the same past and laws. It locates free will in how
-
-actions are produced: through an internally integrated architecture that evaluates options, predicts
-
-consequences, and selects among them. Fischer and Ravizza (1998) call this guidance control, as
-
-distinct from the regulative control of genuinely open alternatives, and argue that responsibility
-
-requires only the former. Frankfurt (1969) gives the classic reason for thinking so. An agent can
-
-act on their own deliberation even when, unknown to them, a mechanism stood ready to bring about the

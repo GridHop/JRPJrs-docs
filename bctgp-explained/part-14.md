@@ -1,6 +1,112 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 73 (1,792 words)
+Part 14 of 73 (1,799 words)
+
+The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
+
+formalism. A new field modifies GR by adding independent degrees of freedom whose dynamics can
+
+diverge from those of the Einstein–matter system; scalar–tensor theories (Brans–Dicke), f(R)
+
+gravity, and quintessence models all do this. σ does not: it is fixed by the metric through
+
+cosmological time, and with λ = 0 the constraint sector carries no stress-energy. CTGP’s ontological
+
+claim — that σ indexes genuine spacetime generation — concerns what the dynamics describes and
+
+leaves the dynamics itself untouched. CTGP adopts the physics unmodified and proposes an ontological
+
+reading of it.
+
+
+
+In summary, with λ = 0 (§6.9) the continuum generation parameter introduces no new propagating
+
+degrees of freedom and modifies no gravitational dynamics. Physical hypotheses that would give σ
+
+dynamics of its own — density-dependent generation rates and soft completions of the norm condition
+
+— are analyzed in §11; none survives the consistency requirements while producing an observable
+
+effect.
+
+
+
+Covariance and compatibility with General Relativity. All quantities introduced in the CTGP
+
+framework are constructed from the metric, its causal structure, and scalar invariants.
+
+Consequently, the theory remains invariant under arbitrary spacetime diffeomorphisms. The Einstein
+
+field equations G_{μν} = 8πG T_{μν} are unchanged (§9.1), and CTGP adopts them as they stand: its
+
+generative ontology concerns the realization of the very spacetime events those equations describe,
+
+so the local gravitational field equations remain exactly those of General Relativity. In this sense
+
+CTGP builds its account of the temporal progression of spacetime on the empirically verified
+
+structure of General Relativity, which it keeps intact. Within the emergent geometric regime, σ is
+
+represented by cosmological time, a geometric scalar, and therefore transforms covariantly under
+
+diffeomorphisms. Fundamentally, however, σ is interpreted as a pre-geometric generative ordering
+
+parameter rather than as a scalar field defined on a pre-existing manifold. This covariance is
+
+guaranteed by construction and does not require additional assumptions.
+
+
+
+6.9 Status of the Lagrange Multiplier λ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The action of §9.1 contains a Lagrange multiplier λ that enforces the norm condition
+
+
+
+        ∇_μσ ∇^μσ = −f(σ).
+
+
+
+Variation with respect to σ gives the propagation equation
+
+
+
+        ∇_μ(λ ∇^μσ) = ½ λ f′(σ),
+
+
+
+which is linear and homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f
+
+is constant. Given σ, it transports λ along the generation flow from its value on an initial
+
+surface.
+
+
+
+The multiplier is physically meaningful. Variation with respect to the metric shows that, on the
+
+constraint surface, λ contributes the stress-energy T^{(σ)}_{μν} = −2λ∇_μσ∇_νσ (Proposition 17.7): a
+
+pressureless fluid moving along the generation flow, with energy density −2λf, positive for λ < 0.
+
+This is the structure of mimetic gravity (Chamseddine and Mukhanov 2013), in which such a component
+
+mimics cold dark matter; like any pressureless fluid, it develops caustics where its flow lines
+
+cross.
+
+
+
+CTGP sets λ = 0 on an initial surface. The propagation equation then keeps λ = 0 everywhere, the
+
+constraint sector contributes no stress-energy, and the Einstein–matter system is exactly that of
+
+general relativity. This choice reflects the division of labor in the framework: the Layer 2 present
 
 is defined by cosmological time (§6.1) and needs no dynamical support from λ. A nonzero λ would be a
 
@@ -46,27 +152,29 @@ geometry → cosmological time → a distinguished foliation → CTGP’s interp
 
 as ontological co-presence. The first three links are results of general relativity; the last is
 
-CTGP’s interpretive thesis, not a theorem. Geometric naturalness does not by itself confer
+CTGP’s interpretive thesis, which rests on them but is not itself a theorem. Geometric naturalness
 
-ontological privilege: the geometry makes the identification non-arbitrary, sparing the presentist a
+does not by itself confer ontological privilege: the geometry makes the identification non-
 
-choice among admissible foliations by fiat, but the identification itself is a primitive posit of
+arbitrary, sparing the presentist a choice among admissible foliations by fiat, but the
 
-the ontology and one of its costs (§16). The theorem’s scope is set by its hypothesis. The present
+identification itself is a primitive posit of the ontology and one of its costs (§16). The theorem’s
 
-formulation is a big-bang-origin formulation: regular cosmological time requires a past boundary at
+scope is set by its hypothesis. The present formulation is a big-bang-origin formulation: regular
 
-finite proper time, and past-eternal, bouncing, cyclic, and emergent cosmologies lie outside its
+cosmological time requires a past boundary at finite proper time, and past-eternal, bouncing,
 
-scope. §6.10.1 extends the construction to universes with a single uniform bounce; the remaining
+cyclic, and emergent cosmologies lie outside its scope. §6.10.1 extends the construction to
 
-cases would require a further generalization. This limitation concerns the continuum representative,
+universes with a single uniform bounce; the remaining cases would require a further generalization.
 
-not the ontology. Cosmological time is CTGP’s realization of the primitive generative ordering in
+This limitation concerns the continuum representative, not the ontology. Cosmological time is CTGP’s
 
-the emergent geometric regime (§10.3), not the ultimate source of that ordering; a generalized
+realization of the primitive generative ordering in the emergent geometric regime (§10.3), not the
 
-construction would replace it while leaving the ordering itself intact.
+ultimate source of that ordering; a generalized construction would replace it while leaving the
+
+ordering itself intact.
 
 
 
@@ -219,113 +327,3 @@ data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smoo
 same region, which leaves the development, and therefore which events are co-present, unchanged
 
 (§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
-
-lived flow of time tracks.
-
-
-
-[FIGURE: Figure 3]
-
-  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
-
-  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
-
-  set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
-
-  moving relative to them, including clocks at rest in gravitational wells, accumulate less.
-
-
-
-6.13 The Branching Generated Domain
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Under Postulate 6 the generated domain of §6.1 is indexed by branch domain as well as by stage.
-
-Label each branch domain b by the finite sequence of branching events that separate it from the root
-
-domain, the domain that contains the earliest stages; the root has the empty label. The lineage of b
-
-is the chain of domains from the root to b, each the parent of the next. Write Σ_{σ,b} for the stage
-
-at σ of the member of b’s lineage that is present at σ: b itself after b begins, and the relevant
-
-ancestor of b before. The generated domain of b at stage σ is
-
-
-
-        M(σ, b) = ⋃_{σ′ < σ} Σ_{σ′, b}
-
-
-
-It is the formal representation of the past carried by b’s present stage, exactly as M(σ) is in
-
-§6.1, and it contains the shared past below b’s branching stage together with b’s own stages since.
-
-The generated domains of two branch domains coincide below their last common stage and are disjoint
-
-above it. The current hypersurface of reality at σ is
-
-
-
-        ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ, b}
-
-
-
-where 𝔅(σ) is the set of branch domains present at σ. ℛ_σ takes the place of “the present
-
-hypersurface” wherever CTGP speaks of the whole of what exists, and Σ_{σ,b} takes its place wherever
-
-CTGP speaks of one domain.
-
-
-
-Terminology. CTGP already uses “generated domain” for M(σ), the formal representation of the
-
-present’s past. A branch domain is something else: a numerically distinct region of the branching
-
-spacetime, continuing from a shared past. The two terms are kept apart throughout: “generated
-
-domain” always means M(σ, b), and in passages about branching “domain” alone means a branch domain.
-
-Other established uses of the word, such as the domain of dependence, the domain of the action, and
-
-the domain-relative instantiation criterion of Appendix D, keep their usual meanings. The word is
-
-also unrelated to the “quasiclassical domains” of Gell-Mann and Hartle, which they renamed
-
-quasiclassical realms to avoid confusion with the usual meaning of “domain” in physics, and which
-
-denote whole sets of decohering coarse-grained alternatives rather than single regions (Gell-Mann
-
-and Hartle 1994).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-7. General Relativity as Initial-Value Generation
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Einstein's equations can be written as a well-posed initial-value problem (under standard
-
-conditions). Given Cauchy data on Σ_σ, the dynamical equations determine a unique development — up
-
-to diffeomorphism — in a neighborhood of Σ_σ, without specifying future boundary data. CTGP
-
-interprets this structure as ontological generation: the next hypersurface is not pre-existing but
-
-is computed from the present one by lawful dynamics.
-
-
-
-        G_{μν} = 8πG T_{μν}
-
-
-
-The Einstein equation governs the generation of each new slice. On the CTGP reading, this equation

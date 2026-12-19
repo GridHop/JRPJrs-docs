@@ -1,6 +1,8 @@
 # More Info
 
-Part 05 of 6 (1,790 words)
+Part 05 of 6 (1,795 words)
+
+are satisfied, and those conditions depend on the kind of system it is. What the conditions are for
 
 a person is the question at issue. The best summary is therefore:
 
@@ -407,5 +409,3 @@ PART VII. Fiction as a Laboratory for Philosophy
 ----------------------------------------------------------------------------------------------------
 
 
-
-Worldbuilding can do what philosophers and theoretical scientists do: it changes one foundational

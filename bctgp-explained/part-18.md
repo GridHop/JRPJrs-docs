@@ -1,6 +1,90 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 73 (1,786 words)
+Part 18 of 73 (1,785 words)
+
+which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+
+never signal each other, and their local times don't agree, but they still belong to the same stage
+
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+
+except that no clock anywhere keeps the present; the universe’s own structure does.
+
+
+
+9.4.2 Why There Is Always a Present
+
+
+
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
+
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, comprising the present stages of all
+
+branch domains at one value of cosmological time, all currently being generated. Once the generative
+
+ontology is adopted, the universe-wide present is therefore not an additional structure appended to
+
+the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
+
+The posit is the generative ontology itself, not a privileged surface added on top of it. A system
+
+undergoing no change is included on the same terms, its transition being to a qualitatively
+
+identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
+
+whether or not any observer selects a slicing. It does not by itself establish either that those
+
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+
+the conditions under which local generative transitions are consistent with those in neighboring
+
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
 
 advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
 
@@ -203,135 +287,3 @@ weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Lu
 perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
 
 therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
-
-beyond the inner horizon is physically realized, although it does not by itself establish that no
-
-continuation is possible. These three anchors ground the three-option framework in established GR
-
-results.
-
-
-
-9.6 Emergent but Law-Selecting Structures
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
-
-activate effective physical constraints. This framing positions CTGP within emergent-law physics
-
-rather than metaphysics.
-
-
-
-The key idea is that certain large-scale physical structures — while not themselves fundamental —
-
-nonetheless select which effective laws govern the system. Consider the following canonical
-
-examples:
-
-
-
-Emergent structure               | Effective law selected
-
----------------------------------+-------------------------------
-
-Fluid phase                      | Navier–Stokes equations
-
-Superconductivity (Cooper pairs) | London equations
-
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
-
-
-
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
-
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
-
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
-
-effective structure that constrains physical law at the relevant scale.
-
-
-
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
-
-may produce, through its large-scale dynamics:
-
-
-
-1. the CMB rest frame as the dynamically selected preferred frame;
-
-2. the σ ordering as the physically realized temporal ordering;
-
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
-
-   problem.
-
-
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-9.7 Branch Domains as a Branching Spacetime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
-
-General relativity admits such structures. A manifold in which two regions share a common past and
-
-then separate fails the Hausdorff property: points just above the branching surface in different
-
-domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
-
-the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
-
-solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
-
-extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
-
-structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
-
-
-
-Philosophers of physics have examined whether such manifolds can be physically reasonable and how
-
-they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
-
-with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
-
-Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
-
-multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and

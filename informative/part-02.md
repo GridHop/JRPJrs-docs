@@ -1,3 +1,5 @@
+Given the present stage and the law, the set of domains a transition generates is fixed; only which domain carries the main line is a matter of chance, with Born probabilities. Unlike Everettian many-worlds, every measurement has exactly one realized outcome in each domain, branch domains are numerically distinct regions of spacetime rather than components of one quantum state, and the sampled event marks a main line in every domain.
+
 On the quantum side, a QRF-covariant, single-outcome model built from relational GRW-type events and a Lucretian truth profile establishes a frame-independent determinacy criterion, cross-frame identification of complete states, and covariance of the generative law; under Postulate 6, its instrument supplies the discrete alternatives from which branch domains are generated, giving branching sharp locations and exact counts. A compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity follows. These results establish a concrete mathematical compatibility framework, not a completed relativistic theory or an empirical confirmation of BCTGP.
 
 BCTGP and single-domain CTGP are observationally equivalent: the law of records along any domain’s main line is the single-domain law, branch weights reproduce the single-domain probability of every pattern of records, and no record in one domain bears on another. The branching thesis is therefore not testable on its own, while the generative law it relies on is exposed to collapse-model experiments. Without Postulate 6, the framework reduces exactly to single-domain CTGP. Its one distinctive cost is stated plainly: neither the alternative branch domains it posits nor which successor continues each domain makes any difference to any record within any domain.
@@ -60,7 +62,3 @@ Two principles follow:
 Confirmation is not the same as correctly interpreting what was confirmed
 This is a subtle but powerful principle.
 Suppose a child sees the Moon in the sky and concludes that the Moon is flying in the sky.
-The child really did observe the Moon being in the sky. But the conclusion that the Moon is flying in the sky goes beyond what the observation itself establishes.
-Or suppose a child notices that their shadow follows them wherever they go and concludes that the shadow likes to follow them.
-Again, the observation is real. The interpretation is not thereby established.
-This gives us a useful distinction:

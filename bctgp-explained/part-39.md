@@ -2,6 +2,190 @@
 
 Part 39 of 73 (1,791 words)
 
+    sequence from a suitable initial state, so no function of the present physical state, and hence
+
+    no record contained in it, fixes the complete past. Grounding past truths in records would leave
+
+    many of them without truthmakers, and it would make the past revisable whenever records degrade,
+
+    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
+
+
+
+    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
+
+    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
+
+    representation is formally the event history again. It still requires a fact that selects which
+
+    abstract history is the actual one, and on presentism that fact must be a fact about the
+
+    present. Supplying it is exactly what a Lucretian property does.
+
+
+
+    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
+
+    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
+
+    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
+
+    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
+
+
+
+The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
+
+presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
+
+realized events true: what the eternalist locates in existing past flashes, the presentist locates
+
+in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
+
+profile carries the same structure as the history it grounds, located in the present rather than
+
+spread across existing times. Within the formalism the profile does two further jobs that any
+
+adequate ontology must assign to something: it settles identity of history across frames when the
+
+present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
+
+
+
+The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
+
+present, and future times exist simultaneously, which would identify distinct times with one time.
+
+In its standard sense, it holds that entities and events located at different times exist
+
+tenselessly, each at its own time, and their equal ontological status does not make those times
+
+simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
+
+different times into one. It is that CTGP denies that past and future stages exist alongside the
+
+present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
+
+longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
+
+properties, and the future becomes actual only through generation. This ontological question is
+
+distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
+
+tense, and of how objects persist through time.
+
+
+
+Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
+
+the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
+
+§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
+
+constraint, and the generability commitment that presentism makes and eternalism does not (Parts
+
+I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
+
+consistent, precisely specified, and costs nothing empirically.
+
+
+
+====================================================================================================
+
+PART VII. A Concrete Single-Outcome Model
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q6. Three Particles on a Ring: Kinematics
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q6.1 The Model
+
+~~~~~~~~~~~~~~
+
+
+
+Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
+
+at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
+
+the global translation is
+
+
+
+        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
+
+
+
+H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
+
+only the separations b−a, c−a, and c−b are physical.
+
+
+
+Q6.2 Frames and Frame Changes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
+
+uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
+
+
+
+        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
+
+
+
+        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
+
+
+
+By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
+
+
+
+        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
+
+
+
+The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
+
+−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
+
+
+
+Q6.3 A Worked Example of Frame-Relative Form
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let the frame-A description be
+
+
+
+        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
+
+
+
+Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
+
+separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
+
+Applying V_{A→B} gives
+
+
+
         ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
 
 
@@ -191,181 +375,3 @@ uses smeared mass-density operators A(x) at absolute positions x. Reformulating 
 densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
 
 whether CSL must be so reformulated depends on the formulation and would require further argument.
-
-What the present construction establishes is sufficiency: invariant relational collapse operators
-
-provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
-
-proved above concerns the action of an operator on physical states; it does not show that every
-
-physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
-
-which is one realization among others.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q8. The Criteria in the Model, With Numerical Checks
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q8.1 Generative Law and Single Outcome
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
-
-‖F_k W Ψ_σ‖² and updates the state. Within a branch domain, the realized history is a single
-
-sequence of events. Sequences not realized in that domain are not facts of it: they have kernel
-
-probabilities before the transition and no Had-properties in that domain afterward. Under Postulate
-
-6, each alternative event is realized in a branch domain of its own, whose present world acquires
-
-its Had-property. This is single-outcome realism (C-d) at the level of the primitive ontology.
-
-Macroscopic outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-
-
-particle model, each flash is already an event.
-
-
-
-Q8.2 Weak Non-Supervenience in the Sharp Regime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that
-
-W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every
-
-P_{ij}(r). Let N ≥ 4, and let Ψ_{σ_0} be any state with nonzero amplitude on the configuration
-
-b−a = 1, c−a = 3. The histories
-
-
-
-        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
-
-
-
-both have nonzero probability, and both produce the present state Ψ_{σ_2} ≐ R_A^{−1}|1, 3⟩. The
-
-resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
-
-(A,C,3)) under ω*.
-
-
-
-Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
-
-P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
-
-rank-one projector
-
-
-
-        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
-
-
-
-With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x,
-
-y⟩ = e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector
-
-is therefore (λ/3) P_{AC}(3) W P_{AB}(1) W
-
-ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the
-
-projectors are applied in the opposite order, which by the identity above gives the same vector.
-
-Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both final states are the ray
-
-[|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
-
-
-
-In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
-
-A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
-
-
-
-Q8.3 Generic Parameters
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-For finite width, the situation divides as follows.
-
-
-
-    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
-
-    The numerical check (Appendix B, item 11) takes a random present state and two different three-
-
-    stage histories, reconstructs the unique initial state for each, and confirms that both
-
-    histories end in the given present state with nonzero probability.
-
-
-
-    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
-
-    from one random initial state at the generic parameter values of §8.4, no two distinct histories
-
-    end in exactly the same present ray. This is evidence that fixed-initial-state coincidences are
-
-    non-generic, not a proof.
-
-
-
-    (iii) Near-coincidences occur. The largest overlap between the present states of two distinct
-
-    histories in that sample is 0.985, so by Proposition 5.19(iv) no measurement on the present
-
-    state distinguishes them with error probability below 0.414. Distinct histories can thus be
-
-    observationally nearly indistinguishable even when their present states are not equal.
-
-
-
-Q8.4 Numerical Verification
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The claims above were checked numerically with N = 5, λ = 0.6, s = 0.8, J = 0.7, g = 0.9, and
-
-τ = 0.5 (and, for the continuous-time model of §9, hit rate Λ = 1.2 and total time T = 5), using a
-
-random initial frame-A state; the checks of Theorem 13.4, Proposition 13.2, and Proposition 14.2 use
-
-the separate settings stated in Appendix B. The checks of §§13.8–13.11 and §14.5 are reported
-
-separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
-
-specific instance and guard against sign and ordering errors; they are not independent proofs.
-
-Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
-
-precision arithmetic. The script, its output, the software versions, and the random seeds are in
-
-Appendix B.
-
-
-
-Check                                          | Status      | Result
-
------------------------------------------------+-------------+--------------------------------------
-
-R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)

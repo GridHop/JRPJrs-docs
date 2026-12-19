@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 66 (1,791 words)
+Part 06 of 67 (1,789 words)
+
+mechanism, not parsimony of ontology, and the primitive properties posited here count against the
+
+latter. Because past-tensed properties are acquired through generation rather than consulted by it,
+
+the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
+
+therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
+
+in irreducible past-tensed properties of what presently exists. The ontology is leaner than
+
+eternalism in what exists, not in what is fundamental.
+
+
+
+Past, history, and Lucretian properties. For a person, and likewise for any system, three
+
+expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
+
+Lucretian properties. The person’s past is what was the case concerning that person. The person’s
+
+history, in the sense of what happened rather than an account of it, is that same past taken in
+
+order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
+
+that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
+
+the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
+
+property of the present universe that makes it true:
+
+
+
+        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
+
+
+
+By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each
+
+σ′ < σ and each φ about x, W_σ instantiates Had(σ′, φ) if and only if W_{σ′} ⊨ φ. Nothing that was
+
+the case concerning the person lacks a corresponding property, and no such property lacks something
+
+that was the case. The three expressions therefore differ in what they present, not in what they
+
+cover: “past” and “history” present what was the case, and “Lucretian properties” presents the
+
+present universe’s having been that way. Of the three, only the properties exist. The person’s past
+
+and history do not exist, yet they are factual, and the properties are what make them so; since a
+
+persisting system has no earlier temporal parts (§5.2.2), no part of the person could be the
+
+person’s past. Because the properties belong to the universe as a whole rather than to the person,
+
+the correspondence holds just as fully for a person who has died: the profile retains every property
+
+concerning that person at every later stage.
+
+
+
+Two further uses of “history” fall outside this correspondence. A history in the sense of a record,
+
+such as a medical history, a diary, or a biography, is a present physical configuration: it can be
+
+degraded, erased, or copied (§14.6; §5.2.3), and it can be inaccurate, whereas no Lucretian property
+
+can be any of these (Definition 17.20(b)). The formal history M_σ is a representation of the profile
+
+(Definition 17.20(c)), not a further thing alongside it.
+
+
+
+The correspondence of terms is not peculiar to CTGP. On any theory of time, a person’s past is
+
+whatever past-tense truths about the person are true in virtue of, and “past,” “history,” and talk
+
+of what a person has been all answer to that one role. Theories differ over what fills it (§Q5.7).
 
 On an eternalist view on which persons perdure, it is filled by the person’s earlier temporal parts
 
@@ -213,77 +291,3 @@ similar, is a different stage. Where successive states of a system are qualitati
 nothing in the system has changed; the earlier state is still a different state, because it was the
 
 system’s state at an earlier stage, and that stage is no longer present. The present world has
-
-acquired the past-tensed property of having been, at that stage, such that the system was in that
-
-state. When a system’s atoms break apart and disperse, by contrast, an organization ceases (item
-
-(iii) above), and the system ends with it only if that organization is among its conditions of
-
-persistence. Temporal and generative progression alone ends no system and no constituent of one; it
-
-ends only the earlier state.
-
-
-
-An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
-
-interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
-
-that persist, and its shape stands for their state; the clay in its current shape is the present
-
-stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
-
-or changes its own form for as long as its conditions of persistence hold. On a block reading, every
-
-shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
-
-only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
-
-had it has not, and what the earlier shape left behind is carried by the current shape itself:
-
-impressions and traces, some of which are records from which the earlier shape can partly be
-
-inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
-
-acting on it admit. Representations of past or future shapes, whether records, memories, or a
-
-complete mathematical description, are real as information held in present systems, but they are not
-
-further shapes, and nothing they describe exists anywhere else.
-
-
-
-The analogy has one main limit. Clay changes shape within a time and space that exist independently
-
-of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
-
-generative progression is itself the temporal ordering of what exists, and the time that tracks it
-
-belongs to the universe itself: cosmological time, a global time defined at every event by the
-
-geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
-
-singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
-
-matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
-
-anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
-
-FLRW models a clock comoving with the cosmic matter tracks it without correction.
-
-
-
-5.2.3 Lucretian Properties Cannot Be Copied
-
-
-
-Records can be copied; past-tensed properties cannot. The difference does not lie in the limits of
-
-any copying technique but in what each of them is. A record is a present physical configuration —
-
-the shape of a fossil, the grains of a photographic emulsion, the pattern of synaptic strengths that
-
-carries a memory — and a present configuration can, in principle, be reproduced: scanned, cast, or
-
-matched by a duplicate assembled for the purpose. A Lucretian property is not a configuration. It is

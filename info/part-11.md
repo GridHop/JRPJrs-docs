@@ -538,7 +538,7 @@ one integrated control-model you get:
 
 • competing or alternating control loops
 
-• limited cross-access to memory and affect
+• limited communication with memory and affect
 
 
 

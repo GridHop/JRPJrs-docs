@@ -1,6 +1,24 @@
 # Signal-Based Epistemology — Explained
 
-Part 08 of 17 (1,792 words)
+Part 08 of 17 (1,795 words)
+
+directions: a person's own inner speech can be experienced as another's voice (Frith, Blakemore, &
+
+Wolpert, 2000), and electrical stimulation can produce an urge to move that the person reports as
+
+their own intention (Desmurget et al., 2009). Whether a signal is one's own or an other's is
+
+therefore not given; it is detected, when it is detected at all, only by comparison (Section 3.6.3).
+
+
+
+However, this does not imply certainty or complete transparency. Even in first-person cognition:
+
+
+
+Motives may be misidentified
+
+
 
 Emotions may be ambiguous, and the evaluations that gave rise to them may go unrecognized
 
@@ -272,15 +290,15 @@ The signal-based framework extends naturally from external observation to intern
 
 
 
-There is no direct window into intention, desire, or emotion—as with external reality, knowledge of
+There is no direct window into another's intention, desire, or emotion—as with external reality,
 
-these arises from signal-mediated generation and interpretation rather than unmediated access. One's
+knowledge of these arises from signal-mediated interpretation. One's own intentions,
 
-own intentions, conceptualizations, structured emotions, and desires are formed rather than
+conceptualizations, structured emotions, and desires are formed rather than inferred, emotions and
 
-inferred, emotions and desires unintentionally through one's own evaluations, while another's are
+desires unintentionally through one's own evaluations, while another's are inferred from the signals
 
-inferred from the signals that person produces.
+that person produces.
 
 
 
@@ -372,7 +390,7 @@ playback—it is reconstruction.
 
 
 
-When a memory is retrieved:
+When a person remembers:
 
 
 
@@ -617,43 +635,5 @@ records with further signals and finding that they fail to cohere.
 5.4.1 Constraint-Based Definition of Memory
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    Within this framework, not all internally generated experiences that resemble recollection
-
-    qualify as memory.
-
-
-
-    Memory is defined as:
-
-
-
-    A reconstruction constrained by prior physical encoding resulting from actual past interaction
-
-
-
-    This distinguishes memory from:
-
-
-
-    Imagination (generation that need not be constrained by a specific past event)
-
-
-
-    Fantasy (generation unconstrained by actual past events)
-
-
-
-    Thus:
-
-
-
-    The subjective experience of "remembering" is not sufficient for memory
-
-
-
-    An internally generated experience qualifies as memory only if:
 
 

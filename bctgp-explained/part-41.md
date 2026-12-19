@@ -1,6 +1,146 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 41 of 73 (1,791 words)
+Part 41 of 73 (1,798 words)
+
+‖J^A_k exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on
+
+the state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
+
+over hits gives the state relation, as in Theorem 5.12. □
+
+
+
+Q9.3 Continuous-Time Histories as Marked Point Processes
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In continuous time a history consists of event labels together with their times, and the truth
+
+profile contains a continuum of state propositions. Both must be defined explicitly.
+
+
+
+Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
+
+sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
+
+space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
+
+measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
+
+ω, the state at time s ∈ [0, t] is the normalized vector
+
+
+
+        Ψ_s(ω) ∝ e^{−iH(s − t_j)} J_{k_j} e^{−iH(t_j − t_{j−1})} ⋯ J_{k_1} e^{−iH t_1} Ψ_0
+
+
+
+        for t_j ≤ s < t_{j+1},
+
+
+
+with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
+
+
+
+Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
+
+to the reference measure,
+
+
+
+        p_t(ω) = e^{−Λt} ‖J_{k_m} e^{−iH(t_m − t_{m−1})} ⋯ J_{k_1} e^{−iH t_1} Ψ_0‖².
+
+
+
+The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
+
+
+
+Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
+
+(0, t]. Given the hit times, the labels are drawn successively with probabilities
+
+‖J_{k_j} φ_j‖² / Λ, where φ_j is the normalized state just before t_j. The product of these
+
+probabilities times Λ^m is Π_j ‖J_{k_j} φ_j‖². Because the propagation between hits is unitary, this
+
+product telescopes into the squared norm of the unnormalized vector shown. □
+
+
+
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
+
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions
+
+Had(s, k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
+
+
+
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
+
+
+
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
+
+state, which is right-continuous.
+
+
+
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
+
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
+
+a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
+
+admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
+
+Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
+
+Because p_t is a density, an individual record has probability zero. Admissibility means positive
+
+density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
+
+is not in general the same as membership in the topological support of the law. Throughout,
+
+“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
+
+operator is invertible, so every record has positive density. In particular, records with an event
+
+exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
+
+almost surely has no point at t. Such records are admitted so that the profile at time t is defined
+
+for every record, with right-continuous states, and so that the profiles of a single trajectory are
+
+nested at all times; no probabilistic statement depends on them. Since every result in this section
+
+is proved pointwise for all admissible records, it holds in particular almost surely. The
+
+conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
+
+record, which is a version of the conditional distribution; any other version agrees with it almost
+
+surely.
+
+
+
+Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) :
+
+ω ∈ 𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
+
+event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
+
+times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
+
+none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
+
+record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
+
+proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if
 
 t ≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t),
 
@@ -161,195 +301,3 @@ how its time parameter is fixed by the cosmological matter distribution; these a
 §13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the
 
 identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in
-
-general, and Cauchy surfaces under the condition of Proposition 13.1.
-
-
-
-Q9.5 The Discrete Stages as a Coarse-Grained Description
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The discrete-stage model of Part VI is a coarse-grained description of the continuous one. With
-
-stage duration τ and λ = 1 − e^{−Λτ}, the probability of at least one hit in a stage is the same in
-
-both models. The discrete model differs in two respects: it allows at most one event per stage, and
-
-it places each event at the end of its stage. The probability of two or more hits in one stage is of
-
-order (Λτ)², so the discrete model approximates the continuous one when Λτ is small. The discrete
-
-stages are therefore not a claim that generation proceeds in jumps; they are a sampling of a
-
-continuous process, used in Part VI because finite induction makes every proof exact.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q10. CTGP’s Further Requirements (Task T5)
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Cross-frame consistency is not the whole of CTGP’s demands. A QRF-compatible single-outcome model
-
-must also satisfy definite generative ordering and generability. This section checks these and
-
-related requirements.
-
-
-
-Q10.1 Definite Generative Ordering
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 10.1 (Frame changes act within stages and commute with generation). For every admissible
-
-law, every pair of frames, and every event k, the frame-A and frame-B single-step maps
-
-G^A_k(ψ) = F^A_k W^A ψ / ‖F^A_k W^A ψ‖ and G^B_k satisfy V_{A→B} ∘ G^A_k ≐ G^B_k ∘ V_{A→B}. The
-
-stage index is unchanged by every frame change. The same holds in continuous time, with hit times
-
-unchanged.
-
-
-
-Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a
-
-fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of
-
-freedom. □
-
-
-
-The linear order of stages, and the order of events within a history, are therefore the same in
-
-every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class
-
-superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result
-
-should be stated plainly. The ordering is preserved because the stage or time index is a parameter
-
-on which frame changes do not act. That is an assumption of the class of models, not a derivation of
-
-definite order from more basic principles. Whether a definite order can be maintained when the
-
-reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).
-
-
-
-Q10.2 Generability
-
-~~~~~~~~~~~~~~~~~~
-
-
-
-The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the
-
-next state and event from the present state alone. They use no data from later stages, no final-
-
-state condition, and no global self-consistency condition, so the model is generable in exactly the
-
-sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated
-
-present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction
-
-on enlarging the state space is respected. By Corollary 5.14, the generability property holds in
-
-every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)
-
-explicitly allows.
-
-
-
-Q10.3 Open Future and Asymmetry
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition
-
-about a later stage is determinate (Definition 5.1). Before a transition there are only kernel
-
-probabilities over possible events; after it there is one realized event and its Had-property. This
-
-matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather
-
-than merely unknown. Under Postulate 6 the same holds: the branch domains for the alternatives of a
-
-transition are generated only when that transition is generated, so no later stage of any domain
-
-exists before it is generated.
-
-
-
-Q10.4 No Relative Facts
-
-~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem
-
-5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and
-
-relational quantities, which CTGP does not reject (§2.3). Under Postulate 6, a fact that holds in
-
-one branch domain and fails in another is not a relative fact either: it is an absolute fact about
-
-each of two numerically distinct regions of the branching spacetime (Parts I–IV, §10.5).
-
-
-
-====================================================================================================
-
-PART VIII. Evaluation
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q11. What CTGP Adds Beyond QRF Covariance
-
-----------------------------------------------------------------------------------------------------
-
-
-
-A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive
-
-constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached
-
-historical truth profile. It does. The test of whether a commitment adds content is whether it
-
-excludes some model that satisfies everything else. Each of the following commitments passes that
-
-test.
-
-
-
-CTGP commitment                 | Formal content in this          | Excludes
-
-                                | framework                       |
-
---------------------------------+---------------------------------+---------------------------------
-
-Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not
-
-                                | present physical states; Cor.   | carried by the present state
-
-                                | 4.10, Cor. 5.14                 | (Example 11.3)
-
-
-
-Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all

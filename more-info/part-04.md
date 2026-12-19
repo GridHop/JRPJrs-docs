@@ -1,6 +1,8 @@
 # More Info
 
-Part 04 of 6 (1,791 words)
+Part 04 of 6 (1,786 words)
+
+These can come apart. A hard drive can preserve informational continuity without experiential
 
 continuity; a sleeping person can have reduced conscious activity while preserving physical and
 
@@ -331,5 +333,3 @@ numerically identical to the earlier entity. That requires a theory of persisten
 only the frame for one. It distinguishes a state from what it is a state of: an earlier state ceases
 
 to exist, while the system whose state it was persists for as long as its conditions of persistence
-
-are satisfied, and those conditions depend on the kind of system it is. What the conditions are for

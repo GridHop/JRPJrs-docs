@@ -2,6 +2,16 @@
 
 Part 07 of 17 (1,800 words)
 
+system's predictions. Self-generated signals make that condition very difficult to meet, since the
+
+supplier would have to track or anticipate the system's own activity as it occurs and respond to it
+
+as an ordinary source would, and the longer a supply must be sustained, the more opportunities for a
+
+telling discrepancy arise. A supply that met the condition could not be exposed from the inside,
+
+because no signal available to the system would distinguish it from an ordinary stream; this is an
+
 instance of the boundary described in Section 2.2. A supply that falls short of it can produce
 
 discrepancies that ordinary causes do not account for, and over time these can make a supplied
@@ -28,7 +38,7 @@ The signal-based model of reality access can be summarized as follows:
 
 
 
-3.  The past is accessible only through present traces
+3. The past is known only through present traces
 
 
 
@@ -451,21 +461,3 @@ signals directly to that person's brain through a brain–computer interface, th
 the person's own but an other's, even though they arise in the same brain and are interpreted by the
 
 same person. Signals carry no built-in label of their source, and attribution can fail in both
-
-directions: a person's own inner speech can be experienced as another's voice (Frith, Blakemore, &
-
-Wolpert, 2000), and electrical stimulation can produce an urge to move that the person reports as
-
-their own intention (Desmurget et al., 2009). Whether a signal is one's own or an other's is
-
-therefore not given; it is detected, when it is detected at all, only by comparison (Section 3.6.3).
-
-
-
-However, this does not imply certainty or complete transparency. Even in first-person cognition:
-
-
-
-Motives may be misidentified
-
-

@@ -1,16 +1,6 @@
 # Info
 
-Part 19 of 25 (1,785 words)
-
-Complete understanding of consciousness is not necessary for accountability to be justifiedly
-
-applied.
-
-
-
-The question then becomes:
-
-
+Part 19 of 25 (1,784 words)
 
 Which aspects of consciousness matter for accountability, and which aspects may remain unknown?
 
@@ -455,3 +445,7 @@ accuser with grounds they lacked when making the accusation, and it did nothing 
 sincerity. The truth of information is independent of the sincerity of its conveyer, but the
 
 truthfulness of one’s conduct is not independent of one’s sincerity. A person can convey a truth
+
+while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
+
+

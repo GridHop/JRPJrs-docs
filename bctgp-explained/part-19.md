@@ -1,6 +1,138 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 19 of 73 (1,791 words)
+Part 19 of 73 (1,792 words)
+
+beyond the inner horizon is physically realized, although it does not by itself establish that no
+
+continuation is possible. These three anchors ground the three-option framework in established GR
+
+results.
+
+
+
+9.6 Emergent but Law-Selecting Structures
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
+
+activate effective physical constraints. This framing positions CTGP within emergent-law physics
+
+rather than metaphysics.
+
+
+
+The key idea is that certain large-scale physical structures — while not themselves fundamental —
+
+nonetheless select which effective laws govern the system. Consider the following canonical
+
+examples:
+
+
+
+Emergent structure               | Effective law selected
+
+---------------------------------+-------------------------------
+
+Fluid phase                      | Navier–Stokes equations
+
+Superconductivity (Cooper pairs) | London equations
+
+Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
+
+
+
+In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
+
+relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
+
+the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
+
+effective structure that constrains physical law at the relevant scale.
+
+
+
+CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
+
+may produce, through its large-scale dynamics:
+
+
+
+1. the CMB rest frame as the dynamically selected preferred frame;
+
+2. the σ ordering as the physically realized temporal ordering;
+
+3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
+
+   problem.
+
+
+
+These structures are emergent in the technical sense: they are not present in the Einstein equations
+
+as written, but they arise from the physical solution. The selection runs through the geometry: the
+
+matter distribution shapes the metric through the Einstein equations, and the metric fixes
+
+cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
+
+emerged, they are law-selecting: they determine which temporal framework applies and which temporal
+
+ordering is physically operative.
+
+
+
+This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
+
+a physical thesis about how the universe's matter content, through the geometry it produces, gives
+
+rise to its own temporal structure. Physicists who would be skeptical of the former are often
+
+already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
+
+structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
+
+then the cosmological matter distribution can select an effective temporal structure for the
+
+universe as a whole.
+
+
+
+9.7 Branch Domains as a Branching Spacetime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
+
+General relativity admits such structures. A manifold in which two regions share a common past and
+
+then separate fails the Hausdorff property: points just above the branching surface in different
+
+domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
+
+the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
+
+solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
+
+extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
+
+structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
+
+
+
+Philosophers of physics have examined whether such manifolds can be physically reasonable and how
+
+they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
+
+with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
+
+Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
+
+multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
 
 Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
 
@@ -229,129 +361,3 @@ emergent — including causal set theory, loop quantum gravity, and emergent spa
 without committing CTGP to any one of them.
 
 
-
-The following table formalizes the domain of validity for each ontological level and its associated
-
-formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
-
-the column “Status” specifies the ontological category per Postulate 5.
-
-
-
-Level                  | Description             | Status (per Postulate   | Formal domain
-
-                       |                         | 5)                      |
-
------------------------+-------------------------+-------------------------+------------------------
-
-σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
-
-                       | ordering parameter      |                         | geometric and emergent)
-
-
-
-Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
-
-                       | generative stages       | hybrid                  | representation valid
-
-                       |                         |                         | only post-emergence
-
-
-
-General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
-
-(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
-
-
-
-QFT                    | Relativistic quantum    | Effective               | Emergent geometric
-
-                       | field dynamics          |                         | regime only
-
-
-
-Thermodynamics         | Statistical             | Emergent                | After sufficient
-
-                       | regularities from       |                         | decoherence and coarse-
-
-                       | coarse-graining         |                         | graining
-
-
-
-The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
-
-present and active at all stages, while every other level of law acquires its formal machinery only
-
-after the conditions for that level have been realized. GR is therefore never retroactively applied
-
-to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
-
-table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
-
-unrestricted.
-
-
-
-10.3 Pre-Geometric Ontology
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
-
-generative ordering, of which classical spacetime geometry is an effective continuum approximation.
-
-The principles that govern this relationship are stated below and in §10.4.
-
-
-
-Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
-
-effective low-energy description of underlying generative and causal relations. Diffeomorphism
-
-invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
-
-feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
-
-should therefore be interpreted as an effective low-energy action valid after the emergence of
-
-classical geometry, not as a fundamental statement about pre-geometric structure.
-
-
-
-Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
-
-causal relations and generative ordering. This principle connects naturally to the
-
-Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
-
-that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
-
-strengthens these results from a mathematical convenience into an ontological commitment: geometry
-
-is not prior to causality but is derived from it. The generative ordering therefore takes
-
-ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
-
-
-
-Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
-
-priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
-
-
-
-        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
-
-
-
-Each step in this chain has associated formal conditions for when the transition becomes valid. The
-
-step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
-
-theory. The step from conformal geometry to full metric requires specifying a volume element (in
-
-causal-set theory, this is supplied by the counting measure). The step from full metric to GR
-
-dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as

@@ -1,6 +1,118 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 73 (1,796 words)
+Part 16 of 73 (1,793 words)
+
+9.2 Domain of Validity and the Extended Action
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
+
+geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
+
+is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
+
+where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
+
+are themselves emergent structures that cannot be taken as primitive inputs to the variational
+
+principle. The two regimes and their respective formal machinery are distinguished as follows:
+
+
+
+• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
+
+  causal ordering is the operative structure.
+
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
+
+  applies.
+
+
+
+The transition between regimes is not a discontinuity but a crossover parameterized by the
+
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
+
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
+
+
+
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
+
+
+
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
+
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
+
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
+
+active across both regimes — it is never suppressed, because it is the structure from which the
+
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
+
+gives a smooth crossover centered at ρ = ρ_P.
+
+
+
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
+
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
+
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
+
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the
+
+crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
+
+natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
+
+action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
+
+formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
+
+
+
+9.3 Cosmological Foliation and the CMB Frame
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
+
+t:
+
+
+
+        ds² = −dt² + a(t)² dΩ_k²
+
+
+
+This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
+
+universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
+
+artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
 
 Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
 
@@ -219,83 +331,3 @@ privileged one. It claims that the generative ordering is settled by a foliation
 observer’s rest frame defines, even though both observers lie on its current slice.
 
 
-
-Both facts hold at once, and neither displaces the other. The value co-present events share is
-
-itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
-
-accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
-
-proper time of comoving observers; beyond FLRW the identification holds only approximately, under
-
-the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
-
-general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
-
-and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
-
-accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
-
-carry non-identical local times simultaneously. More generally, global time and local time are
-
-always co-present. Global time is universal cosmological time; local time is the proper time each
-
-system carries; and while a system’s local time continues, every event on its worldline lies on a
-
-level set of cosmological time and so occurs at that level set’s global time. This introduces no
-
-second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
-
-cosmological time and local time are both time and equally valid as time: neither is a lesser or
-
-conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
-
-the cosmic value is the congruence along which it is measured and the fact that its level sets
-
-foliate the spacetime, not that it is a different sort of thing.
-
-
-
-This is why the matter-frame congruence enters as a realization rather than as a criterion of
-
-membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
-
-comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
-
-Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
-
-parameter; it does not impose a shared clock on the events the parameter orders.
-
-
-
-This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
-
-change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
-
-still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Being part of the
-
-advancing present is not conditional on possessing a changing state variable: under Postulate 2, a
-
-persisting system continues through the gapless generation of its successive states. What is
-
-generated at each stage is the system’s state, not the system anew: the system is not rebuilt
-
-(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
-
-whose successively generated states are qualitatively identical, not one standing outside the
-
-succession.
-
-
-
-Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
-
-For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
-
-S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
-
-accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
-
-moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
-
-bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite

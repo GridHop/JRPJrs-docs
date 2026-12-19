@@ -1,3 +1,15 @@
+What happened is not identical to what can presently be established about what happened.
+
+11. Causal influence, surviving information, and recoverability
+
+Suppose A causes B, B causes C, and C causes D. When D exists, A may no longer exist, and no observer may be able to reconstruct A from surviving evidence.
+
+Nevertheless, D may have its particular properties partly because A occurred.
+
+Three notions must remain distinct:
+
+causal influence ≠ surviving information ≠ recoverability
+
 Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
 
 For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
@@ -153,7 +165,7 @@ The mind is physically dependent on the brain: a person’s mind consists of the
 Three forms of continuity are relevant, and only the last is what personal identity consists in:
 
 \* Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new personality, without stopping it.  
-\* Memory continuity: the storage of, and access to, the person’s accumulated history. Amnesia can affect either: some memories become inaccessible and later return as the person recovers, others are lost, and some forms of amnesia prevent new memories from forming at all.  
+\* Memory continuity: the retention of the person’s accumulated history in memory, and the person’s ability to recall it. Amnesia can affect either: some memories cannot be recalled for a time and return as the person recovers, others are lost, and some forms of amnesia prevent new memories from forming at all.  
 \* Causal continuity: the actual chain connecting the person’s earlier states to later ones, which none of these breaks.
 
 These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
@@ -191,12 +203,4 @@ The duplicate sincerely believes it has lived the original person’s life. That
 Nevertheless, the two are physically distinct individuals after duplication.
 
 Thus:
-
-same information ≠ same causal history ≠ numerical identity
-
-The duplicate’s memories are not necessarily causally disconnected from the original experiences. Their causal ancestry may run through the original brain, scanning equipment, stored information, and reconstruction.
-
-But causal ancestry alone does not establish numerical identity. A child is causally descended from a parent without being that parent.
-
-An identity theory must specify which causal relationships constitute continuation of an individual rather than production of another.
 

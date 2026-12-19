@@ -1,6 +1,34 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 66 (1,798 words)
+Part 03 of 67 (1,790 words)
+
+'happening,' and that the past is closed while the future is not. This is not merely an intuitive or
+
+folk-psychological datum; it is a structural feature of experience that any reductive or eliminative
+
+account must engage.
+
+
+
+CTGP argues that the block universe does not meet this constraint in the sense sought here — not
+
+because it gives the wrong answer, but because its ontology supplies no becoming for the
+
+phenomenology to track. On the block view, all events are equally real and equally fixed. The
+
+subjective sense of temporal flow becomes at best an illusion — a feature of how observers represent
+
+their situation from inside the block — and at worst an inexplicable brute fact about certain
+
+classes of mathematical structures. The eternalist can reply that thermodynamics, memory formation,
+
+and the architecture of cognition explain why observers have this phenomenology; CTGP’s counter is
+
+that such mechanisms explain why an observer has the experience of passage, not whether passage is
+
+ontologically real. That is the philosophical disagreement at issue.
+
+
 
 3.2 Flow, Asymmetry, and the Generated Present
 
@@ -12,31 +40,31 @@ CTGP's generative ontology provides the required apparatus. Reality advances as 
 
 flowing generative process: the present boundary Σ_σ progresses along the generation flow vector
 
-n^μ, a timelike field smooth wherever cosmological time is differentiable (§6.6), rather than frame-
+n^μ, a timelike field defined almost everywhere and smooth wherever the maximizing geodesics of
 
-by-frame. The flow vector gives only the direction of this progression, and σ only indexes it;
+cosmological time form a single-valued congruence (§6.6), rather than frame-by-frame. The flow
 
-neither is what produces it, since generation itself is primitive (§6.12). The differential notation
+vector gives only the direction of this progression, and σ only indexes it; neither is what produces
 
-Σ_σ → Σ_{σ+dσ} represents an infinitesimal increment of this continuous flow, not a discrete jump
+it, since generation itself is primitive (§6.12). The differential notation Σ_σ → Σ_{σ+dσ}
 
-between fixed stages. This flow is asymmetric by design: M(σ) formally represents the generated
+represents an infinitesimal increment of this continuous flow, not a discrete jump between fixed
 
-history of the universe up to the present flow parameter σ, while only the present state possesses
+stages. This flow is asymmetric by design: M(σ) formally represents the generated history of the
 
-ontological existence, and Σ_σ is the advancing edge at which new structure continuously emerges.
+universe up to the present flow parameter σ, while only the present state possesses ontological
 
-M(σ) should accordingly be read as a formal representation of causal ancestry and generative
+existence, and Σ_σ is the advancing edge at which new structure continuously emerges. M(σ) should
 
-ordering, not as a collection of simultaneously existing historical states; the symbol organizes the
+accordingly be read as a formal representation of causal ancestry and generative ordering, not as a
 
-lawful sequence of generation, it does not store the generated stages as though they existed
+collection of simultaneously existing historical states; the symbol organizes the lawful sequence of
 
-together. The experienced sense of temporal flow corresponds to this actual, continuously unfolding
+generation, it does not store the generated stages as though they existed together. The experienced
 
-generative process — not a sequence of discrete snapshots, but a river whose front perpetually
+sense of temporal flow corresponds to this actual, continuously unfolding generative process — not a
 
-advances.
+sequence of discrete snapshots, but a river whose front perpetually advances.
 
 
 
@@ -291,39 +319,3 @@ cosmological time, a classical geometric invariant, and is compatible with multi
 interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
 
 ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter
-
-system without requiring quantum indeterminacy as the mechanism of generation, while remaining
-
-compatible with objective-collapse, consistent-histories, and epistemic interpretations alike.
-
-
-
-The moving spotlight view occupies a different position: the present moves through a complete four-
-
-dimensional manifold. Skow (Skow 2015) argues that it is the strongest rival to the block universe,
-
-although he ultimately defends the block. CTGP rejects the moving spotlight framing because it
-
-presupposes the block and adds a moving 'now' to it — a double ontology that CTGP finds unmotivated.
-
-CTGP's ontological economy is greater: there is no pre-existing block; there is only the continually
-
-generated present state together with its inherited causal structure, formally represented by M(σ).
-
-
-
-4.4 The Mathematical Formalism Is Interpretation-Neutral
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-An important clarification: the four-dimensional mathematical formalism of GR is neutral among
-
-block-universe, growing-block, and presentist interpretations, including the generative presentism
-
-of CTGP. The field equations G_{μν} = 8πG T_{μν} do not, by themselves, determine whether the
-
-solution represents a pre-existing structure or a generated one. CTGP's claim is interpretive, not
-
-that the mathematics is wrong. What CTGP adds is a principled reason — grounded in the initial-value

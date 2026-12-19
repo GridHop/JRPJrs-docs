@@ -2,10 +2,6 @@
 
 Part 20 of 25 (1,789 words)
 
-while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
-
-
-
 The same distinctions show up in everyday life. Suppose a group of young friends is hanging out near
 
 snacks that someone else set down. The owner notices that one of the snacks is missing and starts
@@ -353,3 +349,5 @@ that functional equivalence by itself is insufficient to establish phenomenal eq
 artificial substrates instantiate the relevant intrinsic properties remains an open question.
 
 
+
+Three questions must be kept apart: whether a system is biological, whether it has experiences, and

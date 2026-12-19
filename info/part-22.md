@@ -1,8 +1,6 @@
 # Info
 
-Part 22 of 25 (1,790 words)
-
-digital ai’s experience can be configured whereby the ai will think the experience is non-disrupted
+Part 22 of 25 (1,793 words)
 
 causal continuous unless the ai is configured to be somehow/‘some way’ informed of whenever there is
 
@@ -381,3 +379,9 @@ mathematical or logical concepts completely detached from reality.
 
 
 Even if mathematics exists independently of our universe, it does not automatically follow that a
+
+human mind can access or originate mathematical concepts without any influence from the universe
+
+that shaped that mind.
+
+
