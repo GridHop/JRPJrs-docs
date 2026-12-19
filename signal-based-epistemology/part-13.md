@@ -1,6 +1,410 @@
 # Signal-Based Epistemology — Explained
 
-Part 13 of 17 (1,800 words)
+Part 13 of 17 (1,791 words)
+
+Importantly, this does not imply that past events did not happen; they genuinely occurred, and
+
+access to them is indirect and incomplete.
+
+
+
+Whatever makes truths about what occurred true is distinct from these carriers (Section 3.3), so the
+
+degradation, loss, or forgery of a carrier limits what can be established without changing what
+
+occurred.
+
+
+
+12.5 Constraints on Knowledge
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework incorporates multiple layers of constraint:
+
+
+
+• Logical constraints: exclude incoherent possibilities
+
+
+
+• Physical constraints: limit what can occur
+
+
+
+• Computational constraints: limit what can be processed or predicted
+
+
+
+• Detection constraints: limit what signals can be observed
+
+
+
+• Interpretive constraints: limit how signals can be understood
+
+
+
+Together, these establish that:
+
+
+
+> The limits of knowledge are structural, not merely practical.
+
+
+
+Even with unlimited technological advancement, certain aspects of reality may remain inaccessible.
+
+
+
+12.6 Representation vs. Reality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A recurring theme across the framework is the distinction between:
+
+
+
+• Representation: signals or models that encode information about a system
+
+
+
+• Instantiation: the system itself, physically realized
+
+
+
+This distinction applies to:
+
+
+
+• Memory vs past events
+
+
+
+• Simulation vs physical systems
+
+
+
+• Models vs reality
+
+
+
+Thus:
+
+
+
+> Representations provide access to reality, but they are not reality itself.
+
+
+
+Understanding this distinction is essential for avoiding category errors in interpreting data,
+
+models, or simulations.
+
+
+
+12.7 Observer Dependence Without Subjectivism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework acknowledges that knowledge is observer-dependent in the sense that:
+
+
+
+• Different systems detect different signals
+
+
+
+• Detection capabilities vary
+
+
+
+• Interpretive frameworks differ
+
+
+
+However, this does not imply that reality itself is subjective.
+
+
+
+Instead:
+
+
+
+> Reality is objective, but access to it is constrained and perspectival.
+
+
+
+Observers interact with the same underlying reality, but through different informational channels.
+
+
+
+12.8 Knowledge as Structured Uncertainty
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Because knowledge depends on signals and inference, it is inherently:
+
+
+
+• Probabilistic rather than absolute
+
+
+
+• Revisable in light of new evidence
+
+
+
+• Context-dependent
+
+
+
+Even highly reliable knowledge remains:
+
+
+
+• Dependent on available signals
+
+
+
+• Subject to interpretive limitations
+
+
+
+Thus:
+
+
+
+> Certainty is not a property of knowledge, but an assessment of confidence within constraints.
+
+
+
+12.9 Unified Principles
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework can be summarized through the following core principles:
+
+
+
+1.  Signal Mediation
+
+
+
+> All knowledge arises from detectable signals.
+
+
+
+2.  Detection Constraint
+
+
+
+> What cannot be detected cannot be known.
+
+
+
+3.  Inference Dependence
+
+
+
+> Interpretation is required to transform signals into knowledge.
+
+
+
+4.  Reconstruction of the Past
+
+
+
+> The past is accessed only through present traces.
+
+
+
+5.  Representation vs Instantiation
+
+
+
+> Models and signals are not the systems they represent.
+
+
+
+6.  Structural Limits
+
+
+
+> Knowledge is bounded by logical, physical, and computational constraints.
+
+
+
+7.  Observer-Relative Access
+
+
+
+> Knowledge depends on detection capabilities without implying subjective reality.
+
+
+
+8.  Layered Access
+
+
+
+> Knowledge is reached through a layered chain in which each link depends on those below it,
+
+culminating in reflective confirmation.
+
+
+
+9.  Comparison at Every Level
+
+
+
+> Every link from reception to reflective confirmation is a comparison: signal against baseline,
+
+signal against signal, signal against held pattern, signal against prediction, and result against
+
+further signals.
+
+
+
+10. Scope of Confirmation
+
+
+
+> What is known extends only as far as what has been confirmed.
+
+
+
+12.10 Summary
+
+~~~~~~~~~~~~~
+
+
+
+This section consolidates the paper's central claims into a coherent framework:
+
+
+
+• Reality is accessed through signals
+
+
+
+• Signals are accessed through detection
+
+
+
+• Detection contributes to knowledge through processes of generation, interpretation, and iterative
+
+  refinement.
+
+
+
+• Detection becomes knowledge through a layered chain that culminates in reflective confirmation
+
+
+
+• All stages are subject to structural constraints
+
+
+
+Thus:
+
+
+
+> Knowledge is not direct access to reality, but a structured process of interpreting signals within
+
+bounded systems.
+
+
+
+The next section explores the broader implications of this framework, including its relevance to
+
+artificial intelligence, scientific reasoning, and human understanding of certainty.
+
+
+
+12.11 External Reality and the Status of Signals
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The framework developed in this paper establishes that all access to reality is mediated through
+
+signals. This raises a fundamental philosophical question:
+
+
+
+> If only signals are ever accessed, on what basis do we infer the existence of an external reality
+
+beyond those signals?
+
+
+
+Two broad interpretations are logically available:
+
+
+
+• Signal-only interpretation: Signals and their interpretations constitute the entirety of what
+
+  exists; no external reality need be posited.
+
+
+
+• External-reality interpretation: Signals are effects of underlying systems or processes that exist
+
+  independently of their detection.
+
+
+
+The present framework adopts the second interpretation. This commitment is not derived from direct
+
+access to external reality—since such access is, by definition, unavailable—but from the
+
+explanatory and structural advantages it provides.
+
+
+
+Several considerations support this stance:
+
+
+
+1. Causal coherence
+
+
+
+Signals exhibit structured regularities that are most naturally explained as the result of
+
+interactions with stable underlying systems. Treating signals as effects of external causes provides
+
+a coherent account of why signals are ordered, repeatable, and law-like.
+
+
+
+2. Cross-observer consistency
+
+
+
+Independent observers, using different detection mechanisms, can converge on highly similar
+
+descriptions of phenomena. This convergence is most straightforwardly explained by the existence of
+
+a shared external reality generating consistent signals across observers.
+
+
+
+3. Predictive success
+
+
+
+Models that treat signals as arising from external systems enable reliable prediction and
 
 manipulation of future observations. The success of such models suggests that they are tracking
 
@@ -491,307 +895,5 @@ This implies:
 
 
 • Errors can propagate through flawed or incomplete signals
-
-
-
-• Clarification and explanation are necessary for stability and progress
-
-
-
-13.7 Implications for Epistemic Humility
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Perhaps the most general implication is the need for epistemic humility.
-
-
-
-Given that:
-
-
-
-• Knowledge is mediated
-
-
-
-• Signals are limited
-
-
-
-• Interpretation is fallible
-
-
-
-• Structural constraints exist
-
-
-
-it follows that:
-
-
-
-> All knowledge claims should be held with appropriate recognition of their limits.
-
-
-
-This does not undermine knowledge, but situates it within:
-
-
-
-• A framework of bounded reliability
-
-
-
-• Continuous revision and refinement
-
-
-
-• Awareness of potential error
-
-
-
-13.8 Summary
-
-~~~~~~~~~~~~
-
-
-
-The signal-based framework yields a wide range of implications:
-
-
-
-• AI systems are constrained by data and inference
-
-
-
-• Scientific knowledge is evidence-based but limited
-
-
-
-• Human certainty does not guarantee truth
-
-
-
-• Some truths are permanently inaccessible
-
-
-
-• Simulation does not equal instantiation
-
-
-
-• Communication is essential for shared knowledge
-
-
-
-• Epistemic humility is necessary
-
-
-
-Together, these implications reinforce the central thesis:
-
-
-
-> Knowledge is a structured, signal-mediated process operating within fundamental limits.
-
-
-
-The final section concludes the paper by summarizing the framework and its significance for
-
-understanding the relationship between information, perception, and reality.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-14. Conclusion
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-This paper has developed a unified framework grounded in a single, organizing principle:
-
-
-
-> All knowledge of reality is mediated through detectable signals and constructed through processes
-
-of generation, detection, and interpretation.
-
-
-
-From this starting point, a consistent structure emerges across domains traditionally treated as
-
-separate—epistemology, perception, memory, physics, computation, and artificial intelligence. In
-
-each case, knowledge does not arise from direct access to reality, but from the detection,
-
-processing, and interpretation of signals available to an observer.
-
-
-
-Several core conclusions follow.
-
-
-
-First, the distinction between belief and knowledge is clarified through the requirement of
-
-confirmation. Knowledge depends on evidence, and evidence depends on detectable signals. Without
-
-such signals, claims remain unverified, regardless of confidence or consensus.
-
-
-
-Second, the analysis of perception and detection shows that all observation is mediated. Whether
-
-through biological senses or technological instruments, observers interact not with reality
-
-directly, but with representations generated by signal interaction.
-
-
-
-Third, the examination of internal cognition demonstrates that even mental states are accessed
-
-indirectly. Intentions, desires, and emotions—whether one's own or another's—are not directly
-
-observable. Another's are inferred from the signals that person produces, while one's own are
-
-accessed through signals one's own system generates; one's own intentions and conceptualizations in
-
-particular are not inferred but formed, through processes of evaluation, selection, and internal
-
-organization, and one's own structured emotions and desires are formed as well, unintentionally,
-
-through one's own evaluations.
-
-
-
-Fourth, memory illustrates the framework in a particularly clear form: the past is not stored as a
-
-complete record, and access to it depends on present causal encodings. What is remembered is a
-
-reconstruction based on available signals, not the retrieval of a preserved copy of past events.
-
-
-
-Fifth, the incorporation of logical, physical, and computational constraints establishes that the
-
-limits of knowledge are not merely practical, but structural. Certain possibilities are excluded by
-
-logic, others by physical law, and still others by the limits of computation and detection. As a
-
-result, some truths—while potentially real—may remain permanently inaccessible.
-
-
-
-Sixth, the distinction between representation and instantiation clarifies the relationship between
-
-models, simulations, and physical systems. Representations can encode and approximate reality, but
-
-they do not constitute the systems they describe.
-
-
-
-Finally, the framework highlights that knowledge is inherently bounded, revisable, and perspectival,
-
-while still grounded in an objective reality. Observers access the same underlying world through
-
-different signals and interpretive capacities, resulting in partial and constrained understanding
-
-rather than complete transparency.
-
-
-
-Taken together, these conclusions support a coherent view:
-
-
-
-> Reality is not directly given to observers; it is accessed through signals, structured through
-
-detection, and understood through inference within systems that are themselves constrained by logic,
-
-physics, and information.
-
-
-
-The significance of this framework lies not in replacing existing scientific theories, but in
-
-providing a conceptual foundation that unifies how knowledge is formed across disciplines. It
-
-clarifies why uncertainty persists, why some questions remain unanswered, and why progress depends
-
-on improving detection, interpretation, and communication.
-
-
-
-Future work may extend this framework by:
-
-
-
-• Refining the relationship between signal-based epistemology and formal theories of information
-
-
-
-• Exploring deeper implications for artificial intelligence and cognitive systems
-
-
-
-• Examining how advances in detection technologies alter epistemic boundaries
-
-
-
-• Integrating the framework with broader philosophical theories of truth and reality
-
-
-
-In conclusion, understanding the relationship between signals, interpretation, and reality is
-
-essential for clarifying both the power and the limits of knowledge. By recognizing that all access
-
-to reality is mediated and constrained, we gain a more precise and grounded perspective on what it
-
-means to know—and what may remain forever beyond knowing.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-Appendix A. Abstractions, Sensory Access, and Ontological Status
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-A.1 Why Abstract Things Cannot Be Tasted
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Within the signal-based framework, tasting is a specific form of detection that depends on physical
-
-interaction between a substance and biological receptors.
-
-
-
-Taste operates through:
-
-
-
-• Chemical compounds dissolving in saliva
-
-
-
-• Binding to receptor proteins on taste cells
-
-
-
-• Transduction into neural signals
-
-
-
-This process requires that the object being tasted:
 
 

@@ -1,20 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 70 (1,794 words)
-
-foregrounded, is the explanatory gap between block universe ontology and the very existence of
-
-dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
-
-how or why any part of that structure would constitute or generate the felt succession of 'nows'
-
-that characterizes conscious experience.
-
-
-
-CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
-
-‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
+Part 02 of 73 (1,783 words)
 
 generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
 
@@ -178,17 +164,17 @@ equally real; the universe is a completed four-dimensional manifold, and 'now' i
 
 indexical — like 'here' — with no special ontological status. Presentism holds that only the present
 
-exists; past and future are not real. The growing block view, associated with C. D. Broad (Broad
+exists; past and future are not real. The growing block view, associated with C. D. Broad
 
-1923) and developed in a relativistic setting by Ellis and Rothman (Ellis & Rothman 2010), holds
+(Broad 1923) and developed in a relativistic setting by Ellis and Rothman (Ellis & Rothman 2010),
 
-that past and present are real but the future is not: reality grows as new events are generated. A
+holds that past and present are real but the future is not: reality grows as new events are
 
-fourth option, the moving spotlight view, keeps the whole block but lets presentness move through
+generated. A fourth option, the moving spotlight view, keeps the whole block but lets presentness
 
-it; Skow (Skow 2015) argues that it is the block universe’s strongest rival, although he ultimately
+move through it; Skow (Skow 2015) argues that it is the block universe’s strongest rival, although
 
-defends the block.
+he ultimately defends the block.
 
 
 
@@ -323,3 +309,27 @@ associated with experience and develops the implications for philosophy of mind.
 articulate the physically instantiated criterion that distinguishes ontological generation from
 
 computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
+
+causal and metric structure already present in general relativity and introduces no new propagating
+
+degrees of freedom in the configuration λ = 0 adopted in §6.9.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+3. Phenomenology of Temporal Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+3.1 The Phenomenological Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
+
+explain, rather than explain away, the felt asymmetry between past and future — the sense that one

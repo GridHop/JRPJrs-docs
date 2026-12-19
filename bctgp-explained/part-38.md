@@ -1,317 +1,377 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 70 (1,797 words)
+Part 38 of 73 (1,797 words)
 
-Agreement “to machine precision” means deviations of order 10⁻¹⁶, the rounding error of double-
+The relations are thus nested in one direction and strictly separated in the other: same history
 
-precision arithmetic. The script, its output, the software versions, and the random seeds are in
+implies same present, which implies indistinguishability by present observation, and neither
 
-Appendix B.
+converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
 
+state can be reached along every event sequence from some initial state, so for present-state
 
+observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
 
-Check                                          | Status      | Result
+record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
 
------------------------------------------------+-------------+--------------------------------------
+histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
 
-R_A, R_B, R_C unitary onto frame spaces        | Prop. 3.3   | Confirmed (machine precision)
+error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
 
-V_{A→B} equals |x,y⟩ ↦ |−x, y−x⟩               | §6.2        | Confirmed
-
-Groupoid law V_{B→C} V_{A→B} = V_{A→C}         | Prop. 3.5   | Confirmed
-
-Instrument complete; W and all F_k invariant   | §7.1–7.2    | Confirmed
-
-V F^A_k V^{−1} = F^B_k and V W^A V^{−1} = W^B  | Lemma 3.7   | Confirmed for all 16 events
-
-Measures over 3 stages (16³ = 4096 histories)  | Thm 5.12(a) | max |p_A − p_B| = 2.8 × 10⁻¹⁷
-
-Frame A vs neutral description                 | Thm 5.12(a) | max |p_A − p_{neutral}| = 1.4 × 10⁻¹⁷
-
-States along every history                     | Thm 5.12(b) | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Same-form law in frame B                       | Cor. 5.13   | Total-variation distance 0.180
-
-Two histories, one present (sharp, J = 0)      | Prop. 8.1   | Same present ray; different L
-
-Product state (frame A) → entangled (frame B)  | §6.3        | 0 bits → 1.000 bit
-
-Absolute collapse leakage                      | §7.4        | 0.894 = √(1 − 1/5)
-
-Continuous time: 200 trajectories, 1158 events | Prop. 9.2   | Identical event records in A, B
-
-Continuous time: final states                  | Prop. 9.2   | max (1 − |⟨Vψ^A, ψ^B⟩|) = 6.7 × 10⁻¹⁶
-
-Generic parameters: exact coincidences         | §8.3(ii)    | None among 4096 histories
-
-Generic parameters: largest overlap            | §8.3(iii)   | 0.985; Helstrom error ≥ 0.414
-
-Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
-
-History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
-
-History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
-
-Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
-
-Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
-
-No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
-
-Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
-
-Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
-
-Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
-
-Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
-
-Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
-
-Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
-
-Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
+though they are different histories.
 
 
 
-Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
+This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
 
-result that each check instantiates.
+model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
+
+inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
+
+decision procedure. Agents in different frames check correspondence through records: present
+
+physical structures that carry evidence about which events occurred. Agreement of records,
+
+translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
+
+records are erased or never formed, the question has an answer that no one may be able to learn.
+
+This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
+
+boundary of fact (Parts I–IV, §5.2.1).
+
+
+
+Q5.6 Where L Sits Relative to the Quantum State (Task T4)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preceding results can be collected into a single statement.
+
+
+
+Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
+
+
+
+    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
+
+    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
+
+    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
+
+
+
+    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
+
+    Theorem 4.8.
+
+
+
+    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
+
+    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
+
+    of S (Proposition 4.12).
+
+
+
+    (iv) L is accurate. Together with the law, L fixes S at every stage after the first
+
+    (Proposition 4.11), and Had(σ″, φ) ∈ L_σ iff φ was the case at σ″.
+
+
+
+    (v) L is frame-covariant. Its frame-relative forms are related by the translations τ_{A→B}, and
+
+    identity of history across frames is exactly agreement of L modulo translation
+
+    (Proposition 5.8).
+
+
+
+    (vi) L carries no extra dynamical assumptions. No law refers to L, so including L in the
+
+    complete ontology adds no variable that affects successor generation, and it does not require
+
+    any past-tensed property to correspond to a measurable quantum observable.
+
+
+
+Point (vi) answers the concern that including past-tensed properties in the complete ontology might
+
+require treating them as additional variables that influence the dynamics, or might require every
+
+ontologically real property to have an independently measurable observable. Neither follows. Tier 1
+
+truths about which events occurred are not eigenvalues of any present observable: by Proposition
+
+4.12, no present measurement can distinguish the complete histories that end in a given state. They
+
+are nonetheless facts, and they are the facts that distinguish those histories.
+
+
+
+Schematically, the order of determination at one transition is:
+
+
+
+        S_σ  ──K──▶  k  ──▶  S_{σ′} = [F_k W Ψ_σ]   and   ΔL_{σ→σ′} = { Had(σ, S_σ), Had(σ→σ′, k) }.
+
+
+
+The kernel produces the event. The event, together with the law, produces the next state and the
+
+next past-tensed truths. Nothing flows from L back into K.
+
+
+
+Q5.7 Why a Primitive Lucretian Profile Rather Than an Encoding of the Event History
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural question remains. Why should the truth profile be regarded as a primitive ontological
+
+feature of the present world, rather than as a formal encoding of the realized event history, as it
+
+would be in an ordinary single-outcome flash ontology that simply associates historical propositions
+
+with earlier events? The mathematics cannot answer this question, and it is important to see why.
+
+
+
+Proposition 5.21 (Formal equivalence). For fixed law and initial state, the map ω ↦ L(ω) is a
+
+bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
+
+
+
+Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
+
+4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
+
+states by R_A. □
+
+
+
+Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
+
+this preprint could be restated with the realized sequence of events in place of L. The difference
+
+between the two readings is not structural but concerns where the truthmakers for past-tense truths
+
+are located, and that is fixed by the background ontology of time.
+
+
+
+On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
+
+they are the truthmakers for propositions about them; nothing in the present need do that work. A
+
+growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
+
+events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
+
+truths: what is true about the past must be grounded in what exists, and on presentism only the
+
+present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
+
+unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
+
+that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
+
+make past-tense propositions true, and the options are limited.
+
+
+
+    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
+
+    rules this out within the model: the present physical state is reachable along every event
+
+    sequence from a suitable initial state, so no function of the present physical state, and hence
+
+    no record contained in it, fixes the complete past. Grounding past truths in records would leave
+
+    many of them without truthmakers, and it would make the past revisable whenever records degrade,
+
+    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
+
+
+
+    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
+
+    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
+
+    representation is formally the event history again. It still requires a fact that selects which
+
+    abstract history is the actual one, and on presentism that fact must be a fact about the
+
+    present. Supplying it is exactly what a Lucretian property does.
+
+
+
+    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
+
+    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
+
+    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
+
+    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
+
+
+
+The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
+
+presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
+
+realized events true: what the eternalist locates in existing past flashes, the presentist locates
+
+in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
+
+profile carries the same structure as the history it grounds, located in the present rather than
+
+spread across existing times. Within the formalism the profile does two further jobs that any
+
+adequate ontology must assign to something: it settles identity of history across frames when the
+
+present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
+
+
+
+The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
+
+present, and future times exist simultaneously, which would identify distinct times with one time.
+
+In its standard sense, it holds that entities and events located at different times exist
+
+tenselessly, each at its own time, and their equal ontological status does not make those times
+
+simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
+
+different times into one. It is that CTGP denies that past and future stages exist alongside the
+
+present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
+
+longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
+
+properties, and the future becomes actual only through generation. This ontological question is
+
+distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
+
+tense, and of how objects persist through time.
+
+
+
+Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
+
+the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
+
+§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
+
+constraint, and the generability commitment that presentism makes and eternalism does not (Parts
+
+I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
+
+consistent, precisely specified, and costs nothing empirically.
+
+
+
+====================================================================================================
+
+PART VII. A Concrete Single-Outcome Model
+
+====================================================================================================
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Q9. Continuous-Time Embedding and the Status of Generative Stages
+Q6. Three Particles on a Ring: Kinematics
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-Q9.1 The Question
+Q6.1 The Model
 
-~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
 
 
 
-CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
+Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
 
-stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
+at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
 
-selected stages of a continuous process, but it does not by itself establish compatibility with a
+the global translation is
 
-continuous generative ontology. This section gives a continuous-time version of the model, proves
 
-that it has the properties of Part VI, and states precisely what remains a postulate.
 
+        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
 
 
-Q9.2 A Relational Jump Process
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
 
+only the separations b−a, c−a, and c−b are physical.
 
 
-Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
 
-§7.1, let Λ > 0 be a hit rate, and define jump operators
+Q6.2 Frames and Frame Changes
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
 
+Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
 
+uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
 
-The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
 
-the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability ‖J_k
 
-ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
+        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
 
 
 
-This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
+        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
 
-proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2) Σ_k J_k†
 
-J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is unitary up to
 
-a uniform decay of norm, and the hit times are independent of the state. This is precisely the
+By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
 
-structure of the original GRW model, here with relational jump operators.
 
 
+        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
 
-Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
 
-a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
 
-surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
+The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
 
-(iii) Its ensemble average ρ(t) obeys the Lindblad equation
+−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
 
 
 
-        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
+Q6.3 A Worked Example of Frame-Relative Form
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
 
-processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
+Let the frame-A description be
 
-every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
 
-ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
 
+        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
 
 
-Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
 
-construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
+Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
 
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
+separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
 
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
+Applying V_{A→B} gives
 
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
 
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7, ‖J^A_k
-
-exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on the
-
-state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
-
-over hits gives the state relation, as in Theorem 5.12. □
-
-
-
-Q9.3 Continuous-Time Histories as Marked Point Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In continuous time a history consists of event labels together with their times, and the truth
-
-profile contains a continuum of state propositions. Both must be defined explicitly.
-
-
-
-Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
-
-sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
-
-space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
-
-measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
-
-ω, the state at time s ∈ [0, t] is the normalized vector
-
-
-
-        Ψ_s(ω) ∝ e^{−iH(s − tⱼ)} J_{kⱼ} e^{−iH(tⱼ − tⱼ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0
-
-
-
-        for t_j ≤ s < t_{j+1},
-
-
-
-with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
-
-
-
-Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
-
-to the reference measure,
-
-
-
-        p_t(ω) = e^{−Λt} ‖J_{kₘ} e^{−iH(tₘ − tₘ₋₁)} ⋯ J_{k₁} e^{−iH t₁} Ψ_0‖².
-
-
-
-The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
-
-
-
-Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
-
-(0, t]. Given the hit times, the labels are drawn successively with probabilities ‖J_{kⱼ} φ_j‖² / Λ,
-
-where φ_j is the normalized state just before t_j. The product of these probabilities times Λ^m is
-
-Π_j ‖J_{kⱼ} φ_j‖². Because the propagation between hits is unitary, this product telescopes into the
-
-squared norm of the unnormalized vector shown. □
-
-
-
-Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
-
-of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions Had(s,
-
-k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
-
-
-
-        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
-
-
-
-An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
-
-state, which is right-continuous.
-
-
-
-Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
-
-apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
-
-a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
-
-admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
-
-Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
-
-Because p_t is a density, an individual record has probability zero. Admissibility means positive
-
-density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
-
-is not in general the same as membership in the topological support of the law. Throughout,
-
-“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
-
-operator is invertible, so every record has positive density. In particular, records with an event
-
-exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
-
-almost surely has no point at t. Such records are admitted so that the profile at time t is defined
-
-for every record, with right-continuous states, and so that the profiles of a single trajectory are
-
-nested at all times; no probabilistic statement depends on them. Since every result in this section
-
-is proved pointwise for all admissible records, it holds in particular almost surely. The
-
-conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
-
-record, which is a version of the conditional distribution; any other version agrees with it almost
-
-surely.
-
-
-
-Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) : ω ∈
-
-𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
-
-event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
-
-times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
-
-none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the

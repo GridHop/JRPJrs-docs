@@ -1,299 +1,281 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 70 (1,800 words)
+Part 09 of 73 (1,796 words)
 
-makes no difference to any record within any domain (Corollary 17.32). The postulate is an
+gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
 
-ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
+turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
 
-grounds rather than by measurement (§12.6).
+every intermediate σ, State A turns into State B by passing through every state between them.
 
+Because a state includes how the universe is changing at its stage (§5.1), each state already
 
+carries the rate at which it is turning into later states: in general relativity, the extrinsic
 
-====================================================================================================
+curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
 
-PART II. Formal Framework
+that rate itself changes (§7, §8). Under stochastic laws, the law assigns probabilities to the
 
-====================================================================================================
+possible successors of State A, and these transition probabilities compose in the same way (the
 
+Chapman–Kolmogorov relation); within each branch domain the sampled successor continues the domain,
 
+while under Postulate 6 each alternative begins a new branch domain (§5.5). In every case, existence
 
-----------------------------------------------------------------------------------------------------
+follows the present stage: writing σ_now for the present stage, only P(σ_now), the union of the
 
-6. Mathematical Framework
+stages of all branch domains at σ_now, exists, and as σ_now advances from σ_A to σ_B, what exists
 
-----------------------------------------------------------------------------------------------------
+passes from State A, through every intermediate state, to State B, never including two of them at
 
+once. Nor need the change be noticeable: over a short enough interval, State B can be all but
 
+indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
 
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
 
-fields as an effective low-energy description valid in the regime where classical geometry has
 
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
+Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
 
-realization of its pre-geometric generative structure. The novelty is not in modifying field
+transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
 
-equations but in restricting ontological commitment to the present state while using M(σ) as a
+a self-transition that can involve change but does not have to. The only change every such
 
-formal representation of generated history.
+transition involves is temporal: State B lies at a later value of cosmological time than State A.
 
+Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
 
+can occur but need not, and a system can remain physically unchanged over an interval while its
 
-6.1 The Generated Domain and the Generative Present
+state at the later stage is still a later state. For the universe as a whole, a condition that never
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
 
+spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
 
+condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
 
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+other things, is a fact about its physics, not a requirement of becoming.
 
 
 
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+Present physical records are instantiated in finite substrates and are therefore constrained by
 
+entropy production, decoherence, noise, and storage limitations. Record formation depends on
 
+amplification and stabilization of correlations; record persistence depends on resistance to
 
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
 
-the level sets of a geometric invariant, the cosmological time function.
+incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
 
+that the universe’s accessible causal archive is finite and continually changing, without implying
 
+that all past truths are stored or that failure of record formation carries a Landauer cost.
 
-Definition (Generative present). For each event p, let the cosmological time be
 
 
+CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
 
-        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
+the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
 
+question for any presentist framework is what grounds physical continuity if earlier states do not
 
+persist. The structure of modern physics provides part of the answer. Conserved quantities arise
 
-where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
+from symmetries of physical law rather than from the persistence of particular physical
 
-along every past-inextendible causal curve. CTGP identifies the generative present with the level
+configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
 
-sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
 
-function F; only the level sets are physical, and the choice of F is a labeling convention (Appendix
+however, these global conservation laws hold only where the spacetime possesses the corresponding
 
-A.3.1).
+symmetries; an expanding universe, for example, conserves no global energy in general. What holds
 
+generally is local conservation, ∇_μ T^{μν} = 0, and that local lawful continuity is what CTGP
 
+requires. Matter distributions, field configurations, and organizational structures may change, or
 
-By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
+cease to exist in their earlier form, while still undergoing lawful transformations constrained by
 
-continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
+local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
 
-every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
+succession but lawful progression constrained by invariant structures inherited from spacetime and
 
-Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
+dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
 
-so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
+independent physical support for its continuity claims.
 
-time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
 
-of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
 
-differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
+Conservation laws govern physical quantities, not particular arrangements. The continued
 
-stays globally well defined through structure formation. At such points the level sets are achronal
+conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
 
-topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
+persistence of earlier physical organizations; conserved quantities remain embedded within
 
-differentiable almost everywhere, and statements that use the unit normal of the foliation hold
+continuously changing physical processes whose specific configurations change through time. CTGP
 
-wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
+therefore interprets conservation as evidence of lawful continuity across temporal and generative
 
-solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
+progression rather than as evidence that earlier states remain ontologically present. This refines
 
-description breaks down while the present defined by τ does not (§11.4).
+item (i) of the conservation/organization/recoverability distinction above: physical existence
 
+continues through temporal and generative progression under symmetry-constrained laws, while what
 
+does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
 
-Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
+may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
 
-surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
+the persistence of causal influence reflects lawful causal continuity governed by conserved
 
-domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
+structure, not the continued existence of earlier states.
 
-or after a level set meets that level set, and nothing outside it can influence what comes after it.
 
-The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
 
-toward the past along every inextendible causal curve and increases strictly and continuously along
+5.5 Postulate 6: Branching Generation, and the Scope Rule
 
-it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
 
-causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
 
-hole, whose causal past contains the entire exterior, meets every later level set despite its finite
+CTGP generates one successor stage at each transition. BCTGP generates every successor the law
 
-proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
+admits. The difference lies in one clause of the generative law, stated as a sixth postulate.
 
-Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
 
-level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
 
-the geometric condition that generation requires, and the geometry requires nothing more: a system
+Postulate 6 (Branching Generation): (i) Whenever the generative law, applied to the present stage of
 
-whose worldline has ended at a singularity before a given stage is not among what exists at that
+a branch domain, admits more than one transition event with nonzero probability, generation produces
 
-stage, and every worldline that continues past a level set crosses it exactly once. The future
+a successor stage for each such event. (ii) The event sampled by the law continues the branch
 
-Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
+domain; each other event begins a new branch domain. (iii) A new branch domain begins on the entire
 
-the data on a level set actually determine their successors, or fix the probabilities of their
+level set of cosmological time through the branching event, immediately succeeding the shared stage
 
-successors, is a further, dynamical matter. It holds for general relativity and for relativistic
+with no gap, and its stages are numerically distinct from those of every other branch domain. (iv)
 
-field theories with well-posed initial-value formulations, given data of suitable regularity on
+Every branch domain is governed by the same generative law. (v) Where two branch domains agree on
 
-smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
+the causal past of a transition, the law realizes the same main-line event in both.
 
-would require a generalized formulation not established here; for the fundamental laws, including
 
-any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
 
-as a refutable commitment rather than as a consequence of the geometry.
+In the terms of §5.1, the picture holds unchanged at the level of the universe as a whole: State A
 
+physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
 
+existing, where State B is the union of the stages of all branch domains at its value of
 
-CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
+cosmological time. Within a branch domain whose stage admits more than one transition event, that
 
-stated postulates rather than being adopted for convenience, and it matters which postulates deliver
+stage turns into its main-line successor and, with no gap, into the first stage of each new branch
 
-it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
+domain, each generated from it by the same law. The shared stage is then the shared past of all of
 
-its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
+them and exists alongside none of them.
 
-Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
 
-must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
 
-stronger requirement that each stage suffice for its successors, with no input from a boundary, a
+Clause (i) adds no new randomness and no new law. The transition events and their probabilities are
 
-naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
+those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖². What changes is how
 
-cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
+many of the possible events become real. In single-domain CTGP one event is realized and the others
 
-these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
+are never generated. In BCTGP all are realized, each in its own branch domain. Like single-domain
 
-classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
+CTGP, BCTGP is compatible with deterministic and stochastic generative laws. Under a deterministic
 
-not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
+law every transition admits exactly one event, Postulate 6 never applies, and BCTGP coincides with
 
-carries falsifiable content through what it excludes: a confirmed observation of closed timelike
+single-domain CTGP under that law. Under a stochastic law, the law samples one event at each
 
-curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
+transition, as in single-domain CTGP, and Postulate 6 generates the alternatives as well.
 
-would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
 
-closed timelike curves and laws that allow them. The two views therefore do not make the same claim
 
-about global hyperbolicity, even though both are consistent with the observations to date: CTGP
+Clause (ii) gives every transition a continuation. The sampled event is the main line of the domain
 
-takes a risk that eternalism does not, which is the same asymmetry that underlies the generability
+in which the transition occurs, and that domain continues as the same branch domain. A new branch
 
-constraint (§12.2).
+domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),
 
+every new domain has a main line of its own and serves as the trunk for its own later branchings, so
 
+the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
 
-Locating the present without the future. Cosmological time is defined on a spacetime (M, g), and the
+one way only. A branch domain is accordingly not a system that persists through branchings but the
 
-theorem that its level sets are future Cauchy surfaces concerns the whole manifold. It might
+region generated along one succession of events that the law samples: the root domain’s succession
 
-therefore seem that CTGP needs the completed block to say which surface is present. It does not. By
+runs from the earliest stages, and every other domain’s runs from its founding event. The systems in
 
-definition, τ(p) is the supremum of the lengths of past-directed causal curves from p, so its value
+a domain persist through a branching as §5.2.3 describes, each continuing in every successor domain,
 
-at p depends only on the causal past J^−(p); the regularity conditions are likewise past-directed.
+and every successor domain’s lineage contains the whole shared past; the main line concerns only
 
-Whether an event lies on Σ_σ is therefore fixed by its past alone, and no future region enters. What
+which successor’s first event the law sampled. Nor is a new domain a copy of its parent. Its first
 
-makes the lengths of those past curves well defined, although the past does not exist, is what
+stage is generated from the shared stage by the same law, exactly as the parent’s next stage is, and
 
-grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the present, fixed by the
+nothing in it is built from the parent’s stages. Successor domains begin to differ only at their
 
-present’s having been preceded by causal histories of those lengths. Global statements about the
+first events. From there, the differences spread through those events’ future light cones, where any
 
-full manifold belong to the mathematical representation of spacetime as it would be generated; they
+later event can differ between the domains, since the law generates each later transition from a
 
-show that the construction is well behaved, and they do not ground which slice is present. Nor does
+causal past that now differs; outside those light cones the domains remain exactly alike (clause
 
-locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
+(v); Proposition 17.29). Some differences remain microscopic, and others are amplified, by measuring
 
-every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
+instruments or by chaotic dynamics, into macroscopic ones, and either kind can shape every later
 
-the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
+event in that region.
 
-curve from q where it crosses S_a gives one inequality; joining a nearly maximal curve from S_a to q
 
-with nearly maximal past-directed curves from its starting point gives the other. The successor
 
-level sets are therefore the surfaces of constant maximal proper-time separation from the present
+Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
 
-level set, fixed by the geometry of its future domain of dependence. The past enters only through
+the level set of cosmological time through the branching event, the same level sets CTGP already
 
-the value a, and since only the level sets are physical, that value is a labeling convention
+identifies with the present (§6.3). Branching is therefore global on the slice even though its
 
-(Appendix A.3.1).
+source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
 
+cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
 
+provides.
 
-Among such global statements is the event horizon of a black hole. General relativity defines it as
 
-the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
 
-where it lies on a given slice depends on all that is generated after that slice. The event horizon
+Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
 
-therefore belongs to the mathematical representation of spacetime as it would be generated, not to
+influence. A new domain differs from its parent at the branching event and, by causal continuity,
 
-what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
+only within that event’s future light cone. Outside it, the two domains realize the same events,
 
-apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
+because they agree on the causal past of every transition there and the law’s probabilities for such
 
-fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
+a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
 
-carry the physics of black-hole growth, including the increase of horizon area and its balance
+branch domains are numerically distinct and exactly alike until signals from the branching event
 
-against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
+could reach them. Proposition 17.29 states this precisely.
 
-Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
 
-the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
 
-black-hole boundary that exists when that stage is present.
+Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
 
+tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
 
+states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
 
-Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
+present is the current hypersurface of reality: the union of all branch domains’ stages at one value
 
-implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
+of cosmological time (§6.13).
 
-Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
 
-progression, not something freestanding that reality simply “is.” The hypersurfaces function
-
-analogously to the instantaneous configurations used in classical mechanics or field theory: useful
-
-analytical cross-sections of a continuous process, not independently existing states stacked one
-
-against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
-
-generated history and should not be interpreted as an ontological accumulation of independently
-
-existing temporal slices; it represents a single, continuous causal-temporal process viewed through
-
-a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
-
-uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
-
-describes one continuous process of becoming, not a series of separately existing states.
-
-
-
-Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
-
-hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.

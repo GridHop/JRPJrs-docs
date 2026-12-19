@@ -15,17 +15,17 @@ t_A = τ_A.
 The order therefore depends on the sign of
 τ_A − (τ_B + Δ).
 If the relative offset is a definite classical quantity, then for fixed intervention readings the order can be definite.
-But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ₁ and δ₂, chosen so that the operations occur in opposite orders.
+But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ_1 and δ_2, chosen so that the operations occur in opposite orders.
 Schematically, the initial state might be
-(|f_δ₁⟩ + |f_δ₂⟩)/√2 ⊗ |ψ⟩.
+(|f_{δ_1}⟩ + |f_{δ_2}⟩)/√2 ⊗ |ψ⟩.
 After the controlled interactions, it becomes
-(|f_δ₁⟩ ⊗ U_AU_B|ψ⟩ + |f_δ₂⟩ ⊗ U_BU_A|ψ⟩)/√2.
-Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
+(|f_{δ_1}⟩ ⊗ U_AU_B|ψ⟩ + |f_{δ_2}⟩ ⊗ U_BU_A|ψ⟩)/√2.
+Here the labels are chosen so that δ_1 corresponds to U_B acting first and δ_2 to U_A acting first.
 Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
 P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).
 Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
 If the two offset states are orthogonal and we measure the clock in the superposition basis
-|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
+|f_±⟩ = (|f_{δ_1}⟩ ± |f_{δ_2}⟩)/√2,
 then the corresponding probabilities are
 P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
 Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
@@ -40,10 +40,10 @@ Gravity makes the issue even more interesting.
 General relativity says that clocks tick at rates influenced by gravitational potential and spacetime geometry. If the source of the gravitational field is itself in a quantum superposition, one can investigate whether the relative timing of operations becomes correlated with different gravitational configurations.
 In a weak, approximately static gravitational field, the fractional proper-time difference associated with a gravitational-potential difference is approximately
 Δτ/τ ≈ ΔΦ/c².
-For a point mass M, the magnitude of the potential difference between distances r₁ and r₂ is
-|ΔΦ| = GM|1/r₁ − 1/r₂|.
+For a point mass M, the magnitude of the potential difference between distances r_1 and r_2 is
+|ΔΦ| = GM|1/r_1 − 1/r_2|.
 Therefore,
-|Δτ|/τ ≈ (GM/c²)|1/r₁ − 1/r₂|.
+|Δτ|/τ ≈ (GM/c²)|1/r_1 − 1/r_2|.
 To get an idea of the scale, imagine a 1 kg mass in a hypothetical superposition of configurations placing it 1 cm and 2 cm from a clock.
 Using
 G ≈ 6.67 × 10⁻¹¹ m³ kg⁻¹ s⁻²,
@@ -80,15 +80,15 @@ It would be a mistake to argue that because the laboratory arrangements are deli
 As far as established observations go, we have laboratory evidence for operational indefinite causal order, but no confirmed observation of its spontaneous occurrence in nature, whether since the Solar System formed or earlier.
 The deeper possibility involves quantum superpositions of spacetime geometry.
 Suppose the gravitational field can occupy a coherent superposition of configurations represented schematically by
-|Ψ⟩ = α|g₁⟩ + β|g₂⟩.
+|Ψ⟩ = α|g_1⟩ + β|g_2⟩.
 If the two geometries produce different causal relationships between relevant interventions, the combined process might not admit a single definite causal order of those interventions.
 The proposal sometimes called a gravitational quantum switch investigates this possibility. Zych, Costa, Pikovski and Brukner studied a gravitational approach to testing temporal order, and Castro-Ruiz and colleagues examined quantum clocks and the temporal localization of events in the presence of gravitating quantum systems.
-The idea is that the gravitational field itself could participate in coherently controlling which operation precedes another.
+The idea is that the gravitational field itself could play a causal role in coherently controlling which operation precedes another.
 Unlike an ordinary photonic switch built in a fixed classical spacetime, such a proposal raises the possibility that the relevant causal structure is associated with quantum geometry rather than merely the paths of a target system through a fixed apparatus.
 But the gravitational quantum switch remains a proposal, not an experimentally established demonstration of fundamentally indefinite spacetime causal order.
 Even a successful future experiment would need careful interpretation. One would have to establish what class of definite-order descriptions its results actually exclude.
 And the mathematical expression
-α|g₁⟩ + β|g₂⟩
+α|g_1⟩ + β|g_2⟩
 is only schematic. In a full quantum-gravity theory, identifying physical geometries, defining observables, and comparing events across different geometrical configurations are themselves nontrivial problems.
 This brings us back to the question about time itself.
 One possibility is that indefinite operational causal order reflects something genuinely fundamental. Perhaps there is no deeper fact specifying which of two operations came first, because the physical theory simply does not contain such a fact.

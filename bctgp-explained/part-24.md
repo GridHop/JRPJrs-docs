@@ -1,307 +1,297 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 70 (1,789 words)
+Part 24 of 73 (1,800 words)
 
-Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+redshift and motion across cosmological distances (since reionization carried mainly by neutral
 
-depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
+hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
 
-Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
+observable. Any observer can determine the cosmic time of their own stage from the local CMB
 
-earlier. The present state therefore seems insufficient without the past.
+temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
 
+cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
 
+stage of the cosmic present am I in” therefore has an operational answer, and the correction it
 
-Reply: The history such systems depend on is carried by present physical variables, here the
+requires can be computed in practice: for SN1987A the difference between the cosmological-time
 
-ferromagnet’s present magnetization, which is a spatially extended present state. Generation
+placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
 
-requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
+(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
 
-lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
+discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
 
-present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
+their own present real is guaranteed under both readings, since every observation occurs at the
 
-hysteresis and other familiar memory effects are not of that kind.
+observer’s stage; it therefore confirms physical instantiation without bearing on ontological
 
+exclusivity.
 
 
-Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
 
-marks one level set as the present one.
+12.5 Summary of Empirical Standing
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
 
-not which stage is present. On an eternalist reading every level set exists, and something further
+Level                 | Claim                                | Empirical status
 
-would be needed to single one out. On CTGP no such selection problem arises: only the configurations
+----------------------+--------------------------------------+--------------------------------------
 
-on one level set of cosmological time exist, one in each branch domain, and the other level sets
+Ontology              | Only the present exists              | Not observable (Proposition 12.1)
 
-appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
 
-the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
 
+Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
 
+                      | the present (entailed by CTGP,       | consistent with current physics
 
-Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
+                      | merely permitted by eternalism)      | (§12.2)
 
-difference. They are idle.
 
 
+Physical realization  | Generation law, couplings, and       | Ordinary empirical hypotheses;
 
-Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
+                      | signatures of σ                      | density-weighted forms excluded (§11)
 
-presentist thesis relative to eternalism (§12.1): an ontological thesis is not idle merely because
 
-records cannot decide it. What Postulate 6 changes is where chance lies. In single-domain CTGP
 
-chance settles what exists; in BCTGP what exists is fixed by the present stage and the law, and
+Three outcomes are possible for any physical realization of CTGP. If the added physics fails, as
 
-chance settles only which continuation is the main line (Proposition 17.30). That chance is not
+density-weighted generation does, that refutes the realization, not the ontology. If the added
 
-idle. It is the single-outcome generative dynamics of single-domain CTGP, running unchanged in every
+physics succeeds but is observationally equivalent to its rivals, CTGP is a physically coherent
 
-domain: the law samples one event at each transition, the sampled event continues the domain, and
+formulation of presentism without experimental discrimination. If it succeeds and yields
 
-deleting Postulate 6 leaves exactly that dynamics. It makes Born probabilities chances of which
+observations its rivals do not naturally reproduce, the support runs along a chain: the observation
 
-event continues a domain, not only weights over domains, and which event the law sampled at each
+supports a physical theory, the theory supports objective becoming, and becoming lends indirect
 
-branching is a past-tensed fact of every successor domain (§5.2.5), though no record bears on it
+support to presentism. At no step does an observation verify the ontology directly. CTGP does not
 
-(§12.6). Whether that structural gain outweighs the added ontology is a question of the kind CTGP
+seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
 
-already treats on explanatory grounds. Measured by the criteria for adjudicating between competing
+objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
 
-interpretations in Palin (2026a), the two frameworks tie on predictive power and reproducibility,
 
-single-domain CTGP is the more economical, and BCTGP’s case rests on whether the structural gain
 
-adds enough coherence across domains to offset its lower economy. The cost is real and is listed
+12.6 Empirical Standing of Branching
 
-among the costs of the view (§16), and single-domain CTGP, obtained by deleting Postulate 6, remains
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-available to anyone who judges otherwise.
 
 
+Postulate 6 has no observational consequences of its own. Along any branch domain’s main line the
 
-Objection O13 (Physical duplication): No known law or biological process duplicates a person or a
+law of transition events is the single-domain law, and no causal curve connects distinct domains, so
 
-universe, and nothing is observed to duplicate.
+no record in one domain bears on another (Corollary 17.32). With the branch weights defined below,
 
+BCTGP and single-domain CTGP assign the same probability to every pattern of records an observer can
 
+hold (Proposition 17.36), just as presentist and eternalist readings of identical physics do
 
-Reply: Nothing is duplicated by any process within a domain. No matter is moved, assembled, or
+(§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2 generally.
 
-copied; no cell divides; no energy is transferred. Within each domain every process proceeds exactly
 
-as in single-domain CTGP, and each domain conserves what single-domain CTGP conserves. The
 
-generation of a new branch domain is a feature of the generative law, at the same level as the
+The generative law that supplies branching events is exposed to experiment, and its exposure is
 
-generation of each successor stage in CTGP, which is likewise not a process occurring within a
+shared with single-domain CTGP on the collapse route. Underground searches for collapse-induced
 
-stage. That no duplication is observed is predicted, since no record in one domain bears on another.
+radiation excluded the parameter-free Diósi–Penrose model (Donadi et al. 2021). XENONnT tightened
 
-The objection is right that no established law requires Postulate 6, and BCTGP does not claim that
+the limits on continuous spontaneous localization (CSL) by about two orders of magnitude and on the
 
-any does (§12.6).
+Diósi–Penrose model by about a factor of five, reporting that, for the Markovian CSL model, values
 
+in the originally proposed parameter ranges are excluded for the first time (XENON Collaboration
 
+2026). A further underground analysis reports excluding a generalized Károlyházy model and an
 
-Objection O14 (Newcomers): Branching is ubiquitous, so the number of domains grows very rapidly and
+associated non-Markovian form of CSL (Bortolotti et al. 2026, not yet peer reviewed), and atom
 
-most domains are young. Most observers should therefore expect to have begun existing moments ago.
+interferometry continues to tighten CSL limits (Zhu et al. 2026). A 16-microgram mechanical
 
+oscillator has been prepared in a Schrödinger-cat state (Bild et al. 2023), so branching events must
 
+not destroy superpositions at that scale within the experiment’s timescale. The law of Parts V–X
 
-Reply: The inference would follow if each branching created new persons. It does not. Each version
+fixes no collapse parameters; these results narrow the region in which a collapse-type generative
 
-of a person who exists on the shared stage was that person (§5.2.3): the versions are numerically
+law can operate without excluding the route.
 
-distinct from one another, but none of them began at the branching. The age of a domain is therefore
 
-not the age of anyone in it, and an observer in a young domain began when the person they were on
 
-the shared stage began. Nor is a domain’s age a feature of its lineage history, so branch weight
+Three further results bear on the branching framework. The Born rule has been tested directly: a
 
-does not settle it and no record bears on it; BCTGP makes no claims of typicality about it (§12.6).
+triple-slit experiment found no interference beyond that allowed by squared amplitudes (Sinha et al.
 
+2010), which supports the use of Born probabilities as the chances of main-line continuation.
 
+Quantum jumps observed in the laboratory are continuous, coherent processes that can be caught and
 
-Objection O15 (Superluminal branching): A branching event on Earth makes Andromeda branch at once,
+reversed mid-flight (Minev et al. 2019). This supports CTGP’s gaplessness and fixes where branching
 
-which violates relativistic locality.
+is located: at the generative law’s own transition events, not at the observed completion of a jump.
 
+Loophole-free Bell tests (Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015) establish
 
+nonlocal correlations, so a framework that locates events and branching on a global slice rather
 
-Reply: The branching is global on the slice, but nothing physical propagates. The Andromedas of two
+than on purely local structure is not at odds with observation.
 
-domains are numerically distinct and qualitatively identical until signals from the branching event
 
-could reach them (Proposition 17.29), so no observer anywhere can detect when or whether a branching
 
-occurred elsewhere, and no signal is sent. The global structure is of the same kind as CTGP’s
+Probability across domains. Born probabilities are chances of which event continues a domain, and
 
-cosmological slicing, which relativity permits as a property of solutions (O1, O2), and it is
+branching leaves them unaffected. By themselves they do not say what an observer should expect its
 
-consistent with the nonlocal correlations that loophole-free Bell tests establish (§12.6).
+records to show. Corollary 17.32 concerns a domain’s main line after a given stage, but the records
 
+held in a domain also reflect every founding event in its lineage, and Postulate 6 realizes each
 
+admissible sequence of transition events in exactly one domain (Proposition 17.34). Proportions by
 
-A unifying response to the objections above is worth making explicit: CTGP’s ontological thesis does
+count therefore depart from the Born rule: after many repetitions of an experiment whose two
 
-not modify the dynamical equations of physics; it modifies the ontological interpretation of their
+outcomes have probabilities 0.9 and 0.1, nearly all domains, counted one by one, record relative
 
-solutions, while its Layer 3 hypotheses are stated separately as testable physics. The Einstein
+frequencies near one half (Proposition 17.37). Everettian quantum mechanics can set the analogous
 
-equations are compatible with both static and generative readings; CTGP argues that the generative
+problem aside, because decoherence supplies no exact count of branches (Wallace 2012). Branch
 
-reading is superior because it simultaneously respects relativistic causal structure, accommodates
+domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
 
-cosmological foliation, aligns with causal-set growth models, and provides a natural ontological
+BCTGP must say why it does not govern expectation.
 
-location for temporal experience. At the level of Layers 1 and 2, the theory therefore functions not
 
-as a competing physical model but as an interpretive completion of relativistic spacetime —
 
-consistent with existing physics while providing an account of an additional observed phenomenon
+BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
 
-(the phenomenology of temporal experience) that the block universe ontology leaves unaddressed.
+sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
 
+domains present at any stage sum to one, and at every branching the weights of the successor domains
 
+sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
 
-----------------------------------------------------------------------------------------------------
+weight, not by count:
 
-14. Cosmological Records and the Persistence of Causal Information
 
-----------------------------------------------------------------------------------------------------
 
+Weight Principle. A version’s credence that its domain’s lineage history has a given property,
 
+conditional on its records, equals the weight of the domains whose lineage histories are compatible
 
-Within the CTGP framework, the physical universe does not merely change over time — it continuously
+with those records and have that property, divided by the weight of all domains whose lineage
 
-encodes its own causal history in the structures that persist from one generated hypersurface to the
+histories are compatible with those records.
 
-next. This section examines how major cosmological observables function as precisely this kind of
 
-causal record: present physical structures whose organization carries the consequences of earlier
 
-states represented in M(σ). These records establish physical causal relationships that any ontology
+The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
 
-must accommodate, and every fact they encode is equally available on a block-universe reading; they
+does for chance within a single history: it is a norm connecting chance to credence, adopted rather
 
-illustrate CTGP’s account of the past rather than discriminating it from eternalism, a difference
+than derived from the dynamics. Three features favor weight over count. First, weight is defined for
 
-that is tested only through the generability constraint (§12.2).
+every admissible generative law, including instruments with countably infinite outcome sets
 
+(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
 
+weight of the domains in which a given event occurred is fixed when the event occurs and is retained
 
-14.1 The Cosmic Microwave Background as Causal Record
+at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+later stages according to how much branching follows in the domains concerned, although nothing
 
+about the event has changed. Third, weight makes BCTGP empirically adequate: it reproduces exactly
 
+the record statistics of single-domain CTGP (Proposition 17.36(iv)), including the Born frequencies
 
-The cosmic microwave background (CMB) is the most precisely characterized causal record in
+confirmed in repeated-measurement experiments, whereas BCTGP paired with count would predict records
 
-observational cosmology. The thermal photons constituting the CMB were last scattered at the surface
+that almost certainly depart from them (Proposition 17.37). Under the Weight Principle an observer
 
-of last scattering approximately 380,000 years after the Big Bang, when the plasma of the early
+in any domain should expect Born frequencies in its own records, with the same confidence as an
 
-universe recombined and became transparent. The anisotropies in the CMB temperature field — density
+observer in single-domain CTGP. Before a transition, the successors of a domain divide its weight
 
-fluctuations at the level of one part in 100,000 — encode information about the baryon-photon plasma
+among the possible events in proportion to their Born probabilities (Proposition 17.36(ii)), so a
 
-at that epoch. The radiation that carries them has existed at every intervening stage as a present
+person facing a measurement has the same expectations as in single-domain CTGP.
 
-field configuration, redshifted by cosmic expansion, and is observed on the present hypersurface
 
-Σ_σ. Within CTGP, the CMB is not merely a probe of the past; it is literally a physical record
 
-embedded in the present state. The past hypersurfaces at which last scattering occurred no longer
+Why weight governs credence. In a single history one event occurs, while under Postulate 6 every
 
-exist as independently real spacetime regions — they are encoded causally in the radiation field now
+admissible event does, so the comparison with the Principal Principle turns on what a version can be
 
-permeating the universe. The temperature map of the CMB is the universe’s causal receipt for the
+ignorant of. It is not which event occurred, since each did, but which of the present domains it
 
-events of its first 380,000 years.
+occupies, a present fact about itself that its records may not yet settle. Credence about that fact
 
+is subject to a separability condition: a version’s credence that a given event occurred in its
 
+lineage should not depend on how much branching follows that event in other domains, since such
 
-14.1.1 The 21 cm Hydrogen Line: The Volumetric Causal Archive
+branching changes nothing about the event and makes no difference to anything the version could
 
+detect (Corollary 17.32). Weight meets this condition, because the weight of the domains in which a
 
+past-tensed proposition holds is the same at every later stage (Proposition 17.36(iii)); count fails
 
-While the CMB provides a single, high-fidelity causal surface from the recombination epoch, the 21cm
+it, because the proportion of such domains shifts with the branching that follows. The condition
 
-hyperfine transition line of neutral hydrogen (λ = 21.106 cm, ν = 1420.405 MHz) offers a uniquely
+parallels the epistemic separability principle of Sebens and Carroll (2018). It does not by itself
 
-powerful extension of CTGP’s causal continuity thesis and constitutes the most extensive known
+single out weight among all measures that later branching leaves unchanged, but of the two measures
 
-physical realization of Postulate 4 (Persistence Through Causal Continuity and Records). Before
+BCTGP’s physics supplies, count from the structure of the tree and weight from the generative law,
 
-cosmic reionization (z ≳ 6), neutral hydrogen filled the intergalactic medium, the diffuse cosmic
+only weight meets it; any other would have to be imposed from outside the physics, with nothing in
 
-web between the first luminous structures; afterward it resides mainly in and around galaxies, where
+the law to fix its values.
 
-it serves as a tracer of the large-scale matter distribution. Across both epochs it provides a
 
-three-dimensional screen for mapping causal structure. The logical structure is precisely that
 
-demanded by CTGP’s ontology: the signal exists now; the emitting hydrogen existed earlier; the
+Evidence for the measure. Born frequencies in an observer’s records do not by themselves favor
 
-earlier state itself no longer exists as an independently real spacetime region under CTGP; what
+weight over count, since by count most domains do record non-Born frequencies (Proposition 17.37).
 
-remains is not the earlier organization itself but its physical consequences, carried by the present
+What record statistics test is BCTGP together with a measure. Paired with count, BCTGP predicts that
 
-configuration, one subset of which functions as a causal record. On CTGP’s reading this is a direct
+an observer’s records should almost certainly depart from Born frequencies, and observed records
 
-physical instance of Postulate 4 rather than an analogy to it, although, as with every record in
+refute that pairing; paired with weight, it predicts Born frequencies exactly as single-domain CTGP
 
-this section, the same facts are equally available on a block reading. Within the CTGP framework,
+does, and the same records confirm it to the same degree (Greaves and Myrvold 2010). The third
 
-this signal is therefore not merely a probe of distant structure; it is a present-day physical
+feature is therefore a condition of BCTGP’s empirical adequacy, while the case that weight is the
 
-encoding of the universe’s own generative history, tying the framework’s ontology, its treatment of
+rational measure rests on the first two features and the separability condition.
 
-the past, and the signal-based structure of causal records together in a particularly coherent way.
 
 
+Expectation before a transition. The uncertainty the Weight Principle governs arises only after a
 
-Temporal layering: the observed frequency of the 21 cm line is redshifted (ν_{obs} = ν_{rest}/(1 +
+transition. Before it there is one person, and every admissible event will occur, each in a domain
 
-z)). A radio telescope observing across a continuous band (for example 50–200 MHz) is not observing
+whose version was that person (§5.2.3). Which event continues the person’s own domain is settled by
 
-different spatial locations but present radiation carrying information about different stages
+chance, but no record bears on it (Proposition 17.30) and no version is privileged by it, so it does
 
-represented in M(σ): lower frequencies correspond to higher z, and hence to earlier stages Σ_σ.
+not bear on what the person should expect to find. BCTGP therefore locates the uncertainty in each
 
-Whereas the CMB is a single two-dimensional surface (z ≈ 1100), 21 cm tomography can in principle
+version, after the transition and before its records bear on the event, when each version occupies a
 
-reconstruct the neutral hydrogen distribution across the generated history from z ≈ 0 to z ≈ 200,
+definite domain without knowing which (Vaidman 1998; Sebens and Carroll 2018). The person’s
 
-providing a spatially resolved causal archive of how baryonic matter developed under gravitational
+expectations before a measurement are these credences, known in advance: every version will hold
 
-collapse.
+Born credences until its records settle the event, and a choice that maximizes Born-weighted
 
-
-
-14.2 Gravitational Waves as Records of Causal Events
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Gravitational waves propagate at the speed of light through spacetime curvature, carrying
-
-information about the dynamics of their source events: binary mergers, core-collapse supernovae,
-
-inflation-era phase transitions, and potentially the causal growth process of the early universe
-
-itself. Detected gravitational wave signals from binary black hole and neutron star mergers are
-
-present field configurations carrying information about events billions of years earlier. Within
+expected value is one that every version, judging by those credences, will endorse. This is the

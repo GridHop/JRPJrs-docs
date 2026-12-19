@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 01 of 70 (1,791 words)
+Part 01 of 73 (1,792 words)
 
 BRANCHING COSMIC-TIME GENERATIVE PRESENTISM (BCTGP)
 
@@ -22,51 +22,51 @@ ABSTRACT
 
 Branching Cosmic-Time Generative Presentism (BCTGP) extends Cosmic-Time Generative Presentism (CTGP)
 
-by one postulate. CTGP proposes a dynamic ontology of spacetime in which reality exists only at an
+by a single postulate. CTGP is a presentist ontology of spacetime compatible with special and
 
-advancing present boundary, generated through continuous causal-temporal progression in which each
+general relativity, whose laws and predictions it leaves unchanged. Only the present exists,
 
-present state lawfully emerges from immediately preceding states. Earlier states no longer exist as
+generated through gapless causal-temporal progression in which each present state lawfully arises
 
-independently real regions of spacetime; their causal consequences persist as present matter,
+from immediately preceding states, while earlier states no longer exist and their causal
 
-fields, and records. Put simply, an earlier state of the universe, State A, physically, gaplessly,
+consequences persist as present matter, fields, and records. Put simply, an earlier state of the
 
-lawfully, and causally turns into a later state, State B, leaving State A no longer existing. In the
+universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State B,
 
-emergent geometric regime, the generative present is identified with the level sets of the
+leaving State A no longer existing. In the emergent geometric regime, the generative present is
 
-cosmological time function, the maximal proper time elapsed since the initial singularity, which by
+identified with the level sets of the cosmological time function, the maximal proper time elapsed
 
-a theorem of Andersson, Galloway, and Howard are future Cauchy surfaces whenever cosmological time
+since the initial singularity, which are future Cauchy surfaces whenever cosmological time is
 
-is regular. Identifying these level sets with the present is an interpretive posit rather than a
+regular. The identification is an interpretive posit, and the generation parameter σ is a monotone
 
-theorem, and CTGP applies insofar as the actual universe is globally hyperbolic with regular
-
-cosmological time. The generation parameter σ is a monotone relabeling of cosmological time and can
-
-optionally be expressed through a constrained action that leaves the Einstein equations unchanged.
+relabeling of cosmological time.
 
 
 
-CTGP determines which physical realizations of the generation parameter are consistent. The natural
+Truths about the past are made true not by records, which can be degraded, erased, copied, or
 
-hypothesis that generation proceeds faster where matter is denser fails in every class of laws
+inaccurate, but by the present universe’s past-tensed (Lucretian) properties: primitive, non-
 
-analyzed, so the generation rate may vary with cosmic epoch but not across space. Presentist and
+material aspects of the present universe, acquired only through generation, that can be neither
 
-eternalist readings of identical physics are observationally equivalent, so the ontology cannot be
+copied nor degraded. A system’s motion belongs to its present state; its movement over a span of
 
-verified by measurement at fixed physics, but it remains empirically exposed: presentism requires
+time is a matter of those past-tensed properties. The natural hypothesis that generation proceeds
 
-the fundamental laws to be generable from the present state, with no dependence on future boundary
+faster where matter is denser fails in every class of laws analyzed, so the generation rate may vary
 
-data and no global consistency conditions imposed on the whole of spacetime at once, a structural
+with cosmic epoch but not across space. Presentist and eternalist readings of identical physics are
 
-commitment that a confirmed chronology violation, interventionist retrocausal dependence, or an
+observationally equivalent, yet the ontology is empirically exposed: it requires the fundamental
 
-indispensable future boundary condition or global consistency requirement would refute.
+laws to be generable from the present state, a commitment that a confirmed chronology violation,
+
+interventionist retrocausal dependence, or an indispensable future boundary condition or global
+
+consistency requirement would refute.
 
 
 
@@ -76,103 +76,89 @@ transition event, every such event is generated: the sampled event continues the
 
 domain, and each alternative begins a new branch domain whose first stage immediately succeeds the
 
-shared stage, with no gap, at the same value of cosmological time. Branch domains are numerically
+shared stage at the same value of cosmological time. Branch domains are numerically distinct regions
 
-distinct regions of a branching (non-Hausdorff) spacetime that share their entire past up to the
+of a branching (non-Hausdorff) spacetime that share their entire past up to the branching stage.
 
-branching stage. Branching occurs across the whole level set of cosmological time through the
+Branching occurs across the whole level set of cosmological time through the branching event, while
 
-branching event, while the domains remain qualitatively identical outside that event’s future light
+the domains remain qualitatively identical outside that event’s future light cone, so branching
 
-cone, so the branching permits no signaling. Every branch domain obeys the same law, so every domain
+permits no signaling. Every domain obeys the same law, with its own main line and its own later
 
-has its own main line and its own later branchings, and the whole forms a generative tree whose
-
-descent runs one way only.
+branchings, and the whole forms a generative tree whose descent runs one way only.
 
 
 
-Under a single scope rule, the framework’s claims about the present, the realized history, and
+Under a single scope rule, CTGP’s claims about the present, the realized history, and single-outcome
 
-single-outcome realism hold within each branch domain, and the requirement of global hyperbolicity
+realism hold within each branch domain. The current hypersurface of reality is the union of all
 
-with regular cosmological time applies to each domain. The current hypersurface of reality is the
+domains’ stages at a common value of cosmological time, and events in different domains are co-
 
-union of all branch domains’ stages at a common value of cosmological time, and events in different
+present exactly when they share that value; because sibling domains share their past, cosmological
 
-domains are co-present exactly when they share a value of cosmological time. Because sibling domains
+time has a common zero across the whole tree. Einstein’s equations hold unchanged in every domain,
 
-share their past, cosmological time has a common zero across them, which orders events across the
+each domain’s geometry being sourced by its own matter, consistent with experiments in which gravity
 
-whole tree without new structure. Einstein’s equations hold unchanged in every branch domain, and
+follows the realized outcome of a quantum event rather than an average over its alternatives.
 
-each domain’s geometry is sourced by its own matter, consistent with the Page–Geilker experiment.
+Lucretian truthmakers and the impossibility of revising the past hold per domain. Branching does not
 
-Lucretian truthmakers, the tense semantics, and the theorem that the past cannot be revised hold per
+copy past-tensed properties: each domain’s profile covers the shared past because its own lineage
 
-domain. Every domain’s Lucretian profile covers the past it shares with its sibling domains, and at
+passed through the shared stages, and at each branching it acquires the past-tensed fact of which
 
-each branching it acquires the past-tensed fact of which event the law sampled, which fixes which
+event the law sampled. Persons and other systems persist through branching by causal continuity:
 
-successor continued the domain and which were founded there. Persons and other systems persist
+each domain contains a numerically distinct version of a system, and each version was the one system
 
-through branching by causal continuity: after a branching, each domain contains a numerically
-
-distinct version of the system, and each version was the one system on the shared stage.
+on the shared stage.
 
 
 
 Given the present stage and the law, the set of domains a transition generates is fixed; only which
 
-domain carries the main line is a matter of chance, with Born probabilities. Although Postulate 6
+domain carries the main line is a matter of chance, with Born probabilities. Unlike Everettian many-
 
-realizes every alternative a transition admits, it differs structurally from Everettian many-worlds:
+worlds, every measurement has exactly one realized outcome in each domain, branch domains are
 
-in each domain every measurement has exactly one realized outcome, branch domains are numerically
-
-distinct regions of spacetime rather than overlapping components of one quantum state, and the
+numerically distinct regions of spacetime rather than components of one quantum state, and the
 
 sampled event marks a main line in every domain.
 
 
 
-Parts V–X supply the quantum framework. A QRF-covariant, single-outcome model built from relational
+On the quantum side, a QRF-covariant, single-outcome model built from relational GRW-type events and
 
-GRW-type events and a Lucretian truth profile establishes a frame-independent determinacy criterion,
+a Lucretian truth profile establishes a frame-independent determinacy criterion, cross-frame
 
-cross-frame identification of complete states, and covariance of the generative law; under Postulate
+identification of complete states, and covariance of the generative law; under Postulate 6, its
 
-6, its instrument also supplies the discrete alternatives from which branch domains are generated,
+instrument supplies the discrete alternatives from which branch domains are generated, giving
 
-which gives branching sharp locations and exact counts. A compatibility program for relativistic
+branching sharp locations and exact counts. A compatibility program for relativistic quantum fields,
 
-quantum fields, quantum clocks, and quantum gravity follows, including the energy–momentum cost of
+quantum clocks, and quantum gravity follows. These results establish a concrete mathematical
 
-Gaussian collapse, which BCTGP shares with single-domain CTGP. These results establish a concrete
-
-mathematical compatibility framework, not a completed relativistic theory or an empirical
-
-confirmation of BCTGP.
+compatibility framework, not a completed relativistic theory or an empirical confirmation of BCTGP.
 
 
 
-BCTGP and single-domain CTGP are likewise observationally equivalent: the law of records along any
+BCTGP and single-domain CTGP are observationally equivalent: the law of records along any domain’s
 
-domain’s main line is the single-domain law, branch weights reproduce the single-domain probability
+main line is the single-domain law, branch weights reproduce the single-domain probability of every
 
-of every pattern of records, and no record in one domain bears on another. The branching thesis is
+pattern of records, and no record in one domain bears on another. The branching thesis is therefore
 
-therefore not testable on its own, while the generative law it relies on is exposed to collapse-
+not testable on its own, while the generative law it relies on is exposed to collapse-model
 
-model experiments that continue to narrow its parameters. Without Postulate 6, the framework reduces
+experiments. Without Postulate 6, the framework reduces exactly to single-domain CTGP. Its one
 
-exactly to single-domain CTGP. BCTGP is offered as a coherent branching presentism that preserves
+distinctive cost is stated plainly: neither the alternative branch domains it posits nor which
 
-the Einstein equations, with its one distinctive cost stated plainly: neither the alternative branch
-
-domains it posits nor which successor continues each domain makes any difference to any record
-
-within any domain.
+successor continues each domain makes any difference to any record within any domain.
 
 
 
@@ -182,9 +168,9 @@ spacetime; non-Hausdorff manifolds; philosophy of time; general relativity; cosm
 
 function; foliation; causality; co-presence; persistence; observational equivalence; single-outcome
 
-realism; Lucretianism; quantum reference frames; objective collapse; GRW; quantum instruments; many-
+realism; Lucretianism; motion; at-at theory; quantum reference frames; objective collapse; GRW;
 
-worlds; quantum gravity
+quantum instruments; many-worlds; quantum gravity
 
 
 
@@ -248,39 +234,43 @@ observationally equivalent (Corollary 17.32; Proposition 17.36).
 
 The preprint is organized in ten parts. Parts I–IV develop the spacetime ontology. Part I
 
-(Interpretive Framework, §§1–5) sets out the philosophical case and the six postulates. Part II
+(Interpretive Framework, §§1–5) sets out the philosophical case and the six postulates, together
 
-(Formal Framework, §§6–10) develops the mathematics: the generative present as the level sets of
+with what they imply for past-tensed properties, which cannot be copied, and for motion and
 
-cosmological time, the generation parameter and its admissible forms, general relativity as initial-
+movement. Part II (Formal Framework, §§6–10) develops the mathematics: the generative present as the
 
-value generation, the ADM decomposition, the action principle and cosmological foliation, the
+level sets of cosmological time, the generation parameter and its admissible forms, general
 
-branching spacetime, and compatibility with quantum theory and with a pre-geometric ontology. Part
+relativity as initial-value generation, the ADM decomposition, the action principle and cosmological
 
-III (Physical Realization and Empirical Standing, §§11–12) determines which generation laws are
+foliation, the branching spacetime, and compatibility with quantum theory and with a pre-geometric
 
-dynamically admissible and states what observation can and cannot establish, including about
+ontology. Part III (Physical Realization and Empirical Standing, §§11–12) determines which
 
-branching. Part IV (Evaluation, §§13–17) addresses objections, treats cosmological observables as
+generation laws are dynamically admissible and states what observation can and cannot establish,
 
-causal records, situates BCTGP relative to causal set theory, growing-block models, and other
+including about branching. Part IV (Evaluation, §§13–17) addresses objections, treats cosmological
 
-branching frameworks, and collects the formal results. Parts V–X (§§Q1–Q19) develop quantum
+observables as causal records, situates BCTGP relative to causal set theory, growing-block models,
 
-reference frames and single-outcome dynamics within each branch domain: the problem (Part V), the
+and other branching frameworks, and collects the formal results. Parts V–X (§§Q1–Q19) develop
 
-general formalism (Part VI), a concrete model (Part VII), what the framework adds beyond QRF
+quantum reference frames and single-outcome dynamics within each branch domain: the problem
 
-covariance (Part VIII), a compatibility program for relativistic quantum fields, quantum clocks, and
+(Part V), the general formalism (Part VI), a concrete model (Part VII), what the framework adds
 
-quantum gravity (Part IX), and the scope of the results and open problems (Part X). Appendices A–E
+beyond QRF covariance (Part VIII), a compatibility program for relativistic quantum fields, quantum
 
-accompany Parts I–IV and contain ADM derivations, causal-structure theorems, a vulnerability
+clocks, and quantum gravity (Part IX), and the scope of the results and open problems (Part X).
 
-assessment, the extension to conscious experience, and a worked example (Supernova 1987A).
+Appendices A–E accompany Parts I–IV and contain ADM derivations, causal-structure theorems, a
 
-Appendices QA–QC accompany Parts V–X and contain frame-relative forms and verification scripts.
+vulnerability assessment, the extension to conscious experience, and a worked example
+
+(Supernova 1987A). Appendices QA–QC accompany Parts V–X and contain frame-relative forms and
+
+verification scripts.
 
 
 
@@ -323,3 +313,17 @@ CTGP begins from two distinct sources of friction. The first is the well-known t
 the mathematical convenience of four-dimensional spacetime descriptions and (ii) the phenomenology
 
 of temporal passage and the asymmetry between past and future. The second, and less often
+
+foregrounded, is the explanatory gap between block universe ontology and the very existence of
+
+dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
+
+how or why any part of that structure would constitute or generate the felt succession of 'nows'
+
+that characterizes conscious experience.
+
+
+
+CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
+
+‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a

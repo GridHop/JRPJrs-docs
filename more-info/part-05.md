@@ -2,6 +2,10 @@
 
 Part 05 of 6 (1,790 words)
 
+a person is the question at issue. The best summary is therefore:
+
+
+
 Personal identity is not preserved merely by preserving information. It is preserved by the kind of causal continuity through which one presently existing individual develops into its next state. A representation can preserve everything needed to describe an individual without becoming that individual.
 
 
@@ -156,9 +160,9 @@ numerical identity             | technological concept    | identity rather than
 
 If a person were scanned and a physically and psychologically indistinguishable second person
 
-produced, the two would be approximately identical at the moment of reconstruction (A₀ ≈ B₀) but
+produced, the two would be approximately identical at the moment of reconstruction (A_0 ≈ B_0) but
 
-would diverge immediately (A₁ ≠ B₁), because they are two separate causal processes. Successful
+would diverge immediately (A_1 ≠ B_1), because they are two separate causal processes. Successful
 
 copying would therefore not settle whether the copy is numerically the same person. The engineering
 
@@ -366,9 +370,9 @@ to be experiencing agents.
 
 
 
-Causal participation is likewise bounded. Human actions genuinely affect later physical states, but
+Causal influence is likewise bounded. Human actions genuinely affect later physical states, but
 
-human influence is local and limited; participating in the universe’s causal history is not
+human influence is local and limited; playing a role in the universe’s causal history is not
 
 controlling it. The observer is not outside reality looking in, but neither is the universe thereby
 
@@ -405,5 +409,3 @@ PART VII. Fiction as a Laboratory for Philosophy
 
 
 Worldbuilding can do what philosophers and theoretical scientists do: it changes one foundational
-
-assumption and follows the consequences. If consciousness cannot simply cease, rules for death are

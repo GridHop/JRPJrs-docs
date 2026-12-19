@@ -1,377 +1,511 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 54 of 64 (1,799 words)
+Part 54 of 66 (1,800 words)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+instruments in finite models it holds, and the choice of generative foliation is then empirically
+
+invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
+
+a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
+
+configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
+
+of regions and to collapses at Poisson-distributed locations on every causally orderable
+
+configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
+
+large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
+
+point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
+
+structure consistently, as a candidate extension, but only by giving the generative order a
+
+dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
+
+by a gapless pointer coupled to the field removes the need to order the collapses, although
+
+cosmological time still fixes their smearings and the definite pointer readings must still be
+
+postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
+
+Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
+
+may repeat readings, temporally delocalize events, and assign different clock-relative orderings
+
+without changing the identity of the underlying realized events; and for two ideal clocks with the
+
+interventions inside the constraint, late-record events are clock-neutral even when the order of the
+
+interactions that write them is superposed, and that superposition has observable consequences for
+
+offset-coherent measurements. Deriving a definite generative order from clock-neutral data, treating
+
+realistic clocks, and carrying generation into quantum gravity remain open.
 
 
 
-Substituting ∂_t = F′ ∂_σ into the ADM equations, with the lapse normalized to cosmic time:
+The law generates the history, and the truth profile records it. Frames describe the result
 
-
-
-        ∂_σ h_{ij} = (2N/F′) K_{ij} + (1/F′)(∇_i N_j + ∇_j N_i)
-
-
-
-        ∂_σ K_{ij} = (1/F′)(standard ADM right-hand side)
-
-
-
-A.5 Expansion Scalar and Raychaudhuri Calibration
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let u^μ be the timelike unit vector field aligned with the matter congruence. The expansion scalar θ
-
-= ∇_μu^μ satisfies θ = d(ln √h)/dτ, measuring the fractional rate of local volume change of the
-
-foliation along the congruence. Its rate of change is governed by the Raychaudhuri equation:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} + ω_{μν}ω^{μν} - R_{μν}u^μu^ν + ∇_μa^μ
-
-
-
-In the irrotational, geodesic cosmological limit (ω_{μν} = 0, a^μ = 0) this reduces to:
-
-
-
-        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} - R_{μν}u^μu^ν
-
-
-
-CTGP uses this result to interpret geometric growth in terms of foliation expansion rather than as a
-
-derivative dM/dσ of the generated domain treated as a scalar quantity. The expansion scalar θ
-
-provides the GR-native local measure of how the present hypersurface is extending relative to
-
-neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
-
-Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
-
-through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
+differently, but they never disagree about what happened.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Appendix B. Causal Structure Theorems and Their Application to CTGP
+References
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-B.1 Global Hyperbolicity and Causal Order
+Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
 
-A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
+    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
 
-intersected exactly once by every inextendible causal curve. This property is widely believed to
+    59, 353–389.
 
-hold for our universe on cosmological scales (Hawking and Ellis 1973).
 
 
+Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
 
-Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
+    Quantum Gravity, 15, 309–322.
 
-chronological relation I⁺(p) — the set of events reachable from p by future-directed timelike curves
 
-— determines the conformal structure of the spacetime metric. The topology and light-cone structure
 
-can be reconstructed uniquely up to an overall conformal factor from knowledge of the chronological
+Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
 
-order alone.
+    causal nonseparability. New Journal of Physics, 17, 102001.
 
 
 
-Theorem B.2 (Malament, 1977). The causal ordering relation alone suffices to determine the conformal
+Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
 
-metric structure of relativistic spacetime under mild conditions. Temporal precedence is not a
+    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
 
-coordinate convention but a geometric fact encoded in causal relations.
 
 
+Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
 
-Theorem B.3 (Geroch, 1970). In a globally hyperbolic spacetime there exists a continuous time
+    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
 
-function — a function that strictly increases along every future-directed causal curve. Moreover, M
+    qc/0405109)
 
-≅ ℝ × Σ, where each slice is a Cauchy hypersurface. This splitting is not imposed but follows from
 
-the causal structure.
 
+Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
 
+    Reviews in Relativity, 7, 10.
 
-Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacetime, there exists a
 
-smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
 
-spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
+Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
 
-two smooth Cauchy foliations can be smoothly deformed into each other.
+    k-essence. Journal of High Energy Physics, 2017(08), 040.
 
 
 
-B.2 Application to CTGP
+Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
 
-~~~~~~~~~~~~~~~~~~~~~~~
+    quantum information. Reviews of Modern Physics, 79, 555–609.
 
 
 
-These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
+Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
 
-present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
+    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
 
-This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
 
-reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
 
-ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
+Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
 
-progressive generation of spacetime structure: at stage σ, only the present slice exists; the
+    reference frames. arXiv:2603.08845.
 
-hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
 
-while mathematically definable within the full spacetime manifold, are not part of the generated
 
-domain.
+Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
 
 
 
-The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
+Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
 
-smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
+    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
 
-functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
+    Unspeakable in Quantum Mechanics.
 
-matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
 
-cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
 
-object introduced by CTGP; it is a distinguished time function that general relativity already
+Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
 
-provides.
 
 
+Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
 
-----------------------------------------------------------------------------------------------------
+    Communications in Mathematical Physics, 243(3), 461–470.
 
-Appendix C. Vulnerability Assessment
 
-----------------------------------------------------------------------------------------------------
 
+Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
 
+    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
 
-The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
 
-respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
 
-developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
+Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
 
 
 
-After these responses, the residual severity of each vulnerability is as follows. The foliation
+Bigelow, J., & Pargetter, R. (1989). Vectors and change. British Journal for the Philosophy of
 
-criticism is answered: the present is geometrically unique wherever cosmological time is regular,
+    Science, 40(3), 289–306.
 
-aligned with matter in cosmology, and globally defined through structure formation; the open cases
 
-are past-eternal, cyclic, and emergent cosmologies and non-uniform bounces, with single uniform
 
-bounces covered by §6.10.1. The underdetermination criticism is correct and is accepted in its
+Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
 
-precise form: the ontology is observationally equivalent to eternalism for fixed physics, and its
+    Physical Review, 85, 166–179; 180–193.
 
-empirical exposure is structural rather than observational (§12). The preferred-frame criticism is
 
-answered in its usual form, since cosmology already employs the same frame and CTGP predicts no
 
-local preferred-frame effects.
+Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
 
+    Review Letters, 59(5), 521–524.
 
 
-The deep philosophical challenge that remains is whether a generative ontology is more than an
 
-interpretive preference. That question cannot be settled by formal argument or by measurement alone;
+Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
 
-it belongs to the broader debate over scientific realism, underdetermination, and inference to the
+    apparatus. Physical Review D, 103, 025017.
 
-best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
 
-precisely, to show which physical realizations of it are consistent, and to identify the structural
 
-commitment through which the ontology remains exposed to evidence.
+Bourne, C. (2006). A Future for Presentism. Oxford University Press.
 
 
 
-----------------------------------------------------------------------------------------------------
+Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
 
-Appendix D. CTGP and Conscious Experience
+    Press.
 
-----------------------------------------------------------------------------------------------------
 
 
+Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
 
-The relationship between CTGP's temporal ontology and the philosophy of mind is among the
+    Letters, 66, 260–263.
 
-framework's most distinctive contributions. This appendix develops the connection systematically.
 
 
+Broad, C. D. (1923). Scientific Thought. Routledge.
 
-Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
 
-separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
 
-the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
+Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
 
-is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
+    University Press.
 
-physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
 
-ontology into the domain of mind and experience. This extension is motivated by the core theory —
 
-the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
+Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
 
-prerequisite for accepting the core framework. Readers primarily interested in the physics case may
+    gravity. Physical Review D, 51, 5600–5629.
 
-treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
 
-formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
 
-(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
+Callender, C. (2017). What Makes Time Special? Oxford University Press.
 
-of the core theory. The discussion of conscious temporal experience throughout this appendix is
 
-intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
 
-it. This scope restriction applies to the qualia material collected here and not to the explanatory
+Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
 
-arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
+    Wesley.
 
-and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
 
-are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
 
-they stand or fall independently of anything in this appendix.
+Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
 
 
 
-D.1 Qualia Ontology: Locus on Σσ
+Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    localisability of events in the presence of gravitating quantum systems. Nature Communications,
 
+    11, 2672.
 
 
-CTGP locates qualia — the intrinsic, subjective character of experience — on the present
 
-hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
+Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
 
-would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
 
-qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
 
-localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
+Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
 
-physically instantiated, as all known biological experiences are, and it neither presupposes nor
+    2013(11), 135.
 
-rules out nonphysical forms of consciousness. The key ontological theses are:
 
 
+Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
 
-• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
+    definite causal structure. Physical Review A, 88, 022318.
 
-  actively unfolding at the present edge of M(σ).
 
-• Past brain states belong to the formal history M(σ). They were fully real when present, and their
 
-  consequences persist as causal records in present neural structure, but they do not persist as
+Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
 
-  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
+    Society.
 
-  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
 
-  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
 
-  occurred does not depend on any record of them surviving (§5.2.1).
+Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
 
-• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+    Physical Review D, 58, 116002.
 
-  neural patterns are re-activated at the present Σ_σ, producing a current experience that
 
-  represents the past. This maps onto empirical findings about memory reconsolidation.
 
+Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
 
 
-Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
 
-state is the one being experienced rather than another or all of them at once. Posed as a request
+Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
 
-for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
 
-is experienced at its own location, and “now” is indexical. The question that remains is sharper.
 
-Assigning experiences to temporal parts establishes that each part has its experience; it is less
+Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
 
-clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
 
-going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
 
-additional ontological fact: only the generatively active state is presently real and presently
 
-undergoing physical realization. Earlier states were experienced when they were present and are not
+Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
 
-experienced now, because they no longer exist; later states are not yet experienced, because they
+    quantum optics. Physical Review Letters, 68, 580–583.
 
-have not been generated.
 
 
+Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
 
-CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+    in Mathematical Physics, 17, 239–260.
 
-grained experience. Because many internal processes leave limited or non-redundant causal traces,
 
-the detailed structure of subjective experience is often underdetermined by publicly accessible
 
-data. This follows directly from the limited persistence and recoverability of causal encodings,
+de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
 
-rather than from any non-physical property of consciousness.
+    Quantum, 4, 367.
 
 
 
-D.2 Classicalization as the Bridge Mechanism
+de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
 
+    103, 085002.
 
 
-How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
 
-proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+Dehaene, S. (2014). Consciousness and the Brain. Viking.
 
-as the physical bridge from microphysics to determinate experience. The mechanism works in three
 
-stages:
 
+Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
 
+    on the Present. Philosophia Verlag.
 
-First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
 
-effective classicality at the scale of neural dynamics. Second, amplification through biological
 
-signal cascades converts microscopic state distinctions into macroscopic, causally potent
+Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
 
-differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
 
-deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
 
-continuous causal history, not isolated events.
+Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
+
+    Bulletin de la Société Mathématique de France, 85, 431–458.
+
+
+
+Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
+
+    World Scientific.
+
+
+
+Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
+
+    Physical Review A, 60, 2729–2736.
+
+
+
+Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
+
+    relativistic? Proceedings of the Royal Society A, 470, 20130699.
+
+
+
+Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
+
+    148, 443–468.
+
+
+
+Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
+
+    der Wissenschaften.
+
+
+
+Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
+
+    New York Academy of Sciences, 1326, 26–41.
+
+
+
+Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
+
+    University Press.
+
+
+
+Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
+
+    International Journal of Theoretical Physics, 49, 988–1003.
+
+
+
+Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
+
+    cosmic microwave background. Physical Review D, 78, 083012.
+
+
+
+Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
+
+    29, 454–462.
+
+
+
+Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
+
+    Mathematical Physics, 378, 851–889.
+
+
+
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
+
+    11, 127–138.
+
+
+
+Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
+
+    219–225.
+
+
+
+Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
+
+
+
+Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
+
+    systems. Physical Review D, 34(2), 470–491.
+
+
+
+Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
+
+    physical laws in quantum reference frames. Nature Communications, 10, 494.
+
+
+
+Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
+
+    Reviews of Modern Physics, 21, 447–450.
+
+
+
+Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
+
+    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
+
+
+
+Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
+
+    Energy Physics, 2004(03), 026.
+
+
+
+Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
+
+    2960–2975.
+
+
+
+Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
+
+    University Press.
+
+
+
+Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
+
+    incorporates the causal, differential, and conformal structures. Journal of Mathematical
+
+    Physics, 17(2), 174–181.
+
+
+
+Hayward, S. A. (1994). General laws of black-hole dynamics. Physical Review D, 49, 6467.
+
+
+
+Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
+
+
+
+Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
+
+    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
+
+    Astrophysical Journal, 699, 985–989.
+
+
+
+Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
+
+    Physical Review D, 104, 066001.
+
+
+
+Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
+
+
+
+Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
+
+
+
+Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
+
+    2004(02), 008.
+
+
+
+Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
+
+    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
+
+    Kluwer.
+
+
+
+Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
+
+
+
+Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
+
+    64, 024028.
 
 

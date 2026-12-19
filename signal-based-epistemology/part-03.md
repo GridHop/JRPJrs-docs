@@ -1,6 +1,28 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 17 (1,795 words)
+Part 03 of 17 (1,791 words)
+
+• Continuous revision based on evidence
+
+
+
+What distinguishes scientific knowledge is not certainty, but methodological rigor. A claim becomes
+
+scientifically credible not because it is proposed by a scientist, but because it survives
+
+systematic attempts at verification and falsification.
+
+
+
+This leads to a key clarification:
+
+
+
+> "A scientist said it" is not equivalent to "it is scientifically established."
+
+
+
+Scientific authority enables participation in the process, but does not guarantee truth.
 
 Historically, even highly respected scientists have advanced incorrect ideas. What corrects these
 
@@ -683,19 +705,3 @@ This leads to an important principle:
 We do not observe past events directly; we observe the current state of systems that carry
 
 information about those events. Our present access to past events depends on their causal
-
-consequences, including detectable traces and records. These traces are not the past events
-
-themselves.
-
-
-
-Traces and records are evidence about what occurred; they are not what makes it true that it
-
-occurred. A record can degrade, be lost, or be forged, and none of these changes what occurred; each
-
-changes only what an observer can come to know.
-
-
-
-The framework does not depend on a particular account of what makes truths about earlier events

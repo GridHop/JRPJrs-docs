@@ -1,319 +1,343 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 70 (1,786 words)
+Part 22 of 73 (1,799 words)
 
-In classical stochastic models, conditioning on a later event of nonzero probability can yield a
+Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
 
-forward law for a specified experimental arrangement. However, reproducing the predictions for each
+∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
 
-fixed arrangement does not necessarily establish a single forward-generative account valid across
+constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
 
-freely chosen later interventions. The relevant empirical question is whether the statistics of
+requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
 
-earlier outcomes in unselected experiments depend on those later interventions, after accounting for
+constraint by a stable-sign preferred norm,
 
-common causes and ordinary post-selection. Such dependence, if established as a genuine physical
 
-effect rather than a selection artifact, would be the interventionist retrocausal dependence of
 
-§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
+        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P_0(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
 
-across admissible interventions requires separate analysis.
 
 
+with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
 
-A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
+sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
 
-would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
+absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
 
-hole evaporation through ordinary initial-value dynamics would count as a survived risk.
+opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
 
+depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
 
+term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives
 
-12.3 Refuting Observations and Preferred-Frame Tests
+a³P_Xσ̇ = C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+by an integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of
 
+the exact constraint, as in ghost condensation (Arkani-Hamed et al. 2004).
 
 
-Two kinds of observation would count directly against the ontology: a confirmed physically realized
 
-closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
+Theorem 11.4 (Static rate uniformity). Let the σ-sector be shift-symmetric, S_σ = ∫√(−g) P(X, T)
 
-do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
+d⁴x, with T_{μν} depending only on metric and matter fields. Consider a static, asymptotically flat
 
-in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
+configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever it is supported. Then
 
-retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
+∇φ ≡ 0.
 
-standard. Either would contradict the requirement that each present be generated from its past alone
 
-(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
 
-ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
+Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
 
-delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
+make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
 
-among present records, not persisting links across time.
+integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
 
+integrand is non-negative, so ∇φ = 0. □
 
 
-Other observations would change the cost of holding the ontology without deciding it. A physically
 
-preferred global foliation, whether detected as preferred-frame effects or required by an
+Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
 
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
+with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
 
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
+excluded for the entire class.
 
-confirmed to ever deeper levels raises the cost without refuting the view.
 
 
+Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
 
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
+norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
 
-local physics. Because the generative present is defined by cosmological time and introduces no new
+epoch with background norm X_1 is stable only if
 
-field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
 
-For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
 
-produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
+        P_{0}′(X_1) > κ [X⋆(ρ_{max}) − X_1].
 
-timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
 
-and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
 
-spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
+(b) Along the background, the no-ghost condition reads d(X^{1/2}P_{0}′)/dX > −κX^{1/2}. Integrating
 
-Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
+to an earlier epoch with X_2 > X_1 gives
 
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
 
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
 
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
+        P_{0}′(X_2) ≳ κ X⋆(ρ_{max}) (X_1/X_2)^{1/2},
 
-extension of CTGP that would give the generation flow independent dynamics. The two halves of this
 
-claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
 
-it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
+provided X⋆(ρ_{max}) X_1^{1/2} ≫ X_2^{3/2}. (c) The fractional modulation of the σ-sector by density
 
-results above bear on the first half, not the second, and no measurement of local physics could bear
+perturbations δ at the earlier epoch is then bounded by
 
-on the second.
 
 
+        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X_2/X_1)^{1/2}.
 
-12.4 Operational Locatability of the Present
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄_2/ρ_{max})² (ρ̄_2/ρ̄_1); the constants κ, the normalization of
 
+P_0, and ρ_* all cancel. At recombination (ρ̄_2 ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the
 
-The generative present is not a posit beyond the reach of measurement. The universe contains nearly
+epoch at which compact objects first exist (z ≈ 20, ρ̄_2/ρ̄_1 ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸
 
-universal reference structures through which it becomes measurable: the CMB, the most comprehensive
+with ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
 
-cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
+condensed matter). □
 
-redshift and motion across cosmological distances (since reionization carried mainly by neutral
 
-hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
 
-observable. Any observer can determine the cosmic time of their own stage from the local CMB
+Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
 
-temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
+sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
 
-cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
+cosmological signature. □
 
-stage of the cosmic present am I in” therefore has an operational answer, and the correction it
 
-requires can be computed in practice: for SN1987A the difference between the cosmological-time
 
-placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
+Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄_2, the bound relaxes to order
 
-(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
+δ. This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
 
-discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
+epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
 
-their own present real is guaranteed under both readings, since every observation occurs at the
+weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
 
-observer’s stage; it therefore confirms physical instantiation without bearing on ontological
+σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
 
-exclusivity.
 
 
+11.4 Caustics and the Cosmological-Time Completion
 
-12.5 Summary of Empirical Standing
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
 
-Level                 | Claim                                | Empirical status
+Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
 
-----------------------+--------------------------------------+--------------------------------------
+pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
 
-Ontology              | Only the present exists              | Not observable (Proposition 12.1)
+develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
 
+density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
 
+the literature (Babichev and Ramazanov 2017).
 
-Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
 
-                      | the present (entailed by CTGP,       | consistent with current physics
 
-                      | merely permitted by eternalism)      | (§12.2)
+CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
 
+the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
 
+τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
 
-Physical realization  | Generation law, couplings, and       | Ordinary empirical hypotheses;
+(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
 
-                      | signatures of σ                      | density-weighted forms excluded (§11)
+therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
 
+σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
 
+the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
 
-Three outcomes are possible for any physical realization of CTGP. If the added physics fails, as
+of pressureless matter in single-stream regions, not with pressure-supported components or within
 
-density-weighted generation does, that refutes the realization, not the ontology. If the added
+multistream regions.
 
-physics succeeds but is observationally equivalent to its rivals, CTGP is a physically coherent
 
-formulation of presentism without experimental discrimination. If it succeeds and yields
 
-observations its rivals do not naturally reproduce, the support runs along a chain: the observation
+11.5 No Intrinsic Cosmological Axis
 
-supports a physical theory, the theory supports objective becoming, and becoming lends indirect
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-support to presentism. At no step does an observation verify the ontology directly. CTGP does not
 
-seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
 
-objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
+Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic
 
+(l, b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about
 
+370 km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with
 
-12.6 Empirical Standing of Branching
+amplitude A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2020b), roughly 70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of
 
+∇_μσ on the present hypersurface, if such a projection existed.
 
 
-Postulate 6 has no observational consequences of its own. Along any branch domain’s main line the
 
-law of transition events is the single-domain law, and no causal curve connects distinct domains, so
+On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
 
-no record in one domain bears on another (Corollary 17.32). With the branch weights defined below,
+and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
 
-BCTGP and single-domain CTGP assign the same probability to every pattern of records an observer can
+by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
 
-hold (Proposition 17.36), just as presentist and eternalist readings of identical physics do
+generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
 
-(§12.1). The branching thesis is an ontological thesis of the same standing as Layer 2 generally.
+weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
 
+Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
 
+multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
 
-The generative law that supplies branching events is exposed to experiment, and its exposure is
+2008).
 
-shared with single-domain CTGP on the collapse route. Underground searches for collapse-induced
 
-radiation excluded the parameter-free Diósi–Penrose model (Donadi et al. 2021). XENONnT tightened
 
-the limits on continuous spontaneous localization (CSL) by about two orders of magnitude and on the
+CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
 
-Diósi–Penrose model by about a factor of five, reporting that, for the Markovian CSL model, values
+large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
 
-in the originally proposed parameter ranges are excluded for the first time (XENON Collaboration
+framework rather than an omission: the generative present is a geometric structure, and geometry
 
-2026). A further underground analysis reports excluding a generalized Károlyházy model and an
+alone does not single out a spatial direction in a homogeneous, isotropic universe.
 
-associated non-Markovian form of CSL (Bortolotti et al. 2026, not yet peer reviewed), and atom
 
-interferometry continues to tighten CSL limits (Zhu et al. 2026). A 16-microgram mechanical
 
-oscillator has been prepared in a Schrödinger-cat state (Bild et al. 2023), so branching events must
+----------------------------------------------------------------------------------------------------
 
-not destroy superpositions at that scale within the experiment’s timescale. The law of Parts V–X
+12. Empirical Standing of the Ontology
 
-fixes no collapse parameters; these results narrow the region in which a collapse-type generative
+----------------------------------------------------------------------------------------------------
 
-law can operate without excluding the route.
 
 
+This section states precisely what observation can and cannot establish about CTGP’s ontology. The
 
-Three further results bear on the branching framework. The Born rule has been tested directly: a
+results are general: they apply to any presentist reading of physics, not only to CTGP.
 
-triple-slit experiment found no interference beyond that allowed by squared amplitudes (Sinha et al.
 
-2010), which supports the use of Born probabilities as the chances of main-line continuation.
 
-Quantum jumps observed in the laboratory are continuous, coherent processes that can be caught and
+12.1 Observational Equivalence
 
-reversed mid-flight (Minev et al. 2019). This supports CTGP’s gaplessness and fixes where branching
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-is located: at the generative law’s own transition events, not at the observed completion of a jump.
 
-Loophole-free Bell tests (Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015) establish
 
-nonlocal correlations, so a framework that locates events and branching on a global slice rather
+Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
 
-than on purely local structure is not at odds with observation.
+(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
 
+g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
 
+quantity *observable* if it is a function of the physical records present to an observer at the
 
-Probability across domains. Born probabilities are chances of which event continues a domain, and
+stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
 
-branching leaves them unaffected. By themselves they do not say what an observer should expect its
+Then every observable has the same probability distribution under P and under E, and no experiment
 
-records to show. Corollary 17.32 concerns a domain’s main line after a given stage, but the records
+can discriminate between them.
 
-held in a domain also reflect every founding event in its lineage, and Postulate 6 realizes each
 
-admissible sequence of transition events in exactly one domain (Proposition 17.34). Proportions by
 
-count therefore depart from the Born rule: after many repetitions of an experiment whose two
+Proof. An observation is a physical process, and its outcome is a function of the records present at
 
-outcomes have probabilities 0.9 and 0.1, nearly all domains, counted one by one, record relative
+the stage where it occurs. Both readings assign the same admissible histories and the same measure
 
-frequencies near one half (Proposition 17.37). Everettian quantum mechanics can set the analogous
+μ, and hence the same distribution of present records at every stage, so each observable has the
 
-problem aside, because decoherence supplies no exact count of branches (Wallace 2012). Branch
+same distribution — the pushforward of μ — under both. □
 
-domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
 
-BCTGP must say why it does not govern expectation.
 
+Remark (what is observed). Every observation available to an observer is an observation of present
 
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
 
-BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
+information about an earlier state, but information about another time is not the existence of that
 
-sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
 
-domains present at any stage sum to one, and at every branching the weights of the successor domains
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
 
-sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
+existing past state is not there to be observed; the notion of observing one is incoherent within
 
-weight, not by count:
+the ontology. The same holds for the future, which a present observer can predict or represent but
 
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
 
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
 
-Weight Principle. A version’s credence that its domain’s lineage history has a given property,
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
 
-conditional on its records, equals the weight of the domains whose lineage histories are compatible
+records present there. Neither ontology allows an observer to observe another time as present. They
 
-with those records and have that property, divided by the weight of all domains whose lineage
+differ only over whether the unobserved earlier events exist, and present records — the same under
 
-histories are compatible with those records.
+both — cannot decide that. A theory that did allow observation of another time as present would be
 
+different physics, with different records, and would fall under §§12.2–12.3 rather than under this
 
+proposition.
 
-The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
 
-does for chance within a single history: it is a norm connecting chance to credence, adopted rather
 
-than derived from the dynamics. Three features favor weight over count. First, weight is defined for
+Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
 
-every admissible generative law, including instruments with countably infinite outcome sets
+the realized history as one member of the ensemble, weighted by μ; P represents it as generated
 
-(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
+stage by stage with the same transition probabilities. The observable statistics coincide.
+
+
+
+Remark (scope). The proposition assumes that every observation, including an observer’s reports
+
+about experience, is a physical record. First-person temporal phenomenology is not observable in
+
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
+
+Principle (§4.5), not as experimental evidence.
+
+
+
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
+
+bearing on it must come either from constraints the ontology places on which physics is possible
+
+(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
+
+indirectly on the ontology.
+
+
+
+12.2 The Generability Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
+
+the same demands on what that content can be. If only the present exists, each new state must be
+
+producible from the current one alone: the fundamental dynamics must admit a generative initial-
+
+value formulation relative to the existing present, with no dependence on future boundary data and
+
+no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
+
+such requirement. A block universe can contain initial-value laws, but it can equally contain laws

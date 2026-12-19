@@ -1,6 +1,12 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 03 of 64 (1,790 words)
+Part 03 of 66 (1,798 words)
+
+3.2 Flow, Asymmetry, and the Generated Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 CTGP's generative ontology provides the required apparatus. Reality advances as a continuously
 
@@ -212,19 +218,19 @@ possessing no ontological existence, and this is a difference in what exists, no
 
 
 
-[FIGURE: Figure 1]
+[FIGURE: Figure 1] Figure 1. Ontological structure of the block universe (eternalism) and of CTGP
 
-  Figure 1. Ontological structure of the block universe (eternalism) and of CTGP (generative
+  (generative presentism). In the block universe all slices exist equally and “now” is an indexical
 
-  presentism). In the block universe all slices exist equally and “now” is an indexical with no
+  with no special ontological status. In CTGP the double line marks the active present edge Σ_σ;
 
-  special ontological status. In CTGP the double line marks the active present edge Σ_σ; single
+  single lines mark earlier stages, which belong to the formal history M(σ) but no longer exist; the
 
-  lines mark earlier stages, which belong to the formal history M(σ) but no longer exist; the future
+  future is ungenerated. The two readings agree on every observation (§12.1); they differ in what
 
-  is ungenerated. The two readings agree on every observation (§12.1); they differ in what exists,
+  exists, and presentism additionally requires the laws of nature to be generable from the present
 
-  and presentism additionally requires the laws of nature to be generable from the present (§12.2).
+  (§12.2).
 
 
 

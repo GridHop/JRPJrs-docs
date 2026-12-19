@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 04 of 64 (1,795 words)
+Part 04 of 66 (1,795 words)
 
 structure and the phenomenological constraint — to prefer its generative reading over the static
 
@@ -248,15 +248,15 @@ beyond what is already present in standard cosmology.
 
 Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
 
-cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and ρ_c := T_{μν}
+cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and
 
-u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is the family of
+ρ_c := T_{μν} u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is
 
-worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the maximizing
+the family of worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the
 
-geodesics that define cosmological time (§6.3). It is not used to define co-presence, and no
+maximizing geodesics that define cosmological time (§6.3). It is not used to define co-presence, and
 
-postulate requires a physical system to belong to it in order to occupy a generative stage. The
+no postulate requires a physical system to belong to it in order to occupy a generative stage. The
 
 distinction is developed in §9.4.1. Throughout, “frame” means a reference frame: a standard relative
 

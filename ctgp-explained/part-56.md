@@ -1,431 +1,367 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 64 (1,788 words)
+Part 56 of 66 (1,790 words)
 
-permit. Differently constituted systems therefore differ in their participatory capacities — in what
+Theorem B.1 (Hawking–King–McCarthy, 1976). In suitably well-behaved relativistic spacetimes, the
 
-they can receive, register, and enter into — and their experiential ranges, including the scope,
+chronological relation I^+(p) — the set of events reachable from p by future-directed timelike
 
-integration, persistence, and contents of awareness, are correspondingly not identical. These
+curves — determines the conformal structure of the spacetime metric. The topology and light-cone
 
-constraints are specifiable in physical terms, whereas experiential range is not; the former
+structure can be reconstructed uniquely up to an overall conformal factor from knowledge of the
 
-constrains the latter without determining or revealing it. The criterion asserts the non-identity of
+chronological order alone.
 
-ranges; it does not specify the content of any range, and it does not hold that experience is
 
-available only to non-digital substrates. The third concerns realization: within a shared
 
-experiential category, each experiencer instantiates that experience in a way particular to itself —
+Theorem B.2 (Malament, 1977). The causal ordering relation alone suffices to determine the conformal
 
-a point holding between any two experiencers and implying nothing about substrate in particular.
+metric structure of relativistic spacetime under mild conditions. Temporal precedence is not a
 
+coordinate convention but a geometric fact encoded in causal relations.
 
 
-D.5 Substrate-Sensitivity and the Mapping Problem
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Theorem B.3 (Geroch, 1970). In a globally hyperbolic spacetime there exists a continuous time
 
+function — a function that strictly increases along every future-directed causal curve. Moreover,
 
+M ≅ ℝ × Σ, where each slice is a Cauchy hypersurface. This splitting is not imposed but follows from
 
-CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
+the causal structure.
 
-necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
 
-substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
 
-and causally continues information — shape the character of experience. This is the mapping problem,
+Theorem B.4 (Bernal and Sánchez, 2003, 2005). In any globally hyperbolic spacetime, there exists a
 
-explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
+smooth temporal function whose gradient is everywhere timelike and whose level sets are smooth
 
-instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
+spacelike Cauchy hypersurfaces. Any Geroch splitting can be refined to a smooth one. Moreover, any
 
-quale mapping. That mapping requires additional theoretical work.
+two smooth Cauchy foliations can be smoothly deformed into each other.
 
 
 
-Three bridge principle options are available:
+B.2 Application to CTGP
 
+~~~~~~~~~~~~~~~~~~~~~~~
 
 
-• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
 
-  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
+These theorems guarantee that the mathematical structure CTGP requires — a global foliation by
 
-  CTGP's temporal ontology.
+present hypersurfaces Σ_σ with σ increasing causally — exists in any globally hyperbolic spacetime.
 
-• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
+This is not an additional CTGP postulate but a consequence of GR’s causal structure under physically
 
-  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
+reasonable assumptions. Standard interpretations treat the entire product manifold ℝ × Σ as
 
-  successor theory provides the specific mapping.
+ontologically complete. CTGP instead interprets the parameter labeling the slices as indexing the
 
-• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
+progressive generation of spacetime structure: at stage σ, only the present slice exists; the
 
-  present-slice structure constrains — into macro-experiential properties. CTGP's physically
+hypersurfaces in its past belong to the formal history M(σ), and the future hypersurfaces Σ_{σ′>σ},
 
-  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
+while mathematically definable within the full spacetime manifold, are not part of the generated
 
-  roles.
+domain.
 
 
 
-CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
+The freedom to choose among smooth temporal foliations corresponds to the freedom to pick different
 
-mapping from the intrinsic properties of causally continuous, classicalized physical processes at
+smooth temporal functions. CTGP resolves this ambiguity with cosmological time: among all time
 
-Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
+functions, it is singled out by maximal elapsed proper time, and in cosmology it coincides with the
 
-question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
+matter rest frame. The logical priority is clear: causal geometry (Theorems B.1–B.4) precedes
 
-and protopanpsychist composition — the framework constrains but does not decide between them.
+cosmological time (Theorem 17.4), which precedes the labeling convention σ = F(τ). σ is not a novel
 
+object introduced by CTGP; it is a distinguished time function that general relativity already
 
+provides.
 
-D.6 The Remaining Mapping Problem
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+----------------------------------------------------------------------------------------------------
 
+Appendix C. Vulnerability Assessment
 
-CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
+----------------------------------------------------------------------------------------------------
 
-experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
 
-the first but leaves the second partially open.
 
+The three principal vulnerabilities of CTGP concern foliation dependence, underdetermination with
 
+respect to eternalism, and the use of a preferred cosmological frame. The responses to each are
 
-The framework establishes that qualia occur only in ongoing, causally continuous physical processes
+developed in the main text (§§6.10, 11.4, 12, 9.3.1); this appendix records the residual assessment.
 
-located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
 
-(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
 
-not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
+After these responses, the residual severity of each vulnerability is as follows. The foliation
 
-why a given neural pattern corresponds to the experience of red rather than blue).
+criticism is answered: the present is geometrically unique wherever cosmological time is regular,
 
+aligned with matter in cosmology, and globally defined through structure formation; the open cases
 
+are past-eternal, cyclic, and emergent cosmologies and non-uniform bounces, with single uniform
 
-D.6.1 Scope of the Mapping Claim
+bounces covered by §6.10.1. The underdetermination criticism is correct and is accepted in its
 
+precise form: the ontology is observationally equivalent to eternalism for fixed physics, and its
 
+empirical exposure is structural rather than observational (§12). The preferred-frame criticism is
 
-CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
+answered in its usual form, since cosmology already employs the same frame and CTGP predicts no
 
-problem. Its contribution is more limited.
+local preferred-frame effects.
 
 
 
-The framework proposes:
+The deep philosophical challenge that remains is whether a generative ontology is more than an
 
+interpretive preference. That question cannot be settled by formal argument or by measurement alone;
 
+it belongs to the broader debate over scientific realism, underdetermination, and inference to the
 
-    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
+best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
 
+precisely, to show which physical realizations of it are consistent, and to identify the structural
 
+commitment through which the ontology remains exposed to evidence.
 
-    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
 
-    continuity, and classicalized dynamics);
 
+----------------------------------------------------------------------------------------------------
 
+Appendix D. CTGP and Conscious Experience
 
-    (c) constraints on acceptable bridge theories.
+----------------------------------------------------------------------------------------------------
 
 
 
-The framework does not derive a unique mapping from physical states to phenomenal states. Such a
+The relationship between CTGP's temporal ontology and the philosophy of mind is among the
 
-mapping would require additional psychophysical principles beyond those supplied by the current CTGP
+framework's most distinctive contributions. This appendix develops the connection systematically.
 
-formalism.
 
 
+Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
 
-Consequently, CTGP should be understood as providing an ontological framework within which a
+separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
 
-consciousness theory might operate, rather than as a complete theory of consciousness itself.
+the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
 
+is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
 
+physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
 
-D.7 Empirical Implications
+ontology into the domain of mind and experience. This extension is motivated by the core theory —
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
 
+prerequisite for accepting the core framework. Readers primarily interested in the physics case may
 
+treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
 
-CTGP's account of qualia generates several empirical implications, distinguishing it from purely
+formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
 
-abstract philosophy-of-mind positions:
+(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
 
+of the core theory. The discussion of conscious temporal experience throughout this appendix is
 
+intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
 
-• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
+it. This scope restriction applies to the qualia material collected here and not to the explanatory
 
-  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are
+arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
 
-  incompatible with CTGP's classicalization requirement.
+and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
 
-• Substrate signatures: if the physically instantiated criterion is correct, there should in
+are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
 
-  principle be signatures distinguishing genuinely qualia-capable processes from digital
+they stand or fall independently of anything in this appendix.
 
-  simulations, even when they are functionally equivalent. Identifying such signatures is a research
 
-  program, not a settled result.
 
-• Memory as re-instantiation: CTGP suggests that memory recovery is best understood as re-
+D.1 Qualia Ontology: Locus on Σσ
 
-  instantiation of patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-  empirical finding of memory reconsolidation — the fact that recalled memories are transiently
 
-  labile and can be modified by conditions at the time of recall.
 
+CTGP locates qualia — the intrinsic, subjective character of experience — on the present
 
+hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
 
-D.8 Pause Argument and Process Continuity
+would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
+
+qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
+
+localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
+
+physically instantiated, as all known biological experiences are, and it neither presupposes nor
+
+rules out nonphysical forms of consciousness. The key ontological theses are:
+
+
+
+• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
+
+  actively unfolding at the present edge of M(σ).
+
+• Past brain states belong to the formal history M(σ). They were fully real when present, and their
+
+  consequences persist as causal records in present neural structure, but they do not persist as
+
+  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
+
+  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
+
+  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
+
+  occurred does not depend on any record of them surviving (§5.2.1).
+
+• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+
+  represents the past. This maps onto empirical findings about memory reconsolidation.
+
+
+
+Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+
+state is the one being experienced rather than another or all of them at once. Posed as a request
+
+for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
+
+is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+
+Assigning experiences to temporal parts establishes that each part has its experience; it is less
+
+clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+
+going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
+
+additional ontological fact: only the generatively active state is presently real and presently
+
+undergoing physical realization. Earlier states were experienced when they were present and are not
+
+experienced now, because they no longer exist; later states are not yet experienced, because they
+
+have not been generated.
+
+
+
+CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
+
+grained experience. Because many internal processes leave limited or non-redundant causal traces,
+
+the detailed structure of subjective experience is often underdetermined by publicly accessible
+
+data. This follows directly from the limited persistence and recoverability of causal encodings,
+
+rather than from any non-physical property of consciousness.
+
+
+
+D.2 Classicalization as the Bridge Mechanism
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+
+proposes classicalization — the combination of decoherence, amplification, and causal continuity —
+
+as the physical bridge from microphysics to determinate experience. The mechanism works in three
+
+stages:
+
+
+
+First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
+
+effective classicality at the scale of neural dynamics. Second, amplification through biological
+
+signal cascades converts microscopic state distinctions into macroscopic, causally potent
+
+differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
+
+deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
+
+continuous causal history, not isolated events.
+
+
+
+These three stages together produce the physical conditions under which determinate experiential
+
+states are possible. CTGP does not claim that classicalization provides an account of why there is
+
+experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
+
+architecture necessary for the qualia-capable processes that CTGP posits.
+
+
+
+D.3 Necessary Conditions for Qualia on Σσ
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-A system whose physical processes are intermittently halted and resumed may report uninterrupted
+CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
 
-subjective continuity. From its internal perspective the process may appear continuous even though
+vehicle of qualia:
 
-the underlying physical process is discontinuous. This suggests that experienced continuity does not
 
-strictly track uninterrupted physical process continuity.
 
+• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
 
+  negligible at the relevant scale.
 
-Within CTGP, this distinction is taken to support the view that the physical instantiation of
+• Organized integration: the process must integrate information across multiple degrees of freedom
 
-processes—rather than their abstract functional structure alone—plays a role in determining whether
+  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
 
-experience occurs. The framework does not claim that all paused systems lack experience; instead,
+  below.)
 
-the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
+• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
 
-nature of a process’s physical unfolding, including its causal continuity, may be relevant to
+  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
 
-whether it is associated with experience.
+• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
 
+  not the structure that a description or simulation represents. This condition excludes represented
 
+  structure as a locus of experience; it does not by itself exclude any physical system, including
 
-D.9 Process Continuity vs. Experienced Continuity
+  the physical system carrying out a simulation. See §D.4.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+D.4 Domain-Relative Instantiation Criterion
 
-This section contrasts process continuity with experienced continuity. A thought experiment in which
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
 
-guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
 
-arise from representational mechanisms even when physical becoming is intermittent.
+D.4.1 Operational Clarification of the Physically Instantiated Criterion
 
 
 
-CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
+The physically instantiated criterion should not be interpreted as a presently established empirical
 
-present edge Σ_σ—may be required for processes to be associated with experience. This argument does
+discriminator between conscious and non-conscious systems. Rather, it functions as a research
 
-not prove that paused systems lack experience; rather, it underscores the open question of how the
+hypothesis concerning the relationship between phenomenal experience and physical realization.
 
-continuity of physical processes relates to phenomenal experience.
 
 
+Formally, CTGP distinguishes three claims:
 
-----------------------------------------------------------------------------------------------------
 
-Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
-
-----------------------------------------------------------------------------------------------------
-
-
-
-SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
-
-Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
-
-is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
-
-block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
-
-law be generable from the present (§12.2). The role of the supernova here is narrower and still
-
-worth filling: it shows that CTGP’s account of access to the past — never retrieval, only
-
-inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.
-
-
-
-E.1 Distant Is Not the Same as Spacelike
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This distinction is stated first, because every confusion about the case descends from conflating
-
-the two. The interval between two events is not classified by spatial distance alone. A signal that
-
-crosses between them disqualifies the pair from being spacelike, however far apart they are.
-
-
-
-Pair of events                  | Interval                        | Significance for CTGP
-
---------------------------------+---------------------------------+---------------------------------
-
-Collapse → photon detection     | Null                            | Ordinary causal propagation
-
-(1987)                          |                                 |
-
-
-
-Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
-
-                                | (ultrarelativistic; strictly    |
-
-                                | timelike, since neutrinos are   |
-
-                                | massive)                        |
-
-
-
-Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
-
-Earth-state                     |                                 | “contemporaneous”
-
-
-
-1987 detection → Earth now      | Timelike                        | Ordinary causal succession
-
-
-
-Table E.1. Interval classification of the event pairs relevant to SN1987A.
-
-
-
-The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
-
-inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
-
-simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
-
-with us; §E.5 concerns that pair alone.
-
-
-
-E.2 The Event in CTGP’s Tenses
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
-
-collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
-
-hours.
-
-
-
-The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
-
-core immediately and escaped; the shock required additional hours to traverse the envelope and break
-
-out of the photosphere. Both messengers then crossed 168,000 years of intervening space at, or
-
-indistinguishably near, the speed of light. Nothing outran anything. Under CTGP the correct tensed
-
-description is as follows.
-
-
-
-• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
-
-• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
-
-  field configurations, in unbroken causal continuity.
-
-• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
-
-  present-state field whose organization is a lawful transformation of the organization the source
-
-  had when the source was present.
-
-• There is no retrieval across time. There is only inheritance within the present.
-
-
-
-None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
-
-state → radiation state → later radiation state → detector state relates two adjacent stages, and at
-
-every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
-
-point does a photon carry a preserved fragment of the source stage forward as an existing past
-
-object.
-
-
-
-E.3 The Event’s Reality Did Not Depend on Being Observed
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The independence of the event from its observation is CTGP-consistent: the collapse was a generative
-
-stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
-
-channels, emitted under different source conditions, arrived in the order and with the separation
-
-that source physics dictates. An observation-constituted event would owe no such debt to stellar-
-
-interior physics that had, on that view, never occurred.
-
-
-
-The claim that distant events are not real until observed is not a position any serious
-
-interpretation holds, and refuting it carries little weight. The live alternatives to CTGP are
-
-eternalism and the growing block, neither of which this argument touches.
-
-
-
-E.4 What “Cosmic Receipts” May and May Not Mean
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
-
-repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
-
-
-
-Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
-
-organization whose structure is a lawful transformation of an earlier organization that no longer
-
-exists. Some consequences stay organized as records; others become distributed and effectively
-
-unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
-
-
-
-Stated carefully, the metaphor says this: the present carries forward organized consequences from
-
-which earlier stages can be reconstructed, because the transformations were lawful and partially

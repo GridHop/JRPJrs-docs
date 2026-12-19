@@ -1,6 +1,22 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 17 (1,785 words)
+Part 05 of 17 (1,784 words)
+
+Attention can be drawn to signals that never reach awareness, a point accepted even by researchers
+
+who dispute how fully the two processes can be separated (Koch & Tsuchiya, 2007; Cohen et al.,
+
+2012). Awareness usually results from attention. Whether awareness can occur without any attention
+
+at all remains disputed; the chain does not depend on the answer.
+
+
+
+6. Focused registering, observing, and recognition
+
+
+
+Observing is directed awareness: awareness turned toward something. Once awareness is directed,
 
 focus sharpens further registering of that source, picking up finer detail and fainter signals, and
 
@@ -224,23 +240,31 @@ formulated it as the law of specific nerve energies.
 
 
 
-The word "experience" has two senses, and the chain keeps them apart. In the broad sense, whatever a
+Undergoing and experiencing are different, and the chain keeps them apart. A system undergoes
 
-system undergoes is experienced by it, whether or not it is aware of it: every act of interpreting
+whatever happens to it or occurs within it, whether or not it is aware of it: every act of
 
-is undergone, as is a surgery performed under general anesthesia. In the narrower sense, subjective
+interpreting is undergone, as is a surgery performed under general anesthesia, and a rock undergoes
 
-experience arises when interpreting registers with awareness. A signal from the ear that is
+erosion. Experience is narrower: subjective experience arises when interpreting registers with
 
-received, processed, matched, and registered with awareness is heard. Much interpreting never
+awareness. A signal from the ear that is received, processed, matched, and registered with awareness
 
-reaches awareness: signals from pressure sensors in the arteries are continually received and
+is heard. Much interpreting never reaches awareness: signals from pressure sensors in the arteries
 
-interpreted by the brainstem, which adjusts the heart rate accordingly, without ever being
+are continually received and interpreted by the brainstem, which adjusts the heart rate accordingly,
 
-subjectively experienced. Every subjective experience of a signal therefore comes from the system's
+without ever being subjectively experienced. Every experience is undergone, but not everything
 
-interpreting of it, but not every act of interpreting is subjectively experienced.
+undergone is experienced, and experiencing something is not the same as undergoing it: a burn is
+
+undergone whether or not it is felt, and when it is felt, the feeling is something further that the
+
+burn gives rise to, as a signal is not the experience it gives rise to. Every subjective experience
+
+of a signal therefore comes from the system's interpreting of it, but not every act of interpreting
+
+is subjectively experienced.
 
 
 
@@ -280,15 +304,15 @@ corresponds to anything outside the system.
 
 
 
-Because pattern processing and pattern matching do not require awareness, what reaches awareness
+Because pattern processing and pattern matching do not require awareness, what reaches awareness has
 
-has usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems
+usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems simply
 
-simply to be heard, already meaningful, rather than assembled; the assembling took place below
+to be heard, already meaningful, rather than assembled; the assembling took place below awareness.
 
-awareness. This is the immediacy of first-person access described in Section 4.4: immediate, but not
+This is the immediacy of first-person awareness described in Section 4.4: immediate, but not a view
 
-a view of the signals themselves.
+of the signals themselves.
 
 
 
@@ -307,23 +331,3 @@ framework.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-Because experience depends both on the signals a system receives and on its interpreting of them, it
-
-can be diminished from either side. The two sources are distinct from each other, and both are
-
-distinct from interpreting that is working normally but does not reach awareness (Section 3.6.1), in
-
-which nothing is diminished.
-
-
-
-On the side of the signals, damage to or defects in a system's sensory components reduce what the
-
-received signals carry, even when the system's interpreting is intact, because interpreting can work
-
-only with what arrives. A cataract clouds the lens of the eye, so the signals the eye sends carry
-
-less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
-
-at its edges; hearing loss removes ranges of frequency; and a complete spinal cord injury stops

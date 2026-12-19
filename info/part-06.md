@@ -1,6 +1,24 @@
 # Info
 
-Part 06 of 24 (1,800 words)
+Part 06 of 25 (1,795 words)
+
+Social survival: Humans are social animals. To live in groups (families, tribes, societies),
+
+explanation becomes hugely practical. Without it, misunderstandings multiply, conflicts escalate,
+
+and cooperation collapses.
+
+
+
+Long-term survival: Complex survival problems (like medicine, agriculture, navigation, technology)
+
+require transferring knowledge. Explanations are what allow knowledge to accumulate instead of being
+
+lost every generation.
+
+
+
+So while explanation isn’t strictly necessary for a lone human to stay alive for a while, it’s
 
 practically required for humanity as a species to thrive, build civilizations, and face large-scale
 
@@ -549,35 +567,5 @@ fog, no hand-waving.
 
 
 I’ll do this in three passes: definition → criteria → application.
-
-
-
-1. A precise, non-ambiguous definition of “system”
-
-
-
-For our purposes (and to avoid equivocation), define a system as:
-
-
-
-A bounded set of distinguishable components whose interactions are organized such that the whole
-
-exhibits stable behaviors or properties not attributable to any single component in isolation.
-
-
-
-This definition has five necessary conditions:
-
-
-
-Multiplicity – more than one component
-
-
-
-Distinguishability – components are not identical or interchangeable in role
-
-
-
-Interaction – components causally affect one another
 
 

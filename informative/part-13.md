@@ -32,19 +32,19 @@ and in a weak gravitational field you get approximately
 
 dτ ≈ dt (1 + Φ/c² − v²/2c²)
 
-where Φ is the gravitational potential, negative inside a well. At present our motion relative to the cosmic background, about 370 km/s, costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year, and the gravitational wells we sit in add more. More generally, if Sₐ is the surface where τ = a, then for any event q with τ(q) ≥ a,
+where Φ is the gravitational potential, negative inside a well. At present our motion relative to the cosmic background, about 370 km/s, costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year, and the gravitational wells we sit in add more. More generally, if S_a is the surface where τ = a, then for any event q with τ(q) ≥ a,
 
-τ(q) = a + d(Sₐ, q)
+τ(q) = a + d(S_a, q)
 
-where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between cosmic times a and b, no clock anywhere can accumulate more than b − a. Measured against cosmological time, clocks that track local time run at or below it and never above. When you compare two such clocks with each other, one can look stretched relative to the other, but against the common time they all sit at or under the same ceiling.
+where d(S_a, q) is the longest proper time along any causal curve from S_a to q. So between cosmic times a and b, no clock anywhere can accumulate more than b − a. Measured against cosmological time, clocks that track local time run at or below it and never above. When you compare two such clocks with each other, one can look stretched relative to the other, but against the common time they all sit at or under the same ceiling.
 
 Here's a way to picture it. In a universe with a Big Bang, imagine indestructible clocks started there and carried along every possible path, so there's one at every location and none ever stops. When you look at them, they disagree, because they've moved differently and sat in different gravitational wells. Now pick any event, look at all the clocks that could have gotten there, and take the one showing the most elapsed time. That reading is τ at that event. And that top reading is actually achieved, not just approached: when cosmological time is regular, a theorem guarantees a freely falling path from the initial singularity to every event that realizes the maximum. The clocks that come out on top are the ones that never fought the expansion and just rode along with it: the comoving ones. What makes their time common is that, in a homogeneous universe, all the comoving clocks read the same at the same cosmic moment everywhere, without anyone ever synchronizing them. They agree because they all started at the same beginning and the universe has been the same everywhere on average ever since. Every other clock reads less than that common value. So the "oldest clock" reading isn't any one clock's private time. It's the ceiling all of them share, and every clock's shortfall is measured against it.
 
 This isn't just a thought experiment, because the universe gives us something very close to that common clock: the cosmic microwave background. It's the light left over from when the universe became transparent, about 380,000 years after the Big Bang, and it fills every location. It lines up with cosmological time in three ways.
 
-First, it's the same in every direction to about one part in 100,000 once you take out the effect of our own motion, and its spectrum is the most perfect blackbody ever measured in nature. COBE's FIRAS instrument found deviations below about 50 parts per million of the peak, with a temperature today of T₀ = 2.72548 ± 0.00057 K. A blackbody that clean means the radiation was once in thermal equilibrium throughout the region we can see, which is the common hot early phase that the comoving clocks share. Uniformity that good is also what makes the idealized FLRW picture a good approximation to our universe, and that picture is where cosmological time coincides with the proper time of comoving clocks.
+First, it's the same in every direction to about one part in 100,000 once you take out the effect of our own motion, and its spectrum is the most perfect blackbody ever measured in nature. COBE's FIRAS instrument found deviations below about 50 parts per million of the peak, with a temperature today of T_0 = 2.72548 ± 0.00057 K. A blackbody that clean means the radiation was once in thermal equilibrium throughout the region we can see, which is the common hot early phase that the comoving clocks share. Uniformity that good is also what makes the idealized FLRW picture a good approximation to our universe, and that picture is where cosmological time coincides with the proper time of comoving clocks.
 
 Second, the temperature works as a clock. As the universe expands, the radiation cools as T ∝ 1/a(t), so at redshift z it should be
 
-T(z) = T₀ (1 + z)
+T(z) = T_0 (1 + z)
 

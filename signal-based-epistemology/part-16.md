@@ -1,6 +1,224 @@
 # Signal-Based Epistemology — Explained
 
-Part 16 of 17 (1,798 words)
+Part 16 of 17 (1,795 words)
+
+    part of the emotion. What distinguishes a structured emotion from raw affect is therefore not
+
+    whether the body takes part, since it takes part in both, but whether the individual's own
+
+    evaluation, intended or not, gives rise to it.
+
+
+
+    Chills while listening to music show both sides at once. In a study of intensely pleasurable
+
+    responses to music, each participant brought music that reliably gave them chills. Reports of
+
+    chills were accompanied by changes in heart rate, muscle activity, and breathing, and as the
+
+    chills grew more intense, activity rose and fell in brain regions involved in reward, emotion,
+
+    and arousal. One participant's chill-inducing music served as another participant's control
+
+    music (Blood & Zatorre, 2001). The same sounds brought chills to one listener and not to
+
+    another, so the response depended on the listener and not on the signal alone, as it does when
+
+    an emotion arises from the listener's own evaluation of what is heard.
+
+
+
+X.4.2 Desires
+
+
+
+    Desires are generated motivational states arising from evaluative processing of possible states
+
+    relative to internal conditions, goals, needs, or preferences.
+
+
+
+    Signals may indicate possible outcomes (e.g., food, comfort, status, safety), but desire emerges
+
+    when the individual evaluates those outcomes as preferable or needed.
+
+
+
+    Thus:
+
+
+
+    Signals do not contain desire; they trigger interpretive processing through which desire is
+
+    generated.
+
+
+
+    Desires are formed in the same way as structured emotions. The individual does not choose a
+
+    desire, and does not infer from signals that they have one; it arises, unintentionally, from the
+
+    individual's own evaluation of something as wanted or needed, an evaluation that requires
+
+    attention but not intention (Section X.3). Desires can also include bodily changes that the
+
+    individual registers as signals, as when the smell of food brings on salivation along with the
+
+    wanting.
+
+
+
+    What distinguishes a desire from an emotion is its direction. An emotion is a reaction to the
+
+    evaluated significance of something, whether present, remembered, or imagined. A desire is
+
+    directed toward a state that does not yet obtain, or one that the individual wants to keep, and
+
+    it can be satisfied or frustrated, which an emotion cannot. The two often occur together: a
+
+    frustrated desire can give rise to disappointment or anger, and a fulfilled one to relief or
+
+    joy, while an emotion such as fear can give rise to a desire to escape.
+
+
+
+    A desire also differs from an intention. It involves no commitment: a desire can persist without
+
+    being acted on, and desires can conflict with one another. Selecting among possibilities and
+
+    committing to a course of action is what forms an intention (Section X.4.3).
+
+
+
+    Raw urges, such as hunger or thirst, stand to desires as raw affect stands to structured
+
+    emotions. An urge can arise from bodily signals without any evaluation; a desire for some
+
+    particular thing arises when the individual evaluates it as wanted or needed.
+
+
+
+X.4.3 Intentions
+
+
+
+    Intentions are generated action-directing states arising from selection among interpreted
+
+    possibilities.
+
+
+
+    Signals and internal representations may present possible courses of action, but intention forms
+
+    when the individual:
+
+
+
+    evaluates alternatives,
+
+
+
+    selects among them, and
+
+
+
+    commits to a course of action.
+
+
+
+    Thus:
+
+
+
+    Intention is not received from input but generated as the outcome of decision-forming processes.
+
+
+
+    Nor is intention inferred by the individual who forms it. The individual does not first come to
+
+    have an intention and then work out from signals what they intend: evaluating, selecting, and
+
+    committing are the forming of the intention, and whatever awareness the individual has of their
+
+    intention comes with that forming. Inference can enter as one ingredient, as when the likely
+
+    consequences of an alternative are worked out, but what is inferred then concerns the
+
+    alternatives, not the intention itself.
+
+
+
+Prior to the full articulation of a thought, the individual may have anticipatory awareness of an
+
+intended conceptual target. This anticipatory awareness is not merely passive recognition, but an
+
+active generative state that contributes to the production of internal guiding signals, which in
+
+turn structure and direct the emergence of the fuller thought-content.
+
+
+
+Predictive and self-organizing mechanisms may explain how parts of thought are processed and
+
+formally assembled, but they may not by themselves fully explain the origin of the emergent self-
+
+generated directive component(s) that help(s) determine what is being articulated or aimed toward.
+
+Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
+
+remain incomplete; however, regarding the origin of such directive components, that incompleteness
+
+does not by itself constitute evidence of irreducible self-causation.
+
+
+
+X.4.4 Beliefs
+
+
+
+    Beliefs are generated representational states formed through interpretation and inference over
+
+    signals.
+
+
+
+    Beliefs are not directly transmitted from reality; rather, they arise when the individual
+
+    organizes interpreted information into representational commitments constrained by:
+
+
+
+    coherence with prior beliefs,
+
+
+
+    explanatory integration,
+
+
+
+    predictive reliability,
+
+
+
+    perceived evidential support.
+
+
+
+    Thus:
+
+
+
+    Belief formation is constructive rather than passively receptive.
+
+
+
+    Reaching a new conclusion requires that whatever brings the conclusion about come before it: the
+
+    evaluating or reasoning that produces a conclusion must be under way before the conclusion
+
+    exists, and a conclusion present before any evaluating or reasoning bore on it would be held,
+
+    not reached. Held conclusions have origins too, such as a statement taken in, a suggestion, or
 
     an expectation built in from infancy; a held conclusion with no origin at all has never been
 
@@ -378,7 +596,9 @@ X.6 Implications
 
 
 
-    Access to internal states remains mediated and interpretive rather than perfectly transparent.
+    Knowledge of internal states, one's own or another's, remains mediated and interpretive rather
+
+    than perfectly transparent.
 
 
 
@@ -451,235 +671,3 @@ Blakemore, S.-J., Wolpert, D. M., & Frith, C. D. (1998). Central cancellation of
     tickle sensation. Nature Neuroscience, 1(7), 635–640.
 
 
-
-Blood, A. J., & Zatorre, R. J. (2001). Intensely pleasurable responses to music correlate with
-
-    activity in brain regions implicated in reward and emotion. Proceedings of the National Academy
-
-    of Sciences, 98(20), 11818–11823.
-
-
-
-Cohen, M. A., Cavanagh, P., Chun, M. M., & Nakayama, K. (2012). The attentional requirements of
-
-    consciousness. Trends in Cognitive Sciences, 16(8), 411–417.
-
-
-
-Conway, A. R. A., Cowan, N., & Bunting, M. F. (2001). The cocktail party phenomenon revisited: The
-
-    importance of working memory capacity. Psychonomic Bulletin & Review, 8(2), 331–335.
-
-
-
-Craig, A. D. (2002). How do you feel? Interoception: The sense of the physiological condition of the
-
-    body. Nature Reviews Neuroscience, 3(8), 655–666.
-
-
-
-DeCasper, A. J., & Fifer, W. P. (1980). Of human bonding: Newborns prefer their mothers' voices.
-
-    Science, 208(4448), 1174–1176.
-
-
-
-Desimone, R., & Duncan, J. (1995). Neural mechanisms of selective visual attention. Annual Review of
-
-    Neuroscience, 18, 193–222.
-
-
-
-Desmurget, M., Reilly, K. T., Richard, N., Szathmari, A., Mottolese, C., & Sirigu, A. (2009).
-
-    Movement intention after parietal cortex stimulation in humans. Science, 324(5928), 811–813.
-
-
-
-Dijkstra, N., & Fleming, S. M. (2023). Subjective signal strength distinguishes reality from
-
-    imagination. Nature Communications, 14, 1627.
-
-
-
-Dijkstra, N., von Rein, T., Kok, P., & Fleming, S. M. (2025). A neural basis for distinguishing
-
-    imagination from reality. Neuron, 113(15), 2536–2542.
-
-
-
-Flesher, S. N., Collinger, J. L., Foldes, S. T., Weiss, J. M., Downey, J. E., Tyler-Kabara, E. C.,
-
-    Bensmaia, S. J., Schwartz, A. B., Boninger, M. L., & Gaunt, R. A. (2016). Intracortical
-
-    microstimulation of human somatosensory cortex. Science Translational Medicine, 8(361),
-
-    361ra141.
-
-
-
-Fried, I., Wilson, C. L., MacDonald, K. A., & Behnke, E. J. (1998). Electric current stimulates
-
-    laughter. Nature, 391(6668), 650.
-
-
-
-Frith, C. D., Blakemore, S.-J., & Wolpert, D. M. (2000). Abnormalities in the awareness and control
-
-    of action. Philosophical Transactions of the Royal Society B: Biological Sciences, 355(1404),
-
-    1771–1788.
-
-
-
-Ganis, G., Rosenfeld, J. P., Meixner, J., Kievit, R. A., & Schendan, H. E. (2011). Lying in the
-
-    scanner: Covert countermeasures disrupt deception detection by functional magnetic resonance
-
-    imaging. NeuroImage, 55(1), 312–319.
-
-
-
-Guyenet, P. G., & Bayliss, D. A. (2015). Neural control of breathing and CO2 homeostasis. Neuron,
-
-    87(5), 946–961.
-
-
-
-Johnson, M. H., Dziurawiec, S., Ellis, H., & Morton, J. (1991). Newborns' preferential tracking of
-
-    face-like stimuli and its subsequent decline. Cognition, 40(1–2), 1–19.
-
-
-
-Johnson, M. K., & Raye, C. L. (1981). Reality monitoring. Psychological Review, 88(1), 67–85.
-
-
-
-Koch, C., & Tsuchiya, N. (2007). Attention and consciousness: Two distinct brain processes. Trends
-
-    in Cognitive Sciences, 11(1), 16–22.
-
-
-
-Kumar, P., & Prabhakar, N. R. (2012). Peripheral chemoreceptors: Function and plasticity of the
-
-    carotid body. Comprehensive Physiology, 2(1), 141–219.
-
-
-
-Laureys, S., Pellas, F., Van Eeckhout, P., Ghorbel, S., Schnakers, C., Perrin, F., Berré, J.,
-
-    Faymonville, M.-E., Pantke, K.-H., Damas, F., Lamy, M., Moonen, G., & Goldman, S. (2005). The
-
-    locked-in syndrome: What is it like to be conscious but paralyzed and voiceless? Progress in
-
-    Brain Research, 150, 495–511.
-
-
-
-Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals,
-
-    25(12), 720–725.
-
-
-
-Moray, N. (1959). Attention in dichotic listening: Affective cues and the influence of instructions.
-
-    Quarterly Journal of Experimental Psychology, 11(1), 56–60.
-
-
-
-Nader, K., Schafe, G. E., & LeDoux, J. E. (2000). Fear memories require protein synthesis in the
-
-    amygdala for reconsolidation after retrieval. Nature, 406(6797), 722–726.
-
-
-
-Owen, A. M., Coleman, M. R., Boly, M., Davis, M. H., Laureys, S., & Pickard, J. D. (2006). Detecting
-
-    awareness in the vegetative state. Science, 313(5792), 1402.
-
-
-
-Putnam, H. (1981). Reason, truth and history. Cambridge University Press.
-
-
-
-Ramirez, S., Liu, X., Lin, P.-A., Suh, J., Pignatelli, M., Redondo, R. L., Ryan, T. J., & Tonegawa,
-
-    S. (2013). Creating a false memory in the hippocampus. Science, 341(6144), 387–391.
-
-
-
-Rao-Ruiz, P., Visser, E., Mitrić, M., Smit, A. B., & van den Oever, M. C. (2021). A synaptic
-
-    framework for the persistence of memory engrams. Frontiers in Synaptic Neuroscience, 13, 661476.
-
-
-
-Rissman, J., Greely, H. T., & Wagner, A. D. (2010). Detecting individual memories through the neural
-
-    decoding of memory states and past experience. Proceedings of the National Academy of Sciences,
-
-    107(21), 9849–9854.
-
-
-
-Rule, M. E., O'Leary, T., & Harvey, C. D. (2019). Causes and consequences of representational drift.
-
-    Current Opinion in Neurobiology, 58, 141–147.
-
-
-
-Schmitt, J. J., Janszky, J., Woermann, F., Tuxhorn, I., & Ebner, A. (2006). Laughter and the mesial
-
-    and lateral premotor cortex. Epilepsy & Behavior, 8(4), 773–775.
-
-
-
-Siddle, D. A. T., & Heron, P. A. (1975). Stimulus omission and recovery of the electrodermal and
-
-    digital vasoconstrictive components of the orienting response. Biological Psychology, 3,
-
-    277–293.
-
-
-
-Sider, T. (2001). Four-dimensionalism: An ontology of persistence and time. Clarendon Press.
-
-
-
-Sokolov, E. N. (1963). Perception and the conditioned reflex. Pergamon Press.
-
-
-
-Tang, J., LeBel, A., Jain, S., & Huth, A. G. (2023). Semantic reconstruction of continuous language
-
-    from non-invasive brain recordings. Nature Neuroscience, 26(5), 858–866.
-
-
-
-Tooley, M. (1997). Time, tense, and causation. Clarendon Press.
-
-
-
-United States v. Semrau, 693 F.3d 510 (6th Cir. 2012).
-
-
-
-Weiskrantz, L. (1986). Blindsight: A case study and implications. Oxford University Press.
-
-
-
-Yang, G., Pan, F., & Gan, W.-B. (2009). Stably maintained dendritic spines are associated with
-
-    lifelong memories. Nature, 462(7275), 920–924.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-Can Self-agency be an emergent layer within thought formation that both arises from prior causal

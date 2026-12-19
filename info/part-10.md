@@ -1,6 +1,44 @@
 # Info
 
-Part 10 of 24 (1,785 words)
+Part 10 of 25 (1,790 words)
+
+reasonable hypothesis that could be tested against historical and organizational cases; it is not
+
+yet an established result of network theory.
+
+
+
+5) Thought vs action: coherence vs contact
+
+
+
+This distinction is crucial:
+
+
+
+• Internal coherence = model consistency.
+
+• External contact = constraint enforcement.
+
+
+
+A fully coherent internal simulator can drift arbitrarily far from reality if it avoids adversarial
+
+feedback.
+
+
+
+So your principle implies an epistemic hygiene rule:
+
+
+
+If you want contact, you must expose your model to constraint.
+
+
+
+That applies to individuals, institutions, and digital systems alike.
+
+
 
 6) Digital ontology collapses into interface theory
 
@@ -575,35 +613,3 @@ Overall, this is a structural, functional model of consciousness that avoids met
 assumptions. It holds together, but holding together is a consistency check, not evidence; its
 
 empirical weight depends on whether its predictions about sleep, anesthesia, brain injury, and
-
-dissociation hold up against cases it did not already have in view.”
-
-
-
-I’ll break this into what is well supported, where it aligns with existing frameworks, where it
-
-needs precision to avoid misreadings, and what it implies that people often underestimate.
-
-
-
-1. What is well supported here
-
-
-
-A. Whole-level property framing is specified, not just asserted
-
-
-
-Calling consciousness a whole-system property rather than a “thing” is backed here by specifying:
-
-
-
-• multiplicity
-
-• differentiation
-
-• continuous interaction
-
-• integration into a control/model loop
-
-

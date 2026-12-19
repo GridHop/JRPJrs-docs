@@ -1,359 +1,343 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 19 of 64 (1,787 words)
+Part 19 of 66 (1,790 words)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
 
+epoch with background norm X_1 is stable only if
 
 
-Two kinds of observation would count directly against the ontology: a confirmed physically realized
 
-closed timelike curve, and a retrocausal dependence in the interventionist sense, P(O_t |
+        P_{0}′(X_1) > κ [X⋆(ρ_{max}) − X_1].
 
-do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-selection
 
-in the analysis of data, and cannot be eliminated by an empirically equivalent formulation without
 
-retrocausation. Time-symmetric descriptions and correlations with later variables do not meet this
+(b) Along the background, the no-ghost condition reads d(X^{1/2}P_{0}′)/dX > −κX^{1/2}. Integrating
 
-standard. Either would contradict the requirement that each present be generated from its past alone
+to an earlier epoch with X_2 > X_1 gives
 
-(§9.4.2; §13). No maintained physical connection between the present and a past or future moment has
 
-ever been observed; phenomena that suggest one — entanglement between photons that never coexisted,
 
-delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish correlations
+        P_{0}′(X_2) ≳ κ X⋆(ρ_{max}) (X_1/X_2)^{1/2},
 
-among present records, not persisting links across time.
 
 
+provided X⋆(ρ_{max}) X_1^{1/2} ≫ X_2^{3/2}. (c) The fractional modulation of the σ-sector by density
 
-Other observations would change the cost of holding the ontology without deciding it. A physically
+perturbations δ at the earlier epoch is then bounded by
 
-preferred global foliation, whether detected as preferred-frame effects or required by an
 
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
 
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
+        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X_2/X_1)^{1/2}.
 
-confirmed to ever deeper levels raises the cost without refuting the view.
 
 
+For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄_2/ρ_{max})² (ρ̄_2/ρ̄_1); the constants κ, the normalization of
 
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
+P_0, and ρ_* all cancel. At recombination (ρ̄_2 ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the
 
-local physics. Because the generative present is defined by cosmological time and introduces no new
+epoch at which compact objects first exist (z ≈ 20, ρ̄_2/ρ̄_1 ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸
 
-field, the preferred-frame parameters that would couple local physics to the CMB rest frame vanish.
+with ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
 
-For an observer moving through that frame at v/c ≈ 1.2 × 10⁻³, such couplings of strength α would
+condensed matter). □
 
-produce sidereal and annual modulations of clock rates and propagation of order α(v/c)². Pulsar
 
-timing bounds the relevant post-Newtonian preferred-frame parameters at about 4 × 10⁻⁵ and 2 × 10⁻⁹,
 
-and lunar laser ranging gives weaker independent bounds (Will 2014), and atomic-clock and
+Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
 
-spectroscopic comparisons bound preferred-frame effects on matter far more tightly (Kostelecký and
+sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
 
-Russell 2011). All such results are null, as CTGP requires. They are consistent with CTGP but do not
+cosmological signature. □
 
-discriminate it from eternalism, which makes the same prediction. Preferred-frame theories with a
 
-dynamical timelike vector, such as Einstein–æther and khronometric gravity (Jacobson and Mattingly
 
-2001; Hořava 2009), are the natural comparison class, and their bounds apply to any Layer 3
+Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄_2, the bound relaxes to order
 
-extension of CTGP that would give the generation flow independent dynamics. The two halves of this
+δ. This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
 
-claim should be stated together. CTGP introduces no local Lorentz violation and no new local field;
+epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
 
-it does commit to a globally distinguished foliation wherever cosmological time is regular. The null
+weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
 
-results above bear on the first half, not the second, and no measurement of local physics could bear
+σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
 
-on the second.
 
 
+11.4 Caustics and the Cosmological-Time Completion
 
-12.4 Operational Locatability of the Present
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
 
-The generative present is not a posit beyond the reach of measurement. The universe contains nearly
+Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
 
-universal reference structures through which it becomes measurable: the CMB, the most comprehensive
+pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
 
-cosmological rest-frame reference, and the 21 cm hyperfine line, a spectroscopic reference for
+develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
 
-redshift and motion across cosmological distances (since reionization carried mainly by neutral
+density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
 
-hydrogen in and around galaxies). Neither generates time; both make its large-scale ordering
+the literature (Babichev and Ramazanov 2017).
 
-observable. Any observer can determine the cosmic time of their own stage from the local CMB
 
-temperature, which falls in inverse proportion to the scale factor, and their motion relative to the
 
-cosmological frame from the CMB dipole, about 370 km s⁻¹ for the Solar System. The question “which
+CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
 
-stage of the cosmic present am I in” therefore has an operational answer, and the correction it
+the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
 
-requires can be computed in practice: for SN1987A the difference between the cosmological-time
+τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
 
-placement and the naive light-travel-time subtraction is at most about 200 years out of 168,000
+(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
 
-(Appendix E). This establishes that CTGP’s present is physically well defined. It does not
+therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
 
-discriminate CTGP from eternalism, which can use the same cosmic clock. That observers always find
+σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
 
-their own present real is guaranteed under both readings, since every observation occurs at the
+the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
 
-observer’s stage; it therefore confirms physical instantiation without bearing on ontological
+of pressureless matter in single-stream regions, not with pressure-supported components or within
 
-exclusivity.
+multistream regions.
 
 
 
-12.5 Summary of Empirical Standing
+11.5 No Intrinsic Cosmological Axis
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Level                 | Claim                                | Empirical status
+Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic
 
-----------------------+--------------------------------------+--------------------------------------
+(l, b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about
 
-Ontology              | Only the present exists              | Not observable (Proposition 12.1)
+370 km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with
 
+amplitude A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration
 
+2020b), roughly 70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of
 
-Structural constraint | Fundamental laws are generable from  | Empirically exposed; refutable;
+∇_μσ on the present hypersurface, if such a projection existed.
 
-                      | the present (entailed by CTGP,       | consistent with current physics
 
-                      | merely permitted by eternalism)      | (§12.2)
 
+On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
 
+and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
 
-Physical realization  | Generation law, couplings, and       | Ordinary empirical hypotheses;
+by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
 
-                      | signatures of σ                      | density-weighted forms excluded (§11)
+generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
 
+weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
 
+Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
 
-Three outcomes are possible for any physical realization of CTGP. If the added physics fails, as
+multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
 
-density-weighted generation does, that refutes the realization, not the ontology. If the added
+2008).
 
-physics succeeds but is observationally equivalent to its rivals, CTGP is a physically coherent
 
-formulation of presentism without experimental discrimination. If it succeeds and yields
 
-observations its rivals do not naturally reproduce, the support runs along a chain: the observation
+CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
 
-supports a physical theory, the theory supports objective becoming, and becoming lends indirect
+large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
 
-support to presentism. At no step does an observation verify the ontology directly. CTGP does not
+framework rather than an omission: the generative present is a geometric structure, and geometry
 
-seek an experiment that detects the nonexistence of the past; it seeks a coherent realization of
-
-objective becoming whose empirical consequences, if any, are carried by explicitly stated physics.
-
-
-
-====================================================================================================
-
-PART IV. Evaluation
-
-====================================================================================================
+alone does not single out a spatial direction in a homogeneous, isotropic universe.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-13. Objections and Replies
+12. Empirical Standing of the Ontology
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
+This section states precisely what observation can and cannot establish about CTGP’s ontology. The
 
-absolute simultaneity.
+results are general: they apply to any presentist reading of physics, not only to CTGP.
 
 
 
-Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
+12.1 Observational Equivalence
 
-spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-initial-value structure. Cosmological time provides a physically grounded, non-absolute global
 
-'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
 
-fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
+Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
 
-by cosmological time, not the conventions individual observers use to label events as simultaneous
+(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
 
-(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
+g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
 
-simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
+quantity *observable* if it is a function of the physical records present to an observer at the
 
+stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
 
+Then every observable has the same probability distribution under P and under E, and no experiment
 
-Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
+can discriminate between them.
 
 
 
-Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
+Proof. An observation is a physical process, and its outcome is a function of the records present at
 
-(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
+the stage where it occurs. Both readings assign the same admissible histories and the same measure
 
-predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
+μ, and hence the same distribution of present records at every stage, so each observable has the
 
+same distribution — the pushforward of μ — under both. □
 
 
-Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
 
+Remark (what is observed). Every observation available to an observer is an observation of present
 
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
 
-Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
+information about an earlier state, but information about another time is not the existence of that
 
-structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
 
-ordering relation already determines the conformal structure of the spacetime metric. Geroch and
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
 
-Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
+existing past state is not there to be observed; the notion of observing one is incoherent within
 
-whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
+the ontology. The same holds for the future, which a present observer can predict or represent but
 
-selects a physically preferred representative of a class of orderings already latent in globally
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
 
-hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
 
-alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
 
-artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
+records present there. Neither ontology allows an observer to observe another time as present. They
 
-respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
+differ only over whether the unobserved earlier events exist, and present records — the same under
 
-cosmological time is preserved by isometries (Proposition 17.8).
+both — cannot decide that. A theory that did allow observation of another time as present would be
 
+different physics, with different records, and would fall under §§12.2–12.3 rather than under this
 
+proposition.
 
-Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
 
 
+Remark (indeterminism). The result does not depend on determinism. For stochastic laws, E represents
 
-Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
+the realized history as one member of the ensemble, weighted by μ; P represents it as generated
 
-identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
+stage by stage with the same transition probabilities. The observable statistics coincide.
 
-through the requirement that physical law be generable from the present, which can be refuted
 
-(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
 
-(Appendix D).
+Remark (scope). The proposition assumes that every observation, including an observer’s reports
 
+about experience, is a physical record. First-person temporal phenomenology is not observable in
 
+this sense; it enters CTGP as an explanatory datum through the Phenomenological Completeness
 
-Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
+Principle (§4.5), not as experimental evidence.
 
-σ? This threatens an infinite regress of meta-laws.
 
 
+Corollary. With the physics held fixed, the ontology cannot be verified by measurement. Empirical
 
-Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
+bearing on it must come either from constraints the ontology places on which physics is possible
 
-structure, and explanatory chains may terminate in primitives without contradiction, as causal set
+(§12.2) or from physical content added to 𝒦, which bears directly on that content and only
 
-theory terminates at the partial order. The point is formalized by the Generative Minimality
+indirectly on the ontology.
 
-Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
 
 
+12.2 The Generability Constraint
 
-Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
 
-claimed to be emergent.
 
+Observational equivalence holds for fixed physical content. The two ontologies do not, however, make
 
+the same demands on what that content can be. If only the present exists, each new state must be
 
-Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
+producible from the current one alone: the fundamental dynamics must admit a generative initial-
 
-stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
+value formulation relative to the existing present, with no dependence on future boundary data and
 
-manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
+no global consistency conditions imposed on the whole of spacetime at once. Eternalism carries no
 
-with the same status GR occupies within quantum gravity.
+such requirement. A block universe can contain initial-value laws, but it can equally contain laws
 
+with future boundary conditions, final-state constraints, or self-consistency conditions on closed
 
+causal loops.
 
-Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
 
-foliation fails, and with it the generated present.
 
+Let G denote the proposition that the fundamental laws are generable in this sense. Because
 
+generability is part of what CTGP means by presentism, a confirmed failure of G would directly
 
-Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
+contradict the ontology, whereas eternalism merely permits generable laws. Finding that our best
 
-curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
+theories admit generative initial-value formulations is therefore evidence the ontology could have
 
-admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
+failed and did not.
 
-the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
 
-idealizations that break down before the chronology-violating region is reached (§9.5). The
 
-restriction is therefore physically motivated, and a confirmed observation of chronology violation
+The criterion stated precisely. Generability requires a state S_σ on each level set and a law fixing
 
-would falsify the framework (§12.3).
+the transition probabilities P(S_{σ′} | S_σ) for σ′ > σ — a point mass in the deterministic case —
 
+without reference to data on later level sets. Future dependence counts against generability only if
 
+no empirically equivalent formulation of this kind exists. Enlarging the state space is legitimate
 
-Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
+only if the added variables are physically instantiated on Σ_σ and have dynamics of their own, not
 
-perspective within the block.
+if they are defined by reference to later data; without that restriction, any history could be made
 
+generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
 
+law with no legitimate generative formulation can. Conditioning a stochastic process on a later
 
-Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
+event of nonzero probability can, under suitable assumptions, yield a forward transition law through
 
-as a representational illusion — a feature of how observers inside the block model their situation,
+a Doob h-transform (Doob 1957). Consequently, the appearance of a future condition in one
 
-not of how things are. CTGP rejects this on the grounds developed in §§2.2 and 3: structure alone
+mathematical representation does not establish that the corresponding physical dynamics requires a
 
-does not amount to experience, and the felt asymmetry between past and future is a positive
+future boundary condition as an independent input. Equally, the existence of a forward
 
-constraint on ontology. The worldline perspective is descriptive and cannot say why any part of a
+representation of the resulting probabilities does not, by itself, establish the physical adequacy
 
-static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
+of that representation as a fundamental generative law. In particular, equivalence of conditional
 
-processes, causal continuity, classicalization — within which that question can be posed (Appendix
+trajectory probabilities need not establish equivalence under all admissible interventions or
 
-D).
+compatibility with the constraints of relativistic quantum dynamics. CTGP therefore distinguishes
 
+mathematical forward representability from physical generability. Neither, in turn, establishes
 
+ontological generation: generability is necessary for CTGP, but an eternalist model can contain
 
-Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
+generable laws. Where alternative formulations are operationally equivalent, their different
 
-event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
+ontological interpretations cannot be distinguished by those operational predictions alone. Global
 
-a present consisting of a single point.
+formulations do not count against generability when they are equivalent to a well-posed initial-
 
+value problem: general relativity can be derived from an action over spacetime, but its classical
 
+content is captured by the Cauchy problem of §7.
 
-Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
 
-invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
-
-not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
-
-accordingly does not derive the present from the symmetries of special relativity. It takes the
-
-present from the actual matter-filled solution of general relativity, whose cosmological time is

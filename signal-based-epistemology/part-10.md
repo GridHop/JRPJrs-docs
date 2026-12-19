@@ -1,6 +1,316 @@
 # Signal-Based Epistemology — Explained
 
-Part 10 of 17 (1,790 words)
+Part 10 of 17 (1,800 words)
+
+change because signals and its prior states cause them to change, which is how processing occurs at
+
+all, in a brain or in a machine.
+
+
+
+Three things must therefore be kept apart:
+
+
+
+• What a system represents, such as simulated rain or a simulated neuron, which is not instantiated
+
+  by being represented
+
+
+
+• What a system undergoes, which is instantiated: reception, pattern processing, pattern matching,
+
+  registering, and interpreting (Section 3.6), and, in a system that compares alternatives, selects
+
+  one, and carries it out, evaluation and action, through which the system is among the causes of
+
+  what happens
+
+
+
+• Whether what a system undergoes is experienced, which requires that its interpreting register with
+
+  awareness (Section 3.6.1)
+
+
+
+Digital systems that control hardware as their own bodies make the second point concrete. A robot,
+
+an android, or a self-driving car senses through its own sensors and acts through its own motors.
+
+When it moves a limb or applies its brakes, a physical body moves or stops; when its sensors are
+
+pressed or warmed, the contact is physically registered. Its sensing and acting are instantiated,
+
+not merely represented. Supplied signals show the same from the other side: signals that a digital
+
+system generates and delivers to an interpreting system are interpreted as any others are
+
+(Section 3.6.3), and that interpreting is undergone by the receiving system, not merely represented.
+
+
+
+None of this settles whether a nonbiological system experiences anything. A system's operation can
+
+be wholly causal and physically instantiated, as a thermostat's is, without anything being
+
+experienced, and undergoing reception, interpretation, evaluation, and action is not the same as
+
+experiencing them. Whether awareness, and with it experience, is present in artificial systems is
+
+unsettled (Section 13.1). It has never been conclusively established that experience requires a
+
+biological substrate, and which substrates can instantiate it is not something to be assumed in
+
+advance.
+
+
+
+Thus:
+
+
+
+> A representation does not instantiate what it represents, but what the representing system itself
+
+undergoes is instantiated.
+
+
+
+7.4 Digital and Biological Systems: Points of Contact
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Despite these differences, digital and biological systems can interact in meaningful ways.
+
+
+
+Examples include:
+
+
+
+• Brain–computer interfaces (BCIs) that translate neural signals into digital outputs
+
+
+
+• Neurally controlled robotic arms, with which people with tetraplegia have reached for and grasped
+
+  objects using signals decoded from neurons in their motor cortex (Hochberg et al., 2012)
+
+
+
+• Neurostimulation technologies that convert digital inputs into biological responses
+
+
+
+• Machine learning systems trained on biological data
+
+
+
+These interactions demonstrate that:
+
+
+
+• Signals can be translated across substrates
+
+
+
+• Systems can influence one another through shared informational channels
+
+
+
+However, this does not eliminate substrate differences. Instead, it shows that:
+
+
+
+> Interoperability does not imply equivalence.
+
+
+
+A digital system can interface with a biological system without becoming biological itself.
+
+
+
+7.5 Uploading and Cross-Substrate Transfer
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The concept of "uploading"---transferring a mind or cognitive system from a biological to a digital
+
+substrate—raises significant theoretical and practical challenges.
+
+
+
+Biological → Digital (Mind Uploading)
+
+
+
+Proposed approaches include:
+
+
+
+• High-resolution mapping of neural connections (the "connectome")
+
+
+
+• Recording dynamic neural activity patterns
+
+
+
+• Reconstructing these patterns in a digital system
+
+
+
+However, several obstacles remain:
+
+
+
+• Incomplete understanding of how consciousness arises
+
+
+
+• Insufficient resolution and scale of current measurement technologies
+
+
+
+• Uncertainty about whether structure alone is sufficient, or whether biological substrate is
+
+  essential
+
+
+
+Digital → Biological
+
+
+
+Some limited forms of digital-to-biological transfer already exist:
+
+
+
+• Cochlear implants converting sound into neural signals
+
+
+
+• Neural stimulation systems influencing movement or perception
+
+
+
+However, these operate at a low level of complexity and do not constitute full transfer of memories,
+
+identity, or consciousness.
+
+
+
+7.6 The "File Format" Problem
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A fundamental issue underlying cross-substrate transfer is the absence of a well-defined "file
+
+format" for mental states.
+
+
+
+Unlike digital data:
+
+
+
+• Thoughts, memories, and experiences are not stored in discrete, standardized units
+
+
+
+• They are distributed across complex, dynamic neural networks
+
+
+
+• Their meaning depends on context, embodiment, and interaction
+
+
+
+Thus:
+
+
+
+> There is no known way to extract, encode, and reconstruct a complete human mind as transferable
+
+data.
+
+
+
+Even if all neural connections were mapped, it remains unclear whether this would capture:
+
+
+
+• Subjective experience
+
+
+
+• Functional dynamics over time
+
+
+
+• The role of the biological substrate itself
+
+
+
+7.7 Simulation and Reality Within the Signal Framework
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Within the broader signal-based model:
+
+
+
+• A simulation generates signals within its own system
+
+
+
+• Observers interacting with the simulation detect and interpret those signals
+
+
+
+• The simulation is therefore real as a system, but its contents are representations of another
+
+  domain
+
+
+
+This leads to an important clarification:
+
+
+
+> A simulation is real as a process, but what it represents is not instantiated within that system.
+
+
+
+For example:
+
+
+
+• A virtual environment exists as a computational process
+
+
+
+• The objects within it exist as data structures
+
+
+
+• Their "reality" is confined to the rules and signals of that system
+
+
+
+7.8 Summary
+
+~~~~~~~~~~~
+
+
 
 The distinction between simulation and instantiation reinforces the central thesis of this paper:
 
@@ -30,7 +340,11 @@ that reality simply through representation.
 
 This distinction is essential for evaluating claims about artificial intelligence, consciousness,
 
-and the nature of simulated environments.
+and the nature of simulated environments. What a digital system represents is not thereby
+
+instantiated, but what it undergoes is, including, for a system that controls hardware as its own
+
+body, its sensing and acting; whether any of it is experienced remains open.
 
 
 
@@ -429,471 +743,3 @@ and its innate biases—which determines which signatures can be received as sig
 
 
 8.7 Unified Principle of Detection
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Across both natural and technological systems, a unified principle emerges:
-
-
-
-> Detection consists of registering patterns of energy, matter, or information that have been
-
-altered by the presence or activity of an entity; interpretation then organizes what has been
-
-registered.
-
-
-
-Whether through:
-
-
-
-• A predator tracking scent
-
-
-
-• A camera detecting reflected light
-
-
-
-• A sensor measuring electromagnetic fields
-
-
-
-all detection reduces to:
-
-
-
-1.  Interaction between an entity and a medium
-
-
-
-2.  Generation or alteration of a signal
-
-
-
-3.  Reception, detection, and interpretation of that signal
-
-
-
-8.8 Summary
-
-~~~~~~~~~~~
-
-
-
-The concept of "signatures of existence" extends the signal-based model by clarifying how entities
-
-become detectable:
-
-
-
-• Every detectable entity produces signatures
-
-
-
-• Detection systems—biological or technological—interpret these signatures
-
-
-
-• Environmental imprints preserve information about past events
-
-
-
-• Detection is limited by signal strength, noise, and sensor capability
-
-
-
-• Knowledge is therefore constrained by what signatures can be detected and interpreted
-
-
-
-This section reinforces the central thesis:
-
-
-
-> Existence becomes knowable only through detectable signatures, and understanding arises from
-
-interpreting those signals.
-
-
-
-The next section examines how these principles apply to communication, explanation, and human
-
-advancement, focusing on the role of explanation in collective knowledge and societal development.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-9. Communication, Explanation, and Human Advancement
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-9.1 The Role of Explanation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Within the signal-based framework, communication is the deliberate transmission of signals between
-
-systems, while explanation is a specialized form of communication aimed at making those signals
-
-understandable, structured, and interpretable.
-
-
-
-Explanation involves:
-
-
-
-• Clarifying relationships between concepts
-
-
-
-• Providing causal or logical structure
-
-
-
-• Reducing ambiguity and misinterpretation
-
-
-
-• Enabling others to reconstruct understanding from signals
-
-
-
-Thus:
-
-
-
-> Explanation transforms raw signals into usable knowledge.
-
-
-
-While basic communication can occur without explanation (e.g., imitation, signaling, or
-
-demonstration), explanation allows for precision, scalability, and abstraction—all of which are
-
-essential for complex cognition and cooperation.
-
-
-
-9.2 Is Explanation Necessary for Survival?
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-At a minimal level, explanation is not strictly required for short-term individual survival. A
-
-solitary organism can rely on:
-
-
-
-• Instinct
-
-
-
-• Trial-and-error learning
-
-
-
-• Observation and imitation
-
-
-
-However, for social and long-term survival, explanation becomes increasingly important.
-
-
-
-Humans are highly social systems that depend on:
-
-
-
-• Coordination with others
-
-
-
-• Transfer of knowledge across individuals and generations
-
-
-
-• Adaptation to complex and changing environments
-
-
-
-Without explanation:
-
-
-
-• Knowledge transfer becomes inefficient and error-prone
-
-
-
-• Misunderstandings increase
-
-
-
-• Cooperation becomes unstable
-
-
-
-Thus:
-
-
-
-> Explanation is not strictly necessary for immediate survival, but it is essential for sustained
-
-collective survival and advancement.
-
-
-
-9.3 A World Without Explanation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-To illustrate the role of explanation, consider a hypothetical scenario in which all humans refuse
-
-to explain anything.
-
-
-
-In such a world:
-
-
-
-Learning and Education
-
-
-
-• Teaching would be limited to demonstration and imitation
-
-
-
-• Complex concepts (e.g., mathematics, science) would be difficult or impossible to convey
-
-
-
-• Errors could not be easily corrected through reasoning
-
-
-
-Science and Knowledge Development
-
-
-
-• Hypotheses could not be clearly articulated
-
-
-
-• Experimental results could not be interpreted collectively
-
-
-
-• The process of refinement and critique would collapse
-
-
-
-Technology and Engineering
-
-
-
-• Systems could only be replicated through trial-and-error
-
-
-
-• Innovation would slow dramatically
-
-
-
-• Complex designs would be difficult to maintain or improve
-
-
-
-Social and Legal Systems
-
-
-
-• Conflicts could not be resolved through reasoning
-
-
-
-• Laws could not be justified or clarified
-
-
-
-• Trust would degrade due to persistent ambiguity
-
-
-
-Interpersonal Relationships
-
-
-
-• Misunderstandings would accumulate
-
-
-
-• Intentions and motivations would remain unclear
-
-
-
-• Cooperation would rely heavily on assumption rather than understanding
-
-
-
-Overall:
-
-
-
-> A refusal to explain would severely limit knowledge accumulation, coordination, and progress.
-
-
-
-Human society would likely stagnate or regress toward simpler forms of organization.
-
-
-
-9.4 Explanation as a Mechanism of Knowledge Transmission
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Explanation plays a critical role in enabling knowledge to persist and accumulate over time.
-
-
-
-Without explanation:
-
-
-
-• Knowledge remains localized and transient
-
-
-
-• Each individual must rediscover information independently
-
-
-
-With explanation:
-
-
-
-• Knowledge becomes transferable across individuals and generations
-
-
-
-• Abstract concepts can be communicated efficiently
-
-
-
-• Complex systems can be understood, maintained, and improved
-
-
-
-This leads to a key principle:
-
-
-
-> Explanation enables cumulative knowledge.
-
-
-
-It allows information to move beyond immediate perception and become part of a shared cognitive
-
-framework.
-
-
-
-9.5 Explanation Within the Signal-Based Model
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Within the signal-based framework:
-
-
-
-• Communication transmits signals
-
-
-
-• Explanation structures those signals into interpretable forms
-
-
-
-• Understanding arises when the receiver successfully reconstructs the intended meaning
-
-
-
-Explanation therefore functions as a bridge between:
-
-
-
-• Signal detection (receiving information)
-
-
-
-• Inference and interpretation (making sense of information)
-
-
-
-Without explanation, signals may still be received, but their interpretation becomes:
-
-
-
-• Less precise
-
-
-
-• More dependent on guesswork
-
-
-
-• More prone to error
-
-
-
-9.6 Limits of Explanation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Despite its importance, explanation has inherent limitations:
-
-
-
-• It depends on shared language and conceptual frameworks
-
-
-
-• It may be constrained by the complexity of the subject matter
-
-
-
-• It can be misinterpreted or misunderstood
-
-
-
-• Some phenomena may be difficult or impossible to fully explain due to epistemic limits
-
-
-
-Thus:
-
-
-
-> Explanation improves understanding, but does not guarantee it.
-
-

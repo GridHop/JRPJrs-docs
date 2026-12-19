@@ -1,30 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 03 of 70 (1,790 words)
-
-causal and metric structure already present in general relativity and introduces no new propagating
-
-degrees of freedom in the configuration λ = 0 adopted in §6.9.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-3. Phenomenology of Temporal Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-3.1 The Phenomenological Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
-
-explain, rather than explain away, the felt asymmetry between past and future — the sense that one
+Part 03 of 73 (1,800 words)
 
 is moving through time from a fixed past into an open future, that the present is where things are
 
@@ -272,19 +248,19 @@ possessing no ontological existence, and this is a difference in what exists, no
 
 
 
-[FIGURE: Figure 1]
+[FIGURE: Figure 1] Figure 1. Ontological structure of the block universe (eternalism) and of CTGP
 
-  Figure 1. Ontological structure of the block universe (eternalism) and of CTGP (generative
+  (generative presentism). In the block universe all slices exist equally and “now” is an indexical
 
-  presentism). In the block universe all slices exist equally and “now” is an indexical with no
+  with no special ontological status. In CTGP the double line marks the active present edge Σ_σ;
 
-  special ontological status. In CTGP the double line marks the active present edge Σ_σ; single
+  single lines mark earlier stages, which belong to the formal history M(σ) but no longer exist; the
 
-  lines mark earlier stages, which belong to the formal history M(σ) but no longer exist; the future
+  future is ungenerated. The two readings agree on every observation (§12.1); they differ in what
 
-  is ungenerated. The two readings agree on every observation (§12.1); they differ in what exists,
+  exists, and presentism additionally requires the laws of nature to be generable from the present
 
-  and presentism additionally requires the laws of nature to be generable from the present (§12.2).
+  (§12.2).
 
 
 
@@ -333,3 +309,15 @@ history leading to the present state, not a restriction over a pre-existing comp
 Ellis and Rothman (2010)'s 'crystallizing block universe' provides the closest prior art. They argue
 
 that spacetime crystallizes from an uncertain quantum future into a determinate past, using quantum
+
+indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
+
+commitment to objective temporal becoming but differs in several respects. First, CTGP does not
+
+require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
+
+cosmological time, a classical geometric invariant, and is compatible with multiple quantum
+
+interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
+
+ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter

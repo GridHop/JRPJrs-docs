@@ -25,7 +25,7 @@ Continuity of activity is not identical to continuity of identity.
 
 During sleep or anesthesia, conscious experience may be absent or altered while the brain’s organized physical structure remains. Temporary suppression of detectable neural activity need not imply destruction of the individual.
 
-Ordinary biological replacement involves ongoing physical organization participating in its own maintenance.
+Ordinary biological replacement involves ongoing physical organization playing a causal role in its own maintenance.
 
 Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
 

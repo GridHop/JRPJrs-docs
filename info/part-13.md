@@ -1,6 +1,206 @@
 # Info
 
-Part 13 of 24 (1,797 words)
+Part 13 of 25 (1,789 words)
+
+Consciousness needs stickiness.
+
+
+
+If neural states didn’t stabilize:
+
+
+
+• perceptions wouldn’t settle
+
+• memories wouldn’t persist
+
+• decisions couldn’t finish “becoming decisions”
+
+
+
+You’d experience reality as an unending almost-thought. No punchline. No landing.
+
+
+
+1. Consciousness needs closure, not superposition
+
+
+
+Think in terms of experience rather than physics for a moment.
+
+
+
+A conscious moment has:
+
+
+
+• a this, not a blur of maybes
+
+• a now, not a probabilistic smear
+
+• a me, not a statistical average
+
+
+
+Decoherence, together with whatever settles single outcomes, gives you that.
+
+
+
+Classical neural dynamics then turn:
+
+
+
+“this neuron might fire”
+
+
+
+into “this neuron did fire”
+
+
+
+That “did” is everything. (Decoherence explains why the alternatives stop interfering; what makes
+
+one of them the one that actually happened is the single-outcome account noted above.)
+
+
+
+Without it:
+
+
+
+• sensations never finalize
+
+• meaning never locks in
+
+• identity can’t cohere
+
+
+
+The brain is not a quantum computer.
+
+
+
+It’s a resolution engine.
+
+
+
+1. Why brains amplify instead of preserve
+
+
+
+Neurons are built to do the exact opposite of quantum preservation.
+
+
+
+They:
+
+
+
+• take tiny ionic differences
+
+• amplify them massively
+
+• broadcast them to thousands of other neurons
+
+
+
+This is anti-quantum design by default.
+
+
+
+Because consciousness is not about exploring possibilities.
+
+
+
+It’s about committing to one long enough to act.
+
+
+
+A thought that never collapses is not a thought.
+
+
+
+It’s a hesitation with delusions of grandeur.
+
+
+
+1. Decoherence supports stable records of causal order
+
+
+
+Conscious experience depends on:
+
+
+
+• before → after
+
+• cause → effect
+
+• memory → anticipation
+
+
+
+Interference between alternatives would blur stable records of these.
+
+
+
+Decoherence keeps such records stable.
+
+
+
+With effectively classical neural dynamics and the thermodynamic arrow of time:
+
+
+
+• events line up
+
+• records accumulate in one direction
+
+• narratives become possible
+
+
+
+This is why you can say:
+
+
+
+“First I noticed the sound, then I recognized it, then I reacted.”
+
+
+
+That sequence relies on stable records, which decoherence helps make possible.
+
+
+
+No stable records → no story → no self.
+
+
+
+1. Identity needs noise (yes, noise)
+
+
+
+This one’s counterintuitive.
+
+
+
+A perfectly coherent quantum system has:
+
+
+
+• no stable boundaries
+
+• no persistent individuality
+
+• no resistance to blending with its environment
+
+
+
+Decoherence gives you:
+
+
+
+• separateness
 
 • continuity
 
@@ -413,221 +613,3 @@ Known energy transfer
 Homeostatic systems tied to known spacetime conditions
 
 
-
-A “resonance layer” detached from normal time, matter, or causality would not support:
-
-
-
-Aging
-
-
-
-Nutrition
-
-
-
-Neural stability
-
-
-
-Conscious continuity
-
-
-
-Even in interpretations of quantum mechanics that include branching (e.g., Many-Worlds):
-
-
-
-Branches are non-interacting
-
-
-
-No mechanism exists to:
-
-
-
-Track a person across branches
-
-
-
-Recombine identities
-
-
-
-Preserve a unified self across divergences
-
-
-
-Memory is:
-
-
-
-Incomplete
-
-
-
-Reconstructive
-
-
-
-Biologically noisy
-
-
-
-There is no known principle by which:
-
-
-
-Subjective recollection can shape objective probability
-
-
-
-Identity can be defined precisely enough to guide physical collapse of realities
-
-
-
-We cannot compute probabilities for:
-
-
-
-Unknown physics
-
-
-
-Unobserved dimensions
-
-
-
-Singular, non-repeatable events
-
-
-
-Even in real high-risk physics (particle colliders, nuclear reactions), probabilities are derived
-
-from tested models
-
-
-
-Quantum superposition does not scale to visible machinery in this way.
-
-
-
-Decoherence prevents macroscopic objects from remaining in multiple observable states.
-
-
-
-Sudden topology changes of spacetime would:
-
-
-
-Destroy atomic bonds
-
-
-
-Disrupt neural activity
-
-
-
-Instantly kill the subject
-
-
-
-Conscious continuity through such an event is not physically possible.
-
-
-
-Is “hating someone” only able to be malevolent or is one able to benevolently hate someone? Does
-
-that question break down into “hating someone” vs “hating that someone’s actions/doings”?
-
-
-
-Short answer: yes, that distinction matters a lot—and once you make it, the question stops being
-
-paradoxical and starts being diagnostic
-
-
-
-Let’s unpack it cleanly.
-
-
-
-1. Is hate inherently malevolent?
-
-
-
-Not necessarily.
-
-
-
-“Hate” isn’t a single emotional atom; it’s a bundle of things:
-
-
-
-• aversion / repulsion
-
-• anger or moral outrage
-
-• withdrawal or rejection
-
-• sometimes a desire to stop or negate something
-
-
-
-Only some configurations of that bundle are malevolent.
-
-
-
-Malevolent hate usually includes:
-
-
-
-• wishing harm, humiliation, or suffering
-
-• delight in the other’s downfall
-
-• treating the person as deserving pain
-
-
-
-But you can remove those components and still be left with something people call hate.
-
-
-
-1. What would “benevolent hate” even mean?
-
-
-
-It sounds contradictory until you define what is being opposed.
-
-
-
-A workable version looks like this:
-
-
-
-A strong, non-negotiable refusal to tolerate or enable a person’s harmful patterns—without wishing
-
-harm to the person themselves.
-
-
-
-That form can include:
-
-
-
-• moral clarity (“this cannot continue”)
-
-• emotional intensity (not neutral, not detached)
-
-• protective boundaries (sometimes severe ones)
-
-
-
-But it does not include:
-
-
-
-• desire for revenge
-
-• pleasure in suffering

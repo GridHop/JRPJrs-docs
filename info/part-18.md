@@ -1,6 +1,78 @@
 # Info
 
-Part 18 of 24 (1,788 words)
+Part 18 of 25 (1,790 words)
+
+Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
+
+remain incomplete; however, regarding the origin of such directive components, that incompleteness
+
+does not by itself constitute evidence of irreducible self-causation.
+
+
+
+Can Self-agency be an emergent layer within thought formation that both arises from prior causal
+
+processes & feeds back into them as a new causal contributor? Can volition be a causally embedded
+
+selection-&-initiation process within the chain itself, volition being both effect (of prior causes)
+
+& cause (of future outcomes)?
+
+
+
+This is how I define free will: in my compatibilist view, free will isn’t absolute uncaused freedom
+
+or “breaking physics”. It’s the capacity of a person, through the brain’s activity, to form
+
+intentions, evaluate options, select actions, and initiate behavior through their own internally
+
+integrated, self-referential processes rather than through immediate external override.
+
+
+
+Will = forming an internal commitment or goal. Volition = selecting and initiating an action. Self-
+
+agency = the functional + felt authorship that emerges when the brain’s predictions and outcomes
+
+align in its feedback loops.
+
+
+
+So the system is still fully physical and causally embedded, but the causation meaningfully flows
+
+through the organism’s own decision-making architecture.
+
+
+
+Why this isn’t just “+x where x = 0”: Higher-level organization can still be causally real even if
+
+it’s fully grounded in lower-level physics. A hurricane is made of molecules, but “hurricane” still
+
+identifies a real dynamical structure with predictive and causal usefulness. Same with brains.
+
+
+
+If we only described reality at the lowest level (“just particles” or “just neurons firing”), we’d
+
+lose explanatory power about planning, self-control, prediction, error correction, long-term goals,
+
+and decision-making. Those higher-level processes constrain and guide future system behavior through
+
+feedback, modeling, and internal state integration.
+
+
+
+So I’m not saying that agency floats above physics. I’m saying that sufficiently organized physical
+
+systems can become genuine control systems whose internally generated evaluations and selections
+
+affect future outcomes in non-trivial ways.
+
+
+
+Humans might actually have will, volition, and self-agency as real but fully physical emergent
+
+processes that emerge from brain activity. These are conceptually distinguishable aspects of an
 
 ongoing, distributed control process rather than separate stages: The brain integrates sensory info,
 
@@ -465,165 +537,5 @@ humans.
 
 
 That suggests an important principle:
-
-
-
-Complete understanding of consciousness is not necessary for accountability to be justifiedly
-
-applied.
-
-
-
-The question then becomes:
-
-
-
-Which aspects of consciousness matter for accountability, and which aspects may remain unknown?
-
-
-
-One way to think about it is to distinguish between explanatory aspects and functional aspects.
-
-
-
-Explanatory aspects
-
-
-
-These concern what consciousness ultimately is:
-
-
-
-• Is consciousness physical, nonphysical, or both?
-
-• How does subjective experience (“what it is like”) arise?
-
-• Why does consciousness exist at all?
-
-• Is consciousness fundamental or emergent?
-
-
-
-These are profound questions, but notice something:
-
-
-
-Human accountability practices do not appear to depend on having definitive answers to them.
-
-
-
-Courts, parents, schools, and societies generally do not ask:
-
-
-
-“Has the hard problem of consciousness been solved?”
-
-
-
-before assigning responsibility.
-
-
-
-Functional aspects
-
-
-
-Instead, accountability tends to depend on observable or inferable capacities such as:
-
-
-
-• awareness of one’s actions,
-
-• understanding of rules or norms,
-
-• ability to foresee consequences,
-
-• intentionality,
-
-• capacity to respond to reasons,
-
-• self-control to some degree.
-
-
-
-For example:
-
-
-
-• A sleeping person may have reduced accountability.
-
-• A very young child may have reduced accountability.
-
-• Someone coerced by force, such as having an arm twisted behind their back, may have reduced
-
-accountability to the extent that the force physically limits what they can do or, through pain,
-
-impairs their evaluation; under a threat alone, the coerced person remains accountable for the
-
-choice.
-
-
-
-Why?
-
-
-
-Not because their capacity for consciousness ceases to exist, but because certain relevant
-
-capacities of consciousness are diminished or absent.
-
-
-
-Thus, if accountability is the issue, the specific aspects of consciousness that may matter most are
-
-not necessarily its ultimate nature, but rather whether it enables:
-
-
-
-1. Awareness
-
-
-
-• Does the entity recognize itself and its surroundings?
-
-
-
-1. Intentionality
-
-
-
-• Can it act toward goals?
-
-
-
-1. Understanding
-
-
-
-• Can it comprehend relevant information or rules?
-
-
-
-1. Consequence recognition
-
-
-
-• Can it appreciate how actions affect others?
-
-
-
-1. Behavioral control
-
-
-
-• Can it regulate its actions to some degree?
-
-
-
-1. Responsiveness
-
-
-
-• Can it learn from feedback, reasons, or norms?
 
 

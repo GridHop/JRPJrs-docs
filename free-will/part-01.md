@@ -1,6 +1,6 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 3 (1,791 words)
+Part 01 of 3 (1,794 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
@@ -20,33 +20,53 @@ Abstract
 
 This paper presents a compatibilist account of free will grounded in emergent organization,
 
-predictive processing, and higher-level causal structure. Free will is not treated as absolute
+predictive processing, and higher-level causal structure. Free will is understood not as uncaused
 
-uncaused freedom or a violation of physical law. Instead, it is understood as the capacity of an
+choice or exemption from physical law, but as the capacity of a sufficiently organized physical
 
-organism to form intentions, evaluate options, select actions, and initiate behavior through
+system to form intentions, evaluate options, select actions, and initiate behavior through its own
 
-internally integrated and self-referential processes. The framework rejects both libertarian appeals
+internally integrated and self-referential processes; will, volition, and self-agency are
 
-to metaphysically uncaused agency and eliminativist claims that agency is purely illusory. Higher-
+distinguishable aspects of one distributed control architecture rather than separate faculties. On
 
-level organizational processes are argued to be causally meaningful despite being fully physically
+an interventionist understanding of causation, the higher-level states of such an architecture—
 
-instantiated. The paper also addresses objections from source incompatibilism and from the
+intentions, goals, evaluations, and anticipatory models—are genuine causes while being fully
 
-consequence argument, and explains why quantum indeterminacy alone does not generate authorship or
+physically instantiated. The account rejects both libertarian appeals to uncaused agency and
 
-control. It further argues that the reasons-responsive control at the center of the account supports
+eliminativist claims that agency is illusory, and it grounds agency in functional authorship rather
 
-moral responsibility in the form of accountability, without requiring basic desert, and it answers
+than in the felt sense of authorship, which can misfire in either direction. Against source
 
-manipulation arguments, including Pereboom's four-case argument, by distinguishing manipulation that
+incompatibilism, it argues that authorship is online rather than original: what matters is that the
 
-bypasses an agent's evaluative architecture from manipulation that works through it or impairs it.
+agent's present architecture performs the evaluation, not that the agent created that architecture.
 
-It also treats coercion by threat as influence that works through the agent's evaluation rather than
+It grants the conclusion of the consequence argument without giving up free will, locating free will
 
-overriding it, so that the coerced agent remains accountable for the choice.
+in guidance control rather than in the ability to do otherwise, and it explains why quantum
+
+indeterminacy alone adds no authorship or control. Reasons-responsive control is argued to ground
+
+moral responsibility in the form of accountability, without requiring basic desert. Manipulation
+
+arguments, including the four-case argument, are answered by distinguishing manipulation that
+
+bypasses an agent's evaluative architecture, manipulation that controls what that architecture
+
+receives, manipulation that installs its values, and manipulation that impairs it; the capacity to
+
+detect and revise one's own states, not the origin of those states, is what separates an agent from
+
+a puppet. Coercion by threat works through the agent's evaluation rather than overriding it, so the
+
+agent who complies remains accountable for the choice; deception bears on accountability through
+
+what the agent could reasonably have been expected to check; and conditions that impair evaluation
+
+reduce accountability to the extent of the impairment.
 
 
 
@@ -363,33 +383,3 @@ distinct from the regulative control of genuinely open alternatives, and argue t
 requires only the former. Frankfurt (1969) gives the classic reason for thinking so. An agent can
 
 act on their own deliberation even when, unknown to them, a mechanism stood ready to bring about the
-
-same action had they shown any inclination to act otherwise. The unused mechanism removes the
-
-alternative without making any difference to how the action was actually produced, and so without
-
-making any difference to whether the action is the agent's own.
-
-
-
-The argument's rule for transferring the lack of choice from its premises to its conclusion has also
-
-been challenged on logical grounds (McKay & Johnson, 1996), but the account does not depend on that
-
-dispute. Granting that determinism rules out the ability to do otherwise, what remains open is
-
-whether an action issues from the agent's own evaluative and predictive processes, and that is what
-
-this account takes free will to consist in.
-
-
-
-7. Determinism, Indeterminism, and Control
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This framework is compatible with either determinism or limited microscopic indeterminacy.
-
-

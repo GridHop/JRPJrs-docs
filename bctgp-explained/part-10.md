@@ -1,323 +1,309 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 70 (1,800 words)
+Part 10 of 73 (1,796 words)
 
-Because σ admits representation as a scalar field in this regime, this construction is covariant
+Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
 
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
+described. The identification of the present with the level sets of cosmological time, the
 
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
+generation parameter, the action principle, the ADM treatment, the consistency analysis of
 
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
+generation laws, the causal-record analysis, Lucretian truthmakers, and the quantum framework of
 
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
+Parts V–X all apply within each branch domain. Across domains, the generation parameter is σ = F(τ)
 
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
+with one relabeling F common to all domains, so that equal σ means equal cosmological time
 
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
+everywhere in the tree (Definition 17.25).
 
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
 
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
 
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
+Two features of the postulate bear on its evaluation. First, given the present stage of a branch
 
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
+domain and the law, the set of branch domains a transition generates is fully determined; only which
 
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
+of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
 
-construction does not presuppose the idealized fundamental observers of standard cosmology: the
+which continuation is the main line, not in what exists. Second, the realization of the alternatives
 
-maximizing geodesics of cosmological time play the role those observers would play, and they are
+makes no difference to any record within any domain (Corollary 17.32). The postulate is an
 
-fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
+ontological thesis of the same standing as the presentist thesis itself, assessed on explanatory
 
+grounds rather than by measurement (§12.6).
 
 
-This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
 
-M(σ). Figure 2 illustrates this structure.
+5.6 Motion and Movement
 
 
 
-[FIGURE: Figure 2]
+Two words are used here in distinct senses. Motion is a system’s condition of moving at a given
 
-  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
+time; movement is its change of place over a span of time. Under CTGP the two are grounded
 
-  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part
+differently: motion belongs to a present state, and movement is something a present has only as a
 
-  of the domain. Lines are schematic level sets of σ, not independently existing slices.
+past-tensed property.
 
 
 
-6.2 Causal-Theoretic Foundation of the Generation Parameter
+The distinction answers a question that every presentist account of time has to face. At any instant
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+a moving body is at exactly one place. Zeno’s arrow argument turns this into a paradox: at each
 
+instant the flying arrow occupies a space equal to itself, and so is not moving at that instant; the
 
+time of its flight consists of instants; so it is never moving. The standard reply is Russell’s
 
-CTGP introduces a scalar parameter σ intended to index the growth of the generated spacetime domain
+“at-at” theory, on which motion “consists merely in the occupation of different places at different
 
-M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
+times” (Russell 1903, §447), so that there is no state of motion at an instant, only positions
 
-ontological generation be determined by a particular scalar rather than another curvature invariant
+distributed over times. On a block universe that reply is complete, since the other times exist and
 
-or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
+the body is at its other places at them. Under CTGP it cannot be complete. Earlier stages have
 
-itself.
+ceased to exist and later ones have not yet been generated, so if motion consisted only in positions
 
+at other times, nothing would be moving now, and nothing would ever have been moving at any present.
 
 
-The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
 
-suitably well-behaved relativistic spacetimes the chronological relation I⁺(p) — the set of events
+CTGP’s answer is contained in its definition of a state (§5.1): a state is a system’s configuration
 
-reachable from p by future-directed timelike curves — determines the conformal structure of the
+together with how it is changing at that time. How fast and in which direction a body is moving is
 
-spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
+therefore part of its present state, not a summary of where it is at other times; that there are
 
-can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
+such states of motion has been defended on independent grounds (Tooley 1988; Bigelow and Pargetter
 
-strengthened this result by indicating that the causal ordering relation alone suffices to determine
+1989). Physics already treats motion in this way. The state of a classical particle is a point
 
-the conformal metric structure under mild conditions. The philosophical significance is direct:
+(x, p) of phase space, in which momentum is an independent variable alongside position, and the laws
 
-temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
+relate the two through the generation of later states:
 
-the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
 
-imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
 
-already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
+        dx/dt = ∂H/∂p,    dp/dt = −∂H/∂x.
 
-Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
 
-future-directed causal curve and do not define Cauchy foliations; they fail the most basic
 
-requirement of a temporal ordering parameter.
+The first equation does not define momentum in terms of positions at other times. It is a law,
 
+connecting the momentum a particle has now with the change of position that generation produces.
 
+Field theories are alike. The state of the electromagnetic field on a stage consists of its electric
 
-From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
+and magnetic fields there, which fix, through Maxwell’s equations, how both are changing and in
 
-time method. Let J⁻(p) and J⁺(p) denote the causal past and future of an event p, and let μ be an
+which direction the field’s energy flows. In general relativity the Cauchy data on Σ_σ include the
 
-invariant measure on spacetime. Quantities such as t⁻(p) = μ(J⁻(p)) increase strictly along every
+extrinsic curvature K_{ij}, the rate of change of the spatial geometry (§8). In each case the
 
-future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
+present state fixes both where things are and how they are changing, and the laws generate the next
 
-define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
+state from both.
 
-This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
 
-of any interpretive choice.
 
+Truths about motion and movement then divide by tense, as truths in general do:
 
 
-However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
 
-formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
+    (i) Motion now. “x is moving” is made true by the present state of x, through its momentum
 
-Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
+    relative to a reference frame, which is part of how x is changing now. It requires no stage but
 
-function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth
+    the present.
 
-spacelike Cauchy hypersurfaces, with M ≅ ℝ × Σ globally (Bernal and Sánchez 2003, 2005). The
 
-existence of time functions of this kind is therefore not an additional physical postulate but a
 
-consequence of the causal geometry of globally hyperbolic spacetimes. The logical structure is:
+    (ii) Movement over a span. “x has moved from A to B” is made true by the present world’s past-
 
-causal ordering exists (HKM, Malament) → a continuous time function exists (Geroch) → a smooth
+    tensed properties: the world has been such that x was at A at one stage and at B at a later one
 
-Cauchy temporal function exists (Bernal–Sánchez) → CTGP selects, within the class of time functions,
+    and, since the progression is gapless, such that x was at an intermediate place at every stage
 
-the one fixed by cosmological time (§6.3), which is smooth wherever τ is differentiable (§6.1).
+    between them (Proposition 17.39). These are the at-at facts. CTGP accepts every one of them,
 
-Where it is not, the two results divide the labor: the level sets of τ fix which events are co-
+    grounded in the present world rather than in existing earlier times.
 
-present, and a smooth Cauchy temporal function of the kind Bernal and Sánchez guarantee supplies
 
-hypersurfaces on which the dynamics can be computed (§8).
 
+    (iii) Arrival. “x will reach C” is not yet a fact. It is what the laws generate from the present
 
+    state of x: under deterministic dynamics the present state and the laws fix it, and under
 
-In the pre-geometric regime, Σ_σ denotes a generation stage within the causal ordering induced by σ.
+    stochastic laws it can remain open until it is generated (§10.1).
 
-Only in the emergent geometric regime does Σ_σ admit representation as a smooth spacelike
 
-hypersurface.
 
+Movement is accordingly a persisting system’s change of place across the gapless progression. The
 
+moving body is wholly present at each stage it occupies (§5.2), at one place at each and moving at
 
-Two further lines of motivation indicate that the cosmological-time foliation is not an arbitrary
+each. It does not jump from place to place between stages, because there is nothing between stages
 
-representative of this class. First, in FLRW cosmologies the level sets of cosmological time
+to jump across: between any two stages there are others, and at each of them the body was somewhere.
 
-coincide with the rest frame of the matter flow, along which entropy production supplies a natural
+Its path is a continuous curve σ ↦ x(σ) whose points are not existing places-at-times but the places
 
-thermodynamic clock. This is a suggestive coincidence in the symmetric case, not a derivation of σ
+it was at successive presents, laid out together in M(σ) as the formal history of its movement
 
-from entropy production. Second, in a discrete quantum-gravity setting, σ admits a possible
+(§6.1). The speed and direction of motion are relative to a reference frame, as relativity requires,
 
-realization within causal-set approaches, where growth dynamics suggest a natural analogue of
+and no local experiment singles out a state of absolute rest. Motion relative to the cosmological
 
-spacetime generation (Rideout and Sorkin 2000): one possible interpretation is that σ corresponds,
+matter frame is nonetheless a definite fact, and a measurable one: the dipole in the cosmic
 
-in an appropriate continuum approximation, to an averaged measure of generated causal structure.
+microwave background records the Solar System’s motion relative to that frame at about 370 km/s
 
-CTGP does not presently provide a rigorous derivation of this correspondence and therefore treats it
+(§12.4). It has no effect on local physics.
 
-as a motivating analogy rather than a proven result. Importantly, causal-set approaches represent
 
-one possible discrete realization of CTGP’s more general continuous generative-flow ontology; CTGP’s
 
-continuum structure is the generation flow ∇_μσ, and discrete models provide compatible but non-
+Under Postulate 6, motion and movement are as described here within each branch domain. A system
 
-foundational instantiations. These two independent lines of motivation suggest possible deeper
+that is moving on a branching stage continues, in every successor domain, from the same place with
 
-foundations for σ, but neither presently constitutes a derivation of the CTGP formalism.
+the same momentum, and its movement can differ between domains only within the future light cones of
 
+the events at which the domains first differ (Proposition 17.29).
 
 
-6.3 The Generation Parameter as Cosmological Time
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Light is the limiting case. A light pulse has no rest frame, and no proper time elapses along its
 
+path: setting v = c in the relation dτ_{local} = N√(1 − v²/c²) dσ of §9.4.1 gives dτ_{local} = 0.
 
+That does not make its passage instantaneous. Cosmological time increases along every future-
 
-The causal-structure results of HKM, Malament, Geroch, and Bernal–Sánchez jointly establish three
+directed causal curve, light rays included (§6.1), and the pulse existed at every stage between its
 
-facts: that relativistic spacetime possesses an objective causal ordering not reducible to
+emission and its absorption, at a different place at each and moving at each. Appendix E.2.1 follows
 
-coordinate choice; that this ordering can be represented by a continuous global time function; and
+the light of SN1987A across the space between the Large Magellanic Cloud and the Earth.
 
-that in globally hyperbolic spacetimes it can be smoothed into a temporal function whose level sets
 
-are spacelike Cauchy hypersurfaces. Geometry alone determines the existence of admissible temporal
 
-orderings, though not yet their physical interpretation. CTGP resolves that remaining freedom
+====================================================================================================
 
-through cosmological time, which is fixed by the causal and metric structure alone. In FLRW its
+PART II. Formal Framework
 
-level sets are orthogonal to the comoving matter congruence; beyond FLRW the alignment is
+====================================================================================================
 
-approximate (see *Alignment with matter* below). The matter frame is where the present is realized,
 
-not what defines it. These reconstruction results are additionally strengthened by the pre-geometric
 
-ontology of §10.3: since causal structure determines most geometric information up to conformal
+----------------------------------------------------------------------------------------------------
 
-factors, CTGP’s commitment to fundamental causal ordering naturally supports the claim that geometry
+6. Mathematical Framework
 
-is emergent from causality rather than prior to it. The HKM and Malament theorems are not merely
+----------------------------------------------------------------------------------------------------
 
-mathematical scaffolding for CTGP; under the pre-geometric reading, they become expressions of the
 
-ontological priority of causal ordering over metric structure. The reconstruction direction — from
 
-causal order to geometry, never the reverse — is precisely the direction CTGP’s Causal
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
 
-Reconstruction Principle requires.
+fields as an effective low-energy description valid in the regime where classical geometry has
 
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
 
+realization of its pre-geometric generative structure. The novelty is not in modifying field
 
-In the emergent regime the continuum generation parameter is σ = F(τ) with F smooth and F′ > 0.
+equations but in restricting ontological commitment to the present state while using M(σ) as a
 
-Wherever τ is differentiable, ∇_μσ = F′(τ)∇_μτ, and σ satisfies the norm condition
+formal representation of generated history.
 
 
 
-        ∇_μσ ∇^μσ = −f(σ),  f(σ) ≡ F′(F⁻¹(σ))² > 0.
-
-
-
-The canonical choice F = identity gives σ = τ and f = 1: σ is cosmological proper time, as Postulate
-
-3 states. Other choices relabel the stages without changing them. In FLRW, for example, σ(t) =
-
-∫ρ̄(t′) dt′ labels each stage by the cumulative mean energy density of the background; because ρ̄
-
-depends only on cosmic time, this is a relabeling, not a new physical structure.
-
-
-
-Alignment with matter. In cosmological spacetimes the maximizing geodesics that define τ are the
-
-comoving free-fall worldlines. In FLRW they coincide exactly with the matter congruence, whose four-
-
-velocity u^μ is the timelike eigenvector of T_{μν}, so that ∇_μσ ∝ u_μ. Beyond FLRW, alignment holds
-
-with the free-fall congruence of pressureless matter in single-stream regions at linear order. It is
-
-not claimed for pressure-supported components — the baryon–photon plasma and radiation do not follow
-
-the same geodesics — or within multistream regions of collapsed structure, where τ remains well
-
-defined but the matter flow is not single-valued.
-
-
-
-Admissibility of the generation law. The dependence of the generation rate on σ alone is not a
-
-convention. Laws in which the rate responds to local matter density — for instance f = ρ_c², with
-
-ρ_c := T_{μν}u^μu^ν the matter-frame energy density — are dynamically inconsistent with alignment
-
-and, in the presence of structure, with a timelike foliation (§11). A generation rate may vary with
-
-cosmic epoch through F, but not across space at fixed σ.
-
-
-
-6.4 Causality as a Fundamental Structural Principle
+6.1 The Generated Domain and the Generative Present
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-A common objection to present-edge ontologies is that quantum mechanics or a future theory of
-
-quantum gravity may ultimately require the abandonment of causality. CTGP regards this conclusion as
-
-interpretive rather than established.
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
 
 
 
-Within CTGP, causality is a structural feature of the generated domain M(σ). Every event contained
-
-within the present possesses a causal past that is likewise contained within M(σ). This follows from
-
-the causal structure of globally hyperbolic spacetimes (Theorem 17.1) and does not depend on whether
-
-the underlying microphysics is deterministic or indeterministic.
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
 
 
 
-Current quantum theory does not require the conclusion that causal ordering is absent. Bell
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
 
-experiments constrain local hidden-variable theories but do not uniquely determine the metaphysical
-
-status of causality. Multiple interpretations of quantum mechanics remain compatible with
-
-relativistic causal structure and with all presently available observations.
+the level sets of a geometric invariant, the cosmological time function.
 
 
 
-CTGP is therefore fully compatible with standard relativistic quantum field theory in its
-
-experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
-
-primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
-
-read as the continuum description of a deeper causal ordering whose directionality is preserved even
-
-where continuum spacetime ceases to apply.
+Definition (Generative present). For each event p, let the cosmological time be
 
 
 
-CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
+        τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
 
-fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
 
-known determining cause for a particular outcome does not imply the absence of prerequisite physical
+
+where L denotes Lorentzian length. Cosmological time is *regular* if τ(p) < ∞ for every p and τ → 0
+
+along every past-inextendible causal curve. CTGP identifies the generative present with the level
+
+sets Σ_τ = {τ = const}. The continuum generation parameter is σ = F(τ) for any strictly increasing
+
+function F; only the level sets are physical, and the choice of F is a labeling convention
+
+(Appendix A.3.1).
+
+
+
+By a theorem of Andersson, Galloway, and Howard (Theorem 17.4), regular cosmological time is a
+
+continuous time function whose level sets are future Cauchy surfaces; τ is locally Lipschitz, and
+
+every event lies on a timelike geodesic from the initial singularity whose length equals τ(p).
+
+Wherever τ is differentiable, −∇^μτ is the future-directed unit tangent of that maximizing geodesic,
+
+so g^{μν}∂_μτ∂_ντ = −1. Three consequences follow. In FLRW with a big-bang singularity, τ is cosmic
+
+time t, and the generative present agrees with the cosmological foliation of §9.3. Where the family
+
+of maximizing geodesics develops caustics, as it does inside collapsed structure, τ loses
+
+differentiability: its level sets acquire corners but remain future Cauchy surfaces, so the present
+
+stays globally well defined through structure formation. At such points the level sets are achronal
+
+topological hypersurfaces rather than smooth spacelike ones; since τ is locally Lipschitz it is
+
+differentiable almost everywhere, and statements that use the unit normal of the foliation hold
+
+wherever it is differentiable. And τ is the maximal single-valued continuation of the unit-norm
+
+solution of g^{μν}∂_μσ∂_νσ = −1: before caustics the two coincide, and afterward the smooth-field
+
+description breaks down while the present defined by τ does not (§11.4).
+
+
+
+Future Cauchy, not necessarily Cauchy. The level sets of regular cosmological time are future Cauchy
+
+surfaces (Andersson, Galloway, and Howard 1998, Corollary 2.6): writing S_a = {τ = a}, the future
+
+domain of dependence is D^+(S_a) = {τ ≥ a}, so every past-inextendible causal curve from an event at
+
+or after a level set meets that level set, and nothing outside it can influence what comes after it.
+
+The level sets need not be Cauchy surfaces in the full, two-sided sense. Because τ tends to zero
+
+toward the past along every inextendible causal curve and increases strictly and continuously along
+
+it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
+
+otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
+
+causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
+
+hole, whose causal past contains the entire exterior, meets every later level set despite its finite

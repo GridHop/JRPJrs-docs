@@ -1,291 +1,313 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 47 of 70 (1,791 words)
+Part 47 of 73 (1,782 words)
 
-h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,
+Corollary 13.14 (A regulated spontaneous-collapse network). Fix a finite, causally orderable family
 
-continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ
+of bounded regions O_k, with smearings h_k supported in O_k, hit probabilities p_k, and widths σ_k.
 
-on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent
+Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
 
-Poisson variables whose means are λ times the four-volumes of the sets (Last & Penrose 2017). A
+the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
 
-realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x₁}, …, O_{xₙ} are causally
+resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
 
-orderable in the sense of Definition 13.8. At each center of an admissible configuration a Gaussian
+the law, not by an experimenter. It has foliation-independent history probabilities, its event
 
-collapse of φ(h_{xᵢ}) with width σ occurs (Proposition 13.12), in any order compatible with the
+statistics in any set of regions do not depend on operations in causally separated regions,
 
-causal order of the regions. The realized history is the finite marked configuration {(x_i, y_i)} of
+including in Sorkin’s configuration, and it is generable from the present field state together with
 
-centers and outcomes.
+the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
 
+Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
 
+regions.
 
-The location of each collapse is fixed by the law, independently of the field state; only its
 
-outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a
 
-Poisson process independently with probability p yields a Poisson process of intensity pλ.
+Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
 
 
 
-Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20
+In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
 
-defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define
+intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
 
-the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full
+0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
 
-Poisson configuration space. Within that scope:
+values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector
 
+nor her kick changes them by more than 10⁻¹³ (Appendix B, item 18).
 
 
-    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law
 
-    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,
+Corollary 13.14 is a first construction of spontaneous relativistic events with the properties CTGP
 
-    and it depends measurably on ξ.
+requires, but its limitations are substantial and should be stated plainly.
 
 
 
-    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of
+    (L1) *Fixed regions.* The family of collapse regions is fixed in advance. This is a
 
-    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the
+    regularization and is not Lorentz-invariant. Section 13.10 lets a covariant Poisson law choose
 
-    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on
+    the centers, proves what then holds exactly, and identifies the obstructions to a fully
 
-    𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.
+    covariant version.
 
 
 
-    (c) *Conditional no-signaling.* For an admissible ξ and any set Y of its collapses, the
+    (L2) *Linear field observables.* The collapse localizes the value of a smeared field, which is
 
-    unconditioned joint law of the outcomes in Y is unchanged by any operation j whose Kraus
+    linear in φ. Collapse theories that localize matter act on mass density, which is quadratic in
 
-    operators commute with every W(g), g in the span of the h_y with y ∈ Y. This holds in particular
+    the fields, and functions of quadratic observables are not Weyl-diagonal in general; Theorem
 
-    for every Weyl-diagonal operation localized in a region causally separated from all the regions
+    13.13 does not apply to them. A mathematically consistent stochastic update need not produce the
 
-    O_y, y ∈ Y.
+    localization that an objective-collapse ontology requires, and whether field-linear collapse can
 
+    play that role is open.
 
 
-    (d) *Covariance of the law.* Let ψ be a time-orientation-preserving isometry of (M, g) with ψ(D)
 
-    = D, and suppose the smearing rule is ψ-covariant, h_{ψ(x)} = h_x ∘ ψ^{−1}. Then transforming
+    (L3) *Energy.* As in collapse models generally, the collapses do not conserve the field’s
 
-    the field state by ψ transforms the joint law of centers and outcomes by ψ. This is covariance
+    energy, because narrowing the distribution of φ(h) broadens that of its conjugate. Proposition
 
-    of the law. A realized configuration is not ψ-invariant.
+    13.16 gives the exact, state-independent cost of each collapse. Any physical version must
 
+    respect the experimental bounds on such effects (Bassi et al. 2013).
 
 
-    (e) *Incremental sampling of the locations.* For disjoint Borel sets D_1, D_2 ⊆ D, the
 
-    configurations Ξ ∩ D_1 and Ξ ∩ D_2 are independent, so the centers in each newly generated
+    (L4) *Free fields and fixed background.* Interacting fields, for which commutators of smeared
 
-    region can be drawn from that region alone, without reference to later regions. This concerns
+    fields are not multiples of the identity, and dynamical geometry are not covered.
 
-    the locations only. It does not show that the quantum-state updates can be carried out
 
-    generatively along a succession of cosmic-time presents, particularly when collapse regions
 
-    straddle the level sets. That is a separate obligation, (E5) of §13.5, which §13.11 meets for
+The construction also illustrates Proposition 13.2 once more. The same random-displacement channel
 
-    one candidate ordering rule.
+can be unraveled by unitary kicks, which localize nothing, by the cosine and sine operators of the
 
+gapless detector, which localize φ(f) only modulo π/λ, or by Gaussian collapses, which localize it
 
+around a single value. No-signaling depends only on the channel. Localization depends on the
 
-Proof. (a) For a fixed admissible ξ, Theorem 13.13 applies, with the Gaussian collapses of
+unravelling, which is the part that a collapse ontology must justify. Proposition 13.15 shows that
 
-Proposition 13.12 as its Weyl-diagonal operations. In the GNS representation of a quasi-free state,
+the unread channel of a Gaussian collapse is itself a Gaussian mixture of unitary kicks.
 
-h ↦ W(h) is strongly continuous, so the Kraus operators, and with them the history probabilities,
 
-depend continuously on the centers. (b) Integrate (a) against Π over 𝒜. The conditional law of the
 
-outcomes given ξ is Q_ξ, because Ξ is independent of the field. (c) Apply Theorem 13.17 with 𝔐 the
+Q13.8 The Unread Collapse Channel: Random Kicks and Energy–Momentum Cost
 
-von Neumann algebra generated by the W(g), g in the span of { h_y : y ∈ Y }. Condition (i) holds
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-because the Kraus operators of the target collapses lie in 𝔐, (ii) holds by Corollary 13.18, and
 
-(iii) holds by the commutation assumption. (d) An isometry preserves dVol_g, so by the mapping
 
-theorem for Poisson processes ψ(Ξ) has the law of Ξ. The free-field dynamics is covariant: the map
+Conventions for continuous outcomes. From here on, an instrument with outcome space (Ω, 𝔉), a
 
-W(f) ↦ W(f ∘ ψ^{−1}) preserves the Weyl relations, because E is invariant under isometries, and it
+standard Borel space such as ℝ or ℝ^n, is a map Δ ↦ I(Δ) from 𝔉 to normal completely positive maps
 
-carries the collapse at x to the collapse at ψ(x). (e) This is the complete independence property of
+on trace-class operators, countably additive in trace norm on every state, with I(Ω) trace-
 
-Poisson processes. □
+preserving. Its Heisenberg duals I*(Δ) are normal, and the dual N* = I*(Ω) of the unread channel is
 
+unital. The Gaussian collapse of Proposition 13.12 is such an instrument, with Ω = ℝ and
 
+I(Δ)(ρ) = ∫_Δ K_y ρ K_y dy, the integral converging in trace norm. All statements about continuous
 
-Theorem 13.21 settles the conditional question. Two questions remain: whether admissible
+outcomes below are made in this sense.
 
-configurations are typical, and whether the smearing rule can be chosen covariantly. The answer to
 
-both is negative, in a precise sense.
 
+Proposition 13.15 (The unread Gaussian collapse is a random kick). Let A be a self-adjoint operator,
 
+possibly unbounded, σ > 0, and K_y = (2πσ²)^{−1/4} exp(−(A − y)²/(4σ²)) for y ∈ ℝ.
 
-Proposition 13.22 (Orderability fails in large volume). Suppose D contains N pairwise disjoint Borel
 
-cells C_1, …, C_N, each of four-volume at least v, such that O_x ∩ O_{x′} ≠ ∅ whenever x and x′ lie
 
-in a common cell. Then
+    (a) The operators K_y are bounded, y ↦ K_y is strongly continuous, and ∫ K_y² dy = 1. The
 
+    outcome y is distributed as the Born-rule distribution of A convolved with a centered Gaussian
 
+    of variance σ².
 
-        Pr(Ξ is admissible) ≤ [e^{−λv} (1 + λv)]^N.
 
 
+    (b) The unread channel is a Gaussian mixture of unitary kicks generated by A:
 
-In Minkowski space, if every h_x is a translate of one test function whose support has nonempty
 
-interior, the cells can be taken as coordinate cubes of a fixed size. The probability that a
 
-configuration in a large box is admissible then decays exponentially with the box’s four-volume.
+        N(ρ) = ∫ K_y ρ K_y dy = ∫ γ(t) e^{−itA} ρ e^{itA} dt,     γ(t) = (2σ²/π)^{1/2} exp(−2σ²t²),
 
 
 
-Proof. Every region lies in its own causal future, so two overlapping regions each meet the causal
+    so the kick parameter t is centered Gaussian with variance 1/(4σ²). In a spectral representation
 
-future of the other, and the relation of Definition 13.8 has a cycle. An admissible configuration
+    of A, N multiplies the kernel ρ(a, a′) by exp(−(a − a′)²/(8σ²)), the characteristic function of
 
-therefore has at most one center in each cell. The cell counts are independent Poisson variables
+    γ evaluated at a − a′.
 
-with means μ_i ≥ λv, and Pr(count ≤ 1) = e^{−μ}(1 + μ) is decreasing in μ. For translates, suppose
 
-the support contains a coordinate ball of radius r about some point c. If x and x′ lie in a cube of
 
-side r/2, then |x − x′| < r, so c + x lies in both translated supports. □
+Proof. (a) Boundedness and strong continuity follow from the functional calculus. For every vector ψ
 
+with spectral measure μ_ψ of A, ∫ ⟨ψ, K_y² ψ⟩ dy = ∫∫ (2πσ²)^{−1/2} exp(−(a − y)²/(2σ²)) dy
 
+dμ_ψ(a) = ‖ψ‖², and the same integrand, integrated over a only, is the convolution formula for the
 
-Proposition 13.23 (The order of interfering collapses matters). Let h_1 and h_2 be real test
+outcome density. (b) By the spectral theorem in multiplication form, the Hilbert space is L²(X, ν)
 
-functions, σ_1, σ_2 > 0, and ρ a state in which φ(h_1) and φ(h_2) have finite variances V_1 and V_2.
+with A acting as multiplication by a real function a. A trace-class ρ is Hilbert–Schmidt, with a
 
-Apply Gaussian collapses of φ(h_1) and φ(h_2) to ρ in either order. If collapse 1 is applied first,
+kernel ρ(ξ, ξ′). The kernel of K_y ρ K_y is κ_y(a(ξ)) ρ(ξ, ξ′) κ_y(a(ξ′)), with
 
-the outcomes have variances V_1 + σ_1² and V_2 + σ_2² + E(h_1, h_2)²/(4σ_1²). If collapse 2 is
+κ_y(a) = (2πσ²)^{−1/4} exp(−(a − y)²/(4σ²)); completing the square as in the proof of Proposition
 
-applied first, the outcomes have variances V_1 + σ_1² + E(h_1, h_2)²/(4σ_2²) and V_2 + σ_2². Hence,
+13.12 and integrating over y gives exp(−(a(ξ) − a(ξ′))²/(8σ²)) ρ(ξ, ξ′). The kernel of
 
-whenever E(h_1, h_2) ≠ 0, the two orders give different joint laws, for every such state.
+e^{−itA} ρ e^{itA} is e^{−it(a(ξ) − a(ξ′))} ρ(ξ, ξ′), and ∫ γ(t) e^{−itd} dt = exp(−d²/(8σ²)). The
 
+two trace-class operators therefore have the same kernel and coincide. □
 
 
-Proof. Each outcome is the Born-rule value of the collapsed observable in the state at its collapse,
 
-plus independent Gaussian noise of variance σ_k² (Proposition 13.15(a)). If collapse 1 comes first,
+The selective instrument and its unread channel must be kept apart. Selectively, a collapse with
 
-its unread effect on the second outcome is the random kick of Proposition 13.15(b). Since
+outcome y multiplies the spectral amplitude of A by a Gaussian of width σ centered at y and
 
-e^{itφ(h₁)} φ(h_2) e^{−itφ(h₁)} = φ(h_2) − t E(h_1, h_2), the distribution of φ(h_2) after the kick
+genuinely narrows the distribution of A. The unread channel is a random-unitary channel, and it has
 
-is that of its value in ρ shifted by −t E(h_1, h_2), with t independent of the state, of mean zero
+a second unravelling in which the recorded outcome is the kick parameter t. That record is
 
-and of variance 1/(4σ_1²). The mean is unchanged and the variance grows by E(h_1, h_2)²/(4σ_1²). The
+independent of the state, and each kick leaves the distribution of A unchanged. The two unravellings
 
-other order is symmetric. □
+localize differently and have the same channel, which is Proposition 13.2 in its sharpest form. No-
 
+signaling, a property of the channel, can therefore be established in the random-kick picture, while
 
+localization, a property of the unravelling, cannot. For a free field, e^{itφ(h)} W(g)
 
-Proposition 13.24 (No Lorentz-invariant law for random smearings). On four-dimensional Minkowski
+e^{−itφ(h)} = e^{−itE(h,g)} W(g), so each kick multiplies Weyl operators by phases. This is the
 
-space, with a free field of mass m ≥ 0, or in any dimension with m > 0, let x be a point and μ a
+mechanism behind Proposition 13.12, and it is what Theorem 13.17 below abstracts.
 
-Borel probability measure on the set of real test functions h with Eh ≠ 0. Then μ is not invariant
 
-under the Lorentz transformations about x. In particular, no single test function with Eh ≠ 0 is
 
-invariant under them.
+Proposition 13.16 (Energy–momentum cost of Gaussian collapse). Let N be the unread channel of
 
+Proposition 13.15.
 
 
-Proof. By Proposition 13.16(c), and its analogue in other dimensions for m > 0, the unit vector u(h)
 
-= ΔP(h)/(ΔP(h) · ΔP(h))^{1/2} is a continuous, Lorentz-equivariant map into the hyperboloid H³ of
+    (a) *Position collapse of a particle.* Take one degree of freedom with [Q, P] = iħ and a real
 
-future-directed unit timelike vectors, and it is unaffected by translating h. If μ were invariant,
+    potential V that is locally integrable and bounded below, and let H be the self-adjoint operator
 
-its image under u would be a Lorentz-invariant probability measure ν on H³. Choose R with ν(K) >
+    of the closed quadratic form q(ψ) = ‖Pψ‖²/(2m) + ⟨ψ, Vψ⟩ on the form domain D(P) ∩ D(|V|^{1/2}).
 
-1/2, where K is the closed hyperbolic ball of radius R about a unit vector e. A boost of rapidity
+    Call a state ρ = Σ_i p_i |ψ_i⟩⟨ψ_i| of finite energy if every ψ_i lies in the form domain and
 
-greater than 2R carries K onto the ball of radius R about a point at hyperbolic distance greater
+    ℰ(ρ) = Σ_i p_i q(ψ_i) is finite. For A = Q, if ρ has finite energy, then so does N(ρ), and
 
-than 2R from e, which is disjoint from K. By invariance it also has measure greater than 1/2, so the
 
-total measure would exceed 1. □
 
+        ℰ(N(ρ)) − ℰ(ρ) = ħ² / (8mσ²),
 
 
-The hypothesis on dimension and mass excludes one genuine exception. For a massless field in 1 + 1
 
-dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
+    independently of ρ and of V. Collapsing all three coordinates of a particle in three dimensions
 
-map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
+    costs 3ħ²/(8mσ²).
 
-class it states: point-centered smearings of a free field, drawn from a law attached to the center.
 
-It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
 
-Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
+    (b) *Quadratic systems.* For finitely many canonical degrees of freedom R = (q_1, …, q_n, p_1,
 
-this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
+    …, p_n), let H = ½ R^T M R with M real, symmetric, and positive definite, and let A be linear in
 
+    R. Then [A, [A, H]] is a multiple of the identity and, for every state of finite energy in the
 
+    sense of (a),
 
-What the obstructions teach. Randomizing the locations does not by itself yield a covariant
 
-spontaneous-collapse law. The construction holds exactly on every admissible configuration (Theorem
 
-13.21). It fails in two precise places. First, admissibility is lost in large volumes (Proposition
+        ℰ(N(ρ)) − ℰ(ρ) = −(1/(8σ²)) [A, [A, H]].
 
-13.22), and the order of interfering collapses then has physical consequences (Proposition 13.23).
 
-Second, no Lorentz-invariant law for the smearing of a free field at a center exists (Proposition
 
-13.24). A point process with a covariant law therefore does not supply covariant extended events.
+    (c) *Free fields in 3 + 1 dimensions.* For a free scalar field of mass m ≥ 0 on four-dimensional
 
-Each available repair adds structure at each event, and the structure should be named.
+    Minkowski space in its Fock representation, with energy–momentum P^μ, a real test function h
 
+    with Eh ≠ 0, and A = φ(h), every state ρ of finite energy, Tr(ρ H) < ∞, satisfies
 
+    Tr(N(ρ) P^μ) = Tr(ρ P^μ) + ΔP^μ(h) for all four generators, where
 
-Remark 13.25 (Repairs and their costs).
 
 
+        ΔP^μ(h) = (1/(4σ²)) ∫ dμ_m(k) k^μ |ĥ(k)|²,     dμ_m(k) = d³k / ((2π)³ 2ω_k),
 
-    (i) *A background frame.* Translates of a fixed smearing are covariant under translations, and
 
-    under whatever rotations leave the smearing invariant, but not under boosts. By Campbell’s
 
-    formula, the expected energy–momentum injected by the collapses centered in D is then λ Vol(D)
+    with k⁰ = ω_k = (|k|² + m²)^{1/2} and ĥ(k) = ∫ h(x) e^{ik·x} d⁴x. Equivalently, ΔP^μ(h) is the
 
-    ΔP(h). It is finite, and it is a fixed future-directed four-vector whose rest frame is a
+    conserved energy–momentum of the classical solution Eh, divided by 4σ². It does not depend on
 
-    preferred frame for the energy injection.
+    the state; it is unchanged when h is translated; it transforms as a four-vector,
 
+    ΔP(h ∘ Λ^{−1}) = Λ ΔP(h); and it is future-directed and timelike.
 
 
-    (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
 
-    probability tends to zero as the domain grows, so it has no infinite-volume version without
+    (d) *Curved backgrounds.* Let φ be the minimally coupled free scalar field of mass m ≥ 0 on a
 
-    further work. On a finite domain the conditioned law has a forward form (Proposition 11.1), but
+    four-dimensional globally hyperbolic spacetime, ω a Hadamard state, and h a real test function.
 
-    that form depends on the extent of the domain still to be generated.
+    Then the state ω_N = ω ∘ N* after an unread Gaussian collapse of φ(h) is Hadamard, its
 
+    symmetrized two-point function is that of ω plus (Eh ⊗ Eh)/(4σ²), and its renormalized
 
+    stress–energy tensor, defined by Hadamard point-splitting, is
 
-    (iii) *Ordering conflicting collapses by a rule.* Ordering them by the times of their centers in
 
-    a chosen frame makes the law frame-dependent. In the numerical check, 234 of 300 sampled non-
 
-    admissible configurations receive different laws in two frames of relative rapidity 0.6
+        ⟨T_{μν}⟩_{ω_N} = ⟨T_{μν}⟩_ω + T^{cl}_{μν}[Eh] / (4σ²),
 
-    (Appendix C.1, item C3(f)). A thinning rule applied in generative order, which keeps a candidate
+
+
+    where T^{cl}_{μν}[u] = ∇_{μu} ∇_{νu} − ½ g_{μν} (∇^{αu} ∇_{αu} − m²u²) is the classical
+
+    stress–energy tensor, in signature (+, −, −, −).
+
+
+
+Proof. In each case N*(B) = ∫ γ(t) e^{itA} B e^{−itA} dt by Proposition 13.15(b). (a) The unitary
+
+e^{−itQ} preserves the form domain: it commutes with V, and the Weyl relation e^{itQ} P
+
+e^{−itQ} = P − ħt gives P e^{−itQ} = e^{−itQ}(P − ħt) on D(P). Hence
+
+q(e^{−itQ}ψ) = q(ψ) − (ħt/m)⟨ψ, Pψ⟩ + ħ²t²‖ψ‖²/(2m), where ⟨ψ, Pψ⟩ is finite on the form domain. The
+
+energy functional ℰ is affine, and, being a supremum of normal functionals given by spectral
+
+truncations of the bounded-below operator H, it satisfies ℰ(∫ γ(t) ρ_t dt) = ∫ γ(t) ℰ(ρ_t) dt by
+
+monotone convergence. Averaging over t, with γ of mean zero and variance 1/(4σ²), gives the result.
+
+(b) The unitary e^{itA} is a Weyl operator of the canonical system. It preserves the form domain of
+
+H and shifts R by t times a constant vector s, so H becomes H + t L + t² H(s), with L linear in R
+
+and H(s) the value of the quadratic form on s. Averaging gives H(s)/(4σ²), and differentiating twice
+
+at t = 0 shows that −[A, [A, H]] = 2H(s). (c) For real t, e^{itφ(h)} φ(f) e^{−itφ(h)} = φ(f) − t
+
+E(h, f), so conjugation by e^{itφ(h)} displaces the field by the classical solution −t Eh. Under a
+
+displacement by a classical solution u of finite energy, the normal-ordered generators transform as

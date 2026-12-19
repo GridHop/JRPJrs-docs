@@ -1,295 +1,311 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 48 of 64 (1,791 words)
+Part 48 of 66 (1,789 words)
 
-    depend on the preparation and recording procedure: a clock not recorded at the first event, an
+L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
 
-    unsharp recording, or a comparison across more than one transition gives different values.
+and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
 
+weights w_i ≥ 0 summing to 1 and unit vectors Φ_i ∈ L²(ℝ, H_r), and for almost every y the operator
 
+ρ(y) = Σ_i w_i |Φ_i(y)⟩⟨Φ_i(y)| on H_r is positive and trace-class, with trace p(y), the Born-rule
 
-Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present
+density of the reading, since Σ_i w_i ∫ ‖Φ_i(y)‖² dy = 1. For every such y with p(y) > 0, the post-
 
-state as input; the choice of a subsystem as clock for purposes of description is not an input to
+reading state is the normalized density operator ρ(y)/p(y) on H_r together with the record y. The
 
-the law. If a clock interacts with the system, event probabilities depend on the clock’s physical
+pointer that has been read does not enter this state as a quantum system: it takes no further part
 
-state, but that is a dependence on the present physical state, not on the choice of description. (b)
+in the dynamics, and its idealized position eigenvector, which is not normalizable, is not needed.
 
-and (c) follow from the definitions. (d) The first recording projects the clock onto a position
+The present physical state after a reading is therefore well defined, as generability requires, for
 
-eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated
+every reading outside a set of probability zero.
 
-propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on
 
-the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the
 
-ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all
+Three achievements should be kept apart.
 
-displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)
 
-with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice
 
-values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives
+    (i) Deriving the Gaussian measurement statistics, the effective field instruments, and their
 
-Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0
+    causal properties from local coupling densities: established in the stated free-field model
 
-gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site
+    (Proposition 13.31(a)–(e)).
 
-propagator. The computation is item 16 of Appendix B. □
 
 
+    (ii) Constructing a consistent probability law for the pointer records, including infinitely
 
-Proposition 14.2 has an external generative order built in: the stage index is a parameter of the
+    many centers: established under the stated assumptions (Lemma 13.30, Proposition 13.31(f)), as a
 
-model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that
+    law of records rather than a global present state; it does not establish infinite-volume
 
-clock-relative localization and ordering can differ from generative order without contradiction. It
+    generability.
 
-does not derive a definite generative order from clock-neutral data. That is the task of
 
-§§14.4–14.6.
 
+    (iii) Deriving objectively definite, spontaneous pointer outcomes without a further postulate:
 
+    not established. The local unitary coupling does not select a single outcome, and the
 
-Q14.4 A Proposed Temporal Identification Criterion
+    construction relies on postulate (R) instead.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Postulate (R) is of the same kind as the event law of the finite model (Definition 4.1) and as the
 
-Definition 14.3 (Temporal cross-frame identification; a proposal). A clock-relative description
+collapse law of Candidate extension 13.27: in each, the occurrence of a definite event, with
 
-consists of a valid clock reduction, which may be partial, state-dependent, or defined only on a
+probabilities fixed by the law, is primitive. What the pointer variant changes is where the
 
-subspace, together with its domain of physical states. Two clock-relative descriptions identify the
+postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
 
-same CTGP history when (i) the physical state lies in both domains, (ii) they arise from the same
+postulates readings of pointers and derives the instrument on the field. It thus relocates the
 
-realized event history, and (iii) they agree on every clock-neutral event proposition, that is,
+collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
 
-every Tier 1 proposition stated without reference to clock readings, that can be evaluated in both.
+three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
 
-A family of clock-relative descriptions is consistent when every pair satisfies (i)–(iii) on the
+labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
 
-intersection of their domains, and when, wherever three descriptions share a domain, the
+in the dynamics and serves afterwards as the record of y, and the present physical state after the
 
-correspondences between events that they induce compose.
+reading is the normalized conditional state of the field and the other pointers together with that
 
+record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
 
+belong to the present physical state: during its coupling a pointer is part of that state, and the
 
-The criterion deliberately does not require that two clocks assign the same time coordinates to
+law of its reading depends only on that state, so the variant is generable for finite configurations
 
-events, nor that their conditional state vectors coincide. It is the temporal counterpart of
+(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
 
-Criterion 5.5, with clock-neutral event propositions in place of the translated truth profile.
+pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
 
-Criterion 5.5 identifies descriptions through a single global orbit, which presupposes globally
+pre-chirped state, and what physical system carries its record. Without such an account, the pointer
 
-defined unitary reductions. Definition 14.3 replaces that orbit by a family of overlapping
+variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
 
-admissible descriptions with consistency conditions on their common domains, which is what is needed
+from the field to the pointers rather than solving it.
 
-when temporal reductions are partial, state-dependent, or available only locally (§14.1).
 
 
+Which properties survive. Measured against the six parts of Proposition 13.28, the three
 
-Conjecture 14.4 (Clock-neutral realized-history equivalence). For a specified class of constrained
+implementations compare as follows.
 
-systems with two admissible quantum clocks, possibly imperfect, and a clock-neutral normalized event
 
-instrument whose interventions are represented within the constraint, all valid clock reductions
 
-assign the same probabilities to corresponding finite realized-event histories. Moreover, on the
+    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
 
-domains of the reductions, the clock-neutral instrument intertwines with clock-relative instruments,
+    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
 
-R_A ∘ ℐ^{phys} = ℐ^A ∘ R_A and R_B ∘ ℐ^{phys} = ℐ^B ∘ R_B, for compositions of events as well as
+    (Proposition 13.31(a)–(b)), and needs no ordering rule.
 
-single events. This holds although the two descriptions can assign different temporal localizations,
 
-and different orderings, to the events.
 
+    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
 
+    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
 
-A statement of the conjecture for a given class must specify the domains of the reductions and what
+    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
 
-makes events in two descriptions correspond. Agreement of probabilities is not enough, because one
+    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
 
-physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore
+    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
 
-concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is
+    13.31(b).
 
-possible: a clock-relative description may admit no globally valid ordering of the events. Section
 
-14.5 proves it for one family of instruments, late-record projective measurements, in a model with
 
-two ideal clocks. A proof for a broader class would establish a realized-history measure shared
+    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
 
-across clocks. It would not show that the events are generated in a fundamental succession, which
+    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
 
-requires an ordering compatible with the constraint and its gauge symmetries (§14.6).
+    region does not meet the causal past of the targets, on every configuration
 
+    (Proposition 13.31(e)); it is not established for arbitrary interventions. The second limit
 
+    above does not arise for such operations, since no rule orders them.
 
-Q14.5 Two Ideal Clocks With the Interventions in the Constraint
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
 
+    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
 
-The construction of this subsection removes the external stage index of Proposition 14.2. The
+    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
 
-interventions are part of the constraint, and the events, their probabilities, and their instruments
+    configurations and given postulate (R), by forward generation through a local coupling, each
 
-are defined on the physical Hilbert space.
+    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
 
+    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
 
+    constructed.
 
-Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonical pair (T, P) with [T,
 
-P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
 
-Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
+    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
 
-switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock, c(k) ∈
+    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
 
-{A, B}. The constraint is
+    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
 
+    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
 
+    correlations depend on the cosmic frame only through the smearings.
 
-        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
 
 
+    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
 
-Proposition 14.5 (Two ideal clocks and record events).
+    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
 
+    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
 
+    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
 
-    (a) *Physical states and reductions.* In the representation in which T_A and T_B act by
+    present state containing infinitely many pointers, and it does not establish the generation of
 
-    multiplication, ĈΨ = 0 is the transport equation i(∂_{tA} + ∂_{tB})Ψ = H_Δ(t_A)Ψ along the lines
+    those records in an infinite volume.
 
-    of constant offset Δ = t_A − t_B, where
 
 
+What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
 
-        H_Δ(s) = H_S + Σ_{c(k)=A} g_k(s) V_k + Σ_{c(k)=B} g_k(s − Δ) V_k.
+non-admissible configurations the two differ, so the gapless-pointer construction is a different
 
+candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
 
+realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
 
-    Its solutions are Ψ(t_A, t_B) = U_Δ(t_A) χ(Δ), with U_Δ(s) the unitary propagator of H_Δ from a
+ordering rule.
 
-    fixed initial value s_0 and χ: ℝ → K. With the inner product ⟨Ψ, Ψ′⟩ = ∫ ⟨χ(Δ), χ′(Δ)⟩ dΔ, the
 
-    physical Hilbert space is H_{phys} ≅ L²(ℝ, K). The offset T_A − T_B commutes with Ĉ. For every
 
-    pair of readings τ and τ′, the reductions R_A(τ): Ψ ↦ Ψ(τ, ·) and R_B(τ′): Ψ ↦ Ψ(·, τ′) are
+The pointer realization has further costs. First, as explained above, it adds physical degrees of
 
-    unitary from H_{phys} onto L²(ℝ, K).
+freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
 
+through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
 
+the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
 
-    (b) *Temporal localization.* Relative to clock A, interactions keyed to A act at the definite
+point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
 
-    A-times [a_k, b_k], and interactions keyed to B act at the A-times [a_k + Δ, b_k + Δ], which are
+function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
 
-    spread according to the distribution of the offset in the state. Relative to clock B the roles
+and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
 
-    are exchanged.
+freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
 
+the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
 
+of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
 
-    (c) *Record events.* Let E_1, …, E_n be commuting projections on K, each commuting with H_S. Let
+Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
 
-    H_{phys}^I be the subspace of physical states whose offsets lie in a bounded interval I = [δ_−,
+each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
 
-    δ_+], and let s* be an A-time after every interaction for every Δ ∈ I, that is, s* ≥ b_k for
+pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
 
-    interactions keyed to A and s* ≥ b_k + δ_+ for those keyed to B. Then the operators O_j =
+not adopted.
 
-    U_Δ(s*)† E_j U_Δ(s*), acting pointwise in Δ, are commuting projections on H_{phys}^I, and
 
 
+Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
 
-        R_A(τ) O_j = E_j R_A(τ)  for τ ≥ s*,     R_B(τ′) O_j = E_j R_B(τ′)  for τ′ ≥ s* − δ_−.
+frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
 
+collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
 
+to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
 
-    Every finite history of record outcomes therefore has the same probability in the clock-neutral
+the candidate is defined for a free field on a fixed background, on every domain of finite four-
 
-    description and in either reduction at late readings. The clock-neutral instruments {O_j, 1 −
+volume and, when cosmological-time slabs have finite volume, on infinite histories
 
-    O_j} intertwine with the record measurements {E_j, 1 − E_j} relative to either clock, and they
+(Proposition 13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW
 
-    compose in any order.
+spacetime of the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-
 
+interacting particles from given initial data. In generability, the candidate can be generated
 
+forward along cosmological time in its free-field representation (Proposition 13.28(d)), and in its
 
-    (d) *Superposed order.* If an interaction keyed to A and one keyed to B have non-commuting
+gapless-pointer form, for finite configurations and given its reading postulate, through a local
 
-    operators, the order in which they act depends on Δ. The law of the record outcomes is then the
+coupling (Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash
 
-    mixture ∫ ‖χ(Δ)‖² P_Δ(α) dΔ of the laws P_Δ for the definite orders fixed by each offset, with
+locations to be physically instantiated in the present state, which is open (§13.12). In
 
-    P_Δ computed from χ(Δ)/‖χ(Δ)‖. Interference between the orders appears only in observables that
+phenomenology, the candidate predicts, as theoretical consequences of the free-field model, energy
 
-    are not diagonal in the offset.
+injected at rest in the cosmic frame and, at the scales τ and ℓ, order effects for interfering
 
+interventions and cosmic-frame-dependent correlations among collapse outcomes. The last two arise
 
+from the ordering rule and are absent in the gapless-pointer form, whose outcome correlations depend
 
-    (e) *Interference between the orders.* Suppose H_S = 0, let f be a wave packet in the offset
+on the cosmic frame only through the smearings. None of these effects has yet been turned into an
 
-    whose translates by δ_1 and δ_2 have disjoint supports in I, let ψ be a unit vector in K, and
+operational prediction for an apparatus; any that become observable must respect the experimental
 
-    let χ(Δ) = (f(Δ − δ_1) + f(Δ − δ_2)) ψ/√2. Suppose that U_Δ(s*) equals a fixed unitary W_k for
+bounds on collapse effects (Bassi et al. 2013) and on preferred-frame effects (Kostelecký & Russell
 
-    every Δ in the support of f(· − δ_k), as when each interaction is completed within either
+2011), whereas a fully covariant model predicts no such frame dependence. In localization, both
 
-    branch. Let 𝒰* multiply χ(Δ) by U_Δ(s*), let F_+ be the projection onto the offset-coherent wave
+leave open how matter, rather than a field amplitude, is localized (L2, D7).
 
-    function f_+ = (f(· − δ_1) + f(· − δ_2))/√2, acting trivially on K, and let O_+ = 𝒰*† F_+ 𝒰*. As
 
-    in (a), physical states are represented by their initial data χ, so 𝒰* carries a physical state
 
-    to its late-time data, and O_+ is the late-time projection F_+ expressed in the initial-data
+Adopting the candidate would change CTGP in one respect only: cosmological time would enter the
 
-    representation. Then O_+ is a projection on H_{phys}. Relative to A at τ ≥ s*, and relative to B
+collapse law, and the generative foliation would become empirically accessible in principle. In the
 
-    at τ′ ≥ s* − δ_−, it is the projection onto the corresponding coherent superposition of readings
+gapless-pointer form it would enter only through the smearing law. That is a substantive commitment,
 
-    of the other clock, and
+whose consequences become testable once its predicted preferred-frame effects are turned into
 
+operational predictions. It is recorded here as a candidate, with its law, its variants, and its
 
+predicted signatures stated, and it is not adopted.
 
-        ⟨Ψ, O_+ Ψ⟩ = ½ (1 + Re⟨W_1 ψ, W_2 ψ⟩).
 
 
+Q13.12 Candidate Relativistic Realizations
 
-    For an incoherent mixture of the two offsets the same probability is ½, and when W_{1ψ} = W_{2ψ}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    it is 1. Its departure from ½ is half the real part of the overlap of the states produced by the
 
-    two orders of the interactions.
 
+Relativistic flash model. Tumulka’s relativistic GRW model (rGRWf) treats discrete spacetime flashes
 
+as objectively realized events, with a Lorentz-invariant law for their joint distribution, for a
 
-Proof. (a) The operator ∂_{tA} + ∂_{tB} differentiates along the lines of constant Δ, with s = t_A
+fixed number of non-interacting distinguishable particles (Tumulka 2006). Its law refers to
 
-as parameter, so on each line the constraint reads i dΨ/ds = H_Δ(s)Ψ, whose solutions are
+hyperboloids centered on each particle’s previous flash, which is one way of supplying the local
 
-U_Δ(s)χ(Δ). The offset commutes with P_A + P_B, since [P_A, T_A] = [P_B, T_B] = −i, and with every
+frame that, by Proposition 13.24, a point-centered law needs. It is the natural first test case. A
 
-function of T_A and T_B. Relative to A, the conditional state is ψ_A(τ)(t_B) = U_{τ − tB}(τ) χ(τ −
+continuous generative present can contain a locally finite set of discrete flash events, so discrete
 
-t_B). Its norm is ∫ ‖χ(Δ)‖² dΔ because each U_Δ(τ) is unitary, and every ψ is attained, with χ(Δ) =
+flashes do not imply discrete ontological time. The open questions are whether the flash law can be
 
-U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the
+represented as a generable process on CTGP’s cosmic-time hypersurfaces, with a physically
 
-same. (b) This follows from the form of H_Δ, read along the lines t_A = τ (relative to A) or t_B =
+instantiated present state on each, and whether the construction extends to interacting fields,
 
-τ′ (relative to B). (c) For Δ ∈ I and s ≥ s*, no interaction is active, so U_Δ(s) = e^{−iHS(s − s*)}
+particle creation, renormalization, and curved backgrounds. A realistic interacting relativistic
 
-U_Δ(s*), and E_j commutes with the first factor. For τ ≥ s* this gives U_Δ(τ) O_j(Δ) = E_j U_Δ(τ),
+quantum field theory is a much harder target than a non-interacting model.
 
-pointwise in t_B = τ − Δ, which is the first identity. For τ′ ≥ s* − δ_−, every point t_A = τ′ + Δ
+
+
+Spontaneous events. The detector networks of §13.6 are a measurement model: their events are
+
+triggered by specified couplings. A spontaneous relativistic model would replace them by events

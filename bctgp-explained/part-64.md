@@ -1,425 +1,359 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 64 of 70 (1,793 words)
+Part 64 of 73 (1,796 words)
 
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+physical framework of CTGP is therefore logically independent of the criterion; this appendix
 
-generative stage.
+explores one philosophical extension consistent with the ontology but not required for its physical
 
+validity.
 
 
-E.6 Against Retrofitting
 
-~~~~~~~~~~~~~~~~~~~~~~~~
+A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
 
+in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
 
+physics may have? The answer turns on the distinction between ontological discreteness and symbolic
 
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
 
-detection was constrained by conditions at the source stage, whose consequences propagated through
+structure itself: actual causal events are generated sequentially, each inheriting the full
 
-an unbroken chain of lawful transformations, with no point at which the chain could have been
+intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
 
-inserted after the fact. The present inherited the causal consequences of the past; it did not
+discreteness: a finite state machine manipulates representations of structure according to rules,
 
-author them.
+without thereby instantiating the intrinsic properties of the system it represents. Whether the
 
+computing hardware has experiential properties of its own is a separate question this criterion
 
+leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
 
-E.7 What SN1987A Bears On
+such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
 
-~~~~~~~~~~~~~~~~~~~~~~~~~
+so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
 
+system lacking those capacities could not have psychological pain, whatever it computes or
 
+represents. Having them would be necessary but not sufficient, and whether any artificial system has
 
-Claim                                        | Does SN1987A bear on it?
+them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
 
----------------------------------------------+------------------------------------------------------
+a genuine event with intrinsic physical properties; a bit in a register is a representation of such
 
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
+an event. The distinction is not between fine-grained and coarse-grained physics but between
 
-                                             | determinate σ-placement is incompatible with a purely
+instantiation and representation. Russellian monism makes this precise: physical processes have both
 
-                                             | local-bubble ontology.
+structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
 
+which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
 
+follows is a claim about level of description rather than about substrate: the represented structure
 
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
 
+not a locus of experience. This leaves entirely open what the physical system carrying out the
 
+computation may instantiate on its own account, which is a question about that system's intrinsic
 
-“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
+properties and is not settled by the fact that the system is being used to represent something else.
 
-                                             | low value.
+This argument does not require physics to be continuous; it requires only that computation be
 
+representational, which is constitutive of what computation is.
 
 
-“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
 
-                                             | cross-validating given a foliation; the case cannot
+This distinction can be stated formally as the Representation–Instantiation Distinction.
 
-                                             | select the foliation.
+Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
 
+symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
 
+dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
 
-“The block universe is false”                | No. Nothing here discriminates between CTGP and
+is that computation manipulates representations of states, while physical dynamics generate actual
 
-                                             | eternalism.
+states. A computation is therefore a mapping between symbolic states that represents a physical
 
+process; a physical process instantiates that process. The corollary is familiar at the macroscopic
 
+level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
 
-Table E.2. The bearing of SN1987A on claims about time and co-presence.
+the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
 
+intrinsic causal dynamics of the brain it represents, because the simulation operates on
 
+representations of those dynamics rather than on the dynamics themselves. The claim is that the
 
-E.8 Summary
+simulated brain is not a second locus of experience; it is not a claim about whether the simulating
 
-~~~~~~~~~~~
+machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
 
+stipulation but a direct application of the Representation–Instantiation Distinction to the case of
 
+qualia—grounded in the philosophy of computation, not merely asserted.
 
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
 
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
 
-stage; those messengers propagated as present-state configurations through every intervening stage;
+Clarification of Intrinsic Physical Properties. The distinction between digital representation and
 
-and their present organization is structured enough that the source stage can be reconstructed from
+ontological physical process requires clarification. CTGP’s physically instantiated criterion does
 
-it, consistently across independent channels. That a co-present terrestrial stage existed follows
+not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
 
-from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
+quantum gravity). Rather, the claim concerns the difference between representation and
 
-time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
+instantiation.
 
-supernova does not.
 
 
+A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
 
-The past is gone. Its consequences are here, organized well enough to read — and the reading is
+property corresponding to redness, pain, or any other qualitative character. Its significance is
 
-nearly independent of reference frame, because we are nearly comoving.
+purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
 
+system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
 
+properties determined by the role it plays in causal interactions. These properties are not merely
 
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
+structural relations but include the local physical character of the event itself.
 
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
 
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
 
-the objection that the framework reads its own ontology into evidence that does not select for it.
+This position aligns with Russellian monism, which holds that physics describes relational structure
 
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
+while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
 
-harder to dislodge.
+following ontological claim: physical events possess intrinsic properties that ground both causal
 
+powers and qualitative character. Physics describes the structural relations between these events,
 
+while the intrinsic properties provide the ontological substrate of experience.
 
-----------------------------------------------------------------------------------------------------
 
-Appendix QA. Frame-Relative Forms in the Ring Model
 
-----------------------------------------------------------------------------------------------------
+The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
 
+and the conditions for qualitative experience are not the same conditions. Intelligence is specified
 
+functionally — by what a system does — and is therefore settled by functional duplication.
 
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
+Qualitative character is not specified functionally, and no argument from task performance
 
-(p, q) = (a−c, b−c).
+establishes it. A system may satisfy the first set of conditions completely while the second remains
 
+an open question.
 
 
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
 
----------------------+---------------------+---------------------+--------------------
+The argument against strong functionalism does not depend on the representation/instantiation
 
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
+framing and is not weakened by the scoping above. It follows from Russellian monism alone:
 
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
+functional equivalence is specified structurally; intrinsic character is not fixed by structure;
 
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
+therefore functional duplication does not settle phenomenal identity. This holds whatever the
 
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
+substrate of either system, and it is unaffected by any question about what a simulating machine
 
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
+instantiates.
 
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
 
 
+The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
 
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
+structural relations between events without thereby instantiating the intrinsic physical properties
 
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
+of the processes it represents. This claim is metaphysical rather than empirical, but it functions
 
+analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
 
+quantum states).
 
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
 
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
 
+Three further claims should be kept apart here. The first is what the criterion denies: a system
 
+that represents another system's experience does not thereby have that experience. Experience is
 
-----------------------------------------------------------------------------------------------------
+here understood to involve subject-relative registration — there being someone for whom the content
 
-Appendix QB. Verification Script and Output
+occurs — and a representation of a subject does not constitute one. This is a clarification of terms
 
-----------------------------------------------------------------------------------------------------
+rather than a theory of consciousness, and nothing in it turns on whether experienced content is
 
+also available for report, attention, or behavioral control. The denial concerns representation
 
+only, and carries no implication about what the representing system may undergo on its own account.
 
-The following Python script builds the model of Part VII in the kinematical space, constructs the
+The second concerns range: a conscious existence can only be aware of what can reach it, and what
 
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
+can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces
 
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
+permit. Differently constituted systems therefore differ in their interactive capacities — in what
 
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
+they can receive, register, and enter into — and their experiential ranges, including the scope,
 
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
+integration, persistence, and contents of awareness, are correspondingly not identical. These
 
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
+constraints are specifiable in physical terms, whereas experiential range is not; the former
 
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
+constrains the latter without determining or revealing it. The criterion asserts the non-identity of
 
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
+ranges; it does not specify the content of any range, and it does not hold that experience is
 
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
+available only to non-digital substrates. The third concerns realization: within a shared
 
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
+experiential category, each experiencer instantiates that experience in a way particular to itself —
 
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
+a point holding between any two experiencers and implying nothing about substrate in particular.
 
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
 
-collapse at C (Proposition 13.12, Corollary 13.14).
 
+D.5 Substrate-Sensitivity and the Mapping Problem
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
 
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
 
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
+CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
 
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
+necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
 
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
+substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
 
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
+and causally continues information — shape the character of experience. This is the mapping problem,
 
-0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
+explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
 
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
+instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
 
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
+quale mapping. That mapping requires additional theoretical work.
 
-p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
 
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
 
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
+Three bridge principle options are available:
 
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
 
-centered at separation d. Analytical results are proved in the text; the script checks them
 
-numerically to double-precision tolerance.
+• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
 
+  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
 
+  CTGP's temporal ontology.
 
-# Numerical checks for the Z_N three-particle QRF model with
+• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
 
-# flash-type stochastic collapse (companion to Parts V–X of
+  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
 
-# "Branching Cosmic-Time Generative Presentism").
+  successor theory provides the specific mapping.
 
-import itertools
+• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
 
-import numpy as np
+  present-slice structure constrains — into macro-experiential properties. CTGP's physically
 
-from scipy.linalg import expm
+  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
 
+  roles.
 
 
-N = 5                      # sites on the ring Z_N
 
-lam = 0.6                  # hit probability per stage
+CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
 
-s = 0.8                    # flash width (in lattice units)
+mapping from the intrinsic properties of causally continuous, classicalized physical processes at
 
-Jhop, g, tau = 0.7, 0.9, 0.5
+Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
 
-rng = np.random.default_rng(7)
+question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
 
+and protopanpsychist composition — the framework constrains but does not decide between them.
 
 
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
 
-def ridx(x, y): return (x % N) * N + (y % N)
+D.6 The Remaining Mapping Problem
 
-D, d2 = N**3, N**2
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-# global translation U_g and projector onto the invariant (physical) sector
+CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
 
-def U(gg):
+experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
 
-    M = np.zeros((D, D))
+the first but leaves the second partially open.
 
-    for a, b, c in itertools.product(range(N), repeat=3):
 
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
 
-    return M
+The framework establishes that qualia occur only in ongoing, causally continuous physical processes
 
-Pi = sum(U(gg) for gg in range(N)) / N
+located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
 
+(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
 
+not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
 
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
+why a given neural pattern corresponds to the experience of red rather than blue).
 
-def J(frame):
 
-    M = np.zeros((D, d2))
 
-    for f in range(N):
+D.6.1 Scope of the Mapping Claim
 
-        for x, y in itertools.product(range(N), repeat=2):
 
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
 
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
+CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
 
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+problem. Its contribution is more limited.
 
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
 
-    return M
 
-JA, JB, JC = J('A'), J('B'), J('C')
+The framework proposes:
 
-for M in (JA, JB, JC):
 
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
 
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
 
-perm = np.zeros((d2, d2))
 
-for x, y in itertools.product(range(N), repeat=2):
 
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
+    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
 
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+    continuity, and classicalized dynamics);
 
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
 
 
+    (c) constraints on acceptable bridge theories.
 
-# invariant generators: hopping + relational potential, and relational flashes
 
-def shift(i):
 
-    M = np.zeros((D, D))
+The framework does not derive a unique mapping from physical states to phenomenal states. Such a
 
-    for a, b, c in itertools.product(range(N), repeat=3):
+mapping would require additional psychophysical principles beyond those supplied by the current CTGP
 
-        t = [a, b, c]; t2 = list(t); t2[i] += 1
+formalism.
 
-        M[idx(*t2), idx(*t)] = 1
 
-    return M
 
-def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
+Consequently, CTGP should be understood as providing an ontological framework within which a
 
-    M = np.zeros((D, D))
+consciousness theory might operate, rather than as a complete theory of consciousness itself.
 
-    for t in itertools.product(range(N), repeat=3):
 
-        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
 
-    return M
+D.7 Empirical Implications
 
-pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
 
-    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
 
-W = expm(-1j*tau*H)
+CTGP's account of qualia generates several empirical implications, distinguishing it from purely
 
-def wfun(r, width):
+abstract philosophy-of-mind positions:
 
-    dist = np.minimum(r % N, (-r) % N)
 
-    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
 
-def kraus(width, lam_=lam):
+• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
 
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
-
-    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
-
-    for (i, j) in pairs:
-
-        for dd in range(N):
-
-            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
-
-                                                for r in range(N))
-
-    return F
-
-F = kraus(s)
-
-comp = sum(K.conj().T @ K for K in F.values())
-
-inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
-
-print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
-
-
-
-red = lambda O, JF: JF.T @ O @ JF
-
-WA, WB = red(W, JA), red(W, JB)
-
-FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
-
-ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
-
-     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
-
-print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
-
-
-
-# exhaustive record distribution over n stages, frame A vs frame B vs neutral
-
-def record_dist(psi0, Wm, Fm, n):
-
-    out = {}
-
-    def rec(psi, hist, p):
-
-        if len(hist) == n: out[hist] = (p, psi); return
-
-        phi = Wm @ psi
-
-        for k, K in Fm.items():
-
-            v = K @ phi; q = np.vdot(v, v).real
-
-            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
-
-    rec(psi0, (), 1.0); return out
-
-phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
-
-n = 3
-
-dA = record_dist(phiA0, WA, FA, n)
-
-dB = record_dist(V_AB @ phiA0, WB, FB, n)
+  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are

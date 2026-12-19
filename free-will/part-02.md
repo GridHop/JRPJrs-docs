@@ -1,6 +1,36 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 02 of 3 (1,787 words)
+Part 02 of 3 (1,791 words)
+
+same action had they shown any inclination to act otherwise. The unused mechanism removes the
+
+alternative without making any difference to how the action was actually produced, and so without
+
+making any difference to whether the action is the agent's own.
+
+
+
+The argument's rule for transferring the lack of choice from its premises to its conclusion has also
+
+been challenged on logical grounds (McKay & Johnson, 1996), but the account does not depend on that
+
+dispute. Granting that determinism rules out the ability to do otherwise, what remains open is
+
+whether an action issues from the agent's own evaluative and predictive processes, and that is what
+
+this account takes free will to consist in.
+
+
+
+7. Determinism, Indeterminism, and Control
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This framework is compatible with either determinism or limited microscopic indeterminacy.
+
+
 
 If determinism is true, agency remains possible because the relevant issue is not metaphysical
 
@@ -279,19 +309,3 @@ own. A signal can act on the body without being interpreted at all, as when a su
 triggers a startle reflex, and that route is bypass. What the agent takes a threat, a lie, or an
 
 argument to convey, however, is constructed by the agent's own interpreting, drawing on meanings
-
-learned for particular sounds, shapes, and gestures and on built-in biases toward some of them, so
-
-influence of this kind operates only through the agent's evaluation. Coercion by threat is influence
-
-of this kind. It does not override the agent's evaluation; it gives that evaluation a reason, and
-
-the agent who complies is accountable for the choice, as the one who threatened is accountable for
-
-the threat. Coercion can also use force, as when someone's arm is twisted behind their back until
-
-they comply. Force that moves the body bypasses evaluation; force that restrains or hurts limits
-
-what the body can do, and severe pain can impair evaluation itself, reducing accountability to that
-
-extent; the demand that accompanies the force still works through the agent's evaluation. Aristotle

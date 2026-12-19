@@ -1,379 +1,343 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 36 of 70 (1,796 words)
+Part 36 of 73 (1,784 words)
 
-    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
+becomes actual in each branch domain, event by event, as the corresponding transitions occur; under
 
-    close are therefore observationally nearly indistinguishable even when they are not physically
+Postulate 6, every other continuation with nonzero probability becomes actual in a branch domain of
 
-    equivalent.
+its own.
 
 
 
-Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
+Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
 
-equal priors. □
+past being ontologically definite (L is determinate), the past being recoverable from present
 
+physical information (a matter of what S encodes, §5.5), and the past having further causal
 
+influence (it has none beyond what S carries). The first does not entail either of the others. L is
 
-The relations are thus nested in one direction and strictly separated in the other: same history
+part of the complete ontology but not a dynamical variable, so generability’s restriction on
 
-implies same present, which implies indistinguishability by present observation, and neither
+enlarging the state space (C-f) is not triggered: L does not enlarge the space on which the law
 
-converse holds. In the model with finite-width flashes, Proposition 4.12 shows that a given present
+acts.
 
-state can be reached along every event sequence from some initial state, so for present-state
 
-observers every fact in L beyond what S encodes is structurally unknowable, since no surviving
 
-record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
+Proposition 4.11 (Accuracy). For n ≥ 1 and ω ∈ ℋ_n, the present state is fixed by the two most
 
-histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
+recent entries of L(ω) together with the law: if Had(σ_{n−1}, [Ψ]) and Had(σ_{n−1} → σ_n, k) belong
 
-error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
+to L(ω), then S_{σ_n} = [F_k W Ψ]. At the initial stage σ_0, L is empty and S_{σ_0} is an initial
 
-though they are different histories.
+condition not fixed by L.
 
 
 
-This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
+Proof. Definitions 4.2 and 4.6. □
 
-model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
 
-inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
 
-decision procedure. Agents in different frames check correspondence through records: present
+Proposition 4.11 is a consistency condition, not a dependence of the dynamics on L. Both S_{σ_n} and
 
-physical structures that carry evidence about which events occurred. Agreement of records,
+ΔL are outputs of the same transition, and L does not select k. Reconstructing S from L uses the
 
-translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
+law; reconstructing earlier states uses the initial-state entry Had(σ_0, [Ψ_{σ_0}]) as well.
 
-records are erased or never formed, the question has an answer that no one may be able to learn.
 
-This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
 
-boundary of fact (Parts I–IV, §5.2.1).
+The non-supervenience thesis (C-c) says that a present state does not fix its past. Under presentism
 
+the initial stage is a past stage like any other, so the past includes the initial state. Two senses
 
+of non-supervenience should therefore be distinguished. The weak sense fixes the initial state and
 
-Q5.6 Where L Sits Relative to the Quantum State (Task T4)
+asks whether different event sequences can end in the same present. The strong sense asks whether
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+the present state fixes the complete past, including the initial state.
 
 
 
-The preceding results can be collected into a single statement.
+Proposition 4.12 (Strong non-supervenience for invertible laws). Suppose W is unitary and every F_k
 
+is invertible on H_{phys}. Then for every n ≥ 1, every present ray [Φ] in H_{phys}, and every
 
+sequence ω ∈ 𝒦^n, there is exactly one initial ray [Ψ_{σ_0}], depending on ω, from which ω has
 
-Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
+nonzero probability and ends at [Φ]. Consequently, across possible initial conditions, every present
 
+ray can be reached along every finite event sequence, and the complete past, including the initial
 
+condition, is not a function of the present state. The proposition does not assert that a single
 
-    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
+fixed initial state reaches a given present ray along every event sequence.
 
-    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
 
-    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
 
+Proof. Define Ψ_{σ_0} ∝ (F_{k_n} W ⋯ F_{k_1} W)^{−1} Φ, which exists because each factor is
 
+invertible. Running ω forward from this state returns a vector proportional to Φ, and each
 
-    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
+transition probability is nonzero because an invertible operator annihilates no nonzero vector. Any
 
-    Theorem 4.8.
+other initial ray reaching [Φ] along ω is mapped to the same ray by the invertible product, so it
 
+coincides with this one. □
 
 
-    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
 
-    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
+Proposition 4.13 (Weak non-supervenience in a special regime). In the model of Part VII with sharp
 
-    of S (Proposition 4.12).
+flashes (s → 0) and no hopping (J = 0), there exist an initial state and two distinct histories
 
+ω ≠ ω* ∈ ℋ_2 that end in the same present ray.
 
 
-    (iv) L is accurate. Together with the law, L fixes S at every stage after the first (Proposition
 
-    4.11), and Had(σ″, φ) ∈ L_σ iff φ was the case at σ″.
+Proof. Proposition 8.1. □
 
 
 
-    (v) L is frame-covariant. Its frame-relative forms are related by the translations τ_{A→B}, and
+In the model of Part VII with finite width s > 0 and hit probability λ < 1, every Kraus operator is
 
-    identity of history across frames is exactly agreement of L modulo translation (Proposition
+invertible (§7.2), so Proposition 4.12 applies: for all such parameter values, the complete past is
 
-    5.8).
+not fixed by the present state, in the strong sense. Weak non-supervenience is established in the
 
+special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
 
+numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
 
-    (vi) L carries no extra dynamical assumptions. No law refers to L, so including L in the
+(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
 
-    complete ontology adds no variable that affects successor generation, and it does not require
+condition is one more fact about the past.
 
-    any past-tensed property to correspond to a measurable quantum observable.
 
 
+Proposition 4.14 (The truth profile grows only by realized transitions). (i) Every entry of L_σ
 
-Point (vi) answers the concern that including past-tensed properties in the complete ontology might
+concerns a stage σ″ < σ and was added in the transition out of σ″; no transition adds an entry
 
-require treating them as additional variables that influence the dynamics, or might require every
+concerning any other stage. (ii) Consequently no transition, whatever event it realizes, adds or
 
-ontologically real property to have an independently measurable observable. Neither follows. Tier 1
+alters an entry concerning a stage before the one it leaves, and reproducing a present physical
 
-truths about which events occurred are not eigenvalues of any present observable: by Proposition
+state does not reproduce a truth profile: admissible complete states with the same physical state S
 
-4.12, no present measurement can distinguish the complete histories that end in a given state. They
+and different truth profiles exist.
 
-are nonetheless facts, and they are the facts that distinguish those histories.
 
 
+Proof. (i) By Definition 4.6, the transition σ″ → σ‴ adds exactly Had(σ″, [Ψ_{σ″}]) and
 
-Schematically, the order of determination at one transition is:
+Had(σ″ → σ‴, k), and L_{σ_0} = ∅; induction on the number of transitions gives the claim. (ii) The
 
+first part follows from (i). For the second, Proposition 4.12 gives, for a present ray [Φ] and two
 
+distinct event sequences ω ≠ ω*, initial states from which each sequence ends at [Φ]; the resulting
 
-        S_σ  ──K──▶  k  ──▶  S_{σ′} = [F_k W Ψ_σ]   and   ΔL_{σ→σ′} = { Had(σ, S_σ), Had(σ→σ′, k) }.
+complete states share S = [Φ] and have L(ω) ≠ L(ω*). □
 
 
 
-The kernel produces the event. The event, together with the law, produces the next state and the
+In the terms of Parts I–IV, a truth profile cannot be copied: copying is a transition, and what a
 
-next past-tensed truths. Nothing flows from L back into K.
+transition adds to the profile concerns only the stage it leaves (Parts I–IV, §5.2.6 and Proposition
 
-
-
-Q5.7 Why a Primitive Lucretian Profile Rather Than an Encoding of the Event History
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A natural question remains. Why should the truth profile be regarded as a primitive ontological
-
-feature of the present world, rather than as a formal encoding of the realized event history, as it
-
-would be in an ordinary single-outcome flash ontology that simply associates historical propositions
-
-with earlier events? The mathematics cannot answer this question, and it is important to see why.
-
-
-
-Proposition 5.21 (Formal equivalence). For fixed law and initial state, the map ω ↦ L(ω) is a
-
-bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
-
-
-
-Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
-
-4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
-
-states by R_A. □
-
-
-
-Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
-
-this preprint could be restated with the realized sequence of events in place of L. The difference
-
-between the two readings is not structural but concerns where the truthmakers for past-tense truths
-
-are located, and that is fixed by the background ontology of time.
-
-
-
-On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
-
-they are the truthmakers for propositions about them; nothing in the present need do that work. A
-
-growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
-
-events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
-
-truths: what is true about the past must be grounded in what exists, and on presentism only the
-
-present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
-
-unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
-
-that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
-
-make past-tense propositions true, and the options are limited.
-
-
-
-    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
-
-    rules this out within the model: the present physical state is reachable along every event
-
-    sequence from a suitable initial state, so no function of the present physical state, and hence
-
-    no record contained in it, fixes the complete past. Grounding past truths in records would leave
-
-    many of them without truthmakers, and it would make the past revisable whenever records degrade,
-
-    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
-
-
-
-    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
-
-    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
-
-    representation is formally the event history again. It still requires a fact that selects which
-
-    abstract history is the actual one, and on presentism that fact must be a fact about the
-
-    present. Supplying it is exactly what a Lucretian property does.
-
-
-
-    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
-
-    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
-
-    1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
-
-    properties do not supervene on the present’s categorical physical state (C-c; Sider 2001).
-
-
-
-The independent work done by the Lucretian profile is therefore ontological, not mathematical. Given
-
-presentism together with CTGP’s truthmaker principle, the profile is what makes the truths about
-
-realized events true: what the eternalist locates in existing past flashes, the presentist locates
-
-in the present world’s past-tensed properties. Proposition 5.21 is what one should expect: the
-
-profile carries the same structure as the history it grounds, located in the present rather than
-
-spread across existing times. Within the formalism the profile does two further jobs that any
-
-adequate ontology must assign to something: it settles identity of history across frames when the
-
-present state does not (Proposition 5.9), and it does so without acting dynamically (Theorem 5.20).
-
-
-
-The disagreement with eternalism should be stated precisely. Eternalism is not the claim that past,
-
-present, and future times exist simultaneously, which would identify distinct times with one time.
-
-In its standard sense, it holds that entities and events located at different times exist
-
-tenselessly, each at its own time, and their equal ontological status does not make those times
-
-simultaneous. CTGP’s disagreement with eternalism is therefore not that eternalism collapses
-
-different times into one. It is that CTGP denies that past and future stages exist alongside the
-
-present stage in the unrestricted sense that eternalism accepts. Past events are determinate but no
-
-longer exist as stages, future events do not yet exist, the past is grounded in present Lucretian
-
-properties, and the future becomes actual only through generation. This ontological question is
-
-distinct from the questions of objective passage, of A-theoretic versus B-theoretic accounts of
-
-tense, and of how objects persist through time.
-
-
-
-Whether CTGP’s presentist reading is preferable to an eternalist flash ontology is not settled by
-
-the model. The two readings are empirically equivalent, as CTGP itself emphasizes (Parts I–IV,
-
-§12.1). The choice rests on CTGP’s independent arguments: explanatory economy, the phenomenological
-
-constraint, and the generability commitment that presentism makes and eternalism does not (Parts
-
-I–IV, §§3, 4.5, and 12.2). What the present construction shows is that the presentist reading is
-
-consistent, precisely specified, and costs nothing empirically.
-
-
-
-====================================================================================================
-
-PART VII. A Concrete Single-Outcome Model
-
-====================================================================================================
+17.38). Under Postulate 6 the proposition holds within each branch domain (Parts I–IV, §5.2.6).
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Q6. Three Particles on a Ring: Kinematics
+Q5. The Criteria
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-Q6.1 The Model
+Q5.1 The Determinacy Criterion (Task T1)
 
-~~~~~~~~~~~~~~
-
-
-
-Take G = ℤ_N, the integers modulo N, written additively, and three particles A, B, C, each located
-
-at one of the sites 0, 1, …, N−1 of a ring. Then H_{kin} = ℓ²(ℤ_N)^{⊗3}, with basis |a, b, c⟩, and
-
-the global translation is
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-        U_g |a, b, c⟩ = |a+g, b+g, c+g⟩.
+Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
+
+determinate propositions fall into three tiers.
 
 
 
-H_{phys} is the N²-dimensional subspace of translation-invariant states. With no external origin,
+    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
 
-only the separations b−a, c−a, and c−b are physical.
+    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴,
 
-
-
-Q6.2 Frames and Frame Changes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    k) ∈ L_σ. Boolean combinations of Tier 1 propositions are determinate.
 
 
 
-Frame A uses the coordinates (x, y) = (b−a, c−a), the positions of B and C relative to A. Frame B
+    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
 
-uses (u, v) = (a−b, c−b), and frame C uses (p, q) = (a−c, b−c). The reductions are
-
-
-
-        (R_A Ψ)(x, y) = √N Ψ(0, x, y),    (R_B Ψ)(u, v) = √N Ψ(u, 0, v),
+    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
 
 
 
-        (R_C Ψ)(p, q) = √N Ψ(p, q, 0).
+    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
+
+    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
+
+    otherwise has no determinate truth value.
 
 
 
-By Proposition 3.3 they are unitary. The frame changes are permutations of basis states:
+No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
+
+probabilities assigned by the kernel.
 
 
 
-        V_{A→B} |x, y⟩ = |−x, y−x⟩,    V_{B→C} |u, v⟩ = |u−v, −v⟩,    V_{A→C} |x, y⟩ = |−y, x−y⟩.
+Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
+
+events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
+
+fact about the wave function. This avoids the tails problem of collapse models: collapse never
+
+produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position
+
+determinate, but Tier 1 does not depend on exact eigenstates (Proposition 4.4). Tier 3 is included
+
+because sharp-property talk is common and because, in the sharp-flash limit, events do produce sharp
+
+values (§8.2).
 
 
 
-The groupoid law can be checked directly: V_{B→C} V_{A→B} |x, y⟩ = V_{B→C} |−x, y−x⟩ = |−x−(y−x),
+Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
 
-−(y−x)⟩ = |−y, x−y⟩ = V_{A→C} |x, y⟩.
+propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
 
-
-
-Q6.3 A Worked Example of Frame-Relative Form
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+is determinate in the frame-A description, with the same truth value, for every frame A.
 
 
 
-Let the frame-A description be
+Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
+
+preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
+
+iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
 
 
+
+In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
+
+same proposition. What does occur is that one proposition takes different forms in different frames:
+
+a single-coordinate statement in frame A can be a statement about a correlation between two
+
+coordinates in frame B (§6.3). A different form is not a different fact.
+
+
+
+Q5.2 Cross-Frame Identification (Task T2)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
+
+L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
+
+forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
+
+frame-A form of the effect of event k.
+
+
+
+Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
+
+propositions:
+
+
+
+        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
+
+
+
+Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
+
+translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
+
+E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
+
+
+
+Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
+
+present world, with the same realized history, iff
+
+
+
+    (C1) *Same stage:* σ = τ.
+
+
+
+    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
+
+
+
+    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
+
+
+
+Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
+
+single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
+
+and L^B = τ_B(L_σ).
+
+
+
+Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and
+
+L^B = τ_B(L_σ) = τ_B τ_A^{−1} τ_A(L_σ) = τ_{A→B}(L^A), which is (C3). (⇒) Given (C1)–(C3), define
+
+Ψ_σ = R_A^{−1} ψ^A and L_σ = τ_A^{−1}(L^A). Then R_A Ψ_σ = ψ^A by construction,
+
+R_B Ψ_σ = V_{A→B} ψ^A ≐ ψ^B by (C2), τ_A(L_σ) = L^A, and τ_B(L_σ) = τ_{A→B}(L^A) = L^B by (C3). □
+
+
+
+The content of Theorem 5.6 is clearest when stated in terms of orbits.
+
+
+
+Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state
+
+Ω_σ = (S_σ, L_σ), its description orbit is
+
+
+
+        𝒟(Ω_σ) = { (σ, [R_A Ψ_σ], τ_A(L_σ)) : A ∈ 𝔉 }.
+
+
+
+Proposition 5.8 (Orbit identification). (i) Two frame descriptions satisfy Criterion 5.5 iff they
+
+belong to the same description orbit. (ii) Distinct complete states have disjoint orbits, so the
+
+orbits partition the set of frame descriptions. (iii) Consequently, satisfying Criterion 5.5 is an
+
+equivalence relation. (iv) If Ω_σ is admissible (Ω_σ ∈ 𝔒_n), every member of its orbit describes
+
+that admissible complete state.
+
+
+
+Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame description belongs to the
+
+description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
+
+that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity

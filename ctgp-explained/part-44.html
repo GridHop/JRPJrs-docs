@@ -1,140 +1,141 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 44 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 44 of 64 · 1,797 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-44.md">Raw Markdown</a><a href="part-43.html">Previous part</a><a href="part-45.html">Next part</a></nav><main class="source"><div>timed or realized differently. Three implementations can be compared. Center-time ordering, rule</div>
-<div>(iii) of Candidate extension 13.27, applies each collapse when the generative present reaches the</div>
-<div>center of its region. Completion-time ordering applies it only when the whole region lies in the</div>
-<div>generated past. A physical realization replaces each postulated instrument by the reading of a probe</div>
-<div>coupled locally to the field and derives the instrument from the coupled dynamics. Propositions</div>
-<div>13.29 and 13.31 state what holds for the second and the third.</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 44 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 44 of 66 · 1,793 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-44.md">Raw Markdown</a><a href="part-43.html">Previous part</a><a href="part-45.html">Next part</a></nav><main class="source"><div>already posits, and §13.11 shows that it addresses both obstructions consistently: the resulting</div>
+<div>dynamics is complete and normalized on every domain of finite four-volume, it can be generated</div>
+<div>forward along cosmological time in its free-field representation, and it admits no signaling between</div>
+<div>causally separated regions for the operations it covers. But it gives cosmological time a dynamical</div>
+<div>role. The collapse law, and in principle its observable consequences, would then refer to the</div>
+<div>generative foliation, which would change from empirically invisible, as in Corollary 13.5, to a</div>
+<div>physical hypothesis subject to test, the dynamical case of §14.6. The same holds for thinning in</div>
+<div>generative order in route (iii). Whether CTGP should accept such a role is a decision about the</div>
+<div>framework, not a result. Section 13.11 therefore develops route (v) as an explicitly labeled</div>
+<div>candidate extension, so that what it would assert and predict can be assessed, and does not adopt</div>
+<div>it. Without it, the remaining covariant options are routes (iv) and (vi) and a formulation of local</div>
+<div>collapse that does not attach an extended region to a point. None of these has yet been given for</div>
+<div>fields in a form that CTGP can adopt.</div>
 <div>&nbsp;</div>
-<div>Proposition 13.29 (Completion-time ordering). In Candidate extension 13.27, replace rule (iii) by</div>
-<div>the rule that the collapse at x is applied when the generative present reaches T(x) + τ, the largest</div>
-<div>value of T on its support, collapses being applied in order of increasing T(x) + τ.</div>
+<div>The numerical checks (Appendix C.1, item C3) use a massless field in 1 + 1 dimensions, with causal</div>
+<div>diamonds of half-size 0.5 as regions. For these smearings the causal propagator can be computed</div>
+<div>exactly, and it vanishes exactly for causally separated regions. Poisson counts have mean 96.00 and</div>
+<div>variance 96.35 at expected value 96. At intensity 1.5, the fraction of admissible configurations</div>
+<div>falls from 0.599 to 0.015 as the box side grows from 1 to 2.5, below the bound of Proposition 13.22</div>
+<div>throughout. Over 300 admissible configurations, with 1265 collapses and 1176 distinct linear</div>
+<div>extensions, the outcome covariances agree to 1.8 × 10⁻¹⁵. In direct Hilbert-space computations for</div>
+<div>three-collapse configurations, the history laws of different linear extensions agree to 4.8 × 10⁻¹⁶,</div>
+<div>and the characteristic function matches the closed form to 1.8 × 10⁻¹⁴. For two overlapping regions,</div>
+<div>the variance shift is E(h_1, h_2)²/(4σ_1²) to ten digits, and the two orders differ in total</div>
+<div>variation by 0.057.</div>
 <div>&nbsp;</div>
-<div>    (a) *Same law.* Because every smearing has the same half-width τ, the completion-time order of</div>
-<div>    every configuration is its center-time order. The two rules therefore define the same joint law</div>
-<div>    of centers and outcomes on every domain of finite four-volume, and the same measure on infinite</div>
-<div>    histories in the setting of Proposition 13.28(f).</div>
+<div>Q13.11 A Candidate Extension: Collapse Guided by Cosmological Time</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
 <div>&nbsp;</div>
-<div>    (b) *Surviving properties.* Parts (a), (b), (c), (e), and (f) of Proposition 13.28 hold for the</div>
-<div>    completion-time rule, with the same proofs.</div>
+<div>This subsection develops route (v) of Remark 13.25 as a candidate extension of CTGP. It is not</div>
+<div>adopted. It gives cosmological time a role in the collapse law, which CTGP’s postulates do not</div>
+<div>contain, and accepting that role would be a decision about the framework (§14.6). The purpose is to</div>
+<div>state exactly what the extension would assert, what can be proved about it, what it would predict,</div>
+<div>and how far it can be realized by a physical coupling.</div>
 <div>&nbsp;</div>
-<div>    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support</div>
-<div>    lies in the region T ≤ T(x) + τ, which has already been generated, and φ(h_x) is a function of</div>
-<div>    the Cauchy data of the field on the level set T = T(x) + τ within the compact set in which that</div>
-<div>    level set meets the causal future of O_x.</div>
+<div>Lemma 13.26 (Cosmological-time order and causal order). Let T be a time function, and suppose that</div>
+<div>every collapse region lies in a slab of cosmological time around its center, O_x ⊆ { p :</div>
+<div>|T(p) − T(x)| ≤ τ }.</div>
 <div>&nbsp;</div>
-<div>    (d) *Varying half-widths.* If the half-width varied from center to center, the two rules would</div>
-<div>    order some configurations differently. Lemma 13.26(b), which concerns translates of a single</div>
-<div>    region, would then apply to neither rule, and part (b) of Proposition 13.28 would need a</div>
-<div>    separate proof for whichever rule was used.</div>
+<div>    (a) If T(x_j) − T(x_i) &gt; 2τ, then O_i does not meet the causal future of O_j. Ordering collapses</div>
+<div>    by the cosmological time of their centers therefore agrees with causal precedence for every pair</div>
+<div>    whose centers differ in cosmological time by more than 2τ.</div>
 <div>&nbsp;</div>
-<div>Proof. (a) T(x) + τ &lt; T(x′) + τ exactly when T(x) &lt; T(x′), so the two rules apply the same</div>
-<div>instruments in the same order. (b) This follows from (a). (c) Every point of O_x has T ≤ T(x) + τ.</div>
-<div>Let Σ be the level set T = T(x) + τ. Since T increases strictly along future-directed causal curves,</div>
-<div>a point of Σ in the causal past of O_x lies in O_x. The solution Eh_x vanishes outside the union of</div>
-<div>the causal past and the causal future of O_x, so on Σ it vanishes outside the intersection of Σ with</div>
-<div>the causal future of O_x, which is compact because Σ is a Cauchy surface and O_x is compact. The</div>
-<div>formula for φ(h_x) in the proof of Proposition 13.28(d) then involves only the Cauchy data in that</div>
-<div>set. (d) With half-widths τ_x that depend on the center, the order of the values T(x) + τ_x differs</div>
-<div>in general from the order of the values T(x). □</div>
+<div>    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex</div>
+<div>    region that is symmetric under time reflection about its center. If O_j meets the causal future</div>
+<div>    of O_i but O_i does not meet the causal future of O_j, then t(x_i) &lt; t(x_j). Consequently, on</div>
+<div>    every admissible configuration, ordering by the times of the centers is a linear extension of</div>
+<div>    the causal order.</div>
 <div>&nbsp;</div>
-<div>Completion-time ordering thus changes when, in the generative succession, each collapse is applied,</div>
-<div>and it changes no probability. It removes the feature that a collapse is applied before part of its</div>
-<div>region has been generated. It does not supply a mechanism: the collapse is still an instantaneous</div>
-<div>update of the state on one level set by a function of field data in a region whose size is set by ℓ</div>
-<div>and τ, and its outcome refers to a field configuration that by then lies in the generated past.</div>
+<div>Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has</div>
+<div>T ≤ T(x_i) + τ &lt; T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write</div>
+<div>vectors as a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and</div>
+<div>D = O − O. Then O_j meets the causal future of O_i exactly when d ∈ J^+ + D, with J^+ the closed</div>
+<div>future cone, and O_i meets the causal future of O_j exactly when −d ∈ J^+ + D. The set D is convex</div>
+<div>and invariant under a ↦ −a, and, because O is symmetric under time reflection, it is also invariant</div>
+<div>under (a⁰, a^s) ↦ (−a⁰, a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J^+ and w ∈ D. Then</div>
+<div>w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity,</div>
+<div>w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰ − 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J^+, so</div>
+<div>−d ∈ J^+ + D and the relation is mutual. A one-way relation therefore forces d⁰ &gt; 0. On an</div>
+<div>admissible configuration every relation between regions is one-way, and the causal order is the</div>
+<div>transitive closure of these relations, so it increases the time of the centers. □</div>
 <div>&nbsp;</div>
-<div>Gapless pointers. Section 13.6 derives a two-outcome instrument from a gapless two-level detector.</div>
-<div>The Gaussian collapse is obtained in the same way from a pointer with a continuous reading, in the</div>
-<div>manner of von Neumann’s measurement model (see Wiseman &amp; Milburn 2010). Write the causal propagator</div>
-<div>as E(f, h) = E_{ret}(f, h) − E_{ret}(h, f), where E_{ret}(f, h) = ±∫ f (G_{ret} h) dVol_g, G_{ret}</div>
-<div>is the retarded fundamental solution of the field equation, and the sign is fixed by the convention</div>
-<div>for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.</div>
-<div>For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{xₖ} and regions O_k, set</div>
-<div>Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the</div>
-<div>causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a</div>
-<div>pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled</div>
-<div>to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k</div>
-<div>obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the</div>
-<div>readings; whether the readings are definite events is a separate question, taken up after its proof.</div>
-<div>Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the</div>
-<div>state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to</div>
-<div>cancel the pointer’s back-reaction on its own reading.</div>
+<div>Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW</div>
+<div>spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with</div>
+<div>the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field</div>
+<div>of §13.6. The candidate is stated for this class only. For other spacetimes with regular</div>
+<div>cosmological time, a smooth smearing law built from T and g alone would first have to be specified.</div>
 <div>&nbsp;</div>
-<div>The following lemma supplies the geometric input for infinite configurations of centers.</div>
+<div>    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region</div>
+<div>    T &gt; t_0, as in Definition 13.20, where t_0 &gt; τ is fixed by condition (ii). If the universe</div>
+<div>    recollapses at a finite cosmological time T_{max}, the region is t_0 &lt; T &lt; T_{max} − τ, so that</div>
+<div>    every collapse region lies in the spacetime.</div>
 <div>&nbsp;</div>
-<div>Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang</div>
-<div>singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and</div>
-<div>positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the</div>
-<div>cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ &gt; 0, ℓ &gt; 0, and t_0</div>
-<div>&gt; τ, and let the region of centers be the set of points x with t_0 &lt; T(x) &lt; T_{max} − τ, the upper</div>
-<div>bound being absent if T_{max} = ∞. For such x, let R_x be the set of points p with |T(p) − T(x)| ≤ τ</div>
-<div>and a(T(p)) d_γ(π(p), π(x)) ≤ ℓ, which lies in M and contains the support of the smearing h_x of</div>
-<div>Candidate extension 13.27(ii).</div>
+<div>    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab</div>
+<div>    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ_0(d_x(p)²/ℓ²), where d_x(p) is the proper</div>
+<div>    distance, within the level set of p, from the comoving worldline through x, χ and ψ_0 are fixed</div>
+<div>    smooth functions with ψ_0 supported in [0, 1), and c is a constant. The radius ℓ and the</div>
+<div>    earliest time t_0 of item (i) are chosen so that, for every center with T(x) &gt; t_0, the slab</div>
+<div>    stays away from the big bang and the support lies within a normal neighborhood of the worldline</div>
+<div>    in every level set it meets, that is, inside the injectivity radius of those level sets, which</div>
+<div>    is infinite for flat and open FLRW slices and equals π times the curvature radius for closed</div>
+<div>    ones. There d_x² is smooth, so h_x is a smooth test function of compact support; the distance</div>
+<div>    itself can fail to be smooth at cut points, which this choice excludes.</div>
 <div>&nbsp;</div>
-<div>    (a) For every compact set K ⊂ M, the centers x whose sets R_x meet the causal past J⁻(K) lie in</div>
-<div>    a compact subset of M, which has finite four-volume.</div>
+<div>    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability</div>
+<div>    zero.</div>
 <div>&nbsp;</div>
-<div>    (b) Let the centers form a Poisson process with intensity λ dVol_g on the region of centers.</div>
-<div>    Almost surely every compact set contains only finitely many centers, and then, for every finite</div>
-<div>    set S of centers, the set S⁻ of centers whose regions meet the causal past of the union of the</div>
-<div>    regions O_k, k ∈ S, is finite.</div>
+<div>    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ</div>
+<div>    (Proposition 13.12).</div>
 <div>&nbsp;</div>
-<div>Proof. (a) Let t_K be the largest value of T on K. The level set Σ = { T = t_0 − τ } is a Cauchy</div>
-<div>surface, because t_0 − τ &gt; 0, and in a globally hyperbolic spacetime the intersection of the causal</div>
-<div>past of a compact set with the causal future of a Cauchy surface is compact. Hence A = J⁻(K) ∩ { T ≥</div>
-<div>t_0 − τ } is compact, and so is its projection π(A) ⊆ S. Suppose that R_x meets J⁻(K) at a point p.</div>
-<div>Then T(p) ≥ T(x) − τ &gt; t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t_K + τ, because T increases along</div>
-<div>future-directed causal curves. The value T(p) lies in the compact interval [t_0 − τ, t_K], on which</div>
-<div>a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ gives d_γ(π(x), π(A)) ≤</div>
-<div>ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed and bounded, hence compact</div>
-<div>by the Hopf–Rinow theorem. Therefore x lies in the compact set [t_0, t_1] × N, where t_1 is the</div>
-<div>smaller of t_K + τ and T_{max} − τ, and a compact set has finite four-volume. (b) The intensity</div>
-<div>measure is finite on compact sets, so the number of centers in a compact set is a Poisson variable</div>
-<div>with finite mean and is finite almost surely. Exhausting M by countably many compact sets shows</div>
-<div>that, almost surely, every compact set contains finitely many centers. For a finite set S of</div>
-<div>centers, the union K of the regions O_k ⊆ R_{xₖ}, k ∈ S, is compact, and S⁻ lies in the compact set</div>
-<div>of part (a), which then contains finitely many centers. □</div>
+<div>The parameters are λ, τ, ℓ, σ, c, and t_0.</div>
 <div>&nbsp;</div>
-<div>The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor</div>
-<div>on compact time intervals, and the completeness of the spatial sections. It is not claimed for</div>
-<div>arbitrary globally hyperbolic spacetimes.</div>
+<div>Proposition 13.28 (Properties of the candidate extension).</div>
 <div>&nbsp;</div>
-<div>Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally</div>
-<div>hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or</div>
-<div>not, with pointers as just described.</div>
+<div>    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a</div>
+<div>    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse</div>
+<div>    dynamics on the full Poisson configuration space of any domain of finite four-volume.</div>
 <div>&nbsp;</div>
-<div>    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled</div>
-<div>    propagator* from before all couplings to after them is the same unitary,</div>
+<div>    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence</div>
+<div>    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the</div>
+<div>    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every</div>
+<div>    admissible configuration, and the candidate extends it to the remaining configurations.</div>
 <div>&nbsp;</div>
-<div>        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).</div>
+<div>    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of</div>
+<div>    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus</div>
+<div>    operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations</div>
+<div>    being the law’s collapses or Weyl-diagonal operations. Then the unconditioned joint law of the</div>
+<div>    outcomes in Y does not depend on whether j is performed. This holds in particular when j is</div>
+<div>    localized in a region causally separated from every O_y.</div>
 <div>&nbsp;</div>
-<div>    After the coupling, the pointer positions are</div>
+<div>    (d) *Forward generation in the free-field representation.* The collapse at x is a function of</div>
+<div>    φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the</div>
+<div>    level set T = T(x). It can therefore be applied when the generative present reaches T(x), and</div>
+<div>    the centers in each successive slab of cosmological time are drawn from that slab alone. The</div>
+<div>    process is generated forward along cosmological time from the present field state and the</div>
+<div>    realized events, with no future input. This is forward generation of the mathematical</div>
+<div>    description; it is not a fully local dynamical implementation, because the support of h_x</div>
+<div>    extends to T(x) + τ.</div>
 <div>&nbsp;</div>
-<div>        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,</div>
+<div>    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy</div>
+<div>    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations</div>
+<div>    about the comoving worldline through x. In the flat local model with rotation-invariant</div>
+<div>    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike</div>
+<div>    vector at rest in the cosmic frame. This is a property of field expectation values and a</div>
+<div>    theoretical prediction of the free-field model, not by itself a measurable signature (see the</div>
+<div>    discussion of measurable signatures below). The order that the rule assigns to law collapses</div>
+<div>    among themselves, by contrast, affects only the joint law of their outcomes: their unread</div>
+<div>    channels commute, so reordering law collapses among themselves, without changing their positions</div>
+<div>    relative to other operations, leaves every unconditioned statistic of those other operations</div>
+<div>    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by</div>
+<div>    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological</div>
+<div>    time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames</div>
+<div>    would order them differently, so the ordering rule produces cosmic-frame-dependent correlations</div>
+<div>    among collapse outcomes.</div>
 <div>&nbsp;</div>
-<div>    where, as in U, φ is the field of the uncoupled theory. These operators commute with one</div>
-<div>    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The</div>
-<div>    joint law of the readings, and the field state conditional on them, therefore do not depend on</div>
-<div>    when or in what order the pointers are read, provided that each is read after its own coupling</div>
-<div>    has ended.</div>
-<div>&nbsp;</div>
-<div>    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic</div>
-<div>    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝⁿ, given by</div>
-<div>&nbsp;</div>
-<div>        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),</div>
-<div>&nbsp;</div>
-<div>    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the</div>
-<div>    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_lᵀ / (4σ_l²), where Σ</div>
-<div>    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without</div>
-<div>    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-</div>
-<div>    reaction on its own reading.</div>
-<div>&nbsp;</div>
-<div>    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any</div>
-<div>    order, of the unread Gaussian collapses of φ(h_1), …, φ(h_n) with widths σ_1, …, σ_n</div>
-<div>    (Proposition 13.15), with or without the pre-chirp and for every configuration. The</div>
-<div>    energy–momentum and the stress–energy injected are therefore those of Proposition 13.16, added</div>
-<div>    over the collapses.</div>
-<div>&nbsp;</div>
-<div>    (d) *Agreement with sequential collapse.* If the configuration is admissible, then for pre-</div>
-<div>    chirped pointers the joint law of the readings, together with the conditional field state, is</div>
-<div>    that of the Gaussian collapses of φ(h_k) with widths σ_k (Proposition 13.12) applied in any</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-44.md">Raw Markdown</a><a href="part-43.html">Previous part</a><a href="part-45.html">Next part</a></nav></body></html>
+<div>    (f) *Infinite histories when past regions are finite.* Suppose that every past region D_t = { p</div>
+<div>    : t_0 &lt; T(p) ≤ t } has finite four-volume, as in spatially closed FLRW spacetimes; every level</div>
+<div>    set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and</div>
+<div>    no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is</div>
+<div>    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique</div>
+<div>    probability measure on the corresponding histories of marked centers, finite or infinite, whose</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-44.md">Raw Markdown</a><a href="part-43.html">Previous part</a><a href="part-45.html">Next part</a></nav></body></html>

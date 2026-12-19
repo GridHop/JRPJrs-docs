@@ -1,6 +1,156 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 70 (1,797 words)
+Part 07 of 73 (1,787 words)
+
+constituent of one; it ends only the earlier state.
+
+
+
+An analogy summarizes the picture. Imagine the universe as a single body of clay that exists without
+
+interruption and whose shape changes over time. The clay stands for the matter, energy, and fields
+
+that persist, and its shape stands for their state; the clay in its current shape is the present
+
+stage, the whole of what exists. A persisting system corresponds to a portion of the clay that keeps
+
+or changes its own form for as long as its conditions of persistence hold. On a block reading, every
+
+shape the clay ever takes would exist together, like a row of figurines; on CTGP’s reading there is
+
+only the clay, in its current shape. An earlier shape has ceased to exist, although the clay that
+
+had it has not, and what the earlier shape left behind is carried by the current shape itself:
+
+impressions and traces, some of which are records from which the earlier shape can partly be
+
+inferred. Later shapes do not exist in any form; they are possibilities that the clay and the forces
+
+acting on it admit. Representations of past or future shapes, whether records, memories, or a
+
+complete mathematical description, are real as information held in present systems, but they are not
+
+further shapes, and nothing they describe exists anywhere else.
+
+
+
+The analogy has one main limit. Clay changes shape within a time and space that exist independently
+
+of it, so which shape it has at a given moment is fixed by a time external to the clay. In CTGP the
+
+generative progression is itself the temporal ordering of what exists, and the time that tracks it
+
+belongs to the universe itself: cosmological time, a global time defined at every event by the
+
+geometry and matter content of spacetime, namely the maximal proper time elapsed since the initial
+
+singularity. It is not any clock’s own proper time, since clocks moving relative to the cosmic
+
+matter or deep in gravitational wells accumulate proper time at different rates; but a clock located
+
+anywhere can be made to track it by correcting its rate for its motion and for local gravity, and in
+
+FLRW models a clock comoving with the cosmic matter tracks it without correction. Under Postulate 6,
+
+the analogy applies within each branch domain.
+
+
+
+5.2.3 Persistence Across Branching
+
+
+
+Postulate 4 says that a system persists through causal continuity, not that its states persist: a
+
+state does not persist, but what the state is a state of persists unless, by its own nature, it has
+
+undergone its end. Branching does not end anything by that criterion, because no system undergoes
+
+any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
+
+branch domain proceed exactly as in single-domain CTGP. What branching changes is how many systems
+
+continue from one: a system on the shared stage continues in every branch domain the branching
+
+generates.
+
+
+
+The system that a given domain contains after the branching is the original system’s version in that
+
+domain. The versions are numerically distinct: the version in the continuing domain and the version
+
+in each new domain are two, each has its own later states, and none is a part of anything that spans
+
+domains. Yet each version was the system that existed on the shared stage, by the same causal
+
+continuity that makes a system in single-domain CTGP the system it was at earlier stages. Before the
+
+branching there was one system, not several coinciding ones; the past up to the branching is shared,
+
+not duplicated. The identity facts are those of the standard case of a dividing amoeba, though here
+
+no process occurs: before the division there is one amoeba, after it there are two, and each of the
+
+two was that amoeba rather than a new one assembled from it.
+
+
+
+For persons the consequence is direct. A person who makes a decision at a branching stage continues
+
+in every branch domain the branching generates: each domain contains a version of that person, each
+
+version is a person in their own right, and each was the person who made the decision. Each
+
+version’s memories of the shared past are accurate, and they are memories of what that very version
+
+did, since it was the person who did it; no version begins with borrowed records. Persistence across
+
+branching is causal continuity, not reconstruction: each version’s configuration is the immediate
+
+lawful successor of the person’s configuration on the shared stage, and nothing is rebuilt from
+
+records. Properties that differ between domains are had by different versions, each in its own
+
+domain, so no person has incompatible properties, and no fact is relative to a domain in the sense
+
+excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
+
+
+
+The natural objection is the fission problem (Parfit 1984). If continuity sufficed for identity,
+
+each of two successors of one person would be the original, and by transitivity the two successors
+
+would be one, although they are plainly two people; a continuity view therefore needs either a
+
+condition excluding branching or a criterion that handles it. The criterion adopted here
+
+distinguishes transformation from reconstruction: personal identity consists in the uninterrupted
+
+causal inheritance of an embodied organization, not in reconstruction from a representation of it.
+
+Branching in BCTGP is transformation. No representation of the person is made and nothing is rebuilt
+
+from one, so a branching is not a duplication in which a copy is produced from stored information.
+
+
+
+Every version satisfies the criterion, so each version was the original person, and after the
+
+branching the versions are two people. BCTGP accepts both conclusions and denies the premise that
+
+joins them: that an identity which holds at one stage holds at every later stage. Identity holds at
+
+a stage. On the shared stage, the person who decided, version B, and version C were one person, and
+
+every identity among them held at once; after the branching, B is not C, and nothing on any later
+
+stage is identical to both. Transitivity therefore holds at every stage. From “B was the person and
+
+C was the person” it follows that B was C, which BCTGP accepts; it does not follow that B is C,
+
+since that would carry an identity from an earlier stage to a later one. This is the occasional
 
 identity view defended by Gallois (1998), on which identity can hold at one time and fail at
 
@@ -123,185 +273,3 @@ occurred: having been such that the transition generated a successor for each ev
 such that this domain’s own first event occurred. The second concerns the law’s selection: having
 
 been such that the law sampled a particular one of those events. For the domain whose first event is
-
-the sampled one, this is the property of having continued the branch domain; for every other
-
-successor, it is the property of having been founded at the branching. These properties fix the
-
-order in which domains began, the root first and every other domain at its branching value, and with
-
-it each domain’s age and whether it is the root. No categorical feature of any present stage carries
-
-them, since a founding event produces the same successor state it would produce as a main-line event
-
-(Proposition 17.30), so no record bears on them (§12.6). They are past-tensed facts about the
-
-generative law’s operation, which is a real occurrence because laws govern rather than merely
-
-summarize (§12.2). This extends the non-supervenience accepted in §5.2.1: there, present stages
-
-alike in every categorical respect can differ in their pasts; here, the successor stages did not
-
-differ in this respect even when they were present, and the difference lies in what the law did
-
-rather than in either stage.
-
-
-
-The profiles also carry the identity facts of §5.2.3. Each successor domain’s present stage has the
-
-property of having been, on the shared stage, such that every system there was the system whose
-
-version the domain now contains. No domain’s profile has a property of its versions’ being the
-
-systems’ continuations that another domain’s profile lacks; the main line concerns which successor’s
-
-first event the law sampled, not which version was the system.
-
-
-
-A domain’s profile concerns its own lineage. It includes each branching in that lineage, and so the
-
-founding of the sibling domains it generated, but not the siblings’ later stages, which belong to no
-
-stage of its lineage. Truths about those stages are grounded in the siblings’ own profiles, and
-
-claims about the universe as a whole rest on all the profiles together, as the Scope Rule requires.
-
-
-
-Branch domains never merge (§5.5; Definition 17.24). Two domains can come to be alike in every
-
-categorical respect if every trace of their differing first events, and of every difference those
-
-events led to, is lost; yet their profiles still differ, since each has the property of having been
-
-such that its own first event occurred. Such domains are instances of what §5.2.1 allows: present
-
-stages alike in every categorical respect whose pasts differ.
-
-
-
-5.3 Postulate 5 and the Generative Minimality Principle
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
-
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
-
-of levels of description: the primitive generative ordering is fundamental; causal ordering is a
-
-fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
-
-are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
-
-Within the emergent geometric regime, the generative ordering is represented by cosmological time
-
-and adds no dynamics to general relativity, which is used without modification; the “σ-generation
-
-law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
-
-of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
-
-effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
-
-energy field behavior — emerge progressively as physical conditions permit their stable realization.
-
-CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
-
-governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
-
-as a continuum approximation.
-
-
-
-Together these postulates define a model in which spacetime is not a static four-dimensional block
-
-but a dynamically generated causal structure whose present boundary advances through cosmological
-
-time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
-
-structure required for the existence of physical succession is the primitive generative ordering
-
-that σ indexes, together with its causal relations and the minimal generative laws that connect its
-
-stages. In the emergent geometric regime, the σ field and its constraint equations represent this
-
-ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
-
-physical laws are effective or emergent within this hierarchy.
-
-
-
-5.4 Continuous Causal Becoming and Conservation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
-
-disappearing independently. Rather, each present state emerges from immediately preceding states in
-
-unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
-
-of physical becoming, in which later states arise from prior states and inherit their consequences
-
-through lawful causal continuity.
-
-
-
-Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
-
-replacement but the gapless temporal and generative progression of physical reality itself.
-
-Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
-
-becomes what it next is, in accordance with physical law.
-
-
-
-The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
-
-universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
-
-supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
-
-
-
-        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
-
-
-
-These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
-
-
-
-        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
-
-
-
-Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
-
-gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
-
-turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
-
-every intermediate σ, State A turns into State B by passing through every state between them.
-
-Because a state includes how the universe is changing at its stage (§5.1), each state already
-
-carries the rate at which it is turning into later states: in general relativity, the extrinsic
-
-curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
-
-that rate itself changes (§7, §8). Under stochastic laws, the law assigns probabilities to the
-
-possible successors of State A, and these transition probabilities compose in the same way (the
-
-Chapman–Kolmogorov relation); within each branch domain the sampled successor continues the domain,
-
-while under Postulate 6 each alternative begins a new branch domain (§5.5). In every case, existence

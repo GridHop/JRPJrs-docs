@@ -1,6 +1,22 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 17 (1,800 words)
+Part 04 of 17 (1,798 words)
+
+consequences, including detectable traces and records. These traces are not the past events
+
+themselves.
+
+
+
+Traces and records are evidence about what occurred; they are not what makes it true that it
+
+occurred. A record can degrade, be lost, or be forged, and none of these changes what occurred; each
+
+changes only what an observer can come to know.
+
+
+
+The framework does not depend on a particular account of what makes truths about earlier events
 
 true. On eternalist views, on which earlier, present, and later events are all real (Sider, 2001),
 
@@ -373,19 +389,3 @@ before birth, shows that registering and the learning of held patterns begin bef
 & Fifer, 1980).
 
 
-
-Attention can be drawn to signals that never reach awareness, a point accepted even by researchers
-
-who dispute how fully the two processes can be separated (Koch & Tsuchiya, 2007; Cohen et al.,
-
-2012). Awareness usually results from attention. Whether awareness can occur without any attention
-
-at all remains disputed; the chain does not depend on the answer.
-
-
-
-6. Focused registering, observing, and recognition
-
-
-
-Observing is directed awareness: awareness turned toward something. Once awareness is directed,

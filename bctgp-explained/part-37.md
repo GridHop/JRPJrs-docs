@@ -1,367 +1,379 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 70 (1,790 words)
+Part 37 of 73 (1,797 words)
 
-        ψ^A = (|1, 0⟩ + |2, 0⟩) / √2.
+of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
 
+definition of the orbit. □
 
 
-Relative to A, particle C is definitely at separation 0, and B is in an equal superposition of
 
-separations 1 and 2. The state is a product state of B and C relative to A, with zero entanglement.
+Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
 
-Applying V_{A→B} gives
+not (C3); they describe different realized histories with the same present state. More precisely:
 
 
 
-        ψ^B = (|−1, −1⟩ + |−2, −2⟩) / √2,
+    (a) For complete histories, in which the initial condition counts as part of the past, such
 
+    pairs exist for every invertible law.
 
 
-so relative to B, particles A and C are each in a superposition and are perfectly correlated, with
 
-one bit of entanglement.
+    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
 
+    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
 
 
-Consider the Tier 3 proposition “C is at separation 0 from A”, with invariant projector Q onto c−a =
 
-0. In frame A its form is Q^A = projector onto y = 0, and Q^A ψ^A = ψ^A, so the proposition is
+Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
 
-determinately true. In frame B its form is Q^B = projector onto v−u = 0, a statement about the
+initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
 
-correlation of two frame-B coordinates rather than about a single coordinate, and Q^B ψ^B = ψ^B, so
+profiles, since their transition propositions differ. Take the frame-A description of one and the
 
-it is determinately true there as well. By contrast, “B is at separation 1 from A” has no
+frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
 
-determinate value in frame A, because x is superposed, and its frame-B form, “A is at separation −1
+to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
 
-from B”, has no determinate value in frame B either. Determinacy and truth agree across frames, as
 
-Proposition 5.2 requires, even though one frame represents the situation as a product state and the
 
-other as an entangled state.
+Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
 
+presentism the initial condition is a past fact like any other, so this is the comparison relevant
 
+to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
 
-----------------------------------------------------------------------------------------------------
+condition held fixed.
 
-Q7. Dynamics: Relational Flashes
 
-----------------------------------------------------------------------------------------------------
 
+Three levels of identity can now be distinguished, and the point at which interpretation enters can
 
+be located exactly.
 
-Q7.1 Deterministic Part
 
-~~~~~~~~~~~~~~~~~~~~~~~
 
+    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
 
+    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
 
-Let S_A, S_B, S_C shift the respective particle by one site, and let P_{ij}(r) be the projector onto
+    is a mathematical relation between representations.
 
-configurations with x_j − x_i = r (mod N) for each ordered pair (i, j) ∈ {(A,B), (A,C), (B,C)}.
 
-Define
 
+    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
 
+    (Definition 5.11), so their probability laws and event records transform consistently
 
-        H = −J Σ_{i∈A,B,C} (S_i + S_i†) + Σ_{(i,j)} Σ_r v(r) P_{ij}(r),     v(r) = g cos(2πr/N),
+    (Theorem 5.12). This is a mathematical relation between laws.
 
 
 
-        W = exp(−i τ H)       (units with ħ = 1; τ is the duration of one stage).
+    *Ontological identity.* The two descriptions concern one realized present and one realized
 
+    history. Within the model, this is membership in one description orbit (Proposition 5.8).
 
 
-Each S_i commutes with the global translation, because translations on ℤ_N commute, and each
 
-P_{ij}(r) depends only on a separation. So H and W are invariant.
+The first two levels are theorems. The step from orbit membership to ontological identity is not a
 
+theorem of quantum mechanics. It is the following interpretive thesis, which is what CTGP adds.
 
 
-Q7.2 The Flash Instrument
 
-~~~~~~~~~~~~~~~~~~~~~~~~~
+Thesis 5.10 (Orbit realism). Each description orbit of an admissible complete state represents
 
+exactly one realized present together with exactly one realized history. Frame descriptions in one
 
+orbit are descriptions of the same branch domain at that stage; descriptions in different orbits
 
-Let w be a normalized discrete Gaussian on ℤ_N of width s > 0:
+describe different branch domains or merely possible ones, and no branch domain is described by more
 
+than one orbit at a stage.
 
 
-        w(r) ∝ exp(−|r|_N² / (2 s²)),     Σ_r w(r) = 1,
 
+Thesis 5.10 gives the precise answer to the question how one can establish that two descriptions
 
+refer to the same realized history rather than assuming it. Four observations make up the answer.
 
-where |r|_N is the distance from r to 0 around the ring. Let λ ∈ (0, 1) be the hit probability per
 
-stage. The transition events are 𝒦 = {∅} ∪ {(i, j, d) : (i, j) an ordered pair as above, d ∈ ℤ_N},
 
-with Kraus operators
+First, given the thesis, identity of history is not an extra posit laid over frame descriptions; it
 
+is a definite condition, (C3), that can fail. Second, it cannot be settled by the quantum state
 
+alone: Proposition 5.9 shows that state correspondence is compatible with different histories, so
 
-        F_∅ = √(1−λ) · 1,     F_{(i,j,d)} = √(λ/3) · Σ_r √(w(r−d)) P_{ij}(r).
+identity of history is carried by L, which is a direct argument for including the Lucretian profile
 
+in the complete ontology. Third, correspondence is preserved by the dynamics (Theorem 5.12(c)), so
 
+frames cannot drift into describing different histories, and correspondence is not maintained by
 
-Event (i, j, d) is a relational flash: an objective event centered on the separation d between
+stipulation at each stage. Fourth, whether two descriptions do in fact correspond is an ontological
 
-particles i and j. Completeness holds because Σ_d w(r−d) = 1 for every r, so Σ_d F_{(i,j,d)}†
+question, and whether anyone can verify that they do is an epistemic question; §5.5 shows that these
 
-F_{(i,j,d)} = (λ/3) · 1 for each pair, and the three pairs together with F_∅ sum to the identity.
+come apart and that Criterion 5.5 is an exact criterion of identity, not in general an
 
-Every F_k is invariant, since it is a function of separations. Because w(r) > 0 for every r and λ <
+experimentally decidable one.
 
-1, every F_k is invertible, so Proposition 4.12 applies. The sharp limit s → 0 gives w(r) = δ_{r,0},
 
-in which a flash projects exactly onto separation d and is no longer invertible.
 
+Q5.3 Valid Transformations of the Law
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Q7.3 Frame Forms
 
-~~~~~~~~~~~~~~~~
 
+Definition 5.11 (Frame-relative laws describing one world). Frame-relative laws (W^A, {F^A_k}) on
 
+H_A and (W^B, {F^B_k}) on H_B describe one world iff W^B = V_{A→B} W^A V_{A→B}^{−1} and
 
-In frame A the relational projectors take the forms P_{AB}(r) → [x = r], P_{AC}(r) → [y = r],
+F^B_k = V_{A→B} F^A_k V_{A→B}^{−1} for every k. Equivalently, by Remark 3.8, both are frame forms of
 
-P_{BC}(r) → [y − x = r]; in frame B they become [u = −r], [v − u = r], [v = r]. Appendix A lists all
+one admissible neutral law.
 
-three frames. Hopping of the frame particle itself appears as a joint shift of all relative
 
-coordinates: in frame A, moving A one site to the right lowers both x and y by one. This is how
 
-“motion of the reference frame” appears inside the frame’s own description. By Lemma 3.7, each of
+Theorem 5.12 (Covariance of generation). Let (W, {F_k}) be an admissible neutral law, with frame
 
-these forms is the conjugate of the others by the appropriate V, so the frame-relative laws satisfy
+forms (W^A, {F^A_k}) and (W^B, {F^B_k}). Let Ψ_{σ_0} ∈ H_{phys}, ψ^A_{σ_0} = R_A Ψ_{σ_0}, and
 
-Definition 5.11.
+ψ^B_{σ_0} = R_B Ψ_{σ_0}. Then:
 
 
 
-Q7.4 Why the Flashes Must Be Relational
+    (a) For every finite sequence ω = (k_1, …, k_n), the probability of ω is the same whether
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    computed in frame A, in frame B, or in the neutral description.
 
 
 
-Suppose one tried to use an absolute collapse operator, for example the projector P_{abs} onto “C is
+    (b) Along every history ω of nonzero probability, the frame-propagated states satisfy
 
-at site 0”. P_{abs} is not invariant. Applied to any Ψ ∈ H_{phys}, it produces a vector supported on
+    ψ^B_{σ_j} ≐ V_{A→B} ψ^A_{σ_j} for j = 0, …, n.
 
-configurations with c = 0, and its translation-averaged part has squared norm only 1/N of the total,
 
-because the N translates of that support are mutually orthogonal and only the untranslated term
 
-contributes. Hence
+    (c) Consequently the probability measure over histories is frame-independent, the sets ℋ_n of
 
+    admissible histories coincide in all frames, and if D^A_{σ_0} and D^B_{σ_0} correspond, then for
 
+    every realized history the descriptions D^A_{σ_n} and D^B_{σ_n} generated from them correspond.
 
-        ‖(1 − Π) P_{abs} Ψ‖ / ‖P_{abs} Ψ‖ = √(1 − 1/N)
 
 
+Proof. By induction on n. Suppose ψ^A_{σ_j} ≐ R_A Ψ_{σ_j} and ψ^B_{σ_j} ≐ R_B Ψ_{σ_j}. By Lemma 3.7,
 
-for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
+Pr^A(k) = ‖F^A_k W^A R_A Ψ_{σ_j}‖² = ‖R_A F_k W Ψ_{σ_j}‖² = ‖F_k W Ψ_{σ_j}‖², and likewise for frame
 
-state lies outside the physical space, so an absolute collapse operator does not carry physical
+B. The updated frame states are R_A Ψ_{σ_{j+1}} and R_B Ψ_{σ_{j+1}} after normalization, which gives
 
-states to physical states.
+(b). The probability of a sequence is the product of conditional probabilities, which gives (a) and
 
+the equality of the sets ℋ_n. For (c), the truth-profile updates in the two frames add τ_A(ΔL) and
 
+τ_B(ΔL) for the same neutral ΔL, so (C3) is preserved; (C1) is preserved because both frames advance
 
-The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
+the same stage index; and (C2) is (b). □
 
-into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
 
-with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
 
-physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
+Corollary 5.13 (Failure of same-form laws). If frame B adopts a law with the same matrices as frame
 
-be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
+A’s law but written in B’s coordinates, that is, W^B = W^A and F^B_k = F^A_k as matrices, then in
 
-invariant, relational operator does.
+general the two frames assign different probabilities to the same histories and do not describe one
 
+world.
 
 
-Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
 
-Other formulations require only that an instrument be covariant as a whole, with the symmetry
+Proof. Such a pair satisfies Definition 5.11 only if W^A and every F^A_k commute with V_{A→B}, which
 
-permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+fails in general. Section 8 gives an instance with total-variation distance 0.180 between the two
 
-this kind. In such formulations the averaged channel can preserve the physical sector even though
+measures over histories. □
 
-individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
 
-an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
 
-uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+Corollary 5.13 shows what “valid transformation” excludes: it is not enough for each frame to use a
 
-densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+law that looks natural from its own point of view; the laws must be related by the frame-change
 
-whether CSL must be so reformulated depends on the formulation and would require further argument.
+unitary. This is the QRF analogue of requiring that a law be written in covariant form.
 
-What the present construction establishes is sufficiency: invariant relational collapse operators
 
-provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
 
-proved above concerns the action of an operator on physical states; it does not show that every
+Corollary 5.14 (Covariant generability). In every frame A, the future is conditionally independent
 
-physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
+of the past given the present:
 
-which is one realization among others.
 
 
+        Pr^A(𝔉^+_σ | ψ^A_σ, L^A_σ) = Pr^A(𝔉^+_σ | ψ^A_σ),
 
-----------------------------------------------------------------------------------------------------
 
-Q8. The Criteria in the Model, With Numerical Checks
 
-----------------------------------------------------------------------------------------------------
+and this conditional distribution is the image under the frame change of the corresponding
 
+distribution in any other frame B, with event labels unchanged and states mapped by V_{A→B}.
 
 
-Q8.1 Generative Law and Single Outcome
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Proof. Apply Corollary 4.10 to the frame-A law, which is an admissible law on H_A because W^A is
 
+unitary and the F^A_k form an instrument (Lemma 3.7). The relation between frames follows from
 
+Theorem 5.12(a)–(b), applied from stage σ onward with initial states ψ^A_σ and
 
-With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
+ψ^B_σ ≐ V_{A→B} ψ^A_σ. □
 
-‖F_k W Ψ_σ‖² and updates the state. Within a branch domain, the realized history is a single
 
-sequence of events. Sequences not realized in that domain are not facts of it: they have kernel
 
-probabilities before the transition and no Had-properties in that domain afterward. Under Postulate
+Corollary 5.14 connects CTGP’s generability and causal-inheritance commitments directly to the QRF
 
-6, each alternative event is realized in a branch domain of its own, whose present world acquires
+formalism. It is not merely that the operators transform covariantly: the very property that makes
 
-its Had-property. This is single-outcome realism (C-d) at the level of the primitive ontology.
+the law generable from the present, and that makes the past causally idle beyond what the present
 
-Macroscopic outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-
+carries, holds in every frame and is preserved by every valid frame change.
 
-particle model, each flash is already an event.
 
 
+Q5.4 Truth Preservation (Task T3)
 
-Q8.2 Weak Non-Supervenience in the Sharp Regime
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Definition 5.15 (Truth in a frame description). A frame-A proposition is true in D^A_σ iff it
 
-Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that W =
+belongs to L^A_σ (Tiers 1 and 2 for earlier stages), or it is a present-stage Tier 2 proposition
 
-exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis and commutes with every P_{ij}(r).
+about [ψ^A_σ] that holds, or it is a Tier 3 proposition whose projector Q^A satisfies Q^A ψ^A = ψ^A
 
-Let N ≥ 4, and let Ψ_{σ₀} be any state with nonzero amplitude on the configuration b−a = 1, c−a = 3.
+at the relevant stage.
 
-The histories
 
 
+Theorem 5.16 (Truth preservation). Suppose D^A_σ and D^B_σ satisfy Criterion 5.5. Then for every
 
-        ω = ((A,B,1), (A,C,3))     and     ω* = ((A,C,3), (A,B,1))
+frame-A proposition p that is determinate in D^A_σ, τ_{A→B}(p) is determinate in D^B_σ and has the
 
+same truth value. Moreover, under the generative law, truth preservation continues to hold at every
 
+later stage of every realized history.
 
-both have nonzero probability, and both produce the present state Ψ_{σ₂} ≐ R_A^{−1}|1, 3⟩. The
 
-resulting truth profiles differ: L contains Had(σ_0 → σ_1, (A,B,1)) under ω and Had(σ_0 → σ_1,
 
-(A,C,3)) under ω*.
+Proof. For members of L, (C3) gives p ∈ L^A iff τ_{A→B}(p) ∈ L^B. For present-stage Tier 2
 
+propositions, (C2) gives [ψ^A] = [φ] iff [V_{A→B} ψ^A] = [V_{A→B} φ]. For Tier 3, Q^A ψ^A = ψ^A iff
 
+(V Q^A V^{−1})(V ψ^A) = V ψ^A, and V Q^A V^{−1} = Q^B by Lemma 3.7. The final clause follows from
 
-Proof. In frame-A coordinates the two relevant flash operators are multiples of the projectors
+Theorem 5.12(c). □
 
-P_{AB}(1) → |x = 1⟩⟨x = 1| and P_{AC}(3) → |y = 3⟩⟨y = 3|. These commute, and their product is the
 
-rank-one projector
 
+Proposition 5.17 (No revision across frames). For σ < σ″ and any frame A, a past-tensed frame-A
 
+proposition about a stage before σ is true in D^A_σ iff it is true in D^A_{σ″}. The same holds for
 
-        P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3|.
+its translation into any other frame.
 
 
 
-With J = 0, W = exp(−iτ Σ v(r) P_{ij}(r)) is diagonal in the configuration basis, W |x, y⟩ =
+Proof. Admissible profiles are nested (Theorem 4.8), and τ_A is applied element-wise. Combine with
 
-e^{iθ(x,y)} |x, y⟩, so it commutes with both projectors. Along ω the unnormalized final vector is
+Theorem 5.16. □
 
-therefore (λ/3) P_{AC}(3) W P_{AB}(1) W ψ_0 = (λ/3) P_{AC}(3) P_{AB}(1) W² ψ_0 = (λ/3) e^{2iθ(1,3)}
 
-⟨1, 3|ψ_0⟩ |1, 3⟩. Along ω* the projectors are applied in the opposite order, which by the identity
 
-above gives the same vector. Since ⟨1, 3|ψ_0⟩ ≠ 0, both histories have nonzero probability, and both
+Proposition 5.17 combines CTGP’s No Revision of the Past (Proposition 17.22) with frame covariance:
 
-final states are the ray [|1, 3⟩], that is, [R_A^{−1}|1, 3⟩] in the neutral description. □
+changing frames does not revise the past any more than the passage of stages does.
 
 
 
-In this regime, the sharp flash (A,B,1) also makes the Tier 3 proposition “B is at separation 1 from
+Q5.5 Ontological Identity, Physical Equivalence, and Observational Indistinguishability
 
-A just after σ_1” determinately true, illustrating the special case noted after Proposition 4.4.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Q8.3 Generic Parameters
+If L is dynamically idle and corresponds to no present observable, how could anyone determine which
 
-~~~~~~~~~~~~~~~~~~~~~~~
+history occurred? The answer requires separating three relations that are easily run together.
 
 
 
-For finite width, the situation divides as follows.
+Definition 5.18 (Three relations between histories). Fix the law. A complete finite history through
 
+stage σ_n, h = (Ψ_{σ_0}, ω), consists of an initial state and an admissible event sequence of length
 
+n, so that it specifies everything from the initial state through σ_n; write S(h) for its present
 
-    (i) Strong non-supervenience holds for all parameters with s > 0 and λ < 1, by Proposition 4.12.
+state and L(h) for its truth profile. For two complete finite histories h_1 and h_2 of the same
 
-    The numerical check (Appendix B, item 11) takes a random present state and two different three-
+length:
 
-    stage histories, reconstructs the unique initial state for each, and confirms that both
 
-    histories end in the given present state with nonzero probability.
 
+    h_1 ∼_{phys} h_2 (same present physical state) iff S(h_1) = S(h_2);
 
 
-    (ii) Weak non-supervenience at generic parameters is open. Among all 4,096 three-stage histories
 
-    from one random initial state at the generic parameter values of §8.4, no two distinct histories
+    h_1 ∼_{hist} h_2 (same realized history) iff L(h_1) = L(h_2);
 
-    end in exactly the same present ray. This is evidence that fixed-initial-state coincidences are
 
-    non-generic, not a proof.
 
+    h_1 ∼_{obs} h_2 relative to a class 𝒪 of observers and a tolerance ε (observationally
 
+    indistinguishable) iff no procedure available to 𝒪 discriminates h_1 from h_2, given equal prior
 
-    (iii) Near-coincidences occur. The largest overlap between the present states of two distinct
+    probabilities, with error probability below ε.
 
-    histories in that sample is 0.985, so by Proposition 5.19(iv) no measurement on the present
 
-    state distinguishes them with error probability below 0.414. Distinct histories can thus be
 
-    observationally nearly indistinguishable even when their present states are not equal.
+Proposition 5.19 (How the relations are ordered). Let 𝒪 be any class of observers whose evidence
 
+consists of the outcomes of measurements on the present state.
 
 
-Q8.4 Numerical Verification
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    (i) ∼_{hist} implies ∼_{phys}, by accuracy (Proposition 4.11; for n ≥ 1).
 
 
 
-The claims above were checked numerically with N = 5, λ = 0.6, s = 0.8, J = 0.7, g = 0.9, and τ =
+    (ii) ∼_{phys} implies ∼_{obs} for every tolerance ε ≤ 1/2, because identical present states
 
-0.5 (and, for the continuous-time model of §9, hit rate Λ = 1.2 and total time T = 5), using a
+    yield identical statistics for every measurement, so no procedure does better than guessing.
 
-random initial frame-A state; the checks of Theorem 13.4, Proposition 13.2, and Proposition 14.2 use
 
-the separate settings stated in Appendix B. The checks of §§13.8–13.11 and §14.5 are reported
 
-separately, in Table C.1 of Appendix C. The numerical checks confirm the analytical results in a
+    (iii) ∼_{phys} does not imply ∼_{hist} (Propositions 4.12 and 4.13).
 
-specific instance and guard against sign and ordering errors; they are not independent proofs.
+
+
+    (iv) More generally, if the present states of h_1 and h_2 have overlap |⟨Ψ(h_1), Ψ(h_2)⟩| = c,
+
+    then with equal prior probabilities no measurement on the present state discriminates them with
+
+    error probability below (1 − √(1 − c²)) / 2 (Helstrom 1976). Histories whose present states are
+
+    close are therefore observationally nearly indistinguishable even when they are not physically
+
+    equivalent.
+
+
+
+Proof. (i)–(iii) are as stated. (iv) is the Helstrom bound for discriminating two pure states with
+
+equal priors. □
+
+

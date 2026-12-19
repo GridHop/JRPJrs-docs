@@ -1,18 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 70 (1,790 words)
-
-indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
-
-commitment to objective temporal becoming but differs in several respects. First, CTGP does not
-
-require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
-
-cosmological time, a classical geometric invariant, and is compatible with multiple quantum
-
-interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
-
-ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter
+Part 04 of 73 (1,791 words)
 
 system without requiring quantum indeterminacy as the mechanism of generation, while remaining
 
@@ -301,3 +289,17 @@ relativity of simultaneity. In FLRW solutions, cosmological time is the familiar
 equal to the proper time along the comoving matter congruence. That is how the parameter is realized
 
 and measured, not what defines it (§6.3). Prior to geometric emergence, σ functions as a pre-
+
+geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
+
+beyond what is already present in standard cosmology.
+
+
+
+Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
+
+cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and
+
+ρ_c := T_{μν} u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is
+
+the family of worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the

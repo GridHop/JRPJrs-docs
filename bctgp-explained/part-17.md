@@ -1,361 +1,239 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 70 (1,790 words)
+Part 17 of 73 (1,797 words)
 
-through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
+value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
 
-globally hyperbolic development of generic initial data is expected to admit no extension whose
+time since the initial singularity. The converse does not hold. A worldline that falls into a black
 
-metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
+hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
 
-weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
+proper time and at a finite value of τ, so it meets no later level set, although later level sets
 
-perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
+are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
 
-therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
+end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
 
-beyond the inner horizon is physically realized, although it does not by itself establish that no
+finite, but where cosmological time has no end, τ increases without bound along it, so it meets
 
-continuation is possible. These three anchors ground the three-option framework in established GR
+every later level set. In both cases local time ends after a finite proper time while cosmological
 
-results.
+time continues, so an end of local time does not imply an end of cosmological time.
 
 
 
-9.6 Emergent but Law-Selecting Structures
+Time as the length of a causal chain. Time can be defined as “the length of a chain of events
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ordered by causality.” This is a valid working definition of time, compatible with block-universe,
 
+growing-block, CTGP, and BCTGP readings alike, because it states what time measures, not which
 
+events of a chain exist. Because “a chain” is generic, the definition covers every chain, and each
 
-CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
+chain has its own length; this is why different chains between the same two events can have
 
-activate effective physical constraints. This framing positions CTGP within emergent-law physics
+different times. The definition applies alike to past, present, and future times, and these readings
 
-rather than metaphysics.
+differ only over which events of a chain exist: in the block universe, all of them; in the growing
 
+block, the past and present ones; in CTGP and BCTGP, the present ones, with earlier events having
 
+existed and any later events yet to exist. Under CTGP and BCTGP, the present time is the length of
 
-The key idea is that certain large-scale physical structures — while not themselves fundamental —
+the chains that end at present events, a past time is the length a chain had up to an event that
 
-nonetheless select which effective laws govern the system. Consider the following canonical
+occurred, and any future time is the length a chain will have up to an event yet to be generated.
 
-examples:
 
 
+Both terms of the definition are standard. A chain is a set of events in which every pair is
 
-Emergent structure               | Effective law selected
+causally ordered. In the continuum, a causal curve is such a chain, with every event along it and
 
----------------------------------+-------------------------------
+none missing, so the chain is gapless, and its length is the proper time along it: for a causal
 
-Fluid phase                      | Navier–Stokes equations
+curve γ(λ) with tangent ẋ^μ = dx^μ/dλ, L(γ) = ∫ √(−g_{μν} ẋ^μ ẋ^ν) dλ, in signature −+++ and units
 
-Superconductivity (Cooper pairs) | London equations
+with c = 1. CTGP is formulated in the continuum, and causal-set models are possible discrete
 
-Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
+realizations of it rather than its foundation. In such a realization the same definition is read
 
+discretely: the length of a chain is its number of links, a link being, in the established usage of
 
+causal set theory, a causal relation between two elements with no element between them, and on large
 
-In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
+scales the number of links in the longest chain between two elements is proportional to the proper
 
-relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
+time between them (Brightwell and Gregory 1991). Proper time is thus the continuum counterpart of
 
-the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
+the link count, and the definition reads the same way in both settings.
 
-effective structure that constrains physical law at the relevant scale.
 
 
+Local time and cosmological time are both lengths of chains in this sense, and they differ in which
 
-CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
+chain is measured, not in what is measured. A system’s local time between two events on its
 
-may produce, through its large-scale dynamics:
+worldline γ is the length of the part of γ between them. The cosmological time of an event p is the
 
+length of the longest chain ending at p, τ(p) = sup{L(γ) : γ a past-directed causal curve from p}
 
+(Theorem 17.4). The amounts can differ, but the causal order they give cannot. If q lies in the
 
-1. the CMB rest frame as the dynamically selected preferred frame;
+causal future of p, q ∈ J^+(p) with q ≠ p, then τ(p) < τ(q), because cosmological time increases
 
-2. the σ ordering as the physically realized temporal ordering;
+strictly along every future-directed causal curve, and on any worldline through both events the
 
-3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
+local time at p is less than the local time at q. The amounts are related by
 
-   problem.
+L(γ) ≤ d(p, q) ≤ τ(q) − τ(p) for every causal curve γ from p to q, where d(p, q) is the length of
 
+the longest chain from p to q. Two systems that separate at p and meet again at q, as in the twin
 
+paradox, carry chains of different lengths, yet both place p before q, and the cosmological time
 
-These structures are emergent in the technical sense: they are not present in the Einstein equations
+elapsed between p and q bounds both. Along a light ray the length is zero, yet emission precedes
 
-as written, but they arise from the physical solution. The selection runs through the geometry: the
+absorption and τ increases from one to the other, so the order holds even where the amount vanishes.
 
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
+Co-presence extends the ordering to every event. Every event on every worldline lies on some level
 
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
+set of cosmological time, so every event, including every event of local time, belongs with all
 
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
+other events of its level set to one universe-wide instant, whether or not any chain connects them.
 
-ordering is physically operative.
+Spacelike-separated events, which no chain connects, are ranked neither way by the causal order;
 
+cosmological time places them at a shared instant, where they are co-present, or at different
 
+instants, and in neither case does it contradict the causal order. Local time cannot contradict it
 
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
+either, since a system’s clock orders only events on its own worldline. The causal order of events
 
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
+is therefore the same whether read from cosmological time or from local time. In BCTGP, no chain
 
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
+connects events in different branch domains, yet each event’s cosmological time is the length of the
 
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
+longest chain ending at it, and such chains, traced back far enough, run through the shared past;
 
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
+events in different domains can therefore share a value of cosmological time, and so belong to one
 
-then the cosmological matter distribution can select an effective temporal structure for the
+instant of reality as a whole, without being causally connected.
 
-universe as a whole.
 
 
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 
-9.7 Branch Domains as a Branching Spacetime
+outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
 
+to the same generative stage of reality, the same instant in the present's continuous unfolding. The
 
+dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
 
-Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
+produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
 
-General relativity admits such structures. A manifold in which two regions share a common past and
+Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
 
-then separate fails the Hausdorff property: points just above the branching surface in different
+local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
 
-domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
+tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
 
-the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
+end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
 
-solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
+time are always co-present: global time is universal cosmological time, and any local time, for as
 
-extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
 
-structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
+equally valid as time: global time settles which events are co-present, and local time is the time
 
+each system's own physical processes run on. Time itself can be pictured as the length of a chain of
 
+events ordered by cause and effect: a clock measures the chain its own system's history follows,
 
-Philosophers of physics have examined whether such manifolds can be physically reasonable and how
+cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
 
-they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
+which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
 
-with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
 
-Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
 
-multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
 
-Belnap (2012) reply; and Wu and Weatherall (forthcoming) note that curves which agree up to a point
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
 
-and then diverge express a kind of indeterminism. That indeterminism counts as a cost on
+never signal each other, and their local times don't agree, but they still belong to the same stage
 
-deterministic readings. In BCTGP it is what the generative law supplies: branching is driven by the
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
 
-stochastic transition events of §Q4.1, not by any failure of the field equations.
+except that no clock anywhere keeps the present; the universe’s own structure does.
 
 
 
-Two differences from the known general-relativistic examples should be stated. First, in Misner and
+9.4.2 Why There Is Always a Present
 
-Taub–NUT spacetimes the non-uniqueness appears at a Cauchy horizon, where the initial-value problem
 
-already fails to determine the extension. In BCTGP, branching occurs on regular level sets of
 
-cosmological time, which are Cauchy surfaces of each lineage, and is driven by stochastic events.
+Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
 
-The examples show that the structure is admissible in general relativity, not that it arises in the
+is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
 
-way BCTGP posits. Second, with deterministic matter dynamics, two lineages that share data on a
+not a synchronization procedure — simply that reality has a current state, which is succeeded by
 
-Cauchy surface would be isometric copies, since the maximal globally hyperbolic development is
+another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
 
-unique up to isometry (Choquet-Bruhat and Geroch 1969). Branch domains differ only because the
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
 
-generative law is not deterministic at branching events. Branching thus presupposes exactly the
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
 
-indeterminism that the collapse route (Q2, §10.1) already ascribes to generation.
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
 
+assumption, not to motivate the assumption itself.
 
 
-Einstein’s equations hold unchanged in every lineage (Proposition 17.31). They are local, and every
 
-point of the branching spacetime has a neighborhood lying within a single lineage, so no point
+The present also need not be postulated as an additional structure laid over spacetime. On this
 
-carries modified field equations. The equations do not themselves say which regions exist or when;
+framework it is constituted. At any generative stage, every physical system in the universe is in
 
-that is supplied by CTGP’s ontological layer (§4.4). Postulate 6 belongs to that layer: above a
+transition from its present state to its next. This is CTGP’s ontological premise and is not
 
-branching level set several regions exist, and the equations hold in each.
+established by general relativity, which describes lawful succession without asserting that later
 
+states are brought into existence; what follows here is what that premise yields, not a derivation
 
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
 
-Cosmological time and co-presence across domains. On each lineage, cosmological time τ_b is defined
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
 
-as in §6.3. At a point of the shared past every past-directed causal curve stays in the shared past,
+privileged; it is the present state of the universe as a whole, comprising the present stages of all
 
-so all lineages through that point assign it the same value of τ. Sibling domains therefore inherit
+branch domains at one value of cosmological time, all currently being generated. Once the generative
 
-a common zero, and equal τ defines co-presence across the whole tree (Definition 17.25, Proposition
+ontology is adopted, the universe-wide present is therefore not an additional structure appended to
 
-17.27). This realizes the outcome “a common ordering exists” of the two-geometry test problem
+the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
 
-(§Q15.5, (G3)) in the case where each domain’s geometry is definite: τ itself, with the identity
+The posit is the generative ontology itself, not a privileged surface added on top of it. A system
 
-relabeling in every domain, is a branch-independent ordering that reduces to each domain’s own
+undergoing no change is included on the same terms, its transition being to a qualitatively
 
-cosmological time. The open part of that problem, superpositions of geometry within a single domain
+identical state (§9.4.1).
 
-before a branching event, is unchanged.
 
 
+Two things must be kept apart here, because the constitutive account establishes less than it may
 
-----------------------------------------------------------------------------------------------------
+appear to. It establishes that there is a present: the totality of transitions is well defined
 
-10. Quantum Compatibility and Pre-Geometric Ontology
+whether or not any observer selects a slicing. It does not by itself establish either that those
 
-----------------------------------------------------------------------------------------------------
+transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
 
+first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
 
+the conditions under which local generative transitions are consistent with those in neighboring
 
-CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
-
-causal structure and (ii) the open-future ontology at the global level. The layered structure of
-
-causality that makes this possible is stated in the Layered Causality Principle (§10.4).
-
-
-
-10.1 Interpretive Routes
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
-
-observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
-
-one. Decoherence provides an account of why interference between macroscopically distinct states
-
-becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
-
-not select an outcome, however, so this route inherits the measurement problem rather than solving
-
-it, and it secures CTGP’s unique factual past within each branch domain only by assumption. CTGP
-
-treats the realized quasiclassical trajectory as generated stage by stage along n^μ.
-
-
-
-(Q2) Objective collapse models (e.g., CSL): Collapse provides a physically real stochastic
-
-actualization mechanism aligned with CTGP's ontological edge. σ can be treated as indexing collapse-
-
-updated hypersurfaces. This route has the virtue of providing an explicit physical mechanism for
-
-'selection' as generation proceeds.
-
-
-
-        dρ/dt = −(i/ħ)[H, ρ] − (λ_{CSL}/2) ∫ d³x [A(x), [A(x), ρ]]
-
-
-
-Here A(x) is a smeared mass-density operator and λ_{CSL} sets the collapse strength; on this route,
-
-collapse events realize the transition Σ_σ → Σ_{σ+Δσ}, making the stochastic dynamics coextensive
-
-with the growth of M(σ).
-
-
-
-(Q3) Epistemic readings: CTGP treats the wavefunction as informational while spacetime generation is
-
-ontologically basic; local predictions remain unchanged. On this route, the quantum state encodes
-
-epistemic facts about the actual generated structure, not additional ontological elements. Like
-
-decoherence-based readings, this route does not itself select an outcome, so it secures CTGP’s
-
-unique factual past within each branch domain only by assumption; collapse models and foliation-
-
-dependent hidden-variable theories supply that uniqueness through their dynamics. Relational
-
-interpretations, which make facts relative to observers, conflict with a unique factual past and are
-
-not among CTGP’s available routes.
-
-
-
-CTGP does not require a specific quantum interpretation, but it is most naturally aligned with
-
-approaches that provide definite macroscopic outcomes at the present edge — collapse models and
-
-foliation-dependent hidden-variable theories, such as relativistic Bohmian mechanics with a
-
-covariantly fixed foliation, being the primary candidates. CTGP thus requires single-outcome
-
-realism: at each stage, each measurement has exactly one realized macroscopic outcome within each
-
-branch domain. The standard Everettian ontology, on which all branches are physically real,
-
-conflicts with this requirement, although not with the cosmological foliation itself: an Everettian
-
-could accept the foliation and a unique universal state on each level set while denying that each
-
-stage has a unique macroscopic outcome. The claim is specific to CTGP; it is not the claim that no-
-
-collapse quantum theories are incompatible with presentism in general. Postulate 6 is consistent
-
-with this exclusion; §10.5 explains why branch domains are not Everettian branches.
-
-
-
-Scope of quantum-compatibility claims. CTGP’s quantum-compatibility claims are conditional rather
-
-than unconditional. Relativistic hypersurface-path independence is asserted only for admissible
-
-local update generators whose spacelike-separated densities commute on a common invariant domain and
-
-satisfy standard energy-bound and closability conditions (formalized in Proposition 17.16).
-
-Likewise, continuum completely positive dynamics are claimed only as limits of UV-regularized local
-
-semigroups under trace-norm convergence assumptions (Theorem 17.17). On the classical side, any
-
-CTGP-induced correction terms are required to be perturbatively small relative to the
-
-Einstein–matter principal part, so that ADM constraint violation remains O(ε) in Sobolev norm on
-
-local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
-
-emergent continuum representative of a more primitive causal growth ordering rather than as a
-
-globally valid classical scalar (Proposition 17.18).
-
-
-
-Corollary: CTGP entails a unique factual past within each branch domain. M(σ, b) contains exactly
-
-one realized causal history (Proposition 17.26). Any quantum interpretation incompatible with this
-
-consequence — including any on which the past of a single domain contains more than one realized
-
-outcome of the same measurement — falls outside CTGP’s scope regardless of its empirical status.
-
-
-
-10.2 Pre-Classical Regime and Emergent Effective Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
-
-The earliest regime of the universe is governed by the minimal generative structure described in
-
-Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
-
-smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
+regions, so the transitions cohere into a surface rather than fragmenting into unrelated local

@@ -1,9 +1,3 @@
-Nevertheless, D may have its particular properties partly because A occurred.
-
-Three notions must remain distinct:
-
-causal influence ≠ surviving information ≠ recoverability
-
 Loss of recoverable information about an earlier cause does not erase causal consequences that have already occurred.
 
 For example, someone reads a letter, makes a decision, and burns the letter. Its wording may eventually become unrecoverable, but the decision may already have affected other people and events.
@@ -40,7 +34,7 @@ This is a theoretical commitment of CTGP, not an independently established resul
 
 A cause need not know its effect.
 
-A neuron need not represent the decision in which it participates. A weather system need not contain a forecast of tomorrow’s weather. Under CTGP, the present need not contain an already existing future to generate subsequent states.
+A neuron need not represent the decision in which it plays a causal role. A weather system need not contain a forecast of tomorrow’s weather. Under CTGP, the present need not contain an already existing future to generate subsequent states.
 
 Causality is lawful dependence, not foreknowledge.
 
@@ -56,7 +50,7 @@ Lawfulness does not necessarily imply that outcomes are predetermined, and unpre
 
 CTGP allows lawful generation without an already existing future. Whether a particular generative law is deterministic or stochastic is a separate question.
 
-A completed causal sequence can be reconstructed retrospectively even when no earlier participant possessed a complete representation of its outcome.
+A completed causal sequence can be reconstructed retrospectively even when nothing that played a causal role in it earlier possessed a complete representation of its outcome.
 
 14. A complete causal history without a complete history book
 
@@ -88,7 +82,7 @@ agency ≠ exemption from causality
 
 An agent can be physically constituted, influenced by earlier conditions, capable of deliberation, responsive to reasons, and causally effective.
 
-Reasoning, memories, values, emotions, interpretations, and decisions can participate in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
+Reasoning, memories, values, emotions, interpretations, and decisions can play a causal role in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
 
 The signal-based framework similarly allows creative thought to develop through ongoing recombination, evaluation, feedback, and modification rather than through the revelation of a fully formed idea existing beforehand.
 
@@ -114,7 +108,7 @@ A forecast succeeds by accurately describing what occurs. An intention can succe
 
 This suggests a functional description of agency:
 
-An agent is a causal system whose representations of possible future states can participate in determining its subsequent behavior and outcomes.
+An agent is a causal system whose representations of possible future states can play a causal role in determining its subsequent behavior and outcomes.
 
 Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
 

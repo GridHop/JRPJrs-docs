@@ -1,363 +1,443 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 60 of 64 (1,800 words)
+Part 60 of 66 (1,799 words)
 
-7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
+S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
 
-8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
 
-9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
 
-   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
+Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
 
-10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
+invariant operator; the three entries are its conjugates under the frame changes of §6.2.
 
-    minimum error probability for telling that pair apart (Helstrom) = 0.414
 
-11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
 
-    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
+Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
 
-12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
-
-     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
-
-12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
-
-     next-event total variation = 0.1000
-
-13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
-
-14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
-
-    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
-
-    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
-
-    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
-
-    non-commuting 'spacelike' pair: total variation between orders = 0.165
-
-15. same channel: True; joint law of (first event, later X outcome):
-
-    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
-
-    mutual information 0.000 vs 1.000 bits
-
-16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
-
-    P(backward) = 0.104042655, P(no advance) = 0.338161965;
-
-    infinite-lattice Bessel values 0.104042655, 0.338161965
-
-    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
-
-    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
-
-    superposed counter: reading at stage n is n or n+4, each with probability 0.5
-
-17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
-
-    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
-
-    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
-
-    cutoff 40 vs 50: max change = 8.8e-08
-
-18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
-
-    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
-
-18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
-
-    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
-
-Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
-
-Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Appendix QC. Verification of the Collapse and Two-Clock Results
+Appendix QB. Verification Script and Output
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
+The following Python script builds the model of Part VII in the kinematical space, constructs the
 
-the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
+reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
 
-confirm the analytical results in specific instances and guard against sign and ordering errors.
+represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
 
-They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
+concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
 
-for each check, the quantity computed, the identity tested, the result, and the analytical argument
+non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
 
-that establishes the identity.
+constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
 
+representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
 
+causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
 
-Item  | Quantity and identity tested     | Result                            | Proved in
+(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
 
-------+----------------------------------+-----------------------------------+----------------------
+16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
 
-C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
+32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
 
-      | integral and kick mixture vs     | 10⁻¹⁶                             |
+region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
 
-      | exp(−(a − a′)²/(8σ²))            |                                   |
+collapse at C (Proposition 13.12, Corollary 13.14).
 
 
 
-C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
+Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
 
-      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
+with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
 
-      | ground state and in a random     |                                   |
+generator, with seed 7 for the initial state and for the present state used in item 11, seeds
 
-      | state                            |                                   |
+1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
 
+state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
 
+in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7,
 
-C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
+g = 0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
 
-      | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
+instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
 
-      | and in a random state            |                                   |
+clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1,
 
+φ(f_C) = p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock
 
+cutoffs of 40 and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit
 
-C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
+probabilities 1 and 0.4, cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over
 
-      | vs Fourier formula               |                                   |
+[−10, 10]. Particles are indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a
 
+flash on the pair (i, j) centered at separation d. Analytical results are proved in the text; the
 
+script checks them numerically to double-precision tolerance.
 
-C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
 
-      | ΔP timelike                      |                                   |
 
+# Numerical checks for the Z_N three-particle QRF model with
 
+# flash-type stochastic collapse (companion to Parts V–X of
 
-C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
+# "Cosmic-Time Generative Presentism").
 
-      | and variance both equal to λ ×   |                                   |
+import itertools
 
-      | area = 96                        |                                   |
+import numpy as np
 
+from scipy.linalg import expm
 
 
-C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
 
-      | against the cell bound           |                                   |
+N = 5                      # sites on the ring Z_N
 
+lam = 0.6                  # hit probability per stage
 
+s = 0.8                    # flash width (in lattice units)
 
-C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
+Jhop, g, tau = 0.7, 0.9, 0.5
 
-      | extensions, 300 admissible       |                                   |
+rng = np.random.default_rng(7)
 
-      | configurations                   |                                   |
 
 
+def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
 
-C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
+def ridx(x, y): return (x % N) * N + (y % N)
 
-      | laws: across linear extensions;  |                                   |
+D, d2 = N**3, N**2
 
-      | vs closed-form characteristic    |                                   |
 
-      | function                         |                                   |
 
+# global translation U_g and projector onto the invariant (physical) sector
 
+def U(gg):
 
-C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
+    M = np.zeros((D, D))
 
-      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
+    for a, b, c in itertools.product(range(N), repeat=3):
 
-      | two orders; unread channels in   |                                   |
+        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
 
-      | either order give the same state |                                   |
+    return M
 
+Pi = sum(U(gg) for gg in range(N)) / N
 
 
-C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
 
-      | ordered by center time in two    |                                   |
+# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
 
-      | frames                           |                                   |
+def J(frame):
 
+    M = np.zeros((D, d2))
 
+    for f in range(N):
 
-C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
+        for x, y in itertools.product(range(N), repeat=2):
 
-      | extension of the causal order,   |                                   |
+            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
 
-      | 300 admissible configurations    |                                   |
+            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
 
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
 
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
 
-C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
+    return M
 
-      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
+JA, JB, JC = J('A'), J('B'), J('C')
 
-      | configuration: target law with   |                                   |
+for M in (JA, JB, JC):
 
-      | and without a causally separated |                                   |
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
 
-      | kick, collapse, or Lüders        |                                   |
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
 
-      | instrument; Lüders negative      |                                   |
+perm = np.zeros((d2, d2))
 
-      | control                          |                                   |
+for x, y in itertools.product(range(N), repeat=2):
 
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
 
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
 
-C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
 
-      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
 
-      | coupling along two foliations,   |                                   |
 
-      | and its approach to Γ            |                                   |
+# invariant generators: hopping + relational potential, and relational flashes
 
+def shift(i):
 
+    M = np.zeros((D, D))
 
-C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
+    for a, b, c in itertools.product(range(N), repeat=3):
 
-      | pair: characteristic function vs |                                   |
+        t = [a, b, c]; t2 = list(t); t2[i] += 1
 
-      | closed form, with and without    |                                   |
+        M[idx(*t2), idx(*t)] = 1
 
-      | the pre-chirp                    |                                   |
+    return M
 
+def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
 
+    M = np.zeros((D, D))
 
-C4(c) | Unread field channel vs two      | 1.7 × 10⁻¹⁴                       | Prop. 13.31(c)
+    for t in itertools.product(range(N), repeat=3):
 
-      | unread Gaussian collapses        |                                   |
+        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
 
+    return M
 
+pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
 
-C4(d) | One-way pair: pointers vs        | 1.8 × 10⁻¹³; variances differ by  | Prop. 13.31(d)
+H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
 
-      | sequential collapse in causal    | 0.0011 and 0.0537                 |
+    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
 
-      | order; overlapping pair:         |                                   |
+W = expm(-1j*tau*H)
 
-      | pointers vs collapses in center- |                                   |
+def wfun(r, width):
 
-      | time order                       |                                   |
+    dist = np.minimum(r % N, (-r) % N)
 
+    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
 
+def kraus(width, lam_=lam):
 
-C.2   | Record keyed to A: P_{phys} =    | 12 digits                         | Prop. 14.5(c)
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
 
-      | P_A = P_B at late readings       |                                   |
+    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
 
+    for (i, j) in pairs:
 
+        for dd in range(N):
 
-C.2   | One interaction per clock:       | 12 digits                         | Prop. 14.5(d)
+            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
 
-      | record law = mixture of the      |                                   |
+                                                for r in range(N))
 
-      | definite orders                  |                                   |
+    return F
 
+F = kraus(s)
 
+comp = sum(K.conj().T @ K for K in F.values())
 
-C.2   | Offset-coherent observable: P(+) | 12 digits; 0.5                    | Prop. 14.5(e)
+inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
 
-      | = (1 + Re⟨W_{1ψ}, W_{2ψ}⟩)/2 in  |                                   |
+print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
 
-      | all three descriptions;          |                                   |
 
-      | incoherent mixture of offsets    |                                   |
 
+red = lambda O, JF: JF.T @ O @ JF
 
+WA, WB = red(W, JA), red(W, JB)
 
-Table QC.1. Checks of §§13.8–13.11 (script C.1) and §14.5 (script C.2), with the result each
+FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
 
-instantiates.
+ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
 
+     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
 
+print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
 
-Two analytical ingredients of the scripts should be stated. First, for a quasi-free state with
 
-vanishing one-point function, the characteristic function of the outcomes of Gaussian collapses
 
-applied in a given order follows from the identity ∫ e^{isy} K_y W(g) K_y dy = exp(−E(g, h)²/(8σ²) −
+# exhaustive record distribution over n stages, frame A vs frame B vs neutral
 
-s²σ²/2) W(g + sh), applied from the last collapse to the first. The outcomes are then jointly
+def record_dist(psi0, Wm, Fm, n):
 
-Gaussian with covariance
+    out = {}
 
+    def rec(psi, hist, p):
 
+        if len(hist) == n: out[hist] = (p, psi); return
 
-        C = Σ + diag(σ_m²) + Σ_m e_m e_mᵀ / (4σ_m²),
+        phi = Wm @ psi
 
+        for k, K in Fm.items():
 
+            v = K @ phi; q = np.vdot(v, v).real
 
-where Σ is the covariance of the smeared fields in the state, and (e_m)_{m′} = E(h_{m′}, h_m) if
+            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
 
-collapse m′ follows collapse m in the order and 0 otherwise. When the order is a linear extension of
+    rec(psi0, (), 1.0); return out
 
-an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future
+phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
 
-of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
+n = 3
 
-against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
+dA = record_dist(phiA0, WA, FA, n)
 
-is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
+dB = record_dist(V_AB @ phiA0, WB, FB, n)
 
-sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
+dN = record_dist(JA @ phiA0, W, F, n)
 
-therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
+maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
 
-causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
+maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
 
-propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
+maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
 
-integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
+print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
 
-the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
+      f"max |p_A-p_neutral| = {maxdpN:.2e}")
 
-state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
+print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
 
-smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
+      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
 
 
 
-Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
+# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
 
-Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
+dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
 
-Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
+tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
 
-for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
+print(f"5. naive same-form frame-B rule: total-variation distance "
 
-A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
+      f"from correct record measure = {tv:.3f}")
 
-Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
 
-= 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
 
-((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
+# non-injectivity: same present state, different histories (sharp flashes, no hopping)
 
-and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
+Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
 
-0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
+Wd = red(expm(-1j*tau*Hd), JA)
 
-scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
+Fs = {k: red(K, JA) for k, K in kraus(0).items()}
 
-boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
+def run(psi, hist):
 
-uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
+    for k in hist:
 
-(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
+        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
 
-0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
+    return psi
 
-Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
+h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
+
+s1, s2 = run(phiA0, h1), run(phiA0, h2)
+
+print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
+
+
+
+# frame-relative product state becomes entangled in the other frame
+
+def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
+
+prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
+
+def ent(v):
+
+    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
+
+    return -(sv*np.log2(sv)).sum()
+
+print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
+
+      f"frame B {ent(V_AB @ prodA):.3f} bits")
+
+
+
+# an absolute (non-invariant) collapse operator leaves the physical sector
+
+Pabs = np.zeros((D, D))
+
+for t in itertools.product(range(N), repeat=3):
+
+    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1
+
+v = Pabs @ (JA @ phiA0)
+
+leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)
+
+print(f"8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}")
+
+
+
+# ---- 9. continuous-time relational jump process (GRW-type), frames A and B
+
+Lam, T = 1.2, 5.0
+
+JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != 'none'}
+
+JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms
+
+HA, HB = red(H, JA), red(H, JB)
+
+assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))
+
+def trajectory(psi, Hm, ops, r):
+
+    t, events = 0.0, []
+
+    while True:
+
+        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam
+
+        if t + dt > T:
+
+            psi = expm(-1j*Hm*(T-t)) @ psi; break
+
+        t += dt; psi = expm(-1j*Hm*dt) @ psi
+
+        keys = list(ops)
+
+        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])
+
+        k = keys[r.choice(len(keys), p=p/p.sum())]
+
+        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)
+
+        events.append((round(t, 12), k))
+
+    return psi, events
+
+same, worst, nev = True, 0.0, 0
+
+for trial in range(200):
+
+    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))
+
+    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))
+
+    same &= (ea == eb); nev += len(ea)
+
+    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))
+
+print(f"9. continuous time: 200 trajectories, {nev} events; "
+
+      f"identical event records in A and B: {same}")
+
+print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
+
+
+
+# ---- 10. generic parameters: do distinct histories reach the same present ray?
+
+fin = [(h, v[1]) for h, v in dA.items()]
+
+G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
+
+np.fill_diagonal(ov, 0); best = ov.max()
+
+ncoinc = int((ov > 1 - 1e-10).sum() // 2)
+
+F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
+
+print(f"10. generic parameters, {len(fin)} three-stage histories: "

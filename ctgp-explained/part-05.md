@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 05 of 64 (1,798 words)
+Part 05 of 66 (1,795 words)
 
 Postulate 4 (Persistence Through Causal Continuity and Records): Although earlier states of the
 
@@ -142,31 +142,33 @@ grounded in any further fact, whether a present record or an existing past stage
 
 stage exists to ground them. Nor are they records. Records are categorical physical structures that
 
-carry evidence about the past and can be degraded or erased (§14.6). Past-tensed properties belong
+carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
 
-to the present universe as a whole and, once acquired, are retained at every later stage (Definition
+can be none of these (§5.2.3). Past-tensed properties belong to the present universe as a whole and,
 
-17.20). A Lucretian property, in short, is a property of *having been such that*. As generation
+once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
 
-proceeds, such properties are acquired and none is ever lost, so since the Big Bang — the initial
+is a property of *having been such that*. As generation proceeds, such properties are acquired and
 
-singularity from which cosmological time is measured — the universe’s Lucretian properties have
+none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
 
-accumulated without loss, and the present universe has a total Lucretian profile covering every
+measured — the universe’s Lucretian properties have accumulated without loss, and the present
 
-detail of its entire past, including details of which no record survives. In a universe with no
+universe has a total Lucretian profile covering every detail of its entire past, including details
 
-first stage, such as the bounce universe of §6.10.1, the profile likewise covers an entire past that
+of which no record survives. In a universe with no first stage, such as the bounce universe of
 
-has no beginning. What accumulates is a profile of properties of the present universe, not a region
+§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
 
-of spacetime: the earlier stages themselves no longer exist. This is the precise sense in which the
+profile of properties of the present universe, not a region of spacetime: the earlier stages
 
-present lawfully descends from earlier stages: descent is not a relation to something that still
+themselves no longer exist. This is the precise sense in which the present lawfully descends from
 
-exists but a property the present has. Since past-tensed properties are properties of Pₙ itself,
+earlier stages: descent is not a relation to something that still exists but a property the present
 
-this account adds no independently existing past object or historical stage to the present ontology.
+has. Since past-tensed properties are properties of P_n itself, this account adds no independently
+
+existing past object or historical stage to the present ontology.
 
 
 
@@ -178,11 +180,11 @@ semantics of tense can be applied. The ground is the present, and the history is
 
 CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
 
-a growing block, and it does not leave past truths ungrounded. The formal semantics (Definition
+a growing block, and it does not leave past truths ungrounded. The formal semantics
 
-17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read as tensed —
+(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
 
-φ was the case at σ′ — and carries no commitment to existing past stages.
+as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
 
 
 
@@ -190,114 +192,92 @@ The cost should be stated. Past-tensed properties do not supervene on the presen
 
 physical configuration, since two present states could agree in every categorical respect while
 
-differing in their pasts. This is the familiar objection that Lucretian properties “cheat” (Sider
+differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
 
-2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent grounds:
+(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
 
-records are evidence rather than grounds, and truths about the past outrun what is encoded. If past
+grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
 
-truths supervened on present categorical structure, then losing a record would change what happened,
+If past truths supervened on present categorical structure, then losing a record would change what
 
-and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy argument
+happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
 
-of §3.4: the economy claimed there is unification of the arrows of time under one mechanism, not
+argument of §3.4: the economy claimed there is unification of the arrows of time under one
 
-parsimony of ontology, and the primitive properties posited here count against the latter. Because
+mechanism, not parsimony of ontology, and the primitive properties posited here count against the
 
-past-tensed properties are acquired through generation rather than consulted by it, the cost is
+latter. Because past-tensed properties are acquired through generation rather than consulted by it,
 
-confined to the account of past truths and does not reach the dynamics (§12.2). CTGP therefore does
+the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
 
-not eliminate past facts; it takes truths about what actually occurred to be grounded in irreducible
+therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
 
-past-tensed properties of what presently exists. The ontology is leaner than eternalism in what
+in irreducible past-tensed properties of what presently exists. The ontology is leaner than
 
-exists, not in what is fundamental.
-
-
-
-5.2.2 Conservation, Organization, and Recoverability
+eternalism in what exists, not in what is fundamental.
 
 
 
-CTGP distinguishes four separate concepts that are often conflated:
+Past, history, and Lucretian properties. For a person, and likewise for any system, three
+
+expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
+
+Lucretian properties. The person’s past is what was the case concerning that person. The person’s
+
+history, in the sense of what happened rather than an account of it, is that same past taken in
+
+order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
+
+that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
+
+the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
+
+property of the present universe that makes it true:
 
 
 
-    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
-
-    through lawful temporal and generative progression. In general relativity this continuity is
-
-    underwritten by local conservation laws, ∇μTμν = 0; global conserved quantities follow, by
-
-    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
-
-    that physical existence disappears when a state ceases to be present.
+        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
 
 
 
-    (ii) Conservation of information. Information may persist in transformed or distributed forms
+By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each
 
-    even when no localized or practically recoverable record remains. Questions regarding the
+σ′ < σ and each φ about x, W_σ instantiates Had(σ′, φ) if and only if W_{σ′} ⊨ φ. Nothing that was
 
-    ultimate conservation of information depend upon the relevant physical domain and remain
+the case concerning the person lacks a corresponding property, and no such property lacks something
 
-    distinct from questions of record formation.
+that was the case. The three expressions therefore differ in what they present, not in what they
 
+cover: “past” and “history” present what was the case, and “Lucretian properties” presents the
 
+present universe’s having been that way. Of the three, only the properties exist. The person’s past
 
-    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
+and history do not exist, yet they are factual, and the properties are what make them so; since a
 
-    correlations may cease to exist even while the physical constituents involved continue in
+persisting system has no earlier temporal parts (§5.2.2), no part of the person could be the
 
-    transformed states. CTGP identifies the loss of present existence with the cessation of the
+person’s past. Because the properties belong to the universe as a whole rather than to the person,
 
-    earlier state itself, which may or may not involve a change in its specific organization, not
+the correspondence holds just as fully for a person who has died: the profile retains every property
 
-    with any lapse in physical reality.
-
-
-
-    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
-
-    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
-
-    epistemic accessibility are distinct. Something may continue to exist in transformed or
-
-    distributed form while becoming effectively unrecoverable as a coherent record.
+concerning that person at every later stage.
 
 
 
-Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
+Two further uses of “history” fall outside this correspondence. A history in the sense of a record,
 
-vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
+such as a medical history, a diary, or a biography, is a present physical configuration: it can be
 
-and each present state arises from immediately preceding states through lawful temporal and
+degraded, erased, or copied (§14.6; §5.2.3), and it can be inaccurate, whereas no Lucretian property
 
-generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
+can be any of these (Definition 17.20(b)). The formal history M_σ is a representation of the profile
 
-abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
-
-generation. What ceases to exist is the earlier state itself, not necessarily the physical
-
-constituents or systems that were in that state; whether those persist depends on their own
-
-conditions of persistence.
+(Definition 17.20(c)), not a further thing alongside it.
 
 
 
-CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
+The correspondence of terms is not peculiar to CTGP. On any theory of time, a person’s past is
 
-ceases to exist, even when successive stages produce a qualitatively identical state; the system
+whatever past-tense truths about the person are true in virtue of, and “past,” “history,” and talk
 
-whose state it was persists for as long as its conditions of persistence are satisfied, that is,
-
-unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
-
-is, not by the cosmological foliation, which settles only which configurations are co-present and
-
-how stages are ordered: an organism, a hurricane, and a field have different conditions of
-
-persistence, and a system incapable of ending has no termination condition. Changes in composition,
-
-organization, or other properties therefore need not end the system that undergoes them; the
+of what a person has been all answer to that one role. Theories differ over what fills it (§Q5.7).

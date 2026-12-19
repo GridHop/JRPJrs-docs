@@ -1,367 +1,541 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 70 (1,794 words)
+Part 61 of 73 (1,798 words)
 
-empirically idle: neither the alternative branch domains nor which successor continues each domain
+Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
 
-makes any difference to any record within any domain (Corollary 17.32; §12.6), so the branching
+    World Scientific.
 
-thesis cannot be confirmed or refuted by observation at fixed physics and stands or falls on
 
-explanatory grounds, as the presentist thesis does. The second is that BCTGP’s expectations for
 
-records rest on the Weight Principle (§12.6), a norm connecting branch weight to credence that is
+Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
 
-adopted rather than derived; proportions of domains by count would contradict observed Born
+    Physical Review A, 60, 2729–2736.
 
-frequencies (Proposition 17.37). BCTGP inherits the exposure of the collapse-type generative law to
 
-experiment (§12.6) and the open coupling of gravity to collapse (§10.6). Its distinctive structural
 
-requirements, slice-wide branching on regular level sets of cosmological time and the sharing
+Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
 
-condition of Postulate 6(v), are stated for the instrument networks of Part IX but have no complete
+    relativistic? Proceedings of the Royal Society A, 470, 20130699.
 
-relativistic realization.
 
 
+Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
 
-----------------------------------------------------------------------------------------------------
+    148, 443–468.
 
-Appendix D. CTGP and Conscious Experience
 
-----------------------------------------------------------------------------------------------------
 
+Earman, J. (2008). Pruning some branches from “branching spacetimes.” In D. Dieks (Ed.), The
 
+    Ontology of Spacetime II. Elsevier.
 
-The relationship between CTGP's temporal ontology and the philosophy of mind is among the
 
-framework's most distinctive contributions. This appendix develops the connection systematically.
 
+Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
 
+    der Wissenschaften.
 
-Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
 
-separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
 
-the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
+Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
 
-is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
+    New York Academy of Sciences, 1326, 26–41.
 
-physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
 
-ontology into the domain of mind and experience. This extension is motivated by the core theory —
 
-the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
+Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
 
-prerequisite for accepting the core framework. Readers primarily interested in the physics case may
+    University Press.
 
-treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
 
-formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
 
-(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
+Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
 
-of the core theory. The discussion of conscious temporal experience throughout this appendix is
+    International Journal of Theoretical Physics, 49, 988–1003.
 
-intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
 
-it. This scope restriction applies to the qualia material collected here and not to the explanatory
 
-arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
+Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
 
-and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
+    cosmic microwave background. Physical Review D, 78, 083012.
 
-are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
 
-they stand or fall independently of anything in this appendix.
 
+Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
 
+    29, 454–462.
 
-D.1 Qualia Ontology: Locus on Σσ
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
 
+    Mathematical Physics, 378, 851–889.
 
-CTGP locates qualia — the intrinsic, subjective character of experience — on the present
 
-hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
 
-would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
 
-qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
+    11, 127–138.
 
-localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
 
-physically instantiated, as all known biological experiences are, and it neither presupposes nor
 
-rules out nonphysical forms of consciousness. The key ontological theses are:
+Gallois, A. (1998). Occasions of Identity: A Study in the Metaphysics of Persistence, Change, and
 
+    Sameness. Clarendon Press.
 
 
-• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
 
-  actively unfolding at the present edge of M(σ).
+Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
 
-• Past brain states belong to the formal history M(σ). They were fully real when present, and their
+    219–225.
 
-  consequences persist as causal records in present neural structure, but they do not persist as
 
-  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
 
-  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
+Gell-Mann, M., & Hartle, J. B. (1994). Equivalent sets of histories and multiple quasiclassical
 
-  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
+    realms. arXiv:gr-qc/9404013.
 
-  occurred does not depend on any record of them surviving (§5.2.1).
 
-• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
 
-  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
 
-  represents the past. This maps onto empirical findings about memory reconsolidation.
 
 
+Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
 
-Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+    systems. Physical Review D, 34(2), 470–491.
 
-state is the one being experienced rather than another or all of them at once. Posed as a request
 
-for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
 
-is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
 
-Assigning experiences to temporal parts establishes that each part has its experience; it is less
+    physical laws in quantum reference frames. Nature Communications, 10, 494.
 
-clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
 
-going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
 
-additional ontological fact: only the generatively active state is presently real and presently
+Giustina, M., et al. (2015). Significant-loophole-free test of Bell’s theorem with entangled
 
-undergoing physical realization. Earlier states were experienced when they were present and are not
+    photons. Physical Review Letters, 115, 250401.
 
-experienced now, because they no longer exist; later states are not yet experienced, because they
 
-have not been generated.
 
+Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
 
+    Reviews of Modern Physics, 21, 447–450.
 
-CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
 
-grained experience. Because many internal processes leave limited or non-redundant causal traces,
 
-the detailed structure of subjective experience is often underdetermined by publicly accessible
+Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
 
-data. This follows directly from the limited persistence and recoverability of causal encodings,
+    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
 
-rather than from any non-physical property of consciousness.
 
 
+Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
 
-D.2 Classicalization as the Bridge Mechanism
+    Energy Physics, 2004(03), 026.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Greaves, H., & Myrvold, W. C. (2010). Everett and evidence. In S. Saunders, J. Barrett, A. Kent, &
 
-How do microscopic quantum processes at Σ_σ give rise to determinate experiential states? CTGP
+    D. Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
 
-proposes classicalization — the combination of decoherence, amplification, and causal continuity —
 
-as the physical bridge from microphysics to determinate experience. The mechanism works in three
 
-stages:
+Guth, A. H., & Vanchurin, V. (2011). Eternal inflation, global time cutoff measures, and a
 
+    probability paradox. arXiv:1108.0665.
 
 
-First, decoherence suppresses quantum interference between macroscopically distinct states, yielding
 
-effective classicality at the scale of neural dynamics. Second, amplification through biological
+Hájíček, P. (1971). Causality in non-Hausdorff space-times. Communications in Mathematical Physics,
 
-signal cascades converts microscopic state distinctions into macroscopic, causally potent
+    21, 75–84.
 
-differences. Third, causal continuity — the fact that each Σ_{σ+Δσ} is generated from Σ_σ by
 
-deterministic or stochastic lawful generation — ensures that experiential states are embedded in a
 
-continuous causal history, not isolated events.
+Hall, M. J. W., Deckert, D.-A., & Wiseman, H. M. (2014). Quantum phenomena modeled by interactions
 
+    between many classical worlds. Physical Review X, 4, 041013.
 
 
-These three stages together produce the physical conditions under which determinate experiential
 
-states are possible. CTGP does not claim that classicalization provides an account of why there is
+Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
 
-experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
+    2960–2975.
 
-architecture necessary for the qualia-capable processes that CTGP posits.
 
 
+Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
 
-D.3 Necessary Conditions for Qualia on Σσ
+    University Press.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
 
-CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
+    incorporates the causal, differential, and conformal structures. Journal of Mathematical
 
-vehicle of qualia:
+    Physics, 17(2), 174–181.
 
 
 
-• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
+Hayward, S. A. (1994). General laws of black-hole dynamics. Physical Review D, 49, 6467.
 
-  negligible at the relevant scale.
 
-• Organized integration: the process must integrate information across multiple degrees of freedom
 
-  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
+Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
 
-  below.)
 
-• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
 
-  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
+Hensen, B., et al. (2015). Loophole-free Bell inequality violation using electron spins separated by
 
-• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
+    1.3 kilometres. Nature, 526, 682–686.
 
-  not the structure that a description or simulation represents. This condition excludes represented
 
-  structure as a locus of experience; it does not by itself exclude any physical system, including
 
-  the physical system carrying out a simulation. See §D.4.
+Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
 
+    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
 
+    Astrophysical Journal, 699, 985–989.
 
-D.4 Domain-Relative Instantiation Criterion
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
 
+    Physical Review D, 104, 066001.
 
-D.4.1 Operational Clarification of the Physically Instantiated Criterion
 
 
+Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
 
-The physically instantiated criterion should not be interpreted as a presently established empirical
 
-discriminator between conscious and non-conscious systems. Rather, it functions as a research
 
-hypothesis concerning the relationship between phenomenal experience and physical realization.
+Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
 
 
 
-Formally, CTGP distinguishes three claims:
+Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
 
+    2004(02), 008.
 
 
-    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
 
-    implement isomorphic computational structures.
+Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
 
+    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
 
+    Kluwer.
 
-    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
 
-    realized causal dynamics.
 
+Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
 
 
-    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
 
-    physical properties rather than solely upon abstract functional organization, then structurally
+Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
 
-    equivalent systems may differ phenomenally despite computational equivalence.
+    64, 024028.
 
 
 
-CTGP does not presently provide an experimentally validated criterion capable of determining whether
+Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
 
-a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
+    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
 
-framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
 
-motivates empirical investigation rather than as a demonstrated result.
 
+Josset, T., Perez, A., & Sudarsky, D. (2017). Dark energy from violation of energy conservation.
 
+    Physical Review Letters, 118, 021102.
 
-Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
 
-that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
 
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
+Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
 
 
 
-D.4.2 Representation and Instantiation
+Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
 
+    Modern Physics, 83, 11–31.
 
 
-One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
 
-that representing a process is not the same as instantiating it, and that this distinction matters
+Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
 
-for qualia.
 
 
+Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
 
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
+    symmetries and the paradox of the third particle. Quantum, 5, 530.
 
-input–output behavior, but the simulation's states are symbolic representations of a process rather
 
-than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
 
-processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
+Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
 
-of representations. This view leaves open whether some digital or other substrates might instantiate
+    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
 
-the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
+    Relativistic Astrophysics (pp. 211–314). World Scientific.
 
-the requisite physical processes are present.
 
 
+Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
 
-This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
 
-may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
 
-could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
+Lewis, D. (1980). A subjectivist’s guide to objective chance. In R. C. Jeffrey (Ed.), Studies in
 
-Representation–Instantiation Distinction and does not modify any equation of the core framework. It
+    Inductive Logic and Probability, Vol. II (pp. 263–293). University of California Press.
 
-emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
 
-ontology, not empirically settled facts.
 
+Lewis, D. (1986). On the Plurality of Worlds. Blackwell.
 
 
-The physically instantiated criterion is a philosophical extension of CTGP’s ontology, not part of
 
-its physical foundation: the generation rate depends only on cosmic epoch (§11), and nothing in the
+Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
 
-core framework makes temporal progression depend on any further property of physical systems. The
+    Mathematical Physics, 48, 119–130.
 
-physical framework of CTGP is therefore logically independent of the criterion; this appendix
 
-explores one philosophical extension consistent with the ontology but not required for its physical
 
-validity.
+Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
 
+    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
 
 
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
 
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
+Luc, J., & Placek, T. (2020). Interpreting non-Hausdorff (generalized) manifolds in general
 
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
+    relativity. Philosophy of Science, 87, 21–42.
 
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
 
-structure itself: actual causal events are generated sequentially, each inheriting the full
 
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
+Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
 
-discreteness: a finite state machine manipulates representations of structure according to rules,
+    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
+
+
+
+Marletto, C., & Vedral, V. (2017). Gravitationally induced entanglement between two massive
+
+    particles is sufficient evidence of quantum effects in gravity. Physical Review Letters, 119,
+
+    240402.
+
+
+
+Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
+
+
+
+Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
+
+
+
+Merricks, T. (2007). Truth and Ontology. Oxford University Press.
+
+
+
+Minev, Z. K., Mundhada, S. O., Shankar, S., Reinhold, P., Gutiérrez-Jáuregui, R., Schoelkopf, R. J.,
+
+    Mirrahimi, M., Carmichael, H. J., & Devoret, M. H. (2019). To catch and reverse a quantum jump
+
+    mid-flight. Nature, 570, 200–204.
+
+
+
+Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
+
+
+
+Müller, T. (2013). A generalized manifold topology for branching space-times. Philosophy of Science,
+
+    80(5).
+
+
+
+Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
+
+
+
+Page, D. N., & Geilker, C. D. (1981). Indirect evidence for quantum gravity. Physical Review
+
+    Letters, 47, 979–982.
+
+
+
+Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
+
+    observables. Physical Review D, 27(12), 2885–2892.
+
+
+
+Palin, J. R., Jr. (2026a). A Signal-Based Epistemology. Preprint, PhilArchive.
+
+
+
+Palin, J. R., Jr. (2026b). Free Will, Volition, and Self-Agency as Emergent Control Processes: A
+
+    Compatibilist Account. Preprint, PhilArchive.
+
+
+
+Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
+
+    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
+
+
+
+Parfit, D. (1984). Reasons and Persons. Oxford University Press.
+
+
+
+Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
+
+    localization. Physical Review A, 39, 2277–2289.
+
+
+
+Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
+
+
+
+Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
+
+    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
+
+
+
+Placek, T., & Belnap, N. (2012). Indeterminism is a modal notion: Branching spacetimes and Earman’s
+
+    pruning. Synthese, 187.
+
+
+
+Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
+
+    Astronomy & Astrophysics, 641, A1.
+
+
+
+Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
+
+    Astrophysics, 641, A6.
+
+
+
+Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
+
+    Astronomy & Astrophysics, 641, A7.
+
+
+
+Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
+
+    quantum field theory. Physical Review D, 105, 065003.
+
+
+
+Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
+
+    Aristotelian Society, 113, 321–363.
+
+
+
+Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
+
+
+
+Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
+
+    Communications, 6, 7913.
+
+
+
+Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
+
+
+
+Rickles, D. (2016). Philosophy of Physics. Polity Press.
+
+
+
+Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
+
+    Physical Review D, 61, 024002.
+
+
+
+Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
+
+    Astronomical Journal, 116, 1009–1038.
+
+
+
+Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
+
+    relativity. Philosophy of Science, 33(4), 341–344.
+
+
+
+Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
+
+
+
+Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.
+
+
+
+Saunders, S. (2010). Chance in the Everett interpretation. In S. Saunders, J. Barrett, A. Kent, & D.
+
+    Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
+
+
+
+Savitt, S. F. (2009). The transient nows. In W. C. Myrvold & J. Christian (Eds.), Quantum Reality,
+
+    Relativistic Causality, and Closing the Epistemic Circle. Springer.
+
+
+
+Schwinger, J. (1948). Quantum electrodynamics. I. A covariant formulation. Physical Review, 74,
+
+    1439–1461.
+
+
+
+Sebens, C. T., & Carroll, S. M. (2018). Self-locating uncertainty and the origin of probability in
+
+    Everettian quantum mechanics. British Journal for the Philosophy of Science, 69(1), 25–74.
+
+
+
+Shalm, L. K., et al. (2015). Strong loophole-free test of local realism. Physical Review Letters,
+
+    115, 250402.
+
+
+
+Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford University Press.
+
+
+
+Sinha, U., Couteau, C., Jennewein, T., Laflamme, R., & Weihs, G. (2010). Ruling out multi-order
+
+    interference in quantum mechanics. Science, 329, 418–421.
+
+
+
+Skow, B. (2015). Objective Becoming. Oxford University Press.
+
+
+
+Smolin, L. (2013). Time Reborn. Houghton Mifflin Harcourt.
+
+
+
+Sorkin, R. D. (1993). Impossible measurements on quantum fields. In B. L. Hu & T. A. Jacobson

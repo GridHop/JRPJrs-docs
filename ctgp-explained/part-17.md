@@ -1,355 +1,353 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 17 of 64 (1,796 words)
+Part 17 of 66 (1,800 words)
 
-Proof. Using the symmetry of ∇_μ∂_νσ and n^μ n_μ = −1, one finds n^μ∇_ν∂_μσ = ∂_ν√f, and hence
+The earliest regime of the universe is governed by the minimal generative structure described in
 
-n^μ∇_μ n_ν = −∂_ν ln√f − n_ν n^μ∂_μ ln√f = −D_ν ln√f. □
+Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
 
+smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
 
+may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
 
-Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
+coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
 
-If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
+generative structure, not as a law that held unmodified from the initial singularity. This alignment
 
-flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
+places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
 
-the effective potential
+emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
 
+without committing CTGP to any one of them.
 
 
-        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
 
+The following table formalizes the domain of validity for each ontological level and its associated
 
+formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
 
-On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/aH)², and
+the column “Status” specifies the ontological category per Postulate 5.
 
-inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
 
-therefore responds to matter density far more strongly than to gravity.
 
+Level                  | Description             | Status (per Postulate   | Formal domain
 
+                       |                         | 5)                      |
 
-11.2 Relative Tilt Between the Generation Flow and Matter
+-----------------------+-------------------------+-------------------------+------------------------
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
 
+                       | ordering parameter      |                         | geometric and emergent)
 
 
-Linearize about FLRW in longitudinal gauge, with pressureless matter and λ = 0. Write the covariant
 
-velocities of the two flows as u_i = ∂_{iV}, so that V_σ = −δσ/σ̄̇ for the generation flow, while
+Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
 
-matter obeys V̇_m = −Φ. The linearized norm condition gives δσ̇ = Φσ̄̇ + δf/(2σ̄̇).
+                       | generative stages       | hybrid                  | representation valid
 
+                       |                         |                         | only post-emergence
 
 
-Proposition 11.2 (Relative tilt). The relative tilt T ≡ V_σ − V_m is gauge-invariant and obeys
 
+General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
 
+(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
 
-        Ṫ = −(ḟ/2f̄) T − Δ_f,  Δ_f ≡ δf/(2f̄) + (ḟ/2f̄) V_m,
 
 
+QFT                    | Relativistic quantum    | Effective               | Emergent geometric
 
-with the metric potential Φ cancelling identically. For f = f(σ), Δ_f = −(ḟ/2f̄)T and Ṫ = 0, so the
+                       | field dynamics          |                         | regime only
 
-physical relative velocity v = kT/a decays as 1/a. For f = ρ_c²/ρ_*² in the matter era, the equation
 
-becomes Ṫ − 3HT = −Δ_c, where Δ_c is the comoving density contrast, with solution
 
+Thermodynamics         | Statistical             | Emergent                | After sufficient
 
+                       | regularities from       |                         | decoherence and coarse-
 
-        T = C a³ + 2Δ_c/H,  v = C k a² + 2 (k/aH) Δ_c.
+                       | coarse-graining         |                         | graining
 
 
 
-Two conclusions follow for density weighting. A primordial tilt grows as a² during matter domination
+The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
 
-and a³ during radiation domination, a growth factor of order 10²² from nucleosynthesis to the
+present and active at all stages, while every other level of law acquires its formal machinery only
 
-present alone and vastly larger from the end of inflation; an intrinsic tilt is therefore either
+after the conditions for that level have been realized. GR is therefore never retroactively applied
 
-fine-tuned to at least one part in 10²² initially or has already driven the foliation toward null.
+to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
 
-And structure sources a tilt that exceeds matter peculiar velocities by a factor of order (k/aH)²,
+table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
 
-so that alignment of the generation flow with matter survives only on scales comparable to or larger
+unrestricted.
 
-than the horizon.
 
 
+10.3 Pre-Geometric Ontology
 
-Corollary 11.3 (Light-crossing bound). Suppose σ advances along matter worldlines at a rate set by
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-local density, σ = ∫ρ_c dτ, in a quasi-static structure with density scale length L = ρ_c/|∇ρ_c|.
 
-Then σ ≈ ρ_c(x)t, and its level sets are spacelike only for t < L (c = 1). For a galaxy with L ≈ 10
 
-kpc and an age of 10¹⁰ yr this condition is violated by a factor of about 3 × 10⁵. If the exact norm
+CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
 
-condition is imposed instead, the generation flow is repelled from density peaks within a light-
+generative ordering, of which classical spacetime geometry is an effective continuum approximation.
 
-crossing time and forms caustics. □
+The principles that govern this relationship are stated below and in §10.4.
 
 
 
-11.3 Soft Completions
+Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
 
-~~~~~~~~~~~~~~~~~~~~~
+effective low-energy description of underlying generative and causal relations. Diffeomorphism
 
+invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
 
+feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
 
-Adding a conventional kinetic term to the exact action changes nothing: a term proportional to
+should therefore be interpreted as an effective low-energy action valid after the emergence of
 
-∇_μσ∇^μσ appears in the Lagrangian only in combination with the multiplier term and is absorbed by a
+classical geometry, not as a fundamental statement about pre-geometric structure.
 
-constant shift of λ, at the cost of a term proportional to f. Genuine propagation of σ therefore
 
-requires a Lagrangian nonlinear in X ≡ −½∇_μσ∇^μσ. The natural completion replaces the exact
 
-constraint by a stable-sign preferred norm,
+Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
 
+causal relations and generative ordering. This principle connects naturally to the
 
+Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
 
-        S_σ = ∫ √(−g) P(X, T) d⁴x,  P = P₀(X) + (κ/2)[X − X⋆(ρ)]²,  κ > 0,
+that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
 
+strengthens these results from a mathematical convenience into an ontological commitment: geometry
 
+is not prior to causality but is derived from it. The generative ordering therefore takes
 
-with X⋆ increasing in ρ. The standard k-essence conditions (Garriga and Mukhanov 1999) apply: the
+ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
 
-sound speed is c_s² = P_X/(P_X + 2XP_{XX}), absence of ghosts requires P_X + 2XP_{XX} > 0, and
 
-absence of gradient instability requires P_X > 0. The penalty must carry the stable sign shown; the
 
-opposite sign makes P_{XX} negative near the preferred norm and produces a ghost. Because P does not
+Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
 
-depend on σ, the field equation is the conserved-current equation ∇_μ(P_X∇^μσ) = 0 with no source
+priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
 
-term: matter enters only through the coefficient P_X(X, T). On an FLRW background this gives a³P_Xσ̇
 
-= C, so that near the preferred norm c_s² ≈ C/(2κX a³σ̇). The sound speed is therefore set by an
 
-integration constant rather than predicted, and C = 0 reproduces the pressureless behavior of the
+        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
 
-exact constraint, as in ghost condensation (Arkani-Hamed et al. 2004).
 
 
+Each step in this chain has associated formal conditions for when the transition becomes valid. The
 
-Theorem 11.4 (Static rate uniformity). Let the σ-sector be shift-symmetric, S_σ = ∫√(−g) P(X, T)
+step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
 
-d⁴x, with T_{μν} depending only on metric and matter fields. Consider a static, asymptotically flat
+theory. The step from conformal geometry to full metric requires specifying a volume element (in
 
-configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever it is supported. Then
+causal-set theory, this is supplied by the counting measure). The step from full metric to GR
 
-∇φ ≡ 0.
+dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
 
+ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
 
+strictly one-directional. This provides the formal grounding for the claim that GR cannot be
 
-Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
+“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
 
-make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
+been completed.
 
-integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
 
-integrand is non-negative, so ∇φ = 0. □
 
+Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
 
+sufficient physical structure to support reproducible signal propagation and dynamical constraints.
 
-Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
+This links directly to the signal-based epistemological dimension of CTGP: the observability of
 
-with X = ω²/(2N²) where N is the lapse. A locally enhanced generation rate inside bound structure is
+physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
 
-excluded for the entire class.
+the universe supports the propagation and persistence of the signals required to reveal those
 
+regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
 
+threshold.
 
-Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
 
-norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
 
-epoch with background norm X₁ is stable only if
+10.4 Pre-Geometric Consistency Principles
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-        P₀′(X₁) > κ [X⋆(ρ_{max}) − X₁].
 
+The continuum formalism of Part II is an effective description, and a small set of interpretive
 
+principles governs how its language is to be read across the pre-geometric and emergent regimes.
 
-(b) Along the background, the no-ghost condition reads d(X^{1/2}P₀′)/dX > −κX^{1/2}. Integrating to
+They are collected here so that each can be cited by name. Together they fix the framework’s
 
-an earlier epoch with X₂ > X₁ gives
+ontological commitments: the metric is emergent, general relativity is effective, and σ is
 
+fundamentally a pre-geometric ordering parameter.
 
 
-        P₀′(X₂) ≳ κ X⋆(ρ_{max}) (X₁/X₂)^{1/2},
 
+Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
 
+on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
 
-provided X⋆(ρ_{max}) X₁^{1/2} ≫ X₂^{3/2}. (c) The fractional modulation of the σ-sector by density
+reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
 
-perturbations δ at the earlier epoch is then bounded by
+scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
 
+scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
 
+becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
 
-        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X₂/X₁)^{1/2}.
+“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
 
+exclusively within the emergent geometric regime. At the fundamental level, the correct
 
+characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
 
-For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄₂/ρ_{max})² (ρ̄₂/ρ̄₁); the constants κ, the normalization of P₀,
+representation is a smooth scalar field.
 
-and ρ_* all cancel. At recombination (ρ̄₂ ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the epoch
 
-at which compact objects first exist (z ≈ 20, ρ̄₂/ρ̄₁ ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸ with
 
-ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
+Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
 
-condensed matter). □
+never be conflated. The following table defines the regime-appropriate interpretation for every
 
+context in which σ is invoked:
 
 
-Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
 
-sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
+Regime             | Interpretation of σ
 
-cosmological signature. □
+-------------------+-------------------------------------------------------------------------
 
+Pre-geometric      | Generative ordering parameter (no manifold assumed)
 
+Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
 
-Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄₂, the bound relaxes to order δ.
+Cosmological limit | Cosmic proper time t of FLRW
 
-This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
+Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
 
-epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
 
-weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
 
-σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
+Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
 
+boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
 
+the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
 
-11.4 Caustics and the Cosmological-Time Completion
+stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
 
+the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”
 
+in this paper apply in the emergent geometric regime. Three items should be kept apart. Σ_σ is a
 
-The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
+region: an achronal three-dimensional hypersurface, spacelike wherever τ is differentiable, that
 
-Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
+cuts across every system at once, not the region occupied by any particular one. The state at a
 
-pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
+generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
 
-develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
+metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
 
-density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
+constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
 
-the literature (Babichev and Ramazanov 2017).
+the physical state that these data describe: the configuration of fields and matter, together with
 
+how they are changing. In pre-geometric contexts, the phrase should be read as “the present
 
+generation stage Σ_σ.”
 
-CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
 
-the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
 
-τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
+Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
 
-(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
+are generated” is to be interpreted as shorthand for “the present boundary advances continuously
 
-therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
+along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
 
-σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
+representation of this continuous flow, available only in the emergent geometric regime.” The
 
-the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
+fundamental process is the continuous propagation of generative flow; the hypersurface description
 
-of pressureless matter in single-stream regions, not with pressure-supported components or within
+is a representation that becomes available after geometry emerges. This reading applies globally and
 
-multistream regions.
+does not require case-by-case annotation at each occurrence.
 
 
 
-11.5 No Intrinsic Cosmological Axis
+Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
 
+directional structure from which reality’s generative sequence is constituted. Classical causality
 
+consists of light cones and relativistic propagation: an effective representation that becomes valid
 
-Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic (l,
+only after spacetime geometry has emerged. Classical causal structure therefore emerges from deeper
 
-b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about 370
+generative ordering encoded by σ and its induced causal relations. References to “causality” in
 
-km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with amplitude
+discussions of the pre-geometric regime concern the fundamental layer; references to “causal
 
-A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration 2020b), roughly
+structure” in the context of GR, FLRW cosmology, or observational predictions concern the classical
 
-70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of ∇_μσ on the
+layer.
 
-present hypersurface, if such a projection existed.
 
 
+Effective-Regime Restriction Principle. All reconstruction theorems (HKM, Malament), temporal-
 
-On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
+function theorems (Geroch), Cauchy-foliation results (Bernal–Sánchez), and ADM formulations
 
-and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
+discussed in CTGP apply only within the emergent geometric regime where classical spacetime is a
 
-by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
+valid continuum approximation (ρ ≪ ρ_P). None of these constructions are claimed to be fundamental.
 
-generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
+Their role within CTGP is to establish that, once geometry has emerged, a well-defined foliation
 
-weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
+structure is guaranteed by causal geometry alone — not to assert that geometry is prior to
 
-Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
+causality. This restriction applies universally to §§6, 7, 8, 9, and their subsections. The pre-
 
-multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
+geometric regime is governed by the minimal generative structure (σ, C) specified by the Fundamental
 
-2008).
+Ontological Hierarchy (§10.3) and the Pre-Geometric Minimal Ontology below; the geometric machinery
 
+enters only after the transition described in §9.2.
 
 
-CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
 
-large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
+Proper-Time Qualification. Proper time presupposes a metric and is therefore not available as a
 
-framework rather than an omission: the generative present is a geometric structure, and geometry
+concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
 
-alone does not single out a spatial direction in a homogeneous, isotropic universe.
+cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
 
+time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
 
+be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
 
-----------------------------------------------------------------------------------------------------
+correspondence, not a definition.
 
-12. Empirical Standing of the Ontology
 
-----------------------------------------------------------------------------------------------------
 
+Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
 
+dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
 
-This section states precisely what observation can and cannot establish about CTGP’s ontology. The
+defined through any geometric or material quantity; it is the ontological ground from which causal
 
-results are general: they apply to any presentist reading of physics, not only to CTGP.
+structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
 
+regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
 
-
-12.1 Observational Equivalence
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Proposition 12.1 (Observational equivalence of presentist and eternalist readings). Let P
-
-(presentist) and E (eternalist) be two ontological readings of the same physical content 𝒦 = (M,
-
-g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
-
-quantity *observable* if it is a function of the physical records present to an observer at the
-
-stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
-
-Then every observable has the same probability distribution under P and under E, and no experiment
-
-can discriminate between them.
-
-
-
-Proof. An observation is a physical process, and its outcome is a function of the records present at
+generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order

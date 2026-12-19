@@ -1,6 +1,6 @@
 # Info
 
-Part 03 of 24 (1,791 words)
+Part 03 of 25 (1,793 words)
 
 Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
 
@@ -90,9 +90,11 @@ Simulation vs. Being:
 
   computational substrates
 
-• A digital neural network isn’t a biological brain—it processes information differently, lacks
+• A digital neural network isn’t a biological brain—it processes information differently and lacks
 
-  organic metabolism, consciousness (arguably), and embodied biological constraints
+  organic metabolism and embodied biological constraints; whether it is conscious is not settled by
+
+  its being nonbiological
 
 • A simulated cell division isn’t actual cellular reproduction—no DNA replication, no protein
 
@@ -104,15 +106,21 @@ Why digital ≠ biological:
 
 
 
-1. Substrate matters: Biology operates through organic chemistry, electrochemical gradients, carbon-
+1. Substrate matters for being biological: Biology operates through organic chemistry,
 
-   based molecular machinery. Digital operates through electrical states representing abstract
+   electrochemical gradients, carbon-based molecular machinery. Digital systems operate through
 
-   symbols
+   physical electrical states, which can represent abstract symbols
 
 2. Emergence vs. representation: Biological properties emerge from physical interactions of
 
-   molecules. Digital properties are assigned meanings by interpretation
+   molecules. What a digital system represents has its meaning assigned by interpretation, but the
+
+   system’s own processing is physical and causal, and a digital system that controls hardware as
+
+   its own body (a robot, an android, a self-driving car) physically senses and acts; whether any of
+
+   what it undergoes is experienced is an open question
 
 3. Metabolism: Living things maintain themselves through energy-matter exchange with their
 
@@ -425,13 +433,3 @@ integrated in its model, despite AI being able to interface with that simulation
 Instead, these avatars serve as vessels, each controlled by a distinct ai program with dedicated
 
 “machine learning, deep learning, and etc.” implementations. These ai programs interface with the
-
-simulation-universe exclusively through API interactions, which constitute both their sole
-
-functionality and their complete range of experiences. So, the simulation-universe program features
-
-avatars that visually appear as simulation-people on screen. These avatars are integrated components
-
-of the simulation-universe program itself. The system includes ai programs that function as
-
-artificial thinking existences, each controlling a single avatar by interacting with the simulation-

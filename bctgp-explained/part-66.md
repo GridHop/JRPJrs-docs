@@ -1,435 +1,369 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 70 (1,795 words)
+Part 66 of 73 (1,796 words)
 
-print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
+organization whose structure is a lawful transformation of an earlier organization that no longer
 
-      f"max diff = {devI:.1e}")
+exists. Some consequences stay organized as records; others become distributed and effectively
 
-# counterexample: two 'spacelike' slots acting on overlapping qubits
+unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
 
-where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
 
-o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
 
-j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
+Stated carefully, the metaphor says this: the present carries forward organized consequences from
 
-tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
+which earlier stages can be reconstructed, because the transformations were lawful and partially
 
-print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
+information-preserving. The universe does not keep books. The universe is the current page, written
 
+by the previous page, with the previous page gone.
 
 
-# ---- 15. equal ensembles, different realized-history measures (two unravellings)
 
-plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
+E.5 Co-presence: What Is Entailed and What Is Selected
 
-I1 = [np.diag([1, 0]), np.diag([0, 1])]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
 
-Xm = [np.outer(plus, plus), np.outer(minus, minus)]
 
-rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
 
-rho = rho @ rho.conj().T; rho /= np.trace(rho)
+one of which is contested.
 
-ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
 
-same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
 
-def jd(I):
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
 
-    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
 
-J1, J2 = jd(I1), jd(I2)
 
-def mi(Jm):
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
 
-    pa, pb = Jm.sum(1), Jm.sum(0)
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
 
-    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
 
-               if Jm[i, j] > 1e-15)
+incoherent rather than merely unsupported.
 
-print(f"15. same channel: {same_channel}; joint law of (first event, later X outcome):")
 
-print(f"    {J1.round(3).tolist()} vs {J2.round(3).tolist()};")
 
-print(f"    mutual information {mi(J1):.3f} vs {mi(J2):.3f} bits")
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
 
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
 
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
 
-# ---- 16. imperfect quantum clocks: identity of events vs clock-relative timing
+lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
 
-Mc, th = 32, 0.9
+hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
 
-Sc = np.roll(np.eye(Mc), 1, axis=0)
+still being carried forward — so its reality is independently attested, not inferred from the
 
-Uc = Sc @ expm(-1j*th*(Sc + Sc.T))
+supernova.
 
-step = np.abs(Uc[:, 0])**2                               # law of one recorded clock step
 
-signed = [(m if m <= Mc//2 else m - Mc) for m in range(Mc)]
 
-p_inv = sum(step[m] for m in range(Mc) if signed[m] < 0)
+This follows from Postulate 1 together with the reality of the event. It does not require the
 
-p_stall = step[0]
+supernova’s light, and it is not something the light could have established.
 
-from scipy.special import jv
 
-bes_inv = (1 - jv(0, 2*th)**2 - 2*jv(1, 2*th)**2)/2; bes_stall = jv(1, 2*th)**2
 
-far = sum(step[m] for m in range(Mc) if abs(signed[m]) >= 8)
+E.5.2 Which Earth-Stage It Was Requires the Foliation
 
-print(f"16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):")
 
-print(f"    P(backward) = {p_inv:.9f}, P(no advance) = {p_stall:.9f};")
 
-print(f"    infinite-lattice Bessel values {bes_inv:.9f}, {bes_stall:.9f}")
+What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
 
-print(f"    max difference = {max(abs(p_inv-bes_inv), abs(p_stall-bes_stall)):.1e}; "
+cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
 
-      f"P(|displacement| >= 8) = {far:.1e}")
+pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
 
-per = [n % 2 for n in range(5)]
+subtraction, and the subtraction requires a slicing.
 
-print(f"    period-2 counter readings at stages 0-4: {per};")
 
-print("    superposed counter: reading at stage n is n or n+4, each with probability 0.5")
 
+The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
 
+an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
 
-# ---- 17. gapless detectors on a free field: three-region (Sorkin-type) signaling test
+roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
 
-# two-mode realization of the commutation pattern E_AB = 0, E_AC = E_CB = 1:
+and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
 
-# phi_A = q1, phi_C = p1 + q2, phi_B = p2; vacuum state; Fock cutoff nc per mode
+nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
 
-def sorkin(nc, lamA=0.9, lamC=0.8, lamB=0.7, kick=1.5):
+division drawn above.
 
-    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
 
-    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
 
-    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
+CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
 
-    v0 = np.zeros(nc*nc, complex); v0[0] = 1
+cosmological time fixes which stages are co-present, and in our universe it approximately coincides
 
-    def fn(Hm, f):
+with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
 
-        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
+does not select the foliation, and it could not. Presenting it as doing so would invite a
 
-    det = lambda ph, l: [fn(ph, lambda x: np.cos(l*x)), 1j*fn(ph, lambda x: np.sin(l*x))]
+circularity objection against something the framework already supplies independently.
 
-    gg = lambda x: 0.5*(1 + np.tanh(2*x))
 
-    lud = lambda ph: [fn(ph, lambda x: np.sqrt(gg(x))), fn(ph, lambda x: np.sqrt(1 - gg(x)))]
 
-    def bob(KA, KC, KB):
+E.5.3 The Placement
 
-        pb = 0.0
 
-        for Ka in KA:
 
-            va = Ka @ v0
+The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
 
-            for Kc in KC: pb += np.linalg.norm(KB[1] @ (Kc @ va))**2
+approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
 
-        return pb
+peculiar velocity and the relevant gravitational potential differences are small; cosmological time
 
-    KB = det(phB, lamB); Id = [np.eye(nc*nc)]; kA = [fn(phA, lambda x: np.exp(1j*kick*x))]
+is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
 
-    out = {}
 
-    for nm, KC in (('gapless', det(phC, lamC)), ('luders', lud(phC))):
 
-        base = bob(Id, KC, KB)
+One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
 
-        out[nm] = (base, bob(det(phA, lamA), KC, KB) - base, bob(kA, KC, KB) - base)
+a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
 
-    return out
+is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
 
-s40, s50 = sorkin(40), sorkin(50)
+asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
 
-ana = 0.5 - 0.5*np.cos(2*0.7*0.8)*np.exp(-0.7**2)
+to, and that is a claim about the foliation. The figure also carries an observational spread of a
 
-print(f"17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:")
+few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova
 
-print(f"    gapless Charlie: P = {s50['gapless'][0]:.10f} (analytic {ana:.10f}); shifts "
+(Panagia 1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc
 
-      f"{s50['gapless'][1]:.1e}, {s50['gapless'][2]:.1e}")
+(Pietrzyński et al. 2019), corresponds to about 162,000 light-years. None of the argument turns on
 
-print(f"    unsharp Lueders Charlie: P = {s50['luders'][0]:.6f}; shifts "
+which value is correct.
 
-      f"{s50['luders'][1]:.6f}, {s50['luders'][2]:.6f}")
 
-print(f"    cutoff 40 vs 50: max change = "
 
-      f"{max(abs(s40[k][i] - s50[k][i]) for k in s40 for i in range(3)):.1e}")
+The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
 
+relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
 
+subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
 
-# ---- 18. Gaussian collapse of a smeared field at C (Weyl-diagonal): same three-region test
+and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
 
-def gauss_test(nc=40, lamA=0.9, lamB=0.7, kick=1.5, sig=0.6, p_hit=1.0, dy=0.02):
+which CTGP points, not a coincidence.
 
-    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
 
-    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
 
-    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
+It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
 
-    v0 = np.zeros(nc*nc, complex); v0[0] = 1
+terrestrial history falling well within the span of anatomically modern humans in Africa. This is
 
-    def fn(Hm, f):
+co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
 
-        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
+synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
 
-    wC, VC = np.linalg.eigh(phC); ys = np.arange(-10, 10 + dy/2, dy)
+generative stage.
 
-    KB1 = 1j*fn(phB, lambda x: np.sin(lamB*x))
 
-    def bob(KA):
 
-        pb = 0.0
+E.6 Against Retrofitting
 
-        for Ka in KA:
+~~~~~~~~~~~~~~~~~~~~~~~~
 
-            w = VC.conj().T @ (Ka @ v0)
 
-            if p_hit < 1: pb += (1 - p_hit)*np.linalg.norm(KB1 @ (VC @ w))**2
 
-            for y in ys:
+The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
 
-                k = (2*np.pi*sig**2)**-0.25*np.exp(-(wC - y)**2/(4*sig**2))
+detection was constrained by conditions at the source stage, whose consequences propagated through
 
-                pb += p_hit*dy*np.linalg.norm(KB1 @ (VC @ (k*w)))**2
+an unbroken chain of lawful transformations, with no point at which the chain could have been
 
-        return pb
+inserted after the fact. The present inherited the causal consequences of the past; it did not
 
-    detA = [fn(phA, lambda x: np.cos(lamA*x)), 1j*fn(phA, lambda x: np.sin(lamA*x))]
+author them.
 
-    base = bob([np.eye(nc*nc)])
 
-    ana = 0.5 - 0.5*np.exp(-lamB**2)*((1 - p_hit) + p_hit*np.exp(-lamB**2/(2*sig**2)))
 
-    shifts = (bob(detA) - base, bob([fn(phA, lambda x: np.exp(1j*kick*x))]) - base)
+E.7 What SN1987A Bears On
 
-    return base, ana, shifts
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
-for ph in (1.0, 0.4):
 
-    b_, a_, sh = gauss_test(p_hit=ph)
 
-    print(f"18. Gaussian collapse at C (hit probability {ph}): P = {b_:.10f} "
+Claim                                        | Does SN1987A bear on it?
 
-          f"(analytic {a_:.10f});")
+---------------------------------------------+------------------------------------------------------
 
-    print(f"    shifts under Alice's detector / kick: {sh[0]:.1e}, {sh[1]:.1e}")
+“Only the local now is real”                 | Yes. A reconstructible distant event with a
 
-import sys, scipy
+                                             | determinate σ-placement is incompatible with a purely
 
-print(f"Environment: Python {sys.version.split()[0]}, NumPy {np.__version__}, "
+                                             | local-bubble ontology.
 
-      f"SciPy {scipy.__version__}")
 
-print("Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); "
 
-      "2026 (items 14-15)")
+“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
 
 
 
-Output:
+“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
 
+                                             | low value.
 
 
-1. reductions unitary; V_AB = explicit permutation: True
 
-   groupoid law V_BC V_AB = V_AC: True
+“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
 
-2. instrument complete: True | all generators G-invariant: True
+                                             | cross-validating given a foliation; the case cannot
 
-3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
+                                             | select the foliation.
 
-4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17
 
-   max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
 
-5. naive same-form frame-B rule: total-variation distance from correct record measure = 0.180
+“The block universe is false”                | No. Nothing here discriminates between CTGP and
 
-6. records [(0, 1, 1), (0, 2, 3)] vs [(0, 2, 3), (0, 1, 1)] -> same present ray: True
+                                             | eternalism.
 
-7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
 
-8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
 
-9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
+Table E.2. The bearing of SN1987A on claims about time and co-presence.
 
-   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
 
-10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
 
-    minimum error probability for telling that pair apart (Helstrom) = 0.414
+E.8 Summary
 
-11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
+~~~~~~~~~~~
 
-    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
 
-12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
 
-     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
+Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
 
-12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
+fact constituted by its detection. It emitted multiple messengers according to local physics at that
 
-     next-event total variation = 0.1000
+stage; those messengers propagated as present-state configurations through every intervening stage,
 
-13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
+at a different place at each stage and moving at each (§E.2.1); and their present organization is
 
-14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
+structured enough that the source stage can be reconstructed from it, consistently across
 
-    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
+independent channels. That a co-present terrestrial stage existed follows from the event being
 
-    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
+generated at all. Which terrestrial stage it was follows from the cosmological-time foliation —
 
-    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
+which the universe’s own geometry, shaped by its matter distribution, supplies; the supernova does
 
-    non-commuting 'spacelike' pair: total variation between orders = 0.165
+not.
 
-15. same channel: True; joint law of (first event, later X outcome):
 
-    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
 
-    mutual information 0.000 vs 1.000 bits
+The past is gone. Its consequences are here, organized well enough to read — and the reading is
 
-16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
+nearly independent of reference frame, because we are nearly comoving.
 
-    P(backward) = 0.104042655, P(no advance) = 0.338161965;
 
-    infinite-lattice Bessel values 0.104042655, 0.338161965
 
-    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
+The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
 
-    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
+SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
 
-    superposed counter: reading at stage n is n or n+4, each with probability 0.5
+establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
 
-17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
+the objection that the framework reads its own ontology into evidence that does not select for it.
 
-    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
+Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
 
-    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
-
-    cutoff 40 vs 50: max change = 8.8e-08
-
-18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
-
-    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
-
-18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
-
-    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
-
-Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
-
-Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+harder to dislodge.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Appendix QC. Verification of the Collapse and Two-Clock Results
+Appendix QA. Frame-Relative Forms in the Ring Model
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
+Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
 
-the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
-
-confirm the analytical results in specific instances and guard against sign and ordering errors.
-
-They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
-
-for each check, the quantity computed, the identity tested, the result, and the analytical argument
-
-that establishes the identity.
+(p, q) = (a−c, b−c).
 
 
 
-Item  | Quantity and identity tested     | Result                            | Proved in
+Invariant operator   | Frame A form        | Frame B form        | Frame C form
 
-------+----------------------------------+-----------------------------------+----------------------
+---------------------+---------------------+---------------------+--------------------
 
-C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
+P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
 
-      | integral and kick mixture vs     | 10⁻¹⁶                             |
+P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
 
-      | exp(−(a − a′)²/(8σ²))            |                                   |
+P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
 
+S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
 
+S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
 
-C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
-
-      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
-
-      | ground state and in a random     |                                   |
-
-      | state                            |                                   |
+S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
 
 
 
-C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
+Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
 
-      | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
-
-      | and in a random state            |                                   |
+invariant operator; the three entries are its conjugates under the frame changes of §6.2.
 
 
 
-C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
+Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
 
-      | vs Fourier formula               |                                   |
-
-
-
-C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
-
-      | ΔP timelike                      |                                   |
+V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
 
 
 
-C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
+----------------------------------------------------------------------------------------------------
 
-      | and variance both equal to λ ×   |                                   |
+Appendix QB. Verification Script and Output
 
-      | area = 96                        |                                   |
-
-
-
-C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
-
-      | against the cell bound           |                                   |
+----------------------------------------------------------------------------------------------------
 
 
 
-C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
+The following Python script builds the model of Part VII in the kinematical space, constructs the
 
-      | extensions, 300 admissible       |                                   |
+reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
 
-      | configurations                   |                                   |
+represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
+
+concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
+
+non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
+
+constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
+
+representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
+
+causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
+
+(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
+
+16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
+
+32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
+
+region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
+
+collapse at C (Proposition 13.12, Corollary 13.14).
 
 
 
-C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
+Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
 
-      | laws: across linear extensions;  |                                   |
+with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
 
-      | vs closed-form characteristic    |                                   |
+generator, with seed 7 for the initial state and for the present state used in item 11, seeds
 
-      | function                         |                                   |
+1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
 
+state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
 
-
-C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
+in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7,

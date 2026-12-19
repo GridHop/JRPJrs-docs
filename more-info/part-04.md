@@ -1,6 +1,6 @@
 # More Info
 
-Part 04 of 6 (1,800 words)
+Part 04 of 6 (1,791 words)
 
 continuity; a sleeping person can have reduced conscious activity while preserving physical and
 
@@ -90,11 +90,11 @@ Suppose one person becomes two successors, each with the same memories, personal
 
 ancestry up to the branching point. This is the fission problem familiar from Derek Parfit’s work.
 
-If each successor was the original, transitivity seems to make the two successors one person: if A =
+If each successor was the original, transitivity seems to make the two successors one person: if
 
-B and A = C, then B = C, yet B and C are plainly two people. The puzzle dissolves once identity is
+A = B and A = C, then B = C, yet B and C are plainly two people. The puzzle dissolves once identity
 
-taken to hold at a stage, as on the occasional identity view defended by André Gallois (1998). On
+is taken to hold at a stage, as on the occasional identity view defended by André Gallois (1998). On
 
 the stage before the division there was one person, and each successor was that person; it follows
 
@@ -188,19 +188,21 @@ cannot be the criterion.
 
 Ordinary biological replacement preserves an ongoing causal organization: the existing organization
 
-participates in determining how its own components are replaced, and at no stage does the person’s
+plays a causal role in determining how its own components are replaced, and at no stage does the
 
-complete state exist merely as information outside the person. Scan-and-rebuild procedures differ in
+person’s complete state exist merely as information outside the person. Scan-and-rebuild procedures
 
-kind, because they insert a representation as an intermediate step. The original is measured, its
+differ in kind, because they insert a representation as an intermediate step. The original is
 
-state is encoded, and another system is built from the encoding. If City A were converted into a map
+measured, its state is encoded, and another system is built from the encoding. If City A were
 
-and City B were then built from the map, no one would say that City A had traveled to B; something
+converted into a map and City B were then built from the map, no one would say that City A had
 
-informationally derived from A produced B. The same applies to persons: the information required to
+traveled to B; something informationally derived from A produced B. The same applies to persons: the
 
-reconstruct someone can survive without the individual whose information it is.
+information required to reconstruct someone can survive without the individual whose information it
+
+is.
 
 
 
@@ -331,7 +333,3 @@ only the frame for one. It distinguishes a state from what it is a state of: an 
 to exist, while the system whose state it was persists for as long as its conditions of persistence
 
 are satisfied, and those conditions depend on the kind of system it is. What the conditions are for
-
-a person is the question at issue. The best summary is therefore:
-
-

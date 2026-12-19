@@ -1,357 +1,403 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 64 (1,794 words)
+Part 28 of 66 (1,793 words)
 
-transition proposition. By (e), its state propositions concern only the stages σ_0, …, σ_{n−1} and
+    admitting that structure; §13.1 states the regularity results precisely.
 
-its transition propositions only the n transitions up to σ_n; by (a) and (b), each of these carries
 
-exactly one proposition, namely the one just identified. Hence L = L(ω). Uniqueness follows because
 
-ω is read off from L. Nesting holds because the propositions defining L(ω|m) are among those
+    (C-l) *No density-weighted generation (Parts I–IV, §11).* Generation laws on which regions
 
-defining L(ω). □
+    become real at rates set by local matter density fail CTGP’s consistency analysis; the
 
+    generation rate may vary with cosmic epoch but not across space.
 
 
-Theorem 4.8 makes precise the requirements that a truth profile must meet: propositions of the two
 
-permitted forms only, exactly one realized event per transition, state propositions only about past
+One terminological point prevents a misunderstanding. The model below uses relational quantities:
 
-stages and consistent with the law, no incompatible state assignments, preservation of acquired
+the transition events concern separations between particles, not positions relative to an external
 
-truths, and no claim that an unrealized future event has occurred. The restriction of state
+origin. This is not a relational interpretation in the sense rejected by (C-d). Whether a given
 
-propositions to past stages matters: the present state is part of S, not of the past-tensed profile
+event occurred is an absolute, frame-independent fact; what is relational is the quantity the event
 
-L, and a set that added a state proposition about σ_n to an admissible profile would satisfy every
+concerns, in the same way that “the distance between two stones is one meter” is an absolute fact
 
-other condition without belonging to ℒ_n. Theorem 4.8 establishes that the Lucretian profile is a
+about a relational quantity. A second terminological point concerns the word “frame.” Throughout, a
 
-consistent interpretation of the model’s realized histories. It does not establish that Lucretian
+frame is a reference frame: a system, clock, or observer relative to which other systems are
 
-properties exist in nature; that is a philosophical thesis of CTGP, which the model shows to be
+described. A frame is never a time slice or a stage. Changing frames redescribes one stage without
 
-coherent.
+moving between stages (Proposition 10.1), and the discrete stages of Part VI sample a gapless
 
+generative progression rather than asserting jumps (§9.5).
 
 
-Q4.6 L and S: Dynamical Idleness, Accuracy, and Non-Supervenience
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+====================================================================================================
 
+PART VI. The Formalism
 
-
-Proposition 4.9 (Dynamical idleness of L). For any two admissible complete states Ω = (S, L) and Ω*
-
-= (S, L*) with the same S, the joint distribution of the next state and next event is the same.
-
-
-
-Proof. The kernel of Definition 4.2 takes Ψ_σ as its only input. □
-
-
-
-Corollary 4.10 (The future is conditionally independent of the past given the present). Let 𝔉⁺_σ
-
-denote the possible future trajectory (k_{σ′}, Ψ_{σ′}, k_{σ″}, Ψ_{σ″}, …) after stage σ, regarded as
-
-a random variable. Then for every admissible Ω_σ,
-
-
-
-        Pr(𝔉⁺_σ | S_σ, L_σ) = Pr(𝔉⁺_σ | S_σ).
-
-
-
-Proof. The distribution of any finite segment of 𝔉⁺_σ is a product of kernels, each depending only
-
-on the preceding state (Proposition 4.9); the full trajectory measure is determined by its finite
-
-segments. □
-
-
-
-The measure in Corollary 4.10 is a probability measure over possible continuations of the present
-
-state. Defining it does not presuppose that any future trajectory exists: exactly one continuation
-
-becomes actual, event by event, as the corresponding transitions occur.
-
-
-
-Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
-
-past being ontologically definite (L is determinate), the past being recoverable from present
-
-physical information (a matter of what S encodes, §5.5), and the past having further causal
-
-influence (it has none beyond what S carries). The first does not entail either of the others. L is
-
-part of the complete ontology but not a dynamical variable, so generability’s restriction on
-
-enlarging the state space (C-f) is not triggered: L does not enlarge the space on which the law
-
-acts.
-
-
-
-Proposition 4.11 (Accuracy). For n ≥ 1 and ω ∈ ℋ_n, the present state is fixed by the two most
-
-recent entries of L(ω) together with the law: if Had(σ_{n−1}, [Ψ]) and Had(σ_{n−1} → σ_n, k) belong
-
-to L(ω), then S_{σₙ} = [F_k W Ψ]. At the initial stage σ_0, L is empty and S_{σ₀} is an initial
-
-condition not fixed by L.
-
-
-
-Proof. Definitions 4.2 and 4.6. □
-
-
-
-Proposition 4.11 is a consistency condition, not a dependence of the dynamics on L. Both S_{σₙ} and
-
-ΔL are outputs of the same transition, and L does not select k. Reconstructing S from L uses the
-
-law; reconstructing earlier states uses the initial-state entry Had(σ_0, [Ψ_{σ₀}]) as well.
-
-
-
-The non-supervenience thesis (C-c) says that a present state does not fix its past. Under presentism
-
-the initial stage is a past stage like any other, so the past includes the initial state. Two senses
-
-of non-supervenience should therefore be distinguished. The weak sense fixes the initial state and
-
-asks whether different event sequences can end in the same present. The strong sense asks whether
-
-the present state fixes the complete past, including the initial state.
-
-
-
-Proposition 4.12 (Strong non-supervenience for invertible laws). Suppose W is unitary and every F_k
-
-is invertible on H_{phys}. Then for every n ≥ 1, every present ray [Φ] in H_{phys}, and every
-
-sequence ω ∈ 𝒦^n, there is exactly one initial ray [Ψ_{σ₀}], depending on ω, from which ω has
-
-nonzero probability and ends at [Φ]. Consequently, across possible initial conditions, every present
-
-ray can be reached along every finite event sequence, and the complete past, including the initial
-
-condition, is not a function of the present state. The proposition does not assert that a single
-
-fixed initial state reaches a given present ray along every event sequence.
-
-
-
-Proof. Define Ψ_{σ₀} ∝ (F_{kₙ} W ⋯ F_{k₁} W)^{−1} Φ, which exists because each factor is invertible.
-
-Running ω forward from this state returns a vector proportional to Φ, and each transition
-
-probability is nonzero because an invertible operator annihilates no nonzero vector. Any other
-
-initial ray reaching [Φ] along ω is mapped to the same ray by the invertible product, so it
-
-coincides with this one. □
-
-
-
-Proposition 4.13 (Weak non-supervenience in a special regime). In the model of Part VII with sharp
-
-flashes (s → 0) and no hopping (J = 0), there exist an initial state and two distinct histories ω ≠
-
-ω* ∈ ℋ_2 that end in the same present ray.
-
-
-
-Proof. Proposition 8.1. □
-
-
-
-In the model of Part VII with finite width s > 0 and hit probability λ < 1, every Kraus operator is
-
-invertible (§7.2), so Proposition 4.12 applies: for all such parameter values, the complete past is
-
-not fixed by the present state, in the strong sense. Weak non-supervenience is established in the
-
-special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
-
-numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
-
-(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
-
-condition is one more fact about the past.
+====================================================================================================
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Q5. The Criteria
+Q3. Kinematics: Perspective-Neutral States and Frame Reductions
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-Q5.1 The Determinacy Criterion (Task T1)
+Q3.1 The Perspective-Neutral State Space
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
+Let G be a finite group with identity e. Consider M + 1 subsystems labeled 0, 1, …, M, each with
 
-determinate propositions fall into three tiers.
+Hilbert space ℓ²(G), the space of complex functions on G, with orthonormal basis {|g⟩ : g ∈ G}. The
 
+basis state |g⟩ represents the subsystem having “orientation” g, for example being at site g of a
 
+lattice. This setting is chosen because every statement in it can be proved exactly.
 
-    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
 
-    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴, k) ∈
 
-    L_σ. Boolean combinations of Tier 1 propositions are determinate.
+Definition 3.1 (QRF system). The kinematical space is H_{kin} = ℓ²(G)^{⊗(M+1)}. The group acts
 
+diagonally by
 
 
-    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
 
-    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
+        U_h |g_0, g_1, …, g_M⟩ = |h g_0, h g_1, …, h g_M⟩,
 
 
 
-    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
+and the physical, or perspective-neutral, space is the invariant subspace
 
-    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
 
-    otherwise has no determinate truth value.
 
+        H_{phys} = { Ψ ∈ H_{kin} : U_h Ψ = Ψ for all h ∈ G },  with projector  Π = (1/|G|) Σ_{h∈G} U_h.
 
 
-No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
 
-probabilities assigned by the kernel.
+A state Ψ in H_{phys} assigns amplitudes only to relations among subsystems: its wave function
 
+satisfies Ψ(h g_0, …, h g_M) = Ψ(g_0, …, g_M) for all h.
 
 
-Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
 
-events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
+Q3.2 Frame Reductions
 
-fact about the wave function. This avoids the tails problem of collapse models: collapse never
+~~~~~~~~~~~~~~~~~~~~~
 
-produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position
 
-determinate, but Tier 1 does not depend on exact eigenstates (Proposition 4.4). Tier 3 is included
 
-because sharp-property talk is common and because, in the sharp-flash limit, events do produce sharp
+Definition 3.2 (Frame reduction). Choosing subsystem A as the reference frame, the frame-relative
 
-values (§8.2).
+space is H_A = ℓ²(G)^{⊗M}, describing the other M subsystems relative to A. The reduction map R_A :
 
+H_{phys} → H_A conditions the frame on the identity orientation and rescales:
 
 
-Proposition 5.2 (Determinacy is frame-independent). Let τ_A be the frame-A translation of
 
-propositions defined in §5.2. A proposition p is determinate at σ iff its frame-A translation τ_A(p)
+        (R_A Ψ)(x_1, …, x_M) = √|G| · Ψ(e, x_1, …, x_M)       (frame A taken as subsystem 0).
 
-is determinate in the frame-A description, with the same truth value, for every frame A.
 
 
+Its inverse embeds a frame-relative state into the invariant sector:
 
-Proof. Tier 1: τ_A leaves the event label and the stage indices unchanged, and membership in L is
 
-preserved by the definition of τ_A. Tier 2: [Ψ] ↦ [R_A Ψ] is a bijection on rays. Tier 3: Q Ψ = Ψ
 
-iff Q^A R_A Ψ = R_A Ψ, and Q Ψ = 0 iff Q^A R_A Ψ = 0, by Lemma 3.7. □
+        R_A^{−1} φ = |G|^{−1/2} Σ_{a∈G} Σ_x φ(x_1, …, x_M) |a, a x_1, …, a x_M⟩.
 
 
 
-In this framework, “definite relative to frame A but not relative to frame B” never occurs for the
+The same definitions apply with any other subsystem as the frame, with the remaining subsystems
 
-same proposition. What does occur is that one proposition takes different forms in different frames:
+listed in a fixed order.
 
-a single-coordinate statement in frame A can be a statement about a correlation between two
 
-coordinates in frame B (§6.3). A different form is not a different fact.
 
+Proposition 3.3 (Reductions are unitary). For every subsystem A, R_A is a unitary map from H_{phys}
 
+onto H_A, with inverse given above.
 
-Q5.2 Cross-Frame Identification (Task T2)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Proof. Let Ψ ∈ H_{phys}. Invariance gives Ψ(g_0, g_1, …, g_M) = Ψ(e, g_0^{−1} g_1, …, g_0^{−1} g_M).
 
+Write φ(x) = Ψ(e, x_1, …, x_M). Then ‖Ψ‖² = Σ_{g_0} Σ_x |φ(x)|² = |G| ‖φ‖², so
 
-Definition 5.3 (Frame description). A frame-A description at stage σ is a triple D^A_σ = (σ, ψ^A_σ,
+‖R_A Ψ‖ = √|G| ‖φ‖ = ‖Ψ‖. Conversely, for any φ ∈ H_A the vector R_A^{−1} φ defined above is
 
-L^A_σ), where ψ^A_σ is a ray in H_A and L^A_σ is a set of frame-A past-tensed propositions of the
+invariant (left multiplication by h permutes the summation index a), and R_A R_A^{−1} φ = φ by
 
-forms Had(σ″, [φ]) with φ ∈ H_A and Had(σ″ → σ‴, k, E^A_k), where E^A_k = (F^A_k)† F^A_k is the
+direct substitution. Hence R_A is an isometry onto H_A, that is, unitary. □
 
-frame-A form of the effect of event k.
 
 
+Definition 3.4 (Valid frame change). For frames A and B, the frame change is
 
-Definition 5.4 (Translations). The frame-A translation τ_A maps neutral propositions to frame-A
 
-propositions:
 
+        V_{A→B} = R_B R_A^{−1} : H_A → H_B.
 
 
-        τ_A Had(σ″, [Ψ]) = Had(σ″, [R_A Ψ]),     τ_A Had(σ″ → σ‴, k) = Had(σ″ → σ‴, k, E^A_k).
 
+Proposition 3.5 (Groupoid law). V_{A→B} is unitary; V_{A→A} = 1; V_{B→A} = V_{A→B}^{−1}; and
 
+V_{B→C} V_{A→B} = V_{A→C}.
 
-Because R_A is unitary and E^A_k is determined by k, τ_A is a bijection. The frame-change
 
-translation is τ_{A→B} = τ_B ∘ τ_A^{−1}; it replaces each state [φ] by [V_{A→B} φ] and each effect
 
-E^A_k by V_{A→B} E^A_k V_{A→B}^{−1} = E^B_k, keeping the stage indices and the event label.
+Proof. Immediate from Proposition 3.3 and Definition 3.4:
 
+V_{B→C} V_{A→B} = R_C R_B^{−1} R_B R_A^{−1} = R_C R_A^{−1}. □
 
 
-Criterion 5.5 (Cross-frame identification). Frame descriptions D^A_σ and D^B_τ describe the same
 
-present world, with the same realized history, iff
+Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are
 
+x_j = g_0^{−1} g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1}
 
+and g_1^{−1} g_j = x_1^{−1} x_j, so
 
-    (C1) *Same stage:* σ = τ.
 
 
+        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
 
-    (C2) *State correspondence:* ψ^B ≐ V_{A→B} ψ^A.
 
 
+where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
 
-    (C3) *History correspondence:* L^B = τ_{A→B}(L^A).
+basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
 
+frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
 
+frame-B entangled state (§6.3).
 
-Theorem 5.6 (Common perspective-neutral pre-image). D^A_σ and D^B_σ satisfy (C1)–(C3) iff there is a
 
-single neutral complete state Ω_σ = (S_σ, L_σ) with ψ^A ≐ R_A Ψ_σ, ψ^B ≐ R_B Ψ_σ, L^A = τ_A(L_σ),
 
-and L^B = τ_B(L_σ).
+Q3.3 Invariant Operators and Their Frame Forms
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Proof. (⇐) Given Ω_σ, ψ^B ≐ R_B Ψ_σ = R_B R_A^{−1} R_A Ψ_σ ≐ V_{A→B} ψ^A, which is (C2), and L^B =
 
-τ_B(L_σ) = τ_B τ_A^{−1} τ_A(L_σ) = τ_{A→B}(L^A), which is (C3). (⇒) Given (C1)–(C3), define Ψ_σ =
+An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
 
-R_A^{−1} ψ^A and L_σ = τ_A^{−1}(L^A). Then R_A Ψ_σ = ψ^A by construction, R_B Ψ_σ = V_{A→B} ψ^A ≐
+to itself.
 
-ψ^B by (C2), τ_A(L_σ) = L^A, and τ_B(L_σ) = τ_{A→B}(L^A) = L^B by (C3). □
 
 
+Definition 3.6 (Frame form). The frame-A form of an invariant operator O is
 
-The content of Theorem 5.6 is clearest when stated in terms of orbits.
+O^A = R_A O|_{H_{phys}} R_A^{−1}, an operator on H_A.
 
 
 
-Definition 5.7 (Description orbit). Let 𝔉 be the set of admissible frames. For a complete state Ω_σ
+Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
 
-= (S_σ, L_σ), its description orbit is
+Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
 
 
+
+Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
+
+The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
+
+
+
+Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
+
+is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
+
+the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
+
+the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
+
+not restrict what a single frame can say. It restricts the relation between what different frames
+
+say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
+
+the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
+
+laws, and §8 shows numerically that violating it produces a different world.
+
+
+
+Remark 3.9 (Covariance is built into the framework, not discovered). By Lemma 3.7 and Remark 3.8,
+
+any law that is well defined on H_{phys} has frame forms related by the frame-change unitaries.
+
+Frame covariance of the dynamics below is therefore a consequence of the perspective-neutral
+
+framework, not an independent finding. The substantive assumption is that the universe is closed, so
+
+that laws act on H_{phys} rather than on H_{kin} with an external frame. The contribution of this
+
+preprint lies elsewhere: in showing that a CTGP interpretation can be placed on such dynamics
+
+consistently, in proving what that interpretation implies, and in identifying what CTGP adds (§11).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q4. Dynamics, Ontology, and the Complete State
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q4.1 The Generative Law
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Stages are indexed by σ in a discrete, linearly ordered set, written σ_0 < σ_1 < σ_2 < …, with σ′
+
+denoting the successor of σ. The discrete index is used in Part VI because every statement about it
+
+can be proved by finite induction; §9 gives the continuous-time form and states how the two are
+
+related.
+
+
+
+Definition 4.1 (Admissible generative law). An admissible generative law consists of an invariant
+
+unitary W on H_{kin} (the deterministic part of one stage-to-stage transition) and an instrument
+
+{F_k : k ∈ 𝒦} of invariant operators on H_{kin} with Σ_k F_k† F_k = 1. The outcome set 𝒦 is
+
+countable, and its elements are called transition events.
+
+
+
+Definition 4.2 (Generative kernel). For a normalized Ψ_σ ∈ H_{phys}, the transition to σ′ is the
+
+random pair (k, Ψ_{σ′}) with
+
+
+
+        Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖²,     Ψ_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖.
+
+
+
+The kernel K(Ψ_{σ′}, k | Ψ_σ) is the joint distribution so defined. Because W and F_k are invariant,
+
+Ψ_{σ′} lies in H_{phys} again. States are rays: Ψ and e^{iθ} Ψ represent the same state, written
+
+Ψ ≐ e^{iθ} Ψ.
+
+
+
+A history of length n is a sequence ω = (k_1, …, k_n) of transition events. Its probability given
+
+Ψ_{σ_0} is the product of the successive transition probabilities, equivalently ‖F_{k_n} W ⋯ F_{k_1}
+
+W Ψ_{σ_0}‖².
+
+
+
+Q4.2 Primitive Ontology: What Exists at a Stage
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A stochastic outcome label is not by itself an ontology. The following reading states what the
+
+formalism is taken to represent.
+
+
+
+Ontological Reading 4.3 (Primitive ontology). At stage σ, the present world consists of:
+
+
+
+    (i) the present physical state [Ψ_σ], a ray in H_{phys}. It is physically real and governs the
+
+    probabilities of all future events, but it is not itself material stuff located in space; it is
+
+    a holistic state of the relational degrees of freedom;
+
+
+
+    (ii) the present world’s past-tensed profile L_σ (§4.4);
+
+
+
+    (iii) the generative law that obtains in it, the generative kernel of Definition 4.2. The law is
+
+    a primitive nomic aspect of the present world: not a further existent alongside the present, and
+
+    not a component of [Ψ_σ] or L_σ (Parts I–IV, §12.2). The complete state Ω_σ = (S_σ, L_σ) omits
+
+    the law only because the formalism separates a state from the law applied to it; that separation
+
+    is formal, not a second ontological ingredient.
+
+
+
+The material ontology consists of transition events. A transition event is a primitive occurrence:
+
+something that happens, once, in the generation of a stage from its predecessor. When it occurs it
+
+is part of the generating present; at every later stage it is something that was the case, recorded
+
+in L and carried forward causally through its effect on Ψ. Macroscopic facts, such as where a
+
+pointer points, are patterns of transition events.
+
+
+
+This is the flash ontology of GRW-type theories, with the wave function read realistically as part
+
+of the present physical state. An alternative reading treats the wave function as nomological, so
+
+that the events are the only physical ontology. On that reading, Tier 2 of the determinacy criterion
+
+(§5.1) would concern the law’s current parameter rather than a physical state, but Tiers 1 and 3 and
+
+every theorem below would be unchanged. Reading 4.3 is adopted because CTGP identifies S_σ as the
+
+present physical state governing successor generation (C-f).
+
+
+
+Q4.3 Primitive Events Versus Sharp Relational Properties
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each transition event k has an associated effect
+
+
+
+        E_k = F_k† F_k,
+
+
+
+which is a positive operator on H_{phys}. The effect determines the probability of the event:
+
+Pr(k | Ψ_σ) = ⟨W Ψ_σ, E_k W Ψ_σ⟩. The event and the effect are different kinds of thing. The effect
+
+is part of the law. The event is an additional fact: that, of all the events the law made possible,
+
+this one occurred. That additional fact is what single-outcome realism (C-d) asserts and what
+
+Everettian ontology denies.
+
+
+
+In particular, an event concerning a relational quantity need not be the possession of a sharp value

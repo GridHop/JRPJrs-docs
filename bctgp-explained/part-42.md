@@ -1,329 +1,319 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 42 of 70 (1,793 words)
+Part 42 of 73 (1,793 words)
 
-density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
+                                | transition within each branch   | outcomes are realized in one
 
-field theory there is in general no single preferred Fock representation, and the algebraic
+                                | domain; Theorem 4.8(a)          | state on a single stage
 
-formulation, in which states are positive normalized functionals on a net of local observable
 
-algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
 
+Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
 
+(C-d)                           | under all frame changes; Prop.  | frame-relative facts
 
-Q13.2 Hypersurface Dynamics and Its Limits
+                                | 5.2, Thm 5.16                   |
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
 
-A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
+                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
 
 
 
-        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
+Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
 
+                                | invariant under frame changes;  | order at the level of stages
 
+                                | Prop. 10.1                      |
 
-which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
 
-integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
 
-interacting fields this expression requires a treatment of operator-valued distributions and their
+Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
 
-domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue, δρ_Σ
+                                | accurate; Theorem 4.8, Prop.    | the law
 
-/ δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional continuum
+                                | 4.11                            |
 
-limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level results: they
 
-concern density operators. The next subsection shows why a single-outcome ontology needs more.
 
+Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
 
 
-Q13.3 Ensemble Consistency Is Not Realized-History Consistency
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Generability needs the most care, because a law that looks future-dependent may have an equivalent
 
+forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
 
+against generability only if no empirically equivalent generable formulation exists. Three cases
 
-Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
+must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
 
-channels coincide at every stage, so that they assign the same density operator to every stage for
+boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
 
-every initial state, but whose realized-history measures differ.
+admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
 
+the third by Example 11.3.
 
 
-Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2, Z/√2
 
-}, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±, {|+⟩⟨+|,
+Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and
 
-|−⟩⟨−|}. Both first instruments implement the complete dephasing channel ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| +
+n ≥ 1 a stage with Pr(k_n = E | Ψ_{σ_0}) > 0. For m < n define h_m(Ψ) as the probability that
 
-|1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial state |+⟩, I_1 yields
+k_n = E given state Ψ at stage σ_m, computed from the kernel K. The measure over histories
 
-outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which the X outcome is
+conditioned on k_n = E is generated forward by the stage-dependent kernel
 
-uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves |+⟩ or |−⟩, after
 
-which the X outcome is perfectly correlated with the first outcome. The joint laws of (first event,
 
-second event) are uniform in the first case and perfectly correlated in the second: the mutual
+        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m < n−1,
 
-information is 0 bits in one case and 1 bit in the other. □
 
 
+        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),
 
-Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman
 
-& Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master
 
-equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every
+where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in
 
-density operator on every hypersurface and still disagree about the probabilities of the realized
+the present state at each stage, and it is frame-covariant.
 
-histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology
 
-therefore needs a consistency theorem at the level of realized histories, not only at the level of
 
-states.
+Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to
 
+Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ_0}), which is the conditioned probability of the
 
+history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame
 
-Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments
+covariance holds because K and the h_m are computed from frame-independent probabilities
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(Theorem 5.12). □
 
 
 
-The following theorem is a finite-dimensional analogue of the required relativistic result. Events
+The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the
 
-occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;
+conditioned measure over all three-stage histories.
 
-a foliation is any way of advancing through the slots consistently with that order.
 
 
+Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and
 
-Definition 13.3 (Causally local event structure). A causally local event structure consists of a
+the event E = (B, C, 0) at stage σ_n.
 
-finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with
 
-initial state Ψ_0, and for each slot x an instrument {K^x_a : a ∈ A_x} on H, such that for every
 
-pair of incomparable (spacelike) slots x and y, every K^x_a commutes with every K^y_b. A foliation
+    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical
 
-is a linear extension λ = (x_1, …, x_N) of ≺; its successive initial segments {x_1, …, x_j} are the
+    later event. It imposes nothing on the world and is not excluded.
 
-regions to the past of its successive hypersurfaces. For an outcome assignment α = (a_x)_{x∈E}, set
 
 
+    (ii) As a fundamental final-boundary requirement, the theory would consist of the ring dynamics
 
-        v_λ(α) = K^{xN}_{axN} ⋯ K^{x₁}_{ax₁} Ψ_0,     P_λ(α) = ‖v_λ(α)‖².
+    together with the stipulation that E occurs at σ_n, imposed as an independent input. The forward
 
+    kernel K^h of Proposition 11.1 exists, but its definition refers to E and n, which are data
 
+    about a later stage. A law of this kind is precisely a final condition imposed as an independent
 
-Theorem 13.4 (Realized-history consistency). In a causally local event structure:
+    input to fix earlier states, which Parts I–IV (§12.2) identifies as incompatible with
 
+    presentism.
 
 
-    (a) *Foliation independence.* v_λ(α) does not depend on the foliation λ. Hence the probability
 
-    of every complete event history, P(α) = P_λ(α), and the corresponding final state are foliation-
+    (iii) If K^h_m is instead posited directly as a stage-dependent law, with no reference to E, it
 
-    independent, and Σ_α P(α) = 1.
+    is generable, and CTGP does not exclude it.
 
 
 
-    (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some
+Since (ii) and (iii) are empirically equivalent, CTGP’s own criterion does not count finite-stage
 
-    hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and
+future conditioning in this model as a genuine failure of generability: an equivalent forward
 
-    the conditional state on the hypersurface bounding I are the same for every foliation of I, and
+formulation exists. What CTGP rejects in case (ii) is the claim that the boundary condition is a
 
-    they do not depend on the instruments at slots outside I.
+fundamental input, not the probability measure that results. Conditioning is therefore not the right
 
+test case. A genuine failure must be one for which no forward formulation on the admissible present
 
+physical states exists.
 
-    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,
 
-    the marginal law of the outcomes in X depends only on the instruments in its predecessor set
 
-    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally
+Example 11.3 (A QRF-covariant, history-dependent law). Fix the physical state space H_{phys} of Part
 
-    relevant relativistic causal past of X requires additional physical assumptions, discussed after
+VII and a width s ≥ 0, where s = 0 denotes the sharp limit. Besides the flash instrument {F_k} of
 
-    Corollary 13.5.
+§7.2, which chooses each pair with weight 1/3, let {F″_k} be the instrument with the same flashes
 
+but pair weights q_{AB} = 1/2, q_{AC} = q_{BC} = 1/4:
 
 
-Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of
 
-adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position
+        F″_∅ = √(1−λ) · 1,     F″_{(i,j,d)} = √(λ q_{ij}) · Σ_r √(w(r−d)) P_{ij}(r).
 
-j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′
 
-in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable
 
-with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear
+Completeness holds because the weights sum to 1. Define a law that applies {F_k} at the first
 
-extension that agrees with λ′ in one more position, and induction completes the argument. Each such
+transition and, at every later transition, applies {F_k} if the first event was a flash on the pair
 
-transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows
+(A, B), and {F″_k} otherwise. Both instruments are invariant and the rule consults only an invariant
 
-from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I
+event label, so the law is QRF-covariant; it is single-outcome; and each history carries a well-
 
-extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives
+defined truth profile.
 
-independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using
 
-completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply
 
-(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of
+The law is not generable on H_{phys} if two histories of the same length reach the same present ray
 
-α_I. □
+while calling for different next-event distributions. Two versions of this claim should be
 
+distinguished: one across possible initial conditions, and one for a single fixed initial condition.
 
+Both hold, and the next proposition proves each by explicit construction.
 
-Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In
 
-a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.
 
-Then every event proposition about any order ideal has the same probability whether computed along
+Proposition 11.4 (The history-dependent law is not generable on H_{phys}). No kernel on present
 
-λ* or along any other foliation. The realized assignment α is a single object, which different
+states in H_{phys}, even one allowed to depend on the stage index, reproduces the law of Example
 
-foliations merely order differently; once the truth profile indexes events by slot rather than by
+11.3. Specifically:
 
-stage number, the complete profile after the whole region has been generated is the same set of
 
-propositions whichever foliation is taken as generative.
 
+    (a) *Across initial conditions (s > 0).* For every present ray of the form [Φ] with W
 
+    Φ = R_A^{−1}|x, y⟩, there are two histories of length 2, with different initial rays, that both
 
-Proof. Theorem 13.4(a)–(b). □
+    reach [Φ] with nonzero probability and whose next-event distributions differ in total variation
 
+    by exactly λ/6.
 
 
-Corollary 13.5 is established for finite event structures under the stated locality assumption, not
 
-for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s
+    (b) *With one fixed initial condition (s = 0, J = 0).* For every initial state with nonzero
 
-observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the
+    amplitude on the configuration b−a = 1, c−a = 3 (N ≥ 4), the two histories of Proposition 8.1
 
-commutation assumption of Definition 13.3, the choice of generative foliation has no empirical
+    both have nonzero probability under the law of Example 11.3, both reach the same present ray,
 
-signature, and a single realized history can be represented on any family of hypersurfaces without
+    and their next-event distributions again differ in total variation by exactly λ/6.
 
-multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense
 
-of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.
 
+Proof. A kernel on present states, even a stage-dependent one, assigns the same next-event
 
+distribution to any two histories of equal length that reach the same present ray. It therefore
 
-Foliation-independent probabilities do not by themselves establish that any foliation is
+suffices to exhibit such pairs with different next-event distributions.
 
-ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically
 
-invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
 
-interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological
+(a) Take the histories ω_1 = ((A,B,d), k) and ω_2 = (∅, k) with any d and any flash k. Under the
 
-reading of description orbits.
+law, ω_1 applies F_k at its second transition (its first event is on the pair (A,B)), and ω_2
 
+applies F″_k (its first event is ∅). The branch products M_1 = F_k W F_{(A,B,d)} W and M_2 = F″_k W
 
+F_∅ W are invertible, because for s > 0 every Kraus operator of either instrument is invertible
 
-The locality condition cannot be dropped. In the numerical check (Appendix B, item 14), a brickwork
+(w(r) > 0 for all r and λ < 1). Define the initial rays [M_1^{−1} Φ] and [M_2^{−1} Φ]. Running each
 
-arrangement of eight two-outcome instruments on six qubits has 136 foliations, and all of them
+history from its initial ray returns a vector proportional to Φ, and each transition has nonzero
 
-assign identical probabilities to all 256 outcome histories, to within 7 × 10⁻¹⁸. Changing the
+probability because invertible operators annihilate no nonzero vector. At the present stage, ω_1
 
-instruments outside the predecessor set of a slot changes that slot’s marginal by at most 8 × 10⁻¹⁶.
+calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state with separations x, y, and
 
-But if two slots treated as spacelike act on overlapping qubits, so that their operators fail to
+y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is
 
-commute, the two orders assign history measures that differ by total-variation distance 0.165.
+λ · (1/3) · w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is
 
+the corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over
 
+the three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
 
-Theorem 13.4 must also be read with a caveat specific to quantum field theory. Part (c) is a
+variation distance is λ/6.
 
-statement about the abstract order ≺: it says that outcomes do not depend on instruments outside a
 
-designated predecessor set, not that relativistic operational no-signaling holds for arbitrary
 
-spacetime regions or measurement procedures. The two coincide only if ≺ is the operationally
+(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
 
-relevant causal order. For idealized point-like slots it is. For extended regions, however, the
+Kraus operators of both instruments are multiples of configuration projectors:
 
-transitive closure of “overlaps the causal future of” can relate two regions that are in fact
+F_{(i,j,d)} = √(λ/3) P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal
 
-spacelike-separated, and naive local measurement rules then permit superluminal signaling (Sorkin
+in the configuration basis. Under the law, ω applies {F_k} at its second transition (its first event
 
-1993). A relativistic version of the theorem therefore needs a measurement framework in which
+is on (A,B)), and ω* applies {F″_k} (its first event is on (A,C)). In both cases the second operator
 
-operations localized in regions respect relativistic causality; frameworks of this kind exist in
+is a nonzero multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1)
 
-algebraic quantum field theory (Fewster & Verch 2020; Bostelmann, Fewster & Ruep 2021). The finite
+along ω*), and the first is √(λ/3) times the other projector. Since W is diagonal and commutes with
 
-theorem is an analogue of the relativistic result, not that result itself.
+both projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A
 
+coordinates, the unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and
 
+(λ/√6) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in
 
-The relativistic target can now be stated precisely.
+Proposition 8.1: both histories have nonzero probability, because the initial state has nonzero
 
+amplitude on the configuration (x, y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At
 
+that ray, W Φ is the configuration state (1, 3), and the computation in (a) gives next-event
 
-Target result 13.6 (Relativistic realized-history consistency). For a regulated relativistic single-
+distributions differing in total variation by λ/6. □
 
-outcome model on a fixed globally hyperbolic background, given by a hypersurface-dependent family of
 
-completely positive maps ℰ_{Σ₁→Σ₂} together with instruments assigning probabilities to realized
 
-events between hypersurfaces, establish: (i) existence and normalization of the event-history
+The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
 
-measure; (ii) composition consistency for nested regions; (iii) compatibility of operations in
+parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
 
-spacelike-separated regions, in a framework free of Sorkin-type signaling; (iv) consistent
+at the same present ray with nonzero probability, and the next-event distributions differ in total
 
-restriction of event histories to overlapping regions; and (v) a well-defined single-outcome
+variation by 0.1000 = λ/6.
 
-realization. Then prove that the probability of every common event-history proposition is
 
-independent of the admissible intermediate hypersurface decomposition, and that the CTGP truth
 
-profile updates consistently from the realized history.
+Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
 
+law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
 
+admissible present physical states, whether the comparison is made across initial conditions or with
 
-Theorem 13.4 proves this for finitely many slots and finite-dimensional operators, Proposition 13.7
+the initial condition held fixed. It could be made generable only by adding a record variable, such
 
-(§13.5) extends it to countably many slots with finite pasts, and Theorem 13.9 (§13.6) establishes
+as a bit registering whether the first event was on the pair (A, B), to the present physical state.
 
-its measurement-model version for finite networks of gapless detectors on a free relativistic field.
+CTGP permits such an enlargement only if the variable is physically instantiated on the present
 
-The assumptions of the relativistic version must be made precise enough not to assume the
+stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
 
-conclusion.
+physical ontology, not a forward formulation of the original one. In this sense generability does
 
+independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
 
+The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
 
-Q13.5 Toward the Relativistic Case: Countable Event Structures and the Remaining Assumptions
+history-dependent process becomes Markov on a suitably enlarged state space, for instance by
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+adjoining a memory bit. What CTGP adds is the requirement that the enlarged state be physically
 
+instantiated in the present, rather than serve as a bookkeeping variable that records the past.
 
 
-One step beyond Theorem 13.4 can be taken now: from finitely many event slots to countably many,
 
-provided every slot has only finitely many predecessors.
+Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
 
-
-
-Proposition 13.7 (Countable past-finite event structures). Let (E, ≺) be a countable partially
-
-ordered set in which every slot x has a finite predecessor set ↓x. Let H be a Hilbert space with
-
-initial state Ψ_0, and attach to each slot an instrument with finitely many outcomes and bounded
+construction. First, requiring every realized event to carry physical states to physical states

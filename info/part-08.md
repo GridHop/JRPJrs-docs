@@ -1,6 +1,20 @@
 # Info
 
-Part 08 of 24 (1,794 words)
+Part 08 of 25 (1,787 words)
+
+naïve scientism (“I’ll only believe what I personally verify” — impossible)
+
+
+
+blind authority worship (“experts said it, therefore I know” — false)
+
+
+
+Calling most everyday “knowledge” operational trust that usually works agrees with the epistemology
+
+of testimony on one point: most of what anyone believes rests on other people’s reports rather than
+
+on personal checks. It parts ways on what to call that. Many accounts of testimony count a reliable
 
 report as knowledge of what it reports; the framework counts it as trust, and the reported claim
 
@@ -605,27 +619,3 @@ Combine that with “digital can’t exist outside digital except via configured
 
 
 Interesting consequence: whether a digital entity is “real” in any actionable sense depends less on
-
-metaphysical status and more on available causal channels—what can it affect, what can affect it,
-
-what signals can be exchanged, what logs can be produced.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10) Put together: Reality (for agents like us) is loop ecology + causal continuity + medium constraints
-
-----------------------------------------------------------------------------------------------------
-
-
-
-If I compress the combined framework into one “interesting conclusion,” it’s this:
-
-
-
-• Agents persist as causally-maintained patterns.
-
-• Knowing is closed-loop error correction.
-
-• Civilization scales by sharing loops through explanation (compression).

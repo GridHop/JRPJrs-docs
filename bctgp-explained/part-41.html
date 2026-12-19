@@ -1,201 +1,176 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 41 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 41 of 70 · 1,800 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav><main class="source"><div>Two further consequences arise from combining CTGP’s commitments with the perspective-neutral</div>
-<div>construction. First, requiring every realized event to carry physical states to physical states</div>
-<div>makes each collapse operator act on physical states as an invariant, relational operator does</div>
-<div>(§7.4). This constrains how a collapse realization of CTGP acts on physical states within the</div>
-<div>construction; it does not single out the particular flash ontology of §7.2. Second, for invertible</div>
-<div>single-outcome laws the complete past is not a function of the present state (Proposition 4.12),</div>
-<div>which gives CTGP’s acknowledged cost (C-c) an exact form.</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 41 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 41 of 73 · 1,791 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav><main class="source"><div>t ≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t),</div>
+<div>then ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).</div>
 <div>&nbsp;</div>
-<div>The answer to the skeptic, then, is that CTGP picks out a proper subclass of QRF-covariant single-</div>
-<div>outcome models: those whose laws are Markov kernels on the present physical state, whose determinacy</div>
-<div>is frame-invariant, whose truth profiles are admissible and nested, whose events are definitely</div>
-<div>ordered, and, within the perspective-neutral construction, whose collapse operators act on physical</div>
-<div>states as relational operators do. The model of Part VII shows that this subclass is not empty.</div>
+<div>Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is</div>
+<div>admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude</div>
+<div>anything else. For nesting, the factorization in the proof of Proposition 9.9 gives</div>
+<div>p_{t′}(ω′) = p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) &gt; 0 implies p_t(ω) &gt; 0 and hence ω ∈ 𝒜_t.</div>
+<div>Restriction preserves the event propositions with times up to t and the states at all times before</div>
+<div>t, so every element of L_t(ω) belongs to L_{t′}(ω′); for t &lt; t′ the later profile also contains the</div>
+<div>state proposition at time t, which is why the inclusion can be strict. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s &lt; t and ω ∈ 𝒜_t, the present state</div>
+<div>S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times</div>
+<div>in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those</div>
+<div>events and the corresponding jump operators.</div>
+<div>&nbsp;</div>
+<div>Proof. Definition 9.3, applied from time s rather than time 0. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous</div>
+<div>time: any earlier time s, together with the events since s, suffices.</div>
+<div>&nbsp;</div>
+<div>Proposition 9.9 (Dynamical idleness in continuous time). For t &lt; t′, the conditional law of the</div>
+<div>record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is</div>
+<div>e^{−Λ(t′ − t)} ‖J_{k_r} e^{−iH(t_r − t_{r−1})} ⋯ J_{k_{m+1}} e^{−iH(t_{m+1} − t)} Ψ_t‖², where</div>
+<div>(t_{m+1}, k_{m+1}), …, (t_r, k_r) are the events in (t, t′].</div>
+<div>&nbsp;</div>
+<div>Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0</div>
+<div>to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B</div>
+<div>Ψ_0‖² = ‖A Ψ_t‖² ‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The</div>
+<div>density on [0, t′] therefore factorizes into the density on [0, t] and the stated factor, which</div>
+<div>depends on the past only through Ψ_t. □</div>
+<div>&nbsp;</div>
+<div>Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,</div>
+<div>let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps</div>
+<div>Had(s, [Ψ]) to Had(s, [R_A Ψ]) and Had(s, k) to Had(s, k, E^A_k). Then:</div>
+<div>&nbsp;</div>
+<div>    (a) For every record ω, the densities computed in frame A, in frame B, and in the neutral</div>
+<div>    description coincide, so the sets 𝒜_t of admissible records coincide in all frames.</div>
+<div>&nbsp;</div>
+<div>    (b) Along every ω ∈ 𝒜_t, the frame states satisfy [R_B Ψ_s(ω)] = [V_{A→B} R_A Ψ_s(ω)] for all</div>
+<div>    s ∈ [0, t].</div>
+<div>&nbsp;</div>
+<div>    (c) Criterion 5.5, with stage replaced by time, Theorem 5.6, and Proposition 5.8 hold for</div>
+<div>    continuous-time descriptions, and if the descriptions of two frames correspond at time 0, the</div>
+<div>    descriptions generated from them correspond at every later time along every admissible record.</div>
+<div>&nbsp;</div>
+<div>    (d) Truth preservation (Theorem 5.16) and no revision across frames (Proposition 5.17) hold at</div>
+<div>    every time.</div>
+<div>&nbsp;</div>
+<div>Proof. (a) By Lemma 3.7, R_A J_k = J^A_k R_A and R_A e^{−iHs} = e^{−iH^A s} R_A on H_{phys}. Hence</div>
+<div>the frame-A unnormalized vector of Proposition 9.4, applied to R_A Ψ_0, equals R_A applied to the</div>
+<div>neutral one, and its norm is the same because R_A is unitary; likewise for frame B. (b) The same</div>
+<div>identities show that the frame-A state at time s is proportional to R_A Ψ_s(ω), and</div>
+<div>R_B = V_{A→B} R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the</div>
+<div>unitarity of the reductions and the bijectivity of the translations, both of which hold here;</div>
+<div>preservation of correspondence follows from (a) and (b), because both frames add, at each time, the</div>
+<div>translations of the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17</div>
+<div>carry over verbatim, using (c) and the nesting in Theorem 9.7. □</div>
+<div>&nbsp;</div>
+<div>The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B</div>
+<div>with common random numbers: the 1,158 events, and their times, were identical in the two frames, and</div>
+<div>the final states were related by V_{A→B} to machine precision.</div>
+<div>&nbsp;</div>
+<div>The resulting picture matches CTGP’s description of generation: continuous generative progression of</div>
+<div>the present state, punctuated by discrete primitive events, with each moment’s state and each event</div>
+<div>becoming part of the past-tensed profile.</div>
+<div>&nbsp;</div>
+<div>Q9.4 What Is Postulated: The Identification of t With Cosmic Time</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The continuous parameter t in Definition 9.1 is the time variable of a non-relativistic dynamics.</div>
+<div>Identifying it with CTGP’s generation parameter σ, which in the emergent geometric regime is the</div>
+<div>cosmological time function (Parts I–IV, §6), is a postulate of the application, not a result.</div>
+<div>Nothing in the model derives cosmic time. What the model shows is conditional: if the generation</div>
+<div>parameter is a global time with respect to which the present state is generated by a law of this</div>
+<div>form, then the continuous-time model has every property established in Part VI and §9.3. Deriving</div>
+<div>the identification would require at least a relativistic version of the dynamics and an account of</div>
+<div>how its time parameter is fixed by the cosmological matter distribution; these are the subjects of</div>
+<div>§13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the</div>
+<div>identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in</div>
+<div>general, and Cauchy surfaces under the condition of Proposition 13.1.</div>
+<div>&nbsp;</div>
+<div>Q9.5 The Discrete Stages as a Coarse-Grained Description</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The discrete-stage model of Part VI is a coarse-grained description of the continuous one. With</div>
+<div>stage duration τ and λ = 1 − e^{−Λτ}, the probability of at least one hit in a stage is the same in</div>
+<div>both models. The discrete model differs in two respects: it allows at most one event per stage, and</div>
+<div>it places each event at the end of its stage. The probability of two or more hits in one stage is of</div>
+<div>order (Λτ)², so the discrete model approximates the continuous one when Λτ is small. The discrete</div>
+<div>stages are therefore not a claim that generation proceeds in jumps; they are a sampling of a</div>
+<div>continuous process, used in Part VI because finite induction makes every proof exact.</div>
+<div>&nbsp;</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>Q10. CTGP’s Further Requirements (Task T5)</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>&nbsp;</div>
+<div>Cross-frame consistency is not the whole of CTGP’s demands. A QRF-compatible single-outcome model</div>
+<div>must also satisfy definite generative ordering and generability. This section checks these and</div>
+<div>related requirements.</div>
+<div>&nbsp;</div>
+<div>Q10.1 Definite Generative Ordering</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>Proposition 10.1 (Frame changes act within stages and commute with generation). For every admissible</div>
+<div>law, every pair of frames, and every event k, the frame-A and frame-B single-step maps</div>
+<div>G^A_k(ψ) = F^A_k W^A ψ / ‖F^A_k W^A ψ‖ and G^B_k satisfy V_{A→B} ∘ G^A_k ≐ G^B_k ∘ V_{A→B}. The</div>
+<div>stage index is unchanged by every frame change. The same holds in continuous time, with hit times</div>
+<div>unchanged.</div>
+<div>&nbsp;</div>
+<div>Proof. Lemma 3.7, Definition 3.4, and Proposition 9.2(iv). Frame changes are maps H_A → H_B at a</div>
+<div>fixed stage or time, and the stage or time index is a parameter of the law, not a quantum degree of</div>
+<div>freedom. □</div>
+<div>&nbsp;</div>
+<div>The linear order of stages, and the order of events within a history, are therefore the same in</div>
+<div>every frame: event k_j precedes k_{j+1} in every description, and no frame change in this class</div>
+<div>superposes the order of events. This satisfies (C-e) for spatial QRFs. The status of this result</div>
+<div>should be stated plainly. The ordering is preserved because the stage or time index is a parameter</div>
+<div>on which frame changes do not act. That is an assumption of the class of models, not a derivation of</div>
+<div>definite order from more basic principles. Whether a definite order can be maintained when the</div>
+<div>reference frame is itself a quantum clock is the principal open problem (§14; §17.3, O3).</div>
+<div>&nbsp;</div>
+<div>Q10.2 Generability</div>
+<div>~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The kernel of Definition 4.2, and the jump process of Definition 9.1, give the distribution of the</div>
+<div>next state and event from the present state alone. They use no data from later stages, no final-</div>
+<div>state condition, and no global self-consistency condition, so the model is generable in exactly the</div>
+<div>sense of (C-f). The state space on which the law acts is H_{phys}, the physically instantiated</div>
+<div>present state. The truth profile is not added to it (Proposition 4.9), so generability’s restriction</div>
+<div>on enlarging the state space is respected. By Corollary 5.14, the generability property holds in</div>
+<div>every frame. The model is stochastic, which the generability constraint of Parts I–IV (§12.2)</div>
+<div>explicitly allows.</div>
+<div>&nbsp;</div>
+<div>Q10.3 Open Future and Asymmetry</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>At stage σ, L_σ contains no proposition about a later stage (Theorem 4.8(e)), and no proposition</div>
+<div>about a later stage is determinate (Definition 5.1). Before a transition there are only kernel</div>
+<div>probabilities over possible events; after it there is one realized event and its Had-property. This</div>
+<div>matches clause (d) of CTGP’s Definition 17.20 and the claim that the future is ungenerated rather</div>
+<div>than merely unknown. Under Postulate 6 the same holds: the branch domains for the alternatives of a</div>
+<div>transition are generated only when that transition is generated, so no later stage of any domain</div>
+<div>exists before it is generated.</div>
+<div>&nbsp;</div>
+<div>Q10.4 No Relative Facts</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>Every determinate proposition has the same truth value in every frame (Proposition 5.2 and Theorem</div>
+<div>5.16), so the model contains no frame-relative facts. It contains frame-relative descriptions and</div>
+<div>relational quantities, which CTGP does not reject (§2.3). Under Postulate 6, a fact that holds in</div>
+<div>one branch domain and fails in another is not a relative fact either: it is an absolute fact about</div>
+<div>each of two numerically distinct regions of the branching spacetime (Parts I–IV, §10.5).</div>
 <div>&nbsp;</div>
 <div>====================================================================================================</div>
-<div>PART IX. A Compatibility Program: Quantum Fields, Quantum Clocks, and Quantum Gravity</div>
+<div>PART VIII. Evaluation</div>
 <div>====================================================================================================</div>
 <div>&nbsp;</div>
 <div>----------------------------------------------------------------------------------------------------</div>
-<div>Q12. The CTGP Admissibility Criterion</div>
+<div>Q11. What CTGP Adds Beyond QRF Covariance</div>
 <div>----------------------------------------------------------------------------------------------------</div>
 <div>&nbsp;</div>
-<div>Parts VI–VIII establish compatibility for a finite, non-relativistic model with spatial quantum</div>
-<div>reference frames. Part IX asks how the same commitments can be carried toward relativistic quantum</div>
-<div>field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign</div>
-<div>CTGP. It states the commitments to be preserved, turns them into a single admissibility criterion,</div>
-<div>proves the results that can be proved now in finite form, and identifies precisely what would have</div>
-<div>to be established, and what would count as an obstruction, in each of the three directions. Results</div>
-<div>in this Part are labeled by status: theorems and propositions are proved; definitions marked as</div>
-<div>proposals are offered for adoption rather than derived; conjectures and target results are open.</div>
+<div>A skeptic can grant every theorem above and still ask whether CTGP contributes any substantive</div>
+<div>constraint beyond the existence of a QRF-covariant, single-outcome stochastic model with an attached</div>
+<div>historical truth profile. It does. The test of whether a commitment adds content is whether it</div>
+<div>excludes some model that satisfies everything else. Each of the following commitments passes that</div>
+<div>test.</div>
 <div>&nbsp;</div>
-<div>Q12.1 The Central Principle and the Commitments to Preserve</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>CTGP commitment                 | Formal content in this          | Excludes</div>
+<div>                                | framework                       |</div>
+<div>--------------------------------+---------------------------------+---------------------------------</div>
+<div>Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not</div>
+<div>                                | present physical states; Cor.   | carried by the present state</div>
+<div>                                | 4.10, Cor. 5.14                 | (Example 11.3)</div>
 <div>&nbsp;</div>
-<div>The organizing principle of the program is this:</div>
-<div>&nbsp;</div>
-<div>    CTGP requires one objectively generated physical history. It does not require every observer,</div>
-<div>    clock, quantum representation, or mathematical formulation to describe that history in the same</div>
-<div>    way.</div>
-<div>&nbsp;</div>
-<div>The principle is already at work in Parts VI–VIII: frame descriptions differ, sometimes as product</div>
-<div>versus entangled states (§6.3), while determinacy, truth, and the history measure are frame-</div>
-<div>independent (Proposition 5.2, Theorems 5.12 and 5.16). It leaves room for relativistic covariance,</div>
-<div>for quantum clocks, and potentially for quantum geometry, without abandoning the central ontology.</div>
-<div>It does not guarantee success: some quantum-gravity proposals could be fundamentally incompatible</div>
-<div>with CTGP, and no rigorous relativistic single-outcome model with CTGP’s structure yet exists.</div>
-<div>&nbsp;</div>
-<div>The commitments to be preserved are those of §2.3, grouped as follows.</div>
-<div>&nbsp;</div>
-<div>    (P1) *Presentism (C-a):* only the currently generated physical configuration exists.</div>
-<div>&nbsp;</div>
-<div>    (P2) *A single realized history (C-d):* there is one factual sequence of physical outcomes in</div>
-<div>    each branch domain.</div>
-<div>&nbsp;</div>
-<div>    (P3) *Generability (C-f):* under the laws, which obtain in the present, the complete present</div>
-<div>    physical state fixes the probability distribution of successors, without indispensable</div>
-<div>    independent future boundary inputs.</div>
-<div>&nbsp;</div>
-<div>    (P4) *Causal inheritance (C-g):* whatever part of history can still affect future physics is</div>
-<div>    instantiated in present physical variables.</div>
-<div>&nbsp;</div>
-<div>    (P5) *Relational descriptive freedom (C-j):* different valid reference frames may describe the</div>
-<div>    same physical history differently.</div>
-<div>&nbsp;</div>
-<div>    (P6) *Emergent classical cosmic time (C-k):* in the general-relativistic regime where the</div>
-<div>    required structure exists, the objective present corresponds to the level sets of a regular</div>
-<div>    cosmological time function.</div>
-<div>&nbsp;</div>
-<div>Commitment (P6) is conditional on the classical spacetime admitting the required structure, and it</div>
-<div>should not be imposed unchanged on a quantum regime in which classical geometry is undefined (§15).</div>
-<div>CTGP’s negative result on density-weighted generation (C-l) constrains every realization: the</div>
-<div>extension must not make different regions become real at rates set by local matter density. Local</div>
-<div>matter, fields, clocks, and stochastic events may behave differently while belonging to one</div>
-<div>underlying generative ordering.</div>
-<div>&nbsp;</div>
-<div>Q12.2 The Criterion</div>
-<div>~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>Write the ontological state at a generative stage σ as Ω_σ = (S_σ, L_σ), with S_σ the complete</div>
-<div>physically instantiated state and L_σ its primitive past-tensed truth profile. A physical extension</div>
-<div>must supply a forward transition law K_{σ,σ′}(S_σ, dS′ de) for σ′ &gt; σ, where e denotes the realized</div>
-<div>event data of the transition.</div>
-<div>&nbsp;</div>
-<div>Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-admissible on a</div>
-<div>specified domain if it has a formulation with the following features.</div>
-<div>&nbsp;</div>
-<div>    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a</div>
-<div>    generative ordering.</div>
-<div>&nbsp;</div>
-<div>    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition</div>
-<div>    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ &lt; σ′ &lt; σ″, with integration over intermediate</div>
-<div>    states and concatenation of event data.</div>
-<div>&nbsp;</div>
-<div>    (A3) *One realized history.* A single realized sample path of events in each branch domain, with</div>
-<div>    the truth profile updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).</div>
-<div>&nbsp;</div>
-<div>    (A4) *No indispensable future input.* No independent future boundary condition is required, in</div>
-<div>    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically</div>
-<div>    equivalent forward formulation exists (compare §11).</div>
-<div>&nbsp;</div>
-<div>    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).</div>
-<div>&nbsp;</div>
-<div>    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations</div>
-<div>    preserve the probabilities and the identities of realized physical events.</div>
-<div>&nbsp;</div>
-<div>    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic</div>
-<div>    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of</div>
-<div>    regular cosmological time.</div>
-<div>&nbsp;</div>
-<div>Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal</div>
-<div>input absent from the complete physical state.</div>
-<div>&nbsp;</div>
-<div>Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-</div>
-<div>gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible</div>
-<div>with quantum physics into a list of precise mathematical obligations.</div>
-<div>&nbsp;</div>
-<div>Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and</div>
-<div>continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of</div>
-<div>§3; (A7) is vacuous on their domain, which contains no classical spacetime.</div>
-<div>&nbsp;</div>
-<div>Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in</div>
-<div>discrete time, composition is the product of one-step kernels; in continuous time it follows from</div>
-<div>the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;</div>
-<div>Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):</div>
-<div>Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □</div>
-<div>&nbsp;</div>
-<div>Q12.3 Three Levels of Compatibility</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim</div>
-<div>in this Part.</div>
-<div>&nbsp;</div>
-<div>Level        | What has been established</div>
-<div>-------------+----------------------------------------------------------------------------</div>
-<div>Conceptual   | No identified logical contradiction under specified assumptions</div>
-<div>Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions</div>
-<div>Physical     | The model reproduces the required observations and survives empirical tests</div>
-<div>&nbsp;</div>
-<div>Table Q3. Three levels of compatibility.</div>
-<div>&nbsp;</div>
-<div>The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It</div>
-<div>does not establish physical compatibility, and a mathematically consistent model can be physically</div>
-<div>inadequate. The results below for the relativistic, temporal, and gravitational directions are of</div>
-<div>three kinds: finite-dimensional theorems that are analogues of the required results, conditional</div>
-<div>propositions, and open targets.</div>
-<div>&nbsp;</div>
-<div>Q12.4 Ontology Versus Implementation</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field</div>
-<div>theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite</div>
-<div>different physical mechanisms. They are therefore candidate realizations to be investigated, not</div>
-<div>components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,</div>
-<div>chosen because every claim about it can be proved.</div>
-<div>&nbsp;</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>Q13. Relativistic Quantum Fields: Realized-History Consistency</div>
-<div>----------------------------------------------------------------------------------------------------</div>
-<div>&nbsp;</div>
-<div>Q13.1 Background Structure</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>The first construction should not quantize gravity. It should assume a fixed classical spacetime (M,</div>
-<div>g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve from</div>
-<div>p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).</div>
-<div>&nbsp;</div>
-<div>The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be</div>
-<div>stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-</div>
-<div>inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and</div>
-<div>strictly increasing along future-directed causal curves; every point p lies at the future end of a</div>
-<div>maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally</div>
-<div>Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are</div>
-<div>closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty</div>
-<div>(Andersson, Galloway &amp; Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,</div>
-<div>two-sided sense, and the paper says so explicitly. The following proposition states exactly when</div>
-<div>they are.</div>
-<div>&nbsp;</div>
-<div>Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be</div>
-<div>nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve</div>
-<div>contains points at which T &gt; a.</div>
-<div>&nbsp;</div>
-<div>Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end</div>
-<div>of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing</div>
-<div>along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,</div>
-<div>so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of</div>
-<div>its points, and extend it to the past to an inextendible causal curve. Because T is strictly</div>
-<div>increasing, T &lt; a along the whole extended curve (were T = a at some point, T would exceed a beyond</div>
-<div>it). The curve never meets S_a, so S_a is not a Cauchy surface. □</div>
-<div>&nbsp;</div>
-<div>In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological</div>
-<div>time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a</div>
-<div>spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and</div>
-<div>level sets beyond that bound are not met by it. In universes containing such black holes, later</div>
-<div>level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve</div>
-<div>that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal</div>
-<div>past contains the entire exterior, so the curve meets every later level set despite its finite</div>
-<div>length (Parts I–IV, §9.4.1). Any CTGP claim that the present is a Cauchy surface should accordingly</div>
-<div>be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy property as the</div>
-<div>general statement.</div>
-<div>&nbsp;</div>
-<div>For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav></body></html>
+<div>Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav></body></html>

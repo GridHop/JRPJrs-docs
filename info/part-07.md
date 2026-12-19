@@ -1,6 +1,36 @@
 # Info
 
-Part 07 of 24 (1,786 words)
+Part 07 of 25 (1,790 words)
+
+1. A precise, non-ambiguous definition of “system”
+
+
+
+For our purposes (and to avoid equivocation), define a system as:
+
+
+
+A bounded set of distinguishable components whose interactions are organized such that the whole
+
+exhibits stable behaviors or properties not attributable to any single component in isolation.
+
+
+
+This definition has five necessary conditions:
+
+
+
+Multiplicity – more than one component
+
+
+
+Distinguishability – components are not identical or interchangeable in role
+
+
+
+Interaction – components causally affect one another
+
+
 
 Organization – interactions are structured, not random
 
@@ -90,9 +120,7 @@ These components:
 
 
 
-perform different functions operate at different timescales fail independently (aphasia ≠ paralysis
-
-≠ amnesia)
+perform different functions operate at different timescales fail independently (aphasia ≠ paralysis ≠ amnesia)
 
 
 
@@ -701,17 +729,3 @@ Society survives by pretending the gap isn’t there—until it matters
 That avoids both extremes:
 
 
-
-naïve scientism (“I’ll only believe what I personally verify” — impossible)
-
-
-
-blind authority worship (“experts said it, therefore I know” — false)
-
-
-
-Calling most everyday “knowledge” operational trust that usually works agrees with the epistemology
-
-of testimony on one point: most of what anyone believes rests on other people’s reports rather than
-
-on personal checks. It parts ways on what to call that. Many accounts of testimony count a reliable

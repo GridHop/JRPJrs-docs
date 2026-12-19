@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 01 of 64 (1,798 words)
+Part 01 of 66 (1,796 words)
 
 COSMIC-TIME GENERATIVE PRESENTISM (CTGP)
 
@@ -20,67 +20,69 @@ ABSTRACT
 
 
 
-Cosmic-Time Generative Presentism (CTGP) proposes a dynamic ontology of spacetime in which reality
+Cosmic-Time Generative Presentism (CTGP) is a presentist ontology of spacetime compatible with
 
-exists only at an advancing present boundary, generated through continuous causal-temporal
+special and general relativity, whose laws and predictions it leaves unchanged. Only the present
 
-progression in which each present state lawfully emerges from immediately preceding states. Earlier
+exists: reality is an advancing present boundary, generated through gapless causal-temporal
 
-states no longer exist as independently real regions of spacetime; their causal consequences persist
+progression in which each present state lawfully arises from immediately preceding states. Earlier
 
-as present matter, fields, and records. Present systems therefore exhibit lawful physical continuity
+states no longer exist as regions of spacetime; their causal consequences persist as present matter,
 
-and may bear transformed structures, causal records, and distributed consequences of earlier states,
+fields, and records. Put simply, an earlier state of the universe, State A, physically, gaplessly,
 
-without preserving those earlier states themselves. Put simply, an earlier state of the universe,
+lawfully, and causally turns into a later state, State B, leaving State A no longer existing. A
 
-State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving
-
-State A no longer existing. Unlike static block-universe interpretations of relativity, CTGP treats
-
-spacetime as a continuously generated structure emerging through causal propagation governed by
-
-physical law. The framework preserves relativistic causal structure while identifying cosmological
-
-time, which in FLRW models is the proper time of the cosmic matter flow, as the natural parameter
-
-governing the progression of physical reality.
+persisting system is wholly present at each stage and has no earlier temporal parts.
 
 
 
-In this model, each present state of the universe arises as the causal continuation of prior states,
+In the emergent geometric regime, CTGP identifies the generative present with the level sets of the
 
-while the past remains accessible only through physical information encoded in present systems —
+cosmological time function, the maximal proper time elapsed since the initial singularity, which in
 
-radiation fields, gravitational structures, and cosmological relics such as the cosmic microwave
-
-background. In the emergent geometric regime, CTGP identifies the generative present with the level
-
-sets of the cosmological time function: the maximal proper time elapsed since the initial
-
-singularity. By a theorem of Andersson, Galloway, and Howard, these level sets are future Cauchy
+FLRW models is the proper time of the cosmic matter flow. These level sets are future Cauchy
 
 surfaces whenever cosmological time is regular, so the present remains globally well defined even
 
-where the flow of matter develops caustics inside collapsed structure. The framework therefore
+where the matter flow develops caustics inside collapsed structures. The identification is an
 
-applies insofar as the actual universe is globally hyperbolic with regular cosmological time.
+interpretive posit rather than a theorem; it applies insofar as the universe is globally hyperbolic
 
-Identifying these level sets with the present is an interpretive posit rather than a theorem, and
+with regular cosmological time, and the present can be located without reference to the future. The
 
-the present can be located from its past alone, without reference to the future. The continuum
+generation parameter σ is a monotone relabeling of cosmological time that introduces no new field
 
-generation parameter σ is a monotone relabeling of cosmological time, which introduces no new field
+and leaves the Einstein equations unchanged. Special relativity’s symmetries select no frame, so the
 
-and can optionally be expressed through a constrained action that leaves the Einstein equations
+present is not derived from them; it is fixed by the cosmological structure of the actual universe,
 
-unchanged.
+while every special-relativistic law and effect, including the relativity of simultaneity for clocks
+
+and frames, holds unchanged.
 
 
 
-The paper then determines which physical realizations of the generation parameter are consistent. A
+Truths about the past are made true not by records but by the present universe’s past-tensed
 
-natural hypothesis — that generation proceeds faster where matter is denser — fails in every class
+(Lucretian) properties. Records are present configurations that can be degraded, erased, copied, or
+
+inaccurate; Lucretian properties can be none of these. They are primitive, non-material aspects of
+
+the present universe, physical in content and acquired only through generation, and each is retained
+
+unchanged at every later stage, so losing a record never changes what happened. A system’s motion
+
+belongs to its present state, while its movement over a span of time is a matter of those past-
+
+tensed properties: the light of Supernova 1987A crossed some 168,000 light-years at a different
+
+place at each stage, moving at each.
+
+
+
+The natural hypothesis that generation proceeds faster where matter is denser fails in every class
 
 of laws analyzed: an exact density-weighted law drives the generation flow out of alignment with
 
@@ -88,73 +90,73 @@ matter within a light-crossing time of any structure, and every stable soft comp
 
 uniform generation rate inside bound structures, suppressing any density-weighted cosmological
 
-effect below one part in 10⁴⁰. Within these classes, the generation rate may vary with cosmic epoch
+effect below one part in 10⁴⁰. The generation rate may therefore vary with cosmic epoch but not
 
-but not across space, and CTGP predicts no intrinsic cosmological axis. We further show that
+across space, and CTGP predicts no intrinsic cosmological axis. Presentist and eternalist readings
 
-presentist and eternalist readings of identical physics are observationally equivalent, so the
+of identical physics are observationally equivalent, so the ontology cannot be verified by
 
-ontology cannot be verified by measurement at fixed physics. It remains empirically exposed:
+measurement at fixed physics. It remains empirically exposed: presentism requires the fundamental
 
-presentism requires the fundamental laws to be generable from the present state, meaning that under
+laws to be generable from the present state, meaning that the present state alone suffices to
 
-them the present state alone suffices to generate its successor, with no dependence on future
+generate its successor, with no dependence on future boundary data and no global consistency
 
-boundary data and no global consistency conditions imposed on the whole of spacetime at once — a
+conditions imposed on the whole of spacetime at once. A confirmed chronology violation,
 
-structural commitment that a confirmed chronology violation, interventionist retrocausal dependence,
+interventionist retrocausal dependence, or an indispensable future boundary condition or global
 
-or an indispensable future boundary condition or global consistency requirement that precludes an
+consistency requirement would refute it; a unique final state that simply results from deterministic
 
-adequate forward-generative account would refute. A unique final state that simply results from
+dynamics would not. Current physics is consistent with this commitment but does not establish it.
 
-deterministic dynamics does not count; only a final condition that must be imposed as an independent
+Because CTGP entails a unique factual past, it requires single-outcome realism in quantum theory,
 
-input to fix earlier states would. Current physics is consistent with that commitment but does not
-
-establish it. Because it entails a unique factual past, CTGP also requires single-outcome realism in
-
-quantum theory, which excludes standard Everettian ontology. CTGP traces the causal, record-forming,
-
-and experiential arrows of time to the direction of generation, relates the thermodynamic arrow to
-
-it without reducing it, answers the principal objections — relativity of simultaneity, Lorentz
-
-invariance, diffeomorphism invariance, strong-curvature foliation, point presentism, the absence of
-
-any intrinsic marker of the present, and underdetermination — and constrains where physically
-
-instantiated processes associated with experience may occur, without claiming to determine the
-
-nature of consciousness.
+which excludes standard Everettian ontology.
 
 
 
-Parts V–X develop the quantum side of the framework. Quantum reference frames (QRFs) permit
+CTGP traces the causal, record-forming, and experiential arrows of time to the direction of
 
-different quantum systems to serve as reference frames, which raises the question of how frame-
+generation, relates the thermodynamic arrow to it without reducing it, and answers the principal
 
-dependent descriptions can represent one objectively realized history. An explicit QRF-covariant,
+objections to relativistic presentism: relativity of simultaneity, Lorentz and diffeomorphism
 
-single-outcome model built from relational GRW-type events and a Lucretian truth profile establishes
+invariance, strong-curvature foliation, point presentism, the absence of any intrinsic marker of the
 
-a frame-independent determinacy criterion, characterizes when different frame descriptions identify
+present, and underdetermination. It locates physically instantiated experience at the present,
 
-the same complete physical state and realized history, and proves covariance of the generative law
+distinguishing what a process instantiates from what a description or simulation of it represents,
 
-and its history probabilities; the present quantum state need not determine the complete past. A
+without assuming in advance which substrates can instantiate experience and without claiming to
 
-compatibility program for relativistic quantum field theory, quantum clocks, and quantum gravity
+explain consciousness.
 
-follows, including conditions for foliation-independent outcome histories and operational no-
 
-signaling for causally local instruments, the energy–momentum cost of Gaussian collapse, a
 
-comparison of formal collapse prescriptions with a local field–pointer coupling, and clock-neutral
+On the quantum side, quantum reference frames (QRFs) let different quantum systems serve as
 
-descriptions of late-record instruments. These results establish a concrete mathematical
+reference frames, raising the question of how frame-dependent descriptions can represent one
 
-compatibility framework, not a completed relativistic theory or an empirical confirmation of CTGP.
+objectively realized history. An explicit QRF-covariant, single-outcome model built from relational
+
+GRW-type events and a Lucretian truth profile establishes a frame-independent determinacy criterion,
+
+characterizes when different frame descriptions identify the same complete physical state and
+
+realized history, and proves covariance of the generative law and its history probabilities; the
+
+present quantum state need not determine the complete past. A compatibility program for relativistic
+
+quantum field theory, quantum clocks, and quantum gravity follows, including conditions for
+
+foliation-independent outcome histories, operational no-signaling for causally local instruments,
+
+the energy–momentum cost of Gaussian collapse, and clock-neutral descriptions of late-record
+
+instruments. These results establish a concrete mathematical compatibility framework, not a
+
+completed relativistic theory or an empirical confirmation of CTGP.
 
 
 
@@ -162,17 +164,17 @@ Keywords: presentism; generative presentism; philosophy of time; general relativ
 
 time function; foliation; causality; initial-value formulation; observational equivalence; cosmic
 
-microwave background; decoherence; quantum foundations; qualia; Lucretianism; quantum reference
+microwave background; decoherence; quantum foundations; qualia; Lucretianism; motion; at-at theory;
 
-frames; perspective-neutral framework; objective collapse; GRW; flash ontology; quantum instruments;
+quantum reference frames; perspective-neutral framework; objective collapse; GRW; flash ontology;
 
-quantum jump processes; single-outcome realism; determinacy; truth preservation; non-supervenience;
+quantum instruments; quantum jump processes; single-outcome realism; determinacy; truth
 
-relativistic quantum field theory; foliation independence; particle detectors; measurement models;
+preservation; non-supervenience; relativistic quantum field theory; foliation independence; particle
 
-Gaussian collapse; no-signaling; collapse energy; temporal quantum reference frames; quantum clocks;
+detectors; measurement models; Gaussian collapse; no-signaling; collapse energy; temporal quantum
 
-quantum gravity; preferred frames
+reference frames; quantum clocks; quantum gravity; preferred frames
 
 
 
@@ -214,15 +216,17 @@ philosophical case: the motivation, the position of CTGP among presentism, etern
 
 growing block, the phenomenological constraint, the comparison with block-universe and growing-block
 
-models, and the five core postulates. Part II (Formal Framework, §§6–10) develops the mathematics:
+models, and the five core postulates, together with what they imply for past-tensed properties,
 
-the generative present as the level sets of cosmological time, the generation parameter and its
+which cannot be copied, and for motion and movement. Part II (Formal Framework, §§6–10) develops the
 
-admissible forms, general relativity as initial-value generation, the ADM decomposition, the action
+mathematics: the generative present as the level sets of cosmological time, the generation parameter
 
-principle and cosmological foliation, and compatibility with quantum theory and with a pre-geometric
+and its admissible forms, general relativity as initial-value generation, the ADM decomposition, the
 
-ontology. Part III (Physical Realization and Empirical Standing, §§11–12) determines which
+action principle and cosmological foliation, and compatibility with quantum theory and with a pre-
+
+geometric ontology. Part III (Physical Realization and Empirical Standing, §§11–12) determines which
 
 generation laws are dynamically admissible and states precisely what observation can and cannot
 
@@ -232,19 +236,19 @@ cosmological observables as causal records, situates CTGP relative to causal set
 
 block models, and collects the formal results. Parts V–X (§§Q1–Q19) develop quantum reference frames
 
-and single-outcome dynamics for the framework: the problem (Part V), the general formalism (Part
+and single-outcome dynamics for the framework: the problem (Part V), the general formalism
 
-VI), a concrete model (Part VII), what CTGP adds beyond QRF covariance (Part VIII), a compatibility
+(Part VI), a concrete model (Part VII), what CTGP adds beyond QRF covariance (Part VIII), a
 
-program for relativistic quantum fields, quantum clocks, and quantum gravity (Part IX), and the
+compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity
 
-scope of the results and open problems (Part X). Appendices A–E contain ADM derivations, causal-
+(Part IX), and the scope of the results and open problems (Part X). Appendices A–E contain ADM
 
-structure theorems, a vulnerability assessment, the extension of CTGP to conscious experience, and a
+derivations, causal-structure theorems, a vulnerability assessment, the extension of CTGP to
 
-worked example (Supernova 1987A); Appendices QA–QC contain frame-relative forms and verification
+conscious experience, and a worked example (Supernova 1987A); Appendices QA–QC contain frame-
 
-scripts for Parts V–X.
+relative forms and verification scripts for Parts V–X.
 
 
 
@@ -337,7 +341,3 @@ requiring fundamental retrocausality or the abandonment of causal ordering. Seve
 of quantum mechanics remain compatible with a causally ordered ontology (§10.1), although CTGP’s
 
 single-outcome requirement excludes standard Everettian ontology, and among quantum-gravity
-
-approaches, causal set theory is a natural companion (§15.2).
-
-

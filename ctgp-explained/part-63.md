@@ -1,471 +1,367 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 63 of 64 (1,796 words)
+Part 63 of 66 (1,797 words)
 
-                Ev = np.where(later, -(np.sign(du) + np.sign(dv)) / 4, 0.0)
+is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
 
-                T[k, l] += w[c:c + 512] @ Ev @ w
+sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
 
-    return T
+therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
 
+causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
 
+propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
 
-def coherent_states(alphas, nc):
+integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
 
-    C = np.zeros((len(alphas), nc), complex)
+the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
 
-    C[:, 0] = np.exp(-np.abs(alphas)**2 / 2)
+state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
 
-    for n in range(1, nc):
+smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
 
-        C[:, n] = C[:, n - 1] * alphas / np.sqrt(n)
 
-    return C
 
+Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
 
+Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
 
-dp, npg = 0.12, 81
+Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
 
-pg = (np.arange(npg) - npg // 2) * dp
+for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
 
+A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
 
+Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴,
 
-def pointer_states(cu, cw, M, sg, chirp):
+σ = 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
 
-    """field vector for each pair of pointer momenta after the coupling U, pointers prepared
+((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
 
-    in Gaussians of widths sg, pre-chirped by exp(i M_kk p_k^2/2) if chirp"""
+and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1,
 
-    P = np.stack([a.ravel() for a in np.meshgrid(pg, pg, indexing='ij')], 1)
+σ = 0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
 
-    amp = np.prod((2 * sg**2 / np.pi)**0.25 * np.exp(-sg**2 * P**2), axis=1)
+scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
 
-    ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
+boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
 
-    alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
+uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
 
-    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
+(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
 
+0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
 
+Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
 
-def chi_pointer(F, n1, n2):
+on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
 
-    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
+same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
 
-    G = F.reshape(npg, npg, -1)
+centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
 
-    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
+momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
 
-    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
+and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
 
-    return np.sum(A.conj() * B) * dp * dp
+σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
 
+and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
 
+with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
 
-def chi_sequential(order, eigs, sg, s):
+In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
 
-    def ms(m, w_):
+smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
 
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
 
-        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
 
-    return run_order(order, eigs, ms)
 
+QC.1 Collapse Networks
 
+~~~~~~~~~~~~~~~~~~~~~~
 
-shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
 
-sg = np.array([0.8, 0.9])
 
-res = {}
+# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
 
-for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
+# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
 
-                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
+# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
 
-    R, E = geometry(pts, dl, scale)
+# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
 
-    M = Mret(pts, dl, scale)
+#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
 
-    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
-
-    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
-
-    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
-
-    r['fol'] = np.abs(T1 - T0[64]).max()
-
-    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
-
-    cu, cw = realize(E)
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    D = np.diag(1 / (4 * sg**2))
-
-    Mo = M - np.diag(np.diag(M))
-
-    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
-
-    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
-
-    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
-
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-    dev = {}
-
-    for chirp in (True, False):
-
-        F = pointer_states(cu, cw, M, sg, chirp)
-
-        C = r['C'] if chirp else r['Cfull']
-
-        dev[chirp] = max(abs(chi_pointer(F, *n)
-
-                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
-
-                         for n in shifts)
-
-        if chirp:
-
-            r['seq'] = max(abs(chi_pointer(F, *n)
-
-                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
-
-                           for n in shifts)
-
-            rho_p = (F.T @ F.conj()) * dp * dp
-
-            rho0 = np.zeros((ncut, ncut), complex)
-
-            rho0[0, 0] = 1
-
-            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
-
-                            cu[1] * qo + cw[1] * po, sg[1])
-
-            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
-
-            r['trace'] = np.trace(rho_p).real
-
-    r['dev'] = dev
-
-    res[name] = r
-
-ov, ow = res['overlap'], res['one-way']
-
-print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
-
-      % (ov['split'], ow['split']))
-
-print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
-
-      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
-
-print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
-
-print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
-
-print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
-
-      % tuple(ov['disc']))
-
-print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
-
-print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
-
-print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
-
-      % (ov['dev'][True], ov['dev'][False]))
-
-print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
-
-      % ov['unread'])
-
-print('       trace %.12f' % ov['trace'])
-
-print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
-
-print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
-
-      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
-
-dC = ov['C'] - ov['Cord']
-
-print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
-
-print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
-
-print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
-
-
-
-Output:
-
-
-
-C1. Random-kick form of the unread Gaussian collapse channel
-
-   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
-
-   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
-
-C2. Energy-momentum cost
-
-   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
-
-   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
-
-   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
-
-       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
-
-C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
-
-   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
-
-   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
-
-                                              1.0   0.59905       0.79757
-
-                                              1.5   0.25833       0.60115
-
-                                              2.0   0.08060       0.40465
-
-                                              2.5   0.01510       0.24325
-
-   (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
-
-       max covariance difference between linear extensions 1.8e-15
-
-   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff 140:
-
-       characteristic function, direct vs closed form: max dev 1.8e-14
-
-       64-cell binned history laws: max difference between linear extensions 4.8e-16,
-
-       normalization error 3.1e-14
-
-   (e) overlapping pair, E(h1, h2) = 1.099141:
-
-       increase of Var(y2) caused by collapse 1: 0.4719185385; E^2/(4 sigma1^2) = 0.4719185385
-
-       binned joint laws for the two orders: total-variation distance 0.0570
-
-       unread channels in the two orders: max difference of the final states 6.8e-15
-
-   (f) 300 non-orderable configurations ordered by centre time in two frames
-
-       (relative rapidity 0.6): laws differ in 234, max covariance difference 0.701
-
-   (g) centre-time order is a linear extension of the causal order in 300 of the 300
-
-       orderable configurations of item (c)
-
-   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = 0.2334, E(h_c1, h_y) = 0.2334,
-
-       E(h_c1, h_c2) = 1.2221, E(h_j, h_y) = 0.0
-
-       cutoff 36: Gaussian c1: change of the target law by a kick at j 1.6e-15,
-
-       by a collapse at j 1.1e-16; target law sums to 1.000000000000
-
-       unsharp Lueders instrument at j (not Weyl-diagonal): change 2.8e-16
-
-       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
-
-       cutoff 44: Gaussian c1: change of the target law by a kick at j 8.9e-16,
-
-       by a collapse at j 1.1e-16; target law sums to 1.000000000000
-
-       unsharp Lueders instrument at j (not Weyl-diagonal): change 1.1e-16
-
-       unsharp Lueders c1 (negative control): change by the kick, largest bin 0.0008100
-
-C4. Gapless pointer realization of the collapses (Proposition 13.31)
-
-   (a) E = Gamma - Gamma^T: max dev 2.2e-16 (overlapping pair), 0.0e+00 (one-way pair)
-
-       overlapping pair: Gamma_12 = -0.060881, Gamma_21 = -1.160022, Gamma_11 = Gamma_22 = -0.500000
-
-       phase of the time-ordered product, two foliations (relative rapidity 0.6):
-
-       max difference 0.0e+00 and 0.0e+00;
-
-       deviation from Gamma, 32 and 64 nodes per axis: 2.8e-02, 9.0e-03 (overlapping),
-
-       1.9e-03, 4.8e-04 (one-way)
-
-   (b) overlapping pair, explicit pointers, characteristic function vs closed form:
-
-       pre-chirped pointers 7.3e-14; without the pre-chirp, full Gamma, 2.0e-13
-
-   (c) unread field channel vs two Gaussian collapse channels: max dev 1.7e-14;
-
-       trace 1.000000000000
-
-   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct
-
-       characteristic functions: max dev 1.8e-13; closed-form covariances: max diff 0.0e+00
-
-       overlapping pair, pointer law minus the law of collapses in centre-time order:
-
-       Var(y1) +0.001144, Var(y2) +0.053727, Cov(y1, y2) +0.000000;
-
-       direct characteristic functions differ by up to 0.0049
-
-
-
-QC.2 Two Ideal Clocks
-
-~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of Proposition 14.5 (Appendix C.2): two ideal clocks, interactions in the
-
-# constraint. Physical states are Psi(t_A, t_B) = U_Delta(t_A) chi(Delta), Delta = t_A - t_B,
-
-# where U_Delta solves i dU/ds = H_Delta(s) U from s0 = -2.5, with
-
-# H_Delta(s) = H_S + sum_{k keyed to A} g_k(s) V_k + sum_{k keyed to B} g_k(s - Delta) V_k.
+# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
 
 import numpy as np
 
-from scipy.linalg import expm
+from scipy.linalg import eigh, schur, expm
+
+from scipy.special import erf
 
 
 
-sx = np.array([[0, 1], [1, 0]], complex)
-
-sy = np.array([[0, -1j], [1j, 0]])
-
-sz = np.diag([1.0, -1.0]).astype(complex)
-
-P1 = np.diag([0.0, 1.0]).astype(complex)
-
-I2 = np.eye(2)
-
-kron = np.kron
+Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
 
 bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
 
 
 
-ds, s0, s1 = 0.01, -2.5, 7.0
+def ladder(nc):
 
-sgrid = s0 + ds * np.arange(int(round((s1 - s0) / ds)) + 1)
-
-mids = sgrid[:-1] + ds / 2
+    return np.diag(np.sqrt(np.arange(1, nc)), 1)
 
 
 
-def pulse(area):
+def modes(nc, m):
 
-    """switching function supported in [0, 1]; its midpoint sum on the grid equals area"""
+    """annihilation operators of m modes, each truncated at nc quanta"""
 
-    g = lambda s: bump((s - 0.5) / 0.5)
+    a1, I = ladder(nc), np.eye(nc)
 
-    norm = np.sum(g(np.arange(0, 1, ds) + ds / 2)) * ds
+    out = []
 
-    return lambda s: area * g(s) / norm
+    for k in range(m):
 
+        A = np.array([[1.0]])
 
+        for j in range(m):
 
-def propagate(Hfun):
+            A = np.kron(A, a1 if j == k else I)
 
-    """U(s) from s0 at every grid point"""
-
-    U = np.eye(4, dtype=complex)
-
-    out = [U]
-
-    for m in mids:
-
-        U = expm(-1j * ds * Hfun(m)) @ U
-
-        out.append(U)
+        out.append(A)
 
     return out
 
 
 
-at = lambda s: int(round((s - s0) / ds))
+def dephase(rho, A, sig):
 
-rng = np.random.default_rng(5)
+    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
 
+    w, V = eigh(A)
 
+    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
 
-def system_state():
-
-    v = rng.normal(size=2) + 1j * rng.normal(size=2)
-
-    return np.kron(v / np.linalg.norm(v), [1, 0])          # record starts in |0>
+    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
 
 
 
-def packets(centres, width, states):
+print('C1. Random-kick form of the unread Gaussian collapse channel')
 
-    """chi(Delta) on a grid of offsets: wave packets in Delta carrying the given states"""
+nc, sig = 24, 0.8
 
-    Ds = np.round(np.arange(-3.0, 3.0 + ds / 2, ds), 10)
+a1, a2 = modes(nc, 2)
 
-    chi = np.zeros((len(Ds), 4), complex)
+q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
 
-    for c, st in zip(centres, states):
+p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
 
-        chi += bump((Ds - c) / width)[:, None] * st[None, :]
+A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
 
-    chi /= np.sqrt(np.sum(np.abs(chi)**2) * ds)
+w, V = eigh(A)
 
-    keep = np.abs(chi).sum(1) > 0
+d = w[:, None] - w[None, :]
 
-    return Ds[keep], chi[keep]
+Mex = np.exp(-d**2 / (8 * sig**2))
 
+dy = 0.01
 
+ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
 
-print('Case 1: one record written by an interaction keyed to clock A')
+kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
 
-HS = kron(0.35 * sz, I2)
+Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
 
-V1 = kron(P1, sx) + 0.6 * kron(sx, I2)
+tq, wq = np.polynomial.hermite.hermgauss(80)
 
-g1 = pulse(np.pi / 2)
+st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
 
-Us = propagate(lambda s: HS + g1(s) * V1)                  # independent of Delta here
+Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
 
-E = kron(I2, P1)                                           # the record reads 1
+Mru = Mru / np.sqrt(np.pi)
 
-Ds, chi = packets([0.3, 1.4], 0.25, [system_state(), system_state()])
+print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
 
-sstar = 1.0
-
-O = lambda c: Us[at(sstar)].conj().T @ E @ Us[at(sstar)] @ c
-
-P_phys = sum(np.vdot(O(c), O(c)).real for c in chi) * ds
+print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
 
 
 
-def P_A(tau):        # integral over t_B = tau - Delta of |E Psi(tau, t_B)|^2
+print('C2. Energy-momentum cost')
 
-    return sum(np.linalg.norm(E @ Us[at(tau)] @ c)**2 for c in chi) * ds
+# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
+
+mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
+
+for nc in (140, 180):
+
+    a = ladder(nc + 8)
+
+    Q = (a + a.T) / np.sqrt(2 * mass * om)
+
+    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
+
+    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
+
+    H, Qt = H[:nc, :nc], Q[:nc, :nc]
+
+    e0, U0 = eigh(H)
+
+    rng = np.random.default_rng(31)
+
+    c = rng.normal(size=8) + 1j * rng.normal(size=8)
+
+    psi = np.zeros(nc, complex)
+
+    psi[:8] = c / np.linalg.norm(c)
+
+    dE = []
+
+    for vec in (U0[:, 0], psi):
+
+        rho = np.outer(vec, vec.conj())
+
+        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
+
+    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
+
+          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
+
+# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
+
+nc, sig = 24, 0.8
+
+Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+
+H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+
+H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+
+av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+
+A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+
+rng = np.random.default_rng(32)
+
+psi = np.zeros(nc * nc, complex)
+
+for n1 in range(3):
+
+    for n2 in range(3):
+
+        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+
+psi /= np.linalg.norm(psi)
+
+vac = np.zeros(nc * nc)
+
+vac[0] = 1
+
+pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
+
+res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
+
+       for v in (vac, psi)]
+
+print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
+
+# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
+
+Nl, mf, sig = 48, 0.6, 0.9
+
+Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
+
+Kl = mf**2 * np.eye(Nl) + Lap
+
+ev, Ev = eigh(Kl)
+
+Om = np.sqrt(ev)
+
+tn, tw = np.polynomial.legendre.leggauss(200)
+
+T0 = 2.5
+
+ts, tw = T0 * tn, T0 * tw
+
+xs = np.arange(Nl)
+
+hx = bump((xs - 24) / 3.0)
+
+avec, bvec = np.zeros(Nl), np.zeros(Nl)
+
+for t, wt in zip(ts, tw):
+
+    ht = bump(t / T0) * hx
+
+    avec += wt * Ev @ (np.cos(Om * t) * (Ev.T @ ht))
+
+    bvec += wt * Ev @ (np.sin(Om * t) / Om * (Ev.T @ ht))
+
+dE_can = (avec @ avec + bvec @ Kl @ bvec) / (8 * sig**2)
+
+ks = 2 * np.pi * np.arange(Nl) / Nl
+
+wk = np.sqrt(mf**2 + (2 * np.sin(ks / 2))**2)
+
+ht_hat = np.array([np.sum(tw * bump(ts / T0) * np.exp(1j * wk[j] * ts)) for j in range(Nl)])
+
+hx_hat = np.array([np.sum(hx * np.exp(-1j * ks[j] * xs)) for j in range(Nl)])
+
+dE_mode = np.sum(np.abs(ht_hat * hx_hat)**2) / (8 * sig**2 * Nl)
+
+print('   (c) lattice: canonical %.12f, Fourier formula %.12f, relative diff. %.1e'
+
+      % (dE_can, dE_mode, abs(dE_can - dE_mode) / dE_can))
+
+# (d) Delta P^mu transforms as a four-vector (continuum, 1+1 dimensions, mass 1)
+
+mf, sig = 1.0, 0.9
 
 
 
-def P_B(taup):       # integral over t_A = taup + Delta of |E Psi(t_A, taup)|^2
+def hfun(t, x):
 
-    return sum(np.linalg.norm(E @ Us[at(taup + D)] @ c)**2 for D, c in zip(Ds, chi)) * ds
+    return bump(t / 1.2) * bump((x - 0.3 - 0.4 * t) / 1.5) * (1 + 0.4 * x)
 
 
 
-print('   offsets Delta in [%.2f, %.2f]; interaction in A-time [0, 1]' % (Ds.min(), Ds.max()))
+def dP(hf, tmax, xmax, n):
 
-print('   P_phys = %.12f   P_A(2.0) = %.12f   P_A(4.0) = %.12f' % (P_phys, P_A(2.0), P_A(4.0)))
+    """(1/(4 sig^2)) int dk/(2 pi 2 omega) k^mu |h^(omega_k, k)|^2 by quadrature"""
 
-print('   P_B(%.2f) = %.12f   P_B(3.0) = %.12f' % (1 - Ds.min(), P_B(1 - Ds.min()), P_B(3.0)))
+    tt, xx = np.linspace(-tmax, tmax, n), np.linspace(-xmax, xmax, n)
+
+    TT, XX = np.meshgrid(tt, xx, indexing='ij')
+
+    kg = np.linspace(-80, 80, 8001)
+
+    omk = np.sqrt(mf**2 + kg**2)
+
+    Et, Ex = np.exp(1j * np.outer(omk, tt)), np.exp(-1j * np.outer(kg, xx))
+
+    hh = np.sum((Et @ hf(TT, XX)) * Ex, axis=1) * (tt[1] - tt[0]) * (xx[1] - xx[0])
+
+    wgt = np.abs(hh)**2 / (4 * np.pi * omk) * (kg[1] - kg[0]) / (4 * sig**2)
+
+    return np.array([np.sum(wgt * omk), np.sum(wgt * kg)])
+
+
+
+eta = 0.5
+
+L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
+
+Li = np.linalg.inv(L)
+
+P0 = dP(hfun, 1.25, 2.4, 500)
+
+P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
+
+        3.2, 3.6, 900)
+
+print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
+
+      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))

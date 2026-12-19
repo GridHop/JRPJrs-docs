@@ -1,481 +1,427 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 52 of 64 (1,787 words)
+Part 52 of 66 (1,788 words)
 
-                                             | overlapping descriptions (Def. 14.3), proved for
+    physically real adds structure that the invariant theory cannot detect. That may be acceptable
 
-                                             | late-record instruments with ideal clocks (Prop.
+    as empirically inaccessible ontology, the interpretive case of §14.6, but it requires a
 
-                                             | 14.5); imperfect clocks open (Conj. 14.4).
-
-
-
-Quantum gravity?                             | Generative order distinguished from classical cosmic
-
-                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
-
-                                             | problems G1–G3 (§15).
+    principled defense.
 
 
 
-Table Q5. The open questions and where they are answered.
+    (G2) *A finite quantum-geometry model.* Take finitely many geometric configurations q, a
+
+    physical state Σ_q c_q |q⟩, and an instrument representing geometry-related events. Prove that
+
+    each update maps physical states to physical states, that outcome probabilities are gauge-
+
+    invariant, that the law generates one realized history without a future boundary condition, and
+
+    that the history measure is consistent under admissible changes of description. Such a model
+
+    would be a controlled finite analogue, not compatibility with an established theory of quantum
+
+    gravity.
+
+
+
+    (G3) *Two semiclassical branches.* Take a state concentrated on two classical geometries whose
+
+    cosmological-time functions T_1 and T_2 differ, without assuming that any cosmological time
+
+    exists on the superposition. Ask whether one branch-independent ordering of events can be
+
+    defined that reduces in each branch i to F_i(T_i), with F_i increasing, wherever T_i is regular.
+
+    The possible outcomes are that a common ordering exists, that it exists only approximately, that
+
+    an additional physical clock or reference field such as Brown–Kuchař dust is needed, or that the
+
+    construction fails. A failure would be informative, since it would identify a genuine
+
+    incompatibility between a particular formulation of CTGP and a particular model of quantum
+
+    geometry.
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-Q19. Conclusion
+Q16. Roadmap
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-The present world is represented here by a perspective-neutral quantum state together with a
+Stage                           | Goal and deliverable            | Status in this preprint
 
-Lucretian truth profile drawn from an exactly specified space of admissible histories. The
+--------------------------------+---------------------------------+---------------------------------
 
-generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
+1. Formal specification         | Definitions, conditions,        | Done for the finite domain
 
-relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
+                                | exclusions; L and S related     | (Parts VI–VIII, §12)
 
-probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
-
-reductions of the neutral state, and two descriptions describe one complete state exactly when they
-
-lie in one description orbit. The interpretive thesis that such an orbit is one realized world with
-
-one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
+                                | precisely                       |
 
 
 
-The truth profile does work that the quantum state cannot do. With finite-width collapse, any
+2. Relativistic toy model       | Regulated single-outcome model  | Discrete analogues (Thm 13.4,
 
-present state can be reached along any sequence of events from a suitable initial state, so nothing
+                                | on a fixed background:          | Prop. 13.7); free-field
 
-in the present physical state settles what happened; what settles it is what the present world has
+                                | normalization, history          | detectors (Thm 13.9); fixed-
 
-been. That is the Lucretian thesis, given an exact form. The same results separate what is true
+                                | consistency, covariance         | region Gaussian collapse (Cor.
 
-about the past from what can be recovered about it and from what still influences the future: the
+                                |                                 | 13.14) and its energy cost
 
-past is definite, it may be unrecoverable, and it acts on the future only through the present.
+                                |                                 | (Prop. 13.16); Poisson
 
+                                |                                 | locations, conditional (Thm
 
+                                |                                 | 13.21); obstructions to full
 
-Beyond the finite model, the same structure points to a definite program. The distinction that
+                                |                                 | covariance (Props 13.22–13.24);
 
-matters most is between agreement about states and agreement about realized histories: theories can
+                                |                                 | candidate cosmic-time completion
 
-agree on every density operator and still disagree about what happened, so single-outcome
+                                |                                 | and its gapless-pointer variant
 
-compatibility with relativity must be proved at the level of histories. For causally local
-
-instruments in finite models it holds, and the choice of generative foliation is then empirically
-
-invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
-
-a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
-
-configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
-
-of regions and to collapses at Poisson-distributed locations on every causally orderable
-
-configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
-
-large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
-
-point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
-
-structure consistently, as a candidate extension, but only by giving the generative order a
-
-dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
-
-by a gapless pointer coupled to the field removes the need to order the collapses, although
-
-cosmological time still fixes their smearings and the definite pointer readings must still be
-
-postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
-
-Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
-
-may repeat readings, temporally delocalize events, and assign different clock-relative orderings
-
-without changing the identity of the underlying realized events; and for two ideal clocks with the
-
-interventions inside the constraint, late-record events are clock-neutral even when the order of the
-
-interactions that write them is superposed, and that superposition has observable consequences for
-
-offset-coherent measurements. Deriving a definite generative order from clock-neutral data, treating
-
-realistic clocks, and carrying generation into quantum gravity remain open.
+                                |                                 | (§13.11), not adopted
 
 
 
-The law generates the history, and the truth profile records it. Frames describe the result
+3. Temporal QRFs                | Clock reductions from a neutral | Distinctions and Prop. 14.2;
 
-differently, but they never disagree about what happened.
+                                | description; event identity     | late-record instruments with
+
+                                | across clock changes            | ideal clocks (Prop. 14.5);
+
+                                |                                 | Conjecture 14.4 open
+
+
+
+4. Interacting, curved quantum  | Interactions, regularization,   | Sufficient condition (Thm
+
+field theory                    | continuum limits, curved        | 13.17); probe test (Target
+
+                                | backgrounds                     | 13.19) open
+
+
+
+5. Quantum geometry             | Constrained or pre-geometric    | Test problems G1–G3 (§15.5);
+
+                                | model; event ontology;          | open
+
+                                | semiclassical limit             |
+
+
+
+Table Q4. A staged program, with the status of each stage.
+
+
+
+Each stage should be independently publishable if it yields a substantive result. Failure at a stage
+
+would also be informative: it would identify either a needed refinement of CTGP or a genuine
+
+incompatibility, rather than leaving the question open. CTGP does not need to abandon its continuous
+
+global generation, its rejection of density-weighted generation, or its unique factual past to
+
+pursue this program. It does need to keep a clear line between its foundational ontology and any
+
+particular quantum implementation.
+
+
+
+====================================================================================================
+
+PART X. Results and Outlook
+
+====================================================================================================
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-References
+Q17. Scope, Results, and Open Problems
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
+Q17.1 What Kind of Result This Is
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
 
-    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
+The preprint establishes an existence result, conditional on the CTGP interpretation: at least one
 
-    59, 353–389.
+well-defined model, within an explicitly specified class, has a structure that jointly satisfies the
 
+formal counterparts of CTGP’s quantum commitments. The mathematics establishes the structure;
 
+reading that structure as one realized present grounded in primitive past-tensed properties is
 
-Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
+CTGP’s interpretation (Ontological Reading 4.3, Thesis 5.10, §5.7), and mathematical consistency is
 
-    Quantum Gravity, 15, 309–322.
+not metaphysical vindication. It does not establish general compatibility, which would require
 
+showing that every physically admissible QRF theory can accommodate those commitments. It does not
 
+establish physical adequacy, which would require reproducing the relevant features of established
 
-Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
+quantum physics, including relativistic quantum field theory, and of general relativity. Existence
 
-    causal nonseparability. New Journal of Physics, 17, 102001.
+results of this kind are a standard and useful form of progress: they show that a set of commitments
 
+is consistent and provide a concrete object on which objections can be tested. In the terms of Table
 
+3, the finite model establishes mathematical compatibility on its own domain. Part IX establishes
 
-Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
+finite-dimensional analogues of the relativistic and temporal results it requires, and states the
 
-    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
+rest as targets.
 
 
 
-Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
+Q17.2 Established
 
-    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
+~~~~~~~~~~~~~~~~~
 
-    qc/0405109)
 
 
+Within the class of models of Part VI (finite symmetry group, regular representations, invariant
 
-Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
+unitary-plus-instrument dynamics) and its continuous-time form (§9), and in the explicit instance of
 
-    Reviews in Relativity, 7, 10.
+Part VII:
 
 
 
-Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
+    (1) Two frame descriptions describe one complete state iff they satisfy Criterion 5.5, iff they
 
-    k-essence. Journal of High Energy Physics, 2017(08), 040.
+    lie in one description orbit; the orbits partition the frame descriptions (Theorem 5.6,
 
+    Proposition 5.8). Ontological identity of the represented world is the further interpretive
 
+    Thesis 5.10.
 
-Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
 
-    quantum information. Reviews of Modern Physics, 79, 555–609.
 
+    (2) Admissible truth profiles are characterized exactly (Theorem 4.8).
 
 
-Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
 
-    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
+    (3) State correspondence does not settle identity of history (Proposition 5.9); for invertible
 
+    laws, every present ray is reachable along every finite event sequence from a suitably chosen
 
+    initial ray (Proposition 4.12).
 
-Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
 
-    reference frames. arXiv:2603.08845.
 
+    (4) Determinacy is frame-independent, with a three-tier criterion in which primitive events,
 
+    distinguished from sharp values, carry single-outcome realism (Definition 5.1, Propositions 4.4
 
-Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
+    and 5.2).
 
 
 
-Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
+    (5) Valid frame changes intertwine the generative law: the measure over histories, the
 
-    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
+    conditional independence of future from past given the present, and the truth of every
 
-    Unspeakable in Quantum Mechanics.
+    determinate proposition are frame-invariant and preserved by generation (Theorems 5.12 and 5.16,
 
+    Corollary 5.14). Laws that merely look alike in different frames do not describe one world
 
+    (Corollary 5.13).
 
-Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
 
 
+    (6) Ontological identity, physical equivalence, and observational indistinguishability are
 
-Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
+    distinct relations, ordered by strict implication (Proposition 5.19).
 
-    Communications in Mathematical Physics, 243(3), 461–470.
 
 
+    (7) L is generated, admissible, not reducible to S, accurate, frame-covariant, and dynamically
 
-Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
+    idle (Theorem 5.20).
 
-    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
 
 
+    (8) The model has a continuous-time form, with histories as marked point processes, for which
 
-Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
+    admissibility, reconstruction, dynamical idleness, cross-frame correspondence, and truth
 
+    preservation are proved (Propositions 9.2–9.9, Theorems 9.7 and 9.10); the identification of its
 
+    time parameter with cosmic time is stated as a postulate (§9.4).
 
-Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
 
-    Physical Review, 85, 166–179; 180–193.
 
+    (9) Within the class, generative order is shared by all frames, the law is generable, the future
 
+    is open, and there are no relative facts (§10).
 
-Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
 
-    Review Letters, 59(5), 521–524.
 
+    (10) The truth profile is formally interchangeable with the event history (Proposition 5.21);
 
+    its independent role is ontological, as the present ground for past-tense truths required by
 
-Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
+    CTGP’s truthmaker principle, and the choice between this reading and an eternalist flash
 
-    apparatus. Physical Review D, 103, 025017.
+    ontology rests on CTGP’s independent arguments (§5.7).
 
 
 
-Bourne, C. (2006). A Future for Presentism. Oxford University Press.
+    (11) CTGP’s commitments exclude models that are otherwise QRF-covariant (Table 2); in
 
+    particular, a QRF-covariant law that depends on past facts not carried by the present state is
 
+    not generable (Proposition 11.4), whereas conditioning on a future event has an equivalent
 
-Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
+    forward formulation and is not by itself a failure of generability (Proposition 11.1, Example
 
-    Press.
+    11.2). Within the perspective-neutral construction, events that carry physical states to
 
+    physical states require collapse operators whose action on physical states agrees with that of
 
+    invariant, relational operators; this does not single out the particular flash ontology used
 
-Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
+    here (§7.4).
 
-    Letters, 66, 260–263.
 
 
+    (12) The finite model is CTGP-admissible on its domain under the proposed criterion of
 
-Broad, C. D. (1923). Scientific Thought. Routledge.
+    Definition 12.1 (Proposition 12.2).
 
 
 
-Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
+    (13) The level sets of regular cosmological time are future Cauchy surfaces, and a level set is
 
-    University Press.
+    a Cauchy surface exactly when every future-inextendible causal curve passes beyond it
 
+    (Proposition 13.1).
 
 
-Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
 
-    gravity. Physical Review D, 51, 5600–5629.
+    (14) Agreement of density operators on every hypersurface does not fix the probabilities of
 
+    realized histories (Proposition 13.2). For causally local instruments on a finite causal order,
 
+    realized-history probabilities are foliation-independent and outcome marginals do not depend on
 
-Callender, C. (2017). What Makes Time Special? Oxford University Press.
+    instruments outside the designated predecessor set, so within such finite models the choice of
 
+    generative foliation is empirically invisible (Theorem 13.4, Corollary 13.5); the result extends
 
+    to countably many events with finite pasts (Proposition 13.7), and identifying the predecessor
 
-Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
+    set with the relativistic causal past requires the further assumptions (E1)–(E6).
 
-    Wesley.
 
 
+    (15) For finite networks of gapless detectors on a free relativistic field, realized-history
 
-Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
+    probabilities are foliation-independent, detector statistics are given explicitly, and there is
 
+    no operational signaling between causally separated regions, including in Sorkin’s three-region
 
+    configuration (Theorem 13.9). Localizing the Kraus operators of an operation does not by itself
 
-Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
+    secure this (Example 13.10).
 
-    localisability of events in the presence of gravitating quantum systems. Nature Communications,
 
-    11, 2672.
 
+    (16) The same conclusions hold for every finite, causally orderable network of Weyl-diagonal
 
+    instruments on a free field (Theorem 13.13). Gaussian collapse of a smeared field is Weyl-
 
-Chalmers, D. J. (1996). The Conscious Mind. Oxford University Press.
+    diagonal (Proposition 13.12), which yields a regulated spontaneous-collapse network with
 
+    foliation-independent histories and no signaling between causally separated regions
 
+    (Corollary 13.14), subject to the limitations (L1)–(L4).
 
-Chamseddine, A. H., & Mukhanov, V. (2013). Mimetic dark matter. Journal of High Energy Physics,
 
-    2013(11), 135.
 
+    (17) Generative succession, clock readings, and clock-conditional descriptions are distinct;
 
+    with an external generative order, imperfect clocks can repeat readings, delocalize events, and
 
-Chiribella, G., D’Ariano, G. M., Perinotti, P., & Valiron, B. (2013). Quantum computations without
+    invert their recorded order without affecting event identity or probability (Proposition 14.2).
 
-    definite causal structure. Physical Review A, 88, 022318.
 
 
+    (18) The unread Gaussian collapse channel is a Gaussian mixture of unitary kicks. Position
 
-Christodoulou, D. (2009). The Formation of Black Holes in General Relativity. European Mathematical
+    collapse of a particle injects exactly ħ²/(8mσ²), whatever the potential, and Gaussian collapse
 
-    Society.
+    of a smeared free field in 3 + 1 dimensions injects a state-independent, future-timelike
 
+    energy–momentum equal to that of the classical solution Eh divided by 4σ². On a curved
 
+    background it changes the renormalized stress–energy of a Hadamard state by the classical
 
-Colladay, D., & Kostelecký, V. A. (1998). Lorentz-violating extension of the standard model.
+    stress–energy of Eh divided by 4σ² (Propositions 13.15 and 13.16).
 
-    Physical Review D, 58, 116002.
 
 
+    (19) If the operations performed between a tested operation and the targets preserve an algebra
 
-Craig, W. L. (2001). Time and the Metaphysics of Relativity. Kluwer Academic Publishers.
+    on which the tested operation acts trivially, the tested operation cannot signal to the targets,
 
+    whatever the field theory; microcausality supplies only the second condition (Theorem 13.17,
 
+    Corollary 13.18).
 
-Crisp, T. M. (2007). Presentism and the grounding objection. Noûs, 41, 90–109.
 
 
+    (20) For Gaussian collapses at Poisson-distributed locations with a covariant law, histories are
 
-Dafermos, M., & Luk, J. (2025). The interior of dynamical vacuum black holes I: The C⁰-stability of
+    foliation-independent and non-signaling conditionally on causally orderable configurations,
 
-    the Kerr Cauchy horizon. Annals of Mathematics, 202, 309–630.
+    which is not yet an unconditional collapse law (Theorem 13.21). Orderability fails in large
 
+    volumes, the order of interfering collapses then matters physically, and no Lorentz-invariant
 
+    law for point-centered smearings exists (Propositions 13.22–13.24). Covariant repairs require
 
-Dalibard, J., Castin, Y., & Mølmer, K. (1992). Wave-function approach to dissipative processes in
+    additional structure at each event, and those that use cosmological time would give the
 
-    quantum optics. Physical Review Letters, 68, 580–583.
+    generative order a dynamical role (Remark 13.25).
 
 
 
-Davies, E. B., & Lewis, J. T. (1970). An operational approach to quantum probability. Communications
+    (21) For two ideal clocks with the interventions in the constraint, a family of late-record
 
-    in Mathematical Physics, 17, 239–260.
+    projective instruments has clock-neutral identities, probabilities, and instruments, which
 
+    intertwine with both reductions, while temporal localization differs between the clocks. When
 
+    the order of interactions depends on the clock offset, an offset-coherent observable exhibits
 
-de la Hamette, A.-C., & Galley, T. D. (2020). Quantum reference frames for general symmetry groups.
+    interference between the orders (Proposition 14.5).
 
-    Quantum, 4, 367.
 
 
+    (22) A candidate extension, not adopted, in which cosmological time fixes the smearing and the
 
-de Ramón, J., Papageorgiou, M., & Martín-Martínez, E. (2021). Relativistic causality in particle
+    order of collapses, is complete and normalized on every domain of finite four-volume, and on
 
-    detector models: Faster-than-light signalling and “impossible measurements”. Physical Review D,
+    infinite histories when cosmological-time slabs have finite volume; it can be generated forward
 
-    103, 085002.
+    along cosmological time in its free-field representation and admits no signaling between
 
+    causally separated regions for the operations it covers. It agrees with the causal-order
 
-
-Dehaene, S. (2014). Consciousness and the Brain. Viking.
-
-
-
-Deng, N. (2013). The block universe: A metaphysical analysis. In R. Ciuni et al. (Eds.), New Papers
-
-    on the Present. Philosophia Verlag.
-
-
-
-Dieks, D. (Ed.). (2006). The Ontology of Spacetime. Elsevier.
-
-
-
-Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
-
-    Bulletin de la Société Mathématique de France, 85, 431–458.
-
-
-
-Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
-
-    World Scientific.
-
-
-
-Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
-
-    Physical Review A, 60, 2729–2736.
-
-
-
-Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
-
-    relativistic? Proceedings of the Royal Society A, 470, 20130699.
-
-
-
-Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
-
-    148, 443–468.
-
-
-
-Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
-
-    der Wissenschaften.
-
-
-
-Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
-
-    New York Academy of Sciences, 1326, 26–41.
-
-
-
-Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
-
-    University Press.
-
-
-
-Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
-
-    International Journal of Theoretical Physics, 49, 988–1003.
-
-
-
-Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
-
-    cosmic microwave background. Physical Review D, 78, 083012.
-
-
-
-Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
-
-    29, 454–462.
-
-
-
-Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
-
-    Mathematical Physics, 378, 851–889.
-
-
-
-Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
-
-    11, 127–138.
-
-
-
-Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
-
-    219–225.
-
-
-
-Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
-
-
-
-Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
-
-    systems. Physical Review D, 34(2), 470–491.
-
-
-
-Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
-
-    physical laws in quantum reference frames. Nature Communications, 10, 494.
-
-
+    dynamics wherever that is defined in the flat local model. It injects energy at rest in the

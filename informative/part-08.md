@@ -30,9 +30,9 @@ V² + D² ≤ 1.
 This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.
 It also explains why maintaining coherence becomes difficult when many environmental degrees of freedom are involved.
 Suppose the environmental state factors into N components and each component acquires a tiny amount of information distinguishing the alternatives. The total overlap is
-⟨e_BA|e_AB⟩ = ∏ₖ ⟨eₖ,BA|eₖ,AB⟩.
+⟨e_BA|e_AB⟩ = ∏_k ⟨e_{k,BA}|e_{k,AB}⟩.
 If each factor is approximately 1 − ε, then
-⟨e_BA|e_AB⟩ ≈ (1 − ε)ᴺ ≈ e^(−Nε).
+⟨e_BA|e_AB⟩ ≈ (1 − ε)^N ≈ e^(−Nε).
 Take ε = 10⁻⁶ and N = 10⁸. Then
 e^(−Nε) = e^(−100) ≈ 3.7 × 10⁻⁴⁴.
 Each environmental component carries very little distinguishing information, yet the combined effect almost completely suppresses interference.
@@ -61,13 +61,13 @@ These are significant developments, but “device-independent” doesn’t mean 
 Nor does a violation of a causal inequality automatically mean that fundamental spacetime itself has no definite causal structure. It means the observed correlations are incompatible with the relevant class of causally ordered models under the test’s assumptions.
 The next distinction is probably the most important one for the original question.
 In an ordinary laboratory quantum switch, the physical apparatus exists in a spacetime with an ordinary causal structure. The photon’s route can be coherently controlled so that it encounters the devices in different orders, but the apparatus itself doesn’t require spacetime to lose its causal ordering.
-For example, imagine two possible routes. Along one route the photon encounters A at an earlier time t₁ and B at a later time t₂. Along the other route it encounters B at t₁ and A at t₂.
+For example, imagine two possible routes. Along one route the photon encounters A at an earlier time t_1 and B at a later time t_2. Along the other route it encounters B at t_1 and A at t_2.
 The target operations are therefore associated with different spacetime regions depending on the route.
 We can represent the alternatives schematically as
-Route 1: A(t₁) → B(t₂)
-Route 2: B(t₁) → A(t₂),
+Route 1: A(t_1) → B(t_2)
+Route 2: B(t_1) → A(t_2),
 with
-t₁ < t₂.
+t_1 < t_2.
 The coherent quantum process doesn’t simply choose one route randomly. Both alternatives contribute to the quantum state, and their relative phase can affect measurement probabilities.
 Nevertheless, the individual time-localized interactions can be described within an ordinary spacetime causal structure.
 This is closely related to a result by Vilasini and Renner, published in Physical Review Letters in 2024. They showed, under their assumptions about relativistic causality and realizations in classical background spacetime, that indefinite-order processes require systems that are not localized in spacetime in the ordinary way. They also showed that such realizations admit a finer-grained description with a definite, acyclic causal order.

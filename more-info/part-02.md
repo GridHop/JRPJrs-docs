@@ -1,6 +1,6 @@
 # More Info
 
-Part 02 of 6 (1,789 words)
+Part 02 of 6 (1,790 words)
 
 • Structurally unknowable: the necessary information can never reach the relevant observer or
 
@@ -64,9 +64,9 @@ invariants, and that support prediction and intervention.
 
 On this view, knowing is not the possession of a complete picture of reality. It is the possession
 
-of a representation whose content has been sufficiently confirmed and that participates successfully
+of a representation whose content has been sufficiently confirmed and that functions successfully in
 
-in reality-directed loops of inference, prediction, and action. Science is accordingly less like
+reality-directed loops of inference, prediction, and action. Science is accordingly less like
 
 collecting photographs of the world and more like building increasingly effective interfaces with
 
@@ -380,11 +380,13 @@ Several distinctions follow. Predictability and causation are separable: somethi
 
 determined without being predictable by any observer, and something can be highly predictable
 
-without the predictor being its cause. Likewise, a determinate outcome is not the same as a
+without the predictor being its cause. Likewise, a determinate outcome is not the same as a pre-
 
-pre-existing outcome. An event at t₂ may not exist at t₁, exist at t₂, and leave consequences at t₃,
+existing outcome. An event at t_2 may not exist at t_1, exist at t_2, and leave consequences at t_3,
 
-without anything at t₁, including the universe itself, possessing a completed representation of t₂.
+without anything at t_1, including the universe itself, possessing a completed representation of
+
+t_2.
 
 
 

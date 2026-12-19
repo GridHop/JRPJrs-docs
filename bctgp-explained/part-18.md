@@ -1,359 +1,337 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 70 (1,789 words)
+Part 18 of 73 (1,786 words)
 
-may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
+advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
 
-coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
+admit many-fingered time: different choices of lapse and shift foliate the same spacetime
 
-generative structure, not as a law that held unmodified from the initial singularity. This alignment
+differently while describing identical physics. What selects one foliation among these is
 
-places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
+cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
 
-emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
+constitutive argument therefore answers why there is a cosmic present; cosmological time answers
 
-without committing CTGP to any one of them.
+which one it is. Presenting either as discharging both burdens would overstate the case.
 
 
 
-The following table formalizes the domain of validity for each ontological level and its associated
+The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
 
-formal machinery within CTGP. The column “Formal Domain” specifies where each description applies;
+CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
 
-the column “Status” specifies the ontological category per Postulate 5.
+unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
 
+and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
 
+no time function of the required kind exists on them. The solution space of GR is a space of
 
-Level                  | Description             | Status (per Postulate   | Formal domain
+mathematical objects, most of which are not realized. What CTGP holds is that physically realized
 
-                       |                         | 5)                      |
+spacetime — the actual history generated in each branch domain — possesses such a present, and that
 
------------------------+-------------------------+-------------------------+------------------------
+the solutions lacking one are for that reason not candidate histories.
 
-σ-generation law       | Primitive generative    | Fundamental             | All regimes (pre-
 
-                       | ordering parameter      |                         | geometric and emergent)
 
+The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
 
+ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
 
-Causal ordering        | Partial order on        | Fundamental-emergent    | All regimes; light-cone
+spacetime structure rather than a feature added to a spacetime already given. A solution with closed
 
-                       | generative stages       | hybrid                  | representation valid
+timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
 
-                       |                         |                         | only post-emergence
+sequence of generative stages could produce, since producing it would require an event to be among
 
+the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
 
+drawn around the theory to protect it; it is what the theory says about which geometries can be
 
-General Relativity     | Effective classical     | Effective (α(ρ) → 1)    | Emergent geometric
+real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
 
-(GR)                   | spacetime dynamics      |                         | regime only (ρ ≪ ρ_P)
+also uses the requirement that each stage suffice for its successors and the ordering by regular
 
+cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
 
+requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
 
-QFT                    | Relativistic quantum    | Effective               | Emergent geometric
+(§13).
 
-                       | field dynamics          |                         | regime only
 
 
+This also disposes of a question sometimes raised as though it bore on the matter: whether current
 
-Thermodynamics         | Statistical             | Emergent                | After sufficient
+physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
 
-                       | regularities from       |                         | decoherence and coarse-
+next, and whether such absolute stasis has been shown impossible. Neither has been established, and
 
-                       | coarse-graining         |                         | graining
+neither needs to be. An absence of known examples together with an absence of a proof of
 
+impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
 
+in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
 
-The asymmetry in the “Formal Domain” column is the central structural claim of §10.2: σ-ordering is
+not to be regenerated, and nothing that persists is exempt from generation. An unchanging
 
-present and active at all stages, while every other level of law acquires its formal machinery only
+configuration is one whose successively generated states are qualitatively identical, not one
 
-after the conditions for that level have been realized. GR is therefore never retroactively applied
+standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
 
-to the pre-geometric regime, and the σ-constraint is never suspended in the emergent regime. This
+a describable condition within it.
 
-table instantiates Postulate 5 mathematically: σ is the only structure whose domain of validity is
 
-unrestricted.
 
-
-
-10.3 Pre-Geometric Ontology
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP posits that the deepest layer of reality consists not of spacetime geometry but of lawful
-
-generative ordering, of which classical spacetime geometry is an effective continuum approximation.
-
-The principles that govern this relationship are stated below and in §10.4.
-
-
-
-Emergent Metric Principle: The Lorentzian metric g_{μν} is not fundamental but emerges as an
-
-effective low-energy description of underlying generative and causal relations. Diffeomorphism
-
-invariance is correspondingly an emergent symmetry of the continuum limit rather than a primitive
-
-feature of pre-geometric reality. The continuum action of CTGP (§9.1), which contains √(−g) d⁴x,
-
-should therefore be interpreted as an effective low-energy action valid after the emergence of
-
-classical geometry, not as a fundamental statement about pre-geometric structure.
-
-
-
-Causal Reconstruction Principle: Effective spacetime geometry is reconstructed from underlying
-
-causal relations and generative ordering. This principle connects naturally to the
-
-Hawking–King–McCarthy and Malament reconstruction results already cited in §6.2, which establish
-
-that causal ordering determines conformal metric structure. CTGP’s pre-geometric ontology
-
-strengthens these results from a mathematical convenience into an ontological commitment: geometry
-
-is not prior to causality but is derived from it. The generative ordering therefore takes
-
-ontological precedence: generative ordering → causal structure → emergent metric, not the reverse.
-
-
-
-Fundamental Ontological Hierarchy: The following chain specifies the direction of ontological
-
-priority in CTGP. Each arrow denotes “grounds” or “gives rise to”, never the reverse:
-
-
-
-        σ (primitive generative ordering)  →  causal partial order  →  conformal geometry  →  full Lorentzian metric  →  GR dynamics (effective)  →  QFT (effective)  →  thermodynamic regularities (emergent)
-
-
-
-Each step in this chain has associated formal conditions for when the transition becomes valid. The
-
-step from causal partial order to conformal geometry corresponds to the large-N limit of causal-set
-
-theory. The step from conformal geometry to full metric requires specifying a volume element (in
-
-causal-set theory, this is supplied by the counting measure). The step from full metric to GR
-
-dynamics requires the α(ρ) suppression factor of §9.2 to reach the value α → 1, which occurs as
-
-ρ/ρ_P → 0. No step in this chain runs in the reverse direction within CTGP; the hierarchy is
-
-strictly one-directional. This provides the formal grounding for the claim that GR cannot be
-
-“applied at the Planck epoch”: GR appears only at the end of the chain, where all prior steps have
-
-been completed.
-
-
-
-Effective Law Emergence Principle: Stable regularities emerge when the generated present acquires
-
-sufficient physical structure to support reproducible signal propagation and dynamical constraints.
-
-This links directly to the signal-based epistemological dimension of CTGP: the observability of
-
-physical laws is itself signal-dependent. Effective laws become epistemically accessible only when
-
-the universe supports the propagation and persistence of the signals required to reveal those
-
-regularities. Physical structure and epistemic accessibility therefore co-emerge at the same
-
-threshold.
-
-
-
-10.4 Pre-Geometric Consistency Principles
+9.5 Foliation in Strong-Curvature Regimes
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-The continuum formalism of Part II is an effective description, and a small set of interpretive
+The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
 
-principles governs how its language is to be read across the pre-geometric and emergent regimes.
+and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
 
-They are collected here so that each can be cited by name. Together they fix the framework’s
+topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
 
-ontological commitments: the metric is emergent, general relativity is effective, and σ is
+undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
 
-fundamentally a pre-geometric ordering parameter.
+framework:
 
 
 
-Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
+Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
 
-on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
+cosmological time. This is the primary intended domain of the framework. It is not confined to
 
-reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
+regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
 
-scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
+surfaces through strong anisotropy and collapsed structure, where only their smoothness fails
 
-scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
+(§6.1; §11.4).
 
-becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
 
-“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
 
-exclusively within the emergent geometric regime. At the fundamental level, the correct
+Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
 
-characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
+breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
 
-representation is a smooth scalar field.
+boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
 
+must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
 
 
-Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
 
-never be conflated. The following table defines the regime-appropriate interpretation for every
+Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
 
-context in which σ is invoked:
+or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
 
+may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
 
+generative structure applies to the exterior region, and the interior is flagged as a domain
 
-Regime             | Interpretation of σ
+requiring separate treatment in any future extension.
 
--------------------+-------------------------------------------------------------------------
 
-Pre-geometric      | Generative ordering parameter (no manifold assumed)
 
-Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
+CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
 
-Cosmological limit | Cosmic proper time t of FLRW
+CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
 
-Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
+global structure.
 
 
 
-Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
+Each option can be substantiated by existing results in GR. For Option (1), the empirical and
 
-boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
+theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
 
-the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
+cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
 
-stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
+generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
 
-become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
+development, would make it a consequence of the dynamics rather than an assumption, although the
 
-the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”
+conjecture has inequivalent formulations that differ in the regularity required of an extension, and
 
-in this paper apply in the emergent geometric regime. Three items should be kept apart. Σ_σ is a
+its strongest form, which rules out even extensions with a merely continuous metric, fails for
 
-region: an achronal three-dimensional hypersurface, spacelike wherever τ is differentiable, that
+perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
 
-cuts across every system at once, not the region occupied by any particular one. The state at a
+Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
 
-generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
+CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
 
-metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
+precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
 
-constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
+in the same sense that thermodynamics restricts its domain to systems with well-defined state
 
-the physical state that these data describe: the configuration of fields and matter, together with
+variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
 
-how they are changing. In pre-geometric contexts, the phrase should be read as “the present
+overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
 
-generation stage Σ_σ.”
+can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
 
+constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
 
+spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
 
-Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
+with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
 
-are generated” is to be interpreted as shorthand for “the present boundary advances continuously
+black holes formed by collapse develop apparent horizons whose exterior regions remain globally
 
-along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
+hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
 
-representation of this continuous flow, available only in the emergent geometric regime.” The
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
 
-fundamental process is the continuous propagation of generative flow; the hypersurface description
+cosmological time; later level sets do not meet them, which is why those level sets are future
 
-is a representation that becomes available after geometry emerges. This reading applies globally and
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
 
-does not require case-by-case annotation at each occurrence.
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
 
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
 
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
 
-Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
+globally hyperbolic development of generic initial data is expected to admit no extension whose
 
-conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
 
-directional structure from which reality’s generative sequence is constituted. Classical causality
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
 
-consists of light cones and relativistic propagation: an effective representation that becomes valid
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
 
-only after spacetime geometry has emerged. Classical causal structure therefore emerges from deeper
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
 
-generative ordering encoded by σ and its induced causal relations. References to “causality” in
+beyond the inner horizon is physically realized, although it does not by itself establish that no
 
-discussions of the pre-geometric regime concern the fundamental layer; references to “causal
+continuation is possible. These three anchors ground the three-option framework in established GR
 
-structure” in the context of GR, FLRW cosmology, or observational predictions concern the classical
+results.
 
-layer.
 
 
+9.6 Emergent but Law-Selecting Structures
 
-Effective-Regime Restriction Principle. All reconstruction theorems (HKM, Malament), temporal-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-function theorems (Geroch), Cauchy-foliation results (Bernal–Sánchez), and ADM formulations
 
-discussed in CTGP apply only within the emergent geometric regime where classical spacetime is a
 
-valid continuum approximation (ρ ≪ ρ_P). None of these constructions are claimed to be fundamental.
+CTGP belongs to a broader class of physical frameworks in which large-scale emergent structures
 
-Their role within CTGP is to establish that, once geometry has emerged, a well-defined foliation
+activate effective physical constraints. This framing positions CTGP within emergent-law physics
 
-structure is guaranteed by causal geometry alone — not to assert that geometry is prior to
+rather than metaphysics.
 
-causality. This restriction applies universally to §§6, 7, 8, 9, and their subsections. The pre-
 
-geometric regime is governed by the minimal generative structure (σ, C) specified by the Fundamental
 
-Ontological Hierarchy (§10.3) and the Pre-Geometric Minimal Ontology below; the geometric machinery
+The key idea is that certain large-scale physical structures — while not themselves fundamental —
 
-enters only after the transition described in §9.2.
+nonetheless select which effective laws govern the system. Consider the following canonical
 
+examples:
 
 
-Proper-Time Qualification. Proper time presupposes a metric and is therefore not available as a
 
-concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
+Emergent structure               | Effective law selected
 
-cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
+---------------------------------+-------------------------------
 
-time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
+Fluid phase                      | Navier–Stokes equations
 
-be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
+Superconductivity (Cooper pairs) | London equations
 
-correspondence, not a definition.
+Cosmic fluid (FLRW)              | FLRW foliation and cosmic time
 
 
 
-Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
+In each case, a lower-level theory (classical mechanics, quantum electrodynamics, general
 
-dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
+relativity) is formally foliation-neutral or medium-neutral. But the actual physical configuration —
 
-defined through any geometric or material quantity; it is the ontological ground from which causal
+the fluid phase, the superconducting condensate, the cosmic matter distribution — selects an
 
-structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
+effective structure that constrains physical law at the relevant scale.
 
-regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
 
-generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
 
-remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
+CTGP applies the same logic to the cosmological foliation. The matter distribution of the universe
 
-representative of σ.
+may produce, through its large-scale dynamics:
 
 
 
-Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
+1. the CMB rest frame as the dynamically selected preferred frame;
 
-fundamental in CTGP is:
+2. the σ ordering as the physically realized temporal ordering;
 
+3. the cosmological time slicing as the constraint-preserving foliation for the initial-value
 
+   problem.
+
+
+
+These structures are emergent in the technical sense: they are not present in the Einstein equations
+
+as written, but they arise from the physical solution. The selection runs through the geometry: the
+
+matter distribution shapes the metric through the Einstein equations, and the metric fixes
+
+cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
+
+emerged, they are law-selecting: they determine which temporal framework applies and which temporal
+
+ordering is physically operative.
+
+
+
+This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
+
+a physical thesis about how the universe's matter content, through the geometry it produces, gives
+
+rise to its own temporal structure. Physicists who would be skeptical of the former are often
+
+already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
+
+structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
+
+then the cosmological matter distribution can select an effective temporal structure for the
+
+universe as a whole.
+
+
+
+9.7 Branch Domains as a Branching Spacetime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 6 requires a spacetime that is single below a branching level set and plural above it.
+
+General relativity admits such structures. A manifold in which two regions share a common past and
+
+then separate fails the Hausdorff property: points just above the branching surface in different
+
+domains cannot be separated by disjoint neighborhoods. Each lineage, the shared past together with
+
+the stages of one domain, is an ordinary Hausdorff spacetime. Non-Hausdorff structures arise for
+
+solutions of Einstein’s equations themselves: Misner space and Taub–NUT spacetime admit inequivalent
+
+extensions that can be joined into a non-Hausdorff whole (Hawking and Ellis 1973), and the causal
+
+structure of non-Hausdorff spacetimes was analyzed by Hájíček (1971).
+
+
+
+Philosophers of physics have examined whether such manifolds can be physically reasonable and how
+
+they relate to indeterminism. Belnap’s branching space-times formalizes indeterministic branching
+
+with shared pasts (Belnap 1992); Müller (2013) gives a generalized manifold topology for it; Luc and
+
+Placek (2020) interpret non-Hausdorff generalized manifolds in general relativity as representing
+
+multiple future possibilities; Earman (2008) argues against branching spacetimes, and Placek and

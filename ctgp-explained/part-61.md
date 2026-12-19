@@ -1,471 +1,459 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 61 of 64 (1,795 words)
+Part 61 of 66 (1,789 words)
 
-on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
+      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
 
-same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
-
-centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
-
-momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
-
-and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
-
-σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
-
-and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
-
-with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
-
-In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
-
-smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
-
-Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
+print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
 
 
 
-QC.1 Collapse Networks
+# ---- 11. finite-width flashes: every present state is reachable by every history
 
-~~~~~~~~~~~~~~~~~~~~~~
+Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
 
+hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
 
+res = []
 
-# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
+for h in hists:
 
-# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
+    psi = Phi.copy()
 
-# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
+    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
 
-# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
+        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
 
-#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
+    psi0, pr = psi.copy(), 1.0
 
-# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
+    for k in h:                               # forward run from the reconstructed start
 
-import numpy as np
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
 
-from scipy.linalg import eigh, schur, expm
+    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
 
-from scipy.special import erf
+print(f"11. two different 3-stage histories, same present ray: "
 
+      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
 
+print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
 
-Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-def ladder(nc):
-
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
+      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
 
 
 
-def modes(nc, m):
+# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
 
-    """annihilation operators of m modes, each truncated at nc quanta"""
+# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
 
-    a1, I = ladder(nc), np.eye(nc)
+def kraus_q(width, q):
 
-    out = []
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
 
-    for k in range(m):
+    out = {'none': np.sqrt(1-lam)*np.eye(D)}
 
-        A = np.array([[1.0]])
+    for (i, j), qq in zip(pairs, q):
 
-        for j in range(m):
+        for dd in range(N):
 
-            A = np.kron(A, a1 if j == k else I)
+            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
 
-        out.append(A)
+                                                  for r in range(N))
 
     return out
 
+def law(Fa, Fb):                    # instrument for transitions after the first
 
+    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
 
-def dephase(rho, A, sig):
+def run_law(psi, hist, Fa, Fb, Wm):
 
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
+    pr = 1.0
 
-    w, V = eigh(A)
+    for m, k in enumerate(hist):
 
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
+        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
 
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
+        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
 
+    return psi, pr
 
+def next_law(psi, first, Fa, Fb, Wm):
 
-print('C1. Random-kick form of the unread Gaussian collapse channel')
+    Fm = law(Fa, Fb)(first)
 
-nc, sig = 24, 0.8
+    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
 
-a1, a2 = modes(nc, 2)
+# (a) finite width, across initial conditions: invert the two branch products
 
-q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
 
-p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
 
-A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
+br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
 
-w, V = eigh(A)
+starts = []
 
-d = w[:, None] - w[None, :]
+for hb in br1, br2:
 
-Mex = np.exp(-d**2 / (8 * sig**2))
+    Fsecond = law(FA, FA_q)(hb[0])
 
-dy = 0.01
+    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA
 
-ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
+    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)
 
-kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
+    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
 
-Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
+tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)
 
-tq, wq = np.polynomial.hermite.hermgauss(80)
+                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()
 
-st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
+print(f"12a. finite width: both branches end at the same ray "
 
-Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
+      f"(|<end|Phi>| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),")
 
-Mru = Mru / np.sqrt(np.pi)
+print(f"     probabilities {starts[0][1]:.2e}, {starts[1][1]:.2e}; "
 
-print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
+      f"next-event total variation = {tv_a:.4f} (lambda/6 = {lam/6:.4f})")
 
-print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
+# (b) sharp flashes, J = 0, one fixed initial state
 
+Fs1 = {k: red(K, JA) for k, K in kraus(0).items()}
 
+Fs2 = {k: red(K, JA) for k, K in kraus_q(0, (0.5, 0.25, 0.25)).items()}
 
-print('C2. Energy-momentum cost')
+w1, w2 = ((0, 1, 1), (0, 2, 3)), ((0, 2, 3), (0, 1, 1))
 
-# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
+e1, p1 = run_law(phiA0, w1, Fs1, Fs2, Wd); e2, p2 = run_law(phiA0, w2, Fs1, Fs2, Wd)
 
-mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
+tv_b = 0.5*np.abs(next_law(e1, w1[0], Fs1, Fs2, Wd) - next_law(e2, w2[0], Fs1, Fs2, Wd)).sum()
 
-for nc in (140, 180):
+print(f"12b. sharp, fixed initial state: same present ray: "
 
-    a = ladder(nc + 8)
+      f"{np.isclose(abs(np.vdot(e1, e2)), 1.0)}; probabilities {p1:.3e}, {p2:.3e};")
 
-    Q = (a + a.T) / np.sqrt(2 * mass * om)
+print(f"     next-event total variation = {tv_b:.4f}")
 
-    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
 
-    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
 
-    H, Qt = H[:nc, :nc], Q[:nc, :nc]
+# ---- 13. conditioning on a future event = forward Markov law with a Doob h-transform
 
-    e0, U0 = eigh(H)
+E, nT = (1, 2, 0), 3
 
-    rng = np.random.default_rng(31)
+def h(psi, m):                                          # Pr(event E at stage nT | psi at m)
 
-    c = rng.normal(size=8) + 1j * rng.normal(size=8)
+    if m == nT - 1: return np.linalg.norm(FA[E] @ (WA @ psi))**2
 
-    psi = np.zeros(nc, complex)
+    tot = 0.0
 
-    psi[:8] = c / np.linalg.norm(c)
+    for k in F:
 
-    dE = []
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
 
-    for vec in (U0[:, 0], psi):
+        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
 
-        rho = np.outer(vec, vec.conj())
+    return tot
 
-        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
+cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
 
-    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
+Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
 
-          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
+def doob(hist):
 
-# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
+    psi, p_ = phiA0.copy(), 1.0
 
-nc, sig = 24, 0.8
+    for m, k in enumerate(hist):
 
-Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
 
-H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
 
-H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+        p_ *= q*hn/h(psi, m); psi = nxt
 
-av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+    return p_
 
-A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
 
-rng = np.random.default_rng(32)
+print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
 
-psi = np.zeros(nc * nc, complex)
+      f"max diff = {dmax:.1e}")
 
-for n1 in range(3):
 
-    for n2 in range(3):
 
-        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
 
-psi /= np.linalg.norm(psi)
+rq = np.random.default_rng(2026)
 
-vac = np.zeros(nc * nc)
+nq = 6
 
-vac[0] = 1
+slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
 
-pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
+def qubits(x): return {slots[x][1], slots[x][1] + 1}
 
-res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
+direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
 
-       for v in (vac, psi)]
+          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
 
-print('   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f' % (*res, pred))
+prec = set(direct)
 
-# (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula
+while True:                                             # transitive closure
 
-Nl, mf, sig = 48, 0.6, 0.9
+    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
 
-Lap = 2 * np.eye(Nl) - np.roll(np.eye(Nl), 1, 0) - np.roll(np.eye(Nl), -1, 0)
+    if not new: break
 
-Kl = mf**2 * np.eye(Nl) + Lap
+    prec |= new
 
-ev, Ev = eigh(Kl)
+def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
 
-Om = np.sqrt(ev)
+    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
 
-tn, tw = np.polynomial.legendre.leggauss(200)
+    return [Q[0:4, :], Q[4:8, :]]
 
-T0 = 2.5
+def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
 
-ts, tw = T0 * tn, T0 * tw
+instr = {x: rand_instr(rq) for x in range(len(slots))}
 
-xs = np.arange(Nl)
+psi_c = rq.normal(size=2**nq) + 1j*rq.normal(size=2**nq); psi_c /= np.linalg.norm(psi_c)
 
-hx = bump((xs - 24) / 3.0)
+def lin_ext(r):
 
-avec, bvec = np.zeros(Nl), np.zeros(Nl)
+    left, order = set(range(len(slots))), []
 
-for t, wt in zip(ts, tw):
+    while left:
 
-    ht = bump(t / T0) * hx
+        ready = [x for x in left if not any((y, x) in prec for y in left)]
 
-    avec += wt * Ev @ (np.cos(Om * t) * (Ev.T @ ht))
+        x = ready[r.integers(len(ready))]; order.append(x); left.remove(x)
 
-    bvec += wt * Ev @ (np.sin(Om * t) / Om * (Ev.T @ ht))
+    return tuple(order)
 
-dE_can = (avec @ avec + bvec @ Kl @ bvec) / (8 * sig**2)
+def joint(order, ins, where=None):
 
-ks = 2 * np.pi * np.arange(Nl) / Nl
+    where = where or {x: slots[x][1] for x in range(len(slots))}
 
-wk = np.sqrt(mf**2 + (2 * np.sin(ks / 2))**2)
+    out = {}
 
-ht_hat = np.array([np.sum(tw * bump(ts / T0) * np.exp(1j * wk[j] * ts)) for j in range(Nl)])
+    for outs in itertools.product((0, 1), repeat=len(slots)):
 
-hx_hat = np.array([np.sum(hx * np.exp(-1j * ks[j] * xs)) for j in range(Nl)])
+        v = psi_c.copy()
 
-dE_mode = np.sum(np.abs(ht_hat * hx_hat)**2) / (8 * sig**2 * Nl)
+        for x in order: v = embed(ins[x][outs[x]], where[x]) @ v
 
-print('   (c) lattice: canonical %.12f, Fourier formula %.12f, relative diff. %.1e'
+        out[outs] = v
 
-      % (dE_can, dE_mode, abs(dE_can - dE_mode) / dE_can))
+    return out
 
-# (d) Delta P^mu transforms as a four-vector (continuum, 1+1 dimensions, mass 1)
+def all_ext(left, prefix):
 
-mf, sig = 1.0, 0.9
+    if not left: yield tuple(prefix); return
 
+    for x in sorted(left):
 
+        if not any((y, x) in prec for y in left):
 
-def hfun(t, x):
+            yield from all_ext(left - {x}, prefix + [x])
 
-    return bump(t / 1.2) * bump((x - 0.3 - 0.4 * t) / 1.5) * (1 + 0.4 * x)
+exts = set(all_ext(set(range(len(slots))), []))
 
+ref = joint(next(iter(exts)), instr)
 
+dp, ds = 0.0, 0.0
 
-def dP(hf, tmax, xmax, n):
+for e in exts:
 
-    """(1/(4 sig^2)) int dk/(2 pi 2 omega) k^mu |h^(omega_k, k)|^2 by quadrature"""
+    jj = joint(e, instr)
 
-    tt, xx = np.linspace(-tmax, tmax, n), np.linspace(-xmax, xmax, n)
+    for o in ref:
 
-    TT, XX = np.meshgrid(tt, xx, indexing='ij')
+        pa, pb = np.vdot(ref[o], ref[o]).real, np.vdot(jj[o], jj[o]).real
 
-    kg = np.linspace(-80, 80, 8001)
+        dp = max(dp, abs(pa - pb))
 
-    omk = np.sqrt(mf**2 + kg**2)
+        if pa > 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))
 
-    Et, Ex = np.exp(1j * np.outer(omk, tt)), np.exp(-1j * np.outer(kg, xx))
+print(f"14. causally local instruments: all {len(exts)} foliations (linear extensions), "
 
-    hh = np.sum((Et @ hf(TT, XX)) * Ex, axis=1) * (tt[1] - tt[0]) * (xx[1] - xx[0])
+      f"{len(ref)} outcome histories;")
 
-    wgt = np.abs(hh)**2 / (4 * np.pi * omk) * (kg[1] - kg[0]) / (4 * sig**2)
+print(f"    max |p - p'| = {dp:.1e}, max state deviation = {ds:.1e}")
 
-    return np.array([np.sum(wgt * omk), np.sum(wgt * kg)])
+# no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change
 
+X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}
 
+def marg(ins):
 
-eta = 0.5
+    jj = joint(next(iter(exts)), ins); m = np.zeros(2)
 
-L = np.array([[np.cosh(eta), np.sinh(eta)], [np.sinh(eta), np.cosh(eta)]])
+    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real
 
-Li = np.linalg.inv(L)
+    return m
 
-P0 = dP(hfun, 1.25, 2.4, 500)
+m0 = marg(instr); worst = 0.0
 
-P1 = dP(lambda t, x: hfun(Li[0, 0] * t + Li[0, 1] * x, Li[1, 0] * t + Li[1, 1] * x),
+for y in set(range(len(slots))) - past:
 
-        3.2, 3.6, 900)
+    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())
 
-print('   (d) Delta P(h) = (%.8f, %.8f), squared invariant mass %.8f'
+print(f"    instruments changed outside the predecessor set of slot {X}: "
 
-      % (P0[0], P0[1], P0[0]**2 - P0[1]**2))
+      f"max change = {worst:.1e}")
 
-print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
+# consistency on nested order ideals: law on I computed from instruments in I alone
 
-      % np.abs(P1 - L @ P0).max())
+I_ideal = sorted(past)
 
+devI = 0.0
 
+full = joint(next(iter(exts)), instr)
 
-print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
+for oI in itertools.product((0, 1), repeat=len(I_ideal)):
 
-# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
+    v = psi_c.copy()
 
-# u = t - x, v = t + x, with product smearings beta(u) beta(v).
+    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v
 
-zn, zw = np.polynomial.legendre.leggauss(200)
+    pI = np.vdot(v, v).real
 
-Ib = np.sum(zw * bump(zn))
+    pm = sum(np.vdot(w, w).real for o, w in full.items()
 
-beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
+             if tuple(o[x] for x in I_ideal) == oI)
 
-gn, gw = np.polynomial.legendre.leggauss(64)
+    devI = max(devI, abs(pI - pm))
 
+print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
 
+      f"max diff = {devI:.1e}")
 
-def Bcdf(z):
+# counterexample: two 'spacelike' slots acting on overlapping qubits
 
-    z = np.clip(z, -1, 1)
+where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
 
-    s = -1 + np.outer(z + 1, gn + 1) / 2
+o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
 
-    return (z + 1) / 2 * (beta(s) @ gw)
+j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
 
+tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
 
+print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
 
-def Sfun(dd):
 
-    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
 
-    if dd >= 2:
+# ---- 15. equal ensembles, different realized-history measures (two unravellings)
 
-        return 1.0
+plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
 
-    if dd <= -2:
+I1 = [np.diag([1, 0]), np.diag([0, 1])]
 
-        return -1.0
+I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
 
-    if dd < 0:
+Xm = [np.outer(plus, plus), np.outer(minus, minus)]
 
-        return -Sfun(-dd)
+rho = rq.normal(size=(2, 2)) + 1j*rq.normal(size=(2, 2))
 
-    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
+rho = rho @ rho.conj().T; rho /= np.trace(rho)
 
+ch = lambda I, r: sum(K @ r @ K.conj().T for K in I)
 
+same_channel = np.allclose(ch(I1, rho), ch(I2, rho))
 
-def relation(pts, dl):
+def jd(I):
 
-    """R[i, j]: region j meets the causal future of region i"""
+    return np.array([[np.linalg.norm(M @ K @ plus)**2 for M in Xm] for K in I])
 
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+J1, J2 = jd(I1), jd(I2)
 
-    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
+def mi(Jm):
 
-    np.fill_diagonal(R, False)
+    pa, pb = Jm.sum(1), Jm.sum(0)
 
-    return R
+    return sum(Jm[i, j]*np.log2(Jm[i, j]/(pa[i]*pb[j])) for i in range(2) for j in range(2)
 
+               if Jm[i, j] > 1e-15)
 
+print(f"15. same channel: {same_channel}; joint law of (first event, later X outcome):")
 
-def geometry(pts, dl, scale):
+print(f"    {J1.round(3).tolist()} vs {J2.round(3).tolist()};")
 
-    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
+print(f"    mutual information {mi(J1):.3f} vs {mi(J2):.3f} bits")
 
-    n = len(pts)
 
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
 
-    E = np.zeros((n, n))
+# ---- 16. imperfect quantum clocks: identity of events vs clock-relative timing
 
-    for i in range(n):
+Mc, th = 32, 0.9
 
-        for j in range(i + 1, n):
+Sc = np.roll(np.eye(Mc), 1, axis=0)
 
-            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
+Uc = Sc @ expm(-1j*th*(Sc + Sc.T))
 
-            E[i, j], E[j, i] = val, -val
+step = np.abs(Uc[:, 0])**2                               # law of one recorded clock step
 
-    return relation(pts, dl), E
+signed = [(m if m <= Mc//2 else m - Mc) for m in range(Mc)]
 
+p_inv = sum(step[m] for m in range(Mc) if signed[m] < 0)
 
+p_stall = step[0]
 
-def topo(R, rng=None):
+from scipy.special import jv
 
-    """a linear extension of R (random if rng is given); None if R has a cycle"""
+bes_inv = (1 - jv(0, 2*th)**2 - 2*jv(1, 2*th)**2)/2; bes_stall = jv(1, 2*th)**2
 
-    n = len(R)
+far = sum(step[m] for m in range(Mc) if abs(signed[m]) >= 8)
 
-    indeg = R.sum(0).astype(int)
+print(f"16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):")
 
-    order, avail = [], [i for i in range(n) if indeg[i] == 0]
+print(f"    P(backward) = {p_inv:.9f}, P(no advance) = {p_stall:.9f};")
 
-    while avail:
+print(f"    infinite-lattice Bessel values {bes_inv:.9f}, {bes_stall:.9f}")
 
-        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
+print(f"    max difference = {max(abs(p_inv-bes_inv), abs(p_stall-bes_stall)):.1e}; "
 
-        order.append(k)
+      f"P(|displacement| >= 8) = {far:.1e}")
 
-        for j in np.nonzero(R[k])[0]:
+per = [n % 2 for n in range(5)]
 
-            indeg[j] -= 1
+print(f"    period-2 counter readings at stages 0-4: {per};")
 
-            if indeg[j] == 0:
+print("    superposed counter: reading at stage n is n or n+4, each with probability 0.5")
 
-                avail.append(j)
 
-    return order if len(order) == n else None
 
+# ---- 17. gapless detectors on a free field: three-region (Sorkin-type) signaling test
 
+# two-mode realization of the commutation pattern E_AB = 0, E_AC = E_CB = 1:
 
-def cov_closed(order, E, Sig, sg):
+# phi_A = q1, phi_C = p1 + q2, phi_B = p2; vacuum state; Fock cutoff nc per mode
 
-    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
+def sorkin(nc, lamA=0.9, lamC=0.8, lamB=0.7, kick=1.5):
 
-    C = Sig + np.diag(sg**2)
+    am = np.diag(np.sqrt(np.arange(1, nc)), 1); I_ = np.eye(nc)
 
-    for pos, m in enumerate(order):
+    qm = (am + am.T)/np.sqrt(2); pm = 1j*(am.T - am)/np.sqrt(2)
 
-        e = np.zeros(len(order))
+    phA, phC, phB = np.kron(qm, I_), np.kron(pm, I_) + np.kron(I_, qm), np.kron(I_, pm)
 
-        for m2 in order[pos + 1:]:
+    v0 = np.zeros(nc*nc, complex); v0[0] = 1
 
-            e[m2] = E[m2, m]
+    def fn(Hm, f):
 
-        C = C + np.outer(e, e) / (4 * sg[m]**2)
+        w, V = np.linalg.eigh(Hm); return (V * f(w)) @ V.conj().T
 
-    return C
+    det = lambda ph, l: [fn(ph, lambda x: np.cos(l*x)), 1j*fn(ph, lambda x: np.sin(l*x))]
 
+    gg = lambda x: 0.5*(1 + np.tanh(2*x))
 
+    lud = lambda ph: [fn(ph, lambda x: np.sqrt(gg(x))), fn(ph, lambda x: np.sqrt(1 - gg(x)))]
 
-def absE(E):
+    def bob(KA, KC, KB):
 
-    w_, V_ = eigh(1j * E)
+        pb = 0.0
 
-    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
+        for Ka in KA:
 
+            va = Ka @ v0
 
+            for Kc in KC: pb += np.linalg.norm(KB[1] @ (Kc @ va))**2
 
-rng = np.random.default_rng(2027)
-
-dl, scale = 0.5, 4.0
-
-cnt = rng.poisson(6.0 * 16.0, size=20000)
-
-print('   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)'
-
-      % (cnt.mean(), cnt.var()))
-
-lam_b = 1.5
+        return pb

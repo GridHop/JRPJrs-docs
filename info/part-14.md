@@ -1,6 +1,224 @@
 # Info
 
-Part 14 of 24 (1,784 words)
+Part 14 of 25 (1,798 words)
+
+A “resonance layer” detached from normal time, matter, or causality would not support:
+
+
+
+Aging
+
+
+
+Nutrition
+
+
+
+Neural stability
+
+
+
+Conscious continuity
+
+
+
+Even in interpretations of quantum mechanics that include branching (e.g., Many-Worlds):
+
+
+
+Branches are non-interacting
+
+
+
+No mechanism exists to:
+
+
+
+Track a person across branches
+
+
+
+Recombine identities
+
+
+
+Preserve a unified self across divergences
+
+
+
+Memory is:
+
+
+
+Incomplete
+
+
+
+Reconstructive
+
+
+
+Biologically noisy
+
+
+
+There is no known principle by which:
+
+
+
+Subjective recollection can shape objective probability
+
+
+
+Identity can be defined precisely enough to guide physical collapse of realities
+
+
+
+We cannot compute probabilities for:
+
+
+
+Unknown physics
+
+
+
+Unobserved dimensions
+
+
+
+Singular, non-repeatable events
+
+
+
+Even in real high-risk physics (particle colliders, nuclear reactions), probabilities are derived
+
+from tested models
+
+
+
+Quantum superposition does not scale to visible machinery in this way.
+
+
+
+Decoherence prevents macroscopic objects from remaining in multiple observable states.
+
+
+
+Sudden topology changes of spacetime would:
+
+
+
+Destroy atomic bonds
+
+
+
+Disrupt neural activity
+
+
+
+Instantly kill the subject
+
+
+
+Conscious continuity through such an event is not physically possible.
+
+
+
+Is “hating someone” only able to be malevolent or is one able to benevolently hate someone? Does
+
+that question break down into “hating someone” vs “hating that someone’s actions/doings”?
+
+
+
+Short answer: yes, that distinction matters a lot—and once you make it, the question stops being
+
+paradoxical and starts being diagnostic
+
+
+
+Let’s unpack it cleanly.
+
+
+
+1. Is hate inherently malevolent?
+
+
+
+Not necessarily.
+
+
+
+“Hate” isn’t a single emotional atom; it’s a bundle of things:
+
+
+
+• aversion / repulsion
+
+• anger or moral outrage
+
+• withdrawal or rejection
+
+• sometimes a desire to stop or negate something
+
+
+
+Only some configurations of that bundle are malevolent.
+
+
+
+Malevolent hate usually includes:
+
+
+
+• wishing harm, humiliation, or suffering
+
+• delight in the other’s downfall
+
+• treating the person as deserving pain
+
+
+
+But you can remove those components and still be left with something people call hate.
+
+
+
+1. What would “benevolent hate” even mean?
+
+
+
+It sounds contradictory until you define what is being opposed.
+
+
+
+A workable version looks like this:
+
+
+
+A strong, non-negotiable refusal to tolerate or enable a person’s harmful patterns—without wishing
+
+harm to the person themselves.
+
+
+
+That form can include:
+
+
+
+• moral clarity (“this cannot continue”)
+
+• emotional intensity (not neutral, not detached)
+
+• protective boundaries (sometimes severe ones)
+
+
+
+But it does not include:
+
+
+
+• desire for revenge
+
+• pleasure in suffering
 
 • erasure of the person’s humanity
 
@@ -467,103 +685,3 @@ Yes, once connected:
 
 
 • events in Universe A can now influence Universe B
-
-• information and matter can flow
-
-
-
-That creates causal linkage, not ontological identity.
-
-
-
-Causal contact ≠ same universe
-
-
-
-(Otherwise, two galaxies connected by light would already be “one galaxy.”)
-
-
-
-1. When would they count as one universe?
-
-
-
-They’d only reasonably be called “one universe” if most or all of the following happened:
-
-
-
-• The portal expands or dissolves so there’s no meaningful boundary
-
-• Spacetime becomes globally continuous everywhere, not just at one throat
-
-• The laws of physics unify or reconcile across both sides
-
-• There is no longer a coherent way to refer to “which universe you’re in”
-
-
-
-At that point, the term multiverse stops pulling its weight.
-
-
-
-Bottom line
-
-
-
-Right after the portal opens, you have:
-
-
-
-Two universes + one inter-universal conduit
-
-
-
-Not a merged universe—just a connected multiverse system.
-
-
-
-Or in slightly sillier terms:
-
-
-
-You didn’t blend realities into a cosmic smoothie. You installed a very aggressive door
-
-
-
-Hypothetically: “Is this ‘possible via “gravity manipulation” if one has unlimited/boundless
-
-“gravity manipulation” ability’ if ‘gravity manipulation’ ability” and “gravity manipulation” is
-
-possible?: “One changes all of the gravity in a 70ft radius from ‘said one’ via setting that gravity
-
-to different areas/things/etc that are the farthest 30ft northeast of ‘said one’, and all the
-
-objects/things/etc in that 70ft radius start ‘moving via being pulled by gravity’ towards the
-
-farthest 30ft northeast of ‘said one’.”
-
-
-
-Yes, if one has truly unlimited and boundless gravity manipulation, then they could achieve this
-
-effect. Here’s why:
-
-
-
-1. Gravity Redirection – The ability allows changing the gravitational attraction of all objects
-
-   within a 70ft radius, making them gravitate toward a point that is 30ft northeast of the user.
-
-2. Control Over Gravity Strength and Direction – Since the ability is unrestricted, the user could
-
-   alter the gravitational pull of everything within the area, effectively creating a directional
-
-   force that moves objects toward the specified location.
-
-3. No Constraints on Physics Limitations – In real-world physics, gravity is sourced by mass-energy
-
-   and, for ordinary matter, is attractive. However, with boundless gravity manipulation, the user
-
-   could ignore conventional laws and directly impose gravitational pull without needing a massive
-
-   object at the destination.

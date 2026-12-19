@@ -1,240 +1,203 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 58 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 58 of 64 · 1,798 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav><main class="source"><div>p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40</div>
-<div>and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,</div>
-<div>cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are</div>
-<div>indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)</div>
-<div>centered at separation d. Analytical results are proved in the text; the script checks them</div>
-<div>numerically to double-precision tolerance.</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 58 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 58 of 66 · 1,788 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav><main class="source"><div>• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale</div>
+<div>  character via a law-like relation. CTGP&#x27;s classicalization conditions set the stage; IIT or a</div>
+<div>  successor theory provides the specific mapping.</div>
+<div>• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP&#x27;s</div>
+<div>  present-slice structure constrains — into macro-experiential properties. CTGP&#x27;s physically</div>
+<div>  instantiated criterion then rules out purely combinatorial accounts based on abstract functional</div>
+<div>  roles.</div>
 <div>&nbsp;</div>
-<div># Numerical checks for the Z_N three-particle QRF model with</div>
-<div># flash-type stochastic collapse (companion to Parts V–X of</div>
-<div># &quot;Cosmic-Time Generative Presentism&quot;).</div>
-<div>import itertools</div>
-<div>import numpy as np</div>
-<div>from scipy.linalg import expm</div>
+<div>CTGP&#x27;s working hypothesis is a combination of the Russellian and IIT-style options: a lawlike</div>
+<div>mapping from the intrinsic properties of causally continuous, classicalized physical processes at</div>
+<div>Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical</div>
+<div>question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,</div>
+<div>and protopanpsychist composition — the framework constrains but does not decide between them.</div>
 <div>&nbsp;</div>
-<div>N = 5                      # sites on the ring Z_N</div>
-<div>lam = 0.6                  # hit probability per stage</div>
-<div>s = 0.8                    # flash width (in lattice units)</div>
-<div>Jhop, g, tau = 0.7, 0.9, 0.5</div>
-<div>rng = np.random.default_rng(7)</div>
+<div>D.6 The Remaining Mapping Problem</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
 <div>&nbsp;</div>
-<div>def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)</div>
-<div>def ridx(x, y): return (x % N) * N + (y % N)</div>
-<div>D, d2 = N**3, N**2</div>
+<div>CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of</div>
+<div>experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves</div>
+<div>the first but leaves the second partially open.</div>
 <div>&nbsp;</div>
-<div># global translation U_g and projector onto the invariant (physical) sector</div>
-<div>def U(gg):</div>
-<div>    M = np.zeros((D, D))</div>
-<div>    for a, b, c in itertools.product(range(N), repeat=3):</div>
-<div>        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1</div>
-<div>    return M</div>
-<div>Pi = sum(U(gg) for gg in range(N)) / N</div>
+<div>The framework establishes that qualia occur only in ongoing, causally continuous physical processes</div>
+<div>located on the present hypersurface Σ_σ. It also provides constraints on candidate processes</div>
+<div>(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does</div>
+<div>not derive why a particular neural process corresponds to a particular qualitative character (e.g.,</div>
+<div>why a given neural pattern corresponds to the experience of red rather than blue).</div>
 <div>&nbsp;</div>
-<div># embeddings J_F : reduced space of frame F -&gt; physical sector (J_F = R_F^{-1})</div>
-<div>def J(frame):</div>
-<div>    M = np.zeros((D, d2))</div>
-<div>    for f in range(N):</div>
-<div>        for x, y in itertools.product(range(N), repeat=2):</div>
-<div>            if frame == &#x27;A&#x27;: k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A</div>
-<div>            if frame == &#x27;B&#x27;: k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B</div>
-<div>            if frame == &#x27;C&#x27;: k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C</div>
-<div>            M[k, ridx(x, y)] += 1/np.sqrt(N)</div>
-<div>    return M</div>
-<div>JA, JB, JC = J(&#x27;A&#x27;), J(&#x27;B&#x27;), J(&#x27;C&#x27;)</div>
-<div>for M in (JA, JB, JC):</div>
-<div>    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)</div>
-<div>V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA</div>
-<div>perm = np.zeros((d2, d2))</div>
-<div>for x, y in itertools.product(range(N), repeat=2):</div>
-<div>    perm[ridx(-x, y-x), ridx(x, y)] = 1</div>
-<div>print(&quot;1. reductions unitary; V_AB = explicit permutation:&quot;, np.allclose(V_AB, perm))</div>
-<div>print(&quot;   groupoid law V_BC V_AB = V_AC:&quot;, np.allclose(V_BC @ V_AB, V_AC))</div>
+<div>D.6.1 Scope of the Mapping Claim</div>
 <div>&nbsp;</div>
-<div># invariant generators: hopping + relational potential, and relational flashes</div>
-<div>def shift(i):</div>
-<div>    M = np.zeros((D, D))</div>
-<div>    for a, b, c in itertools.product(range(N), repeat=3):</div>
-<div>        t = [a, b, c]; t2 = list(t); t2[i] += 1</div>
-<div>        M[idx(*t2), idx(*t)] = 1</div>
-<div>    return M</div>
-<div>def P(i, j, r):            # projector onto x_j - x_i = r (mod N)</div>
-<div>    M = np.zeros((D, D))</div>
-<div>    for t in itertools.product(range(N), repeat=3):</div>
-<div>        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1</div>
-<div>    return M</div>
-<div>pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)</div>
-<div>H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \</div>
-<div>    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))</div>
-<div>W = expm(-1j*tau*H)</div>
-<div>def wfun(r, width):</div>
-<div>    dist = np.minimum(r % N, (-r) % N)</div>
-<div>    return np.exp(-dist**2/(2*width**2)) if width &gt; 0 else (dist == 0)*1.0</div>
-<div>def kraus(width, lam_=lam):</div>
-<div>    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()</div>
-<div>    F = {&#x27;none&#x27;: np.sqrt(1-lam_)*np.eye(D)}</div>
-<div>    for (i, j) in pairs:</div>
-<div>        for dd in range(N):</div>
-<div>            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)</div>
-<div>                                                for r in range(N))</div>
-<div>    return F</div>
-<div>F = kraus(s)</div>
-<div>comp = sum(K.conj().T @ K for K in F.values())</div>
-<div>inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])</div>
-<div>print(&quot;2. instrument complete:&quot;, np.allclose(comp, np.eye(D)), &quot;| all generators G-invariant:&quot;, inv)</div>
+<div>CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character</div>
+<div>problem. Its contribution is more limited.</div>
 <div>&nbsp;</div>
-<div>red = lambda O, JF: JF.T @ O @ JF</div>
-<div>WA, WB = red(W, JA), red(W, JB)</div>
-<div>FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}</div>
-<div>ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \</div>
-<div>     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)</div>
-<div>print(&quot;3. intertwining V K^A V^dag = K^B for W and every Kraus operator:&quot;, ok)</div>
+<div>The framework proposes:</div>
 <div>&nbsp;</div>
-<div># exhaustive record distribution over n stages, frame A vs frame B vs neutral</div>
-<div>def record_dist(psi0, Wm, Fm, n):</div>
-<div>    out = {}</div>
-<div>    def rec(psi, hist, p):</div>
-<div>        if len(hist) == n: out[hist] = (p, psi); return</div>
-<div>        phi = Wm @ psi</div>
-<div>        for k, K in Fm.items():</div>
-<div>            v = K @ phi; q = np.vdot(v, v).real</div>
-<div>            if q &gt; 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)</div>
-<div>    rec(psi0, (), 1.0); return out</div>
-<div>phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)</div>
-<div>n = 3</div>
-<div>dA = record_dist(phiA0, WA, FA, n)</div>
-<div>dB = record_dist(V_AB @ phiA0, WB, FB, n)</div>
-<div>dN = record_dist(JA @ phiA0, W, F, n)</div>
-<div>maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)</div>
-<div>maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)</div>
-<div>maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)</div>
-<div>print(f&quot;4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, &quot;</div>
-<div>      f&quot;max |p_A-p_neutral| = {maxdpN:.2e}&quot;)</div>
-<div>print(f&quot;   max(1-|&lt;V phi_A|phi_B&gt;|) = {maxdev:.2e}, &quot;</div>
-<div>      f&quot;total prob = {sum(v[0] for v in dA.values()):.12f}&quot;)</div>
+<div>    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);</div>
 <div>&nbsp;</div>
-<div># naive &#x27;same-form&#x27; rule in frame B (B copies A&#x27;s matrices in its own coordinates)</div>
-<div>dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)</div>
-<div>tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))</div>
-<div>print(f&quot;5. naive same-form frame-B rule: total-variation distance &quot;</div>
-<div>      f&quot;from correct record measure = {tv:.3f}&quot;)</div>
+<div>    (b) candidate necessary conditions for conscious processes (physical instantiation, causal</div>
+<div>    continuity, and classicalized dynamics);</div>
 <div>&nbsp;</div>
-<div># non-injectivity: same present state, different histories (sharp flashes, no hopping)</div>
-<div>Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))</div>
-<div>Wd = red(expm(-1j*tau*Hd), JA)</div>
-<div>Fs = {k: red(K, JA) for k, K in kraus(0).items()}</div>
-<div>def run(psi, hist):</div>
-<div>    for k in hist:</div>
-<div>        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)</div>
-<div>    return psi</div>
-<div>h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]</div>
-<div>s1, s2 = run(phiA0, h1), run(phiA0, h2)</div>
-<div>print(&quot;6. records&quot;, h1, &quot;vs&quot;, h2, &quot;-&gt; same present ray:&quot;, np.isclose(abs(np.vdot(s1, s2)), 1.0))</div>
+<div>    (c) constraints on acceptable bridge theories.</div>
 <div>&nbsp;</div>
-<div># frame-relative product state becomes entangled in the other frame</div>
-<div>def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v</div>
-<div>prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)</div>
-<div>def ent(v):</div>
-<div>    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv &gt; 1e-12]</div>
-<div>    return -(sv*np.log2(sv)).sum()</div>
-<div>print(f&quot;7. entanglement entropy: frame A {ent(prodA):.3f} bits, &quot;</div>
-<div>      f&quot;frame B {ent(V_AB @ prodA):.3f} bits&quot;)</div>
+<div>The framework does not derive a unique mapping from physical states to phenomenal states. Such a</div>
+<div>mapping would require additional psychophysical principles beyond those supplied by the current CTGP</div>
+<div>formalism.</div>
 <div>&nbsp;</div>
-<div># an absolute (non-invariant) collapse operator leaves the physical sector</div>
-<div>Pabs = np.zeros((D, D))</div>
-<div>for t in itertools.product(range(N), repeat=3):</div>
-<div>    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1</div>
-<div>v = Pabs @ (JA @ phiA0)</div>
-<div>leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)</div>
-<div>print(f&quot;8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}&quot;)</div>
+<div>Consequently, CTGP should be understood as providing an ontological framework within which a</div>
+<div>consciousness theory might operate, rather than as a complete theory of consciousness itself.</div>
 <div>&nbsp;</div>
-<div># ---- 9. continuous-time relational jump process (GRW-type), frames A and B</div>
-<div>Lam, T = 1.2, 5.0</div>
-<div>JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != &#x27;none&#x27;}</div>
-<div>JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms</div>
-<div>HA, HB = red(H, JA), red(H, JB)</div>
-<div>assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))</div>
-<div>def trajectory(psi, Hm, ops, r):</div>
-<div>    t, events = 0.0, []</div>
-<div>    while True:</div>
-<div>        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam</div>
-<div>        if t + dt &gt; T:</div>
-<div>            psi = expm(-1j*Hm*(T-t)) @ psi; break</div>
-<div>        t += dt; psi = expm(-1j*Hm*dt) @ psi</div>
-<div>        keys = list(ops)</div>
-<div>        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])</div>
-<div>        k = keys[r.choice(len(keys), p=p/p.sum())]</div>
-<div>        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)</div>
-<div>        events.append((round(t, 12), k))</div>
-<div>    return psi, events</div>
-<div>same, worst, nev = True, 0.0, 0</div>
-<div>for trial in range(200):</div>
-<div>    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))</div>
-<div>    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))</div>
-<div>    same &amp;= (ea == eb); nev += len(ea)</div>
-<div>    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))</div>
-<div>print(f&quot;9. continuous time: 200 trajectories, {nev} events; &quot;</div>
-<div>      f&quot;identical event records in A and B: {same}&quot;)</div>
-<div>print(f&quot;   max(1-|&lt;V psi_A|psi_B&gt;|) at final time = {worst:.1e}&quot;)</div>
+<div>D.7 Empirical Implications</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
 <div>&nbsp;</div>
-<div># ---- 10. generic parameters: do distinct histories reach the same present ray?</div>
-<div>fin = [(h, v[1]) for h, v in dA.items()]</div>
-<div>G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)</div>
-<div>np.fill_diagonal(ov, 0); best = ov.max()</div>
-<div>ncoinc = int((ov &gt; 1 - 1e-10).sum() // 2)</div>
-<div>F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))</div>
-<div>print(f&quot;10. generic parameters, {len(fin)} three-stage histories: &quot;</div>
-<div>      f&quot;exact coincidences = {ncoinc}; largest overlap = {best:.4f}&quot;)</div>
-<div>print(f&quot;    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}&quot;)</div>
+<div>CTGP&#x27;s account of qualia generates several empirical implications, distinguishing it from purely</div>
+<div>abstract philosophy-of-mind positions:</div>
 <div>&nbsp;</div>
-<div># ---- 11. finite-width flashes: every present state is reachable by every history</div>
-<div>Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)</div>
-<div>hists = [((0, 1, 1), (1, 2, 4), &#x27;none&#x27;), (&#x27;none&#x27;, (0, 2, 0), (0, 1, 3))]</div>
-<div>res = []</div>
-<div>for h in hists:</div>
-<div>    psi = Phi.copy()</div>
-<div>    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi</div>
-<div>        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)</div>
-<div>    psi0, pr = psi.copy(), 1.0</div>
-<div>    for k in h:                               # forward run from the reconstructed start</div>
-<div>        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)</div>
-<div>    res.append((abs(np.vdot(psi, Phi)), pr, psi0))</div>
-<div>print(f&quot;11. two different 3-stage histories, same present ray: &quot;</div>
-<div>      f&quot;|&lt;end|Phi&gt;| = {res[0][0]:.12f}, {res[1][0]:.12f}&quot;)</div>
-<div>print(f&quot;    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; &quot;</div>
-<div>      f&quot;overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}&quot;)</div>
+<div>• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.</div>
+<div>  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are</div>
+<div>  incompatible with CTGP&#x27;s classicalization requirement.</div>
+<div>• Instantiation signatures: if the physically instantiated criterion is correct, there should in</div>
+<div>  principle be signatures distinguishing a process that instantiates experience from a simulation</div>
+<div>  that only represents one, whatever the substrate of either, even when the two are functionally</div>
+<div>  equivalent. Identifying such signatures is a research program, not a settled result.</div>
+<div>• Memory as re-instantiation: CTGP suggests that memory recovery is best understood as re-</div>
+<div>  instantiation of patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the</div>
+<div>  empirical finding of memory reconsolidation — the fact that recalled memories are transiently</div>
+<div>  labile and can be modified by conditions at the time of recall.</div>
 <div>&nbsp;</div>
-<div># ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state</div>
-<div># second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each</div>
-<div>def kraus_q(width, q):</div>
-<div>    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()</div>
-<div>    out = {&#x27;none&#x27;: np.sqrt(1-lam)*np.eye(D)}</div>
-<div>    for (i, j), qq in zip(pairs, q):</div>
-<div>        for dd in range(N):</div>
-<div>            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)</div>
-<div>                                                  for r in range(N))</div>
-<div>    return out</div>
-<div>def law(Fa, Fb):                    # instrument for transitions after the first</div>
-<div>    return lambda first: Fa if (first != &#x27;none&#x27; and first[:2] == (0, 1)) else Fb</div>
-<div>def run_law(psi, hist, Fa, Fb, Wm):</div>
-<div>    pr = 1.0</div>
-<div>    for m, k in enumerate(hist):</div>
-<div>        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])</div>
-<div>        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)</div>
-<div>    return psi, pr</div>
-<div>def next_law(psi, first, Fa, Fb, Wm):</div>
-<div>    Fm = law(Fa, Fb)(first)</div>
-<div>    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])</div>
-<div># (a) finite width, across initial conditions: invert the two branch products</div>
-<div>FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}</div>
-<div>Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3&gt;</div>
-<div>br1, br2 = ((0, 1, 2), (1, 2, 0)), (&#x27;none&#x27;, (1, 2, 0))</div>
-<div>starts = []</div>
-<div>for hb in br1, br2:</div>
-<div>    Fsecond = law(FA, FA_q)(hb[0])</div>
-<div>    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA</div>
-<div>    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)</div>
-<div>    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))</div>
-<div>tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)</div>
-<div>                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()</div>
-<div>print(f&quot;12a. finite width: both branches end at the same ray &quot;</div>
-<div>      f&quot;(|&lt;end|Phi&gt;| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),&quot;)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav></body></html>
+<div>D.8 Pause Argument and Process Continuity</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>A system whose physical processes are intermittently halted and resumed may report uninterrupted</div>
+<div>subjective continuity. From its internal perspective the process may appear continuous even though</div>
+<div>the underlying physical process is discontinuous. This suggests that experienced continuity does not</div>
+<div>strictly track uninterrupted physical process continuity.</div>
+<div>&nbsp;</div>
+<div>Within CTGP, this distinction is taken to support the view that the physical instantiation of</div>
+<div>processes—rather than their abstract functional structure alone—plays a role in determining whether</div>
+<div>experience occurs. The framework does not claim that all paused systems lack experience; instead,</div>
+<div>the pause argument motivates the domain-relative instantiation criterion, emphasizing that the</div>
+<div>nature of a process’s physical unfolding, including its causal continuity, may be relevant to</div>
+<div>whether it is associated with experience.</div>
+<div>&nbsp;</div>
+<div>D.9 Process Continuity vs. Experienced Continuity</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>This section contrasts process continuity with experienced continuity. A thought experiment in which</div>
+<div>a system is paused, stored, and restarted illustrates that the felt continuity of a process does not</div>
+<div>guarantee that the underlying process is continuously instantiated. Experienced continuity can thus</div>
+<div>arise from representational mechanisms even when physical becoming is intermittent.</div>
+<div>&nbsp;</div>
+<div>CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the</div>
+<div>present edge Σ_σ—may be required for processes to be associated with experience. This argument does</div>
+<div>not prove that paused systems lack experience; rather, it underscores the open question of how the</div>
+<div>continuity of physical processes relates to phenomenal experience.</div>
+<div>&nbsp;</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>&nbsp;</div>
+<div>SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal</div>
+<div>Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It</div>
+<div>is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a</div>
+<div>block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical</div>
+<div>law be generable from the present (§12.2). The role of the supernova here is narrower and still</div>
+<div>worth filling: it shows that CTGP’s account of access to the past — never retrieval, only</div>
+<div>inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.</div>
+<div>&nbsp;</div>
+<div>E.1 Distant Is Not the Same as Spacelike</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>This distinction is stated first, because every confusion about the case descends from conflating</div>
+<div>the two. The interval between two events is not classified by spatial distance alone. A signal that</div>
+<div>crosses between them disqualifies the pair from being spacelike, however far apart they are.</div>
+<div>&nbsp;</div>
+<div>Pair of events                  | Interval                        | Significance for CTGP</div>
+<div>--------------------------------+---------------------------------+---------------------------------</div>
+<div>Collapse → photon detection     | Null                            | Ordinary causal propagation</div>
+<div>(1987)                          |                                 |</div>
+<div>&nbsp;</div>
+<div>Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation</div>
+<div>                                | (ultrarelativistic; strictly    |</div>
+<div>                                | timelike, since neutrinos are   |</div>
+<div>                                | massive)                        |</div>
+<div>&nbsp;</div>
+<div>Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define</div>
+<div>Earth-state                     |                                 | “contemporaneous”</div>
+<div>&nbsp;</div>
+<div>1987 detection → Earth now      | Timelike                        | Ordinary causal succession</div>
+<div>&nbsp;</div>
+<div>Table E.1. Interval classification of the event pairs relevant to SN1987A.</div>
+<div>&nbsp;</div>
+<div>The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal</div>
+<div>inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on</div>
+<div>simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing</div>
+<div>with us; §E.5 concerns that pair alone.</div>
+<div>&nbsp;</div>
+<div>E.2 The Event in CTGP’s Tenses</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core</div>
+<div>collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within</div>
+<div>hours.</div>
+<div>&nbsp;</div>
+<div>The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing</div>
+<div>core immediately and escaped; the shock required additional hours to traverse the envelope and break</div>
+<div>out of the photosphere. Both messengers then crossed some 168,000 light-years of intervening space,</div>
+<div>taking some 168,000 years to do so, at or indistinguishably near the speed of light. Nothing outran</div>
+<div>anything. Under CTGP the correct tensed description is as follows.</div>
+<div>&nbsp;</div>
+<div>• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.</div>
+<div>• The emitted neutrino and photon fields were generated at every intervening stage, as present-state</div>
+<div>  field configurations, in unbroken causal continuity.</div>
+<div>• The 1987 detection was not the past arriving. It was a present-state detector interacting with a</div>
+<div>  present-state field whose organization is a lawful transformation of the organization the source</div>
+<div>  had when the source was present.</div>
+<div>• There is no retrieval across time. There is only inheritance within the present.</div>
+<div>&nbsp;</div>
+<div>None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source</div>
+<div>state → radiation state → later radiation state → detector state relates two adjacent stages, and at</div>
+<div>every stage only the current state exists. The chain is long; it is nowhere non-local, and at no</div>
+<div>point does a photon carry a preserved fragment of the source stage forward as an existing past</div>
+<div>object.</div>
+<div>&nbsp;</div>
+<div>E.2.1 The Light in Transit</div>
+<div>&nbsp;</div>
+<div>The supernova’s light makes the account of motion and movement in §5.5 concrete. Let τ_c be the</div>
+<div>cosmological time of the collapse, and measure distances from the explosion site in the matter</div>
+<div>frame. Neglecting the small peculiar velocities of the Large Magellanic Cloud and the Milky Way, and</div>
+<div>the small gravitational delays of the light along its path, which together alter the timing by a</div>
+<div>negligible fraction of the total, the outgoing light at cosmological time τ occupied a thin</div>
+<div>spherical shell centered on the explosion site, of radius</div>
+<div>&nbsp;</div>
+<div>        r(τ) = c(τ − τ_c),    τ ≥ τ_c.</div>
+<div>&nbsp;</div>
+<div>This holds at every value of τ, not at a sequence of sampled values. At each value the universe was</div>
+<div>in one state, and in that state the light was at one radius and at no other. Its state there</div>
+<div>included not only where it was but how it was changing: the electromagnetic field on that stage</div>
+<div>fixed the direction and rate of the light’s energy flow, through the Poynting vector</div>
+<div>&nbsp;</div>
+<div>        S = (1/μ_0) E × B,    |S| = c u,</div>
+<div>&nbsp;</div>
+<div>where u is the energy density of the radiation, with S pointing radially outward. At each stage,</div>
+<div>then, the light was mid-flight: at one place, and moving outward at c. Here “the light” means the</div>
+<div>outgoing radiation, whose quanta are photons. Photons have no sharply defined positions, and the</div>
+<div>place of the light at a stage is the place of its wave packets, which is sharp on astronomical</div>
+<div>scales.</div>
+<div>&nbsp;</div>
+<div>Between any two such stages there were others, since the progression is gapless, and r(τ) is</div>
+<div>continuous. The radius therefore passed through every value from zero to the distance D of the</div>
+<div>Earth: for every r between 0 and D there was a stage at which the shell had that radius, and at no</div>
+<div>stage did the light pass from one radius to another without passing through those between. It</div>
+<div>reached the Earth’s distance at the stage τ_{1987} fixed by</div>
+<div>&nbsp;</div>
+<div>        r(τ_{1987}) = D  ⟹  τ_{1987} − τ_c = D/c ≈ 1.68 × 10⁵ yr,</div>
+<div>&nbsp;</div>
+<div>for D ≈ 51.4 kpc ≈ 1.68 × 10⁵ light-years (§E.5.3). At every stage of the crossing the light was co-</div>
+<div>present with the Earth’s stage at the same value of cosmological time (§E.5): as the shell moved</div>
+<div>outward, the Earth moved too, along its orbit and with the rotation of the Galaxy, in the same</div>
+<div>succession of presents.</div>
+<div>&nbsp;</div>
+<div>None of the stages of the crossing exists now, and neither does the light that the detectors of 1987</div>
+<div>absorbed: its energy went into the detectors, and what remains of it is the records it formed. Light</div>
+<div>from the supernova that met no detector and no other absorber still exists, and it is still moving.</div>
+<div>The part of the shell that passed the Earth is now beyond it, on the side facing away from the Large</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-58.md">Raw Markdown</a><a href="part-57.html">Previous part</a><a href="part-59.html">Next part</a></nav></body></html>

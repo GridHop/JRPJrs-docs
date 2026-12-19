@@ -1,337 +1,283 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 64 (1,797 words)
+Part 09 of 66 (1,785 words)
 
-quantum gravity may ultimately require the abandonment of causality. CTGP regards this conclusion as
+whose worldline has ended at a singularity before a given stage is not among what exists at that
 
-interpretive rather than established.
+stage, and every worldline that continues past a level set crosses it exactly once. The future
 
+Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
 
+the data on a level set actually determine their successors, or fix the probabilities of their
 
-Within CTGP, causality is a structural feature of the generated domain M(σ). Every event contained
+successors, is a further, dynamical matter. It holds for general relativity and for relativistic
 
-within the present possesses a causal past that is likewise contained within M(σ). This follows from
+field theories with well-posed initial-value formulations, given data of suitable regularity on
 
-the causal structure of globally hyperbolic spacetimes (Theorem 17.1) and does not depend on whether
+smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
 
-the underlying microphysics is deterministic or indeterministic.
+would require a generalized formulation not established here; for the fundamental laws, including
 
+any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
 
+as a refutable commitment rather than as a consequence of the geometry.
 
-Current quantum theory does not require the conclusion that causal ordering is absent. Bell
 
-experiments constrain local hidden-variable theories but do not uniquely determine the metaphysical
 
-status of causality. Multiple interpretations of quantum mechanics remain compatible with
+CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
 
-relativistic causal structure and with all presently available observations.
+stated postulates rather than being adopted for convenience, and it matters which postulates deliver
 
+it. Becoming alone excludes closed timelike curves, since no event can be among the conditions of
 
+its own production. It does not by itself exclude every failure of global hyperbolicity. Anti-de
 
-CTGP is therefore fully compatible with standard relativistic quantum field theory in its
+Sitter spacetime contains no closed timelike curves, yet it is not globally hyperbolic, because data
 
-experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
+must be supplied at its timelike boundary at every stage. Such spacetimes are excluded by CTGP's
 
-primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
+stronger requirement that each stage suffice for its successors, with no input from a boundary, a
 
-read as the continuum description of a deeper causal ordering whose directionality is preserved even
+naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
 
-where continuum spacetime ceases to apply.
+cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
 
+these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
 
+classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
 
-CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
+not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
 
-fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
+carries falsifiable content through what it excludes: a confirmed observation of closed timelike
 
-known determining cause for a particular outcome does not imply the absence of prerequisite physical
+curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
 
-structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
+would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
 
-require strict determinism; it requires only that present reality emerges from prior generated
+closed timelike curves and laws that allow them. The two views therefore do not make the same claim
 
-reality through lawful physical processes, and that no confirmed observation presently requires the
+about global hyperbolicity, even though both are consistent with the observations to date: CTGP
 
-existence of causal influence entirely disconnected from the dynamics of physical states.
+takes a risk that eternalism does not, which is the same asymmetry that underlies the generability
 
+constraint (§12.2).
 
 
-CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
 
-determining cause while still requiring a pre-existing physical framework, lawful constraints, and
+Locating the present without the future. Cosmological time is defined on a spacetime (M, g), and the
 
-generated domain within which the event occurs. No confirmed observation presently requires the
+theorem that its level sets are future Cauchy surfaces concerns the whole manifold. It might
 
-existence of events that occur independently of all prerequisite physical structure.
+therefore seem that CTGP needs the completed block to say which surface is present. It does not. By
 
+definition, τ(p) is the supremum of the lengths of past-directed causal curves from p, so its value
 
+at p depends only on the causal past J^−(p); the regularity conditions are likewise past-directed.
 
-Retrocausality is a speculative interpretive option rather than a settled feature of quantum
+Whether an event lies on Σ_σ is therefore fixed by its past alone, and no future region enters. What
 
-physics, and it would conflict with CTGP’s postulate that the future is ontologically absent; CTGP
+makes the lengths of those past curves well defined, although the past does not exist, is what
 
-does not require it. Singularities — black hole interiors and the Big Bang — mark the breakdown of
+grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the present, fixed by the
 
-the smooth continuum description, not the breakdown of causal ordering itself.
+present’s having been preceded by causal histories of those lengths. Global statements about the
 
+full manifold belong to the mathematical representation of spacetime as it would be generated; they
 
+show that the construction is well behaved, and they do not ground which slice is present. Nor does
 
-One assumption deserves explicit statement. CTGP’s primitive ordering is definite: of two causally
+locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
 
-related stages, one precedes the other. Quantum processes with indefinite causal order, such as the
+every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
 
-quantum switch (Chiribella et al. 2013), which has been realized in photonic experiments (Procopio
+the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
 
-et al. 2015), superpose the order in which operations act on a target system. Their effective
+curve from q where it crosses S_a gives one inequality; joining a nearly maximal curve from S_a to q
 
-operations are causally nonseparable: they cannot be represented as a classical mixture of fixed
+with nearly maximal past-directed curves from its starting point gives the other. The successor
 
-operation orders. This does not by itself show that the underlying interactions lack definite causal
+level sets are therefore the surfaces of constant maximal proper-time separation from the present
 
-relations; in fixed-spacetime implementations, a suitably fine-grained description has a definite
+level set, fixed by the geometry of its future domain of dependence. The past enters only through
 
-acyclic causal order (Vilasini and Renner 2024). A definite causal structure is not, however, a
+the value a, and since only the level sets are physical, that value is a labeling convention
 
-uniquely realized history, which requires the single-outcome commitments of §10.1. CTGP requires one
+(Appendix A.3.1).
 
-realized history, not a definite classical order for every effective quantum operation, so
 
-operational causal nonseparability alone neither establishes nor refutes it. Whether quantum gravity
 
-requires indefinite causal order at the level of spacetime itself is an open question; if it did,
+Among such global statements is the event horizon of a black hole. General relativity defines it as
 
-CTGP’s primitive ordering would require generalization.
+the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
 
+where it lies on a given slice depends on all that is generated after that slice. The event horizon
 
+therefore belongs to the mathematical representation of spacetime as it would be generated, not to
 
-6.5 Timelike Character of the Spacetime Generation Field
+what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
 
+fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
 
+carry the physics of black-hole growth, including the increase of horizon area and its balance
 
-Wherever τ is differentiable, g^{μν}∂_μτ∂_ντ = −1, so ∇_μσ = F′(τ)∇_μτ is timelike there. This is
+against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
 
-not an additional assumption: it follows from the definition of cosmological time as maximal elapsed
+Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
 
-proper time. Because a timelike gradient defines a local causal orientation — a preferred arrow at
+the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
 
-each point consistent with the light-cone structure — the generation parameter behaves as a cosmic
+black-hole boundary that exists when that stage is present.
 
-time field fixed by the spacetime’s own causal and metric structure rather than by any externally
 
-imposed coordinate.
 
+Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
 
+implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
 
-Two consequences follow. First, spacetime generation has a locally defined forward direction: the
+Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
 
-timelike gradient of σ selects, at every event where τ is differentiable, which causal direction
+progression, not something freestanding that reality simply “is.” The hypersurfaces function
 
-corresponds to ontological growth, in a fully covariant manner consistent with the causal structure
+analogously to the instantaneous configurations used in classical mechanics or field theory: useful
 
-of general relativity. Second, for the canonical choice σ = τ, generation advances at unit rate in
+analytical cross-sections of a continuous process, not independently existing states stacked one
 
-the proper time of the generation flow everywhere on each stage; any variation of the rate is a
+against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
 
-function of cosmic epoch only. The generation rate is therefore not sourced by local matter density,
+generated history and should not be interpreted as an ontological accumulation of independently
 
-and §11 shows that a density-sourced rate cannot be made consistent with a timelike, matter-aligned
+existing temporal slices; it represents a single, continuous causal-temporal process viewed through
 
-foliation.
+a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
 
+uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
 
+describes one continuous process of becoming, not a series of separately existing states.
 
-6.6 The Generation Flow Vector
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
 
+hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
 
-The timelike gradient ∇_μσ is a covector. Raising its index and normalizing gives the future-
+Because σ admits representation as a scalar field in this regime, this construction is covariant
 
-directed unit vector field that we designate the generation flow vector (signature −+++):
+under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
 
+events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
 
+the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
 
-        n^μ = −∇^μσ / √f(σ)
+involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
 
+to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
 
+∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
 
-The generation flow vector n^μ represents, at each spacetime event, the local direction along which
+physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
 
-generation proceeds. It is the analog of the matter four-velocity in cosmological applications:
+CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
 
-where matter flow aligns with the generation flow (§6.3), n^μ and u^μ coincide. In more general
+claims that cosmological time, defined from the causal and metric structure alone, supplies a
 
-regions, n^μ provides the independently defined generation direction, defined through vacuum regions
+physically distinguished foliation wherever it is regular, and that in our universe this foliation
 
-as well, since cosmological time does not depend on the presence of matter.
+approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
 
+construction does not presuppose the idealized fundamental observers of standard cosmology: the
 
+maximizing geodesics of cosmological time play the role those observers would play, and they are
 
-The generation flow vector is an effective continuum construct defined only after the emergence of
+fixed by the geometry wherever cosmological time is regular, however lumpy the matter distribution.
 
-Lorentzian geometry and should not be interpreted as part of the fundamental ontology of the pre-
 
-geometric regime.
 
+This encodes CTGP’s generative temporal asymmetry: future hypersurfaces Σ_{σ′>σ} are excluded from
 
+M(σ). Figure 2 illustrates this structure.
 
-The growth edge of reality propagates along this field. More precisely, the present hypersurface Σ_σ
 
-advances in the direction of n^μ: each new level set of σ is generated by the dynamics operating
 
-along the flow defined by the generation flow vector. This connects the philosophy-of-time concept
+[FIGURE: Figure 2]
 
-of “ontological generation” to a covariant structure physicists recognize from fluid dynamics and
+  Figure 2. The generated domain M(σ). The present edge Σ_σ is the active boundary of generation;
 
-congruence theory. The generation flow vector is not an independently postulated field; it is fully
+  earlier stages Σ_{σ′} (σ′ < σ) constitute the formal history M(σ), and future stages are not part
 
-determined by the spacetime generation field σ and therefore by the causal and metric structure of
+  of the domain. Lines are schematic level sets of σ, not independently existing slices.
 
-the spacetime. Because ∇_μσ ∝ ∇_μτ and the normalized flow has vanishing acceleration wherever τ is
 
-differentiable, the generation flow lines are timelike geodesics there (Proposition 11.1). It
 
-introduces no new degrees of freedom beyond those already present in the CTGP variational structure.
+6.2 Causal-Theoretic Foundation of the Generation Parameter
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Domain of validity. Because τ is locally Lipschitz, its gradient exists almost everywhere and is
 
-locally bounded (Rademacher's theorem), so n^μ is a bounded vector field defined almost everywhere.
+CTGP introduces a scalar parameter σ intended to index the growth of the generated spacetime domain
 
-It is smooth wherever the maximizing geodesics of cosmological time form a single-valued congruence;
+M(σ). A natural concern is that any such parameter appears ad hoc: why should the ordering of
 
-the set where τ fails to be differentiable has measure zero and includes the events where those
+ontological generation be determined by a particular scalar rather than another curvature invariant
 
-geodesics cross, which is where the level sets acquire corners (§6.1; §11.4). Statements about n^μ,
+or entropy measure? A deeper answer emerges from the causal structure of relativistic spacetime
 
-the unit normal, and the lapse are accordingly almost-everywhere statements. The level sets
+itself.
 
-themselves, and with them co-presence, are defined everywhere, corners included. The flow lines also
 
-remain defined everywhere: every event lies on at least one maximizing geodesic from the initial
 
-singularity (Theorem 17.4), although at a corner more than one may pass through the same event.
+The starting point is a result due to Hawking, King, and McCarthy (1976), which suggests that in
 
-Where a smooth foliation is needed, as in the ADM formalism, the dynamics are computed in one
+suitably well-behaved relativistic spacetimes the chronological relation I^+(p) — the set of events
 
-without changing which events are co-present (§8).
+reachable from p by future-directed timelike curves — determines the conformal structure of the
 
+spacetime metric. Once the chronological ordering is known, the topology and light-cone structure
 
+can be reconstructed uniquely up to an overall conformal factor. Malament (1977) subsequently
 
-6.6.1 Propagation of the Generative Field
+strengthened this result by indicating that the causal ordering relation alone suffices to determine
 
+the conformal metric structure under mild conditions. The philosophical significance is direct:
 
+temporal precedence in relativistic spacetime is not a coordinate artifact but is already encoded in
 
-Along the generation flow, dσ/dτ = F′(τ); for σ = τ, σ advances at unit rate along every generator.
+the causal structure itself. CTGP therefore does not introduce σ as an external time parameter
 
-The propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ), obtained from the action of §9.1, is linear and
+imposed upon GR. Rather, σ is understood as a physically selected refinement of the causal ordering
 
-homogeneous in λ and reduces to a conservation law for the current λ∇^μσ when f is constant: given
+already implicit in globally hyperbolic spacetime. Most scalars — Ricci scalar, Weyl invariants,
 
-σ, it transports the multiplier λ along the flow from its value on an initial surface (§6.9).
+Kretschmann scalar — cannot serve this role because they do not increase monotonically along every
 
+future-directed causal curve and do not define Cauchy foliations; they fail the most basic
 
+requirement of a temporal ordering parameter.
 
-6.7 Constraint-Preserving Selection of the Present Foliation
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+From the causal ordering, a continuous global time function can be constructed via Geroch’s volume-
 
+time method. Let J^−(p) and J^+(p) denote the causal past and future of an event p, and let μ be an
 
-Identifying the present with a foliation also requires that each leaf be admissible initial data.
+invariant measure on spacetime. Quantities such as t^−(p) = μ(J^−(p)) increase strictly along every
 
-This requirement is supplied by the initial-value structure of general relativity. For a spacelike
+future-directed causal curve in any distinguishing spacetime and, in globally hyperbolic spacetimes,
 
-hypersurface Σ_σ to represent a physically admissible present, the induced metric h_{ij}, extrinsic
+define a continuous time function (Geroch 1970), yielding a continuous causal ordering parameter.
 
-curvature K_{ij}, and matter data on that hypersurface must satisfy the Hamiltonian constraint
+This establishes that relativistic spacetime already contains the ordering CTGP needs, independently
 
-R^{(3)} + K² − K_{ij}K^{ij} = 16πGρ and the momentum constraints ∇_j(K^j_i − δ^j_i K) = 8πGj_i.
+of any interpretive choice.
 
-These equations are consistency conditions on any admissible “instant” of the universe; a
 
-hypersurface whose induced data fail to satisfy them cannot serve as valid initial data for the
 
-Einstein–matter dynamics.
+However, a continuous causal ordering is not yet sufficient for the dynamics, whose initial-value
 
+formulation is posed on smooth spacelike hypersurfaces. This refinement is provided by the
 
+Bernal–Sánchez theorems. In any globally hyperbolic spacetime (M, g), there exists a smooth temporal
 
-CTGP therefore refines its selection principle: the present hypersurfaces Σ_σ are those members of
-
-the admissible temporal foliation for which the induced data satisfy the ADM constraints and whose
-
-succession is generated by the Einstein–matter dynamical equations without appeal to future boundary
-
-conditions. In this sense, σ labels not merely a monotone scalar ordering but a constraint-
-
-preserving family of generated presents. The parameter is not introduced as a freely chosen cosmic
-
-clock and only afterward tied to matter; rather, it indexes the sequence of hypersurfaces on which
-
-the relativistic initial-value problem is well posed. Cosmological time then selects one member of
-
-this class without further choice. Because its level sets are hypersurfaces in a solution of the
-
-Einstein–matter equations, their induced data satisfy the constraints automatically.
-
-
-
-This three-stage structure — causal ordering, Cauchy foliation, and constraint-preserving selection
-
-— grounds σ at three independent levels. The three most common objections are thereby answered: (i)
-
-“σ is arbitrary” fails because σ’s existence is guaranteed by GR causal theorems, and cosmological
-
-time fixes it uniquely up to relabeling; (ii) “why not any scalar” fails because most scalars are
-
-not monotone on all future-directed causal curves and do not define Cauchy foliations; (iii) “growth
-
-is gauge” fails because the underlying ordering derives from the causal structure of spacetime
-
-itself, not from a choice of coordinates.
-
-
-
-6.8 Ontological vs. Dynamical Status of σ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A potential source of confusion about CTGP’s theoretical commitments concerns the status of σ: is it
-
-a new dynamical field, a derived scalar, and does it carry independent energy? This subsection
-
-addresses these questions explicitly.
-
-
-
-Under the pre-geometric interpretation developed in §10.3, σ plays three distinct roles that should
-
-be explicitly distinguished: (1) as a generation parameter, it labels the sequence of causal stages
-
-that constitute the generated history M(σ), a formal representation rather than an accumulating
-
-region; (2) as an ordering structure, it induces the causal ordering whose continuum limit admits
-
-foliation by generated hypersurfaces; and (3) as an index of the minimal lawful substrate, it labels
-
-the primitive generative ordering that, together with the minimal generative laws, constitutes the
-
-minimal lawful structure required for the succession of physical states. In the emergent geometric
-
-regime, this primitive ordering admits representation as the σ field, but the field representation
-
-is not fundamental.
-
-
-
-None of these roles makes σ the source of temporal progression. In each, σ concerns the ordering of
-
-generated stages, not their production: lawful dynamics connect those stages, and generation itself,
-
-the coming-to-be of each present state from what was present, is primitive (§6.12). The deepest
+function t whose gradient is everywhere timelike, and whose level sets Σ_t = const are smooth

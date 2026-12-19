@@ -1,349 +1,341 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 25 of 70 (1,795 words)
+Part 25 of 73 (1,789 words)
 
-CTGP, a gravitational wave signal detected on the present hypersurface is the causal encoding of a
+sense in which a person facing a measurement has the same expectations as in single-domain CTGP.
 
-merger event that occurred at an earlier stage represented in M(σ) — a record of causal activity
 
-persisting in the radiation field of spacetime geometry itself. The cosmic gravitational wave
 
-background, expected to be detectable by next-generation space-based observatories, would constitute
+Some features of a domain are not features of its lineage history, such as its age and whether it is
 
-an even richer causal record: a superposition of gravitational-wave signals from astrophysical and
+the root. They depend on which events the law sampled rather than on which events occurred, and no
 
-cosmological sources across the history of the generated universe.
+record bears on them, since a founding event produces the same successor state that it would have
 
+produced as a main-line event (Proposition 17.30). Proportions of such features across domains
 
+require a further choice of measure over the tree, as comparisons between pocket universes in
 
-14.3 Large-Scale Structure Formation as Causal Continuity
+eternal inflation depend on the choice of global time (Guth and Vanchurin 2011), and BCTGP makes no
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+claims of typicality about them.
 
 
 
-The filamentary large-scale structure of galaxies and clusters observed in surveys such as the Sloan
+====================================================================================================
 
-Digital Sky Survey and the Dark Energy Spectroscopic Instrument represents the gravitational
+PART IV. Evaluation
 
-amplification of density fluctuations seeded in the early universe. These fluctuations, encoded in
-
-the CMB anisotropy field, grew through gravitational dynamics across cosmic history to produce the
-
-cosmic web observed today. This growth is a paradigm case of causal continuity: the present
-
-distribution of matter in the universe is the direct causal consequence of initial conditions at
-
-recombination, mediated by gravity, dark matter, and baryonic physics across billions of years of
-
-generated cosmic time. The correspondence between CMB anisotropies and present-day structure —
-
-quantitatively verified to high precision — indicates that the universe’s causal records are not
-
-merely qualitative but are precisely encoded and propagated. Within CTGP, this causal continuity
-
-between early and late cosmic states is not merely an empirical pattern but a structural consequence
-
-of how successive hypersurfaces are generated from prior ones through hyperbolic dynamics.
-
-
-
-14.4 Supernova Neutrinos and Relic Backgrounds
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The neutrino burst from Supernova 1987A, detected hours before the optical signal (Appendix E),
-
-provided a direct confirmation that neutrinos propagate causally from their source event, existing
-
-as present field configurations at every intervening stage. The diffuse supernova neutrino
-
-background — the superposition of neutrino emissions from all core-collapse supernovae across cosmic
-
-history — constitutes a diffuse causal record of stellar death events spanning billions of years.
-
-Similarly, the relic neutrino background from the first second of the universe, while not yet
-
-directly detected, represents the oldest surviving causal record of thermalized matter, encoding the
-
-conditions of the universe’s early hot, dense state. These diverse cosmological observables
-
-collectively indicate that CTGP’s claim about causal records is not merely philosophical but is
-
-concretely instantiated in the physical content of the observable universe: every major class of
-
-cosmological relic corresponds to a present physical signal whose organization is a lawful
-
-transformation of earlier states represented in M(σ).
-
-
-
-14.5 Record Formation as Environmental Redundancy
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The physical mechanism by which records form is decoherence. When a system interacts with its
-
-environment, correlations with the system’s state are copied into many environmental degrees of
-
-freedom; because entanglement is monogamous, the system’s coherence with any isolated partner is
-
-correspondingly diluted. What later stages contain is therefore not a preserved earlier state but a
-
-redundant, environmentally distributed record of selected properties of it — the structure Zurek
-
-calls quantum Darwinism (Zurek 2003, 2009). This gives Postulate 4 a concrete physical basis. A
-
-causal record is a present correlation, multiply copied into the environment, whose structure is a
-
-lawful transformation of an earlier organization that no longer exists. Coherence is lost through
-
-specific environmental mechanisms at specific rates, and records are correspondingly finite,
-
-redundant, and degradable (§14.6).
-
-
-
-14.6 Limits of the Causal Archive
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Crucially, causal propagation is selective and lossy. Record formation is governed by local physical
-
-dynamics — decoherence, amplification, thermalization — whose rates vary enormously across the
-
-universe: dense, strongly interacting regions both create and scramble records rapidly, while near-
-
-vacuum regions transmit signals over long distances with little distortion. The fidelity with which
-
-information about prior events is carried forward is therefore not uniform across spacetime.
-
-
-
-(1) Finite Encoding Capacity. The amount of information about Σ_{σ′} that the state on Σ_σ can carry
-
-is limited by the physical degrees of freedom of intervening fields and their dynamics. Processes
-
-such as thermalization, decoherence, gravitational mixing, and nonlinear interactions progressively
-
-degrade fine-grained information. CTGP therefore suggests that most microphysical details of earlier
-
-stages will not be recoverable at later stages, even in principle, because their causal imprints are
-
-dispersed below any reconstructible threshold.
-
-
-
-(2) Coarse-Graining and Record Formation. What Σ_σ carries is not a full record of prior microstates
-
-but a set of coarse-grained invariants—stable, redundantly encoded features of the dynamics.
-
-Cosmological relics such as the cosmic microwave background, large-scale structure correlations, and
-
-conserved quantities function as high-fidelity carriers of such information.
-
-
-
-(3) Local Variability of Epistemic Access. Because record formation depends on local physical
-
-conditions, the efficiency of causal encoding varies across spacetime. Matter-dense regions may both
-
-generate and rapidly scramble information, while near-vacuum regions can preserve signals over long
-
-distances with minimal distortion. The epistemic accessibility of past events is therefore spatially
-
-heterogeneous, reflecting underlying physical conditions rather than any global indeterminacy.
+====================================================================================================
 
 
 
 ----------------------------------------------------------------------------------------------------
 
-15. Relationship to Causal Set Theory and Growing-Block Models
+13. Objections and Replies
 
 ----------------------------------------------------------------------------------------------------
 
 
 
-The conceptual structure of Cosmic-Time Generative Presentism shares significant similarities with
+Objection O1 (Relativity of simultaneity): Presentism requires a global present, but SR denies
 
-several existing approaches in the foundations of spacetime physics while also differing from them
+absolute simultaneity.
 
-in important respects. Understanding these relationships clarifies CTGP’s position within the
 
-broader landscape of temporal ontologies.
 
+Reply: CTGP does not require an operationally absolute simultaneity relation between arbitrary
 
+spacelike-separated events. It requires a foliation adequate for cosmology and compatible with GR's
 
-15.1 Growing-Block Universe Models
+initial-value structure. Cosmological time provides a physically grounded, non-absolute global
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+'now', which on large scales is the rest frame of the CMB — not a kinematic absolute but a physical
 
+fact about our universe. The metaphysical claim concerns the ontological structure of M(σ), defined
 
+by cosmological time, not the conventions individual observers use to label events as simultaneous
 
-Growing block models propose that the past and present exist while the future does not yet exist,
+(§9.4). Those conventions remain valid ways of labeling events; what exists of any observer’s
 
-with spacetime expanding as new moments are added to the existing structure. CTGP’s architecture is
+simultaneity surface is only its overlap with the current level set of cosmological time (§9.4.1).
 
-broadly continuous with this tradition, particularly with Ellis and Rothman’s crystallizing block
 
-universe (2010). The continuity is architectural rather than ontological: in CTGP, earlier states do
 
-not persist as ontologically existing regions of spacetime — it is precisely through this
+Objection O2 (Lorentz invariance): Any preferred foliation violates Lorentz invariance.
 
-ontological absence that the causal records embedded in later physical states become the past’s only
 
-physical trace, while truths about the past are grounded in the present’s past-tensed properties
 
-(§5.2.1). Information about prior events survives only through those physical records. The universe
+Reply: A global foliation can be physically emergent while local laws remain Lorentz-invariant
 
-therefore functions not as an ever-accumulating spacetime block but as a sequence of generated
+(§9.3.1). Preferred frames in cosmology are properties of solutions, not new physics, and CTGP
 
-states whose causal history is encoded in present physical structures. The distinction has formal
+predicts no preferred-frame effects on local physics, consistent with existing null results (§12.3).
 
-consequences for the structure of the action, which is integrated only over M(σ) at each stage
 
-rather than over an accumulating manifold containing all past slices as co-existing regions. CTGP
 
-also goes beyond prior growing-block proposals by identifying the growth parameter with a geometric
+Objection O3 (Diffeomorphism invariance): 'Growth' is a gauge artifact.
 
-invariant, cosmological time, whose level sets remain future Cauchy surfaces in the presence of
 
-collapsed structure.
 
+Reply: Growth is not a gauge artifact. The temporal ordering CTGP relies on begins from the causal
 
+structure of spacetime itself: by the Hawking–King–McCarthy and Malament theorems, the causal
 
-15.2 Causal Set Theory
+ordering relation already determines the conformal structure of the spacetime metric. Geroch and
 
-~~~~~~~~~~~~~~~~~~~~~~
+Bernal–Sánchez then show that this causal ordering can be represented by smooth temporal functions
 
+whose level sets are spacelike Cauchy hypersurfaces. CTGP does not introduce temporal ordering; it
 
+selects a physically preferred representative of a class of orderings already latent in globally
 
-Causal set theory (Bombelli et al. 1987; Sorkin 2003; Dowker 2005) represents spacetime as a
+hyperbolic GR. The representative is cosmological time, defined from the causal and metric structure
 
-discrete partially ordered set of causally related events, with spacetime geometry emerging from the
+alone, which in cosmology coincides with the matter rest frame. The ontology is not a coordinate
 
-underlying causal network. Classical sequential growth models (Rideout and Sorkin 2000) provide a
+artifact but a claim about causal structure. Equivalence classes under diffeomorphisms are
 
-dynamical framework in which the causal set grows by sequential addition of new elements. CTGP
+respected; the growth claim is made at the level of equivalence classes, not coordinate labels, and
 
-shares with causal set approaches the emphasis on causal structure as fundamental to the
+cosmological time is preserved by isometries (Proposition 17.8).
 
-organization of spacetime, and the treatment of temporal ordering as arising from causal
 
-connectivity rather than being imposed externally. Both frameworks treat causal ordering as primary
 
-and view spacetime structure as emerging from chains of physical interaction. CTGP can be understood
+Objection O4 (No empirical difference): CTGP is metaphysical over-interpretation.
 
-as a continuum analogue of causal set cosmology: as discussed in §6.2, the continuous generation
 
-parameter σ may correspond, in an appropriate continuum approximation, to an averaged measure of
 
-generated causal structure — a motivating analogy rather than an established correspondence. One
+Reply: CTGP does not claim that its ontology is observable: presentist and eternalist readings of
 
-contrast deserves emphasis. Classical sequential growth dynamics is required to satisfy discrete
+identical physics are observationally equivalent (§12.1). It is nonetheless empirically exposed
 
-general covariance: physical content must be independent of the order in which elements are born, so
+through the requirement that physical law be generable from the present, which can be refuted
 
-the birth order is itself a gauge labeling, and causal-set theorists generally read the resulting
+(§12.2), and it makes commitments in the philosophy of mind that are not empirically neutral
 
-becoming as asynchronous, without a global now. CTGP’s physically calibrated global present is
+(Appendix D).
 
-therefore an additional commitment, supplied by cosmological time in the continuum regime (§6.1),
 
-rather than something inherited from causal-set dynamics. CTGP differs from causal set theory in
 
-that it does not require spacetime to be fundamentally discrete. The framework remains fully
+Objection O5 (Infinite Regress of Laws): If σ governs the emergence of physical laws, what governs
 
-compatible with the continuous spacetime manifolds of general relativity while interpreting their
+σ? This threatens an infinite regress of meta-laws.
 
-temporal structure as dynamically generated through the variational structure of σ.
 
 
+Reply: σ is not an emergent law requiring a further law to explain it but a primitive generative
 
-15.3 Process-Based and Dynamical Approaches
+structure, and explanatory chains may terminate in primitives without contradiction, as causal set
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+theory terminates at the partial order. The point is formalized by the Generative Minimality
 
+Principle (Postulate 5) and the Primitive Generative Structure Principle (§10.4).
 
 
-Several philosophical and physical frameworks treat reality as fundamentally processual rather than
 
-static. Smolin’s temporal naturalism (2013) argues that time is ontologically fundamental and that
+Objection O6 (What Is σ Defined Over?): If spacetime is not fundamental, what mathematical object
 
-physical laws change over time, sharing with CTGP the rejection of a completed four-dimensional
+does σ live on? A scalar field requires a manifold; a manifold requires spacetime; but spacetime is
 
-block as the primary ontological category. Process cosmology in the tradition of Whitehead treats
+claimed to be emergent.
 
-reality as composed of processes of becoming rather than static substances, a commitment that maps
 
-naturally onto CTGP’s generative hypersurface structure. Penrose’s conformal cyclic cosmology, with
 
-its succession of aeons, and various quantum gravity proposals also treat cosmic history
+Reply: σ is not fundamentally a field over spacetime but an ordering parameter labeling generative
 
-dynamically, albeit with different formal structures. CTGP aligns with these process-oriented
+stages; at the pre-geometric level it orders a partially ordered set of stages without requiring a
 
-approaches in emphasizing the generative character of physical reality while providing a precise
+manifold (§10.3). The continuum action of §9.1 is accordingly an effective low-energy description,
 
-formal framework grounded in standard general relativity.
+with the same status GR occupies within quantum gravity.
 
 
 
-15.4 The Distinguishing Integration of CTGP
+Objection O7 (Closed timelike curves): If spacetime admits closed timelike curves, a global Cauchy
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+foliation fails, and with it the generated present.
 
 
 
-The distinguishing feature of CTGP lies in its integration of three elements that are typically
+Reply: CTGP does not treat global hyperbolicity as a convenience: a solution with closed timelike
 
-treated separately in the existing literature. First, a generation parameter grounded in
+curves is a geometry that no sequence of generative stages could produce (§9.4.2). The known CTC-
 
-relativistic causal structure: CTGP identifies the growth parameter with cosmological time, fixed by
+admitting spacetimes — Gödel’s rotating dust universe, Tipler cylinders, and Kerr interiors beyond
 
-the spacetime’s causal and metric structure and encoded in a constrained action. Second, a temporal
+the Cauchy horizon — are either inconsistent with observed cosmological boundary conditions or
 
-ordering that is observationally accessible: in FLRW the level sets of cosmological time are the
+idealizations that break down before the chronology-violating region is reached (§9.5). The
 
-surfaces of constant cosmic time, so the generation parameter is realized by a quantity cosmology
+restriction is therefore physically motivated, and a confirmed observation of chronology violation
 
-already measures, without introducing a preferred frame beyond what is already present in standard
+would falsify the framework (§12.3).
 
-cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
 
-records embedded in successive present states provides a precise mechanism for how what was the case
 
-remains accessible, although the past is not, and never was, an independently existing spacetime
+Objection O8 (Worldline perspective): Eternalists can explain temporal experience as a worldline
 
-region. Together these components provide a framework in which temporal passage, causal structure,
+perspective within the block.
 
-and cosmic expansion are treated as aspects of a single underlying generative process rather than as
 
-separate explananda requiring separate theoretical treatments.
 
+Reply: The worldline response succeeds only if the phenomenology of temporal experience is treated
 
+as a representational illusion — a feature of how observers inside the block model their situation,
 
-CTGP is compatible with all of these, and explicitly incorporates their formal resources where
+not of how things are. CTGP rejects this on the grounds developed in §§2.2 and 3: structure alone
 
-appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
+does not amount to experience, and the felt asymmetry between past and future is a positive
 
-gravity growth models describe the growth of causal relations — the addition of ordered pairs of
+constraint on ontology. The worldline perspective is descriptive and cannot say why any part of a
 
-events, the extension of the causal partial order. CTGP adds to this an account of where experience
+static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
 
-occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
+processes, causal continuity, classicalization — within which that question can be posed
 
-causal structure: within CTGP, the currently generated physical state is the ontological locus of
+(Appendix D).
 
-physically instantiated conscious experience. Known biological experiences depend on physical
 
-processes, including the neural mechanisms responsible for sensation, internally generated imagery,
 
-cognition, and awareness. Dreams and mental imagery do not require ongoing external sensory
+Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
 
-stimulation, but they nevertheless involve physical neural activity. Insofar as qualia are
+event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
+
+a present consisting of a single point.
+
+
+
+Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
+
+invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
+
+not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
+
+accordingly does not derive the present from the symmetries of special relativity. It takes the
+
+present from the actual matter-filled solution of general relativity, whose cosmological time is
+
+regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
+
+whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
+
+model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
+
+construction selects nothing, is an idealization of those spacetimes rather than a model of the
+
+universe as a whole. That it depends on the actual solution rather than on the laws is the first of
+
+the costs acknowledged in §16.
+
+
+
+Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+
+depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
+
+Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
+
+earlier. The present state therefore seems insufficient without the past.
+
+
+
+Reply: The history such systems depend on is carried by present physical variables, here the
+
+ferromagnet’s present magnetization, which is a spatially extended present state. Generation
+
+requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
+
+lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
+
+present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
+
+hysteresis and other familiar memory effects are not of that kind.
+
+
+
+Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
+
+marks one level set as the present one.
+
+
+
+Reply: Correct, and CTGP does not claim otherwise. The geometry settles which events are co-present,
+
+not which stage is present. On an eternalist reading every level set exists, and something further
+
+would be needed to single one out. On CTGP no such selection problem arises: only the configurations
+
+on one level set of cosmological time exist, one in each branch domain, and the other level sets
+
+appear only in the formal representation M(σ, b). Presentness is supplied by the ontology, not by
+
+the time function. General relativity supplies the foliation; CTGP supplies its interpretation.
+
+
+
+Objection O12 (Idle ontology): The branch domains are posited by one clause and make no observable
+
+difference. They are idle.
+
+
+
+Reply: Correct as to observation, and BCTGP states it (Corollary 17.32). The same holds for the
+
+presentist thesis relative to eternalism (§12.1): an ontological thesis is not idle merely because
+
+records cannot decide it. What Postulate 6 changes is where chance lies. In single-domain CTGP
+
+chance settles what exists; in BCTGP what exists is fixed by the present stage and the law, and
+
+chance settles only which continuation is the main line (Proposition 17.30). That chance is not
+
+idle. It is the single-outcome generative dynamics of single-domain CTGP, running unchanged in every
+
+domain: the law samples one event at each transition, the sampled event continues the domain, and
+
+deleting Postulate 6 leaves exactly that dynamics. It makes Born probabilities chances of which
+
+event continues a domain, not only weights over domains, and which event the law sampled at each
+
+branching is a past-tensed fact of every successor domain (§5.2.5), though no record bears on it
+
+(§12.6). Whether that structural gain outweighs the added ontology is a question of the kind CTGP
+
+already treats on explanatory grounds. Measured by the criteria for adjudicating between competing
+
+interpretations in Palin (2026a), the two frameworks tie on predictive power and reproducibility,
+
+single-domain CTGP is the more economical, and BCTGP’s case rests on whether the structural gain
+
+adds enough coherence across domains to offset its lower economy. The cost is real and is listed
+
+among the costs of the view (§16), and single-domain CTGP, obtained by deleting Postulate 6, remains
+
+available to anyone who judges otherwise.
+
+
+
+Objection O13 (Physical duplication): No known law or biological process duplicates a person or a
+
+universe, and nothing is observed to duplicate.
+
+
+
+Reply: Nothing is duplicated by any process within a domain. No matter is moved, assembled, or
+
+copied; no cell divides; no energy is transferred. Within each domain every process proceeds exactly
+
+as in single-domain CTGP, and each domain conserves what single-domain CTGP conserves. The
+
+generation of a new branch domain is a feature of the generative law, at the same level as the
+
+generation of each successor stage in CTGP, which is likewise not a process occurring within a
+
+stage. That no duplication is observed is predicted, since no record in one domain bears on another.
+
+The objection is right that no established law requires Postulate 6, and BCTGP does not claim that
+
+any does (§12.6).
+
+

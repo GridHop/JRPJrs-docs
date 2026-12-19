@@ -1,289 +1,335 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 28 of 70 (1,798 words)
+Part 28 of 73 (1,796 words)
 
-(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard
+                          | count                              | event
 
-variational framework without altering the Einstein–matter dynamics, since λ = 0. Because the domain
 
-is held fixed during variation, the action also does not select the boundary of M(σ) or derive its
 
-advance; it implements constraints on a domain already specified. Which surface is present is fixed
+Where branching occurs    | Spreads locally, no faster than    | On the level set of cosmological
 
-by cosmological time (§6.1), and that the present advances is CTGP's ontological posit (§7), not a
+                          | light                              | time; differences spread no faster
 
-consequence of the action. □
+                          |                                    | than light
 
 
 
-Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
+Main line                 | None; all branches alike           | The sampled event, in every domain
 
-isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
 
-generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
 
-the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
+Probability               | Born weights, whose interpretation | Chances of main-line continuation;
 
-present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
+                          | is disputed                        | branch weights of domains (§12.6)
 
 
 
-Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
+Temporal ontology         | Usually a block universe           | Generative presentism with an open
 
-defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
+                          |                                    | future
 
 
 
-Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
+Relativity                | No preferred slicing needed        | Cosmological slicing required
 
-action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
 
-hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for σ′ <
 
-σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism therefore
+Testability               | Agrees with unitary quantum        | Collapse-type law testable;
 
-represents reality stage-relatively, without modifying the field equations. This representation is
+                          | mechanics                          | branching itself not
 
-not by itself inequivalent to a completed manifold: a block theorist may read each M(σ) as a region
 
-of a pre-existing spacetime. Whether the nested family represents a history generated stage by stage
 
-or a sequence of regions of a fixed whole is settled by an ontological assumption about the
+Table 1. BCTGP compared with Everettian many-worlds.
 
-existence of future stages, not by the mathematics. CTGP adopts the first reading; the theorem shows
 
-that its formalism expresses that reading consistently, not that the field equations or observations
 
-favor it (§12.1).
+Diverging Everettian views treat worlds as numerically distinct from the start and qualitatively
 
+identical until they differ, with no overlap (Saunders 2010; Wilson 2020). BCTGP shares their
 
+numerical distinctness above a branching but keeps a numerically shared past below it, which
 
-Proposition 17.10 (Domain Restriction and Local Dynamics). Let S_{block} = ∫_M √(−g) L_{GR} d⁴x and
+supplies the common zero of cosmological time across domains (Proposition 17.27). Wilson treats
 
-S_{CTGP}(σ₀) = ∫_{M(σ₀)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x. (i) At every point of M(σ₀), the
+actuality as indexical, each world being actual from inside; BCTGP’s branch domains are all
 
-Euler–Lagrange equations of S_{CTGP} with λ = 0 coincide with those of S_{block} together with the
+generated and so all concrete. In the Many Interacting Worlds approach, a large fixed number of
 
-norm condition. (ii) M(σ₀) has a future boundary Σ_{σ₀} and M does not, so the two domains are not
+classical worlds interact, and the interaction accounts for quantum effects (Hall, Deckert, and
 
-diffeomorphic as manifolds with boundary. The domain restriction is therefore not a difference in
+Wiseman 2014); BCTGP’s domains neither interact nor remain fixed in number.
 
-local dynamics or in any observable (Proposition 12.1). It is the formal expression of the stage-
 
-relative ontology, and whether the future boundary marks the edge of reality or only the edge of a
 
-description is an interpretive question.
+Bohmian mechanics marks one branch of an uncollapsed wavefunction by its particle configuration, and
 
+Brown and Wallace (2005) argue that the unoccupied branches contain all the structure of populated
 
+worlds. On that reading Bohmian mechanics already contains a marked main line together with real
 
-Proof. Part (i) holds because Euler–Lagrange equations are local and the constraint sector
+alternatives, close to BCTGP’s asymmetry, but its unoccupied branches have no configurations and so
 
-contributes nothing when λ = 0. Part (ii) holds because diffeomorphisms map boundary points to
+no main lines of their own (§10.5).
 
-boundary points. □
 
 
+Branching space-times (Belnap 1992) and the debate over a privileged “thin red line” among branching
 
-Corollary 17.11 (A Formal, Not Empirical, Distinction). The CTGP and block-universe variational
+futures supply the logic of shared pasts and divergent continuations. In that literature the
 
-principles differ in domain but not in local field equations or observable consequences. The
+branches are possibilities, and the question is whether one is privileged as actual. In BCTGP every
 
-distinction they encode is ontological: whether the domain of the laws is the formal history of a
+generated branch is concrete, and the main line is privileged as the continuation of its domain, not
 
-generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
+as the only actual branch. Modal realism holds that possible worlds are concrete and treats
 
-generability constraint (§12.2).
+actuality as indexical (Lewis 1986), and Bricker (2006) combines concrete worlds with one absolutely
 
+actual world. BCTGP’s branch domains are not possible worlds in either sense: they are generated
 
+regions of one branching spacetime that share a past.
 
-Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
 
-cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
 
-physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
+Decoherent-histories formalisms assign probabilities to coarse-grained alternatives that branch
 
-fractional rate of change of local hypersurface volume along the matter congruence. Rather than
+(Gell-Mann and Hartle 1994). They supply a recognized formal representation of a tree of
 
-defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
+alternatives with probabilities and could serve as a coarse-grained description of BCTGP’s tree, but
 
-quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
+they do not by themselves say which alternatives are generated.
 
-Proposition 17.6; it is constrained directly by matter content through the Einstein equations.
 
-Cosmologically, this yields a physically meaningful picture: in the early dense universe, θ is large
 
-(rapid geometric expansion); in the matter-dominated and late universe, the Raychaudhuri equation
+----------------------------------------------------------------------------------------------------
 
-predicts the observed deceleration and re-acceleration through the curvature and energy-condition
+16. Conclusion
 
-terms, without requiring the parameter dM/dσ to be interpreted as a rate of literal spacetime
+----------------------------------------------------------------------------------------------------
 
-production.
 
 
+BCTGP articulates a generative presentist ontology: earlier stages persist only through their
 
-Proposition 17.13 (Compatibility with Causal-Set Quantum Gravity). Let a discrete causal set (C, ≺)
+consequences and records, M(σ) is the formal representation of the present’s past-tensed profile
 
-be generated via sequential growth dynamics in the sense of Rideout and Sorkin (2000). Assume the
+rather than an accumulating region, and the physical configuration instantiated on the present
 
-continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a smooth temporal
+hypersurface Σ_σ, together with the configurations on the present stages of all other branch domains
 
-function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
+at the same value of cosmological time, is the whole of what exists. Put simply, an earlier state of
 
-directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
+the universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State
 
-every element in the causal set has a finite causal past at any finite stage of growth, and no
+B, leaving State A no longer existing; State B carries State A’s consequences and records, not State
 
-future elements are present at that stage; (3) the element-by-element addition of causal elements in
+A itself. The framework preserves local relativistic physics while interpreting GR’s initial-value
 
-sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
+structure as genuine becoming. It begins from a phenomenological constraint — that an adequate
 
-continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
+ontology of time must sustain the conditions under which genuine temporal becoming is possible — and
 
-direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
+develops this constraint into a formal framework grounded in cosmological time and the ADM dynamics.
 
-as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
 
-ontologically open future is compatible with at least one well-defined approach to quantum gravity.
 
-The claim that quantum gravity necessarily violates causality is accordingly a contingent
+CTGP provides a unified ontological account of three classes of phenomena that static spacetime
 
-interpretive claim, not a result established by any current quantum-gravity framework with empirical
+ontologies explain through separate structures. First, experiential temporal flow: the felt
 
-support. Remark: This result is stated as a compatibility proposition rather than a theorem because
+asymmetry between past and future, the sense of genuine succession, and the directedness of
 
-it depends on the unestablished identification of causal set theory as the correct theory of quantum
+conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
 
-gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
+propagation of the present boundary along n^μ — rather than being explained away as cognitive
 
-gravity considerations in at least one well-developed approach.
+artifacts of observer perspective within a completed block. Second, cosmological time: the natural
 
+temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
 
+merely a convenient coordinate choice but a physical expression of the generation parameter σ that
 
-Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
+parameterizes the progression of the present boundary. Third, the persistence of physical records:
 
-physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
+the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
 
-not the identification of a global present, which CTGP supplies separately through cosmological time
+relics function as causal records embedded in successive present states — present physical
 
-(§15.2).
+structures whose organization is a lawful transformation of earlier stages represented in M(σ).
 
 
 
-Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
+The theory reframes spacetime not as a static block in which past, present, and future co-exist as
 
-denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
+equally real regions of a completed manifold, but as a continuously generated causal structure whose
 
-dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector C =
+present boundary advances through cosmological time. This reframing is not a modification of the
 
-(ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U). For
+Einstein field equations but a different ontological interpretation of the same mathematical
 
-Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0, ‖C(t)‖_{Hs-1} ≤ ε e^{Kt} ∫_0^t
+formalism — one that accounts for the phenomenological datum of temporal experience that the block
 
-‖S(U(τ))‖_{Hs-1} dτ. Constraint violation therefore remains O(ε) in Sobolev norm on finite time
+universe leaves unexplained, and whose empirical exposure lies in a structural constraint on the
 
-intervals. If the source term S(U) lies within the standard gauge sector, the violation is
+form of physical law rather than in any measurement of the ontology itself.
 
-absorbable by lapse and shift adjustment. The appropriate statement is a Sobolev-norm control bound
 
-rather than a fixed numerical tolerance: CTGP-compatible perturbations preserve constraint structure
 
-to leading order. □
+CTGP’s most distinctive contributions relative to prior growing-block models are: (a) the
 
+identification of the generative present with the level sets of cosmological time, a foliation by
 
+future Cauchy surfaces that survives caustic formation and approximately coincides with the
 
-Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
+cosmological rest frame; (b) the grounding of the generation parameter in standard cosmic time, with
 
-Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
+an explicit account of its admissible relabelings; (c) the account of cosmological observables as
 
-V_1, V_2 whose initial data agree on the overlap up to order s. Let χ_1, χ_2 be a partition of unity
+causal records embedded in successive present states, with decoherence as the mechanism of record
 
-subordinate to V_1, V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. After
+formation; (d) the explicit treatment of qualia as intrinsic to physically instantiated processes at
 
-projection onto the constraint manifold via the conformal method, provided the constraint mismatch
+Σ_σ; (e) a consistency analysis establishing which generation laws are dynamically admissible,
 
-on the overlap is sufficiently small in H^{s-1}, there exists T > 0 and a unique local solution U ∈
+together with a precise statement of the ontology’s empirical standing — observationally equivalent
 
-C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound ‖U − U^{(a)}‖_{Hs-1(V′a)} ≤ C_T ‖overlap
+to eternalism for fixed physics, yet exposed through the requirement that physical law be generable
 
-mismatch‖_{Hs-1(V1 ∩ V2)} on each subpatch V′_a ⋐ V_a. The gluing claim is thereby a standard PDE
+from the present; and (f) the structural preservation of causality rather than its abandonment. CTGP
 
-construction: local CTGP foliations may be patched only through overlap data first reconciled at the
+rejects the claim that quantum gravity necessarily violates causality. Instead, it treats causality
 
-level of the Einstein constraint equations, after which the hyperbolic dynamics apply to the
+as a structural feature of the generated domain M(σ), compatible with standard relativistic quantum
 
-corrected blended data. □
+field theory at tested scales and with causal set theory as an especially natural quantum-gravity
 
+companion framework. The future remains ontologically ungenerated rather than merely epistemically
 
+inaccessible, and no retrocausal influences are required or predicted by the framework.
 
-Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
 
-spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
 
-ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
+Two results of the paper deserve emphasis because they are negative. First, the rate of generation
 
-Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
+cannot be tied to local matter density: such laws break the alignment of the present with matter
 
-(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
+within a light-crossing time of any structure, and their stable completions suppress every
 
-satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
+cosmological signature below observability. Second, no measurement can distinguish presentism from
 
-on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
+eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
 
-not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
+it stands.
 
-superluminal signaling is introduced. CTGP requires only collapse densities built from local
 
-commuting field polynomials or smeared number/energy densities with spacelike-separated supports
 
-commuting in the AQFT sense; this admissible class satisfies the conditions above, making
+The costs of the view are explicit. It gives ontological significance to a foliation selected by the
 
-hypersurface-path independence a conditional theorem rather than an assumed property. □
+actual solution rather than by the laws; it applies only to globally hyperbolic spacetimes with
 
+regular cosmological time; it posits primitive past-tensed properties; it takes laws to govern
 
+rather than merely summarize; and it requires single-outcome realism in quantum theory within each
 
-Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
+branch domain. Cosmological time supplies the ordering of the present and general relativity its
 
-generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
+lawful succession, but becoming itself remains the posit that CTGP adds to both.
 
-Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2) ∑_α L_α† L_α ≤ c_1 H_0
 
-+ c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated semigroups e^{tℒ(n)} are
 
-CPTP; (4) initial states satisfy Tr(ρ H_0) < ∞. Then for each finite interval [0,T]: sup_{t ≤ T}
+BCTGP adds one postulate and one cost. Postulate 6 generates every alternative the law admits, each
 
-‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 → 0 as n → ∞. The error bound is ‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 ≤ C_T(ε_n(ρ) +
+in its own branch domain, and the rest of CTGP holds within each domain under a single scope rule.
 
-δ_n), where ε_n(ρ) = Tr(ρ Π_{>Λn}) is the UV tail measure and δ_n is the truncation error. The
+The present of reality as a whole is the union of all domains’ stages at a common value of
 
-theorem gives the finite-mode-to-continuum passage the form of a trace-norm convergence statement,
+cosmological time; co-presence across domains is equality of cosmological time, made well defined by
 
-supplying the reference Hamiltonian, common domain, UV tail parameter, and finite-time control that
+the domains’ shared past; Einstein’s equations hold unchanged in every domain; and persons persist
 
-make the claim a genuine mathematical program. □
+through branching as numerically distinct versions, each of which was the person on the shared
 
+stage. The added cost is that neither the alternative branch domains nor which successor continues
 
+each domain makes any difference to any record within any domain, so the branching thesis, like the
 
-Proposition 17.18 (Emergent Status of σ Near Planck Scale). For curvature invariants satisfying
+presentist thesis itself, can be assessed only on explanatory grounds. Its open problems are those
 
-|R_{μνρσ}| ≪ M_{Pl}^2, σ exists as a time function whose level sets are future Cauchy surfaces,
+of single-domain CTGP on the collapse route, chiefly a relativistic generative law and the coupling
 
-given by cosmological time as in §§6.1–6.3, and it is a smooth temporal scalar field wherever the
+of gravity to collapse, together with one of its own: a relativistic implementation of slice-wide
 
-maximizing congruence is single-valued. Near Planck curvature, the smooth representation may break
+branching with the sharing condition of Postulate 6(v).
 
-down; CTGP then treats σ as the continuum image of an underlying growth ordering variable, with
 
-causal-set counting as the preferred candidate discrete realization. CTGP is therefore fundamental
 
-at the ordering level, not necessarily at the smooth-manifold level: the smooth σ-field is emergent
+Future work includes: (i) extending surface-relative time (§6.10.1) beyond exact FLRW, including
 
-in the classical regime, and singular classical regions mark breakdown of the continuum
+determining when a unique maximal Cauchy surface exists in non-uniform bouncing cosmologies, and
 
-representation rather than breakdown of temporal ordering itself. This avoids a false dichotomy
+treating past-eternal, cyclic, and emergent cosmologies, for which neither cosmological time nor
 
-between “σ is fundamental as a smooth field everywhere” and “CTGP fails wherever classical GR
+surface-relative time supplies the present; (ii) a quantum-gravity account of the primitive
 
-fails.” □
+ordering, including whether it must admit indefinite causal order; (iii) connecting CTGP’s
 
+generative structure to concrete discrete dynamics, particularly causal sets; (iv) a sharper
 
+assessment of the evidential bearing of the generability constraint; and (v) development of the
+
+psychophysical program of Appendix D.
+
+
+
+CTGP is a coherent generative ontology, preserving general relativity and compatible with standard
+
+relativistic quantum theory in its tested domain, argued on explanatory grounds and exposed to
+
+refutation through the one structural commitment presentism cannot relinquish: that the world is
+
+made, moment by moment, from what exists now.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+17. Formal Theorems and Propositions
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Theorem 17.1 (Generated-domain causal closure). Let (M, g) be globally hyperbolic. By the Geroch
+
+splitting theorem (Geroch 1970), M admits a foliation by Cauchy hypersurfaces Σ_σ with M ≅ ℝ × Σ.
+
+Define M(σ) = ⋃_{σ′<σ} Σ_{σ′}. Then for any p ∈ Σ_σ, every event of the causal past J^−(p) other
+
+than p itself lies in M(σ). Thus the generated domain is causally closed with respect to the present
+
+hypersurface.
+
+
+
+Sketch of proof. In globally hyperbolic spacetimes, each inextendible causal curve intersects each
+
+Cauchy surface exactly once. For p on Σ_σ, any point q ≠ p in J^−(p) lies on Σ_{σ′} for some σ′ < σ,
+
+since distinct points of a level set of a time function cannot be causally related; hence q ∈ M(σ).
+
+□
+
+
+
+Proposition 17.2 (Well-posed local growth). Let Σ be a smooth spacelike hypersurface carrying ADM
+
+initial data (h_{ij}, K_{ij}, matter data) that satisfy the Hamiltonian and momentum constraints and
+
+are of sufficient regularity (smooth data, or data of the finite Sobolev regularity required by the
+
+local existence theorems), and let the matter fields obey equations for which the coupled
+
+Einstein–matter system has a well-posed Cauchy problem, as minimally coupled scalar and Maxwell
+
+fields do. Then the Einstein–matter equations determine a development of the data in a neighborhood

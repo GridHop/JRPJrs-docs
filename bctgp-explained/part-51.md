@@ -1,227 +1,257 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 51 of 70 (1,786 words)
+Part 51 of 73 (1,787 words)
 
-    linear extension of the causal order; in particular, in a quasi-free state, the law of the
+    φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the
 
-    readings is the law Q_ξ of Theorem 13.21. If the configuration is not admissible, Γ_{kl} and
+    level set T = T(x). It can therefore be applied when the generative present reaches T(x), and
 
-    Γ_{lk} can both be nonzero, and the law of part (b) then differs in general from the law of the
+    the centers in each successive slab of cosmological time are drawn from that slab alone. The
 
-    collapses applied in order of their centers.
+    process is generated forward along cosmological time from the present field state and the
 
+    realized events, with no future input. This is forward generation of the mathematical
 
+    description; it is not a fully local dynamical implementation, because the support of h_x
 
-    (e) *No signaling without an ordering rule.* For a set S of pointers, let S⁻ be the set of
+    extends to T(x) + τ.
 
-    pointers whose regions meet the causal past of some O_k with k ∈ S. The joint law of the
 
-    readings in S depends only on the values ω(W(g)) for g in the span of the h_k with k ∈ S, and on
 
-    the smearings and states of the pointers in S and in S⁻. It is therefore unchanged by adding,
+    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
 
-    removing, re-preparing, or reading any further pointer, or by coupling the field to a classical
+    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
 
-    source, which acts as a kick, provided that its region does not meet the causal past of any O_k
+    about the comoving worldline through x. In the flat local model with rotation-invariant
 
-    with k ∈ S, in particular when that region is causally separated from all of them. This holds
+    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
 
-    for every configuration, admissible or not, including Sorkin’s. Part (e) concerns the modeled
+    vector at rest in the cosmic frame. This is a property of field expectation values and a
 
-    operations, namely gapless pointers and classical sources. It is not a statement about arbitrary
+    theoretical prediction of the free-field model, not by itself a measurable signature (see the
 
-    interventions, such as operations involving interacting matter, probes with internal dynamics,
+    discussion of measurable signatures below). The order that the rule assigns to law collapses
 
-    or measurements that such pointers do not realize.
+    among themselves, by contrast, affects only the joint law of their outcomes: their unread
 
+    channels commute, so reordering law collapses among themselves, without changing their positions
 
+    relative to other operations, leaves every unconditioned statistic of those other operations
 
-    (f) *A law of records for infinite configurations.* Let the centers form the Poisson process of
+    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
 
-    Candidate extension 13.27, with the smearings of its item (ii) and pre-chirped pointers of width
+    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological
 
-    σ, on any FLRW spacetime of that class, whether its spatial sections are closed, flat, or open,
+    time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames
 
-    and let ω be quasi-free. Almost surely S⁻ is finite for every finite set S of centers, and there
+    would order them differently, so the ordering rule produces cosmic-frame-dependent correlations
 
-    is a unique probability law on the readings of all centers whose marginal on every finite set S
+    among collapse outcomes.
 
-    is the law of part (b) for the configuration S ∪ S⁻. Averaged over the Poisson process, it gives
 
-    a law of marked centers. Neither an enumeration of the centers in order of T nor finiteness of
 
-    the past regions is needed. This is a probability law for the readings, which are the outcome
+    (f) *Infinite histories when past regions are finite.* Suppose that every past region D_t = { p
 
-    records. It is not a present quantum state containing infinitely many pointers, and no such
+    : t_0 < T(p) ≤ t } has finite four-volume, as in spatially closed FLRW spacetimes; every level
 
-    state is constructed here. The law is compatible with a single-outcome reading, in which each
+    set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and
 
-    record is one definite event, but it does not establish the physical generation of infinitely
+    no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is
 
-    many actual events, one present after another, in an infinite volume; that infinite-volume
+    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique
 
-    generability is open.
+    probability measure on the corresponding histories of marked centers, finite or infinite, whose
 
+    marginal on the centers and outcomes in each D_t is the law of part (a) for the domain D_t. This
 
+    projective consistency holds for the nested past regions D_t. It does not hold for an arbitrary
 
-    (g) *Forward generation for finite configurations.* For a finite configuration, let each pointer
+    subdomain D of finite four-volume: collapses outside D that precede some of those in D change
 
-    be prepared when the generative present reaches the smallest value of T on its region and read
+    the state before them, so the marginal of the global law on D differs in general from the law of
 
-    when it reaches the largest, which are T(x) − τ and T(x) + τ for the smearings of Candidate
+    part (a) for D, which applies only the collapses in D. If these regions have infinite four-
 
-    extension 13.27. Between successive presents, the field then propagates by its field equation
+    volume, as in spatially infinite FLRW spacetimes, every slab of cosmological time contains
 
-    with the local source Σ_k p_k h_k, each pointer interacts only within its region, and each
+    infinitely many centers almost surely, so its collapses cannot be applied one after another in
 
-    reading concerns a single pointer whose coupling has ended. The present state at each value of
+    order of T, and the existence of a global process is open.
 
-    T, consisting of the field and the pointers whose couplings have begun, conditioned on the
 
-    readings already made, is a density operator, and the law of the next increment depends only on
 
-    it. The readings and conditional states are those of parts (a)–(d). For the Poisson centers of
+Proof. (a) A finite sequence of normalized instruments composes to a normalized instrument. (b)
 
-    Candidate extension 13.27 on a spatially closed FLRW spacetime, only finitely many pointers
+Lemma 13.26 and Theorem 13.21(a). (c) Theorem 13.17 with Corollary 13.18; the conditions of the
 
-    begin before any given value of T, almost surely, so the construction applies at every present.
+theorem do not depend on how the order of the operations was chosen. (d) For a free field on a
 
-    On spatially flat or open FLRW spacetimes, infinitely many pointers begin in every slab of
+globally hyperbolic spacetime, φ(h) = ∫_Σ ((Eh) ∇_{nφ} − φ ∇_n(Eh)) dΣ for every Cauchy surface Σ,
 
-    cosmological time, and a complete stochastic dynamics for a present state containing them is not
+up to a sign fixed by the convention for E (Wald 1994), and the level sets of T are Cauchy surfaces
 
-    constructed here; for these spacetimes part (f) supplies the law of the records only.
+by assumption. The statement about the centers is Theorem 13.21(e). (e) Proposition 13.16(c) and
 
+(d), the rotational symmetry of h_x, and Campbell’s formula give the energy–momentum. The unread
 
+channels commute because each multiplies every Weyl operator by a number, so their duals commute on
 
-Proof. (a) The coupling commutes with every p_k, so the momenta are conserved, and in their joint
+the Weyl operators and, being normal, on the von Neumann algebra those operators generate, which
 
-spectral representation the field is driven, for each value of the momenta, by the classical source
+contains every observable of the field. The order dependence of the joint outcome law is Proposition
 
-j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
+13.23. (f) Since Vol_g(D_t) is finite, the Poisson count in D_t is finite almost surely, and since
 
-picture propagator through the support of the source is W(−j) times the phase exp(−(i/2) E_{ret}(j,
+level sets have four-volume zero, ties in T have probability zero. Given the past, the next center
 
-j)). To see this, order the coupling by a Cauchy time function and split j into pieces j_1, …, j_N
+is the first Poisson point above the current value of T, by the complete independence of the Poisson
 
-supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections that vanish as
+process, or there is no further center, an outcome of probability exp(−λ v(t′)) at the current value
 
-the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2) Σ_{a>b} E(j_a,
+t′, where v(t′) is the four-volume of the part of the region of centers with T > t′; this
 
-j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not meet the causal
+probability is positive when v(t′) is finite. Including that terminal state, both the kernel for the
 
-future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and E(j_a, j_b) = E_{ret}(j_a, j_b). The
+next center and the Born-rule kernel for the next outcome are measurable on standard Borel spaces,
 
-phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs are refined, the terms with a = b
+and the Ionescu-Tulcea theorem gives a unique measure on histories with these kernels. Its marginal
 
-vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l does not refer to the time
+on D_t is the law of part (a) for D_t, because every collapse in D_t precedes every collapse outside
 
-function. Since U is unitary and the q_k commute, so do the U† q_k U. To compute them, conjugate q_k
+it, and the later collapses, with their outcomes summed over, are trace-preserving. For an arbitrary
 
-first by the phase factor, which adds Σ_l Θ_{kl} p_l with Θ = (Γ + Γᵀ)/2, and then by exp(−i Σ_l p_l
+subdomain this argument fails at its first step, since collapses outside the subdomain can precede
 
-φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the commutator series terminating because E is a
+collapses inside it. A Poisson process of infinite intensity measure on a slab has infinitely many
 
-number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the coupling of pointer k has ended, the
+points there almost surely. □
 
-interaction density no longer contains p_k, so it commutes with q_k, and measuring q_k then has the
 
-same effect as measuring it at the end. (b) Because exp(−iΓ_{kk} p_k²/2) q_k exp(iΓ_{kk} p_k²/2) =
 
-q_k − Γ_{kk} p_k, expectations in the pre-chirped states equal expectations in the states η_k with
+In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
 
-q_k replaced by q_k − Γ_{kk} p_k. The readings thus become q_k + φ(h_k) + Σ_{l≠k} Γ_{kl} p_l in the
+is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
 
-state ω ⊗ η_1 ⊗ ⋯ ⊗ η_n. Then Σ_k s_k y_k corresponds to φ(Σ_k s_k h_k) + Σ_l (s_l q_l + b_l p_l), a
+Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
 
-sum of commuting terms, and for the Gaussian η_l, ⟨exp(i(s q_l + b p_l))⟩ = exp(−½ (s² σ_l² +
+law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
 
-b²/(4σ_l²))). The covariance is the quadratic term in s of the logarithm. Without the pre-chirp, the
+the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
 
-term Γ_{kk} p_k remains in the k-th reading. (c) In the momentum representation of the pointers, U
+unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated
 
-acts for each value of the momenta as a phase times exp(−i Σ_k p_k φ(h_k)), which is the product of
+from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
 
-the single kicks exp(−i p_k φ(h_k)) up to a phase. Tracing out the pointers integrates over the
+shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
 
-momenta with the density Π_k |η̂_k(p_k)|², where η̂_k is the momentum-space wave function of η_k;
+rule produces no signaling for the specified interventions. The Lüders control shows that this
 
-the pre-chirp does not change this density. Each factor is the kick density γ of Proposition
+conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
 
-13.15(b) with σ = σ_k, so the unread channel is the composition of the unread Gaussian collapses,
+channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
 
-which commute (proof of Proposition 13.28(e)). Proposition 13.16 gives the energy–momentum. (d) A
+although the joint laws of their outcomes differ.
 
-Gaussian collapse of φ(h_k) with width σ_k is the instrument obtained from an unchirped pointer by
 
-the instantaneous coupling V_k = exp(−i p_k φ(h_k)) followed by reading q_k: its Kraus operator for
 
-the reading y is ⟨y|V_k|η_k⟩ = η_k(y − φ(h_k)), the operator K_y of Proposition 13.12. For collapses
+Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
 
-applied in the order 1, …, n, the first Weyl relation gives V_n ⋯ V_1 = exp(−(i/2) Σ_{k>l} E(h_k,
+present Cauchy data, not physical causal locality. A smeared free-field observable can always be
 
-h_l) p_k p_l) exp(−i Σ_k p_k φ(h_k)). In a linear extension of the causal order of an admissible
+rewritten through the causal propagator as an observable on a single Cauchy surface, but the
 
-configuration, if l precedes k then O_l does not meet the causal future of O_k, so Γ_{lk} = 0 and
+collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time
 
-Γ_{kl} = E(h_k, h_l). Hence Σ_{k,l} Γ_{kl} p_k p_l = Σ_k Γ_{kk} p_k² + Σ_{k>l} E(h_k, h_l) p_k p_l,
+T(x) + τ, so its physical localization is extended in time, and a fully local dynamical
 
-and the diagonal part of the phase in U cancels the pre-chirp. U applied to the pre-chirped pointers
+implementation of the center-time rule, for instance through a coupled field, has not been given;
 
-therefore gives the same joint state of the field and the pointers as V_n ⋯ V_1 applied to the
+Propositions 13.29 and 13.31 below examine two alternatives. Second, part (c) covers the stated
 
-unchirped ones, and the readings and conditional field states agree; Theorem 13.21 identifies the
+class of operations. It does not show that arbitrary physically implementable interventions can be
 
-law of the sequential collapses as Q_ξ. For the non-admissible case, item C4(d) of Appendix C.1
+inserted without detectable effects of the ordering rule: an intervention whose region interferes,
 
-gives an example. (e) By (a), the readings in S are functions of q_k and φ(h_k) for k ∈ S and of the
+within 2τ in cosmological time, with a law collapse is ordered relative to it by the rule, and the
 
-p_l with Γ_{kl} ≠ 0 for some k ∈ S, that is, of pointers in S and in S⁻. In the product state, the
+joint statistics can then depend on that order, as in Proposition 13.23. In the realization of
 
-joint law of these commuting operators is fixed by the data listed. A classical source f adds
+Proposition 13.31, where the law’s collapses and the interventions are all realized by gapless
 
-E_{ret}(h_k, f) to the k-th reading, as a pointer with a definite momentum would, and this vanishes
+pointers, no rule orders them, and this limit does not arise. Third, the correlation structure of
 
-unless the support of f meets the causal past of O_k. Reading other pointers measures operators that
+part (e) is a statement about the collapse outcomes, which CTGP treats as primitive occurrences. It
 
-commute with the readings in S, and summing over their outcomes leaves the law of S unchanged. (f)
+shows that the event statistics depend on the cosmic frame; it does not by itself show measurable
 
-By Lemma 13.30(b), almost surely S⁻ is finite for every finite set S of centers. Given the
+Lorentz violation. By part (e), no unconditioned statistic of other operations reveals the order of
 
-configuration, the law of the readings in S is the same for every finite configuration containing S
+law collapses among themselves, so whether these correlations induce operationally detectable
 
-∪ S⁻, by (e), because the further pointers have regions that do not meet the causal past of the
+signatures requires an explicit account of how collapse outcomes are recorded in accessible
 
-regions in S. For S ⊆ S′, S⁻ ⊆ S′⁻, so the marginal on S of the law for S′ is the law for S. There
+observables. The candidate preferred-frame effects identified so far are the energy–momentum
 
-are countably many centers, so the Kolmogorov extension theorem gives a unique law on the readings
+injection of part (e) and the order effects for interfering interventions described under the second
 
-with these marginals. It depends measurably on the configuration, because the characteristic
+limit; neither has yet been shown to be measurable, as explained below. Fourth, no-signaling and
 
-functions of part (b) depend continuously on the centers in a quasi-free state. (g) By (a), the
+Lorentz invariance are different properties. Four notions must be kept apart: a Lorentz-invariant
 
-coupled propagator may be computed slab by slab along T, and within a slab the source involves only
+law, which refers to no frame; a covariant formulation with additional background structure, here
 
-the pointers whose regions meet that slab. Each pointer is read after its coupling has ended, so by
+the cosmological time, which is covariant under all isometries but not Lorentz-invariant on scales
 
-(a) the readings and conditional states are those of the complete coupled dynamics. For finitely
+where that structure matters; preferred-frame effects, which are physical consequences of such
 
-many centers, the field together with finitely many pointers has a density operator conditioned on
+structure that single out the background frame, such as the energy–momentum injection of part (e),
 
-the realized readings, and the next increment, namely propagation through the next slab, preparation
+and which amount to measurable Lorentz violation only once an operational prediction for them is
 
-of the pointers whose regions begin there, and reading of those whose regions end there, depends
+given; and superluminal signaling, which is excluded for the operations of part (c). The candidate
 
-only on it. For the Poisson centers of Candidate extension 13.27, the centers whose regions begin in
+contains preferred-frame structure and satisfies operational no-signaling for the class of
 
-a new slab are those with T(x) − τ in it, and they can be drawn from that region alone (Theorem
+interventions covered by Proposition 13.28(c). Whether a complete physical implementation remains
 
-13.21(e)). On a spatially closed FLRW spacetime, the centers with T(x) − τ below a given value lie
+non-signaling under arbitrary admissible interventions is open, and so is the quantitative question
 
-in a set of finite four-volume, because the level sets are compact, so there are finitely many of
+whether its preferred-frame effects are experimentally viable.
 
-them almost surely. □
 
 
+Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
 
-Because the pointers have no Hamiltonian, their coupling densities at spacelike-separated points
+Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
+
+per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
+
+the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
+
+this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
+
+momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
+
+cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
+
+the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
+
+a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
+
+for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
+
+of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
+
+needs an account of how the apparatus couples to the field, so that the injected energy–momentum
+
+appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
+
+directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
+
+which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any
+
+such effect depends on λ, σ, τ, ℓ, and c, which are not fixed. Fourth, any predicted signal must be
+
+compared with the experimental bounds on collapse-induced heating (Bassi et al. 2013) and on
+
+preferred-frame effects (Kostelecký & Russell 2011). Until these are supplied, the energy–momentum

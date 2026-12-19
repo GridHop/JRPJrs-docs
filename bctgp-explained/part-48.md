@@ -1,293 +1,285 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 70 (1,793 words)
+Part 48 of 73 (1,787 words)
 
-    center only if its region does not conflict with one already kept, is generable and produces
+P^μ ↦ P^μ + t L^μ + t² P^μ[u], with L^μ linear in the creation and annihilation operators and P^μ[u]
 
-    admissible configurations by construction. But which collapses occur then depends on the
+the classical energy–momentum of u. Because ω_k ≥ |k^i| mode by mode, −H ≤ P^i ≤ H as quadratic
 
-    generative order.
+forms, so a state of finite energy has finite expectations of all four generators, and N(ρ) again
 
+has finite energy. The linear terms have the form L^μ = a(g_μ) + a(g_μ)*, with ω^{−1/2} g_μ square-
 
+integrable because ĥ decays rapidly on the mass shell, and the bound
 
-    (iv) *Structure carried by realized events.* In Tumulka’s rGRWf, the law for each flash refers
+|Tr(ρ a(g))| ≤ ‖ω^{−1/2} g‖ Tr(ρ H)^{1/2} makes their expectations finite. Averaging over t
 
-    to hyperboloids centered on the same particle’s previous flash (Tumulka 2006). The local frame
+therefore gives ΔP^μ = P^μ[Eh]/(4σ²). In the mode expansion, φ(h) = ∫ dμ_m(k) (ĥ(k)* a_k + ĥ(k)
 
-    is then supplied covariantly by an earlier realized event rather than by a background. For CTGP
+a_k†) with [a_k, a_q†] = (2π)³ 2ω_k δ³(k − q), and the same computation gives the stated integral.
 
-    the law would depend on the location of a past event, so causal inheritance (C-g) requires that
+Translating h multiplies ĥ by a phase. Since ĥ ∘ Λ^{−1} is the transform of h ∘ Λ^{−1} and dμ_m is
 
-    location to be physically instantiated in the present state; whether rGRWf admits such a
+Lorentz-invariant, ΔP transforms as a four-vector. The Fourier transform of Eh is proportional to ĥ
 
-    representation is the open question noted in §13.12.
+on the mass shell, so Eh ≠ 0 exactly when ĥ is not identically zero there. Then ΔP is an integral of
 
+future-directed causal vectors with a nonnegative weight that is not almost everywhere zero. For
 
+m > 0 these vectors are timelike. For m = 0 they are null, but ĥ is real-analytic and the future
 
-    (v) *Cosmological structure.* Where cosmological time T is regular, it is defined by the metric
+light cone in 3 + 1 dimensions, with its vertex removed, is connected, so ĥ is nonzero on an open
 
-    alone, so T ∘ ψ = T for every time-orientation-preserving isometry ψ. A smearing rule built only
+subset of the cone containing non-parallel null directions, and their sum is timelike. (d) By
 
-    from T and g is then covariant under the entire isometry group. In an FLRW spacetime, for
+Proposition 13.12, ω_N(W(f)) = exp(−E(h, f)²/(8σ²)) ω(W(f)). Differentiating ω_N(W(sf + tg)) twice
 
-    example, h_x can be the product of a function of T(p) − T(x) and a function of the distance from
+at s = t = 0 shows that the symmetrized two-point function changes by E(h, f) E(h, g)/(4σ²), whose
 
-    the comoving worldline through x, measured within the level set of p, with support small enough
+integral kernel is (Eh)(x)(Eh)(y)/(4σ²), a smooth function because Eh is a smooth solution; the
 
-    for that function to be smooth (Candidate extension 13.27). In FLRW spacetimes with a big-bang
+antisymmetric part, iE/2, is unchanged. Adding a smooth symmetric kernel preserves the wavefront-set
 
-    singularity the isometries fixing a point form a compact group, the rotations about the comoving
+condition that defines Hadamard states. In Hadamard point-splitting, the renormalized stress–energy
 
-    worldline through it, so the obstruction of Proposition 13.24 does not arise. By symmetry, the
+tensor is obtained by applying a fixed bidifferential operator to the two-point function minus a
 
-    stress–energy injected by a collapse then singles out the cosmic rest frame. Cosmological time
+state-independent Hadamard parametrix, taking the coincidence limit, and adding local curvature
 
-    could also fix the order of conflicting collapses covariantly.
+terms that are the same for every state (Wald 1994; Hollands & Wald 2015). The difference between
 
+ω_N and ω is therefore that operator applied to (Eh ⊗ Eh)/(4σ²), whose coincidence limit is
 
+T^{cl}_{μν}[Eh]/(4σ²). □
 
-    (vi) *A mediating field.* Bedingham (2011) obtains a Lorentz-covariant collapse dynamics free of
 
-    the divergences of point-like collapse by letting the collapse act through an additional
 
-    relativistic field. Whether a construction of this kind can be represented generably on CTGP’s
+The dimension matters for the last statement of (c). In 1 + 1 dimensions the same formula holds with
 
-    hypersurfaces is open.
+d³k/(2π)³ replaced by dk/(2π), and ΔP(h) is timelike if m > 0. For m = 0, however, the light cone
 
+consists of two null rays, ĥ can vanish on one of them, and ΔP(h) is then null.
 
 
-    (vii) State-dependent smearings would make the unread dynamics nonlinear in the state. Theorem
 
-    13.17, which concerns linear maps, would then no longer apply, and such rules are not pursued
+Three consequences follow. First, the exact cost agrees with the standard collapse-model result.
 
-    here.
+With σ² = r_C²/2, K_y is the GRW localization operator of width r_C, and part (a) gives
 
+3ħ²/(4m r_C²) per hit, hence 3λħ²/(4m r_C²) per unit time at hit rate λ (compare Bassi et al. 2013).
 
+Second, part (b) is the exact case of the weak-collapse expansion N* = exp(−ad_A²/(8σ²)), with
 
-The CTGP-specific conclusion should be stated carefully. Route (v) uses only structure that CTGP
+ad_A(B) = [A, B], which gives N*(H) − H = −(1/(8σ²)) [A, [A, H]] + O(σ^{−4}) whenever the series
 
-already posits, and §13.11 shows that it addresses both obstructions consistently: the resulting
+makes sense. The expansion terminates when [A, [A, H]] is a multiple of the identity. Third, the
 
-dynamics is complete and normalized on every domain of finite four-volume, it can be generated
+field cost grows as the collapse region shrinks. For a massless field and h_ℓ(x) = ℓ^{−4} χ(x/ℓ),
 
-forward along cosmological time in its free-field representation, and it admits no signaling between
+substituting k → k/ℓ gives ΔP(h_ℓ) = ℓ^{−3} ΔP(χ) at fixed σ, while the vacuum variance of φ(h_ℓ)
 
-causally separated regions for the operations it covers. But it gives cosmological time a dynamical
+scales as ℓ^{−2}. At a fixed ratio ε of σ to the vacuum spread of φ(h_ℓ), the energy injected per
 
-role. The collapse law, and in principle its observable consequences, would then refer to the
+collapse is therefore proportional to ħc/(ε² ℓ). Part (d) gives the corresponding local statement on
 
-generative foliation, which would change from empirically invisible, as in Corollary 13.5, to a
+a curved background.
 
-physical hypothesis subject to test, the dynamical case of §14.6. The same holds for thinning in
 
-generative order in route (iii). Whether CTGP should accept such a role is a decision about the
 
-framework, not a result. Section 13.11 therefore develops route (v) as an explicitly labeled
+In the numerical checks (Appendix C.1, items C1 and C2), the Kraus integral and the Gaussian mixture
 
-candidate extension, so that what it would assert and predict can be assessed, and does not adopt
+of kicks both reproduce the multiplier exp(−(a − a′)²/(8σ²)), to 2.4 × 10⁻¹⁴ and 7.8 × 10⁻¹⁶. For a
 
-it. Without it, the remaining covariant options are routes (iv) and (vi) and a formulation of local
+particle with an anharmonic potential, the energy increment is ħ²/(8mσ²) to twelve digits, in the
 
-collapse that does not attach an extended region to a point. None of these has yet been given for
+ground state and in a random state alike. On a lattice field, the double-commutator and Fourier
 
-fields in a form that CTGP can adopt.
+expressions agree to 5 × 10⁻¹⁶. For a massive field in 1 + 1 dimensions, under a boost of rapidity
 
+0.5, ΔP transforms as a four-vector to 1.3 × 10⁻¹⁶.
 
 
-The numerical checks (Appendix C.1, item C3) use a massless field in 1 + 1 dimensions, with causal
 
-diamonds of half-size 0.5 as regions. For these smearings the causal propagator can be computed
+Q13.9 Algebra Preservation: A Sufficient Condition for No-Signaling
 
-exactly, and it vanishes exactly for causally separated regions. Poisson counts have mean 96.00 and
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-variance 96.35 at expected value 96. At intensity 1.5, the fraction of admissible configurations
 
-falls from 0.599 to 0.015 as the box side grows from 1 to 2.5, below the bound of Proposition 13.22
 
-throughout. Over 300 admissible configurations, with 1265 collapses and 1176 distinct linear
+The proofs of Theorems 13.9(b) and 13.13(b) use the free field only to show that a certain algebra
 
-extensions, the outcome covariances agree to 1.8 × 10⁻¹⁵. In direct Hilbert-space computations for
+of observables is carried into itself by the operations between the one being tested and the
 
-three-collapse configurations, the history laws of different linear extensions agree to 4.8 × 10⁻¹⁶,
+targets. That structure can be isolated, and it does not depend on central commutators.
 
-and the characteristic function matches the closed form to 1.8 × 10⁻¹⁴. For two overlapping regions,
 
-the variance shift is E(h_1, h_2)²/(4σ_1²) to ten digits, and the two orders differ in total
 
-variation by 0.057.
+Theorem 13.17 (No-signaling by algebra preservation). Let ω be a normal state on B(H), and let o_1,
 
+…, o_n be operations performed in this order, each a normal instrument I_m with a standard Borel
 
+outcome space (Ω_m, 𝔉_m). Write I_m*(Δ) for the Heisenberg dual of I_m(Δ) and N_m* = I_m*(Ω_m) for
 
-Q13.11 A Candidate Extension: Collapse Guided by Cosmological Time
+the dual of its unread channel. For a set X of target operations and Borel sets Δ_x, x ∈ X, the
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+unconditioned joint probability of the target outcomes is
 
 
 
-This subsection develops route (v) of Remark 13.25 as a candidate extension of CTGP. It is not
+        P(Δ_x : x ∈ X) = ω(T_1*(T_2*(⋯ T_n*(1) ⋯))),
 
-adopted. It gives cosmological time a role in the collapse law, which CTGP’s postulates do not
 
-contain, and accepting that role would be a decision about the framework (§14.6). The purpose is to
 
-state exactly what the extension would assert, what can be proved about it, what it would predict,
+where T_m* = I_m*(Δ_m) if m ∈ X and T_m* = N_m* otherwise, so that the outcomes of all non-target
 
-and how far it can be realized by a physical coupling.
+operations are summed over rather than conditioned on. Fix a non-target operation j, and suppose
 
+there is a linear subspace 𝔐 ⊆ B(H) containing 1 such that:
 
 
-Lemma 13.26 (Cosmological-time order and causal order). Let T be a time function, and suppose that
 
-every collapse region lies in a slab of cosmological time around its center, O_x ⊆ { p : |T(p) −
+    (i) I_x*(Δ)(𝔐) ⊆ 𝔐 for every target operation x performed after j and every Δ;
 
-T(x)| ≤ τ }.
 
 
+    (ii) N_k*(𝔐) ⊆ 𝔐 for every non-target operation k ≠ j performed after j;
 
-    (a) If T(x_j) − T(x_i) > 2τ, then O_i does not meet the causal future of O_j. Ordering collapses
 
-    by the cosmological time of their centers therefore agrees with causal precedence for every pair
 
-    whose centers differ in cosmological time by more than 2τ.
+    (iii) N_j*(B) = B for every B ∈ 𝔐.
 
 
 
-    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
+Then the joint law of the target outcomes is the same whether j is performed, omitted, or replaced
 
-    region that is symmetric under time reflection about its center. If O_j meets the causal future
+by any other operation satisfying (iii). Condition (iii) holds in particular whenever j has Kraus
 
-    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
+operators in the commutant 𝔐′, and operations performed before j are unrestricted.
 
-    every admissible configuration, ordering by the times of the centers is a linear extension of
 
-    the causal order.
 
+Proof. Let j be the m-th operation and set B = T_{m+1}*(⋯ T_n*(1) ⋯). Starting from 1 ∈ 𝔐 and
 
+applying the maps T_n*, …, T_{m+1}* in turn, conditions (i) and (ii) keep every intermediate
 
-Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has T ≤
+operator in 𝔐, so B ∈ 𝔐. By (iii), T_j*(B) = N_j*(B) = B, which is the value obtained when j is
 
-T(x_i) + τ < T(x_j) − τ, which is at most the value of T at every point of O_j. (b) Write vectors as
+omitted, and the same holds for any replacement satisfying (iii). The remaining maps T_{m−1}*, …,
 
-a = (a⁰, a^s), with a^s the spatial part, and let O_k = O + x_k, d = x_j − x_i, and D = O − O. Then
+T_1* and the state ω are unchanged. If K_y ∈ 𝔐′ for almost every outcome y of j, then
 
-O_j meets the causal future of O_i exactly when d ∈ J⁺ + D, with J⁺ the closed future cone, and O_i
+N_j*(B) = ∫ K_y† B K_y dν(y) = B ∫ K_y† K_y dν(y) = B. □
 
-meets the causal future of O_j exactly when −d ∈ J⁺ + D. The set D is convex and invariant under a ↦
 
-−a, and, because O is symmetric under time reflection, it is also invariant under (a⁰, a^s) ↦ (−a⁰,
 
-a^s). Suppose d⁰ ≤ 0 and d = k + w with k ∈ J⁺ and w ∈ D. Then w⁰ = d⁰ − k⁰ ≤ d⁰ ≤ 0. The set D
+Corollary 13.18 (Random local automorphisms). Suppose that every unread non-target operation k
 
-contains (−w⁰, −w^s) and (w⁰, −w^s), and hence, by convexity, w′ = (w⁰ − 2d⁰, −w^s), because w⁰ ≤ w⁰
+performed after j is an average of automorphisms, N_k*(B) = ∫ U_k(t)* B U_k(t) dμ_k(t) with
 
-− 2d⁰ ≤ −w⁰. Then −d − w′ = (k⁰, −k^s), which lies in J⁺, so −d ∈ J⁺ + D and the relation is mutual.
+unitaries U_k(t) and a probability measure μ_k, and that 𝔐 is σ-weakly closed and mapped into itself
 
-A one-way relation therefore forces d⁰ > 0. On an admissible configuration every relation between
+by B ↦ U_k(t)* B U_k(t) for μ_k-almost every t. Then (ii) holds. For a free field, Gaussian
 
-regions is one-way, and the causal order is the transitive closure of these relations, so it
+collapses and random displacements are of this form with U_k(t) = e^{−itφ(h_k)} or W(h), each of
 
-increases the time of the centers. □
+which multiplies every Weyl operator by a phase. They therefore preserve the von Neumann algebra 𝔐_X
 
+generated by { W(g) : g ∈ V_X }, for every target set X, and Theorem 13.17 gives Theorem 13.13(b)
 
+for these operations.
 
-Candidate extension 13.27 (Collapse guided by cosmological time; not adopted). Let (M, g) be an FLRW
 
-spacetime with a big-bang singularity, so that its cosmological time T is regular, coincides with
 
-the FLRW time, is smooth, and has Cauchy surfaces as level sets (§13.1), and let φ be the free field
+Proof. A weak integral of a bounded measurable family in a σ-weakly closed subspace lies in that
 
-of §13.6. The candidate is stated for this class only. For other spacetimes with regular
+subspace, since a normal functional that vanishes on the subspace vanishes on every member of the
 
-cosmological time, a smooth smearing law built from T and g alone would first have to be specified.
+family and hence on the integral. □
 
 
 
-    (i) *Locations.* Collapse centers form a Poisson process with intensity λ dVol_g in the region T
+The theorem locates the role of relativistic causality exactly. Microcausality supplies (iii): if 𝔐
 
-    > t_0, as in Definition 13.20, where t_0 > τ is fixed by condition (ii). If the universe
+is generated by observables localized in the target regions and j is localized in a region causally
 
-    recollapses at a finite cosmological time T_{max}, the region is t_0 < T < T_{max} − τ, so that
+separated from all of them, the Kraus operators of j commute with 𝔐. It does not supply (ii), which
 
-    every collapse region lies in the spacetime.
+is a condition on the composed dynamics of the intervening operations. Example 13.10 is a case in
 
+which (ii) fails. The unread Lüders instrument at C maps W(s f_B) to W(s f_B) G(φ(f_C)) for a non-
 
+constant function G, which lies outside the algebra generated by W(s f_B), and Alice can then signal
 
-    (ii) *Smearing law.* Each smearing h_x is built from T and g alone and is supported in the slab
+to Bob. Microcausality alone therefore does not exclude Sorkin-type signaling. What must be
 
-    |T − T(x)| ≤ τ: h_x(p) = c χ((T(p) − T(x))/τ) ψ₀(d_x(p)²/ℓ²), where d_x(p) is the proper
+controlled is closure of a target algebra under the composed intervening operations. The theorem
 
-    distance, within the level set of p, from the comoving worldline through x, χ and ψ₀ are fixed
+also concerns unconditioned statistics only: conditioning on the outcome of an intervening operation
 
-    smooth functions with ψ₀ supported in [0, 1), and c is a constant. The radius ℓ and the earliest
+is not covered, and in general it can reveal what was done at j. Its scope is that of a sufficient
 
-    time t_0 of item (i) are chosen so that, for every center with T(x) > t_0, the slab stays away
+condition. It shows that one particular unread operation cannot influence the unconditioned target
 
-    from the big bang and the support lies within a normal neighborhood of the worldline in every
+statistics; it does not cover protocols in which later operations are chosen according to earlier
 
-    level set it meets, that is, inside the injectivity radius of those level sets, which is
+outcomes, and it is not a theorem about every relativistic signaling protocol. Its operational
 
-    infinite for flat and open FLRW slices and equals π times the curvature radius for closed ones.
+reading depends on identifying correctly where each operation is localized and which regions are
 
-    There d_x² is smooth, so h_x is a smooth test function of compact support; the distance itself
+causally separated, and for interacting fields its hypotheses must be verified for physically
 
-    can fail to be smooth at cut points, which this choice excludes.
+realizable instruments before it yields any conclusion.
 
 
 
-    (iii) *Ordering rule.* Collapses are applied in order of increasing T(x); ties have probability
+Nothing in Theorem 13.17 refers to free fields. For interacting fields, conjugation by e^{itA}, with
 
-    zero.
+A an interacting local observable, does not in general map a target algebra into itself, and the
 
+problem is to find nontrivial instruments for which (i)–(iii) hold. Instruments induced by coupling
 
+a probe to the field in a compact region are natural candidates, because their causal properties are
 
-    (iv) *Update.* Each collapse is the Gaussian collapse of φ(h_x) with width σ (Proposition
+controlled by the coupled dynamics (Fewster & Verch 2020). An operationally causal measurement
 
-    13.12).
+scheme is not, however, a spontaneous collapse law, and the latter needs an additional physical
 
+mechanism.
 
 
-The parameters are λ, τ, ℓ, σ, c, and t_0.
 
+Target result 13.19 (Interacting probe instruments). For a scalar field with a λφ⁴/4! self-
 
+interaction, coupled to a probe in a compact region, compute the induced instrument to the lowest
 
-Proposition 13.28 (Properties of the candidate extension).
+nontrivial order in λ. Check that the free limit reproduces §13.6. Then determine whether conditions
 
+(i)–(iii), or the causal factorization of the probe framework, hold at that order for composed
 
+operations, including an intermediate operation in Sorkin’s configuration, with a deliberately
 
-    (a) *Completeness.* Every finite configuration of centers, admissible or not, receives a
+inadmissible instrument as a negative control. Such a calculation establishes a result to the order
 
-    normalized joint law of outcomes. The candidate therefore defines an unconditional collapse
+computed. It is not an existence theorem for interacting quantum field theory in four dimensions.
 
-    dynamics on the full Poisson configuration space of any domain of finite four-volume.
 
 
+Q13.10 Randomly Located Collapses
 
-    (b) *Agreement with the causal-order dynamics.* The ordering rule agrees with causal precedence
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    for every pair of collapses whose centers differ in cosmological time by more than 2τ. In the
 
-    flat local model of Lemma 13.26(b), the law coincides with that of Theorem 13.21 on every
 
-    admissible configuration, and the candidate extends it to the remaining configurations.
+Corollary 13.14 fixes the possible collapse regions in advance. The natural next step is to let the
 
+law choose the locations, with a distribution that refers to no coordinates or foliation. This
 
+subsection carries out that step on a fixed globally hyperbolic background, proves what survives
 
-    (c) *No signaling for the covered operations.* In any finite configuration, let Y be a set of
+exactly, and identifies the two places where the construction meets obstructions.
 
-    collapses, and let j be an operation, inserted at any position in the sequence, whose Kraus
 
-    operators commute with every W(g), g in the span of the h_y with y ∈ Y, the other operations
 
-    being the law’s collapses or Weyl-diagonal operations. Then the unconditioned joint law of the
+Definition 13.20 (Poisson collapse network). Fix the free field of §13.6 on a globally hyperbolic
 
-    outcomes in Y does not depend on whether j is performed. This holds in particular when j is
-
-    localized in a region causally separated from every O_y.
-
-
-
-    (d) *Forward generation in the free-field representation.* The collapse at x is a function of
-
-    φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the
-
-    level set T = T(x). It can therefore be applied when the generative present reaches T(x), and
+spacetime (M, g), in a quasi-free state such as the vacuum or another quasi-free Hadamard state. Fix

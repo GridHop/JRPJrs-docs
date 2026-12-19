@@ -1,6 +1,22 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 03 of 3 (1,012 words)
+Part 03 of 3 (1,142 words)
+
+learned for particular sounds, shapes, and gestures and on built-in biases toward some of them, so
+
+influence of this kind operates only through the agent's evaluation. Coercion by threat is influence
+
+of this kind. It does not override the agent's evaluation; it gives that evaluation a reason, and
+
+the agent who complies is accountable for the choice, as the one who threatened is accountable for
+
+the threat. Coercion can also use force, as when someone's arm is twisted behind their back until
+
+they comply. Force that moves the body bypasses evaluation; force that restrains or hurts limits
+
+what the body can do, and severe pain can impair evaluation itself, reducing accountability to that
+
+extent; the demand that accompanies the force still works through the agent's evaluation. Aristotle
 
 already observed that acts done under threat are chosen at the moment of acting and so are closer to
 
@@ -100,15 +116,15 @@ illusory. They are higher-level causal structures arising from sufficiently orga
 
 dynamics. The organism's internally generated evaluations, anticipatory models, and recursive
 
-control processes genuinely participate in shaping future outcomes, even while remaining fully
+control processes genuinely play a causal role in shaping future outcomes, even while remaining
 
-embedded within the causal structure of the physical world. Because those processes are responsive
+fully embedded within the causal structure of the physical world. Because those processes are
 
-to reasons, they also ground accountability for the actions they produce. The same capacity to
+responsive to reasons, they also ground accountability for the actions they produce. The same
 
-detect and revise one's own states is what distinguishes an agent whose inputs or values have been
+capacity to detect and revise one's own states is what distinguishes an agent whose inputs or values
 
-manipulated, or who acts under threat, from a puppet whose evaluation has been bypassed.
+have been manipulated, or who acts under threat, from a puppet whose evaluation has been bypassed.
 
 
 

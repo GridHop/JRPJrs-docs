@@ -1,131 +1,501 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 64 of 64 (676 words)
+Part 64 of 66 (1,798 words)
 
-print('   A-time: ' + ', '.join('P_A(%.1f) = %.6f' % (t, P_A(t)) for t in (-0.5, 0.0, 0.5, 1.0)))
+print('       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = %.1e'
 
-print('   B-time: ' + ', '.join('P_B(%.1f) = %.6f' % (t, P_B(t)) for t in (-1.0, -0.4, 0.2, 0.6)))
+      % np.abs(P1 - L @ P0).max())
 
-print('   O is a projector on the sector: max |O^2 - O| = %.1e'
 
-      % max(np.abs(O(O(c)) - O(c)).max() for c in chi))
 
+print('C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions')
 
+# Collapse regions are causal diamonds of half-size dl in light-cone coordinates
 
-print('Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S')
+# u = t - x, v = t + x, with product smearings beta(u) beta(v).
 
-V1, V2 = kron(sy, I2), kron(P1, sx)
+zn, zw = np.polynomial.legendre.leggauss(200)
 
-g1, g2 = pulse(np.pi / 8), pulse(np.pi / 2)
+Ib = np.sum(zw * bump(zn))
 
-psi_neg, psi_pos = system_state(), system_state()
+beta = lambda z: bump(z) / Ib                       # normalized bump on [-1, 1]
 
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi_neg, psi_pos])
+gn, gw = np.polynomial.legendre.leggauss(64)
 
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
 
-sstar = 1.0 + Ds.max()
 
-P_phys = sum(np.linalg.norm(E @ U[at(sstar)] @ c)**2 for U, c in zip(UD, chi)) * ds
+def Bcdf(z):
 
-PA = sum(np.linalg.norm(E @ U[at(4.0)] @ c)**2 for U, c in zip(UD, chi)) * ds
+    z = np.clip(z, -1, 1)
 
-taup = sstar - Ds.min()
+    s = -1 + np.outer(z + 1, gn + 1) / 2
 
-PB = sum(np.linalg.norm(E @ U[at(taup + D)] @ c)**2 for U, D, c in zip(UD, Ds, chi)) * ds
+    return (z + 1) / 2 * (beta(s) @ gw)
 
-G1, G2 = expm(-1j * np.pi / 8 * V1), expm(-1j * np.pi / 2 * V2)
 
-mu = [np.sum(np.abs(chi[Ds < 0])**2) * ds, np.sum(np.abs(chi[Ds > 0])**2) * ds]
 
-p_rec_first = np.linalg.norm(E @ G1 @ G2 @ psi_neg)**2
+def Sfun(dd):
 
-p_rot_first = np.linalg.norm(E @ G2 @ G1 @ psi_pos)**2
+    """int int beta(z) beta(z') sgn(z - z' + dd); exactly +-1 for disjoint supports"""
 
-print('   P_phys = %.12f   P_A(4.0) = %.12f   P_B(%.2f) = %.12f' % (P_phys, PA, taup, PB))
+    if dd >= 2:
 
-print('   definite orders: record first %.6f (weight %.4f), rotation first %.6f (weight %.4f)'
+        return 1.0
 
-      % (p_rec_first, mu[0], p_rot_first, mu[1]))
+    if dd <= -2:
 
-print('   weighted mixture of the two definite orders = %.12f'
+        return -1.0
 
-      % (mu[0] * p_rec_first + mu[1] * p_rot_first))
+    if dd < 0:
 
+        return -Sfun(-dd)
 
+    return np.sum(zw * beta(zn) * (2 * Bcdf(zn + dd) - 1))
 
-print('Case 3: the same interactions, an offset-coherent observable (H_S = 0)')
 
-psi0 = system_state()
 
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi0, psi0])
+def relation(pts, dl):
 
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
+    """R[i, j]: region j meets the causal future of region i"""
 
-fplus = bump((Ds + 1.6) / 0.25) + bump((Ds - 1.6) / 0.25)
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
 
-fplus = fplus / np.sqrt(np.sum(fplus**2) * ds)                # coherent superposition of offsets
+    R = (u[None, :] - u[:, None] > -2 * dl) & (v[None, :] - v[:, None] > -2 * dl)
 
-amp_phys = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
+    np.fill_diagonal(R, False)
 
-amp_A = sum(fp * (U[at(4.0)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
+    return R
 
-amp_B = sum(fp * (U[at(taup + D)] @ c) for fp, U, D, c in zip(fplus, UD, Ds, chi)) * ds
 
-W1, W2 = G1 @ G2, G2 @ G1                       # offset -1.6: record first; +1.6: rotation first
 
-pred = 0.5 * (1 + np.vdot(W1 @ psi0, W2 @ psi0).real)
+def geometry(pts, dl, scale):
 
-mix = 0.0
+    """relation and E_ij = E(h_i, h_j), with E(t, x) = -(sgn u + sgn v)/4"""
 
-for sgn in (-1, 1):                             # incoherent mixture of the two offsets
+    n = len(pts)
 
-    sel = np.sign(Ds) == sgn
+    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
 
-    ch = chi * sel[:, None] / np.sqrt(np.sum(np.abs(chi[sel])**2) * ds)
+    E = np.zeros((n, n))
 
-    a_ = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, ch)) * ds
+    for i in range(n):
 
-    mix += 0.5 * np.vdot(a_, a_).real
+        for j in range(i + 1, n):
 
-print('   P(+): clock-neutral %.12f, relative to A %.12f, relative to B %.12f'
+            val = -scale**2 / 16 * (Sfun((u[i] - u[j]) / dl) + Sfun((v[i] - v[j]) / dl))
 
-      % (np.vdot(amp_phys, amp_phys).real, np.vdot(amp_A, amp_A).real, np.vdot(amp_B, amp_B).real))
+            E[i, j], E[j, i] = val, -val
 
-print('   (1 + Re<W1 psi, W2 psi>)/2 = %.12f; incoherent mixture of offsets gives %.12f'
+    return relation(pts, dl), E
 
-      % (pred, mix))
 
 
+def topo(R, rng=None):
 
-Output:
+    """a linear extension of R (random if rng is given); None if R has a cycle"""
 
+    n = len(R)
 
+    indeg = R.sum(0).astype(int)
 
-Case 1: one record written by an interaction keyed to clock A
+    order, avail = [], [i for i in range(n) if indeg[i] == 0]
 
-   offsets Delta in [0.06, 1.64]; interaction in A-time [0, 1]
+    while avail:
 
-   P_phys = 0.139627690767   P_A(2.0) = 0.139627690767   P_A(4.0) = 0.139627690767
+        k = avail.pop(rng.integers(len(avail)) if rng is not None else 0)
 
-   P_B(0.94) = 0.139627690767   P_B(3.0) = 0.139627690767
+        order.append(k)
 
-   A-time: P_A(-0.5) = 0.000000, P_A(0.0) = 0.000000, P_A(0.5) = 0.153583, P_A(1.0) = 0.139628
+        for j in np.nonzero(R[k])[0]:
 
-   B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791
+            indeg[j] -= 1
 
-   O is a projector on the sector: max |O^2 - O| = 4.0e-15
+            if indeg[j] == 0:
 
-Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S
+                avail.append(j)
 
-   P_phys = 0.706791827009   P_A(4.0) = 0.706791827009   P_B(4.68) = 0.706791827009
+    return order if len(order) == n else None
 
-   definite orders: record first 0.868488 (weight 0.5000), rotation first 0.545095 (weight 0.5000)
 
-   weighted mixture of the two definite orders = 0.706791827009
 
-Case 3: the same interactions, an offset-coherent observable (H_S = 0)
+def cov_closed(order, E, Sig, sg):
 
-   P(+): clock-neutral 0.926776695297, relative to A 0.926776695297, relative to B 0.926776695297
+    """outcome covariance along an order: Sigma + diag(sigma^2) + kicks of earlier collapses"""
 
-   (1 + Re<W1 psi, W2 psi>)/2 = 0.926776695297; incoherent mixture of offsets gives 0.500000000000
+    C = Sig + np.diag(sg**2)
+
+    for pos, m in enumerate(order):
+
+        e = np.zeros(len(order))
+
+        for m2 in order[pos + 1:]:
+
+            e[m2] = E[m2, m]
+
+        C = C + np.outer(e, e) / (4 * sg[m]**2)
+
+    return C
+
+
+
+def absE(E):
+
+    w_, V_ = eigh(1j * E)
+
+    return (V_ @ np.diag(np.abs(w_)) @ V_.conj().T).real
+
+
+
+rng = np.random.default_rng(2027)
+
+dl, scale = 0.5, 4.0
+
+cnt = rng.poisson(6.0 * 16.0, size=20000)
+
+print('   (a) counts, area 16, intensity 6: mean %.2f, variance %.2f (expected 96 and 96)'
+
+      % (cnt.mean(), cnt.var()))
+
+lam_b = 1.5
+
+print('   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22')
+
+for side in (1.0, 1.5, 2.0, 2.5):
+
+    ok = 0
+
+    for _ in range(40000):
+
+        pts = rng.uniform(0, side, size=(rng.poisson(lam_b * side * side), 2))
+
+        ok += topo(relation(pts, dl)) is not None
+
+    lv, Ncell = lam_b * dl**2, int(round(side / dl))**2
+
+    print('                                              %.1f   %.5f       %.5f'
+
+          % (side, ok / 40000, (np.exp(-lv) * (1 + lv))**Ncell))
+
+lam_c, side = 0.4, 4.0
+
+nconf, worst, nev, next_, t_ext = 0, 0.0, 0, 0, 0
+
+while nconf < 300:
+
+    pts = rng.uniform(0, side, size=(rng.poisson(lam_c * side * side), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = rng.uniform(0.5, 1.2, size=n)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    orders = {tuple(topo(R, rng)) for _ in range(40)}
+
+    Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
+
+    worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
+
+    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
+
+    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
+
+print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
+
+      % (nconf, nev, next_))
+
+print('       max covariance difference between linear extensions %.1e' % worst)
+
+
+
+def realize(E):
+
+    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
+
+    T, Z = schur(E, output='real')
+
+    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
+
+    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
+
+    if b < 0:
+
+        b, uu, ww = -b, ww, uu
+
+    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
+
+    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
+
+    return cu, cw
+
+
+
+ncut = 140
+
+a = ladder(ncut)
+
+qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
+
+edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
+
+
+
+def run_order(order, eigs, mult):
+
+    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
+
+    rho = np.zeros((ncut, ncut), complex)
+
+    rho[0, 0] = 1
+
+    for m in order:
+
+        w_, V_ = eigs[m]
+
+        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
+
+    return np.trace(rho)
+
+
+
+def bin_mult(bins, sg):
+
+    def mb(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        lo, hi = edges[bins[m]], edges[bins[m] + 1]
+
+        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
+
+        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
+
+    return mb
+
+
+
+def bin_probability(rho, eig, b, sgy):
+
+    """probability that a Gaussian collapse of width sgy lands in bin b (eig: its observable)"""
+
+    w_, V_ = eig
+
+    dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+    in_bin = Phi((edges[b + 1] - mm) / sgy) - Phi((edges[b] - mm) / sgy)
+
+    M = np.exp(-dd**2 / (8 * sgy**2)) * in_bin
+
+    return np.trace((V_.conj().T @ rho @ V_) * M).real
+
+
+
+def binned_law(order, eigs, sg, k):
+
+    law = np.zeros((4,) * k)
+
+    for bins in np.ndindex(*law.shape):
+
+        law[bins] = run_order(order, eigs, bin_mult(bins, sg)).real
+
+    return law
+
+
+
+found, cf_dev, ord_dev, norm_dev = 0, 0.0, 0.0, 0.0
+
+while found < 4:
+
+    pts = rng.uniform(0, 1.6, size=(3, 2))
+
+    if topo(relation(pts, dl)) is None:
+
+        continue
+
+    R, E = geometry(pts, dl, scale)
+
+    orders = list({tuple(topo(R, rng)) for _ in range(30)})
+
+    if np.sum(np.abs(E) > 1e-3) < 4 or len(orders) < 2:
+
+        continue
+
+    found += 1
+
+    cu, cw = realize(E)
+
+    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+
+    sg = np.array([0.8, 0.9, 1.0])
+
+    for s in rng.normal(size=(4, 3)):
+
+        def ms(m, w_, s=s):
+
+            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+
+        for o in orders:
+
+            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
+
+            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
+
+    laws = [binned_law(o, eigs, sg, 3) for o in orders]
+
+    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
+
+    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
+
+print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
+
+print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
+
+print('       64-cell binned history laws: max difference between linear extensions %.1e,'
+
+      % ord_dev)
+
+print('       normalization error %.1e' % norm_dev)
+
+pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
+
+R, E = geometry(pts, dl, scale)
+
+cu, cw = realize(E)
+
+eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
+
+sg = np.array([0.8, 0.9])
+
+rho = np.zeros((ncut, ncut), complex)
+
+rho[0, 0] = 1
+
+A2 = cu[1] * qo + cw[1] * po
+
+rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
+
+var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
+
+var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
+
+print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
+
+print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
+
+      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
+
+l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
+
+print('       binned joint laws for the two orders: total-variation distance %.4f'
+
+      % (0.5 * np.abs(l12 - l21).sum()))
+
+A1 = cu[0] * qo + cw[0] * po
+
+r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
+
+r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
+
+print('       unread channels in the two orders: max difference of the final states %.1e'
+
+      % np.abs(r12 - r21).max())
+
+eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
+
+while nbad < 300:
+
+    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
+
+    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
+
+        continue
+
+    n = len(pts)
+
+    R, E = geometry(pts, dl, scale)
+
+    sg = np.full(n, 0.8)
+
+    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+
+    o1 = list(np.argsort(pts[:, 0]))
+
+    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
+
+    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
+
+    nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)
+
+print('   (f) %d non-orderable configurations ordered by centre time in two frames' % nbad)
+
+print('       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f'
+
+      % (nchg, maxd))
+
+print('   (g) centre-time order is a linear extension of the causal order in %d of the %d'
+
+      % (t_ext, nconf))
+
+print('       orderable configurations of item (c)')
+
+
+
+# (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:
+
+# j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order
+
+# of t. Light-cone centres (u, v) give j < c1 < y causally, j and y causally separated.
+
+uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])
+
+pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])
+
+R, E = geometry(pts, dl, 8.0)
+
+print('   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,'
+
+      % (E[0, 1], E[1, 3]))
+
+print('       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f' % (E[1, 2], abs(E[0, 3])))
+
+gl = lambda x: (1 + np.tanh(2 * x)) / 2
+
+for nc in (36, 44):
+
+    a1, a2 = modes(nc, 2)
+
+    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+
+    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+
+    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
+
+    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
+
+            E[0, 2] * p1 - E[2, 3] * p2, q2]
+
+    for i in range(4):
+
+        for k in range(4):
+
+            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
+
+            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
+
+    ey = eigh(phis[3])
+
+    w1, V1 = eigh(phis[1])
+
+    w0, V0 = eigh(phis[0])
+
+

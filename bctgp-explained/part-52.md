@@ -1,303 +1,285 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 70 (1,797 words)
+Part 52 of 73 (1,795 words)
 
-commute, as for the gapless detectors of §13.6, and part (e) holds without any rule for ordering
+injection is a stated prediction of the candidate, not an established observable consequence, and
 
-overlapping couplings. Pointers with internal dynamics would require a separate analysis (compare de
+the same holds for the other effects named in the third limit.
 
-Ramón, Papageorgiou & Martín-Martínez 2021). In the numerical checks (Appendix C.1, item C4), the
 
-sums that give the phase of the time-ordered coupling agree exactly along two foliations of relative
 
-rapidity 0.6 and approach Γ as the grid is refined, with largest deviations 2.8 × 10⁻² and 9.0 ×
+Timing and physical realization. The first limit raises the question whether the collapses can be
 
-10⁻³ at 32 and 64 nodes per axis. Explicit pointer computations reproduce the characteristic
+timed or realized differently. Three implementations can be compared. Center-time ordering, rule
 
-function of part (b) to 7.3 × 10⁻¹⁴ and the unread channel of part (c) to 1.7 × 10⁻¹⁴. For a pair of
+(iii) of Candidate extension 13.27, applies each collapse when the generative present reaches the
 
-regions in which one meets the causal future of the other but not conversely, the pointer law equals
+center of its region. Completion-time ordering applies it only when the whole region lies in the
 
-that of sequential collapse in causal order to 1.8 × 10⁻¹³. For the overlapping pair of item C3(e),
+generated past. A physical realization replaces each postulated instrument by the reading of a probe
 
-the pointer law differs from the law of collapses in center-time order: the variances of the two
+coupled locally to the field and derives the instrument from the coupled dynamics. Propositions
 
-readings are larger by 0.0011 and 0.0537.
+13.29 and 13.31 state what holds for the second and the third.
 
 
 
-Statistics and definite outcomes. Proposition 13.31 derives the statistics of the readings from
+Proposition 13.29 (Completion-time ordering). In Candidate extension 13.27, replace rule (iii) by
 
-local coupling densities. It does not derive that the readings have definite values. The coupled
+the rule that the collapse at x is applied when the generative present reaches T(x) + τ, the largest
 
-propagator U is unitary and selects no outcome: it produces an entangled state of the field and the
+value of T on its support, collapses being applied in order of increasing T(x) + τ.
 
-pointers in which every reading allowed by the Born-rule density is represented. A spontaneous-
 
-collapse reading of the construction therefore needs, in addition, a primitive single-outcome
 
-postulate for the pointers.
+    (a) *Same law.* Because every smearing has the same half-width τ, the completion-time order of
 
+    every configuration is its center-time order. The two rules therefore define the same joint law
 
+    of centers and outcomes on every domain of finite four-volume, and the same measure on infinite
 
-    (R) *Reading postulate.* When the coupling of a pointer ends, a reading event occurs. Its value
+    histories in the setting of Proposition 13.28(f).
 
-    y has the Born-rule probability density of q_k in the present state of the field and the
 
-    pointers, conditioned on the readings already made, and the event replaces that state by the
 
-    normalized conditional state, given y, of the field and the other pointers, together with the
+    (b) *Surviving properties.* Parts (a), (b), (c), (e), and (f) of Proposition 13.28 hold for the
 
-    record y.
+    completion-time rule, with the same proofs.
 
 
 
-The state after a reading can be stated exactly. Write the present state as a density operator ρ on
+    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support
 
-L²(ℝ) ⊗ H_r = L²(ℝ, H_r), where L²(ℝ) carries the pointer being read in its position representation
+    lies in the region T ≤ T(x) + τ, which has already been generated, and φ(h_x) is a function of
 
-and H_r is the space of the field and the other present pointers. Then ρ = Σ_i w_i |Φ_i⟩⟨Φ_i| with
+    the Cauchy data of the field on the level set T = T(x) + τ within the compact set in which that
 
-weights w_i ≥ 0 summing to 1 and unit vectors Φ_i ∈ L²(ℝ, H_r), and for almost every y the operator
+    level set meets the causal future of O_x.
 
-ρ(y) = Σ_i w_i |Φ_i(y)⟩⟨Φ_i(y)| on H_r is positive and trace-class, with trace p(y), the Born-rule
 
-density of the reading, since Σ_i w_i ∫ ‖Φ_i(y)‖² dy = 1. For every such y with p(y) > 0, the post-
 
-reading state is the normalized density operator ρ(y)/p(y) on H_r together with the record y. The
+    (d) *Varying half-widths.* If the half-width varied from center to center, the two rules would
 
-pointer that has been read does not enter this state as a quantum system: it takes no further part
+    order some configurations differently. Lemma 13.26(b), which concerns translates of a single
 
-in the dynamics, and its idealized position eigenvector, which is not normalizable, is not needed.
+    region, would then apply to neither rule, and part (b) of Proposition 13.28 would need a
 
-The present physical state after a reading is therefore well defined, as generability requires, for
+    separate proof for whichever rule was used.
 
-every reading outside a set of probability zero.
 
 
+Proof. (a) T(x) + τ < T(x′) + τ exactly when T(x) < T(x′), so the two rules apply the same
 
-Three achievements should be kept apart.
+instruments in the same order. (b) This follows from (a). (c) Every point of O_x has T ≤ T(x) + τ.
 
+Let Σ be the level set T = T(x) + τ. Since T increases strictly along future-directed causal curves,
 
+a point of Σ in the causal past of O_x lies in O_x. The solution Eh_x vanishes outside the union of
 
-    (i) Deriving the Gaussian measurement statistics, the effective field instruments, and their
+the causal past and the causal future of O_x, so on Σ it vanishes outside the intersection of Σ with
 
-    causal properties from local coupling densities: established in the stated free-field model
+the causal future of O_x, which is compact because Σ is a Cauchy surface and O_x is compact. The
 
-    (Proposition 13.31(a)–(e)).
+formula for φ(h_x) in the proof of Proposition 13.28(d) then involves only the Cauchy data in that
 
+set. (d) With half-widths τ_x that depend on the center, the order of the values T(x) + τ_x differs
 
+in general from the order of the values T(x). □
 
-    (ii) Constructing a consistent probability law for the pointer records, including infinitely
 
-    many centers: established under the stated assumptions (Lemma 13.30, Proposition 13.31(f)), as a
 
-    law of records rather than a global present state; it does not establish infinite-volume
+Completion-time ordering thus changes when, in the generative succession, each collapse is applied,
 
-    generability.
+and it changes no probability. It removes the feature that a collapse is applied before part of its
 
+region has been generated. It does not supply a mechanism: the collapse is still an instantaneous
 
+update of the state on one level set by a function of field data in a region whose size is set by ℓ
 
-    (iii) Deriving objectively definite, spontaneous pointer outcomes without a further postulate:
+and τ, and its outcome refers to a field configuration that by then lies in the generated past.
 
-    not established. The local unitary coupling does not select a single outcome, and the
 
-    construction relies on postulate (R) instead.
 
+Gapless pointers. Section 13.6 derives a two-outcome instrument from a gapless two-level detector.
 
+The Gaussian collapse is obtained in the same way from a pointer with a continuous reading, in the
 
-Postulate (R) is of the same kind as the event law of the finite model (Definition 4.1) and as the
+manner of von Neumann’s measurement model (see Wiseman & Milburn 2010). Write the causal propagator
 
-collapse law of Candidate extension 13.27: in each, the occurrence of a definite event, with
+as E(f, h) = E_{ret}(f, h) − E_{ret}(h, f), where E_{ret}(f, h) = ±∫ f (G_{ret} h) dVol_g, G_{ret}
 
-probabilities fixed by the law, is primitive. What the pointer variant changes is where the
+is the retarded fundamental solution of the field equation, and the sign is fixed by the convention
 
-postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
+for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.
 
-postulates readings of pointers and derives the instrument on the field. It thus relocates the
+For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{x_k} and regions O_k, set
 
-collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
+Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the
 
-three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
+causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a
 
-labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
+pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled
 
-in the dynamics and serves afterwards as the record of y, and the present physical state after the
+to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k
 
-reading is the normalized conditional state of the field and the other pointers together with that
+obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the
 
-record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
+readings; whether the readings are definite events is a separate question, taken up after its proof.
 
-belong to the present physical state: during its coupling a pointer is part of that state, and the
+Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the
 
-law of its reading depends only on that state, so the variant is generable for finite configurations
+state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to
 
-(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
+cancel the pointer’s back-reaction on its own reading.
 
-pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
 
-pre-chirped state, and what physical system carries its record. Without such an account, the pointer
 
-variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
+The following lemma supplies the geometric input for infinite configurations of centers.
 
-from the field to the pointers rather than solving it.
 
 
+Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang
 
-Which properties survive. Measured against the six parts of Proposition 13.28, the three
+singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and
 
-implementations compare as follows.
+positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
 
+cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and
 
+t_0 > τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the
 
-    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
+upper bound being absent if T_{max} = ∞. For such x, let R_x be the set of points p with
 
-    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
+|T(p) − T(x)| ≤ τ and a(T(p)) d_γ(π(p), π(x)) ≤ ℓ, which lies in M and contains the support of the
 
-    (Proposition 13.31(a)–(b)), and needs no ordering rule.
+smearing h_x of Candidate extension 13.27(ii).
 
 
 
-    (b) *Agreement with the causal-order dynamics.* Center-time ordering: proved in the flat local
+    (a) For every compact set K ⊂ M, the centers x whose sets R_x meet the causal past J^−(K) lie in
 
-    model. Completion-time ordering: unchanged for a uniform half-width; a separate proof would be
+    a compact subset of M, which has finite four-volume.
 
-    needed if the half-width varied. Gapless pointers: holds on every admissible configuration of
 
-    any globally hyperbolic background, with a separate proof (Proposition 13.31(d)), provided that
 
-    the pointers are pre-chirped; without the pre-chirp it fails by the self-terms of Proposition
+    (b) Let the centers form a Poisson process with intensity λ dVol_g on the region of centers.
 
-    13.31(b).
+    Almost surely every compact set contains only finitely many centers, and then, for every finite
 
+    set S of centers, the set S^− of centers whose regions meet the causal past of the union of the
 
+    regions O_k, k ∈ S, is finite.
 
-    (c) *No signaling.* Center-time and completion-time ordering: proved for the covered operations.
 
-    Gapless pointers: holds, with a separate proof, for every pointer or classical source whose
 
-    region does not meet the causal past of the targets, on every configuration (Proposition
+Proof. (a) Let t_K be the largest value of T on K. The level set Σ = { T = t_0 − τ } is a Cauchy
 
-    13.31(e)); it is not established for arbitrary interventions. The second limit above does not
+surface, because t_0 − τ > 0, and in a globally hyperbolic spacetime the intersection of the causal
 
-    arise for such operations, since no rule orders them.
+past of a compact set with the causal future of a Cauchy surface is compact. Hence
 
+A = J^−(K) ∩ { T ≥ t_0 − τ } is compact, and so is its projection π(A) ⊆ S. Suppose that R_x meets
 
+J^−(K) at a point p. Then T(p) ≥ T(x) − τ > t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t_K + τ,
 
-    (d) *Forward generation.* Center-time ordering: forward computability from present Cauchy data,
+because T increases along future-directed causal curves. The value T(p) lies in the compact interval
 
-    not a mechanism. Completion-time ordering: strengthened to computability from the generated past
+[t_0 − τ, t_K], on which a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ
 
-    (Proposition 13.29(c)), still without a mechanism. Gapless pointers: replaced, for finite
+gives d_γ(π(x), π(A)) ≤ ℓ/a_*. The set N of points of S within γ-distance ℓ/a_* of π(A) is closed
 
-    configurations and given postulate (R), by forward generation through a local coupling, each
+and bounded, hence compact by the Hopf–Rinow theorem. Therefore x lies in the compact set
 
-    collapse being the reading of a pointer whose coupling has ended (Proposition 13.31(g)); on
+[t_0, t_1] × N, where t_1 is the smaller of t_K + τ and T_{max} − τ, and a compact set has finite
 
-    spatially flat or open FLRW spacetimes, a forward propagation of the present state is not
+four-volume. (b) The intensity measure is finite on compact sets, so the number of centers in a
 
-    constructed.
+compact set is a Poisson variable with finite mean and is finite almost surely. Exhausting M by
 
+countably many compact sets shows that, almost surely, every compact set contains finitely many
 
+centers. For a finite set S of centers, the union K of the regions O_k ⊆ R_{x_k}, k ∈ S, is compact,
 
-    (e) *Preferred-frame structure.* Center-time and completion-time ordering: proved. Gapless
+and S^− lies in the compact set of part (a), which then contains finitely many centers. □
 
-    pointers: the energy–momentum injection survives unchanged, because the unread channel is the
 
-    same (Proposition 13.31(c)); the cosmic-frame dependence of the outcome correlations that comes
 
-    from the ordering rule fails: the law of Proposition 13.31(b) contains no ordering rule, and its
+The lemma uses the FLRW structure: the product form of M, the positive minimum of the scale factor
 
-    correlations depend on the cosmic frame only through the smearings.
+on compact time intervals, and the completeness of the spatial sections. It is not claimed for
 
+arbitrary globally hyperbolic spacetimes.
 
 
-    (f) *Infinite histories.* Center-time and completion-time ordering: proved when the past regions
 
-    have finite four-volume, and open otherwise. Gapless pointers: a law of the pointer records
+Proposition 13.31 (Collapse by gapless pointers). Let φ be the free field of §13.6 on a globally
 
-    exists and is unique on every FLRW spacetime of the class, including spatially infinite ones,
+hyperbolic spacetime, in a state ω, and consider any finite configuration of centers, admissible or
 
-    with a separate proof (Lemma 13.30, Proposition 13.31(f)); it is a law of records, not a global
+not, with pointers as just described.
 
-    present state containing infinitely many pointers, and it does not establish the generation of
 
-    those records in an infinite volume.
 
+    (a) *Foliation-independent coupled dynamics. Ordered by any Cauchy time function, the coupled
 
+    propagator* from before all couplings to after them is the same unitary,
 
-What fails is the identification of the pointer law with the law of Candidate extension 13.27. On
 
-non-admissible configurations the two differ, so the gapless-pointer construction is a different
 
-candidate law, not a physical implementation of rule (iii). The gapless pointer, the natural local
+        U = exp(−(i/2) Σ_{k,l} Γ_{kl} p_k p_l) exp(−i Σ_k p_k φ(h_k)).
 
-realization of a Gaussian collapse, does not reproduce center-time ordering: it yields a law with no
 
-ordering rule.
 
+    After the coupling, the pointer positions are
 
 
-The pointer realization has further costs. First, as explained above, it adds physical degrees of
 
-freedom, one pointer at each Poisson center prepared in a fixed state that depends on the smearing
+        U† q_k U = q_k + φ(h_k) + Σ_l Γ_{kl} p_l,
 
-through Γ_{kk}, together with postulate (R). Second, cosmological time still enters the law, through
 
-the smearing law of Candidate extension 13.27(ii), which Proposition 13.24 makes necessary for
 
-point-centered smearings; only the ordering rule is removed. Third, the coupling is a prescribed
+    where, as in U, φ is the field of the uncoupled theory. These operators commute with one
 
-function on spacetime, so the energy of Proposition 13.31(c) is supplied by the prescribed coupling,
+    another. Each q_k commutes with the interaction after the coupling of pointer k has ended. The
 
-and no dynamical account of the energy budget is given. Fourth, each pointer is a single degree of
+    joint law of the readings, and the field state conditional on them, therefore do not depend on
 
-freedom coupled throughout an extended region. It is a regulated probe, not a local probe field in
+    when or in what order the pointers are read, provided that each is read after its own coupling
 
-the sense of Fewster and Verch (2020), and the results depend on the free field and on the absence
+    has ended.
 
-of pointer dynamics. Fifth, the readings localize smeared field amplitudes, not matter (L2, D7). In
 
-Bedingham’s (2011) model, a mediating relativistic field attaches a quantized degree of freedom to
 
-each spacetime point; the pointers here attach one degree of freedom to each Poisson center. The
+    (b) *Outcome law.* For pre-chirped pointers, the readings y_1, …, y_n have the characteristic
 
-pointer realization is recorded as a further candidate, alongside Candidate extension 13.27, and is
+    function χ(s), the expectation of exp(i Σ_k s_k y_k) for s ∈ ℝ^n, given by
 
-not adopted.
 
 
+        χ(s) = ω(W(Σ_k s_k h_k)) exp(−½ Σ_k σ_k² s_k² − ½ Σ_l b_l² / (4σ_l²)),
 
-Comparison with a covariant alternative. Routes (iv) and (vi) of Remark 13.25 avoid a preferred
 
-frame, and the two kinds of construction differ point by point. In frame, the candidate refers every
 
-collapse to the cosmic rest frame, a structure CTGP already posits, whereas rGRWf refers each flash
+    with b_l = Σ_{k≠l} s_k Γ_{kl}. In a quasi-free state with vanishing one-point function, the
 
-to an earlier flash and Bedingham’s model works through an additional relativistic field. In scope,
+    readings are jointly Gaussian with covariance Σ + diag(σ_k²) + Σ_l g_l g_l^T / (4σ_l²), where Σ
 
-the candidate is defined for a free field on a fixed background, on every domain of finite four-
+    is the covariance of the smeared fields, (g_l)_k = Γ_{kl} for k ≠ l, and (g_l)_l = 0. Without
 
-volume and, when cosmological-time slabs have finite volume, on infinite histories (Proposition
+    the pre-chirp, (g_l)_l = Γ_{ll}, so the readings acquire further terms from each pointer’s back-
 
-13.28(f)), and in its gapless-pointer form, as a law of outcome records, on every FLRW spacetime of
+    reaction on its own reading.
 
-the class (Proposition 13.31(f)), whereas rGRWf is defined for a fixed number of non-interacting
 
-particles from given initial data. In generability, the candidate can be generated forward along
 
-cosmological time in its free-field representation (Proposition 13.28(d)), and in its gapless-
+    (c) *Unread channel.* With all readings summed over, the field undergoes the composition, in any
 
-pointer form, for finite configurations and given its reading postulate, through a local coupling
+    order, of the unread Gaussian collapses of φ(h_1), …, φ(h_n) with widths σ_1, …, σ_n
 
-(Proposition 13.31(g)), whereas for rGRWf causal inheritance requires the earlier flash locations to
+    (Proposition 13.15), with or without the pre-chirp and for every configuration. The
 
-be physically instantiated in the present state, which is open (§13.12). In phenomenology, the
+    energy–momentum and the stress–energy injected are therefore those of Proposition 13.16, added
 
-candidate predicts, as theoretical consequences of the free-field model, energy injected at rest in
+    over the collapses.
 
-the cosmic frame and, at the scales τ and ℓ, order effects for interfering interventions and cosmic-
 
-frame-dependent correlations among collapse outcomes. The last two arise from the ordering rule and
-
-are absent in the gapless-pointer form, whose outcome correlations depend on the cosmic frame only

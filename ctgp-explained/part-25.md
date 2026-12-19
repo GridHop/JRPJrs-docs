@@ -1,335 +1,305 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 25 of 64 (1,792 words)
+Part 25 of 66 (1,793 words)
 
-5.10). They are what CTGP adds to the mathematics, and they are argued for rather than derived. The
+distinction they encode is ontological: whether the domain of the laws is the formal history of a
 
-spaces of histories and the probability measures over future trajectories used throughout are
+generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
 
-mathematical representations of possibilities; they do not assert that past or future stages exist
+generability constraint (§12.2).
 
-(§4.5).
 
 
+Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
 
-Part V (§§1–2) states the problem and the background. Part VI (§§3–5) develops the general formalism
+cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
 
-for any finite symmetry group. Part VII (§§6–10) builds the concrete model in discrete-stage and
+physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
 
-continuous-time form and checks CTGP’s further requirements. Part VIII (§11) identifies what CTGP
+fractional rate of change of local hypersurface volume along the matter congruence. Rather than
 
-adds beyond QRF covariance. Part IX (§§12–16) sets out the compatibility program for relativistic
+defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
 
-quantum field theory, temporal quantum reference frames, and quantum gravity. Part X (§§17–19)
+quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
 
-states the scope of the results and the open problems, and maps the results back to the original
+Proposition 17.6; it is constrained directly by matter content through the Einstein equations.
 
-questions. Appendix A collects the frame-relative forms used in the model. Appendix B contains the
+Cosmologically, this yields a physically meaningful picture: in the early dense universe, θ is large
 
-verification script for the model and the finite theorems, with its output and the information
+(rapid geometric expansion); in the matter-dominated and late universe, the Raychaudhuri equation
 
-needed to reproduce it, and Appendix C contains separate scripts for the results of §§13.8–13.11 and
+predicts the observed deceleration and re-acceleration through the curvature and energy-condition
 
-§14.5.
+terms, without requiring the parameter dM/dσ to be interpreted as a rate of literal spacetime
 
+production.
 
 
-Parts V–X add no postulates to those of Parts I–IV, and nothing here is an empirical result. The aim
 
-is to replace schematic statements about CTGP and quantum theory with definitions precise enough to
+Proposition 17.13 (Compatibility with Causal-Set Quantum Gravity). Let a discrete causal set (C, ≺)
 
-be proved or refuted.
+be generated via sequential growth dynamics in the sense of Rideout and Sorkin (2000). Assume the
 
+continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a smooth temporal
 
+function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
 
-====================================================================================================
+directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
 
-PART V. The Problem
+every element in the causal set has a finite causal past at any finite stage of growth, and no
 
-====================================================================================================
+future elements are present at that stage; (3) the element-by-element addition of causal elements in
 
+sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
 
+continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
 
-----------------------------------------------------------------------------------------------------
+direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
 
-Q1. Introduction
+as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
 
-----------------------------------------------------------------------------------------------------
+ontologically open future is compatible with at least one well-defined approach to quantum gravity.
 
+The claim that quantum gravity necessarily violates causality is accordingly a contingent
 
+interpretive claim, not a result established by any current quantum-gravity framework with empirical
 
-CTGP claims that the present stage of the universe is all that exists, that it is generated from the
+support. Remark: This result is stated as a compatibility proposition rather than a theorem because
 
-preceding stage by physical law, and that truths about the past are grounded Lucretian-style in the
+it depends on the unestablished identification of causal set theory as the correct theory of quantum
 
-present world’s primitive past-tensed properties: the present world has the property *having been,
+gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
 
-at stage σ′, such that φ* (Parts I–IV, §5.2.1 and Definition 17.20). Because it entails a unique
+gravity considerations in at least one well-developed approach.
 
-factual past, CTGP requires single-outcome realism in quantum theory, which excludes the standard
 
-Everettian ontology, and it rejects relational interpretations on which facts are relative to
 
-observers (Parts I–IV, §10.1).
+Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
 
+physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
 
+not the identification of a global present, which CTGP supplies separately through cosmological time
 
-Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-
+(§15.2).
 
-Ruiz & Brukner 2019; Vanrietvelde, Höhn, Giacomini & Castro-Ruiz 2020; de la Hamette & Galley 2020),
 
-there is no external classical reference frame: a physical system is described relative to another
 
-quantum system. A system in a definite position relative to one frame can be in a superposition, and
+Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
 
-entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?
+denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
 
-If two frames describe the present differently, what makes them descriptions of one present and one
+dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector
 
-history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has
+C = (ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U).
 
-many frame-relative descriptions?
+For Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0,
 
+‖C(t)‖_{H^{s−1}} ≤ ε e^{Kt} ∫_0^t ‖S(U(τ))‖_{H^{s−1}} dτ. Constraint violation therefore remains
 
+O(ε) in Sobolev norm on finite time intervals. If the source term S(U) lies within the standard
 
-A prior analysis of these questions proposed the schematic representation
+gauge sector, the violation is absorbable by lapse and shift adjustment. The appropriate statement
 
+is a Sobolev-norm control bound rather than a fixed numerical tolerance: CTGP-compatible
 
+perturbations preserve constraint structure to leading order. □
 
-        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
 
 
+Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
 
-in which S_σ is the present physical state governing successor-state generation, L_σ is the present
+Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
 
-world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
+V_1, V_2 whose initial data agree on the overlap up to order s. Let χ_1, χ_2 be a partition of unity
 
-represents the truths newly acquired about what occurred during the transition. It drew a key
+subordinate to V_1, V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. After
 
-distinction: CTGP’s unique factual history must be grounded in the chosen single-outcome quantum
+projection onto the constraint manifold via the conformal method, provided the constraint mismatch
 
-ontology, and L represents truths about the history actually generated rather than serving as an
+on the overlap is sufficiently small in H^{s−1}, there exists T > 0 and a unique local solution
 
-independent mechanism that determines which history occurs. It identified four tasks:
+U ∈ C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound
 
+‖U − U^{(a)}‖_{H^{s−1}(V′_a)} ≤ C_T ‖overlap mismatch‖_{H^{s−1}(V_1 ∩ V_2)} on each subpatch V′_a ⋐
 
+V_a. The gluing claim is thereby a standard PDE construction: local CTGP foliations may be patched
 
-    (T1) Which propositions are determinate under the chosen quantum ontology.
+only through overlap data first reconciled at the level of the Einstein constraint equations, after
 
+which the hyperbolic dynamics apply to the corrected blended data. □
 
 
-    (T2) How corresponding physical facts are identified across quantum reference frames.
 
+Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
 
+spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
 
-    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.
+ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
 
+Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
 
+(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
 
-    (T4) How Lucretian past-tensed properties relate to the physical quantum state without
+satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
 
-    introducing unjustified dynamical assumptions.
+on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
 
+not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. No
 
+superluminal signaling is introduced. CTGP requires only collapse densities built from local
 
-It added a fifth requirement: a QRF-compatible single-outcome model must also satisfy CTGP’s
+commuting field polynomials or smeared number/energy densities with spacelike-separated supports
 
-requirements of definite generative ordering and generability (T5). It also posed the question at
+commuting in the AQFT sense; this admissible class satisfies the conditions above, making
 
-the heart of T2: how can one establish that two frame descriptions refer to the same realized
+hypersurface-path independence a conditional theorem rather than an assumed property. □
 
-history, rather than simply assuming that they do?
 
 
+Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
 
-This preprint addresses all five tasks by construction. It specifies a class of QRF-covariant,
+generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
 
-single-outcome stochastic quantum dynamics, shows that every member of the class admits a CTGP
+Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2)
 
-interpretation, and proves what that interpretation implies. The strategy has three parts. First,
+∑_α L_α† L_α ≤ c_1 H_0 + c_2 I relative to a positive reference Hamiltonian H_0; (3) truncated
 
-the underlying present state lives in the perspective-neutral (gauge-invariant) Hilbert space of the
+semigroups e^{tℒ(n)} are CPTP; (4) initial states satisfy Tr(ρ H_0) < ∞. Then for each finite
 
-QRF framework, and frame descriptions are obtained from it by unitary reduction maps. Second, the
+interval [0,T]: sup_{t ≤ T} ‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 → 0 as n → ∞. The error bound is
 
-single-outcome dynamics is a stochastic quantum instrument whose operators are invariant under the
+‖e^{tℒ(n)}ρ − e^{tℒ}ρ‖_1 ≤ C_T(ε_n(ρ) + δ_n), where ε_n(ρ) = Tr(ρ Π_{>Λn}) is the UV tail measure
 
-symmetry group, so that each outcome is a frame-independent event; this is a relational version of
+and δ_n is the truncation error. The theorem gives the finite-mode-to-continuum passage the form of
 
-the flash ontology of the Ghirardi–Rimini–Weber (GRW) collapse model (Ghirardi, Rimini & Weber 1986;
+a trace-norm convergence statement, supplying the reference Hamiltonian, common domain, UV tail
 
-Bell 1987; Tumulka 2006). Third, the truth profile L is defined as the past-tensing of the realized
+parameter, and finite-time control that make the claim a genuine mathematical program. □
 
-states and events, so that it is generated by the dynamics rather than feeding into it, and the
 
-space of admissible profiles is specified exactly.
 
+Proposition 17.18 (Emergent Status of σ Near Planck Scale). For curvature invariants satisfying
 
+|R_{μνρσ}| ≪ M_{Pl}^2, σ exists as a time function whose level sets are future Cauchy surfaces,
 
-Two clarifications fix the status of the results. First, QRF covariance is not discovered here;
+given by cosmological time as in §§6.1–6.3, and it is a smooth temporal scalar field wherever the
 
-within the perspective-neutral framework it is automatic for any law defined on physical states
+maximizing congruence is single-valued. Near Planck curvature, the smooth representation may break
 
-(Remark 3.9). What is shown is that a CTGP interpretation can be placed on such dynamics
+down; CTGP then treats σ as the continuum image of an underlying growth ordering variable, with
 
-consistently, and what follows when it is. Second, the question whether CTGP contributes anything
+causal-set counting as the preferred candidate discrete realization. CTGP is therefore fundamental
 
-beyond “a QRF-covariant single-outcome model with an attached historical truth profile” has a
+at the ordering level, not necessarily at the smooth-manifold level: the smooth σ-field is emergent
 
-definite answer, given in §11: CTGP’s generability, single-outcome, frame-invariant determinacy, no-
+in the classical regime, and singular classical regions mark breakdown of the continuum
 
-revision, and definite-ordering requirements each exclude models that are QRF-covariant, and, within
+representation rather than breakdown of temporal ordering itself. This avoids a false dichotomy
 
-the perspective-neutral construction, the requirement that every realized event carry physical
+between “σ is fundamental as a smooth field everywhere” and “CTGP fails wherever classical GR
 
-states to physical states makes the collapse operators act as relational operators.
+fails.” □
 
 
 
-In brief, the answers are as follows. Determinacy is not frame-relative (§5.1). Two frame
+Proposition 17.19 (Bridge-Model Identifiability Conditions). Let q = Θ F(X) represent a candidate
 
-descriptions describe the same present and the same history exactly when they belong to one orbit of
+mapping from physiological state vector X to phenomenological proxy q. The mapping is empirically
 
-frame descriptions of a single complete state, which is equivalent to an explicit criterion on
+meaningful for CTGP’s psychophysical research program only if: (1) it generalizes to held-out
 
-stage, state, and truth profile (§5.2). Matching states is not sufficient, because a present state
+subjects not used in fitting; (2) it remains predictive after nuisance regression controlling for
 
-does not fix its past; what settles identity of history is the truth profile (§5.2, §5.5). Valid
+arousal, task difficulty, medication status, and global signal; (3) it retains predictive power
 
-frame changes intertwine the generative law, so the probability measure over histories, the
+under causal perturbation (TMS, anesthesia, sleep-stage shifts, focal lesions); (4) nested model
 
-conditional independence of the future from the past, and the truth of every determinate proposition
+comparison suggests CTGP-style substrate-sensitive models outperform purely functional baselines;
 
-are the same in every frame (§5.3–5.4). And L sits beside the quantum state without driving it: it
+(5) a primary endpoint is pre-registered. These criteria convert the mapping problem from an
 
-is not a function of the present state, the law never takes it as input, and given the law it is
+unfalsifiable metaphysical claim into a testable research program. Note that identifiability in this
 
-accurate to the state it accompanies (§4.6, §5.6). Part VII shows that an explicit dynamics, in
+strong sense is required for the psychophysical extension of Appendix D but is not a prerequisite
 
-discrete-stage and continuous-time form, has all of these properties.
+for the core spacetime ontology of the main text, which stands on its own physics and philosophy-of-
 
+physics merits. □
 
 
-Part IX looks beyond the finite model. Relativistic quantum field theory, temporal quantum reference
 
-frames, and quantum gravity each put CTGP’s commitments under new pressure, and none of them can be
+Definition 17.20 (Tense Semantics). Let W_σ denote the present world at stage σ, and for σ′ < σ let
 
-settled by the constructions of Parts VI–VIII. Part IX therefore turns the commitments into an
+Had(σ′, φ) denote the primitive property *having been, at stage σ′, such that φ* (§5.2.1), where φ
 
-admissibility criterion and proves what can be proved now. In finite form, this includes a realized-
+ranges over non-tensed propositions.
 
-history consistency theorem under which, in causally local finite models, the choice of generative
 
-foliation is empirically invisible. In relativistic form, it includes networks of gapless detectors
 
-on a free field with operational no-signaling in Sorkin’s configuration, a regulated spontaneous-
+    (a) *Truth condition.* “At σ′ it was the case that φ” is true at σ iff W_σ instantiates
 
-collapse network built from Gaussian collapses of smeared fields together with the exact energy cost
+    Had(σ′, φ).
 
-of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
 
-Poisson-distributed locations, conditionally on causally orderable configurations, together with the
 
-obstructions to a fully covariant version and a candidate completion using cosmological time that is
+    (b) *Accuracy condition.* For every σ′ < σ, W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
 
-developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
 
-which the interventions are part of the constraint. Part IX also states the remaining obligations
 
-and possible obstructions precisely, so that each direction can be pursued as a sequence of
+    (c) *Representation.* M(σ) = ⋃_{σ′<σ} Σ_{σ′} is the formal representation of the history carried
 
-mathematical results.
+    by the present world’s past-tensed profile. For each σ′ < σ, the represented stage Σ_{σ′}
 
+    satisfies φ in M(σ) exactly when W_σ instantiates Had(σ′, φ).
 
 
-----------------------------------------------------------------------------------------------------
 
-Q2. Background
+    (d) *Asymmetry.* W_σ instantiates no property grounded in a future stage, since no stage Σ_{σ″}
 
-----------------------------------------------------------------------------------------------------
+    with σ″ > σ exists.
 
 
 
-Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
+Corollary 17.21 (Nesting). For σ < σ″, M(σ) ⊂ M(σ″).
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Proof. Every stage in ⋃_{σ′<σ} Σ_{σ′} also lies in ⋃_{σ′<σ″} Σ_{σ′}. Nesting is a property of the
 
-In standard quantum mechanics, states are written relative to an external classical reference frame:
+formal representation; it does not imply that earlier stages continue to exist. □
 
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
 
-external frame, and only relations between subsystems are physical. The perspective-neutral
 
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
+Proposition 17.22 (No Revision of the Past). For σ < σ″ and every σ′ < σ, Σ_{σ′} satisfies φ in M(σ)
 
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
+iff Σ_{σ′} satisfies φ in M(σ″).
 
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
 
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
 
-These states make no reference to any external frame. Choosing a subsystem as reference frame
+Proof. By (c) and (b), Σ_{σ′} satisfies φ in M(σ) iff W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
 
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
+The same chain holds with σ″ in place of σ. □
 
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
 
-reduction map with the inverse of another. This construction reproduces the frame changes of
 
-Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
+Proposition 17.22 is the formal counterpart of the claim in §5.2.1 that losing a record does not
 
-transformations are canonically defined on the invariant sector. Related ideas appear in the
+change what happened. Records can degrade between σ and σ″; the represented history of every earlier
 
-literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
+stage cannot. Together with the accuracy condition of Definition 17.20(b), Proposition 17.22 is the
 
-Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
+formal content of the statement in §5.2.1 that the present universe’s Lucretian profile has
 
+accumulated without loss and covers every detail of its past: condition (b) makes the profile
 
+complete and correct at each stage, and Proposition 17.22 keeps what it represents about every
 
-Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
+earlier stage unchanged as generation proceeds.
 
-facts” to consider; they are changes of description of one invariant state, which is the reading
 
-CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
 
-itself, so a law written in absolute, non-relational terms is not well defined on physical states.
+Proposition 17.23 (Surface-Relative Cosmological Time). Let (M, g) be globally hyperbolic and S a
 
-This constraint does substantive work in §7.4.
+spacelike Cauchy surface, and let τ_S be the signed Lorentzian distance from S (§6.10.1). Then on
 
-
-
-Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
-
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
-
-by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
-
-outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
-
-continuous time, the corresponding object is a piecewise-deterministic jump process: the state
-
-changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
-
-average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
-
-Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
-
-
-
-Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
-
-function by a Gaussian of fixed width centered at a random point, with the center drawn according to
-
-the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
-
-events themselves, the “flashes”, as the primitive ontology: the material world consists of the
-
-flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
+each side of S, τ_S is the cosmological time of that region with S as its past (respectively future)

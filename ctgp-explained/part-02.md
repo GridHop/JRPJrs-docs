@@ -1,6 +1,10 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 64 (1,797 words)
+Part 02 of 66 (1,798 words)
+
+approaches, causal set theory is a natural companion (§15.2).
+
+
 
 CTGP articulates this reading precisely and suggests that it satisfies all local relativistic
 
@@ -126,17 +130,17 @@ equally real; the universe is a completed four-dimensional manifold, and 'now' i
 
 indexical — like 'here' — with no special ontological status. Presentism holds that only the present
 
-exists; past and future are not real. The growing block view, associated with C. D. Broad (Broad
+exists; past and future are not real. The growing block view, associated with C. D. Broad
 
-1923) and developed in a relativistic setting by Ellis and Rothman (Ellis & Rothman 2010), holds
+(Broad 1923) and developed in a relativistic setting by Ellis and Rothman (Ellis & Rothman 2010),
 
-that past and present are real but the future is not: reality grows as new events are generated. A
+holds that past and present are real but the future is not: reality grows as new events are
 
-fourth option, the moving spotlight view, keeps the whole block but lets presentness move through
+generated. A fourth option, the moving spotlight view, keeps the whole block but lets presentness
 
-it; Skow (Skow 2015) argues that it is the block universe’s strongest rival, although he ultimately
+move through it; Skow (Skow 2015) argues that it is the block universe’s strongest rival, although
 
-defends the block.
+he ultimately defends the block.
 
 
 
@@ -323,11 +327,5 @@ and the architecture of cognition explain why observers have this phenomenology;
 that such mechanisms explain why an observer has the experience of passage, not whether passage is
 
 ontologically real. That is the philosophical disagreement at issue.
-
-
-
-3.2 Flow, Asymmetry, and the Generated Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

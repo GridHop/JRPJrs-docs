@@ -1,6 +1,166 @@
 # Info
 
-Part 19 of 24 (1,794 words)
+Part 19 of 25 (1,785 words)
+
+Complete understanding of consciousness is not necessary for accountability to be justifiedly
+
+applied.
+
+
+
+The question then becomes:
+
+
+
+Which aspects of consciousness matter for accountability, and which aspects may remain unknown?
+
+
+
+One way to think about it is to distinguish between explanatory aspects and functional aspects.
+
+
+
+Explanatory aspects
+
+
+
+These concern what consciousness ultimately is:
+
+
+
+• Is consciousness physical, nonphysical, or both?
+
+• How does subjective experience (“what it is like”) arise?
+
+• Why does consciousness exist at all?
+
+• Is consciousness fundamental or emergent?
+
+
+
+These are profound questions, but notice something:
+
+
+
+Human accountability practices do not appear to depend on having definitive answers to them.
+
+
+
+Courts, parents, schools, and societies generally do not ask:
+
+
+
+“Has the hard problem of consciousness been solved?”
+
+
+
+before assigning responsibility.
+
+
+
+Functional aspects
+
+
+
+Instead, accountability tends to depend on observable or inferable capacities such as:
+
+
+
+• awareness of one’s actions,
+
+• understanding of rules or norms,
+
+• ability to foresee consequences,
+
+• intentionality,
+
+• capacity to respond to reasons,
+
+• self-control to some degree.
+
+
+
+For example:
+
+
+
+• A sleeping person may have reduced accountability.
+
+• A very young child may have reduced accountability.
+
+• Someone coerced by force, such as having an arm twisted behind their back, may have reduced
+
+accountability to the extent that the force physically limits what they can do or, through pain,
+
+impairs their evaluation; under a threat alone, the coerced person remains accountable for the
+
+choice.
+
+
+
+Why?
+
+
+
+Not because their capacity for consciousness ceases to exist, but because certain relevant
+
+capacities of consciousness are diminished or absent.
+
+
+
+Thus, if accountability is the issue, the specific aspects of consciousness that may matter most are
+
+not necessarily its ultimate nature, but rather whether it enables:
+
+
+
+1. Awareness
+
+
+
+• Does the entity recognize itself and its surroundings?
+
+
+
+1. Intentionality
+
+
+
+• Can it act toward goals?
+
+
+
+1. Understanding
+
+
+
+• Can it comprehend relevant information or rules?
+
+
+
+1. Consequence recognition
+
+
+
+• Can it appreciate how actions affect others?
+
+
+
+1. Behavioral control
+
+
+
+• Can it regulate its actions to some degree?
+
+
+
+1. Responsiveness
+
+
+
+• Can it learn from feedback, reasons, or norms?
+
+
 
 If these capacities are present to a sufficient degree, accountability may be justified even if
 
@@ -295,53 +455,3 @@ accuser with grounds they lacked when making the accusation, and it did nothing 
 sincerity. The truth of information is independent of the sincerity of its conveyer, but the
 
 truthfulness of one’s conduct is not independent of one’s sincerity. A person can convey a truth
-
-while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
-
-
-
-The same distinctions show up in everyday life. Suppose a group of young friends is hanging out near
-
-snacks that someone else set down. The owner notices that one of the snacks is missing and starts
-
-questioning the group. One boy assumes that one of his friends secretly took it and, to keep
-
-suspicion off that friend, points to someone else nearby and accuses them. It then turns out that
-
-the person he pointed to did take the snack. The boy’s accusation was accurate, but he had no
-
-grounds for it: the only thing pointing anywhere, his own assumption, pointed at his friend. He was
-
-not sincere, since he did not believe what he said, and his intent was to mislead the owner in order
-
-to shield his friend.
-
-
-
-The boy did not merely attempt to deceive. An assertion presents more than its content; it also
-
-presents the speaker as believing it and, usually, as having some basis for it. If the owner took
-
-the accusation at face value, the owner came to believe that the boy believed it and knew something,
-
-and both beliefs were false and were what the boy meant the owner to hold. The owner ended up with a
-
-true belief about who took the snack and was misled only about the boy, but that was enough:
-
-succeeding at any deceptive aspect of an act accomplishes deceit, even when it is only part of the
-
-outcome. Had the owner not believed him at all, nothing deceptive would have been accomplished; the
-
-boy would still have lied and acted deceitfully, but the deception would have been only attempted.
-
-
-
-Confusing these aspects produces predictable errors of accountability: punishing a sincerely
-
-mistaken person as though they were deliberately deceitful; exonerating a deliberately deceitful
-
-person merely because their assertion happened to be accurate; punishing an innocent person on the
-
-strength of a sincere but inaccurate accusation; and treating someone’s confidence or credibility as
-
-confirmation of factual accuracy. Each error confuses distinct aspects of reality, and each results

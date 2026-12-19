@@ -4,7 +4,7 @@ Causal connection also holds at the universe-wide level. Each whole-universe sta
 
 In standard local relativistic quantum field theory, the locality of interactions is part of the mathematical structure. Interaction terms are built from fields and, where applicable, their derivatives evaluated at the same spacetime point. A simple example is:
 
-L_int(x) = g φ₁(x) φ₂(x) φ₃(x)
+L_int(x) = g φ_1(x) φ_2(x) φ_3(x)
 
 The fields in that expression are coupled at x, not through a fundamental interaction term directly joining independently specified events at different times.
 
@@ -24,7 +24,7 @@ Now, there are serious theoretical formulations that complicate any categorical 
 
 Schematically, its direct-action structure includes terms of the form:
 
-S_int ∼ Σ_{i≠j} ∫ dτᵢ dτⱼ (ẋᵢ · ẋⱼ) δ((xᵢ − xⱼ)²)
+S_int ∼ Σ_{i≠j} ∫ dτ_i dτ_j (ẋ_i · ẋ_j) δ((x_i − x_j)²)
 
 Here the delta function restricts the coupled events to lightlike separation. Unlike the local interaction-density example, this term relates variables associated with different spacetime events. So I wouldn’t dismiss it as merely ordinary local field theory with different bookkeeping. The mathematical coupling really is nonlocal in its direct-action formulation. It also needs no mediating medium, because the law itself relates the coupled events. Whether a relation with nothing passing between its events counts as signals being made available, received, and/or acted upon is a further question.
 

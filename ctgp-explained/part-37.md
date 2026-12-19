@@ -1,321 +1,399 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 37 of 64 (1,789 words)
+Part 37 of 66 (1,799 words)
 
-    finite order ideal I is the law P_I(α_I) = ‖v_I(α_I)‖² of Theorem 13.4.
+    clock, quantum representation, or mathematical formulation to describe that history in the same
 
+    way.
 
 
-    (b) E admits generative orders, that is, enumerations x_1, x_2, … in which every initial segment
 
-    is an order ideal. Sequential generation along any generative order reproduces P, so P does not
+The principle is already at work in Parts VI–VIII: frame descriptions differ, sometimes as product
 
-    depend on which generative order is chosen.
+versus entangled states (§6.3), while determinacy, truth, and the history measure are frame-
 
+independent (Proposition 5.2, Theorems 5.12 and 5.16). It leaves room for relativistic covariance,
 
+for quantum clocks, and potentially for quantum geometry, without abandoning the central ontology.
 
-    (c) For every finite set X ⊆ E, the marginal of P on X depends only on the instruments in the
+It does not guarantee success: some quantum-gravity proposals could be fundamentally incompatible
 
-    finite predecessor set ↓X.
+with CTGP, and no rigorous relativistic single-outcome model with CTGP’s structure yet exists.
 
 
 
-Proof. Theorem 13.4 and its proof apply verbatim to bounded Kraus operators on an arbitrary Hilbert
+The commitments to be preserved are those of §2.3, grouped as follows.
 
-space, since they use only finite products of operators and the completeness relation. (a) If I ⊆ J
 
-are finite order ideals, I is an order ideal of the finite structure J, so by Theorem 13.4(b) the
 
-marginal of P_J on I is P_I. Every finite set X lies in the finite order ideal ↓X, and finite order
+    (P1) *Presentism (C-a):* only the currently generated physical configuration exists.
 
-ideals are closed under finite unions, so {P_I} is a consistent family indexed by a directed set
 
-that exhausts E. Since every A_x is finite, the Kolmogorov extension theorem yields a unique
 
-probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for k
+    (P2) *A single realized history (C-d):* there is one factual sequence of physical outcomes.
 
-= 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order
 
-compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every
 
-initial segment is an order ideal, and every element is eventually listed. Sequential generation
+    (P3) *Generability (C-f):* under the laws, which obtain in the present, the complete present
 
-along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and
+    physical state fixes the probability distribution of successors, without indispensable
 
-hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of
+    independent future boundary inputs.
 
-P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □
 
 
+    (P4) *Causal inheritance (C-g):* whatever part of history can still affect future physics is
 
-Proposition 13.7 removes the finiteness of the event set while keeping discreteness: countably many
+    instantiated in present physical variables.
 
-slots, finitely many outcomes per slot, and bounded operators. It constructs a probability measure
 
-over infinite histories; it does not assert that the conditional quantum state converges to a limit
 
-after infinitely many events. Past-finiteness is natural in regulated models, and it is the defining
+    (P5) *Relational descriptive freedom (C-j):* different valid reference frames may describe the
 
-property of causal sets grown from a beginning, whose generative orders are the natural labelings of
+    same physical history differently.
 
-the growth process (§15.2(iii)). In the numerical check (Appendix B, item 14), the law on an order
 
-ideal computed from that ideal’s instruments alone agrees with the marginal of the full law to
 
-within 1.1 × 10⁻¹⁶, as part (a) requires.
+    (P6) *Emergent classical cosmic time (C-k):* in the general-relativistic regime where the
 
+    required structure exists, the objective present corresponds to the level sets of a regular
 
+    cosmological time function.
 
-A relativistic extension of Theorem 13.4 must supply, in addition, at least the following.
 
 
+Commitment (P6) is conditional on the classical spacetime admitting the required structure, and it
 
-    (E1) *Localization.* Instruments attached to spacetime regions rather than to abstract slots,
+should not be imposed unchanged on a quantum regime in which classical geometry is undefined (§15).
 
-    with continuous outcome spaces handled by measure-valued instruments.
+CTGP’s negative result on density-weighted generation (C-l) constrains every realization: the
 
+extension must not make different regions become real at rates set by local matter density. Local
 
+matter, fields, clocks, and stochastic events may behave differently while belonging to one
 
-    (E2) *Causal locality of operations.* The Kraus operators by which events update the state must
+underlying generative ordering.
 
-    be localized in the corresponding regions, so that, by microcausality, those attached to
 
-    spacelike-separated regions commute. This is a requirement on the operators themselves. It does
 
-    not by itself make the instruments causally admissible (Example 13.10).
+Q12.2 The Criterion
 
+~~~~~~~~~~~~~~~~~~~
 
 
-    (E3) *Operational causal order.* The predecessor relation must coincide with the causal
 
-    precedence that is relevant to signaling, and the actual instruments and their compositions must
+Write the ontological state at a generative stage σ as Ω_σ = (S_σ, L_σ), with S_σ the complete
 
-    be shown not to signal outside it. Commutativity of field observables and localization of Kraus
+physically instantiated state and L_σ its primitive past-tensed truth profile. A physical extension
 
-    operators are not enough for this (Example 13.10). For extended regions it requires a
+must supply a forward transition law K_{σ,σ′}(S_σ, dS′ de) for σ′ > σ, where e denotes the realized
 
-    measurement framework that excludes Sorkin-type signaling, such as the probe-based schemes of
+event data of the transition.
 
-    Fewster and Verch (2020) and Polo-Gómez, Garay and Martín-Martínez (2022); Theorem 13.9 verifies
 
-    it for gapless detector networks on a free field.
 
+Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-admissible on a
 
+specified domain if it has a formulation with the following features.
 
-    (E4) *Continuum limit.* A limit in which the countable, past-finite slot structure is replaced
 
-    by spacetime regions, with the history measure surviving the limit as a point process or
 
-    measure-valued construction.
+    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a
 
+    generative ordering.
 
 
-    (E5) *Generative hypersurfaces.* The level sets of cosmological time (§13.1) must define order
 
-    ideals of the event structure. This requires a convention for events whose regions straddle a
+    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition
 
-    level set, and, for generability, a physically instantiated present state on each level set.
+    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ < σ′ < σ″, with integration over intermediate
 
-    Proposition 13.7 does not derive a preferred cosmic-time slicing; it shows only that any
+    states and concatenation of event data.
 
-    generative order of the events yields the same history measure.
 
 
+    (A3) *One realized history.* A single realized sample path of events, with the truth profile
 
-    (E6) *Interactions and renormalization.* The instruments must arise from an interacting,
+    updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).
 
-    renormalized field dynamics rather than being posited.
 
 
+    (A4) *No indispensable future input.* No independent future boundary condition is required, in
 
-Proposition 13.7 settles none of (E1)–(E6). It shows that the step from finitely many to countably
+    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically
 
-many events, with a single history measure independent of the generative order, raises no difficulty
+    equivalent forward formulation exists (compare §11).
 
-of its own. Section 13.6 shows that a finite network of gapless detectors on a free relativistic
 
-field satisfies (E1)–(E3), and (E5) when its coupling regions are separated by level sets of
 
-cosmological time, and §13.7 extends this to spontaneous Gaussian collapses of smeared fields on a
+    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).
 
-fixed family of regions. Section 13.10 extends it further to collapses at Poisson-distributed
 
-locations, conditionally on causal orderability, and §13.9 gives a sufficient condition for (E3)
 
-that does not depend on free fields. (E4) and (E6) remain open.
+    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations
 
+    preserve the probabilities and the identities of realized physical events.
 
 
-Q13.6 A Relativistic Construction: Gapless Detectors on a Free Field
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic
 
+    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of
 
+    regular cosmological time.
 
-The requirements (E1)–(E3) and (E5) can be met exactly in one relativistic setting: finite networks
 
-of gapless two-level detectors coupled linearly to a free scalar field on a fixed globally
 
-hyperbolic spacetime. In this measurement model the realized events are detector outcomes triggered
+Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal
 
-by specified couplings, not spontaneous flashes; the spontaneous version is discussed in §13.7.
+input absent from the complete physical state.
 
 
 
-Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (M, g), obeying a
+Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-
 
-linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy [φ(f),
+gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible
 
-φ(h)] = i E(f, h), where E is the causal propagator, the difference of the advanced and retarded
+with quantum physics into a list of precise mathematical obligations.
 
-fundamental solutions (sign conventions aside). Its key property is that E(f, h) = 0 whenever no
 
-causal curve joins the supports of f and h (Wald 1994; Hollands & Wald 2015). Write W(f) = exp(i
 
-φ(f)) for the Weyl operators, which satisfy
+Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and
 
+continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
 
+§3; (A7) is vacuous on their domain, which contains no classical spacetime.
 
-        W(f) W(h) = e^{−(i/2) E(f,h)} W(f + h),     W(−h) W(g) W(h) = e^{i E(h,g)} W(g).
 
 
+Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
 
-The field may be in any state ω; where a formula needs one, ω is a quasi-free state with vanishing
+discrete time, composition is the product of one-step kernels; in continuous time it follows from
 
-one-point function, such as the vacuum, for which ω(W(g)) = exp(−½ ω(φ(g)²)).
+the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
 
+Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
 
+Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
 
-Definition 13.8 (Gapless detector network). A gapless detector network consists of finitely many
 
-two-level detectors j = 1, …, n. Detector j has a coupling region O_j, a real test function f_j
 
-(smooth and compactly supported) with support in O_j, and a coupling constant λ_j. It starts in the
+Q12.3 Three Levels of Compatibility
 
-state |0⟩, interacts through the unitary U_j = exp(i λ_j σ_x^{(j)} ⊗ φ(f_j)), and is then read out
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-by a projective measurement of σ_z^{(j)}. The regions are causally orderable: the transitive closure
 
-≺ of the relation “O_i meets the causal future of O_j”, for i ≠ j, is a strict partial order.
 
+“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
 
+in this Part.
 
-Gapless means that the detector has no internal Hamiltonian while it interacts. The time-ordered
 
-propagator generated by a coupling λ_j χ_j(t) σ_x ∫ F_j φ then differs from U_j only by a phase,
 
-because the commutators of the interaction at different times are multiples of σ_x² = 1. Since U_j =
+Level        | What has been established
 
-cos(λ_j φ(f_j)) + i σ_x sin(λ_j φ(f_j)), the instrument induced on the field by detector j has Kraus
+-------------+----------------------------------------------------------------------------
 
-operators
+Conceptual   | No identified logical contradiction under specified assumptions
 
+Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
 
+Physical     | The model reproduces the required observations and survives empirical tests
 
-        K^j_0 = cos(λ_j φ(f_j)),     K^j_1 = i sin(λ_j φ(f_j)),
 
 
+Table Q3. Three levels of compatibility.
 
-which are bounded functions of the smeared field in O_j and satisfy (K^j_0)† K^j_0 + (K^j_1)† K^j_1
 
-= 1. The nonselective update of detector j acts on Weyl operators by multiplication with a number:
 
+The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
 
+does not establish physical compatibility, and a mathematically consistent model can be physically
 
-        N_j*(W(g)) = ⟨0| U_j† (W(g) ⊗ 1) U_j |0⟩ = cos(λ_j E(f_j, g)) W(g).
+inadequate. The results below for the relativistic, temporal, and gravitational directions are of
 
+three kinds: finite-dimensional theorems that are analogues of the required results, conditional
 
+propositions, and open targets.
 
-This follows from the second Weyl relation, applied separately to the two eigenvalues s = ±1 of σ_x,
 
-each occurring with probability 1/2 in |0⟩. A unitary kick W(α f_j) acts in the same diagonal way:
 
-W(−α f_j) W(g) W(α f_j) = e^{i α E(fⱼ,g)} W(g).
+Q12.4 Ontology Versus Implementation
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Theorem 13.9 (Gapless detector networks). In a gapless detector network on a free field, for any
 
-state of the field:
+CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
 
+theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
 
+different physical mechanisms. They are therefore candidate realizations to be investigated, not
 
-    (a) *Realized-history consistency.* The probability of every complete outcome history, and the
+components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
 
-    corresponding conditional state, are the same for every foliation, that is, for every linear
+chosen because every claim about it can be proved.
 
-    extension of ≺.
 
 
+----------------------------------------------------------------------------------------------------
 
-    (b) *Operational no-signaling, including Sorkin configurations.* Let X be a set of detectors,
+Q13. Relativistic Quantum Fields: Realized-History Consistency
 
-    and let j ∉ X be a detector with E(f_j, f_x) = 0 for every x ∈ X; this holds in particular when
+----------------------------------------------------------------------------------------------------
 
-    no causal curve joins O_j to any O_x. Then the joint law of the outcomes of the detectors in X
 
-    is the same whether detector j is operated with any coupling λ_j, replaced by a kick W(α f_j),
 
-    or not operated at all, whatever other detectors are operated before, between, or after them.
+Q13.1 Background Structure
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-    (c) *Explicit statistics.* If detector B is preceded by detectors j_1, …, j_r whose outcomes are
 
-    not conditioned on, and the field is in a quasi-free state with vanishing one-point function,
+The first construction should not quantize gravity. It should assume a fixed classical spacetime
 
-    then
+(M, g) with a regular cosmological time function T(p) = sup { L(γ) : γ a past-directed causal curve
 
+from p }, and take the proposed CTGP presents to be the level sets Σ_t = T^{−1}(t).
 
 
-        P(B reads 1) = ½ − ½ exp(−2 λ_B² ω(φ(f_B)²))
 
+The relevant regularity results are those of Andersson, Galloway and Howard (1998), and they must be
 
+stated with care. If T is regular, meaning finite everywhere and tending to zero along every past-
 
-        · Π_{k=1}^r cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)).
+inextendible causal curve, then (M, g) is globally hyperbolic; T is a time function, continuous and
 
+strictly increasing along future-directed causal curves; every point p lies at the future end of a
 
+maximal timelike geodesic of length T(p) issuing from the initial singularity; and T is locally
 
-Proof. (a) If two regions are incomparable, no causal curve joins them, so E(f_i, f_j) = 0, the Weyl
+Lipschitz, with first and second derivatives existing almost everywhere. The nonempty level sets are
 
-operators W(s f_i) and W(t f_j) commute for all s and t, and so do all bounded functions of φ(f_i)
+closed, acausal, edgeless, and future Cauchy surfaces: their future Cauchy horizons are empty
 
-and φ(f_j). The Kraus operators of incomparable detectors therefore commute. Theorem 13.4 applies,
+(Andersson, Galloway & Howard 1998, Corollary 2.6). They need not be Cauchy surfaces in the full,
 
-in the form for bounded Kraus operators noted in the proof of Proposition 13.7, in the GNS
+two-sided sense, and the paper says so explicitly. The following proposition states exactly when
 
-representation of the state.
+they are.
 
 
 
-(b) Compute the joint law of X in the Heisenberg picture, along any foliation. Every detector
+Proposition 13.1 (When a level set is a Cauchy surface). Let T be regular and let S_a = T^{−1}(a) be
 
-outside X is marginalized, so it contributes its nonselective update N_k*. Every detector in X
+nonempty. Then S_a is a Cauchy surface if and only if every future-inextendible causal curve
 
-contributes a selective update K† (·) K with K = cos(λφ(f_x)) or i sin(λφ(f_x)); each of these maps
+contains points at which T > a.
 
-a Weyl operator W(g) to a linear combination of Weyl operators W(g + c f_x) with real c. Starting
 
-from the identity W(0), the operator under evaluation is therefore at every step a finite linear
 
-combination of Weyl operators W(g) with g in the real span V_X of { f_x : x ∈ X }. Each nonselective
+Proof. (⇐) Let γ be an inextendible causal curve. By regularity, T tends to zero toward the past end
 
-update of a detector k ∉ X multiplies such a W(g) by cos(λ_k E(f_k, g)). For k = j, E(f_j, g) = 0
+of γ, and by hypothesis T exceeds a somewhere on γ. Since T is continuous and strictly increasing
 
-for every g ∈ V_X by linearity, so the factor is 1, and the same holds for a kick. Detector j
+along γ, γ meets S_a exactly once. Every inextendible causal curve therefore meets S_a exactly once,
 
-therefore drops out of the joint law of X.
+so S_a is a Cauchy surface. (⇒) Suppose some future-inextendible causal curve γ has T ≤ a at all of
 
+its points, and extend it to the past to an inextendible causal curve. Because T is strictly
 
+increasing, T < a along the whole extended curve (were T = a at some point, T would exceed a beyond
 
-(c) Write sin²(λ_B φ(f_B)) = ½ − ¼ (W(2λ_B f_B) + W(−2λ_B f_B)). Each preceding detector,
+it). The curve never meets S_a, so S_a is not a Cauchy surface. □
 
-marginalized, multiplies W(±2λ_B f_B) by cos(2 λ_B λ_{jₖ} E(f_{jₖ}, f_B)), and ω(W(±2λ_B f_B)) =
 
-exp(−2 λ_B² ω(φ(f_B)²)). □
 
+In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
 
+time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
 
-Part (b) is the statement that matters for CTGP, and its scope should be stated exactly. It is
+spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and
 
-state-independent; it holds for arbitrary smooth, compactly supported real smearings within finite,
+level sets beyond that bound are not met by it. In universes containing such black holes, later
+
+level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve
+
+that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal
+
+past contains the entire exterior, so the curve meets every later level set despite its finite
+
+length (Parts I–IV, §9.4.1). Any CTGP claim that the present is a Cauchy surface should accordingly
+
+be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy property as the
+
+general statement.
+
+
+
+For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
+
+density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
+
+field theory there is in general no single preferred Fock representation, and the algebraic
+
+formulation, in which states are positive normalized functionals on a net of local observable
+
+algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
+
+
+
+Q13.2 Hypersurface Dynamics and Its Limits
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
+
+
+
+        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
+
+
+
+which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
+
+integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
+
+interacting fields this expression requires a treatment of operator-valued distributions and their
+
+domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue,
+
+δρ_Σ / δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional
+
+continuum limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level
+
+results: they concern density operators. The next subsection shows why a single-outcome ontology
+
+needs more.
+
+
+
+Q13.3 Ensemble Consistency Is Not Realized-History Consistency
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
+
+channels coincide at every stage, so that they assign the same density operator to every stage for
+
+every initial state, but whose realized-history measures differ.
+
+
+
+Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2,
+
+Z/√2 }, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±,
+
+{|+⟩⟨+|, |−⟩⟨−|}. Both first instruments implement the complete dephasing channel
+
+ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| + |1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial
+
+state |+⟩, I_1 yields outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which
+
+the X outcome is uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves
+
+|+⟩ or |−⟩, after which the X outcome is perfectly correlated with the first outcome. The joint laws

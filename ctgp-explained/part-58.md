@@ -1,483 +1,409 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 58 of 64 (1,798 words)
+Part 58 of 66 (1,788 words)
 
-p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock cutoffs of 40
+• IIT-style lawlike mapping: integrated information (or a generalization thereof) determines quale
 
-and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit probabilities 1 and 0.4,
+  character via a law-like relation. CTGP's classicalization conditions set the stage; IIT or a
 
-cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over [−10, 10]. Particles are
+  successor theory provides the specific mapping.
 
-indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a flash on the pair (i, j)
+• Protopanpsychist composition: micro-experiential properties combine — via rules that CTGP's
 
-centered at separation d. Analytical results are proved in the text; the script checks them
+  present-slice structure constrains — into macro-experiential properties. CTGP's physically
 
-numerically to double-precision tolerance.
+  instantiated criterion then rules out purely combinatorial accounts based on abstract functional
 
+  roles.
 
 
-# Numerical checks for the Z_N three-particle QRF model with
 
-# flash-type stochastic collapse (companion to Parts V–X of
+CTGP's working hypothesis is a combination of the Russellian and IIT-style options: a lawlike
 
-# "Cosmic-Time Generative Presentism").
+mapping from the intrinsic properties of causally continuous, classicalized physical processes at
 
-import itertools
+Σ_σ to qualitative experience, with the specific mapping remaining an open empirical and theoretical
 
-import numpy as np
+question. CTGP is compatible with Russellian intrinsic-property accounts, IIT-style lawlike mapping,
 
-from scipy.linalg import expm
+and protopanpsychist composition — the framework constrains but does not decide between them.
 
 
 
-N = 5                      # sites on the ring Z_N
+D.6 The Remaining Mapping Problem
 
-lam = 0.6                  # hit probability per stage
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-s = 0.8                    # flash width (in lattice units)
 
-Jhop, g, tau = 0.7, 0.9, 0.5
 
-rng = np.random.default_rng(7)
+CTGP intentionally distinguishes between two explanatory levels: (1) ontological placement of
 
+experience, and (2) specific mapping from physical processes to qualitative character. CTGP resolves
 
+the first but leaves the second partially open.
 
-def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
 
-def ridx(x, y): return (x % N) * N + (y % N)
 
-D, d2 = N**3, N**2
+The framework establishes that qualia occur only in ongoing, causally continuous physical processes
 
+located on the present hypersurface Σ_σ. It also provides constraints on candidate processes
 
+(physically instantiated, classically resolved, causally integrated dynamics). However, CTGP does
 
-# global translation U_g and projector onto the invariant (physical) sector
+not derive why a particular neural process corresponds to a particular qualitative character (e.g.,
 
-def U(gg):
+why a given neural pattern corresponds to the experience of red rather than blue).
 
-    M = np.zeros((D, D))
 
-    for a, b, c in itertools.product(range(N), repeat=3):
 
-        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
+D.6.1 Scope of the Mapping Claim
 
-    return M
 
-Pi = sum(U(gg) for gg in range(N)) / N
 
+CTGP does not claim to solve the hard problem of consciousness, the bridge problem, or the character
 
+problem. Its contribution is more limited.
 
-# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
 
-def J(frame):
 
-    M = np.zeros((D, d2))
+The framework proposes:
 
-    for f in range(N):
 
-        for x, y in itertools.product(range(N), repeat=2):
 
-            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
+    (a) a temporal locus for conscious processes (the present hypersurface Σ_σ);
 
-            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
 
-            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
 
-            M[k, ridx(x, y)] += 1/np.sqrt(N)
+    (b) candidate necessary conditions for conscious processes (physical instantiation, causal
 
-    return M
+    continuity, and classicalized dynamics);
 
-JA, JB, JC = J('A'), J('B'), J('C')
 
-for M in (JA, JB, JC):
 
-    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+    (c) constraints on acceptable bridge theories.
 
-V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
 
-perm = np.zeros((d2, d2))
 
-for x, y in itertools.product(range(N), repeat=2):
+The framework does not derive a unique mapping from physical states to phenomenal states. Such a
 
-    perm[ridx(-x, y-x), ridx(x, y)] = 1
+mapping would require additional psychophysical principles beyond those supplied by the current CTGP
 
-print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+formalism.
 
-print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
 
 
+Consequently, CTGP should be understood as providing an ontological framework within which a
 
-# invariant generators: hopping + relational potential, and relational flashes
+consciousness theory might operate, rather than as a complete theory of consciousness itself.
 
-def shift(i):
 
-    M = np.zeros((D, D))
 
-    for a, b, c in itertools.product(range(N), repeat=3):
+D.7 Empirical Implications
 
-        t = [a, b, c]; t2 = list(t); t2[i] += 1
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-        M[idx(*t2), idx(*t)] = 1
 
-    return M
 
-def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
+CTGP's account of qualia generates several empirical implications, distinguishing it from purely
 
-    M = np.zeros((D, D))
+abstract philosophy-of-mind positions:
 
-    for t in itertools.product(range(N), repeat=3):
 
-        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
 
-    return M
+• No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
 
-pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+  Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are
 
-H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
+  incompatible with CTGP's classicalization requirement.
 
-    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+• Instantiation signatures: if the physically instantiated criterion is correct, there should in
 
-W = expm(-1j*tau*H)
+  principle be signatures distinguishing a process that instantiates experience from a simulation
 
-def wfun(r, width):
+  that only represents one, whatever the substrate of either, even when the two are functionally
 
-    dist = np.minimum(r % N, (-r) % N)
+  equivalent. Identifying such signatures is a research program, not a settled result.
 
-    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
+• Memory as re-instantiation: CTGP suggests that memory recovery is best understood as re-
 
-def kraus(width, lam_=lam):
+  instantiation of patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the
 
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+  empirical finding of memory reconsolidation — the fact that recalled memories are transiently
 
-    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
+  labile and can be modified by conditions at the time of recall.
 
-    for (i, j) in pairs:
 
-        for dd in range(N):
 
-            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+D.8 Pause Argument and Process Continuity
 
-                                                for r in range(N))
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    return F
 
-F = kraus(s)
 
-comp = sum(K.conj().T @ K for K in F.values())
+A system whose physical processes are intermittently halted and resumed may report uninterrupted
 
-inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
+subjective continuity. From its internal perspective the process may appear continuous even though
 
-print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
+the underlying physical process is discontinuous. This suggests that experienced continuity does not
 
+strictly track uninterrupted physical process continuity.
 
 
-red = lambda O, JF: JF.T @ O @ JF
 
-WA, WB = red(W, JA), red(W, JB)
+Within CTGP, this distinction is taken to support the view that the physical instantiation of
 
-FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
+processes—rather than their abstract functional structure alone—plays a role in determining whether
 
-ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
+experience occurs. The framework does not claim that all paused systems lack experience; instead,
 
-     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
+the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
 
-print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
+nature of a process’s physical unfolding, including its causal continuity, may be relevant to
 
+whether it is associated with experience.
 
 
-# exhaustive record distribution over n stages, frame A vs frame B vs neutral
 
-def record_dist(psi0, Wm, Fm, n):
+D.9 Process Continuity vs. Experienced Continuity
 
-    out = {}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    def rec(psi, hist, p):
 
-        if len(hist) == n: out[hist] = (p, psi); return
 
-        phi = Wm @ psi
+This section contrasts process continuity with experienced continuity. A thought experiment in which
 
-        for k, K in Fm.items():
+a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
 
-            v = K @ phi; q = np.vdot(v, v).real
+guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
 
-            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
+arise from representational mechanisms even when physical becoming is intermittent.
 
-    rec(psi0, (), 1.0); return out
 
-phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
 
-n = 3
+CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
 
-dA = record_dist(phiA0, WA, FA, n)
+present edge Σ_σ—may be required for processes to be associated with experience. This argument does
 
-dB = record_dist(V_AB @ phiA0, WB, FB, n)
+not prove that paused systems lack experience; rather, it underscores the open question of how the
 
-dN = record_dist(JA @ phiA0, W, F, n)
+continuity of physical processes relates to phenomenal experience.
 
-maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
 
-maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
 
-maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
+----------------------------------------------------------------------------------------------------
 
-print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
+Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
 
-      f"max |p_A-p_neutral| = {maxdpN:.2e}")
+----------------------------------------------------------------------------------------------------
 
-print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
 
-      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
 
+SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
 
+Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
 
-# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
+is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
 
-dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
+block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
 
-tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
+law be generable from the present (§12.2). The role of the supernova here is narrower and still
 
-print(f"5. naive same-form frame-B rule: total-variation distance "
+worth filling: it shows that CTGP’s account of access to the past — never retrieval, only
 
-      f"from correct record measure = {tv:.3f}")
+inheritance — is concretely instantiated in a case where the reconstruction is unusually clean.
 
 
 
-# non-injectivity: same present state, different histories (sharp flashes, no hopping)
+E.1 Distant Is Not the Same as Spacelike
 
-Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Wd = red(expm(-1j*tau*Hd), JA)
 
-Fs = {k: red(K, JA) for k, K in kraus(0).items()}
 
-def run(psi, hist):
+This distinction is stated first, because every confusion about the case descends from conflating
 
-    for k in hist:
+the two. The interval between two events is not classified by spatial distance alone. A signal that
 
-        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
+crosses between them disqualifies the pair from being spacelike, however far apart they are.
 
-    return psi
 
-h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
 
-s1, s2 = run(phiA0, h1), run(phiA0, h2)
+Pair of events                  | Interval                        | Significance for CTGP
 
-print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
+--------------------------------+---------------------------------+---------------------------------
 
+Collapse → photon detection     | Null                            | Ordinary causal propagation
 
+(1987)                          |                                 |
 
-# frame-relative product state becomes entangled in the other frame
 
-def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
 
-prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
+Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
 
-def ent(v):
+                                | (ultrarelativistic; strictly    |
 
-    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
+                                | timelike, since neutrinos are   |
 
-    return -(sv*np.log2(sv)).sum()
+                                | massive)                        |
 
-print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
 
-      f"frame B {ent(V_AB @ prodA):.3f} bits")
 
+Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
 
+Earth-state                     |                                 | “contemporaneous”
 
-# an absolute (non-invariant) collapse operator leaves the physical sector
 
-Pabs = np.zeros((D, D))
 
-for t in itertools.product(range(N), repeat=3):
+1987 detection → Earth now      | Timelike                        | Ordinary causal succession
 
-    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1
 
-v = Pabs @ (JA @ phiA0)
 
-leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)
+Table E.1. Interval classification of the event pairs relevant to SN1987A.
 
-print(f"8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}")
 
 
+The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
 
-# ---- 9. continuous-time relational jump process (GRW-type), frames A and B
+inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
 
-Lam, T = 1.2, 5.0
+simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
 
-JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != 'none'}
+with us; §E.5 concerns that pair alone.
 
-JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms
 
-HA, HB = red(H, JA), red(H, JB)
 
-assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))
+E.2 The Event in CTGP’s Tenses
 
-def trajectory(psi, Hm, ops, r):
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    t, events = 0.0, []
 
-    while True:
 
-        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam
+A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
 
-        if t + dt > T:
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
 
-            psi = expm(-1j*Hm*(T-t)) @ psi; break
+hours.
 
-        t += dt; psi = expm(-1j*Hm*dt) @ psi
 
-        keys = list(ops)
 
-        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
 
-        k = keys[r.choice(len(keys), p=p/p.sum())]
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
 
-        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)
+out of the photosphere. Both messengers then crossed some 168,000 light-years of intervening space,
 
-        events.append((round(t, 12), k))
+taking some 168,000 years to do so, at or indistinguishably near the speed of light. Nothing outran
 
-    return psi, events
+anything. Under CTGP the correct tensed description is as follows.
 
-same, worst, nev = True, 0.0, 0
 
-for trial in range(200):
 
-    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
 
-    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
 
-    same &= (ea == eb); nev += len(ea)
+  field configurations, in unbroken causal continuity.
 
-    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
 
-print(f"9. continuous time: 200 trajectories, {nev} events; "
+  present-state field whose organization is a lawful transformation of the organization the source
 
-      f"identical event records in A and B: {same}")
+  had when the source was present.
 
-print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
+• There is no retrieval across time. There is only inheritance within the present.
 
 
 
-# ---- 10. generic parameters: do distinct histories reach the same present ray?
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
 
-fin = [(h, v[1]) for h, v in dA.items()]
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
 
-G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
 
-np.fill_diagonal(ov, 0); best = ov.max()
+point does a photon carry a preserved fragment of the source stage forward as an existing past
 
-ncoinc = int((ov > 1 - 1e-10).sum() // 2)
+object.
 
-F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
 
-print(f"10. generic parameters, {len(fin)} three-stage histories: "
 
-      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
+E.2.1 The Light in Transit
 
-print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
 
 
+The supernova’s light makes the account of motion and movement in §5.5 concrete. Let τ_c be the
 
-# ---- 11. finite-width flashes: every present state is reachable by every history
+cosmological time of the collapse, and measure distances from the explosion site in the matter
 
-Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
+frame. Neglecting the small peculiar velocities of the Large Magellanic Cloud and the Milky Way, and
 
-hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
+the small gravitational delays of the light along its path, which together alter the timing by a
 
-res = []
+negligible fraction of the total, the outgoing light at cosmological time τ occupied a thin
 
-for h in hists:
+spherical shell centered on the explosion site, of radius
 
-    psi = Phi.copy()
 
-    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
 
-        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
+        r(τ) = c(τ − τ_c),    τ ≥ τ_c.
 
-    psi0, pr = psi.copy(), 1.0
 
-    for k in h:                               # forward run from the reconstructed start
 
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
+This holds at every value of τ, not at a sequence of sampled values. At each value the universe was
 
-    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
+in one state, and in that state the light was at one radius and at no other. Its state there
 
-print(f"11. two different 3-stage histories, same present ray: "
+included not only where it was but how it was changing: the electromagnetic field on that stage
 
-      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
+fixed the direction and rate of the light’s energy flow, through the Poynting vector
 
-print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
 
-      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
 
+        S = (1/μ_0) E × B,    |S| = c u,
 
 
-# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
 
-# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
+where u is the energy density of the radiation, with S pointing radially outward. At each stage,
 
-def kraus_q(width, q):
+then, the light was mid-flight: at one place, and moving outward at c. Here “the light” means the
 
-    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+outgoing radiation, whose quanta are photons. Photons have no sharply defined positions, and the
 
-    out = {'none': np.sqrt(1-lam)*np.eye(D)}
+place of the light at a stage is the place of its wave packets, which is sharp on astronomical
 
-    for (i, j), qq in zip(pairs, q):
+scales.
 
-        for dd in range(N):
 
-            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
 
-                                                  for r in range(N))
+Between any two such stages there were others, since the progression is gapless, and r(τ) is
 
-    return out
+continuous. The radius therefore passed through every value from zero to the distance D of the
 
-def law(Fa, Fb):                    # instrument for transitions after the first
+Earth: for every r between 0 and D there was a stage at which the shell had that radius, and at no
 
-    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
+stage did the light pass from one radius to another without passing through those between. It
 
-def run_law(psi, hist, Fa, Fb, Wm):
+reached the Earth’s distance at the stage τ_{1987} fixed by
 
-    pr = 1.0
 
-    for m, k in enumerate(hist):
 
-        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
+        r(τ_{1987}) = D  ⟹  τ_{1987} − τ_c = D/c ≈ 1.68 × 10⁵ yr,
 
-        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
 
-    return psi, pr
 
-def next_law(psi, first, Fa, Fb, Wm):
+for D ≈ 51.4 kpc ≈ 1.68 × 10⁵ light-years (§E.5.3). At every stage of the crossing the light was co-
 
-    Fm = law(Fa, Fb)(first)
+present with the Earth’s stage at the same value of cosmological time (§E.5): as the shell moved
 
-    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
+outward, the Earth moved too, along its orbit and with the rotation of the Galaxy, in the same
 
-# (a) finite width, across initial conditions: invert the two branch products
+succession of presents.
 
-FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
 
-Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
 
-br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
+None of the stages of the crossing exists now, and neither does the light that the detectors of 1987
 
-starts = []
+absorbed: its energy went into the detectors, and what remains of it is the records it formed. Light
 
-for hb in br1, br2:
+from the supernova that met no detector and no other absorber still exists, and it is still moving.
 
-    Fsecond = law(FA, FA_q)(hb[0])
-
-    M = Fsecond[hb[1]] @ WA @ FA[hb[0]] @ WA
-
-    psi0 = np.linalg.solve(M, Phi_c); psi0 /= np.linalg.norm(psi0)
-
-    end, pr = run_law(psi0, hb, FA, FA_q, WA); starts.append((abs(np.vdot(end, Phi_c)), pr))
-
-tv_a = 0.5*np.abs(next_law(Phi_c, br1[0], FA, FA_q, WA)
-
-                  - next_law(Phi_c, br2[0], FA, FA_q, WA)).sum()
-
-print(f"12a. finite width: both branches end at the same ray "
-
-      f"(|<end|Phi>| = {starts[0][0]:.12f}, {starts[1][0]:.12f}),")
+The part of the shell that passed the Earth is now beyond it, on the side facing away from the Large

@@ -1,6 +1,184 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 64 (1,789 words)
+Part 06 of 66 (1,791 words)
+
+On an eternalist view on which persons perdure, it is filled by the person’s earlier temporal parts
+
+and the events they took part in, which on that view exist at earlier times, and a person’s having
+
+been such-and-such abbreviates a relation to those parts. On a growing-block view, it is filled by
+
+the part of the block already laid down. Other presentist accounts appeal to present records or to
+
+abstract representations of history (Bourne 2006; Crisp 2007). CTGP’s distinctive claim concerns
+
+what fills the role: primitive properties of the present universe, acquired only through generation
+
+and incapable of being copied (§5.2.3), and nothing else.
+
+
+
+Not material, yet physical. Lucretian properties are not material. They are not matter, energy, or
+
+fields, nor further constituents alongside these: they have no location, carry no energy, and are
+
+not configurations of anything (§5.2.3). They are primitive aspects of the present universe, as the
+
+generative law is a primitive nomic aspect of it rather than a further existent alongside the
+
+present (§Q4.2). Time offers a comparison. In CTGP time is not something that exists alongside
+
+matter, energy, and fields: the generative progression is itself the temporal ordering of what
+
+exists, and cosmological time, which tracks it, is fixed by the geometry and matter content of
+
+spacetime (§5.2.2). Lucretian properties likewise belong to the physical world without being
+
+material. The comparison has one limit: time enters the dynamics, whereas no law refers to Lucretian
+
+properties and no measurement detects them (§Q4.6). Nor are they non-physical. What they are about
+
+is physical, they are acquired only through physical generation, and the complete state of the
+
+discrete model includes them alongside the physical state, Ω_σ = (S_σ, L_σ) (§Q4.2). They are part
+
+of the physical world without being a physical variable.
+
+
+
+Lucretian properties cannot degrade. For the same reason that they cannot be copied (§5.2.3),
+
+Lucretian properties cannot be degraded. Every physical process, degradation included, acts on
+
+present configurations, and a Lucretian property is not a configuration; degrading one would require
+
+changing what was the case. Definition 17.20 makes this exact. For σ′ < σ < σ″ and every non-tensed
+
+proposition φ,
+
+
+
+        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ″} instantiates Had(σ′, φ),
+
+
+
+since by Definition 17.20(b) each side holds exactly when W_{σ′} ⊨ φ. A property once acquired is
+
+retained unchanged at every later stage; none is lost, none becomes inaccurate, and the profile only
+
+grows. Being degraded, erased, copied, or made inaccurate is therefore one impossibility with one
+
+reason. It sets the profile apart from everything else that bears on what was the case. Every record
+
+degrades (§14.6). Information that is conserved is conserved in configurations, which can become
+
+effectively unrecoverable (§5.2.2), and even when the laws are unitary and invertible, the present
+
+physical state does not fix which events occurred (Proposition Q4.12). Laws and conserved quantities
+
+do not degrade either, but they are not about what was the case. Among everything that bears on what
+
+was the case, the Lucretian profile alone cannot degrade.
+
+
+
+What degrades is evidence. Since the past does not exist, knowing what was the case is not access to
+
+anything; it is inference from present records, which are evidence rather than grounds. The profile
+
+itself, although it exists, cannot be observed: it is known only through what records indicate it
+
+makes true. As records degrade, what can be known about what was the case shrinks, while what was
+
+the case does not change.
+
+
+
+5.2.2 Conservation, Organization, and Recoverability
+
+
+
+CTGP distinguishes four separate concepts that are often conflated:
+
+
+
+    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
+
+    through lawful temporal and generative progression. In general relativity this continuity is
+
+    underwritten by local conservation laws, ∇_μ T^{μν} = 0; global conserved quantities follow, by
+
+    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
+
+    that physical existence disappears when a state ceases to be present.
+
+
+
+    (ii) Conservation of information. Information may persist in transformed or distributed forms
+
+    even when no localized or practically recoverable record remains. Questions regarding the
+
+    ultimate conservation of information depend upon the relevant physical domain and remain
+
+    distinct from questions of record formation.
+
+
+
+    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
+
+    correlations may cease to exist even while the physical constituents involved continue in
+
+    transformed states. CTGP identifies the loss of present existence with the cessation of the
+
+    earlier state itself, which may or may not involve a change in its specific organization, not
+
+    with any lapse in physical reality.
+
+
+
+    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
+
+    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
+
+    epistemic accessibility are distinct. Something may continue to exist in transformed or
+
+    distributed form while becoming effectively unrecoverable as a coherent record.
+
+
+
+Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
+
+vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
+
+and each present state arises from immediately preceding states through lawful temporal and
+
+generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
+
+abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
+
+generation. What ceases to exist is the earlier state itself, not necessarily the physical
+
+constituents or systems that were in that state; whether those persist depends on their own
+
+conditions of persistence.
+
+
+
+CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
+
+ceases to exist, even when successive stages produce a qualitatively identical state; the system
+
+whose state it was persists for as long as its conditions of persistence are satisfied, that is,
+
+unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
+
+is, not by the cosmological foliation, which settles only which configurations are co-present and
+
+how stages are ordered: an organism, a hurricane, and a field have different conditions of
+
+persistence, and a system incapable of ending has no termination condition. Changes in composition,
+
+organization, or other properties therefore need not end the system that undergoes them; the
 
 cessation of an earlier state is not the cessation of what it was a state of.
 
@@ -96,192 +274,16 @@ FLRW models a clock comoving with the cosmic matter tracks it without correction
 
 
 
-5.3 Postulate 5 and the Generative Minimality Principle
+5.2.3 Lucretian Properties Cannot Be Copied
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+Records can be copied; past-tensed properties cannot. The difference does not lie in the limits of
 
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+any copying technique but in what each of them is. A record is a present physical configuration —
 
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
+the shape of a fossil, the grains of a photographic emulsion, the pattern of synaptic strengths that
 
-of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+carries a memory — and a present configuration can, in principle, be reproduced: scanned, cast, or
 
-fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
-
-are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
-
-Within the emergent geometric regime, the generative ordering is represented by cosmological time
-
-and adds no dynamics to general relativity, which is used without modification; the “σ-generation
-
-law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
-
-of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
-
-effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
-
-energy field behavior — emerge progressively as physical conditions permit their stable realization.
-
-CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
-
-governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
-
-as a continuum approximation.
-
-
-
-Together these postulates define a model in which spacetime is not a static four-dimensional block
-
-but a dynamically generated causal structure whose present boundary advances through cosmological
-
-time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
-
-structure required for the existence of physical succession is the primitive generative ordering
-
-that σ indexes, together with its causal relations and the minimal generative laws that connect its
-
-stages. In the emergent geometric regime, the σ field and its constraint equations represent this
-
-ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
-
-physical laws are effective or emergent within this hierarchy.
-
-
-
-5.4 Continuous Causal Becoming and Conservation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
-
-disappearing independently. Rather, each present state emerges from immediately preceding states in
-
-unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
-
-of physical becoming, in which later states arise from prior states and inherit their consequences
-
-through lawful causal continuity.
-
-
-
-Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
-
-replacement but the gapless temporal and generative progression of physical reality itself.
-
-Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
-
-becomes what it next is, in accordance with physical law.
-
-
-
-The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
-
-universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
-
-supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
-
-
-
-        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
-
-
-
-These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
-
-
-
-        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
-
-
-
-Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
-
-gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
-
-turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
-
-every intermediate σ, State A turns into State B by passing through every state between them.
-
-Because a state includes how the universe is changing at its stage (§5.1), each state already
-
-carries the rate at which it is turning into later states: in general relativity, the extrinsic
-
-curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
-
-that rate itself changes (§7, §8). Under stochastic laws, State A fixes not a single State B but the
-
-probabilities Pr(P(σ_B) | P(σ_A)) of the possible ones; these transition probabilities compose in
-
-the same way (the Chapman–Kolmogorov relation), and only one of the possible States B is realized
-
-(single-outcome realism, §10.1). In every case, existence follows the present stage: writing σ_now
-
-for the present stage, only P(σ_now) exists, and as σ_now advances from σ_A to σ_B, what exists
-
-passes from State A, through every intermediate state, to State B, never including two of them at
-
-once. Nor need the change be noticeable: over a short enough interval, State B can be all but
-
-indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
-
-
-
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
-
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
-
-a self-transition that can involve change but does not have to. The only change every such
-
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
-
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
-
-can occur but need not, and a system can remain physically unchanged over an interval while its
-
-state at the later stage is still a later state. For the universe as a whole, a condition that never
-
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
-
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
-
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
-
-other things, is a fact about its physics, not a requirement of becoming.
-
-
-
-Present physical records are instantiated in finite substrates and are therefore constrained by
-
-entropy production, decoherence, noise, and storage limitations. Record formation depends on
-
-amplification and stabilization of correlations; record persistence depends on resistance to
-
-thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
-
-incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
-
-that the universe’s accessible causal archive is finite and continually changing, without implying
-
-that all past truths are stored or that failure of record formation carries a Landauer cost.
-
-
-
-CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
-
-the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
-
-question for any presentist framework is what grounds physical continuity if earlier states do not
-
-persist. The structure of modern physics provides part of the answer. Conserved quantities arise
-
-from symmetries of physical law rather than from the persistence of particular physical
-
-configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
-
-momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
-
-however, these global conservation laws hold only where the spacetime possesses the corresponding
+matched by a duplicate assembled for the purpose. A Lucretian property is not a configuration. It is

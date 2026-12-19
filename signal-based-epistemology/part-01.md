@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 17 (1,796 words)
+Part 01 of 17 (1,790 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -24,95 +24,101 @@ Abstract
 
 
 
-This paper proposes a unified framework for understanding knowledge, perception, and reality
+This paper develops a signal-based epistemology: a unified framework for knowledge, perception, and
 
-grounded in a single principle: all access to reality is mediated through detectable signals and
+reality grounded in one principle, that all knowledge of reality is mediated through detectable
 
-constructed through processes of signal generation, detection, and interpretation. No observer—
+signals and constructed through processes of signal generation, detection, and interpretation. No
 
-biological or artificial—has direct, unmediated access to external truth; instead, all knowledge
+observer, biological or artificial, has unmediated access to external reality; knowledge arises from
 
-arises from processes that involve the generation, detection, and interpretation of physical,
-
-chemical, or informational traces available in the present.
+interpreting physical, chemical, or informational traces available in the present.
 
 
 
-Building on this premise, the paper distinguishes between belief and knowledge, arguing that
+On this basis, the paper distinguishes belief from knowledge, arguing that confirmation is a
 
-confirmation is a necessary condition for knowledge, while also recognizing intrinsic limits to what
+necessary condition for knowledge while recognizing intrinsic limits to what can be confirmed,
 
-can be verified. It develops a signal-based epistemology in which perception, memory, and scientific
+including the finite and delegated character of confirmation in practice and the difference between
 
-inquiry are understood as structured methods of extracting and interpreting signals. It traces the
+trusting a source and knowing what it conveys. It traces the layered structure through which a
 
-layered structure through which a signal becomes knowledge—from a system's built-in capacity and
+signal becomes knowledge—from a system's built-in capacity and signal reception, through pattern
 
-signal reception, through pattern processing, pattern matching, registering, awareness, observing,
+processing, pattern matching, registering, awareness, observing, and recognition, to reflection and
 
-and recognition, to reflection and reflective confirmation—and identifies comparison as the
+reflective confirmation—and identifies comparison as the operation at work at every level. It also
 
-operation at work at every level of that structure. Within this framework, memory is not treated as
+distinguishes what a system undergoes from what it experiences: every experience is undergone, but
 
-a literal recording of past events, but as a reconstructive process grounded in present neural
+not everything undergone is experienced, and experience arises when interpreting registers with
 
-states, and internal mental phenomena—such as intentions, desires, and emotions—are accessed through
-
-signal-mediated processes that involve both interpretation and active generation, rather than direct
-
-observation, with one's own intentions, conceptualizations, structured emotions, and desires formed
-
-rather than inferred. The framework also distinguishes the traces and records through which what
-
-occurred is known from whatever makes it true that it occurred, a distinction that holds on
-
-presentist and non-presentist views of time alike. It treats the continuous stream of signals that a
-
-living system receives, together with the signals it generates itself, within the same structure,
-
-and it finds no intrinsic marker that separates perceived from imagined content, true from false
-
-memory, or artificially supplied signals from naturally arising ones; such differences are detected,
-
-when they are detected at all, only by comparison.
+awareness.
 
 
 
-The analysis further examines constraints imposed by established physics, including limits from
+Internal mental states are known through signals rather than direct observation. Another's are
 
-thermodynamics, relativity, and quantum mechanics, alongside computational and logical boundaries.
+inferred from the signals that person produces; awareness of one's own arises within one's own
 
-These constraints reinforce the central claim that not all truths about reality are epistemically
+generating and interpreting of signals, and one's own intentions, conceptualizations, structured
 
-accessible, even if they are ontologically determinate.
+emotions, and desires are formed rather than inferred. Whether a signal is self-generated or comes
 
+from something other than oneself—another person, a device, or the environment—is not given in the
 
+signal itself. The framework finds no intrinsic marker separating perceived from imagined content,
 
-The paper also distinguishes between simulation and instantiation, arguing that digital systems can
+true from false memory, or artificially supplied signals from naturally arising ones; such
 
-represent biological processes but do not constitute biological reality themselves, emphasizing the
+differences are detected, when they are detected at all, only by comparison. Memory is treated not
 
-importance of substrate in discussions of mind, consciousness, and potential "uploading" scenarios.
+as a literal recording but as reconstruction from present neural states, and the traces through
 
+which what occurred is known are distinguished from whatever makes it true that it occurred, a
 
-
-Across domains—including neuroscience, artificial intelligence, physics, and philosophy—the
-
-framework highlights a consistent structure: detection depends on signals, and understanding depends
-
-on interpretation. This leads to a broader conclusion that the limits of knowledge are not merely
-
-technological but are rooted in the fundamental structure of how systems interact with reality.
+distinction that holds on presentist and non-presentist views of time alike.
 
 
 
-The goal of this work is not to provide a complete theory of mind or physics, but to establish a
+The analysis examines the constraints that logic, physics—including thermodynamics, relativity, and
 
-coherent, cross-domain foundation for understanding the relationship between information,
+quantum mechanics—and computation place on what can be known, concluding that some truths may be
 
-perception, and reality, and to clarify the boundaries within which knowledge can be meaningfully
+ontologically determinate yet epistemically inaccessible, and that the limits of knowledge are
 
-claimed.
+structural rather than merely technological.
+
+
+
+The paper also distinguishes what a system represents from what it undergoes. A simulation does not
+
+instantiate what it represents, but the system running it undergoes real physical processes, and a
+
+digital system that controls hardware as its own body, such as a robot, an android, or a self-
+
+driving car, physically senses and acts rather than merely representing sensing and acting. Whether
+
+any nonbiological system experiences what it undergoes is left open: it has never been conclusively
+
+established that experience requires a biological substrate, and which substrates can instantiate
+
+experience is not assumed in advance. The framework is further applied to the detection of
+
+signatures of existence, to explanation and testimony, to the identity and independence of conscious
+
+individuals, to the boundary between science and speculation about other dimensions and universes,
+
+and to the ontological status of abstractions.
+
+
+
+The aim is not a complete theory of mind or physics but a coherent, cross-domain foundation for
+
+understanding how knowledge is formed from signals, and for clarifying the boundaries within which
+
+knowledge can be meaningfully claimed.
 
 
 
@@ -200,13 +206,13 @@ entails that access to the past is indirect, limited to present-day traces and e
 
 preserved, co-existing records. Third, it establishes that internal mental states—whether one's own
 
-or another's—are not directly observable, but are accessed through signal-mediated processes
+or another's—are not directly observable: another's are known by inference from signals, while
 
-involving both interpretation and active generation. Finally, it suggests that there are structural
+awareness of one's own arises within one's own generating and interpreting of signals. Finally, it
 
-limits to knowledge, not merely practical or technological ones, rooted in what signals can exist
+suggests that there are structural limits to knowledge, not merely practical or technological ones,
 
-and be detected.
+rooted in what signals can exist and be detected.
 
 
 
@@ -429,29 +435,3 @@ This appears to generate an infinite regress, in which each level of validation 
 validation.
 
 
-
-Within this framework, this regress is not resolved by identifying an absolute, self-justifying
-
-foundation. Instead, it is stabilized through iterative, self-correcting processes.
-
-
-
-Several features contribute to this stabilization:
-
-
-
-1. Iterative refinement
-
-
-
-Interpretations are continuously updated in light of new signals. Errors are not eliminated at a
-
-single step but are progressively reduced through repeated cycles of detection and correction.
-
-
-
-2. Cross-validation
-
-
-
-Independent sources of signals—whether from different observers, instruments, or methods—can be

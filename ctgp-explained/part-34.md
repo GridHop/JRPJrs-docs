@@ -1,319 +1,313 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 34 of 64 (1,794 words)
+Part 34 of 66 (1,790 words)
 
-                                | transition; Theorem 4.8(a)      | branches are realized
+Every history reaches a given present          | Prop. 4.12  | Confirmed for two 3-stage histories
 
+History-dependent law, across initial states   | Prop. 11.4a | Same present ray; TV = 0.1000
 
+History-dependent law, fixed initial state     | Prop. 11.4b | Same present ray; TV = 0.1000
 
-Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with
+Doob kernel vs future-conditioned measure      | Prop. 11.1  | max diff = 8.3 × 10⁻¹⁷
 
-(C-d)                           | under all frame changes; Prop.  | frame-relative facts
+Foliation independence, causally local         | Thm 13.4(a) | All 136 foliations agree (7 × 10⁻¹⁸)
 
-                                | 5.2, Thm 5.16                   |
+No dependence outside the predecessor set      | Thm 13.4(c) | max marginal change 8 × 10⁻¹⁶
 
+Order-ideal law vs marginal of full law        | Prop. 13.7  | max diff 1.1 × 10⁻¹⁶
 
+Gapless detectors, three-region test           | Thm 13.9    | No shift (< 10⁻¹⁵); formula (c) met
 
-No revision (C-b)               | Admissible profiles are nested; | Readings on which later events
+Unsharp Lüders instrument at C                 | Ex. 13.10   | Shifts −0.0215 and −0.0466
 
-                                | Theorem 4.8; Prop. 5.17         | fix earlier facts
+Gaussian field collapse at C                   | Cor. 13.14  | No shift (< 10⁻¹³); formula met
 
+Non-commuting “spacelike” pair                 | §13.4       | Orders differ: TV = 0.165
 
+Same channel, different history measures       | Prop. 13.2  | Mutual information 0 vs 1 bit
 
-Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal
+Drifting quantum clock, recorded readings      | Prop. 14.2  | P(backward) = 0.104 (exact, ring)
 
-                                | invariant under frame changes;  | order at the level of stages
 
-                                | Prop. 10.1                      |
 
+Table Q1. Numerical checks of the concrete model (N = 5). The “Status” column names the analytical
 
+result that each check instantiates.
 
-Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with
 
-                                | accurate; Theorem 4.8, Prop.    | the law
 
-                                | 4.11                            |
+----------------------------------------------------------------------------------------------------
 
+Q9. Continuous-Time Embedding and the Status of Generative Stages
 
+----------------------------------------------------------------------------------------------------
 
-Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.
 
 
+Q9.1 The Question
 
-Generability needs the most care, because a law that looks future-dependent may have an equivalent
+~~~~~~~~~~~~~~~~~
 
-forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts
 
-against generability only if no empirically equivalent generable formulation exists. Three cases
 
-must therefore be distinguished: conditioning on the future as a mathematical operation, a final-
+CTGP describes generation as a continuous causal-temporal progression (C-h). Part VI uses discrete
 
-boundary requirement imposed as a fundamental input, and genuine non-generability relative to the
+stages σ_0 < σ_1 < … with one stochastic transition per stage. A discrete-stage model can represent
 
-admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,
+selected stages of a continuous process, but it does not by itself establish compatibility with a
 
-the third by Example 11.3.
+continuous generative ontology. This section gives a continuous-time version of the model, proves
 
+that it has the properties of Part VI, and states precisely what remains a postulate.
 
 
-Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and n ≥
 
-1 a stage with Pr(k_n = E | Ψ_{σ₀}) > 0. For m < n define h_m(Ψ) as the probability that k_n = E
+Q9.2 A Relational Jump Process
 
-given state Ψ at stage σ_m, computed from the kernel K. The measure over histories conditioned on
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-k_n = E is generated forward by the stage-dependent kernel
 
 
+Definition 9.1 (Continuous-time relational flash process). Let H be the invariant Hamiltonian of
 
-        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m < n−1,
+§7.1, let Λ > 0 be a hit rate, and define jump operators
 
 
 
-        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),
+        J_{(i,j,d)} = √(Λ/3) · Σ_r √(w(r−d)) P_{ij}(r),     so that     Σ_k J_k† J_k = Λ · 1.
 
 
 
-where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in
+The process runs as follows. Hit times t_1 < t_2 < … form a Poisson process of rate Λ. Between hits
 
-the present state at each stage, and it is frame-covariant.
+the state is propagated by exp(−iH(t − t_j)). At a hit time, event k is drawn with probability
 
+‖J_k ψ‖² / Λ, and the state jumps to J_k ψ / ‖J_k ψ‖.
 
 
-Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to
 
-Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ₀}), which is the conditioned probability of the
+This is the standard quantum-jump unravelling of a Lindblad equation. Because Σ_k J_k† J_k is
 
-history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame
+proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = H − (i/2)
 
-covariance holds because K and the h_m are computed from frame-independent probabilities (Theorem
+Σ_k J_k† J_k = H − (iΛ/2) · 1 differs from H by a constant, so the propagation between hits is
 
-5.12). □
+unitary up to a uniform decay of norm, and the hit times are independent of the state. This is
 
+precisely the structure of the original GRW model, here with relational jump operators.
 
 
-The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the
 
-conditioned measure over all three-stage histories.
+Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
 
+a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
 
+surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
 
-Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and
+(iii) Its ensemble average ρ(t) obeys the Lindblad equation
 
-the event E = (B, C, 0) at stage σ_n.
 
 
+        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
 
-    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical
 
-    later event. It imposes nothing on the world and is not excluded.
 
+which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
 
+processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
 
-    (ii) As a fundamental final-boundary requirement, the theory would consist of the ring dynamics
+every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
 
-    together with the stipulation that E occurs at σ_n, imposed as an independent input. The forward
+ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
 
-    kernel K^h of Proposition 11.1 exists, but its definition refers to E and n, which are data
 
-    about a later stage. A law of this kind is precisely a final condition imposed as an independent
 
-    input to fix earlier states, which Parts I–IV (§12.2) identifies as incompatible with
+Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
 
-    presentism.
+construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
 
+any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
 
+are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
 
-    (iii) If K^h_m is instead posited directly as a stage-dependent law, with no reference to E, it
+follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
 
-    is generable, and CTGP does not exclude it.
+with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
 
+conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7,
 
+‖J^A_k exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on
 
-Since (ii) and (iii) are empirically equivalent, CTGP’s own criterion does not count finite-stage
+the state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
 
-future conditioning in this model as a genuine failure of generability: an equivalent forward
+over hits gives the state relation, as in Theorem 5.12. □
 
-formulation exists. What CTGP rejects in case (ii) is the claim that the boundary condition is a
 
-fundamental input, not the probability measure that results. Conditioning is therefore not the right
 
-test case. A genuine failure must be one for which no forward formulation on the admissible present
+Q9.3 Continuous-Time Histories as Marked Point Processes
 
-physical states exists.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Example 11.3 (A QRF-covariant, history-dependent law). Fix the physical state space H_{phys} of Part
+In continuous time a history consists of event labels together with their times, and the truth
 
-VII and a width s ≥ 0, where s = 0 denotes the sharp limit. Besides the flash instrument {F_k} of
+profile contains a continuum of state propositions. Both must be defined explicitly.
 
-§7.2, which chooses each pair with weight 1/3, let {F″_k} be the instrument with the same flashes
 
-but pair weights q_{AB} = 1/2, q_{AC} = q_{BC} = 1/4:
 
+Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
 
+sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
 
-        F″_∅ = √(1−λ) · 1,     F″_{(i,j,d)} = √(λ q_{ij}) · Σ_r √(w(r−d)) P_{ij}(r).
+space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
 
+measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
 
+ω, the state at time s ∈ [0, t] is the normalized vector
 
-Completeness holds because the weights sum to 1. Define a law that applies {F_k} at the first
 
-transition and, at every later transition, applies {F_k} if the first event was a flash on the pair
 
-(A, B), and {F″_k} otherwise. Both instruments are invariant and the rule consults only an invariant
+        Ψ_s(ω) ∝ e^{−iH(s − t_j)} J_{k_j} e^{−iH(t_j − t_{j−1})} ⋯ J_{k_1} e^{−iH t_1} Ψ_0
 
-event label, so the law is QRF-covariant; it is single-outcome; and each history carries a well-
 
-defined truth profile.
 
+        for t_j ≤ s < t_{j+1},
 
 
-The law is not generable on H_{phys} if two histories of the same length reach the same present ray
 
-while calling for different next-event distributions. Two versions of this claim should be
+with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
 
-distinguished: one across possible initial conditions, and one for a single fixed initial condition.
 
-Both hold, and the next proposition proves each by explicit construction.
 
+Proposition 9.4 (Density of the record). The law of the record on [0, t] has density, with respect
 
+to the reference measure,
 
-Proposition 11.4 (The history-dependent law is not generable on H_{phys}). No kernel on present
 
-states in H_{phys}, even one allowed to depend on the stage index, reproduces the law of Example
 
-11.3. Specifically:
+        p_t(ω) = e^{−Λt} ‖J_{k_m} e^{−iH(t_m − t_{m−1})} ⋯ J_{k_1} e^{−iH t_1} Ψ_0‖².
 
 
 
-    (a) *Across initial conditions (s > 0).* For every present ray of the form [Φ] with W Φ =
+The admissible records are the positive-density records, 𝒜_t = { ω ∈ Ω_t : p_t(ω) > 0 }.
 
-    R_A^{−1}|x, y⟩, there are two histories of length 2, with different initial rays, that both
 
-    reach [Φ] with nonzero probability and whose next-event distributions differ in total variation
 
-    by exactly λ/6.
+Proof. The hit times of a Poisson process of rate Λ have density Λ^m e^{−Λt} on ordered m-tuples in
 
+(0, t]. Given the hit times, the labels are drawn successively with probabilities
 
+‖J_{k_j} φ_j‖² / Λ, where φ_j is the normalized state just before t_j. The product of these
 
-    (b) *With one fixed initial condition (s = 0, J = 0).* For every initial state with nonzero
+probabilities times Λ^m is Π_j ‖J_{k_j} φ_j‖². Because the propagation between hits is unitary, this
 
-    amplitude on the configuration b−a = 1, c−a = 3 (N ≥ 4), the two histories of Proposition 8.1
+product telescopes into the squared norm of the unnormalized vector shown. □
 
-    both have nonzero probability under the law of Example 11.3, both reach the same present ray,
 
-    and their next-event distributions again differ in total variation by exactly λ/6.
 
+Definition 9.5 (Continuous-time truth profile). The past-tensed language in continuous time consists
 
+of state propositions Had(s, [Ψ]), read “at time s the state was [Ψ]”, and event propositions
 
-Proof. A kernel on present states, even a stage-dependent one, assigns the same next-event
+Had(s, k), read “at time s event k occurred”. For ω ∈ 𝒜_t the truth profile at time t is
 
-distribution to any two histories of equal length that reach the same present ray. It therefore
 
-suffices to exhibit such pairs with different next-event distributions.
 
+        L_t(ω) = { Had(s, [Ψ_s(ω)]) : 0 ≤ s < t } ∪ { Had(t_j, k_j) : 1 ≤ j ≤ m }.
 
 
-(a) Take the histories ω_1 = ((A,B,d), k) and ω_2 = (∅, k) with any d and any flash k. Under the
 
-law, ω_1 applies F_k at its second transition (its first event is on the pair (A,B)), and ω_2
+An event at time t_m = t is counted as having occurred: it belongs to the generation of the present
 
-applies F″_k (its first event is ∅). The branch products M_1 = F_k W F_{(A,B,d)} W and M_2 = F″_k W
+state, which is right-continuous.
 
-F_∅ W are invertible, because for s > 0 every Kraus operator of either instrument is invertible
 
-(w(r) > 0 for all r and λ < 1). Define the initial rays [M_1^{−1} Φ] and [M_2^{−1} Φ]. Running each
 
-history from its initial ray returns a vector proportional to Φ, and each transition has nonzero
+Remark 9.6 (Pointwise and almost-sure statements). Two kinds of statement about records must be kept
 
-probability because invertible operators annihilate no nonzero vector. At the present stage, ω_1
+apart. Pointwise statements hold for every record in a specified set: Definitions 9.3 and 9.5 assign
 
-calls for {F_k} and ω_2 for {F″_k}. Since W Φ is the configuration state with separations x, y, and
+a state path and a truth profile to every record, Theorem 9.7 characterizes the profiles of all
 
-y−x for the pairs (A,B), (A,C), (B,C), the probability of the flash (i, j, d′) is λ · (1/3) ·
+admissible records, and Propositions 9.8 and 9.9 and Theorem 9.10 hold for every admissible record.
 
-w(r_{ij} − d′) under {F_k} and λ · q_{ij} · w(r_{ij} − d′) under {F″_k}, where r_{ij} is the
+Probabilistic statements hold almost surely, that is, outside a set of records of probability zero.
 
-corresponding separation; the probability of ∅ is 1 − λ in both. Summing |λ(q_{ij} − 1/3)| over the
+Because p_t is a density, an individual record has probability zero. Admissibility means positive
 
-three pairs and over d′ (using Σ_{d′} w = 1) gives λ(1/6 + 1/12 + 1/12) = λ/3, so the total-
+density, p_t(ω) > 0; it does not mean that ω has positive probability, and positivity of a density
 
-variation distance is λ/6.
+is not in general the same as membership in the topological support of the law. Throughout,
 
+“admissible” is used only in the positive-density sense. In the finite-width model every Kraus
 
+operator is invertible, so every record has positive density. In particular, records with an event
 
-(b) Take ω = ((A,B,1), (A,C,3)) and ω* = ((A,C,3), (A,B,1)), as in Proposition 8.1. With s = 0 the
+exactly at the terminal time t form a set of probability zero: for a fixed t, the Poisson process
 
-Kraus operators of both instruments are multiples of configuration projectors: F_{(i,j,d)} = √(λ/3)
+almost surely has no point at t. Such records are admitted so that the profile at time t is defined
 
-P_{ij}(d) and F″_{(i,j,d)} = √(λ q_{ij}) P_{ij}(d). With J = 0, W is diagonal in the configuration
+for every record, with right-continuous states, and so that the profiles of a single trajectory are
 
-basis. Under the law, ω applies {F_k} at its second transition (its first event is on (A,B)), and ω*
+nested at all times; no probabilistic statement depends on them. Since every result in this section
 
-applies {F″_k} (its first event is on (A,C)). In both cases the second operator is a nonzero
+is proved pointwise for all admissible records, it holds in particular almost surely. The
 
-multiple of a configuration projector (√(λ/3) P_{AC}(3) along ω and √(λ/2) P_{AB}(1) along ω*), and
+conditional law in Proposition 9.9 is likewise given by an explicit density defined for every
 
-the first is √(λ/3) times the other projector. Since W is diagonal and commutes with both
+record, which is a version of the conditional distribution; any other version agrees with it almost
 
-projectors, and P_{AB}(1) P_{AC}(3) = P_{AC}(3) P_{AB}(1) = |1, 3⟩⟨1, 3| in frame-A coordinates, the
+surely.
 
-unnormalized final vectors are (λ/3) e^{2iθ(1,3)} ⟨1, 3|ψ_0⟩ |1, 3⟩ and (λ/√6) e^{2iθ(1,3)} ⟨1,
 
-3|ψ_0⟩ |1, 3⟩, which differ only by a positive factor. Hence, as in Proposition 8.1: both histories
 
-have nonzero probability, because the initial state has nonzero amplitude on the configuration (x,
+Theorem 9.7 (Admissible continuous-time profiles). A set L of propositions belongs to { L_t(ω) :
 
-y) = (1, 3), and both reach the present ray [R_A^{−1}|1, 3⟩]. At that ray, W Φ is the configuration
+ω ∈ 𝒜_t } if and only if: (o) every element of L is a state proposition Had(s, [Ψ]) with s ≥ 0 or an
 
-state (1, 3), and the computation in (a) gives next-event distributions differing in total variation
+event proposition Had(s, k) with s > 0; (a) the event propositions are finitely many, with distinct
 
-by λ/6. □
+times in (0, t]; (b) for each s ∈ [0, t) there is exactly one state proposition with time s, and
 
+none with time s ≥ t; (c) the state proposition at time 0 is Had(0, [Ψ_0]); and (d) if ω is the
 
+record read off from the event propositions, then p_t(ω) > 0 and, for every s ∈ [0, t), the state
 
-The numerical check (Appendix B, item 12) carries out both constructions explicitly at the
+proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if
 
-parameters of §8.4, with present configuration (x, y) = (1, 3): in each case the two histories end
+t ≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t),
 
-at the same present ray with nonzero probability, and the next-event distributions differ in total
+then ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).
 
-variation by 0.1000 = λ/6.
 
 
+Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is
 
-Example 11.3 is a genuine failure of generability relative to the model’s physical state space. The
+admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude
 
-law depends on a past fact that the present state does not carry, so it is not a Markov kernel on
+anything else. For nesting, the factorization in the proof of Proposition 9.9 gives
 
-admissible present physical states, whether the comparison is made across initial conditions or with
+p_{t′}(ω′) = p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) > 0 implies p_t(ω) > 0 and hence ω ∈ 𝒜_t.
 
-the initial condition held fixed. It could be made generable only by adding a record variable, such
+Restriction preserves the event propositions with times up to t and the states at all times before
 
-as a bit registering whether the first event was on the pair (A, B), to the present physical state.
+t, so every element of L_t(ω) belongs to L_{t′}(ω′); for t < t′ the later profile also contains the
 
-CTGP permits such an enlargement only if the variable is physically instantiated on the present
+state proposition at time t, which is why the inclusion can be strict. □
 
-stage and has dynamics of its own (C-f). The result is then a different theory with an enlarged
 
-physical ontology, not a forward formulation of the original one. In this sense generability does
 
-independent work: it excludes the history-dependent law on H_{phys} while QRF covariance does not.
+Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s < t and ω ∈ 𝒜_t, the present state
 
-The exclusion is an ontological restriction imposed by CTGP, not a mathematical impossibility. Any
+S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times
 
-history-dependent process becomes Markov on a suitably enlarged state space, for instance by
+in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those
 
-adjoining a memory bit. What CTGP adds is the requirement that the enlarged state be physically
+events and the corresponding jump operators.
 
-instantiated in the present, rather than serve as a bookkeeping variable that records the past.
 
 
+Proof. Definition 9.3, applied from time s rather than time 0. □
 
-Two further consequences arise from combining CTGP’s commitments with the perspective-neutral
 
-construction. First, requiring every realized event to carry physical states to physical states
-
-makes each collapse operator act on physical states as an invariant, relational operator does

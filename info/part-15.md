@@ -1,6 +1,106 @@
 # Info
 
-Part 15 of 24 (1,790 words)
+Part 15 of 25 (1,798 words)
+
+• information and matter can flow
+
+
+
+That creates causal linkage, not ontological identity.
+
+
+
+Causal contact ≠ same universe
+
+
+
+(Otherwise, two galaxies connected by light would already be “one galaxy.”)
+
+
+
+1. When would they count as one universe?
+
+
+
+They’d only reasonably be called “one universe” if most or all of the following happened:
+
+
+
+• The portal expands or dissolves so there’s no meaningful boundary
+
+• Spacetime becomes globally continuous everywhere, not just at one throat
+
+• The laws of physics unify or reconcile across both sides
+
+• There is no longer a coherent way to refer to “which universe you’re in”
+
+
+
+At that point, the term multiverse stops pulling its weight.
+
+
+
+Bottom line
+
+
+
+Right after the portal opens, you have:
+
+
+
+Two universes + one inter-universal conduit
+
+
+
+Not a merged universe—just a connected multiverse system.
+
+
+
+Or in slightly sillier terms:
+
+
+
+You didn’t blend realities into a cosmic smoothie. You installed a very aggressive door
+
+
+
+Hypothetically: “Is this ‘possible via “gravity manipulation” if one has unlimited/boundless
+
+“gravity manipulation” ability’ if ‘gravity manipulation’ ability” and “gravity manipulation” is
+
+possible?: “One changes all of the gravity in a 70ft radius from ‘said one’ via setting that gravity
+
+to different areas/things/etc that are the farthest 30ft northeast of ‘said one’, and all the
+
+objects/things/etc in that 70ft radius start ‘moving via being pulled by gravity’ towards the
+
+farthest 30ft northeast of ‘said one’.”
+
+
+
+Yes, if one has truly unlimited and boundless gravity manipulation, then they could achieve this
+
+effect. Here’s why:
+
+
+
+1. Gravity Redirection – The ability allows changing the gravitational attraction of all objects
+
+   within a 70ft radius, making them gravitate toward a point that is 30ft northeast of the user.
+
+2. Control Over Gravity Strength and Direction – Since the ability is unrestricted, the user could
+
+   alter the gravitational pull of everything within the area, effectively creating a directional
+
+   force that moves objects toward the specified location.
+
+3. No Constraints on Physics Limitations – In real-world physics, gravity is sourced by mass-energy
+
+   and, for ordinary matter, is attractive. However, with boundless gravity manipulation, the user
+
+   could ignore conventional laws and directly impose gravitational pull without needing a massive
+
+   object at the destination.
 
 4. Instantaneous or Gradual Effect – Depending on how precise the control is, the user could make
 
@@ -543,79 +643,3 @@ entity is ever fully detached from influences, but that doesn’t negate its ind
 terms, we’re autonomous agents shaped by biology, society, and causality, yet our agency isn’t
 
 “subsumed” by others—we’re not just parts of a larger mind. This resolves apparent contradictions:
-
-you can be deeply interconnected (e.g., in a family or ecosystem) while remaining independently
-
-responsible for your actions.
-
-
-
-2. Independence Requires Plurality to Make Sense
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Another point is that autonomy inherently demands the existence of “others” to be meaningful. If
-
-there’s only one entity in existence, the concept of independence collapses—there’s nothing to be
-
-independent *from*. This draws from logical reasoning and ontological discussions: for something to
-
-be autonomous, there must be multiplicity. Combining this with biological analogies, like animals in
-
-an ecosystem (e.g., wolves and deer coexisting in a forest), each organism pursues its own goals
-
-without being reducible to the whole. No single animal “thinks” for the ecosystem, just as no human
-
-is a mere cell in a collective super-mind. This leads to an interesting conclusion: independence
-
-isn’t a solo state; it’s a relational one. In social contexts, this means personal autonomy thrives
-
-in diverse groups, where boundaries and non-subsumption (not being absorbed into another’s identity)
-
-allow for genuine agency.
-
-
-
-3. Systems and Independence Aren’t Mutually Exclusive
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Blending concepts from cognitive science and philosophy, I’ve concluded that being a “system” (an
-
-organized structure with internal parts and emergent properties) actually enhances, rather than
-
-undermines, independence. Conscious thinking individuals fit this perfectly: we’re systemic
-
-internally (with brains integrating thoughts, emotions, and senses) but externally independent from
-
-one another. This counters the hidden assumption that “if it’s a system, it can’t be independent,”
-
-which often sneaks in ideas like needing to be partless or uncaused—both too extreme. An analogy
-
-from control-theoretic models helps here: like a self-regulating machine that models its environment
-
-and adapts, we exercise autonomy through internal integration, not despite it. The upshot?
-
-Fragmentation or degradation (e.g., in cases of injury or locked-in syndrome) doesn’t erase
-
-consciousness or independence; it just alters the system’s functionality. This has practical
-
-implications for ethics, like recognizing agency in non-verbal or impaired individuals without
-
-assuming absence.
-
-
-
-4. Autonomy Ties into Wisdom and Adaptive Control
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Linking autonomy to ideas of wisdom and learning, independence isn’t static—it’s “understanding in
-
-motion.” Wisdom involves using accurate insights deliberately to achieve beneficial results, which

@@ -1,285 +1,293 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 70 (1,795 words)
+Part 08 of 73 (1,784 words)
 
-follows the present stage: writing σ_now for the present stage, only P(σ_now), the union of the
+the sampled one, this is the property of having continued the branch domain; for every other
 
-stages of all branch domains at σ_now, exists, and as σ_now advances from σ_A to σ_B, what exists
+successor, it is the property of having been founded at the branching. These properties fix the
 
-passes from State A, through every intermediate state, to State B, never including two of them at
+order in which domains began, the root first and every other domain at its branching value, and with
 
-once. Nor need the change be noticeable: over a short enough interval, State B can be all but
+it each domain’s age and whether it is the root. No categorical feature of any present stage carries
 
-indistinguishable from State A, yet it is the state at a later stage, and State A no longer exists.
+them, since a founding event produces the same successor state it would produce as a main-line event
 
+(Proposition 17.30), so no record bears on them (§12.6). They are past-tensed facts about the
 
+generative law’s operation, which is a real occurrence because laws govern rather than merely
 
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
+summarize (§12.2). This extends the non-supervenience accepted in §5.2.1: there, present stages
 
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
+alike in every categorical respect can differ in their pasts; here, the successor stages did not
 
-a self-transition that can involve change but does not have to. The only change every such
+differ in this respect even when they were present, and the difference lies in what the law did
 
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
+rather than in either stage.
 
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
 
-can occur but need not, and a system can remain physically unchanged over an interval while its
 
-state at the later stage is still a later state. For the universe as a whole, a condition that never
+The profiles also carry the identity facts of §5.2.3. Each successor domain’s present stage has the
 
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
+property of having been, on the shared stage, such that every system there was the system whose
 
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
+version the domain now contains. No domain’s profile has a property of its versions’ being the
 
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
+systems’ continuations that another domain’s profile lacks; the main line concerns which successor’s
 
-other things, is a fact about its physics, not a requirement of becoming.
+first event the law sampled, not which version was the system.
 
 
 
-Present physical records are instantiated in finite substrates and are therefore constrained by
+A domain’s profile concerns its own lineage. It includes each branching in that lineage, and so the
 
-entropy production, decoherence, noise, and storage limitations. Record formation depends on
+founding of the sibling domains it generated, but not the siblings’ later stages, which belong to no
 
-amplification and stabilization of correlations; record persistence depends on resistance to
+stage of its lineage. Truths about those stages are grounded in the siblings’ own profiles, and
 
-thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
+claims about the universe as a whole rest on all the profiles together, as the Scope Rule requires.
 
-incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
 
-that the universe’s accessible causal archive is finite and continually changing, without implying
 
-that all past truths are stored or that failure of record formation carries a Landauer cost.
+Branch domains never merge (§5.5; Definition 17.24). Two domains can come to be alike in every
 
+categorical respect if every trace of their differing first events, and of every difference those
 
+events led to, is lost; yet their profiles still differ, since each has the property of having been
 
-CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
+such that its own first event occurred. Such domains are instances of what §5.2.1 allows: present
 
-the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
+stages alike in every categorical respect whose pasts differ.
 
-question for any presentist framework is what grounds physical continuity if earlier states do not
 
-persist. The structure of modern physics provides part of the answer. Conserved quantities arise
 
-from symmetries of physical law rather than from the persistence of particular physical
+5.2.6 Lucretian Properties Cannot Be Copied
 
-configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
 
-momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
 
-however, these global conservation laws hold only where the spacetime possesses the corresponding
+Records can be copied; past-tensed properties cannot. The difference does not lie in the limits of
 
-symmetries; an expanding universe, for example, conserves no global energy in general. What holds
+any copying technique but in what each of them is. A record is a present physical configuration —
 
-generally is local conservation, ∇μTμν = 0, and that local lawful continuity is what CTGP requires.
+the shape of a fossil, the grains of a photographic emulsion, the pattern of synaptic strengths that
 
-Matter distributions, field configurations, and organizational structures may change, or cease to
+carries a memory — and a present configuration can, in principle, be reproduced: scanned, cast, or
 
-exist in their earlier form, while still participating in lawful transformations constrained by
+matched by a duplicate assembled for the purpose. A Lucretian property is not a configuration. It is
 
-local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
+a property of having been: having been, at stage σ′, such that φ (§5.2.1). Copying is a physical
 
-succession but lawful progression constrained by invariant structures inherited from spacetime and
+process, and like every physical process it occurs at the present stage; whatever it produces, it
 
-dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
+produces there. To copy a past-tensed property onto its product, it would have to make that product
 
-independent physical support for its continuity claims.
+have been such that φ at an earlier stage, which would require acting at a stage that is not the
 
+present. No process does that, since only the present stage exists (Postulate 1) and generation acts
 
+on nothing but the present. A copied past-tensed property would be a property of having been such
 
-Conservation laws govern physical quantities, not particular arrangements. The continued
+that φ, acquired without φ having been the case. That is not something hard to produce but an
 
-conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
+incoherent description, since a past-tensed property is had only if what it says was the case was
 
-persistence of earlier physical organizations; conserved quantities remain embedded within
+the case (Definition 17.20(b)).
 
-continuously changing physical processes whose specific configurations change through time. CTGP
 
-therefore interprets conservation as evidence of lawful continuity across temporal and generative
 
-progression rather than as evidence that earlier states remain ontologically present. This refines
+The way past-tensed properties are acquired makes the same point. They are acquired only through
 
-item (i) of the conservation/organization/recoverability distinction above: physical existence
+generation: as each stage gives way to its successor, the universe acquires the property of having
 
-continues through temporal and generative progression under symmetry-constrained laws, while what
+been as it was at that stage, including having undergone whatever occurred there (in the discrete
 
-does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
+model of Part VI, Definition Q4.6 states exactly which properties each transition adds). A copying
 
-may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
+process is one more such occurrence. Once it is past, the universe has the property of having been
 
-the persistence of causal influence reflects lawful causal continuity governed by conserved
+such that the copying occurred, together with the conditions under which it occurred; it acquires
 
-structure, not the continued existence of earlier states.
+nothing about any earlier stage, since nothing at an earlier stage is affected. Proposition 17.38
 
+states the result, and Proposition Q4.14 states its counterpart for the discrete model.
 
 
-5.5 Postulate 6: Branching Generation, and the Scope Rule
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The result is the other side of non-supervenience (§5.2.1). A perfect duplicate of a system
 
+reproduces the system’s categorical configuration, records included, and with it everything that
 
+supervenes on that configuration. If truths about the past supervened on present configuration, a
 
-CTGP generates one successor stage at each transition. BCTGP generates every successor the law
+perfect duplicate would truly have done everything the original did: it would truly have been born
 
-admits. The difference lies in one clause of the generative law, stated as a sixth postulate.
+when the original was born and have witnessed what the original witnessed. Non-supervenience blocks
 
+that conclusion. The duplicate’s configuration can match the original’s in every categorical respect
 
+while the present world’s past-tensed properties concerning the two differ, since the world has been
 
-Postulate 6 (Branching Generation): (i) Whenever the generative law, applied to the present stage of
+such that one of them was produced by the copying and the other was not. The cost acknowledged in
 
-a branch domain, admits more than one transition event with nonzero probability, generation produces
+§5.2.1 is therefore also what keeps duplication from manufacturing pasts.
 
-a successor stage for each such event. (ii) The event sampled by the law continues the branch
 
-domain; each other event begins a new branch domain. (iii) A new branch domain begins on the entire
 
-level set of cosmological time through the branching event, immediately succeeding the shared stage
+Three distinctions keep the claim exact. First, a copied record is a genuine record, but of the
 
-with no gap, and its stages are numerically distinct from those of every other branch domain. (iv)
+original’s past. A duplicate of a diary, or of the memory-bearing structure of a brain, carries
 
-Every branch domain is governed by the same generative law. (v) Where two branch domains agree on
+accurate information about what happened to the original and none about anything the duplicate did,
 
-the causal past of a transition, the law realizes the same main-line event in both.
+since the duplicate has no such past for it to be about. Second, two things can each have the same
 
+kind of past-tensed property. Two stones can each have been in a river at the same stage, but only
 
+by each having actually been there: these are two instances of one kind of past-tensed truth, each
 
-In the terms of §5.1, the picture holds unchanged at the level of the universe as a whole: State A
+acquired through generation, not one property reproduced in a second bearer. Third, the result is
 
-physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
+not the quantum no-cloning theorem (Wootters and Zurek 1982), which forbids any device from copying
 
-existing, where State B is the union of the stages of all branch domains at its value of
+an arbitrary unknown quantum state, a present physical state. Past-tensed properties cannot be
 
-cosmological time. Within a branch domain whose stage admits more than one transition event, that
+copied even when the present configuration of a classical system is known exactly and copied
 
-stage turns into its main-line successor and, with no gap, into the first stage of each new branch
+exactly: the impossibility lies in what such a property is, not in any limit on copying techniques.
 
-domain, each generated from it by the same law. The shared stage is then the shared past of all of
 
-them and exists alongside none of them.
 
+Branching is not copying. After a branching, the present stage of every successor domain bears past-
 
+tensed properties about the shared stages (§5.2.5), and every system on the shared stage continues
 
-Clause (i) adds no new randomness and no new law. The transition events and their probabilities are
+in each successor domain (§5.2.3). These properties are not copies. Each domain bears them because
 
-those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖². What changes is how
+its own lineage was generated through those very stages: the shared stage was a stage of every
 
-many of the possible events become real. In single-domain CTGP one event is realized and the others
+successor domain’s lineage, so each domain’s present has been as those stages were, through the same
 
-are never generated. In BCTGP all are realized, each in its own branch domain. Like single-domain
+generation that gives any present its past. A copy lacks exactly this. It is produced at the copying
 
-CTGP, BCTGP is compatible with deterministic and stochastic generative laws. Under a deterministic
+stage, by matching a configuration or by building from a representation, and its existence as that
 
-law every transition admits exactly one event, Postulate 6 never applies, and BCTGP coincides with
+product begins there; the materials it is made from have pasts of their own, but those are the
 
-single-domain CTGP under that law. Under a stochastic law, the law samples one event at each
+materials’ pasts, not the original’s. The difference between a branch-domain version of a system and
 
-transition, as in single-domain CTGP, and Postulate 6 generates the alternatives as well.
+a duplicate of it is the difference between transformation and reconstruction (§5.2.3), stated in
 
+terms of past-tensed properties.
 
 
-Clause (ii) gives every transition a continuation. The sampled event is the main line of the domain
 
-in which the transition occurs, and that domain continues as the same branch domain. A new branch
+Nor can the profile of the universe as a whole be copied. The universe is everything that exists, so
 
-domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),
+there is no second universe for a copy to belong to: anything assembled to match it would be
 
-every new domain has a main line of its own and serves as the trunk for its own later branchings, so
+assembled within it, as a part of the universe whose profile then includes the assembling.
 
-the branch domains form a tree. The tree has one parent per domain and no merging, and descent runs
 
-one way only. A branch domain is accordingly not a system that persists through branchings but the
 
-region generated along one succession of events that the law samples: the root domain’s succession
+5.3 Postulate 5 and the Generative Minimality Principle
 
-runs from the earliest stages, and every other domain’s runs from its founding event. The systems in
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-a domain persist through a branching as §5.2.3 describes, each continuing in every successor domain,
 
-and every successor domain’s lineage contains the whole shared past; the main line concerns only
 
-which successor’s first event the law sampled. Nor is a new domain a copy of its parent. Its first
+Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
 
-stage is generated from the shared stage by the same law, exactly as the parent’s next stage is, and
+laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
 
-nothing in it is built from the parent’s stages. Successor domains begin to differ only at their
+of levels of description: the primitive generative ordering is fundamental; causal ordering is a
 
-first events. From there, the differences spread through those events’ future light cones, where any
+fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
 
-later event can differ between the domains, since the law generates each later transition from a
+are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
 
-causal past that now differs; outside those light cones the domains remain exactly alike (clause
+Within the emergent geometric regime, the generative ordering is represented by cosmological time
 
-(v); Proposition 17.29). Some differences remain microscopic, and others are amplified, by measuring
+and adds no dynamics to general relativity, which is used without modification; the “σ-generation
 
-instruments or by chaotic dynamics, into macroscopic ones, and either kind can shape every later
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
 
-event in that region.
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
 
+effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
 
+energy field behavior — emerge progressively as physical conditions permit their stable realization.
 
-Clause (iii) fixes where branching occurs. The boundary between the shared past and a new domain is
+CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
 
-the level set of cosmological time through the branching event, the same level sets CTGP already
+governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
 
-identifies with the present (§6.3). Branching is therefore global on the slice even though its
+as a continuum approximation.
 
-source is local. Plain special relativity supplies no frame-independent surface of this kind; CTGP’s
 
-cosmological slicing does, so the branching uses no structure beyond what Postulate 3 already
 
-provides.
+Together these postulates define a model in which spacetime is not a static four-dimensional block
 
+but a dynamically generated causal structure whose present boundary advances through cosmological
 
+time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
 
-Clause (v) keeps branch domains qualitatively identical wherever the branching event has had no
+structure required for the existence of physical succession is the primitive generative ordering
 
-influence. A new domain differs from its parent at the branching event and, by causal continuity,
+that σ indexes, together with its causal relations and the minimal generative laws that connect its
 
-only within that event’s future light cone. Outside it, the two domains realize the same events,
+stages. In the emergent geometric regime, the σ field and its constraint equations represent this
 
-because they agree on the causal past of every transition there and the law’s probabilities for such
+ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
 
-a transition depend on nothing outside its causal past (Theorem Q13.4(c)). The Andromedas of two
+physical laws are effective or emergent within this hierarchy.
 
-branch domains are numerically distinct and exactly alike until signals from the branching event
 
-could reach them. Proposition 17.29 states this precisely.
 
+5.4 Continuous Causal Becoming and Conservation
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Scope Rule. Statements about the present, the present state, the realized history, M(σ), Σ_σ, the
 
-tense semantics, or the outcome of a measurement concern a single branch domain unless a passage
 
-states otherwise. Claims about reality as a whole are claims about the tree of branch domains, whose
+CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
 
-present is the current hypersurface of reality: the union of all branch domains’ stages at one value
+disappearing independently. Rather, each present state emerges from immediately preceding states in
 
-of cosmological time (§6.13).
+unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
 
+of physical becoming, in which later states arise from prior states and inherit their consequences
 
+through lawful causal continuity.
 
-Postulates 1–5 hold within each domain, and Postulate 1’s hypersurface of reality is the union just
 
-described. The identification of the present with the level sets of cosmological time, the
 
-generation parameter, the action principle, the ADM treatment, the consistency analysis of
+Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
 
-generation laws, the causal-record analysis, Lucretian truthmakers, and the quantum framework of
+replacement but the gapless temporal and generative progression of physical reality itself.
 
-Parts V–X all apply within each branch domain. Across domains, the generation parameter is σ = F(τ)
+Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
 
-with one relabeling F common to all domains, so that equal σ means equal cosmological time
+becomes what it next is, in accordance with physical law.
 
-everywhere in the tree (Definition 17.25).
 
 
+The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
 
-Two features of the postulate bear on its evaluation. First, given the present stage of a branch
+universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
 
-domain and the law, the set of branch domains a transition generates is fully determined; only which
+supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
 
-of them carries the main line is a matter of chance (Proposition 17.30). BCTGP thus places chance in
 
-which continuation is the main line, not in what exists. Second, the realization of the alternatives
+
+        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
+
+
+
+These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
+
+
+
+        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
+
+
+
+Together with the continuity of P(σ) in σ, the composition law is the mathematical form of

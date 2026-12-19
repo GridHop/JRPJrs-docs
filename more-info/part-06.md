@@ -1,6 +1,8 @@
 # More Info
 
-Part 06 of 6 (779 words)
+Part 06 of 6 (793 words)
+
+assumption and follows the consequences. If consciousness cannot simply cease, rules for death are
 
 needed. If identity survives bodily transformation, duplication becomes a problem. If private
 

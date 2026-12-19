@@ -1,6 +1,26 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 17 (1,792 words)
+Part 06 of 17 (1,784 words)
+
+Because experience depends both on the signals a system receives and on its interpreting of them, it
+
+can be diminished from either side. The two sources are distinct from each other, and both are
+
+distinct from interpreting that is working normally but does not reach awareness (Section 3.6.1), in
+
+which nothing is diminished.
+
+
+
+On the side of the signals, damage to or defects in a system's sensory components reduce what the
+
+received signals carry, even when the system's interpreting is intact, because interpreting can work
+
+only with what arrives. A cataract clouds the lens of the eye, so the signals the eye sends carry
+
+less detail; glaucoma damages the optic nerve and removes parts of the visual field, often beginning
+
+at its edges; hearing loss removes ranges of frequency; and a complete spinal cord injury stops
 
 signals from the parts of the body below the injury from reaching the brain at all. In each case the
 
@@ -38,7 +58,7 @@ comparison with other people's reports, or a noticed pattern such as repeatedly 
 
 on one side. Such evidence can make a person aware of a diminishment that could not be perceived
 
-directly, in line with the principle that first-person access is immediate but not infallible
+directly, in line with the principle that first-person awareness is immediate but not infallible
 
 (Section 4.4).
 
@@ -245,47 +265,3 @@ as an ordinary source would, and the longer a supply must be sustained, the more
 telling discrepancy arise. A supply that met the condition could not be exposed from the inside,
 
 because no signal available to the system would distinguish it from an ordinary stream; this is an
-
-instance of the boundary described in Section 2.2. A supply that falls short of it can produce
-
-discrepancies that ordinary causes do not account for, and over time these can make a supplied
-
-source the best explanation; discrepancies that ordinary causes can explain leave the question open.
-
-
-
-3.7 Summary of the Signal-Based Model
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The signal-based model of reality access can be summarized as follows:
-
-
-
-1.  All information about reality is conveyed through signals
-
-
-
-2.  Detection is required for any form of knowledge
-
-
-
-3.  The past is accessible only through present traces
-
-
-
-4.  Detection is limited by biological, technological, and physical constraints
-
-
-
-5.  Knowledge is conditioned by the observer's capacity to detect and interpret signals
-
-
-
-6. Reception is continuous, and signals carry no built-in label of their source
-
-
-
-This model establishes the structural foundation for the remainder of the paper. If all access to

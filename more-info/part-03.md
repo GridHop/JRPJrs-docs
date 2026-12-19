@@ -1,6 +1,6 @@
 # More Info
 
-Part 03 of 6 (1,791 words)
+Part 03 of 6 (1,794 words)
 
 reconstructed afterward as a continuous chain even though nothing within it possessed foreknowledge
 
@@ -138,9 +138,9 @@ This yields a non-mystical definition of agency:
 
 
 
-    An agent is a causal system whose present representations of possible future states participate
+    An agent is a causal system whose present representations of possible future states play a
 
-    in determining which future state actually occurs.
+    causal role in determining which future state actually occurs.
 
 
 

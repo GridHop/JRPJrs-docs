@@ -1,309 +1,293 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 29 of 70 (1,799 words)
+Part 29 of 73 (1,797 words)
 
-Proposition 17.19 (Bridge-Model Identifiability Conditions). Let q = Θ F(X) represent a candidate
+of Σ, unique up to diffeomorphism, and a maximal globally hyperbolic development in which Σ is a
 
-mapping from physiological state vector X to phenomenological proxy q. The mapping is empirically
+Cauchy surface, unique up to isometry (Choquet-Bruhat and Geroch 1969). Where τ is differentiable
 
-meaningful for CTGP’s psychophysical research program only if: (1) it generalizes to held-out
+and its maximizing geodesics form a single-valued congruence, the level sets Σ_σ are smooth
 
-subjects not used in fitting; (2) it remains predictive after nuisance regression controlling for
+spacelike hypersurfaces and the proposition applies to them directly. A level set with corners
 
-arousal, task difficulty, medication status, and global signal; (3) it retains predictive power
+(§6.1) does not satisfy the smoothness hypothesis, and the proposition does not apply to it as it
 
-under causal perturbation (TMS, anesthesia, sleep-stage shifts, focal lesions); (4) nested model
+stands. The development can still be computed in a smooth foliation (§8), but the stronger statement
 
-comparison suggests CTGP-style substrate-sensitive models outperform purely functional baselines;
+that the data on a cornered level set by themselves determine its future domain of dependence would
 
-(5) a primary endpoint is pre-registered. These criteria convert the mapping problem from an
+require an initial-value formulation for nonsmooth hypersurfaces, which is not established here. The
 
-unfalsifiable metaphysical claim into a testable research program. Note that identifiability in this
+temporal ordering implicit in this initial-value structure is inherited from the causal structure of
 
-strong sense is required for the psychophysical extension of Appendix D but is not a prerequisite
+spacetime itself.
 
-for the core spacetime ontology of the main text, which stands on its own physics and philosophy-of-
 
-physics merits. □
 
+Corollary 17.3 (No future boundary dependence). The development depends on initial data and
 
+dynamical equations, not on boundary conditions at σ′ > σ. CTGP interprets this as supporting non-
 
-Definition 17.20 (Tense Semantics). Let W_σ denote the present world at stage σ, and for σ′ < σ let
+teleological generation: the future is not consulted.
 
-Had(σ′, φ) denote the primitive property *having been, at stage σ′, such that φ* (§5.2.1), where φ
 
-ranges over non-tensed propositions.
 
+Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
 
+past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
 
-    (a) *Truth condition.* “At σ′ it was the case that φ” is true at σ iff W_σ instantiates Had(σ′,
+along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
 
-    φ).
+a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
 
+every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
 
+(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
 
-    (b) *Accuracy condition.* For every σ′ < σ, W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
+geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
 
+is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
 
 
-    (c) *Representation.* M(σ) = ⋃_{σ′<σ} Σ_{σ′} is the formal representation of the history carried
 
-    by the present world’s past-tensed profile. For each σ′ < σ, the represented stage Σ_{σ′}
+Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
 
-    satisfies φ in M(σ) exactly when W_σ instantiates Had(σ′, φ).
+nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
 
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
 
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
 
-    (d) *Asymmetry.* W_σ instantiates no property grounded in a future stage, since no stage Σ_{σ″}
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
 
-    with σ″ > σ exists.
+set fix their successors is the separate dynamical requirement of generability (§12.2).
 
 
 
-Corollary 17.21 (Nesting). For σ < σ″, M(σ) ⊂ M(σ″).
+Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
 
+then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
 
+surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
 
-Proof. Every stage in ⋃_{σ′<σ} Σ_{σ′} also lies in ⋃_{σ′<σ″} Σ_{σ′}. Nesting is a property of the
+cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
 
-formal representation; it does not imply that earlier stages continue to exist. □
+alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
 
+(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
 
+of energy conditions.
 
-Proposition 17.22 (No Revision of the Past). For σ < σ″ and every σ′ < σ, Σ_{σ′} satisfies φ in M(σ)
 
-iff Σ_{σ′} satisfies φ in M(σ″).
 
+Proposition 17.6 (Matter-constrained foliation expansion). Let u^μ be the timelike congruence
 
+aligned with the cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. In
 
-Proof. By (c) and (b), Σ_{σ′} satisfies φ in M(σ) iff W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ.
+globally hyperbolic, irrotational cosmological spacetimes satisfying the Einstein equations, the
 
-The same chain holds with σ″ in place of σ. □
+change of θ along the flow is governed by the Raychaudhuri equation:
 
+dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} + ω_{μν}ω^{μν} − R_{μν}u^μu^ν + ∇_μa^μ. In the irrotational,
 
+geodesic cosmological limit this reduces to dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} − R_{μν}u^μu^ν. Under
 
-Proposition 17.22 is the formal counterpart of the claim in §5.2.1 that losing a record does not
+standard energy conditions, the matter content constrains the sign and rate of change of θ, and
 
-change what happened. Records can degrade between σ and σ″; the represented history of every earlier
+hence constrains the geometric extension of the CTGP foliation. The expansion scalar θ = d(ln √h)/dτ
 
-stage cannot. Together with the accuracy condition of Definition 17.20(b), Proposition 17.22 is the
+provides the physically grounded local measure of how the present hypersurface is extending relative
 
-formal content of the statement in §5.2.1 that the present universe’s Lucretian profile has
+to neighboring hypersurfaces in the generated sequence.
 
-accumulated without loss and covers every detail of its past: condition (b) makes the profile
 
-complete and correct at each stage, and Proposition 17.22 keeps what it represents about every
 
-earlier stage unchanged as generation proceeds.
+Proposition 17.7 (Variational Derivation of the Norm Condition). The norm condition
 
+∇_μσ ∇^μσ = −f(σ) is not an independent postulate. The derivation treats σ as a smooth field and
 
+therefore applies on open regions where τ is sufficiently smooth and the other fields satisfy the
 
-Proposition 17.23 (Surface-Relative Cosmological Time). Let (M, g) be globally hyperbolic and S a
+regularity assumptions required for the classical variational calculation. Extending it across
 
-spacelike Cauchy surface, and let τ_S be the signed Lorentzian distance from S (§6.10.1). Then on
+nonsmooth regions, including corners of cosmological-time level sets, would require an appropriate
 
-each side of S, τ_S is the cosmological time of that region with S as its past (respectively future)
+weak formulation, which is not attempted here. Independently of the action, τ is locally Lipschitz
 
-boundary; it is finite, tends to zero on approach to S, and its level sets are future (respectively
+(Theorem 17.4), so for smooth F with F′ > 0, ∇_μσ exists almost everywhere, and Theorem 17.4
 
-past) Cauchy surfaces. Consequently σ = F(τ_S), with F strictly increasing, is an admissible
+together with the chain rule gives the norm condition wherever τ is differentiable, hence almost
 
-generation parameter through S. In an exact FLRW universe with a single bounce, taking S to be the
+everywhere. The two results are distinct: the variational one shows that the norm condition is
 
-surface of zero mean curvature at the bounce makes τ_S cosmic time measured from the bounce.
+required by stationarity of the action with respect to the multiplier, while the geometric one shows
 
+that cosmological time satisfies it. The generative present itself does not depend on the action,
 
+since cosmological time fixes it (§6.3). Consider the CTGP action
 
-Proof sketch. Restrict to the open region I⁺(S), itself globally hyperbolic. Every past-inextendible
 
-causal curve in it approaches S, and J⁻(p) ∩ J⁺(S) is compact for each p, so the supremum defining
 
-τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of I⁺(S) is regular.
+        S[g_{μν}, σ, λ] = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
 
-Theorem 17.4 then applies to that region, and the same argument with time reversed applies to I⁻(S).
 
-□
 
+where λ(x) is a Lagrange multiplier scalar field and f(σ) > 0 is the generation law. Because M(σ) is
 
+itself defined through σ, the variation is taken on a fixed domain: the region and its boundary are
 
-Definition 17.24 (Branch-domain tree). A branch-domain tree is a set 𝔅 of branch domains with a root
+held fixed while the fields vary, and variations vanish on the boundary. The three Euler–Lagrange
 
-domain and a parent map π defined on every non-root domain, such that each domain b has a unique
+conditions are as follows.
 
-lineage b_0, b_1, …, b_n = b with b_0 the root and π(b_{i+1}) = b_i. Each non-root domain b has a
 
-branching value σ_b, at which its founding event occurs on the stage of π(b); the stages of b are
 
-those with σ > σ_b, and the stage of π(b) at σ_b is shared. For a stage σ and a domain b, Σ_{σ,b}
+    (i) Variation with respect to λ: δS/δλ = 0 gives ∇_μσ ∇^μσ + f(σ) = 0, i.e., ∇_μσ ∇^μσ = −f(σ).
 
-denotes the stage at σ of the member of b’s lineage that is present at σ.
+    This is the norm condition, established as a necessary condition for stationarity of S.
 
 
 
-Definition 17.25 (Hypersurface of reality; cross-domain co-presence). Let 𝔅(σ) be the set of domains
+    (ii) Variation with respect to σ: since ∂/∂σ of the Lagrangian is λf′(σ) and ∂/∂(∂_μσ) is
 
-present at σ: the root together with every domain b with σ_b < σ. The hypersurface of reality at σ
+    2λ∇^μσ, integrating by parts and discarding the boundary term, which vanishes for such
 
-is ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ,b}. Let τ_b be the cosmological time function of the lineage
+    variations, yields the propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ). It is linear and homogeneous
 
-spacetime of b. Events p in the lineage of b and q in the lineage of b′ are co-present iff τ_b(p) =
+    in λ, reduces to a conservation law for the current λ∇^μσ when f is constant, and transports λ
 
-τ_{b′}(q). The generation parameter is σ = F(τ), with one smooth F, F′ > 0, common to all domains.
+    along the generation flow; λ = 0 on an initial surface therefore implies λ ≡ 0.
 
 
 
-Proposition 17.26 (Per-domain tense semantics). For each domain b, Definition 17.20 holds with
+    (iii) Variation with respect to g^{μν}: the L_{GR} term yields G_{μν} = 8πG T_{μν} as usual. The
 
-W_{σ,b} in place of W_σ and M(σ, b) in place of M(σ), and Corollary 17.21 and Proposition 17.22 hold
+    constraint term contributes T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ − λg_{μν}(∇_ρσ∇^ρσ + f), up to the sign
 
-for M(σ, b).
+    convention adopted for T_{μν}. On the constraint surface the second term vanishes, leaving
 
+    T^{(σ)}_{μν} = 2λ∇_μσ∇_νσ: a pressureless fluid flowing along ∇^μσ with energy density
 
+    proportional to λf — the structure familiar from mimetic gravity (Chamseddine and Mukhanov
 
-Proof. The stages Σ_{σ′,b}, σ′ < σ, form a chain linearly ordered by σ′, because b’s lineage
+    2013). Because f depends only on σ, no term couples the constraint sector to the matter
 
-contains exactly one stage at each σ′. The proofs of Corollary 17.21 and Proposition 17.22 use only
+    equations. For λ ≡ 0, the Einstein–matter system is exactly that of general relativity.
 
-this linear order and the accuracy condition, and go through verbatim. □
 
 
+The significance of this proposition is methodological. A Lagrange multiplier implements a chosen
 
-Proposition 17.27 (Common zero and cross-domain ordering). (i) If p lies in the shared part of the
+constraint exactly, so that the condition follows from stationarity of the action rather than being
 
-lineages of b and b′, then τ_b(p) = τ_{b′}(p). (ii) Co-presence is an equivalence relation on the
+added separately; it does not by itself explain why that constraint, or that action, should be
 
-events of the tree, and its restriction to any one lineage is the partition of that lineage into
+selected. The justification for the norm condition is geometric: cosmological time satisfies it
 
-level sets of τ_b. (iii) Assigning each event its value of cosmological time induces a total
+(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard
 
-preorder on all events of the tree that reduces on each lineage to the order by τ_b.
+variational framework without altering the Einstein–matter dynamics, since λ = 0. Because the domain
 
+is held fixed during variation, the action also does not select the boundary of M(σ) or derive its
 
+advance; it implements constraints on a domain already specified. Which surface is present is fixed
 
-Proof. (i) The shared part of two lineages is the past of their last common stage, which is closed
+by cosmological time (§6.1), and that the present advances is CTGP's ontological posit (§7), not a
 
-under the causal past; every past-directed causal curve from p therefore remains in it, and the
+consequence of the action. □
 
-supremum defining τ is taken over the same curves in both lineages. (ii) and (iii) follow because
 
-co-presence is defined by equality of real numbers. □
 
+Proposition 17.8 (Geometric invariance of the generative present). Let Φ : (M, g) → (M′, g′) be an
 
+isometry between spacetimes with regular cosmological time. Then τ′ ∘ Φ = τ. Consequently, the
 
-Remark. Proposition 17.27 realizes the outcome “a common ordering exists” of test problem (G3) in
+generative present is fixed by the geometry and is not a gauge choice: diffeomorphisms that preserve
 
-§Q15.5 for domains whose geometries are definite, with every relabeling the identity.
+the metric map its stages to stages, and no relabeling of coordinates can alter which events are co-
 
+present. The only freedom is the labeling σ = F(τ), which leaves the stages unchanged.
 
 
-Proposition 17.28 (Causal isolation of distinct domains). Let p and q lie in different domains,
 
-neither in the shared part of their lineages. Then no causal curve joins p and q.
+Proof. Isometries map causal curves to causal curves and preserve Lorentzian length, so the supremum
 
+defining τ′(Φ(p)) ranges over the images of exactly the curves defining τ(p). □
 
 
-Proof. The causal past of any event lies in that event’s own lineage, because domains are joined
 
-only along their shared pasts. Since p is not in the lineage of q, p is not in the causal past of q;
+Theorem 17.9 (Stage-Relative Representation). Let M(σ) = ⋃_{σ′ < σ} Σ_{σ′} be the domain of the CTGP
 
-symmetrically, q is not in the causal past of p. □
+action S(σ) (§9.1). If (1) σ is monotonic, (2) Σ_σ obeys hyperbolic dynamics, and (3) future
 
+hypersurfaces are excluded from the domain, then the family {M(σ)} is nested, M(σ′) ⊂ M(σ) for
 
+σ′ < σ, and each M(σ) is determined by data on Σ_σ and its causal past alone. The formalism
 
-Proposition 17.29 (Qualitative agreement outside the future light cone). Let domain b′ be founded by
+therefore represents reality stage-relatively, without modifying the field equations. This
 
-an alternative event at a transition slot e of domain b. Suppose the generative law is a network of
+representation is not by itself inequivalent to a completed manifold: a block theorist may read each
 
-causally local instruments satisfying the hypotheses of Theorem Q13.4, and the classical fields obey
+M(σ) as a region of a pre-existing spacetime. Whether the nested family represents a history
 
-hyperbolic equations with finite propagation speed. Then, under Postulate 6(v), there is an isometry
+generated stage by stage or a sequence of regions of a fixed whole is settled by an ontological
 
-between the complements of J⁺(e) in the lineages of b and b′ that restricts to the identity on the
+assumption about the existence of future stages, not by the mathematics. CTGP adopts the first
 
-shared past and carries the events realized in one onto the events realized in the other.
+reading; the theorem shows that its formalism expresses that reading consistently, not that the
 
+field equations or observations favor it (§12.1).
 
 
-Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
 
-at e. Order the transition slots outside J⁺(e) by cosmological time. The causal past of each such
+Proposition 17.10 (Domain Restriction and Local Dynamics). Let S_{block} = ∫_M √(−g) L_{GR} d⁴x and
 
-slot excludes e, so by induction the two domains agree on it; by Theorem Q13.4(c) the law’s
+S_{CTGP}(σ_0) = ∫_{M(σ_0)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x. (i) At every point of M(σ_0),
 
-probabilities for the slot depend only on its predecessor set, and by Postulate 6(v) the same event
+the Euler–Lagrange equations of S_{CTGP} with λ = 0 coincide with those of S_{block} together with
 
-is realized in both. The classical field data agree outside J⁺(e) by the domain-of-dependence
+the norm condition. (ii) M(σ_0) has a future boundary Σ_{σ_0} and M does not, so the two domains are
 
-property of hyperbolic equations (Geroch 1970). □
+not diffeomorphic as manifolds with boundary. The domain restriction is therefore not a difference
 
+in local dynamics or in any observable (Proposition 12.1). It is the formal expression of the stage-
 
+relative ontology, and whether the future boundary marks the edge of reality or only the edge of a
 
-Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
+description is an interpretive question.
 
-b at a transition with generative law (W, {F_k}). The transition generates one successor state for
 
-each k with Pr(k | Ψ_σ) > 0, namely Ψ^{(k)}_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖. This set of successor
 
-states is determined by Ψ_σ and the law; only the index k* of the main-line event is random, with
+Proof. Part (i) holds because Euler–Lagrange equations are local and the constraint sector
 
-Pr(k* = k) = ‖F_k W Ψ_σ‖².
+contributes nothing when λ = 0. Part (ii) holds because diffeomorphisms map boundary points to
 
+boundary points. □
 
 
-Proof. Immediate from Definition Q4.2 and Postulate 6(i)–(ii). □
 
+Corollary 17.11 (A Formal, Not Empirical, Distinction). The CTGP and block-universe variational
 
+principles differ in domain but not in local field equations or observable consequences. The
 
-Proposition 17.31 (Local field equations in a branching spacetime). Let the branching spacetime be
+distinction they encode is ontological: whether the domain of the laws is the formal history of a
 
-the union of the lineage spacetimes (M_b, g_b), joined along their shared pasts. If each (M_b, g_b)
+generated present or a fixed manifold. Empirical bearing on that distinction comes only through the
 
-satisfies G_{μν} = 8πG T_{μν} away from branching events, then every point of the branching
+generability constraint (§12.2).
 
-spacetime away from branching events has a neighborhood in which Einstein’s equations hold
 
-unmodified. At a branching event, the discontinuity of T_{μν} in each successor domain is one that
 
-single-domain CTGP already contains; Postulate 6 introduces none beyond it.
+Definition 17.12 (Geometric Growth Measure). Let u^μ be the timelike congruence aligned with the
 
+cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. CTGP identifies θ as the
 
+physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
 
-Proof. Every point has a neighborhood contained in a single lineage, which is a Hausdorff spacetime,
+fractional rate of change of local hypersurface volume along the matter congruence. Rather than
 
-and the field equations are local. Each successor domain’s state at a branching event is a state
+defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
 
-that single-domain CTGP could have generated from the same predecessor, so its stress-energy
+quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
 
-discontinuity is one single-domain CTGP already contains (Proposition Q13.16). □
-
-
-
-Corollary 17.32 (Observational equivalence of branching and single-domain CTGP). For every domain b
-
-and stage σ, the conditional law of transition events and records along b’s main line after σ, given
-
-b’s stage at σ, is the single-domain CTGP law. No record in one domain depends on the state of
-
-another.
-
-
-
-Proof. The first claim follows from Postulate 6(ii) and (iv) and Proposition 17.30, since the main
-
-line’s events are sampled by the single-domain kernel. The second follows from Proposition 17.28. □
-
-
-
-Definition 17.33 (Branching persistence). A system persists through a branching with branching value
-
-σ_b if it exists on the shared stage at σ_b. Its version in a successor domain is the system in that
-
-domain whose configuration is the immediate lawful successor of its configuration on the shared
-
-stage. The versions are numerically distinct from one another, none is a part of a system spanning
-
-domains, and each was the system itself at σ_b; identity holds at a stage (§5.2.3).
-
-
-
-Proposition 17.34 (Domains and admissible histories). In the discrete model of §Q4, with initial
+Proposition 17.6; it is constrained directly by matter content through the Einstein equations.

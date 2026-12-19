@@ -1,24 +1,10 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 70 (1,796 words)
+Part 05 of 73 (1,790 words)
 
-geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
+maximizing geodesics that define cosmological time (§6.3). It is not used to define co-presence, and
 
-beyond what is already present in standard cosmology.
-
-
-
-Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
-
-cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and ρ_c := T_{μν}
-
-u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is the family of
-
-worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the maximizing
-
-geodesics that define cosmological time (§6.3). It is not used to define co-presence, and no
-
-postulate requires a physical system to belong to it in order to occupy a generative stage. The
+no postulate requires a physical system to belong to it in order to occupy a generative stage. The
 
 distinction is developed in §9.4.1. Throughout, “frame” means a reference frame: a standard relative
 
@@ -200,31 +186,33 @@ grounded in any further fact, whether a present record or an existing past stage
 
 stage exists to ground them. Nor are they records. Records are categorical physical structures that
 
-carry evidence about the past and can be degraded or erased (§14.6). Past-tensed properties belong
+carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
 
-to the present universe as a whole and, once acquired, are retained at every later stage (Definition
+can be none of these (§5.2.6). Past-tensed properties belong to the present universe as a whole and,
 
-17.20). A Lucretian property, in short, is a property of *having been such that*. As generation
+once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
 
-proceeds, such properties are acquired and none is ever lost, so since the Big Bang — the initial
+is a property of *having been such that*. As generation proceeds, such properties are acquired and
 
-singularity from which cosmological time is measured — the universe’s Lucretian properties have
+none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
 
-accumulated without loss, and the present universe has a total Lucretian profile covering every
+measured — the universe’s Lucretian properties have accumulated without loss, and the present
 
-detail of its entire past, including details of which no record survives. In a universe with no
+universe has a total Lucretian profile covering every detail of its entire past, including details
 
-first stage, such as the bounce universe of §6.10.1, the profile likewise covers an entire past that
+of which no record survives. In a universe with no first stage, such as the bounce universe of
 
-has no beginning. What accumulates is a profile of properties of the present universe, not a region
+§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
 
-of spacetime: the earlier stages themselves no longer exist. This is the precise sense in which the
+profile of properties of the present universe, not a region of spacetime: the earlier stages
 
-present lawfully descends from earlier stages: descent is not a relation to something that still
+themselves no longer exist. This is the precise sense in which the present lawfully descends from
 
-exists but a property the present has. Since past-tensed properties are properties of Pₙ itself,
+earlier stages: descent is not a relation to something that still exists but a property the present
 
-this account adds no independently existing past object or historical stage to the present ontology.
+has. Since past-tensed properties are properties of P_n itself, this account adds no independently
+
+existing past object or historical stage to the present ontology.
 
 
 
@@ -236,11 +224,11 @@ semantics of tense can be applied. The ground is the present, and the history is
 
 CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
 
-a growing block, and it does not leave past truths ungrounded. The formal semantics (Definition
+a growing block, and it does not leave past truths ungrounded. The formal semantics
 
-17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read as tensed —
+(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
 
-φ was the case at σ′ — and carries no commitment to existing past stages.
+as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
 
 
 
@@ -248,50 +236,52 @@ The cost should be stated. Past-tensed properties do not supervene on the presen
 
 physical configuration, since two present states could agree in every categorical respect while
 
-differing in their pasts. This is the familiar objection that Lucretian properties “cheat” (Sider
+differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
 
-2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent grounds:
+(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
 
-records are evidence rather than grounds, and truths about the past outrun what is encoded. If past
+grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
 
-truths supervened on present categorical structure, then losing a record would change what happened,
+If past truths supervened on present categorical structure, then losing a record would change what
 
-and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy argument
+happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
 
-of §3.4: the economy claimed there is unification of the arrows of time under one mechanism, not
+argument of §3.4: the economy claimed there is unification of the arrows of time under one
 
-parsimony of ontology, and the primitive properties posited here count against the latter. Because
+mechanism, not parsimony of ontology, and the primitive properties posited here count against the
 
-past-tensed properties are acquired through generation rather than consulted by it, the cost is
+latter. Because past-tensed properties are acquired through generation rather than consulted by it,
 
-confined to the account of past truths and does not reach the dynamics (§12.2). CTGP therefore does
+the cost is confined to the account of past truths and does not reach the dynamics (§12.2). CTGP
 
-not eliminate past facts; it takes truths about what actually occurred to be grounded in irreducible
+therefore does not eliminate past facts; it takes truths about what actually occurred to be grounded
 
-past-tensed properties of what presently exists. The ontology is leaner than eternalism in what
+in irreducible past-tensed properties of what presently exists. The ontology is leaner than
 
-exists, not in what is fundamental.
-
-
-
-5.2.2 Conservation, Organization, and Recoverability
+eternalism in what exists, not in what is fundamental.
 
 
 
-CTGP distinguishes four separate concepts that are often conflated:
+Past, history, and Lucretian properties. For a person, and likewise for any system, three
+
+expressions cover exactly the same ground: the person’s past, the person’s history, and the person’s
+
+Lucretian properties. The person’s past is what was the case concerning that person. The person’s
+
+history, in the sense of what happened rather than an account of it, is that same past taken in
+
+order. The person’s Lucretian properties are the part of the present universe’s Lucretian profile
+
+that concerns that person: the properties Had(σ′, φ) for which φ is about the person. Writing x for
+
+the person, each thing that was the case concerning x, that φ held at σ′, is paired with the
+
+property of the present universe that makes it true:
 
 
 
-    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
-
-    through lawful temporal and generative progression. In general relativity this continuity is
-
-    underwritten by local conservation laws, ∇μTμν = 0; global conserved quantities follow, by
-
-    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
-
-    that physical existence disappears when a state ceases to be present.
+        (σ′, φ) ↦ Had(σ′, φ),    σ′ < σ,  φ about x,  W_{σ′} ⊨ φ.
 
 
 
-    (ii) Conservation of information. Information may persist in transformed or distributed forms
+By the accuracy condition of Definition 17.20(b), the pairing is exact in both directions: for each

@@ -1,6 +1,50 @@
 # Signal-Based Epistemology — Explained
 
-Part 07 of 17 (1,794 words)
+Part 07 of 17 (1,800 words)
+
+instance of the boundary described in Section 2.2. A supply that falls short of it can produce
+
+discrepancies that ordinary causes do not account for, and over time these can make a supplied
+
+source the best explanation; discrepancies that ordinary causes can explain leave the question open.
+
+
+
+3.7 Summary of the Signal-Based Model
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The signal-based model of reality access can be summarized as follows:
+
+
+
+1.  All information about reality is conveyed through signals
+
+
+
+2.  Detection is required for any form of knowledge
+
+
+
+3.  The past is accessible only through present traces
+
+
+
+4.  Detection is limited by biological, technological, and physical constraints
+
+
+
+5.  Knowledge is conditioned by the observer's capacity to detect and interpret signals
+
+
+
+6. Reception is continuous, and signals carry no built-in label of their source
+
+
+
+This model establishes the structural foundation for the remainder of the paper. If all access to
 
 reality is mediated through signals, then both external observation and internal cognition must
 
@@ -12,7 +56,7 @@ examining how intentions, desires, and emotions are known.
 
 —----------------------------------------------------------------------------------------------—
 
-4. Mind and Internal States: Formation and Inference, Not Direct Access
+4. Mind and Internal States: Formation and Inference, Not Direct Observation
 
 —----------------------------------------------------------------------------------------------—
 
@@ -24,9 +68,9 @@ examining how intentions, desires, and emotions are known.
 
 
 
-Internal mental states—such as intentions, desires, and emotions—are often treated as though
+Internal mental states—such as intentions, desires, and emotions—are often treated as though they
 
-they are directly accessible, especially in everyday reasoning. However, under the signal-based
+could be directly observed, especially in everyday reasoning. However, under the signal-based
 
 framework, these states are not directly observable, even to the individual experiencing them in a
 
@@ -54,9 +98,9 @@ This leads to a key principle:
 
 
 
-> Internal states are not directly observed--- they are accessed
+> Internal states are not directly observed—another's are known by inference from signals, and
 
-through signal-mediated processes that involve both interpretation and active generation.
+awareness of one's own arises within one's own generating and interpreting of signals.
 
 
 
@@ -88,11 +132,11 @@ pain), while others depend substantially upon cognitive appraisal, interpretatio
 
 meaning-attribution (e.g., anxiety, worry, anticipation, regret). In many cases both components
 
-interact. Thus, access to internal states may involve bodily-signal detection, interpretive
+interact. Thus, awareness of one's own internal states may involve bodily-signal detection,
 
-processing, the person's own forming of the state (as with intentions, conceptualizations,
+interpretive processing, the person's own forming of the state (as with intentions,
 
-structured emotions, and desires), or a combination of these.
+conceptualizations, structured emotions, and desires), or a combination of these.
 
 
 
@@ -290,23 +334,23 @@ Thus:
 
 
 
-4.4 First-Person and Third-Person Access: Structural Similarity, Experiential Difference
+4.4 First-Person Awareness and Third-Person Inference: Structural Similarity, Experiential Difference
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-It may initially appear that individuals have direct and fundamentally different access to their own
-
-mental states compared to the access they have to the mental states of others. This intuition is
-
-grounded in the immediacy and qualitative character of first-person experience. However, within the
-
-signal-based framework, this distinction requires careful clarification.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Both first-person and third-person access operate within a shared structural constraint:
+It may initially appear that individuals know their own mental states directly, in a way
+
+fundamentally different from how they know the mental states of others. This intuition is grounded
+
+in the immediacy and qualitative character of first-person experience. However, within the signal-
+
+based framework, this distinction requires careful clarification.
+
+
+
+First-person awareness and third-person inference operate within a shared structural constraint:
 
 
 
@@ -330,13 +374,13 @@ In first-person cases:
 
 
 
-The person participates in the generation of internal signals (e.g., neural activity, affective
+The person generates internal signals (e.g., neural activity, affective states, cognitive processes)
 
-states, cognitive processes), which the person's own brain produces
+through their own brain, and the same brain interprets them
 
 
 
-These internally generated signals are immediately available within the person's ongoing activity
+These self-generated signals are interpreted within the same ongoing activity that generates them
 
 
 
@@ -344,49 +388,77 @@ This yields an important distinction:
 
 
 
-First-person access is immediate but not infallible
+First-person awareness is immediate but not infallible
 
 
 
-Third-person access is indirect and inferential
+Third-person knowledge is indirect and inferential
 
 
 
-The immediacy of first-person experience arises not from fully transparent access to internal
+The immediacy of first-person experience comes from the fact that the person is the one generating
 
-states, but from the fact that the person is directly involved in the generation and ongoing
+the signals being interpreted, within the same ongoing activity that interprets them; it does not
 
-activity of the signals being interpreted. In this sense, first-person awareness is not a detached
+make that experience transparent or infallible. First-person awareness is part of the very activity
 
-observation, but a form of participatory access.
+that generates and interprets those signals.
 
 
 
-This participation is clearest for intentions and conceptualizations. One does not infer one's own
+The person's role in generating their own states is clearest for intentions and conceptualizations.
 
-intention or conceptualization from signals, as an observer infers another's; one forms it. An
+One does not infer one's own intention or conceptualization from signals, as an observer infers
 
-intention forms as the person evaluates alternatives, selects among them, and commits to a course of
+another's; one forms it. An intention forms as the person evaluates alternatives, selects among
 
-action; a conceptualization forms as the person combines held patterns, recognized features, and
+them, and commits to a course of action; a conceptualization forms as the person combines held
 
-self-generated signals such as imagery and inner speech into a structure that represents something
+patterns, recognized features, and self-generated signals such as imagery and inner speech into a
 
-(Sections X.4.3 and X.4.6). Where one is aware of such a state, that awareness comes with the
+structure that represents something (Sections X.4.3 and X.4.6). Where one is aware of such a state,
 
-forming of it, not from a later reading of signals it leaves behind. Structured emotions are formed
+that awareness comes with the forming of it, not from a later reading of signals it leaves behind.
 
-by the person as well, though unintentionally: each arises as the person's reaction to their own
+Structured emotions are formed by the person as well, though unintentionally: each arises as the
 
-evaluation of the significance of something, an evaluation that requires attention but not intention
+person's reaction to their own evaluation of the significance of something, an evaluation that
 
-(Section X.3), and it is affected by what the person, through that evaluation, understands and
+requires attention but not intention (Section X.3), and it is affected by what the person, through
 
-agrees or disagrees with (Section X.4.1.1). Desires are formed in the same unintentional way, from
+that evaluation, understands and agrees or disagrees with (Section X.4.1.1). Desires are formed in
 
-the person's evaluation of something as wanted or needed (Section X.4.2). Both include bodily
+the same unintentional way, from the person's evaluation of something as wanted or needed
 
-changes that the person registers as signals, and these are part of how they are felt.
+(Section X.4.2). Both include bodily changes that the person registers as signals, and these are
+
+part of how they are felt.
+
+
+
+What makes a signal first-person is where it comes from, not where it is interpreted. In this sense
+
+an other is anything other than the person: another person, a device, or the environment. Every
+
+signal a person's brain interprets is interpreted by that person, but not every such signal is
+
+generated by that person. A person with locked-in syndrome who is imagining speech or imagery
+
+generates signals that their own brain interprets; if, at the same time, someone sends custom
+
+signals directly to that person's brain through a brain–computer interface, those signals are not
+
+the person's own but an other's, even though they arise in the same brain and are interpreted by the
+
+same person. Signals carry no built-in label of their source, and attribution can fail in both
+
+directions: a person's own inner speech can be experienced as another's voice (Frith, Blakemore, &
+
+Wolpert, 2000), and electrical stimulation can produce an urge to move that the person reports as
+
+their own intention (Desmurget et al., 2009). Whether a signal is one's own or an other's is
+
+therefore not given; it is detected, when it is detected at all, only by comparison (Section 3.6.3).
 
 
 
@@ -395,167 +467,5 @@ However, this does not imply certainty or complete transparency. Even in first-p
 
 
 Motives may be misidentified
-
-
-
-Emotions may be ambiguous, and the evaluations that gave rise to them may go unrecognized
-
-
-
-Intentions may conflict, or remain only partly formed
-
-
-
-Conceptualizations may be vague, incomplete, or mistaken about what they represent
-
-
-
-Cognitive biases may distort interpretation
-
-
-
-Thus:
-
-
-
-First-person access provides immediacy without guaranteeing accuracy
-
-
-
-This preserves a crucial distinction:
-
-
-
-First-person experience retains its phenomenological character (it feels direct and immediate)
-
-
-
-But it remains epistemically constrained (it is subject to interpretation, limitation, and error)
-
-
-
-Accordingly, the framework does not treat first-person and third-person knowledge as identical.
-
-Rather, it holds that:
-
-
-
-They share a common underlying structure (signal mediation and interpretation)
-
-
-
-But differ in mode of access (participatory immediacy vs external inference)
-
-
-
-This refined view preserves both:
-
-
-
-The signal-based account of knowledge
-
-
-
-The distinctive character of conscious experience
-
-
-
-4.4.1 Distributed Interpretation and the Absence of a Central Interpreter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A potential concern arises from the claim that systems interpret their own internally generated
-
-signals:
-
-
-
-If interpretation is required, what performs the interpretation?
-
-
-
-If treated improperly, this could suggest a homunculus—a separate internal agent responsible for
-
-interpreting signals within the system.
-
-
-
-The framework explicitly rejects this implication.
-
-
-
-Interpretation is not performed by a centralized observer within the system. Instead:
-
-
-
-Interpretation is a distributed process arising from the interaction of system components
-
-
-
-In biological systems, this involves:
-
-
-
-Networks of neurons interacting dynamically
-
-
-
-Parallel processing across multiple regions
-
-
-
-Feedback loops integrating sensory, cognitive, and affective signals
-
-
-
-No single location or entity within the system performs "the interpretation." Rather:
-
-
-
-Interpretation emerges from coordinated activity across the system as a whole
-
-
-
-Similarly, in artificial systems:
-
-
-
-Signal processing occurs across distributed computational structures
-
-
-
-Outputs arise from layered transformations rather than centralized awareness
-
-
-
-Thus:
-
-
-
-The system does not contain an inner observer
-
-
-
-The system interprets through its own coordinated activity, with no part of it interpreting on
-
-behalf of the rest
-
-
-
-First-person awareness, in this view, is not the result of a hidden interpreter observing internal
-
-states. Instead, it is:
-
-
-
-A condition of the whole individual, emerging as the individual's brain actively generates,
-
-processes, and integrates its own signals
-
-
-
-This resolves the apparent regress:
 
 

@@ -1,361 +1,333 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 57 of 64 (1,781 words)
+Part 57 of 66 (1,789 words)
 
-information-preserving. The universe does not keep books. The universe is the current page, written
+    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
 
-by the previous page, with the previous page gone.
+    implement isomorphic computational structures.
 
 
 
-E.5 Co-presence: What Is Entailed and What Is Selected
+    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    realized causal dynamics.
 
 
 
-The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
 
-one of which is contested.
+    physical properties rather than solely upon abstract functional organization, then structurally
 
+    equivalent systems may differ phenomenally despite computational equivalence.
 
 
-E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
 
+CTGP does not presently provide an experimentally validated criterion capable of determining whether
 
+a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
 
-If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
 
-selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+motivates empirical investigation rather than as a demonstrated result.
 
-collapse to have been real while our own concurrent existence was somehow in abeyance, which is
 
-incoherent rather than merely unsupported.
 
+Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
 
+that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
 
-The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+artificial substrates instantiate the relevant intrinsic properties remains an open question.
 
-then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
 
-the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
 
-lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
+D.4.2 Representation and Instantiation
 
-hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
 
-still being carried forward — so its reality is independently attested, not inferred from the
 
-supernova.
+One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
 
+that representing a process is not the same as instantiating it, and that this distinction matters
 
+for qualia.
 
-This follows from Postulate 1 together with the reality of the event. It does not require the
 
-supernova’s light, and it is not something the light could have established.
 
+A computational simulation of neural dynamics encodes structural patterns and may reproduce
 
+input–output behavior, but the simulation's states are symbolic representations of a process rather
 
-E.5.2 Which Earth-Stage It Was Requires the Foliation
+than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
 
+processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
 
+of representations. This view leaves open whether some digital or other substrates might instantiate
 
-What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
+the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
 
-cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
+the requisite physical processes are present.
 
-pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
 
-subtraction, and the subtraction requires a slicing.
 
+This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
 
+may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
 
-The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
+could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
 
-an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
+Representation–Instantiation Distinction and does not modify any equation of the core framework. It
 
-roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
+emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
 
-and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
+ontology, not empirically settled facts.
 
-nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
 
-division drawn above.
 
+The physically instantiated criterion is a philosophical extension of CTGP’s ontology, not part of
 
+its physical foundation: the generation rate depends only on cosmic epoch (§11), and nothing in the
 
-CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
+core framework makes temporal progression depend on any further property of physical systems. The
 
-cosmological time fixes which stages are co-present, and in our universe it approximately coincides
+physical framework of CTGP is therefore logically independent of the criterion; this appendix
 
-with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova
+explores one philosophical extension consistent with the ontology but not required for its physical
 
-does not select the foliation, and it could not. Presenting it as doing so would invite a
+validity.
 
-circularity objection against something the framework already supplies independently.
 
 
+A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
 
-E.5.3 The Placement
+in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
 
+physics may have? The answer turns on the distinction between ontological discreteness and symbolic
 
+discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
 
-The collapse belonged to the stage whose σ-value is earlier than that of the 1987 detection by
+structure itself: actual causal events are generated sequentially, each inheriting the full
 
-approximately 168,000 years of matter-frame proper time. The approximation holds because the LMC’s
+intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
 
-peculiar velocity and the relevant gravitational potential differences are small; cosmological time
+discreteness: a finite state machine manipulates representations of structure according to rules,
 
-is realized along the comoving worldlines, and neither Earth nor the LMC lies exactly on them.
+without thereby instantiating the intrinsic properties of the system it represents. Whether the
 
+computing hardware has experiential properties of its own is a separate question this criterion
 
+leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
 
-One number, two roles. The figure “168,000 years” appears here in two roles, and only the second is
+such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
 
-a CTGP claim. As a light-travel time it characterizes a null pair (the first row of Table E.1); it
+so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
 
-is frame-dependent — a boosted observer assigns a different Δt to the same null pair — but it
+system lacking those capacities could not have psychological pain, whatever it computes or
 
-asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
+represents. Having them would be necessary but not sufficient, and whether any artificial system has
 
-to, and that is a claim about the foliation. The figure also carries an observational spread of a
+them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
 
-few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova (Panagia
+a genuine event with intrinsic physical properties; a bit in a register is a representation of such
 
-1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc (Pietrzyński et al.
+an event. The distinction is not between fine-grained and coarse-grained physics but between
 
-2019), corresponds to about 162,000 light-years. None of the argument turns on which value is
+instantiation and representation. Russellian monism makes this precise: physical processes have both
 
-correct.
+structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
 
+which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
 
+follows is a claim about level of description rather than about substrate: the represented structure
 
-The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
+— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
 
-relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
+not a locus of experience. This leaves entirely open what the physical system carrying out the
 
-subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
+computation may instantiate on its own account, which is a question about that system's intrinsic
 
-and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
+properties and is not settled by the fact that the system is being used to represent something else.
 
-which CTGP points, not a coincidence.
+This argument does not require physics to be continuous; it requires only that computation be
 
+representational, which is constitutive of what computation is.
 
 
-It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
 
-terrestrial history falling well within the span of anatomically modern humans in Africa. This is
+This distinction can be stated formally as the Representation–Instantiation Distinction.
 
-co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
+Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
 
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
 
-generative stage.
+dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
 
+is that computation manipulates representations of states, while physical dynamics generate actual
 
+states. A computation is therefore a mapping between symbolic states that represents a physical
 
-E.6 Against Retrofitting
+process; a physical process instantiates that process. The corollary is familiar at the macroscopic
 
-~~~~~~~~~~~~~~~~~~~~~~~~
+level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
 
+the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
 
+intrinsic causal dynamics of the brain it represents, because the simulation operates on
 
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+representations of those dynamics rather than on the dynamics themselves. The claim is that the
 
-detection was constrained by conditions at the source stage, whose consequences propagated through
+simulated brain is not a second locus of experience; it is not a claim about whether the simulating
 
-an unbroken chain of lawful transformations, with no point at which the chain could have been
+machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
 
-inserted after the fact. The present inherited the causal consequences of the past; it did not
+stipulation but a direct application of the Representation–Instantiation Distinction to the case of
 
-author them.
+qualia—grounded in the philosophy of computation, not merely asserted.
 
 
 
-E.7 What SN1987A Bears On
+Clarification of Intrinsic Physical Properties. The distinction between digital representation and
 
-~~~~~~~~~~~~~~~~~~~~~~~~~
+ontological physical process requires clarification. CTGP’s physically instantiated criterion does
 
+not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
 
+quantum gravity). Rather, the claim concerns the difference between representation and
 
-Claim                                        | Does SN1987A bear on it?
+instantiation.
 
----------------------------------------------+------------------------------------------------------
 
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
 
-                                             | determinate σ-placement is incompatible with a purely
+A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
 
-                                             | local-bubble ontology.
+property corresponding to redness, pain, or any other qualitative character. Its significance is
 
+purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
 
+system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
 
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+properties determined by the role it plays in causal interactions. These properties are not merely
 
+structural relations but include the local physical character of the event itself.
 
 
-“Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
 
-                                             | low value.
+This position aligns with Russellian monism, which holds that physics describes relational structure
 
+while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
 
+following ontological claim: physical events possess intrinsic properties that ground both causal
 
-“Time cannot be compared across space”       | Partially. The comparison is reconstructible and
+powers and qualitative character. Physics describes the structural relations between these events,
 
-                                             | cross-validating given a foliation; the case cannot
+while the intrinsic properties provide the ontological substrate of experience.
 
-                                             | select the foliation.
 
 
+The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
 
-“The block universe is false”                | No. Nothing here discriminates between CTGP and
+and the conditions for qualitative experience are not the same conditions. Intelligence is specified
 
-                                             | eternalism.
+functionally — by what a system does — and is therefore settled by functional duplication.
 
+Qualitative character is not specified functionally, and no argument from task performance
 
+establishes it. A system may satisfy the first set of conditions completely while the second remains
 
-Table E.2. The bearing of SN1987A on claims about time and co-presence.
+an open question.
 
 
 
-E.8 Summary
+The argument against strong functionalism does not depend on the representation/instantiation
 
-~~~~~~~~~~~
+framing and is not weakened by the scoping above. It follows from Russellian monism alone:
 
+functional equivalence is specified structurally; intrinsic character is not fixed by structure;
 
+therefore functional duplication does not settle phenomenal identity. This holds whatever the
 
-Supernova 1987A was a generative event at a definite stage of the universe’s causal unfolding, not a
+substrate of either system, and it is unaffected by any question about what a simulating machine
 
-fact constituted by its detection. It emitted multiple messengers according to local physics at that
+instantiates.
 
-stage; those messengers propagated as present-state configurations through every intervening stage;
 
-and their present organization is structured enough that the source stage can be reconstructed from
 
-it, consistently across independent channels. That a co-present terrestrial stage existed follows
+The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
 
-from the event being generated at all. Which terrestrial stage it was follows from the cosmological-
+structural relations between events without thereby instantiating the intrinsic physical properties
 
-time foliation — which the universe’s own geometry, shaped by its matter distribution, supplies; the
+of the processes it represents. This claim is metaphysical rather than empirical, but it functions
 
-supernova does not.
+analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
 
+quantum states).
 
 
-The past is gone. Its consequences are here, organized well enough to read — and the reading is
 
-nearly independent of reference frame, because we are nearly comoving.
+Three further claims should be kept apart here. The first is what the criterion denies: a system
 
+that represents another system's experience does not thereby have that experience. Experience is
 
+here understood to involve subject-relative registration — there being someone for whom the content
 
-The universe is neither a block of equally real moments nor a fog of observation-constituted facts.
+occurs — and a representation of a subject does not constitute one. This is a clarification of terms
 
-SN1987A is consistent with that picture and illustrates the record mechanism vividly; it does not
+rather than a theory of consciousness, and nothing in it turns on whether experienced content is
 
-establish it, and it does not need to. Presenting an illustration as decisive evidence would invite
+also available for report, attention, or behavioral control. The denial concerns representation
 
-the objection that the framework reads its own ontology into evidence that does not select for it.
+only, and carries no implication about what the representing system may undergo on its own account.
 
-Stated as entailment plus foliation, the argument is less rhetorically striking and considerably
+The second concerns range: a conscious existence can only be aware of what can reach it, and what
 
-harder to dislodge.
+can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces
 
+permit. Differently constituted systems therefore differ in their interactive capacities — in what
 
+they can receive, register, and enter into — and their experiential ranges, including the scope,
 
-----------------------------------------------------------------------------------------------------
+integration, persistence, and contents of awareness, are correspondingly not identical. These
 
-Appendix QA. Frame-Relative Forms in the Ring Model
+constraints are specifiable in physical terms, whereas experiential range is not; the former
 
-----------------------------------------------------------------------------------------------------
+constrains the latter without determining or revealing it. The criterion asserts the non-identity of
 
+ranges; it does not specify the content of any range, and it does not hold that experience is
 
+available only to non-digital substrates. The third concerns realization: within a shared
 
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
+experiential category, each experiencer instantiates that experience in a way particular to itself —
 
-(p, q) = (a−c, b−c).
+a point holding between any two experiencers and implying nothing about substrate in particular.
 
 
 
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
+D.5 Substrate-Sensitivity and the Mapping Problem
 
----------------------+---------------------+---------------------+--------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
 
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
 
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
+CTGP adopts a substrate-sensitive account of qualia: not every physical process that satisfies the
 
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
+necessary conditions in §D.3 necessarily instantiates qualia of any given qualitative character. The
 
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
+substrate's specific dynamical properties — the particular way in which it integrates, amplifies,
 
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
+and causally continues information — shape the character of experience. This is the mapping problem,
 
+explicitly named in CTGP: the framework provides the metaphysical arena (the present + physically
 
+instantiated process + causal continuity) but does not by itself derive the specific pattern-to-
 
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
+quale mapping. That mapping requires additional theoretical work.
 
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
 
 
+Three bridge principle options are available:
 
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
 
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
 
+• Russellian intrinsic properties: the intrinsic (non-structural) properties of physical processes
 
+  at Σ_σ just are the qualitative characters of experience. This is Russellian monism adapted to
 
-----------------------------------------------------------------------------------------------------
-
-Appendix QB. Verification Script and Output
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The following Python script builds the model of Part VII in the kinematical space, constructs the
-
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
-
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
-
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
-
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
-
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
-
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
-
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
-
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
-
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
-
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
-
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
-
-collapse at C (Proposition 13.12, Corollary 13.14).
-
-
-
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
-
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
-
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
-
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
-
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
-
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7, g =
-
-0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
-
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
-
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1, φ(f_C) =
+  CTGP's temporal ontology.

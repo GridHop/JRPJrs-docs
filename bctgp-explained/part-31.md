@@ -1,345 +1,279 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 31 of 70 (1,798 words)
+Part 31 of 73 (1,800 words)
 
-standard Everettian ontology, and it rejects relational interpretations on which facts are relative
+Definition 17.24 (Branch-domain tree). A branch-domain tree is a set 𝔅 of branch domains with a root
 
-to observers (Parts I–IV, §10.1).
+domain and a parent map π defined on every non-root domain, such that each domain b has a unique
 
+lineage b_0, b_1, …, b_n = b with b_0 the root and π(b_{i+1}) = b_i. Each non-root domain b has a
 
+branching value σ_b, at which its founding event occurs on the stage of π(b); the stages of b are
 
-Quantum reference frames put pressure on this combination. In the QRF literature (Giacomini, Castro-
+those with σ > σ_b, and the stage of π(b) at σ_b is shared. For a stage σ and a domain b, Σ_{σ,b}
 
-Ruiz & Brukner 2019; Vanrietvelde, Höhn, Giacomini & Castro-Ruiz 2020; de la Hamette & Galley 2020),
+denotes the stage at σ of the member of b’s lineage that is present at σ.
 
-there is no external classical reference frame: a physical system is described relative to another
 
-quantum system. A system in a definite position relative to one frame can be in a superposition, and
 
-entangled, relative to another. Three questions then arise for CTGP. Is determinacy frame-relative?
+Definition 17.25 (Hypersurface of reality; cross-domain co-presence). Let 𝔅(σ) be the set of domains
 
-If two frames describe the present differently, what makes them descriptions of one present and one
+present at σ: the root together with every domain b with σ_b < σ. The hypersurface of reality at σ
 
-history? And where do the Lucretian past-tensed properties sit relative to a quantum state that has
+is ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ,b}. Let τ_b be the cosmological time function of the lineage
 
-many frame-relative descriptions?
+spacetime of b. Events p in the lineage of b and q in the lineage of b′ are co-present iff
 
+τ_b(p) = τ_{b′}(q). The generation parameter is σ = F(τ), with one smooth F, F′ > 0, common to all
 
+domains.
 
-A prior analysis of these questions proposed the schematic representation
 
 
+Proposition 17.26 (Per-domain tense semantics). For each domain b, Definition 17.20 holds with
 
-        Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
+W_{σ,b} in place of W_σ and M(σ, b) in place of M(σ), and Corollary 17.21 and Proposition 17.22 hold
 
+for M(σ, b).
 
 
-in which S_σ is the present physical state governing successor-state generation, L_σ is the present
 
-world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
+Proof. The stages Σ_{σ′,b}, σ′ < σ, form a chain linearly ordered by σ′, because b’s lineage
 
-represents the truths newly acquired about what occurred during the transition. It drew a key
+contains exactly one stage at each σ′. The proofs of Corollary 17.21 and Proposition 17.22 use only
 
-distinction: CTGP’s unique factual history in each branch domain must be grounded in the chosen
+this linear order and the accuracy condition, and go through verbatim. □
 
-single-outcome quantum ontology, and L represents truths about the history actually generated rather
 
-than serving as an independent mechanism that determines which history occurs. It identified four
 
-tasks:
+Proposition 17.27 (Common zero and cross-domain ordering). (i) If p lies in the shared part of the
 
+lineages of b and b′, then τ_b(p) = τ_{b′}(p). (ii) Co-presence is an equivalence relation on the
 
+events of the tree, and its restriction to any one lineage is the partition of that lineage into
 
-    (T1) Which propositions are determinate under the chosen quantum ontology.
+level sets of τ_b. (iii) Assigning each event its value of cosmological time induces a total
 
+preorder on all events of the tree that reduces on each lineage to the order by τ_b.
 
 
-    (T2) How corresponding physical facts are identified across quantum reference frames.
 
+Proof. (i) The shared part of two lineages is the past of their last common stage, which is closed
 
+under the causal past; every past-directed causal curve from p therefore remains in it, and the
 
-    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.
+supremum defining τ is taken over the same curves in both lineages. (ii) and (iii) follow because
 
+co-presence is defined by equality of real numbers. □
 
 
-    (T4) How Lucretian past-tensed properties relate to the physical quantum state without
 
-    introducing unjustified dynamical assumptions.
+Remark. Proposition 17.27 realizes the outcome “a common ordering exists” of test problem (G3) in
 
+§Q15.5 for domains whose geometries are definite, with every relabeling the identity.
 
 
-It added a fifth requirement: a QRF-compatible single-outcome model must also satisfy CTGP’s
 
-requirements of definite generative ordering and generability (T5). It also posed the question at
+Proposition 17.28 (Causal isolation of distinct domains). Let p and q lie in different domains,
 
-the heart of T2: how can one establish that two frame descriptions refer to the same realized
+neither in the shared part of their lineages. Then no causal curve joins p and q.
 
-history, rather than simply assuming that they do?
 
 
+Proof. The causal past of any event lies in that event’s own lineage, because domains are joined
 
-This preprint addresses all five tasks by construction. It specifies a class of QRF-covariant,
+only along their shared pasts. Since p is not in the lineage of q, p is not in the causal past of q;
 
-single-outcome stochastic quantum dynamics, shows that every member of the class admits a CTGP
+symmetrically, q is not in the causal past of p. □
 
-interpretation, and proves what that interpretation implies. The strategy has three parts. First,
 
-the underlying present state lives in the perspective-neutral (gauge-invariant) Hilbert space of the
 
-QRF framework, and frame descriptions are obtained from it by unitary reduction maps. Second, the
+Proposition 17.29 (Qualitative agreement outside the future light cone). Let domain b′ be founded by
 
-single-outcome dynamics is a stochastic quantum instrument whose operators are invariant under the
+an alternative event at a transition slot e of domain b. Suppose the generative law is a network of
 
-symmetry group, so that each outcome is a frame-independent event; this is a relational version of
+causally local instruments satisfying the hypotheses of Theorem Q13.4, and the classical fields obey
 
-the flash ontology of the Ghirardi–Rimini–Weber (GRW) collapse model (Ghirardi, Rimini & Weber 1986;
+hyperbolic equations with finite propagation speed. Then, under Postulate 6(v), there is an isometry
 
-Bell 1987; Tumulka 2006). Third, the truth profile L is defined as the past-tensing of the realized
+between the complements of J^+(e) in the lineages of b and b′ that restricts to the identity on the
 
-states and events, so that it is generated by the dynamics rather than feeding into it, and the
+shared past and carries the events realized in one onto the events realized in the other.
 
-space of admissible profiles is specified exactly.
 
 
+Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
 
-Two clarifications fix the status of the results. First, QRF covariance is not discovered here;
+at e. Order the transition slots outside J^+(e) by cosmological time. The causal past of each such
 
-within the perspective-neutral framework it is automatic for any law defined on physical states
+slot excludes e, so by induction the two domains agree on it; by Theorem Q13.4(c) the law’s
 
-(Remark 3.9). What is shown is that a CTGP interpretation can be placed on such dynamics
+probabilities for the slot depend only on its predecessor set, and by Postulate 6(v) the same event
 
-consistently, and what follows when it is. Second, the question whether CTGP contributes anything
+is realized in both. The classical field data agree outside J^+(e) by the domain-of-dependence
 
-beyond “a QRF-covariant single-outcome model with an attached historical truth profile” has a
+property of hyperbolic equations (Geroch 1970). □
 
-definite answer, given in §11: CTGP’s generability, single-outcome, frame-invariant determinacy, no-
 
-revision, and definite-ordering requirements each exclude models that are QRF-covariant, and, within
 
-the perspective-neutral construction, the requirement that every realized event carry physical
+Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
 
-states to physical states makes the collapse operators act as relational operators.
+b at a transition with generative law (W, {F_k}). The transition generates one successor state for
 
+each k with Pr(k | Ψ_σ) > 0, namely Ψ^{(k)}_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖. This set of successor
 
+states is determined by Ψ_σ and the law; only the index k* of the main-line event is random, with
 
-In brief, the answers are as follows. Determinacy is not frame-relative (§5.1). Two frame
+Pr(k* = k) = ‖F_k W Ψ_σ‖².
 
-descriptions describe the same present and the same history exactly when they belong to one orbit of
 
-frame descriptions of a single complete state, which is equivalent to an explicit criterion on
 
-stage, state, and truth profile (§5.2). Matching states is not sufficient, because a present state
+Proof. Immediate from Definition Q4.2 and Postulate 6(i)–(ii). □
 
-does not fix its past; what settles identity of history is the truth profile (§5.2, §5.5). Valid
 
-frame changes intertwine the generative law, so the probability measure over histories, the
 
-conditional independence of the future from the past, and the truth of every determinate proposition
+Proposition 17.31 (Local field equations in a branching spacetime). Let the branching spacetime be
 
-are the same in every frame (§5.3–5.4). And L sits beside the quantum state without driving it: it
+the union of the lineage spacetimes (M_b, g_b), joined along their shared pasts. If each (M_b, g_b)
 
-is not a function of the present state, the law never takes it as input, and given the law it is
+satisfies G_{μν} = 8πG T_{μν} away from branching events, then every point of the branching
 
-accurate to the state it accompanies (§4.6, §5.6). Part VII shows that an explicit dynamics, in
+spacetime away from branching events has a neighborhood in which Einstein’s equations hold
 
-discrete-stage and continuous-time form, has all of these properties.
+unmodified. At a branching event, the discontinuity of T_{μν} in each successor domain is one that
 
+single-domain CTGP already contains; Postulate 6 introduces none beyond it.
 
 
-Part IX looks beyond the finite model. Relativistic quantum field theory, temporal quantum reference
 
-frames, and quantum gravity each put CTGP’s commitments under new pressure, and none of them can be
+Proof. Every point has a neighborhood contained in a single lineage, which is a Hausdorff spacetime,
 
-settled by the constructions of Parts VI–VIII. Part IX therefore turns the commitments into an
+and the field equations are local. Each successor domain’s state at a branching event is a state
 
-admissibility criterion and proves what can be proved now. In finite form, this includes a realized-
+that single-domain CTGP could have generated from the same predecessor, so its stress-energy
 
-history consistency theorem under which, in causally local finite models, the choice of generative
+discontinuity is one single-domain CTGP already contains (Proposition Q13.16). □
 
-foliation is empirically invisible. In relativistic form, it includes networks of gapless detectors
 
-on a free field with operational no-signaling in Sorkin’s configuration, a regulated spontaneous-
 
-collapse network built from Gaussian collapses of smeared fields together with the exact energy cost
+Corollary 17.32 (Observational equivalence of branching and single-domain CTGP). For every domain b
 
-of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
+and stage σ, the conditional law of transition events and records along b’s main line after σ, given
 
-Poisson-distributed locations, conditionally on causally orderable configurations, together with the
+b’s stage at σ, is the single-domain CTGP law. No record in one domain depends on the state of
 
-obstructions to a fully covariant version and a candidate completion using cosmological time that is
+another.
 
-developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
 
-which the interventions are part of the constraint. Part IX also states the remaining obligations
 
-and possible obstructions precisely, so that each direction can be pursued as a sequence of
+Proof. The first claim follows from Postulate 6(ii) and (iv) and Proposition 17.30, since the main
 
-mathematical results.
+line’s events are sampled by the single-domain kernel. The second follows from Proposition 17.28. □
 
 
 
-----------------------------------------------------------------------------------------------------
+Definition 17.33 (Branching persistence). A system persists through a branching with branching value
 
-Q2. Background
+σ_b if it exists on the shared stage at σ_b. Its version in a successor domain is the system in that
 
-----------------------------------------------------------------------------------------------------
+domain whose configuration is the immediate lawful successor of its configuration on the shared
 
+stage. The versions are numerically distinct from one another, none is a part of a system spanning
 
+domains, and each was the system itself at σ_b; identity holds at a stage (§5.2.3).
 
-Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Proposition 17.34 (Domains and admissible histories). In the discrete model of §Q4, with initial
 
+state Ψ_{σ_0} on the root, the only domain present at σ_0, the map that sends each domain present at
 
-In standard quantum mechanics, states are written relative to an external classical reference frame:
+σ_n to the sequence of transition events along its lineage is a bijection from 𝔅(σ_n) onto ℋ_n
 
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
+(Definition Q4.7).
 
-external frame, and only relations between subsystems are physical. The perspective-neutral
 
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
 
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
+Proof. By induction on n. At σ_0 the root is the only domain, and ℋ_0 contains only the empty
 
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
+history. Suppose the claim holds at σ_n, and let b be the domain present at σ_n with history ω. At
 
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
+the transition to σ_{n+1}, b generates one successor for each k with Pr(k | Ψ_n(ω)) > 0
 
-These states make no reference to any external frame. Choosing a subsystem as reference frame
+(Proposition 17.30): the main-line event continues b, and each other event founds a new domain. The
 
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
+lineage histories of these successors are the sequences ωk, each obtained once, and they are exactly
 
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
+the elements of ℋ_{n+1} that extend ω. Distinct histories have disjoint sets of extensions, so the
 
-reduction map with the inverse of another. This construction reproduces the frame changes of
+map at σ_{n+1} is again a bijection. □
 
-Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
 
-transformations are canonically defined on the invariant sector. Related ideas appear in the
 
-literature on reference frames and superselection (Aharonov & Kaufherr 1984; Bartlett, Rudolph &
+Definition 17.35 (Branch weight). In the setting of Proposition 17.34, the branch weight of a domain
 
-Spekkens 2007) and on relational quantities (Loveridge, Miyadera & Busch 2018).
+b present at σ_n is w(b) = Pr(ω_b | Ψ_{σ_0}), where ω_b is the sequence of transition events along
 
+b’s lineage. For a set A of domains present at σ_n, w(A) = Σ_{b ∈ A} w(b).
 
 
-Two features matter for CTGP. First, frame changes in this framework are not choices of “whose
 
-facts” to consider; they are changes of description of one invariant state, which is the reading
+Proposition 17.36 (Properties of branch weight). In the setting of Proposition 17.34: (i)
 
-CTGP needs. Second, operators that are not invariant under G do not in general map H_{phys} to
+w(𝔅(σ_n)) = 1 for every n. (ii) If b is present at σ_n, the domains present at σ_{n+1} whose
 
-itself, so a law written in absolute, non-relational terms is not well defined on physical states.
+lineages contain b’s stage at σ_n have total weight w(b), and the one among them whose last event is
 
-This constraint does substantive work in §7.4.
+k has weight w(b) Pr(k | Ψ_n(ω_b)). (iii) For every past-tensed proposition φ concerning stages up
 
+to σ_m, the weight of the domains present at σ_n in which φ holds is the same for every n ≥ m and
 
+equals the single-domain CTGP probability that φ holds. (iv) For every set R ⊆ ℋ_n, the weight of
 
-Q2.2 Single-Outcome Dynamics as Quantum Instruments and Jump Processes
+the domains present at σ_n whose lineage histories lie in R equals Pr(R | Ψ_{σ_0}), the probability
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+that single-domain CTGP assigns to R.
 
 
 
-A stochastic quantum dynamics with definite outcomes can be written as a sequence of quantum
+Proof. (iv) follows from Proposition 17.34 and Definition 17.35, and (i) is (iv) with R = ℋ_n. For
 
-instruments (Davies & Lewis 1970; Kraus 1983). An instrument is a family of operators {F_k}, indexed
+(ii), Pr(ω_b k | Ψ_{σ_0}) = Pr(ω_b | Ψ_{σ_0}) Pr(k | Ψ_n(ω_b)), and the probabilities
 
-by outcomes k, satisfying the completeness relation Σ_k F_k† F_k = 1. Given a normalized state ψ,
+Pr(k | Ψ_n(ω_b)) sum to 1 because W is unitary and Σ_k F_k† F_k = 1. For (iii), φ holds in a domain
 
-outcome k occurs with probability ‖F_k ψ‖², and the state is updated to F_k ψ / ‖F_k ψ‖. In
+present at σ_n if and only if it holds in the member of that domain’s lineage present at σ_m
 
-continuous time, the corresponding object is a piecewise-deterministic jump process: the state
+(Propositions 17.22 and 17.26), so the domains in question are the descendants at σ_n of the domains
 
-changes smoothly between random jump times and jumps by normalized jump operators, and its ensemble
+present at σ_m in which φ holds; applying (ii) n − m times shows that their weight equals the weight
 
-average obeys a Lindblad master equation (Lindblad 1976; Gorini, Kossakowski & Sudarshan 1976;
+of the latter, which by (iv) is the single-domain probability of φ. □
 
-Dalibard, Castin & Mølmer 1992; Breuer & Petruccione 2002).
 
 
+Proposition 17.37 (Count and weight in repeated trials). In the setting of Proposition 17.34,
 
-Objective-collapse models have this form. In the GRW model, a spontaneous “hit” multiplies the wave
+suppose that each of the first n transitions admits, in every domain, exactly two events, with
 
-function by a Gaussian of fixed width centered at a random point, with the center drawn according to
+probabilities p and 1 − p, where 0 < p < 1 and p ≠ 1/2. Fix ε with 0 < ε < |p − 1/2|, and let A_n be
 
-the Born rule, and hits occur at the times of a Poisson process. Bell (1987) proposed taking the hit
+the set of domains present at σ_n whose lineages realize the first event in a fraction of the n
 
-events themselves, the “flashes”, as the primitive ontology: the material world consists of the
+transitions that lies within ε of p. Then |A_n| / 2^n → 0, while w(A_n) → 1, as n → ∞.
 
-flashes, and the wave function governs their probabilities. Tumulka (2006) gave a relativistic
 
-version (rGRWf). Allori, Goldstein, Tumulka and Zanghì (2008) analyze the common structure of such
 
-primitive-ontology theories.
+Proof. By Proposition 17.34 the 2^n domains present at σ_n correspond one-to-one with the 2^n event
 
+sequences, so |A_n| / 2^n is the probability, in n independent trials with probability 1/2 each,
 
+that the relative frequency of the first event lies within ε of p. This tends to 0 by the weak law
 
-The instrument picture gives the generative law a precise meaning. One stage-to-stage transition
+of large numbers, since |p − 1/2| > ε. By Proposition 17.36(iv), w(A_n) is the probability of the
 
-applies the deterministic part of the dynamics, then samples an outcome k from the instrument and
+same event in n independent trials with probability p each, which tends to 1 by the same law. □
 
-updates the state. The pair (new state, outcome) is drawn from a probability kernel that depends
 
-only on the current state, which is the form of law required by CTGP’s generability constraint
 
-(Parts I–IV, §12.2): a law fixing transition probabilities P(S_{σ′} | S_σ) without reference to data
-
-on later stages.
-
-
-
-Q2.3 The CTGP Commitments Used Here
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The following CTGP commitments are used below, cited to Parts I–IV. Under Postulate 6 (Parts I–IV,
-
-§5.5), each holds within every branch domain.
-
-
-
-    (C-a) *Ontological primacy of the present (Parts I–IV, Postulate 1).* Only the current stage
-
-    exists: within each branch domain, its present stage; for reality as a whole, the present stages
-
-    of all branch domains at a common value of cosmological time (Parts I–IV, §5.5).
-
-
-
-    (C-b) *Lucretian truthmakers (Parts I–IV, §5.2.1; Definition 17.20).* “At σ′ it was the case
-
-    that φ” is true at σ iff the present world W_σ instantiates the primitive property Had(σ′, φ).
-
-    The accuracy condition requires that W_σ instantiates Had(σ′, φ) iff W_{σ′} ⊨ φ, and past-tensed
-
-    properties, once acquired, are retained (Parts I–IV, Proposition 17.22, No Revision of the
-
-    Past).
-
-
-
-    (C-c) *Non-supervenience.* Past-tensed properties do not supervene on the present’s categorical
-
-    physical configuration: two present states could agree in every categorical respect while
-
-    differing in their pasts (Parts I–IV, §5.2.1).
-
-
-
-    (C-d) *Single-outcome realism (Parts I–IV, §10.1).* At each stage, each measurement has exactly
-
-    one realized macroscopic outcome within each branch domain. Relational interpretations that make
-
-    facts relative to observers are not available to CTGP.
-
-
-
-    (C-e) *Definite generative ordering (Parts I–IV, §6.4).* Of two causally related stages, one
-
-    precedes the other.
-
-
+Proposition 17.38 (Past-tensed properties cannot be copied). Let σ′ < σ_c ≤ σ. For every non-tensed

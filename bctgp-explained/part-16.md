@@ -1,287 +1,301 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 70 (1,796 words)
+Part 16 of 73 (1,796 words)
 
-long as it exists, belongs to the same stage of the present as global time. Both are time, and
+Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
 
-equally valid as time: global time settles which events are co-present, and local time is the time
+non-absolute but physically grounded global 'now.' Different observers need not synchronize their
 
-each system's own physical processes run on. Time itself can be pictured as the length of a chain of
+local frames; they share the cosmological foliation without needing operational access to it.
 
-events ordered by cause and effect: a clock measures the chain its own system's history follows,
 
-cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
 
-which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+[FIGURE: Figure 5]
 
-anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
 
-global time, it sets itself from the local cosmic microwave background temperature and corrects its
+  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
 
-rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+  cosmological time and provide the physical basis for CTGP’s global present.
 
-are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
 
-never signal each other, and their local times don't agree, but they still belong to the same stage
 
-of the present. Think of a computer’s shared system time, with each program showing its own timer —
+9.3.1 Emergent Cosmological Foliation
 
-except that no clock anywhere keeps the present; the universe’s own structure does.
 
 
+A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
 
-9.4.2 Why There Is Always a Present
+preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
 
+identifies the cosmological foliation as an emergent physical structure: the large-scale matter
 
+distribution shapes the spacetime geometry, and the geometry fixes the foliation.
 
-Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
 
-is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
 
-not a synchronization procedure — simply that reality has a current state, which is succeeded by
+The logical chain that establishes this is as follows:
 
-another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
 
-which side of this dispute is the revisionary one. The block universe does not merely add a claim to
 
-ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
 
-ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
 
-assumption, not to motivate the assumption itself.
 
+CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
 
+cosmological foliation as an emergent feature of the geometry that the large-scale matter
 
-The present also need not be postulated as an additional structure laid over spacetime. On this
+distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
 
-framework it is constituted. At any generative stage, every physical system in the universe is in
+physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
 
-transition from its present state to its next. This is CTGP’s ontological premise and is not
+ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
 
-established by general relativity, which describes lawful succession without asserting that later
+physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
 
-states are brought into existence; what follows here is what that premise yields, not a derivation
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
 
-of it. Take the totality of those transitions — one per system, across the whole universe — and that
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
 
-totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+large scales, the CMB rest frame.
 
-privileged; it is the present state of the universe as a whole, comprising the present stages of all
 
-branch domains at one value of cosmological time, all currently being generated. Once the generative
 
-ontology is adopted, the universe-wide present is therefore not an additional structure appended to
+9.4 Cosmological Simultaneity and Relativistic Locality
 
-the physical dynamics; it is constituted by the totality of physically ongoing state transitions.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The posit is the generative ontology itself, not a privileged surface added on top of it. A system
 
-undergoing no change is included on the same terms, its transition being to a qualitatively
 
-identical state (§9.4.1).
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
 
+framework.
 
 
-Two things must be kept apart here, because the constitutive account establishes less than it may
 
-appear to. It establishes that there is a present: the totality of transitions is well defined
+    Local physical present: what an observer experiences at their worldline. This is the
 
-whether or not any observer selects a slicing. It does not by itself establish either that those
+    phenomenological present, dependent on local physical processes and subject to the usual
 
-transitions glue into a single spacelike hypersurface or that the resulting slicing is unique. The
+    relativistic effects of time dilation and gravitational redshift. The local present is the
 
-first is secured elsewhere in the formalism. The Hamiltonian and momentum constraints are precisely
+    observer’s own portion of the ontological present, not a separate present.
 
-the conditions under which local generative transitions are consistent with those in neighboring
 
-regions, so the transitions cohere into a surface rather than fragmenting into unrelated local
 
-advances (§6.7; Appendix A.1). The second is not secured by the transitions at all. The ADM dynamics
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
 
-admit many-fingered time: different choices of lapse and shift foliate the same spacetime
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
 
-differently while describing identical physics. What selects one foliation among these is
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
 
-cosmological time (§6.1), the maximal proper time elapsed since the initial singularity. The
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
 
-constitutive argument therefore answers why there is a cosmic present; cosmological time answers
+    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
 
-which one it is. Presenting either as discharging both burdens would overstate the case.
+    determine the CMB frame and locate themselves within it.
 
 
 
-The scope of the claim should nevertheless be stated precisely, because it is easy to overstate.
+    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
 
-CTGP does not hold that every mathematical solution of the Einstein field equations possesses a
+    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
 
-unique globally privileged present. That would be false: Gödel’s rotating dust solution, Taub-NUT,
 
-and the region of the Kerr interior beyond the Cauchy horizon admit no global Cauchy foliation, and
 
-no time function of the required kind exists on them. The solution space of GR is a space of
+CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
 
-mathematical objects, most of which are not realized. What CTGP holds is that physically realized
+absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
 
-spacetime — the actual history generated in each branch domain — possesses such a present, and that
+local Lorentz invariance while maintaining a physically motivated global generation parameter. The
 
-the solutions lacking one are for that reason not candidate histories.
+resulting “universal tick” is therefore not a universal clock visible identically to every observer
 
+but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
 
+Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
 
-The direction of the argument matters. Under the Causal Reconstruction Principle (§10.3), causal
+it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
 
-ordering is primitive and metric geometry is reconstructed from it; generation is therefore prior to
+local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
 
-spacetime structure rather than a feature added to a spacetime already given. A solution with closed
+the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
 
-timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
+generated and what has not.
 
-sequence of generative stages could produce, since producing it would require an event to be among
 
-the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
 
-drawn around the theory to protect it; it is what the theory says about which geometries can be
+9.4.1 Co-presence, Cosmic Time, and Synchronization
 
-real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
 
-also uses the requirement that each stage suffice for its successors and the ordering by regular
 
-cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
+Co-presence is not a relation added to existence but a consequence of it. Since only the present
 
-requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
+exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
 
-(§13).
+belongs to a single generative stage of reality: the present stages of all branch domains at one
 
+value of cosmological time. This is why CTGP requires a global foliation: existence cannot be frame-
 
+relative, so there must be one fact about which events constitute the present. Cosmological time
 
-This also disposes of a question sometimes raised as though it bore on the matter: whether current
+specifies which surfaces these are (§6.1).
 
-physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
 
-next, and whether such absolute stasis has been shown impossible. Neither has been established, and
 
-neither needs to be. An absence of known examples together with an absence of a proof of
+Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
 
-impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
+presence is equality of σ: two co-present events occur at the same cosmological generation stage
 
-in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
+because they carry the same value of σ. This is not a correlation between two facts but a single
 
-not to be regenerated, and nothing that persists is exempt from generation. An unchanging
+fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
 
-configuration is one whose successively generated states are qualitatively identical, not one
+cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
 
-standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
 
-a describable condition within it.
+time. What does not follow from equality of σ is equality of proper time, which differs between
 
+worldlines under relative motion and differing gravitational conditions; synchronization in any
 
+operational sense, since co-present events may exchange no timing signals and need not be in causal
 
-9.5 Foliation in Strong-Curvature Regimes
+contact; or sameness of rate, since systems undergoing radically different physical processes are
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+generated within the same Σ_σ.
 
 
 
-The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
+The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
 
-and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
+billions of light years away, another person raising an arm. Neither event lies in the other’s past
 
-topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
+light cone; neither can influence the other, and in an expanding universe the two may never enter
 
-undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
+causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
 
-framework:
+two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
 
+than by any observer’s frame. The two movements are unrelated, uncoordinated, and unsynchronized.
 
+What they share is the same cosmological generation parameter σ, and therefore the same generative
 
-Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
+stage — and that equality carries no implication of shared proper time, shared rate, or any
 
-cosmological time. This is the primary intended domain of the framework. It is not confined to
+coordination whatever between them.
 
-regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
 
-surfaces through strong anisotropy and collapsed structure, where only their smoothness fails (§6.1;
 
-§11.4).
+The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
 
+sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
 
+fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
 
-Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
+and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
 
-breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
+maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
 
-boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
+proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
 
-must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
+factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
 
+the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
 
+of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
 
-Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
+other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
 
-or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
+Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
 
-may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
+the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
 
-generative structure applies to the exterior region, and the interior is flagged as a domain
+generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
 
-requiring separate treatment in any future extension.
+privileged one. It claims that the generative ordering is settled by a foliation that neither
 
+observer’s rest frame defines, even though both observers lie on its current slice.
 
 
-CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
 
-CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
+Both facts hold at once, and neither displaces the other. The value co-present events share is
 
-global structure.
+itself a proper time: σ is a monotone relabeling of cosmological time, the maximal proper time
 
+accumulated since the initial singularity. In FLRW cosmologies, cosmological time agrees with the
 
+proper time of comoving observers; beyond FLRW the identification holds only approximately, under
 
-Each option can be substantiated by existing results in GR. For Option (1), the empirical and
+the conditions stated in §11.4. Each co-present system also carries its own proper time, which in
 
-theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
+general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
 
-cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
+and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
 
-generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
+accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
 
-development, would make it a consequence of the dynamics rather than an assumption, although the
+carry non-identical local times simultaneously. More generally, global time and local time are
 
-conjecture has inequivalent formulations that differ in the regularity required of an extension, and
+always co-present. Global time is universal cosmological time; local time is the proper time each
 
-its strongest form, which rules out even extensions with a merely continuous metric, fails for
+system carries; and while a system’s local time continues, every event on its worldline lies on a
 
-perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
+level set of cosmological time and so occurs at that level set’s global time. This introduces no
 
-Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
+second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
 
-CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
+cosmological time and local time are both time and equally valid as time: neither is a lesser or
 
-precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
+conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
 
-in the same sense that thermodynamics restricts its domain to systems with well-defined state
+the cosmic value is the congruence along which it is measured and the fact that its level sets
 
-variables. For Option (2), dual foliation methods developed in mathematical GR suggest that
+foliate the spacetime, not that it is a different sort of thing.
 
-overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
 
-can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
 
-constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
+This is why the matter-frame congruence enters as a realization rather than as a criterion of
 
-spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
+membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
 
-with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
+comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
 
-black holes formed by collapse develop apparent horizons whose exterior regions remain globally
+Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
 
-hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
+parameter; it does not impose a shared clock on the events the parameter orders.
 
-the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
 
-cosmological time; later level sets do not meet them, which is why those level sets are future
 
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
+This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
 
-horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
+change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
 
-every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
+still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Being part of the
+
+advancing present is not conditional on possessing a changing state variable: under Postulate 2, a
+
+persisting system continues through the gapless generation of its successive states. What is
+
+generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+
+(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+
+whose successively generated states are qualitatively identical, not one standing outside the
+
+succession.
+
+
+
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
+
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite

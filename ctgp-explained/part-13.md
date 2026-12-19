@@ -1,239 +1,351 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 64 (1,785 words)
+Part 13 of 66 (1,792 words)
 
-accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
+instead, which always exists in a globally hyperbolic spacetime (Bernal and Sánchez 2003, 2005).
 
-carry non-identical local times simultaneously. More generally, global time and local time are
+Because the field equations are covariant, the development they determine does not depend on the
 
-always co-present. Global time is universal cosmological time; local time is the proper time each
+slicing used to compute it, so this changes nothing about which events are co-present: the level
 
-system carries; and while a system’s local time continues, every event on its worldline lies on a
+sets of τ fix co-presence, and the smooth foliation is a computational device. This concerns
 
-level set of cosmological time and so occurs at that level set’s global time. This introduces no
+computing the development. The stronger claim that the data on a cornered level set by themselves
 
-second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
+determine what comes after it would require an initial-value formulation for nonsmooth
 
-cosmological time and local time are both time and equally valid as time: neither is a lesser or
+hypersurfaces, which the standard theorems do not supply (Proposition 17.2).
 
-conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
 
-the cosmic value is the congruence along which it is measured and the fact that its level sets
 
-foliate the spacetime, not that it is a different sort of thing.
+The ADM Hamiltonian and momentum constraints ensure that the generated data on each new Σ_{σ+Δσ} are
 
+consistent with the field equations. These constraints are not boundary conditions from the future
 
+but internal consistency requirements on the present slice, further supporting the generative
 
-This is why the matter-frame congruence enters as a realization rather than as a criterion of
+interpretation.
 
-membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
 
-comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
 
-Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
+----------------------------------------------------------------------------------------------------
 
-parameter; it does not impose a shared clock on the events the parameter orders.
+9. Action Principle on Generated Domains and Cosmological Foliation
 
+----------------------------------------------------------------------------------------------------
 
 
-This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
 
-change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
+9.1 Action Principle
 
-still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Participation in
+~~~~~~~~~~~~~~~~~~~~
 
-the advancing present is not conditional on possessing a changing state variable: under Postulate 2,
 
-a persisting system continues through the gapless generation of its successive states. What is
 
-generated at each stage is the system’s state, not the system anew: the system is not rebuilt
+The action principle for CTGP restricts integration to the generated domain M(σ). Within this action
 
-(§5.2.2), but neither is it exempt from generation. An unchanging configuration is accordingly one
+principle, the kinematic equation governing σ is obtained as an Euler–Lagrange condition rather than
 
-whose successively generated states are qualitatively identical, not one standing outside the
+stipulated. The CTGP framework is formulated by requiring the physical generative history to satisfy
 
-succession.
+the stationary-action condition δS = 0, where the action is taken to be:
 
 
 
-Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+        S(σ) = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
 
-For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
 
-S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a < b, therefore, no system
 
-accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+where L_{GR} = (R − 2Λ)/(16πG) + L_{matter} is the Einstein–Hilbert Lagrangian density with matter,
 
-moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+λ is a Lagrange multiplier field, f(σ) > 0 is the generation law (f = 1 for the canonical choice
 
-bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
+σ = τ), and √(−g) d⁴x is the invariant volume element. The integration is restricted to M(σ), so no
 
-value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
+future region enters the action. The term λ(∇_μσ ∇^μσ + f(σ)) enforces the norm condition on σ.
 
-time since the initial singularity. The converse does not hold. A worldline that falls into a black
+Variation with respect to the fields yields the constraint and propagation relations below.
 
-hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
 
-proper time and at a finite value of τ, so it meets no later level set, although later level sets
 
-are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
+This action and all subsequent variational results are valid within the emergent geometric regime
 
-end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
+(ρ ≪ ρ_P), where the smooth Lorentzian manifold (M, g_{μν}) is a valid continuum approximation. The
 
-finite, but where cosmological time has no end, τ increases without bound along it, so it meets
+pre-classical regime is addressed in §9.2 and §10.2; the extended action S_{ext}(σ) that models the
 
-every later level set. In both cases local time ends after a finite proper time while cosmological
+crossover via the suppression function α(ρ) is developed in §9.2.
 
-time continues, so an end of local time does not imply an end of cosmological time.
 
 
+Varying S(σ) with respect to λ yields the Euler–Lagrange condition:
 
-Time as the length of a causal chain. Time can be defined as “the length of a chain of events
 
-ordered by causality.” This is a valid working definition of time, compatible with block-universe,
 
-growing-block, and CTGP readings alike, because it states what time measures, not which events of a
+        δS/δλ = 0  ⟹  ∇_μσ ∇^μσ + f(σ) = 0
 
-chain exist. Because “a chain” is generic, the definition covers every chain, and each chain has its
 
-own length; this is why different chains between the same two events can have different times. The
 
-definition applies alike to past, present, and future times, and these readings differ only over
+That is, ∇_μσ ∇^μσ = −f(σ), the norm condition of §6.3, arising here as a necessary condition for
 
-which events of a chain exist: in the block universe, all of them; in the growing block, the past
+stationarity of S(σ). Varying with respect to σ yields the propagation equation
 
-and present ones; in CTGP, the present ones, with earlier events having existed and any later events
+∇_μ(λ∇^μσ) = ½λf′(σ), which transports λ along the generation flow. Varying with respect to g^{μν}
 
-yet to exist. Under CTGP, the present time is the length of the chains that end at present events, a
+recovers G_{μν} = 8πG T_{μν} together with the λ-dependent term of Proposition 17.7, which vanishes
 
-past time is the length a chain had up to an event that occurred, and any future time is the length
+identically for the configuration λ = 0 adopted in §6.9.
 
-a chain will have up to an event yet to be generated.
 
 
+The variational formulation shows how the norm condition enters a standard action principle: it is
 
-Both terms of the definition are standard. A chain is a set of events in which every pair is
+what stationarity with respect to the multiplier requires. It does not by itself explain why σ
 
-causally ordered. In the continuum, a causal curve is such a chain, with every event along it and
+should obey that condition; the reason is geometric, since cosmological time satisfies it (§6.3,
 
-none missing, so the chain is gapless, and its length is the proper time along it: for a causal
+Theorem 17.4). The formal statement is given in Proposition 17.7 (§17).
 
-curve γ(λ) with tangent ẋ^μ = dx^μ/dλ, L(γ) = ∫ √(−g_{μν} ẋ^μ ẋ^ν) dλ, in signature −+++ and units
 
-with c = 1. CTGP is formulated in the continuum, and causal-set models are possible discrete
 
-realizations of it rather than its foundation. In such a realization the same definition is read
+The restriction of the integration domain to M(σ) is the formal expression of the framework’s
 
-discretely: the length of a chain is its number of links, a link being, in the established usage of
+central ontological commitment — not merely a heuristic convenience. In the standard block universe
 
-causal set theory, a causal relation between two elements with no element between them, and on large
+interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
 
-scales the number of links in the longest chain between two elements is proportional to the proper
+treating all events as equally real elements of the variational principle. By explicitly limiting
 
-time between them (Brightwell and Gregory 1991). Proper time is thus the continuum counterpart of
+the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
 
-the link count, and the definition reads the same way in both settings.
+definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
 
+of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
 
+derived from this action are accordingly not constraints on a static block but rules by which each
 
-Local time and cosmological time are both lengths of chains in this sense, and they differ in which
+successor state is generated from the present one. The action expresses this reading; it does not
 
-chain is measured, not in what is measured. A system’s local time between two events on its
+establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
 
-worldline γ is the length of the part of γ between them. The cosmological time of an event p is the
+implements the norm condition and the field equations within a domain that is already specified. It
 
-length of the longest chain ending at p, τ(p) = sup{L(γ) : γ a past-directed causal curve from p}
+does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
 
-(Theorem 17.4). The amounts can differ, but the causal order they give cannot. If q lies in the
+advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
 
-causal future of p, q ∈ J^+(p) with q ≠ p, then τ(p) < τ(q), because cosmological time increases
+the formal representation of the history generated up to the present stage, and the field equations
 
-strictly along every future-directed causal curve, and on any worldline through both events the
+are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
 
-local time at p is less than the local time at q. The amounts are related by L(γ) ≤ d(p, q) ≤ τ(q) −
+not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
 
-τ(p) for every causal curve γ from p to q, where d(p, q) is the length of the longest chain from p
+over which the laws are defined, not their local form. A completed block would serve as the domain
 
-to q. Two systems that separate at p and meet again at q, as in the twin paradox, carry chains of
+for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
 
-different lengths, yet both place p before q, and the cosmological time elapsed between p and q
+formalized in Theorem 17.9 (§17).
 
-bounds both. Along a light ray the length is zero, yet emission precedes absorption and τ increases
 
-from one to the other, so the order holds even where the amount vanishes. Co-presence extends the
 
-ordering to every event. Every event on every worldline lies on some level set of cosmological time,
+9.2 Domain of Validity and the Extended Action
 
-so every event, including every event of local time, belongs with all other events of its level set
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-to one universe-wide instant, whether or not any chain connects them. Spacelike-separated events,
 
-which no chain connects, are ranked neither way by the causal order; cosmological time places them
 
-at a shared instant, where they are co-present, or at different instants, and in neither case does
+The effective action S(σ) of §9.1 is valid within a precisely specified domain: the emergent
 
-it contradict the causal order. Local time cannot contradict it either, since a system’s clock
+geometric regime, where ρ ≪ ρ_P (the Planck density), and the smooth Lorentzian manifold (M, g_{μν})
 
-orders only events on its own worldline. The causal order of events is therefore the same whether
+is a valid continuum approximation. Outside this domain — specifically in the pre-geometric regime
 
-read from cosmological time or from local time.
+where ρ ∼ ρ_P — the continuum integral, the metric volume element √(−g) d⁴x, and the Ricci scalar R
 
+are themselves emergent structures that cannot be taken as primitive inputs to the variational
 
+principle. The two regimes and their respective formal machinery are distinguished as follows:
 
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 
-agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
+• Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
 
-to the same generative stage of reality, the same instant in the present's continuous unfolding. The
+  causal ordering is the operative structure.
 
-dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
 
-produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
+  applies.
 
-Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
 
-local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
 
-tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
+The transition between regimes is not a discontinuity but a crossover parameterized by the
 
-end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
 
-time are always co-present: global time is universal cosmological time, and any local time, for as
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
 
-long as it exists, belongs to the same stage of the present as global time. Both are time, and
 
-equally valid as time: global time settles which events are co-present, and local time is the time
 
-each system's own physical processes run on. Time itself can be pictured as the length of a chain of
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
 
-events ordered by cause and effect: a clock measures the chain its own system's history follows,
 
-cosmic time measures the longest chain reaching back to the beginning, and the two always agree on
 
-which of two causally connected events comes first. Clocks aren't tied to either one. A clock built
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
 
-anywhere can be designed to track local time, global time, or both, wherever it is located: to track
 
-global time, it sets itself from the local cosmic microwave background temperature and corrects its
 
-rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
 
-are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
 
-never signal each other, and their local times don't agree, but they still belong to the same stage
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
 
-of the present. Think of a computer’s shared system time, with each program showing its own timer —
+active across both regimes — it is never suppressed, because it is the structure from which the
 
-except that no clock anywhere keeps the present; the universe’s own structure does.
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
 
+gives a smooth crossover centered at ρ = ρ_P.
 
 
-9.4.2 Why There Is Always a Present
 
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
 
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
 
-Stated without formalism, CTGP’s core claim is one that ordinary experience already assumes: there
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
 
-is a way things currently are. Not a privileged coordinate system, not a universal clock reading,
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
+
+primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
+
+approximation holds. The extended action therefore serves a specific formal function: it models the
+
+crossover continuously rather than imposing a sharp regime boundary, and it identifies α(ρ) as the
+
+natural emergence function for GR within the CTGP framework. S_{ext}(σ) is the candidate effective
+
+action for the crossover regime; its pre-geometric limit is not fully specified by the continuum
+
+formalism alone, and remains subject to the Scope of the Research Program principle of §10.4.
+
+
+
+9.3 Cosmological Foliation and the CMB Frame
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In homogeneous, isotropic cosmology, the FLRW metric provides a preferred foliation by cosmic time
+
+t:
+
+
+
+        ds² = −dt² + a(t)² dΩ_k²
+
+
+
+This does not violate local Lorentz invariance; rather, it reflects a physical symmetry of our
+
+universe's matter distribution. The CMB frame singles out a preferred rest frame not as a kinematic
+
+artifact but as a physical fact about the distribution of matter and energy. CTGP's global present
+
+Σ_σ is defined by cosmological time, and on large scales it coincides with this frame, providing a
+
+non-absolute but physically grounded global 'now.' Different observers need not synchronize their
+
+local frames; they share the cosmological foliation without needing operational access to it.
+
+
+
+[FIGURE: Figure 5]
+
+  Figure 5. FLRW foliation: surfaces of constant cosmic time t, with comoving worldlines diverging
+
+  as the scale factor a(t) grows. The comoving worldlines are the maximizing geodesics that define
+
+  cosmological time and provide the physical basis for CTGP’s global present.
+
+
+
+9.3.1 Emergent Cosmological Foliation
+
+
+
+A clarification bears on one of the most persistent objections: the charge that CTGP introduces a
+
+preferred frame. The correct response is that CTGP does not introduce a preferred frame — it
+
+identifies the cosmological foliation as an emergent physical structure: the large-scale matter
+
+distribution shapes the spacetime geometry, and the geometry fixes the foliation.
+
+
+
+The logical chain that establishes this is as follows:
+
+
+
+        Einstein equations are foliation-neutral → the actual matter distribution fixes the metric → the metric fixes cosmological time τ → on large scales, the level sets of τ coincide with the CMB rest frame
+
+
+
+CTGP does not use the cosmological foliation as an external input. Rather, CTGP identifies the
+
+cosmological foliation as an emergent feature of the geometry that the large-scale matter
+
+distribution produces. This framing aligns CTGP with spontaneous symmetry breaking, a mechanism
+
+physicists already accept throughout physics: a rotationally symmetric Lagrangian can produce a
+
+ground state that breaks rotational symmetry, with the symmetry-breaking direction selected by the
+
+physical configuration rather than by the Lagrangian itself. The CMB rest frame is precisely
+
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
+
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
+
+large scales, the CMB rest frame.
+
+
+
+9.4 Cosmological Simultaneity and Relativistic Locality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
+
+framework.
+
+
+
+    Local physical present: what an observer experiences at their worldline. This is the
+
+    phenomenological present, dependent on local physical processes and subject to the usual
+
+    relativistic effects of time dilation and gravitational redshift. The local present is the
+
+    observer’s own portion of the ontological present, not a separate present.
+
+
+
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
+
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
+
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
+
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This

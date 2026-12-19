@@ -1,6 +1,16 @@
 # Info
 
-Part 04 of 24 (1,798 words)
+Part 04 of 25 (1,799 words)
+
+simulation-universe exclusively through API interactions, which constitute both their sole
+
+functionality and their complete range of experiences. So, the simulation-universe program features
+
+avatars that visually appear as simulation-people on screen. These avatars are integrated components
+
+of the simulation-universe program itself. The system includes ai programs that function as
+
+artificial thinking existences, each controlling a single avatar by interacting with the simulation-
 
 universe program through an Application Programming Interface (API). These ai programs are
 
@@ -668,9 +678,7 @@ Necessary:
 
 
 
-“A scientist said it” ≠ science “Evidence supports it, others replicated it, it survived scrutiny” =
-
-science
+“A scientist said it” ≠ science “Evidence supports it, others replicated it, it survived scrutiny” = science
 
 
 
@@ -787,21 +795,3 @@ This is biological pattern-learning — essentially the organic equivalent of si
 • Microphones: detect sound and vibration.
 
 • Infrared sensors: detect heat and body motion.
-
-• Radar / lidar / sonar: detect distance, speed, and shape via wave reflection.
-
-• Spectrometers / gas sensors: detect chemical and scent signatures.
-
-• Magnetometers / EM sensors: detect electric or magnetic field changes.
-
-
-
-1. Data integration & signature mapping
-
-
-
-Machines record and analyze raw signals to extract unique “signature profiles.” Examples:
-
-
-
-• Facial recognition → visual pattern signature.

@@ -1,349 +1,527 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 55 of 64 (1,794 words)
+Part 55 of 66 (1,792 words)
 
-These three stages together produce the physical conditions under which determinate experiential
+Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
 
-states are possible. CTGP does not claim that classicalization provides an account of why there is
-
-experience at all (the 'hard problem' in Chalmers's sense) but that it identifies the physical
-
-architecture necessary for the qualia-capable processes that CTGP posits.
+    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
 
 
 
-D.3 Necessary Conditions for Qualia on Σσ
+Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
+
+
+
+Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
+
+    Modern Physics, 83, 11–31.
+
+
+
+Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
+
+
+
+Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
+
+    symmetries and the paradox of the third particle. Quantum, 5, 530.
+
+
+
+Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
+
+    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
+
+    Relativistic Astrophysics (pp. 211–314). World Scientific.
+
+
+
+Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
+
+
+
+Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
+
+    Mathematical Physics, 48, 119–130.
+
+
+
+Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
+
+    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
+
+
+
+Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
+
+    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
+
+
+
+Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
+
+
+
+Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
+
+
+
+Merricks, T. (2007). Truth and Ontology. Oxford University Press.
+
+
+
+Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
+
+
+
+Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
+
+
+
+Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
+
+    observables. Physical Review D, 27(12), 2885–2892.
+
+
+
+Palin, J. R., Jr. (2026). A Signal-Based Epistemology. Preprint, PhilArchive.
+
+
+
+Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
+
+    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
+
+
+
+Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
+
+    localization. Physical Review A, 39, 2277–2289.
+
+
+
+Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
+
+
+
+Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
+
+    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
+
+
+
+Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
+
+    Astronomy & Astrophysics, 641, A1.
+
+
+
+Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
+
+    Astrophysics, 641, A6.
+
+
+
+Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
+
+    Astronomy & Astrophysics, 641, A7.
+
+
+
+Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
+
+    quantum field theory. Physical Review D, 105, 065003.
+
+
+
+Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
+
+    Aristotelian Society, 113, 321–363.
+
+
+
+Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
+
+
+
+Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
+
+    Communications, 6, 7913.
+
+
+
+Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
+
+
+
+Rickles, D. (2016). Philosophy of Physics. Polity Press.
+
+
+
+Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
+
+    Physical Review D, 61, 024002.
+
+
+
+Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
+
+    Astronomical Journal, 116, 1009–1038.
+
+
+
+Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
+
+    relativity. Philosophy of Science, 33(4), 341–344.
+
+
+
+Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
+
+
+
+Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.
+
+
+
+Savitt, S. F. (2009). The transient nows. In W. C. Myrvold & J. Christian (Eds.), Quantum Reality,
+
+    Relativistic Causality, and Closing the Epistemic Circle. Springer.
+
+
+
+Schwinger, J. (1948). Quantum electrodynamics. I. A covariant formulation. Physical Review, 74,
+
+    1439–1461.
+
+
+
+Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford University Press.
+
+
+
+Skow, B. (2015). Objective Becoming. Oxford University Press.
+
+
+
+Smolin, L. (2013). Time Reborn. Houghton Mifflin Harcourt.
+
+
+
+Sorkin, R. D. (1993). Impossible measurements on quantum fields. In B. L. Hu & T. A. Jacobson
+
+    (Eds.), Directions in General Relativity, Vol. 2 (pp. 293–305). Cambridge University Press.
+
+
+
+Sorkin, R. D. (2003). Causal sets: Discrete gravity. In Lectures on Quantum Gravity (pp. 305–327).
+
+    Springer.
+
+
+
+Stein, H. (1991). On relativity theory and openness of the future. Philosophy of Science, 58(2),
+
+    147–167.
+
+
+
+Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous
+
+    alloys. Philosophical Transactions of the Royal Society A, 240(826), 599–642.
+
+
+
+Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
+
+
+
+Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
+
+    fields. Progress of Theoretical Physics, 1, 27–42.
+
+
+
+Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
+
+    Bulletin, 215, 216–242.
+
+
+
+Tooley, M. (1988). In defense of the existence of states of motion. Philosophical Topics, 16(1),
+
+    225–254.
+
+
+
+Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
+
+    Statistical Physics, 125, 821–840.
+
+
+
+Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
+
+    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
+
+
+
+Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
+
+    Physical Review Letters, 133, 080201.
+
+
+
+Wald, R. M. (1984). General Relativity. University of Chicago Press.
+
+
+
+Wald, R. M. (1994). Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics.
+
+    University of Chicago Press.
+
+
+
+Wallace, D. (2012). The Emergent Multiverse. Oxford University Press.
+
+
+
+Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in
+
+    Relativity, 17, 4.
+
+
+
+Wiseman, H. M., & Milburn, G. J. (2010). Quantum Measurement and Control. Cambridge University
+
+    Press.
+
+
+
+Wootters, W. K., & Zurek, W. H. (1982). A single quantum cannot be cloned. Nature, 299, 802–803.
+
+
+
+Zimmerman, D. W. (2011). Presentism and the space-time manifold. In C. Callender (Ed.), The Oxford
+
+    Handbook of Philosophy of Time (pp. 163–244). Oxford University Press.
+
+
+
+Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. Reviews of
+
+    Modern Physics, 75, 715–775.
+
+
+
+Zurek, W. H. (2009). Quantum Darwinism. Nature Physics, 5, 181–188.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix A. ADM Dynamics and σ-Reparameterization (Derivations)
+
+----------------------------------------------------------------------------------------------------
+
+
+
+This appendix collects standard ADM equations and shows how CTGP's growth parameter σ can be used to
+
+reparameterize the dynamics. The presentation follows standard canonical GR notation and then adds
+
+CTGP's σ-change of variables.
+
+
+
+A.1 ADM Variables and Constraints
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        g_{μν} → (h_{ij}, N, N^i);  K_{ij} = (1/(2N))(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
+
+Hamiltonian constraint:
+
+
+
+        H = R^{(3)} + K² − K_{ij}K^{ij} − 16πG ρ = 0
+
+
+
+Momentum constraint:
+
+
+
+        H_i = ∇_j (K^j_i − δ^j_i K) − 8πG j_i = 0
+
+
+
+A.2 Dynamical Equations
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        ∂_t h_{ij} = 2N K_{ij} + ∇_i N_j + ∇_j N_i
+
+
+
+        ∂_t K_{ij} = −∇_i ∇_j N + N( R^{(3)}_{ij} + K K_{ij} − 2K_{ik}K^k_j ) + (shift and matter terms)
+
+
+
+A.3 Cosmological Time and Its Relabelings
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-CTGP proposes the following as necessary (not sufficient) conditions for a physical process to be a
+The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
 
-vehicle of qualia:
+induced data satisfy the ADM constraints and fix their successors under the Einstein equations. This
 
+appendix records the explicit form of the generation parameter in cosmological settings.
 
 
-• Robust classical dynamics: the process must be sufficiently decohered that quantum interference is
 
-  negligible at the relevant scale.
+In FLRW with a big-bang singularity, cosmological time is cosmic time: τ = t. A relabeling σ = F(t)
 
-• Organized integration: the process must integrate information across multiple degrees of freedom
+with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity,
 
-  in an organized, non-random way. (This condition is related to but not identical to IIT's phi; see
+σ = t.
 
-  below.)
 
-• Causal continuity: the process must be embedded in a continuous causal chain connecting it to past
 
-  states within M(σ). Isolated, causally disconnected events are not qualia-capable on this account.
+A.3.1 Well-Definedness, Dimensions, and Reparameterization of σ
 
-• Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-  not the structure that a description or simulation represents. This condition excludes represented
 
-  structure as a locus of experience; it does not by itself exclude any physical system, including
 
-  the physical system carrying out a simulation. See §D.4.
+Three properties of the generation parameter are relied upon elsewhere and are stated explicitly
 
+here. The first is well-definedness. Cosmological time is defined as a supremum over all past-
 
+directed causal curves, not by integration along a chosen congruence, so no path-independence
 
-D.4 Domain-Relative Instantiation Criterion
+condition is required: τ(p) is well defined whenever it is finite. Its level sets are future Cauchy
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+surfaces when τ is regular (Theorem 17.4). A rotating cosmology such as Gödel’s dust solution admits
 
+no regular cosmological time, consistent with the global hyperbolicity requirement of §6.1.
 
 
-D.4.1 Operational Clarification of the Physically Instantiated Criterion
 
+The second is dimension. For the canonical choice σ = τ, σ carries dimensions of time; for other
 
+relabelings, its dimensions are those of F. The two are related monotonically, induce the same
 
-The physically instantiated criterion should not be interpreted as a presently established empirical
+foliation, and differ only in normalization and units. Statements that σ “corresponds to”
 
-discriminator between conscious and non-conscious systems. Rather, it functions as a research
+cosmological proper time are to be read in this sense.
 
-hypothesis concerning the relationship between phenomenal experience and physical realization.
 
 
+The third is reparameterization. Any strictly increasing F yields an equally admissible parameter,
 
-Formally, CTGP distinguishes three claims:
+so σ is fixed only up to monotonic relabeling. This is harmless for every claim the framework makes,
 
+because those claims depend on the level sets of σ and the direction of ∇_μσ, both of which are
 
+relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carries no physical content.
 
-    (1) Structural Equivalence Claim: Two systems may exhibit identical input-output behavior and
 
-    implement isomorphic computational structures.
 
+For reference, the chain from geometry to foliation is as follows: g_{μν} → causal structure → τ,
 
+the maximal elapsed proper time, defined without choice → Σ_τ, future Cauchy surfaces when τ is
 
-    (2) Instantiation Claim: Structural equivalence alone does not guarantee identity of physically
+regular → σ = F(τ), a labeling convention. The matter congruence enters only as a consequence: in
 
-    realized causal dynamics.
+cosmology, the maximizing geodesics are the comoving worldlines.
 
 
 
-    (3) Phenomenal Dependence Claim: If phenomenal experience depends in part upon intrinsic
+A.4 ADM Equations Parameterized by σ
 
-    physical properties rather than solely upon abstract functional organization, then structurally
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    equivalent systems may differ phenomenally despite computational equivalence.
 
 
+Substituting ∂_t = F′ ∂_σ into the ADM equations, with the lapse normalized to cosmic time:
 
-CTGP does not presently provide an experimentally validated criterion capable of determining whether
 
-a given substrate possesses the intrinsic properties relevant to phenomenal experience. The
 
-framework therefore treats the physically instantiated criterion as a philosophical hypothesis that
+        ∂_σ h_{ij} = (2N/F′) K_{ij} + (1/F′)(∇_i N_j + ∇_j N_i)
 
-motivates empirical investigation rather than as a demonstrated result.
 
 
+        ∂_σ K_{ij} = (1/F′)(standard ADM right-hand side)
 
-Accordingly, CTGP does not claim that digital simulations are known to lack qualia. It claims only
 
-that functional equivalence by itself is insufficient to establish phenomenal equivalence. Whether
 
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
+A.5 Expansion Scalar and Raychaudhuri Calibration
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-D.4.2 Representation and Instantiation
 
+Let u^μ be the timelike unit vector field aligned with the matter congruence. The expansion scalar
 
+θ = ∇_μu^μ satisfies θ = d(ln √h)/dτ, measuring the fractional rate of local volume change of the
 
-One of CTGP's most distinctive commitments is the domain-relative instantiation criterion. It claims
+foliation along the congruence. Its rate of change is governed by the Raychaudhuri equation:
 
-that representing a process is not the same as instantiating it, and that this distinction matters
 
-for qualia.
 
+        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} + ω_{μν}ω^{μν} - R_{μν}u^μu^ν + ∇_μa^μ
 
 
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
 
-input–output behavior, but the simulation's states are symbolic representations of a process rather
+In the irrotational, geodesic cosmological limit (ω_{μν} = 0, a^μ = 0) this reduces to:
 
-than the process itself. CTGP suggests that qualia depend on the actual physical instantiation of
 
-processes at Σ_σ—physical dynamics actively unfolding in the present—rather than on the manipulation
 
-of representations. This view leaves open whether some digital or other substrates might instantiate
+        dθ/dτ = -(1/3)θ² - σ_{μν}σ^{μν} - R_{μν}u^μu^ν
 
-the relevant dynamics; it cautions only that functional equivalence alone does not guarantee that
 
-the requisite physical processes are present.
 
+CTGP uses this result to interpret geometric growth in terms of foliation expansion rather than as a
 
+derivative dM/dσ of the generated domain treated as a scalar quantity. The expansion scalar θ
 
-This criterion grounds CTGP's cautious stance on strong functionalism. While functional organization
+provides the GR-native local measure of how the present hypersurface is extending relative to
 
-may be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
+neighboring hypersurfaces: θ > 0 in expanding cosmologies, θ < 0 in collapsing regimes. Via the
 
-could matter. CTGP's domain-relative instantiation criterion is a philosophical elaboration of the
+Einstein equations, the R_{μν}u^μu^ν term links the change of θ directly to the matter content
 
-Representation–Instantiation Distinction and does not modify any equation of the core framework. It
+through the Ricci curvature, grounding CTGP’s growth picture in standard relativistic dynamics.
 
-emphasizes that the framework's claims about mind are metaphysical extensions of its temporal
 
-ontology, not empirically settled facts.
 
+----------------------------------------------------------------------------------------------------
 
+Appendix B. Causal Structure Theorems and Their Application to CTGP
 
-The physically instantiated criterion is a philosophical extension of CTGP’s ontology, not part of
+----------------------------------------------------------------------------------------------------
 
-its physical foundation: the generation rate depends only on cosmic epoch (§11), and nothing in the
 
-core framework makes temporal progression depend on any further property of physical systems. The
 
-physical framework of CTGP is therefore logically independent of the criterion; this appendix
+B.1 Global Hyperbolicity and Causal Order
 
-explores one philosophical extension consistent with the ontology but not required for its physical
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-validity.
 
 
+A spacetime (M, g) is globally hyperbolic if it admits a Cauchy hypersurface — a spacelike surface
 
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
+intersected exactly once by every inextendible causal curve. This property is widely believed to
 
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
+hold for our universe on cosmological scales (Hawking and Ellis 1973).
 
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
 
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
-
-structure itself: actual causal events are generated sequentially, each inheriting the full
-
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
-
-discreteness: a finite state machine manipulates representations of structure according to rules,
-
-without thereby instantiating the intrinsic properties of the system it represents. Whether the
-
-computing hardware has experiential properties of its own is a separate question this criterion
-
-leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
-
-such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
-
-so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
-
-system lacking those capacities could not have psychological pain, whatever it computes or
-
-represents. Having them would be necessary but not sufficient, and whether any artificial system has
-
-them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
-
-a genuine event with intrinsic physical properties; a bit in a register is a representation of such
-
-an event. The distinction is not between fine-grained and coarse-grained physics but between
-
-instantiation and representation. Russellian monism makes this precise: physical processes have both
-
-structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
-
-which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
-
-follows is a claim about level of description rather than about substrate: the represented structure
-
-— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
-
-not a locus of experience. This leaves entirely open what the physical system carrying out the
-
-computation may instantiate on its own account, which is a question about that system's intrinsic
-
-properties and is not settled by the fact that the system is being used to represent something else.
-
-This argument does not require physics to be continuous; it requires only that computation be
-
-representational, which is constitutive of what computation is.
-
-
-
-This distinction can be stated formally as the Representation–Instantiation Distinction.
-
-Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
-
-symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
-
-dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
-
-is that computation manipulates representations of states, while physical dynamics generate actual
-
-states. A computation is therefore a mapping between symbolic states that represents a physical
-
-process; a physical process instantiates that process. The corollary is familiar at the macroscopic
-
-level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
-
-the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
-
-intrinsic causal dynamics of the brain it represents, because the simulation operates on
-
-representations of those dynamics rather than on the dynamics themselves. The claim is that the
-
-simulated brain is not a second locus of experience; it is not a claim about whether the simulating
-
-machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
-
-stipulation but a direct application of the Representation–Instantiation Distinction to the case of
-
-qualia—grounded in the philosophy of computation, not merely asserted.
-
-
-
-Clarification of Intrinsic Physical Properties. The distinction between digital representation and
-
-ontological physical process requires clarification. CTGP’s physically instantiated criterion does
-
-not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
-
-quantum gravity). Rather, the claim concerns the difference between representation and
-
-instantiation.
-
-
-
-A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
-
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
-
-properties determined by its participation in causal interactions. These properties are not merely
-
-structural relations but include the local physical character of the event itself.
-
-
-
-This position aligns with Russellian monism, which holds that physics describes relational structure
-
-while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
-
-following ontological claim: physical events possess intrinsic properties that ground both causal
-
-powers and qualitative character. Physics describes the structural relations between these events,
-
-while the intrinsic properties provide the ontological substrate of experience.
-
-
-
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
-
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
-
-functionally — by what a system does — and is therefore settled by functional duplication.
-
-Qualitative character is not specified functionally, and no argument from task performance
-
-establishes it. A system may satisfy the first set of conditions completely while the second remains
-
-an open question.
-
-
-
-The argument against strong functionalism does not depend on the representation/instantiation
-
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
-
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
-
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
-
-substrate of either system, and it is unaffected by any question about what a simulating machine
-
-instantiates.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties
-
-of the processes it represents. This claim is metaphysical rather than empirical, but it functions
-
-analogously to other ontological commitments in physics (e.g., the existence of spacetime events or
-
-quantum states).
-
-
-
-Three further claims should be kept apart here. The first is what the criterion denies: a system
-
-that represents another system's experience does not thereby have that experience. Experience is
-
-here understood to involve subject-relative registration — there being someone for whom the content
-
-occurs — and a representation of a subject does not constitute one. This is a clarification of terms
-
-rather than a theory of consciousness, and nothing in it turns on whether experienced content is
-
-also available for report, attention, or behavioral control. The denial concerns representation
-
-only, and carries no implication about what the representing system may undergo on its own account.
-
-The second concerns range: a conscious existence can only be aware of what can reach it, and what
-
-can reach it is fixed by the classes of signal exchange its substrate, architecture, and interfaces

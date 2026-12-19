@@ -1,261 +1,291 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 49 of 70 (1,794 words)
+Part 49 of 73 (1,789 words)
 
-    the centers in each successive slab of cosmological time are drawn from that slab alone. The
+a Borel set D ⊆ M of finite four-volume, an intensity λ > 0, a width σ > 0, and a smearing rule
 
-    process is generated forward along cosmological time from the present field state and the
+x ↦ h_x that assigns to each x ∈ D a real test function whose compact support O_x contains x,
 
-    realized events, with no future input. This is forward generation of the mathematical
+continuously in the topology of test functions. The collapse centers form a Poisson point process Ξ
 
-    description; it is not a fully local dynamical implementation, because the support of h_x
+on D with intensity measure λ dVol_g: the numbers of centers in disjoint Borel sets are independent
 
-    extends to T(x) + τ.
+Poisson variables whose means are λ times the four-volumes of the sets (Last & Penrose 2017). A
 
+realized configuration ξ = {x_1, …, x_n} is admissible if the regions O_{x_1}, …, O_{x_n} are
 
+causally orderable in the sense of Definition 13.8. At each center of an admissible configuration a
 
-    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
+Gaussian collapse of φ(h_{x_i}) with width σ occurs (Proposition 13.12), in any order compatible
 
-    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
+with the causal order of the regions. The realized history is the finite marked configuration
 
-    about the comoving worldline through x. In the flat local model with rotation-invariant
+{(x_i, y_i)} of centers and outcomes.
 
-    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
 
-    vector at rest in the cosmic frame. This is a property of field expectation values and a
 
-    theoretical prediction of the free-field model, not by itself a measurable signature (see the
+The location of each collapse is fixed by the law, independently of the field state; only its
 
-    discussion of measurable signatures below). The order that the rule assigns to law collapses
+outcome is drawn by the Born rule. A separate hit probability is unnecessary, since thinning a
 
-    among themselves, by contrast, affects only the joint law of their outcomes: their unread
+Poisson process independently with probability p yields a Poisson process of intensity pλ.
 
-    channels commute, so reordering law collapses among themselves, without changing their positions
 
-    relative to other operations, leaves every unconditioned statistic of those other operations
 
-    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
+Theorem 13.21 (Poisson collapse networks: what holds exactly). The construction of Definition 13.20
 
-    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological
+defines a normalized collapse dynamics conditionally on the admissible sector 𝒜. It does not define
 
-    time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames
+the dynamics on inadmissible configurations, so it is not an unconditional collapse law on the full
 
-    would order them differently, so the ordering rule produces cosmic-frame-dependent correlations
+Poisson configuration space. Within that scope:
 
-    among collapse outcomes.
 
 
+    (a) *Conditional foliation independence.* For every admissible configuration ξ, the joint law
 
-    (f) *Infinite histories when past regions are finite.* Suppose that every past region D_t = { p
+    Q_ξ of the outcomes is the same for every linear extension of the causal order of its regions,
 
-    : t_0 < T(p) ≤ t } has finite four-volume, as in spatially closed FLRW spacetimes; every level
+    and it depends measurably on ξ.
 
-    set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and
 
-    no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is
 
-    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique
+    (b) *Averaging over locations.* On the event 𝒜 of admissible configurations, the joint law of
 
-    probability measure on the corresponding histories of marked centers, finite or infinite, whose
+    centers and outcomes, Π(dξ) Q_ξ(dy) with Π the law of Ξ, is foliation independent, and so is the
 
-    marginal on the centers and outcomes in each D_t is the law of part (a) for the domain D_t. This
+    law conditioned on 𝒜. Because the centers are drawn independently of the field, conditioning on
 
-    projective consistency holds for the nested past regions D_t. It does not hold for an arbitrary
+    𝒜 does not bias the outcomes: given an admissible ξ, they have the Born-rule law Q_ξ.
 
-    subdomain D of finite four-volume: collapses outside D that precede some of those in D change
 
-    the state before them, so the marginal of the global law on D differs in general from the law of
 
-    part (a) for D, which applies only the collapses in D. If these regions have infinite four-
+    (c) *Conditional no-signaling.* For an admissible ξ and any set Y of its collapses, the
 
-    volume, as in spatially infinite FLRW spacetimes, every slab of cosmological time contains
+    unconditioned joint law of the outcomes in Y is unchanged by any operation j whose Kraus
 
-    infinitely many centers almost surely, so its collapses cannot be applied one after another in
+    operators commute with every W(g), g in the span of the h_y with y ∈ Y. This holds in particular
 
-    order of T, and the existence of a global process is open.
+    for every Weyl-diagonal operation localized in a region causally separated from all the regions
 
+    O_y, y ∈ Y.
 
 
-Proof. (a) A finite sequence of normalized instruments composes to a normalized instrument. (b)
 
-Lemma 13.26 and Theorem 13.21(a). (c) Theorem 13.17 with Corollary 13.18; the conditions of the
+    (d) *Covariance of the law.* Let ψ be a time-orientation-preserving isometry of (M, g) with
 
-theorem do not depend on how the order of the operations was chosen. (d) For a free field on a
+    ψ(D) = D, and suppose the smearing rule is ψ-covariant, h_{ψ(x)} = h_x ∘ ψ^{−1}. Then
 
-globally hyperbolic spacetime, φ(h) = ∫_Σ ((Eh) ∇_{nφ} − φ ∇_n(Eh)) dΣ for every Cauchy surface Σ,
+    transforming the field state by ψ transforms the joint law of centers and outcomes by ψ. This is
 
-up to a sign fixed by the convention for E (Wald 1994), and the level sets of T are Cauchy surfaces
+    covariance of the law. A realized configuration is not ψ-invariant.
 
-by assumption. The statement about the centers is Theorem 13.21(e). (e) Proposition 13.16(c) and
 
-(d), the rotational symmetry of h_x, and Campbell’s formula give the energy–momentum. The unread
 
-channels commute because each multiplies every Weyl operator by a number, so their duals commute on
+    (e) *Incremental sampling of the locations.* For disjoint Borel sets D_1, D_2 ⊆ D, the
 
-the Weyl operators and, being normal, on the von Neumann algebra those operators generate, which
+    configurations Ξ ∩ D_1 and Ξ ∩ D_2 are independent, so the centers in each newly generated
 
-contains every observable of the field. The order dependence of the joint outcome law is Proposition
+    region can be drawn from that region alone, without reference to later regions. This concerns
 
-13.23. (f) Since Vol_g(D_t) is finite, the Poisson count in D_t is finite almost surely, and since
+    the locations only. It does not show that the quantum-state updates can be carried out
 
-level sets have four-volume zero, ties in T have probability zero. Given the past, the next center
+    generatively along a succession of cosmic-time presents, particularly when collapse regions
 
-is the first Poisson point above the current value of T, by the complete independence of the Poisson
+    straddle the level sets. That is a separate obligation, (E5) of §13.5, which §13.11 meets for
 
-process, or there is no further center, an outcome of probability exp(−λ v(t′)) at the current value
+    one candidate ordering rule.
 
-t′, where v(t′) is the four-volume of the part of the region of centers with T > t′; this
 
-probability is positive when v(t′) is finite. Including that terminal state, both the kernel for the
 
-next center and the Born-rule kernel for the next outcome are measurable on standard Borel spaces,
+Proof. (a) For a fixed admissible ξ, Theorem 13.13 applies, with the Gaussian collapses of
 
-and the Ionescu-Tulcea theorem gives a unique measure on histories with these kernels. Its marginal
+Proposition 13.12 as its Weyl-diagonal operations. In the GNS representation of a quasi-free state,
 
-on D_t is the law of part (a) for D_t, because every collapse in D_t precedes every collapse outside
+h ↦ W(h) is strongly continuous, so the Kraus operators, and with them the history probabilities,
 
-it, and the later collapses, with their outcomes summed over, are trace-preserving. For an arbitrary
+depend continuously on the centers. (b) Integrate (a) against Π over 𝒜. The conditional law of the
 
-subdomain this argument fails at its first step, since collapses outside the subdomain can precede
+outcomes given ξ is Q_ξ, because Ξ is independent of the field. (c) Apply Theorem 13.17 with 𝔐 the
 
-collapses inside it. A Poisson process of infinite intensity measure on a slab has infinitely many
+von Neumann algebra generated by the W(g), g in the span of { h_y : y ∈ Y }. Condition (i) holds
 
-points there almost surely. □
+because the Kraus operators of the target collapses lie in 𝔐, (ii) holds by Corollary 13.18, and
 
+(iii) holds by the commutation assumption. (d) An isometry preserves dVol_g, so by the mapping
 
+theorem for Poisson processes ψ(Ξ) has the law of Ξ. The free-field dynamics is covariant: the map
 
-In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
+W(f) ↦ W(f ∘ ψ^{−1}) preserves the Weyl relations, because E is invariant under isometries, and it
 
-is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
+carries the collapse at x to the collapse at ψ(x). (e) This is the complete independence property of
 
-Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
+Poisson processes. □
 
-law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
 
-the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
 
-unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated
+Theorem 13.21 settles the conditional question. Two questions remain: whether admissible
 
-from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
+configurations are typical, and whether the smearing rule can be chosen covariantly. The answer to
 
-shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
+both is negative, in a precise sense.
 
-rule produces no signaling for the specified interventions. The Lüders control shows that this
 
-conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
 
-channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
+Proposition 13.22 (Orderability fails in large volume). Suppose D contains N pairwise disjoint Borel
 
-although the joint laws of their outcomes differ.
+cells C_1, …, C_N, each of four-volume at least v, such that O_x ∩ O_{x′} ≠ ∅ whenever x and x′ lie
 
+in a common cell. Then
 
 
-Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
 
-present Cauchy data, not physical causal locality. A smeared free-field observable can always be
+        Pr(Ξ is admissible) ≤ [e^{−λv} (1 + λv)]^N.
 
-rewritten through the causal propagator as an observable on a single Cauchy surface, but the
 
-collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time T(x) +
 
-τ, so its physical localization is extended in time, and a fully local dynamical implementation of
+In Minkowski space, if every h_x is a translate of one test function whose support has nonempty
 
-the center-time rule, for instance through a coupled field, has not been given; Propositions 13.29
+interior, the cells can be taken as coordinate cubes of a fixed size. The probability that a
 
-and 13.31 below examine two alternatives. Second, part (c) covers the stated class of operations. It
+configuration in a large box is admissible then decays exponentially with the box’s four-volume.
 
-does not show that arbitrary physically implementable interventions can be inserted without
 
-detectable effects of the ordering rule: an intervention whose region interferes, within 2τ in
 
-cosmological time, with a law collapse is ordered relative to it by the rule, and the joint
+Proof. Every region lies in its own causal future, so two overlapping regions each meet the causal
 
-statistics can then depend on that order, as in Proposition 13.23. In the realization of Proposition
+future of the other, and the relation of Definition 13.8 has a cycle. An admissible configuration
 
-13.31, where the law’s collapses and the interventions are all realized by gapless pointers, no rule
+therefore has at most one center in each cell. The cell counts are independent Poisson variables
 
-orders them, and this limit does not arise. Third, the correlation structure of part (e) is a
+with means μ_i ≥ λv, and Pr(count ≤ 1) = e^{−μ}(1 + μ) is decreasing in μ. For translates, suppose
 
-statement about the collapse outcomes, which CTGP treats as primitive occurrences. It shows that the
+the support contains a coordinate ball of radius r about some point c. If x and x′ lie in a cube of
 
-event statistics depend on the cosmic frame; it does not by itself show measurable Lorentz
+side r/2, then |x − x′| < r, so c + x lies in both translated supports. □
 
-violation. By part (e), no unconditioned statistic of other operations reveals the order of law
 
-collapses among themselves, so whether these correlations induce operationally detectable signatures
 
-requires an explicit account of how collapse outcomes are recorded in accessible observables. The
+Proposition 13.23 (The order of interfering collapses matters). Let h_1 and h_2 be real test
 
-candidate preferred-frame effects identified so far are the energy–momentum injection of part (e)
+functions, σ_1, σ_2 > 0, and ρ a state in which φ(h_1) and φ(h_2) have finite variances V_1 and V_2.
 
-and the order effects for interfering interventions described under the second limit; neither has
+Apply Gaussian collapses of φ(h_1) and φ(h_2) to ρ in either order. If collapse 1 is applied first,
 
-yet been shown to be measurable, as explained below. Fourth, no-signaling and Lorentz invariance are
+the outcomes have variances V_1 + σ_1² and V_2 + σ_2² + E(h_1, h_2)²/(4σ_1²). If collapse 2 is
 
-different properties. Four notions must be kept apart: a Lorentz-invariant law, which refers to no
+applied first, the outcomes have variances V_1 + σ_1² + E(h_1, h_2)²/(4σ_2²) and V_2 + σ_2². Hence,
 
-frame; a covariant formulation with additional background structure, here the cosmological time,
+whenever E(h_1, h_2) ≠ 0, the two orders give different joint laws, for every such state.
 
-which is covariant under all isometries but not Lorentz-invariant on scales where that structure
 
-matters; preferred-frame effects, which are physical consequences of such structure that single out
 
-the background frame, such as the energy–momentum injection of part (e), and which amount to
+Proof. Each outcome is the Born-rule value of the collapsed observable in the state at its collapse,
 
-measurable Lorentz violation only once an operational prediction for them is given; and superluminal
+plus independent Gaussian noise of variance σ_k² (Proposition 13.15(a)). If collapse 1 comes first,
 
-signaling, which is excluded for the operations of part (c). The candidate contains preferred-frame
+its unread effect on the second outcome is the random kick of Proposition 13.15(b). Since
 
-structure and satisfies operational no-signaling for the class of interventions covered by
+e^{itφ(h_1)} φ(h_2) e^{−itφ(h_1)} = φ(h_2) − t E(h_1, h_2), the distribution of φ(h_2) after the
 
-Proposition 13.28(c). Whether a complete physical implementation remains non-signaling under
+kick is that of its value in ρ shifted by −t E(h_1, h_2), with t independent of the state, of mean
 
-arbitrary admissible interventions is open, and so is the quantitative question whether its
+zero and of variance 1/(4σ_1²). The mean is unchanged and the variance grows by
 
-preferred-frame effects are experimentally viable.
+E(h_1, h_2)²/(4σ_1²). The other order is symmetric. □
 
 
 
-Predicted preferred-frame effects and measurable signatures. The energy–momentum statement of
+Proposition 13.24 (No Lorentz-invariant law for random smearings). On four-dimensional Minkowski
 
-Proposition 13.28(e) is a theoretical prediction of the free-field model about expectation values:
+space, with a free field of mass m ≥ 0, or in any dimension with m > 0, let x be a point and μ a
 
-per unit four-volume, the collapses inject on average the four-momentum λΔP(h), which is at rest in
+Borel probability measure on the set of real test functions h with Eh ≠ 0. Then μ is not invariant
 
-the cosmic frame. In a laboratory moving with velocity β, in units of c, relative to that frame,
+under the Lorentz transformations about x. In particular, no single test function with Eh ≠ 0 is
 
-this four-vector has energy component γλΔP⁰ and momentum component −γλΔP⁰ β, so the injected
+invariant under them.
 
-momentum is a fraction |β| of the injected energy and points against the laboratory’s motion. If the
 
-cosmic frame is identified with the rest frame of the cosmic microwave background, relative to which
 
-the Solar System moves at about 370 km/s (Planck Collaboration 2020), then |β| ≈ 1.2 × 10⁻³. This is
+Proof. By Proposition 13.16(c), and its analogue in other dimensions for m > 0, the unit vector
 
-a predicted preferred-frame effect. It is not a demonstrated measurable Lorentz-violation signature,
+u(h) = ΔP(h)/(ΔP(h) · ΔP(h))^{1/2} is a continuous, Lorentz-equivariant map into the hyperboloid H³
 
-for four reasons. First, the prediction concerns a free scalar field, whereas an apparatus is made
+of future-directed unit timelike vectors, and it is unaffected by translating h. If μ were
 
-of matter, for which no collapse law has been given (L2, D7). Second, an operational prediction
+invariant, its image under u would be a Lorentz-invariant probability measure ν on H³. Choose R with
 
-needs an account of how the apparatus couples to the field, so that the injected energy–momentum
+ν(K) > 1/2, where K is the closed hyperbolic ball of radius R about a unit vector e. A boost of
 
-appears in a recorded quantity: a heating rate of a sample, a stress–energy response, or a
+rapidity greater than 2R carries K onto the ball of radius R about a point at hyperbolic distance
 
-directional effect, such as a mean momentum transfer aligned with the velocity of the cosmic frame,
+greater than 2R from e, which is disjoint from K. By invariance it also has measure greater than
 
-which an Earth-fixed apparatus would see modulated with the sidereal day. Third, the size of any
+1/2, so the total measure would exceed 1. □
 
-such effect depends on λ, σ, τ, ℓ, and c, which are not fixed. Fourth, any predicted signal must be
 
-compared with the experimental bounds on collapse-induced heating (Bassi et al. 2013) and on
 
-preferred-frame effects (Kostelecký & Russell 2011). Until these are supplied, the energy–momentum
+The hypothesis on dimension and mass excludes one genuine exception. For a massless field in 1 + 1
 
-injection is a stated prediction of the candidate, not an established observable consequence, and
+dimensions, ΔP(h) is null whenever ĥ vanishes on one of the two null rays of the light cone, and the
 
-the same holds for the other effects named in the third limit.
+map u is then undefined; the proof does not apply to such smearings. The proposition concerns the
 
+class it states: point-centered smearings of a free field, drawn from a law attached to the center.
 
+It does not exclude every conceivable Lorentz-invariant stochastic localization mechanism.
 
-Timing and physical realization. The first limit raises the question whether the collapses can be
+Constructions with additional dynamical fields, different primitive ontologies, or event laws not of
+
+this form lie outside it, and routes (iv) and (vi) of Remark 13.25 are of that kind.
+
+
+
+What the obstructions teach. Randomizing the locations does not by itself yield a covariant
+
+spontaneous-collapse law. The construction holds exactly on every admissible configuration
+
+(Theorem 13.21). It fails in two precise places. First, admissibility is lost in large volumes
+
+(Proposition 13.22), and the order of interfering collapses then has physical consequences
+
+(Proposition 13.23). Second, no Lorentz-invariant law for the smearing of a free field at a center
+
+exists (Proposition 13.24). A point process with a covariant law therefore does not supply covariant
+
+extended events. Each available repair adds structure at each event, and the structure should be
+
+named.
+
+
+
+Remark 13.25 (Repairs and their costs).
+
+
+
+    (i) *A background frame.* Translates of a fixed smearing are covariant under translations, and
+
+    under whatever rotations leave the smearing invariant, but not under boosts. By Campbell’s
+
+    formula, the expected energy–momentum injected by the collapses centered in D is then λ Vol(D)
+
+    ΔP(h). It is finite, and it is a fixed future-directed four-vector whose rest frame is a
+
+    preferred frame for the energy injection.
+
+
+
+    (ii) *Conditioning on admissibility.* By Proposition 13.22 this conditions on an event whose
+
+    probability tends to zero as the domain grows, so it has no infinite-volume version without
+
+    further work. On a finite domain the conditioned law has a forward form (Proposition 11.1), but
+
+    that form depends on the extent of the domain still to be generated.
+
+
+
+    (iii) *Ordering conflicting collapses by a rule.* Ordering them by the times of their centers in
+
+    a chosen frame makes the law frame-dependent. In the numerical check, 234 of 300 sampled non-

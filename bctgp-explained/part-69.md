@@ -1,461 +1,365 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 69 of 70 (1,792 words)
+Part 69 of 73 (1,795 words)
 
-rho[0, 0] = 1
+3. intertwining V K^A V^dag = K^B for W and every Kraus operator: True
 
-A2 = cu[1] * qo + cw[1] * po
+4. 4096 histories of 3 stages; max |p_A-p_B| = 2.78e-17, max |p_A-p_neutral| = 1.39e-17
 
-rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
+   max(1-|<V phi_A|phi_B>|) = 6.66e-16, total prob = 1.000000000000
 
-var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
+5. naive same-form frame-B rule: total-variation distance from correct record measure = 0.180
 
-var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
+6. records [(0, 1, 1), (0, 2, 3)] vs [(0, 2, 3), (0, 1, 1)] -> same present ray: True
 
-print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
+7. entanglement entropy: frame A 0.000 bits, frame B 1.000 bits
 
-print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
+8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = 0.894
 
-      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
+9. continuous time: 200 trajectories, 1158 events; identical event records in A and B: True
 
-l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
+   max(1-|<V psi_A|psi_B>|) at final time = 6.7e-16
 
-print('       binned joint laws for the two orders: total-variation distance %.4f'
+10. generic parameters, 4096 three-stage histories: exact coincidences = 0; largest overlap = 0.9852
 
-      % (0.5 * np.abs(l12 - l21).sum()))
+    minimum error probability for telling that pair apart (Helstrom) = 0.414
 
-A1 = cu[0] * qo + cw[0] * po
+11. two different 3-stage histories, same present ray: |<end|Phi>| = 1.000000000000, 1.000000000000
 
-r12 = dephase(dephase(rho, A1, sg[0]), A2, sg[1])
+    history probabilities 4.15e-05, 7.62e-05; overlap of the two initial states = 0.552
 
-r21 = dephase(dephase(rho, A2, sg[1]), A1, sg[0])
+12a. finite width: both branches end at the same ray (|<end|Phi>| = 1.000000000000, 1.000000000000),
 
-print('       unread channels in the two orders: max difference of the final states %.1e'
+     probabilities 5.04e-05, 1.62e-03; next-event total variation = 0.1000 (lambda/6 = 0.1000)
 
-      % np.abs(r12 - r21).max())
+12b. sharp, fixed initial state: same present ray: True; probabilities 8.254e-04, 1.238e-03;
 
-eta, nbad, nchg, maxd = 0.6, 0, 0, 0.0
+     next-event total variation = 0.1000
 
-while nbad < 300:
+13. conditioned on (1, 2, 0) at stage 3: Doob forward kernel vs conditioned law, max diff = 8.3e-17
 
-    pts = rng.uniform(0, 2.0, size=(rng.poisson(6.0), 2))
+14. causally local instruments: all 136 foliations (linear extensions), 256 outcome histories;
 
-    if len(pts) < 2 or topo(relation(pts, dl)) is not None:
+    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
 
-        continue
+    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
 
-    n = len(pts)
+    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
 
-    R, E = geometry(pts, dl, scale)
+    non-commuting 'spacelike' pair: total variation between orders = 0.165
 
-    sg = np.full(n, 0.8)
+15. same channel: True; joint law of (first event, later X outcome):
 
-    Sig = 0.5 * absE(E) + 0.3 * np.eye(n)
+    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
 
-    o1 = list(np.argsort(pts[:, 0]))
+    mutual information 0.000 vs 1.000 bits
 
-    o2 = list(np.argsort(np.cosh(eta) * pts[:, 0] - np.sinh(eta) * pts[:, 1]))
+16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
 
-    dC = np.abs(cov_closed(o1, E, Sig, sg) - cov_closed(o2, E, Sig, sg)).max()
+    P(backward) = 0.104042655, P(no advance) = 0.338161965;
 
-    nbad, nchg, maxd = nbad + 1, nchg + (dC > 1e-12), max(maxd, dC)
+    infinite-lattice Bessel values 0.104042655, 0.338161965
 
-print('   (f) %d non-orderable configurations ordered by centre time in two frames' % nbad)
+    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
 
-print('       (relative rapidity 0.6): laws differ in %d, max covariance difference %.3f'
+    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
 
-      % (nchg, maxd))
+    superposed counter: reading at stage n is n or n+4, each with probability 0.5
 
-print('   (g) centre-time order is a linear extension of the causal order in %d of the %d'
+17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
 
-      % (t_ext, nconf))
+    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
 
-print('       orderable configurations of item (c)')
+    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
 
+    cutoff 40 vs 50: max change = 8.8e-08
 
+18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
 
-# (h) cosmological-time-ordered collapses on a non-orderable Sorkin-type configuration:
+    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
 
-# j (tested operation), c1 and c2 (overlapping law collapses), y (target), applied in order
+18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
 
-# of t. Light-cone centres (u, v) give j < c1 < y causally, j and y causally separated.
+    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
 
-uvc = np.array([[0.0, 0.0], [-0.525, 1.2], [-0.225, 1.05], [-1.05, 2.3]])
+Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
 
-pts = np.column_stack([(uvc[:, 0] + uvc[:, 1]) / 2, (uvc[:, 1] - uvc[:, 0]) / 2])
+Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
 
-R, E = geometry(pts, dl, 8.0)
 
-print('   (h) order j, c1, c2, y by t; c1 and c2 overlap; E(h_j, h_c1) = %.4f, E(h_c1, h_y) = %.4f,'
 
-      % (E[0, 1], E[1, 3]))
+----------------------------------------------------------------------------------------------------
 
-print('       E(h_c1, h_c2) = %.4f, E(h_j, h_y) = %.1f' % (E[1, 2], abs(E[0, 3])))
+Appendix QC. Verification of the Collapse and Two-Clock Results
 
-gl = lambda x: (1 + np.tanh(2 * x)) / 2
+----------------------------------------------------------------------------------------------------
 
-for nc in (36, 44):
 
-    a1, a2 = modes(nc, 2)
 
-    q1, q2 = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
 
-    p1, p2 = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
 
-    # two-mode realization of the commutation data with phi_j on mode 1 and phi_y on mode 2
+confirm the analytical results in specific instances and guard against sign and ordering errors.
 
-    phis = [q1, E[1, 2] / E[0, 2] * q1 + E[0, 1] * p1 - E[1, 3] * p2,
+They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,
 
-            E[0, 2] * p1 - E[2, 3] * p2, q2]
+for each check, the quantity computed, the identity tested, the result, and the analytical argument
 
-    for i in range(4):
+that establishes the identity.
 
-        for k in range(4):
 
-            c = (phis[i] @ phis[k] - phis[k] @ phis[i])[:8, :8]
 
-            assert np.abs(c - 1j * E[i, k] * np.eye(8)).max() < 1e-9
+Item  | Quantity and identity tested     | Result                            | Proved in
 
-    ey = eigh(phis[3])
+------+----------------------------------+-----------------------------------+----------------------
 
-    w1, V1 = eigh(phis[1])
+C1    | Unread Gaussian channel: Kraus   | max dev 2.4 × 10⁻¹⁴ and 7.8 ×     | Prop. 13.15
 
-    w0, V0 = eigh(phis[0])
+      | integral and kick mixture vs     | 10⁻¹⁶                             |
 
+      | exp(−(a − a′)²/(8σ²))            |                                   |
 
 
-    def target_law(at_j, luders):
 
-        rho = np.zeros((nc * nc, nc * nc), complex)
+C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | Prop. 13.16(a)
 
-        rho[0, 0] = 1
+      | potential: ΔE = ħ²/(8mσ²) in the | cutoffs                           |
 
-        if at_j == 'kick':
+      | ground state and in a random     |                                   |
 
-            U = expm(3j * phis[0])
+      | state                            |                                   |
 
-            rho = U @ rho @ U.conj().T
 
-        elif at_j == 'collapse':
 
-            rho = dephase(rho, phis[0], 0.8)
+C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
 
-        elif at_j == 'luders':                  # an operation outside the Weyl-diagonal class
+      | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
 
-            K = [V0 @ np.diag(np.sqrt(gl(w0))) @ V0.conj().T,
+      | and in a random state            |                                   |
 
-                 V0 @ np.diag(np.sqrt(1 - gl(w0))) @ V0.conj().T]
 
-            rho = sum(k @ rho @ k.conj().T for k in K)
 
-        if luders:
+C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
 
-            K = [V1 @ np.diag(np.sqrt(gl(w1))) @ V1.conj().T,
+      | vs Fourier formula               |                                   |
 
-                 V1 @ np.diag(np.sqrt(1 - gl(w1))) @ V1.conj().T]
 
-            rho = sum(k @ rho @ k.conj().T for k in K)
 
-        else:
+C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
 
-            rho = dephase(rho, phis[1], 0.8)
+      | ΔP timelike                      |                                   |
 
-        rho = dephase(rho, phis[2], 0.9)
 
-        return np.array([bin_probability(rho, ey, b, 1.0) for b in range(4)])
 
+C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
 
+      | and variance both equal to λ ×   |                                   |
 
-    base = target_law(None, False)
+      | area = 96                        |                                   |
 
-    dk = np.abs(target_law('kick', False) - base).max()
 
-    dc = np.abs(target_law('collapse', False) - base).max()
 
-    lb = target_law(None, True)
+C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
 
-    dlk = np.abs(target_law('kick', True) - lb).max()
+      | against the cell bound           |                                   |
 
-    print('       cutoff %d: Gaussian c1: change of the target law by a kick at j %.1e,' % (nc, dk))
 
-    dlj = np.abs(target_law('luders', False) - base).max()
 
-    print('       by a collapse at j %.1e; target law sums to %.12f' % (dc, base.sum()))
+C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
 
-    print('       unsharp Lueders instrument at j (not Weyl-diagonal): change %.1e' % dlj)
+      | extensions, 300 admissible       |                                   |
 
-    print('       unsharp Lueders c1 (negative control): change by the kick, largest bin %.7f'
+      | configurations                   |                                   |
 
-          % dlk)
 
 
+C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
 
-print('C4. Gapless pointer realization of the collapses (Proposition 13.31)')
+      | laws: across linear extensions;  |                                   |
 
-# Each collapse is realized by a pointer (q_k, p_k) with no Hamiltonian, coupled through the
+      | vs closed-form characteristic    |                                   |
 
-# density p_k h_k(x) phi(x). The matrix M below is Gamma_kl = E_ret(h_k, h_l), the retarded
+      | function                         |                                   |
 
-# part of E, with E_ret(t, x) = -theta(u) theta(v)/2, so that E = Gamma - Gamma^T.
 
 
+C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
 
-def Mret(pts, dl, scale):
+      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
 
-    u, v = pts[:, 0] - pts[:, 1], pts[:, 0] + pts[:, 1]
+      | two orders; unread channels in   |                                   |
 
-    n = len(pts)
+      | either order give the same state |                                   |
 
-    M = np.zeros((n, n))
 
-    for k in range(n):
 
-        for l in range(n):
+C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
 
-            M[k, l] = -scale**2 / 32 * ((1 + Sfun((u[k] - u[l]) / dl))
+      | ordered by center time in two    |                                   |
 
-                                        * (1 + Sfun((v[k] - v[l]) / dl)))
+      | frames                           |                                   |
 
-    return M
 
 
+C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
 
-def ordered_sums(pts, dl, scale, nn, eta):
+      | extension of the causal order,   |                                   |
 
-    """sum of E(x_a - x_b) w_a w_b over node pairs with x_a later than x_b in the time
+      | 300 admissible configurations    |                                   |
 
-    cosh(eta) t - sinh(eta) x: the phase of the time-ordered product of the couplings"""
 
-    z, wz = np.polynomial.legendre.leggauss(nn)
 
-    Zu, Zv = np.meshgrid(z, z, indexing='ij')
+C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
 
-    w = (scale / 2) * np.outer(beta(z) * wz, beta(z) * wz).ravel()
+      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
 
-    nodes = [((t - x) + dl * Zu.ravel(), (t + x) + dl * Zv.ravel()) for t, x in pts]
+      | configuration: target law with   |                                   |
 
-    T = np.zeros((len(pts), len(pts)))
+      | and without a causally separated |                                   |
 
-    for k in range(len(pts)):
+      | kick, collapse, or Lüders        |                                   |
 
-        for l in range(len(pts)):
+      | instrument; Lüders negative      |                                   |
 
-            for c in range(0, len(w), 512):
+      | control                          |                                   |
 
-                du = nodes[k][0][c:c + 512, None] - nodes[l][0][None, :]
 
-                dv = nodes[k][1][c:c + 512, None] - nodes[l][1][None, :]
 
-                later = np.cosh(eta) * (du + dv) - np.sinh(eta) * (dv - du) > 0
+C4(a) | Gapless pointers: E = Γ − Γ^T;   | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
 
-                Ev = np.where(later, -(np.sign(du) + np.sign(dv)) / 4, 0.0)
+      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
 
-                T[k, l] += w[c:c + 512] @ Ev @ w
+      | coupling along two foliations,   |                                   |
 
-    return T
+      | and its approach to Γ            |                                   |
 
 
 
-def coherent_states(alphas, nc):
+C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
 
-    C = np.zeros((len(alphas), nc), complex)
+      | pair: characteristic function vs |                                   |
 
-    C[:, 0] = np.exp(-np.abs(alphas)**2 / 2)
+      | closed form, with and without    |                                   |
 
-    for n in range(1, nc):
+      | the pre-chirp                    |                                   |
 
-        C[:, n] = C[:, n - 1] * alphas / np.sqrt(n)
 
-    return C
 
+C4(c) | Unread field channel vs two      | 1.7 × 10⁻¹⁴                       | Prop. 13.31(c)
 
+      | unread Gaussian collapses        |                                   |
 
-dp, npg = 0.12, 81
 
-pg = (np.arange(npg) - npg // 2) * dp
 
+C4(d) | One-way pair: pointers vs        | 1.8 × 10⁻¹³; variances differ by  | Prop. 13.31(d)
 
+      | sequential collapse in causal    | 0.0011 and 0.0537                 |
 
-def pointer_states(cu, cw, M, sg, chirp):
+      | order; overlapping pair:         |                                   |
 
-    """field vector for each pair of pointer momenta after the coupling U, pointers prepared
+      | pointers vs collapses in center- |                                   |
 
-    in Gaussians of widths sg, pre-chirped by exp(i M_kk p_k^2/2) if chirp"""
+      | time order                       |                                   |
 
-    P = np.stack([a.ravel() for a in np.meshgrid(pg, pg, indexing='ij')], 1)
 
-    amp = np.prod((2 * sg**2 / np.pi)**0.25 * np.exp(-sg**2 * P**2), axis=1)
 
-    ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
+C.2   | Record keyed to A: P_{phys} =    | 12 digits                         | Prop. 14.5(c)
 
-    alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
+      | P_A = P_B at late readings       |                                   |
 
-    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
 
 
+C.2   | One interaction per clock:       | 12 digits                         | Prop. 14.5(d)
 
-def chi_pointer(F, n1, n2):
+      | record law = mixture of the      |                                   |
 
-    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
+      | definite orders                  |                                   |
 
-    G = F.reshape(npg, npg, -1)
 
-    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
 
-    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
+C.2   | Offset-coherent observable: P(+) | 12 digits; 0.5                    | Prop. 14.5(e)
 
-    return np.sum(A.conj() * B) * dp * dp
+      | = (1 + Re⟨W_1 ψ, W_2 ψ⟩)/2 in    |                                   |
 
+      | all three descriptions;          |                                   |
 
+      | incoherent mixture of offsets    |                                   |
 
-def chi_sequential(order, eigs, sg, s):
 
-    def ms(m, w_):
 
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+Table QC.1. Checks of §§13.8–13.11 (script C.1) and §14.5 (script C.2), with the result each
 
-        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+instantiates.
 
-    return run_order(order, eigs, ms)
 
 
+Two analytical ingredients of the scripts should be stated. First, for a quasi-free state with
 
-shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
+vanishing one-point function, the characteristic function of the outcomes of Gaussian collapses
 
-sg = np.array([0.8, 0.9])
+applied in a given order follows from the identity ∫ e^{isy} K_y W(g) K_y
 
-res = {}
+dy = exp(−E(g, h)²/(8σ²) − s²σ²/2) W(g + sh), applied from the last collapse to the first. The
 
-for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
+outcomes are then jointly Gaussian with covariance
 
-                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
 
-    R, E = geometry(pts, dl, scale)
 
-    M = Mret(pts, dl, scale)
+        C = Σ + diag(σ_m²) + Σ_m e_m e_m^T / (4σ_m²),
 
-    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
 
-    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
 
-    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
+where Σ is the covariance of the smeared fields in the state, and (e_m)_{m′} = E(h_{m′}, h_m) if
 
-    r['fol'] = np.abs(T1 - T0[64]).max()
+collapse m′ follows collapse m in the order and 0 otherwise. When the order is a linear extension of
 
-    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
+an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future
 
-    cu, cw = realize(E)
+of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
 
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
 
-    D = np.diag(1 / (4 * sg**2))
+is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
 
-    Mo = M - np.diag(np.diag(M))
+sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
 
-    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
+therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
 
-    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
+causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
 
-    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
+propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
 
-    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
+integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
 
-    dev = {}
+the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
 
-    for chirp in (True, False):
+state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
 
-        F = pointer_states(cu, cw, M, sg, chirp)
+smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
 
-        C = r['C'] if chirp else r['Cfull']
 
-        dev[chirp] = max(abs(chi_pointer(F, *n)
 
-                             - np.exp(-0.5 * dp**2 * np.array(n) @ C @ np.array(n)))
+Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
 
-                         for n in shifts)
+Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
 
-        if chirp:
+Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
 
-            r['seq'] = max(abs(chi_pointer(F, *n)
+for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
 
-                               - chi_sequential([0, 1], eigs, sg, dp * np.array(n)))
+A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
 
-                           for n in shifts)
+Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴,
 
-            rho_p = (F.T @ F.conj()) * dp * dp
+σ = 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
 
-            rho0 = np.zeros((ncut, ncut), complex)
+((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
 
-            rho0[0, 0] = 1
+and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1,
 
-            rho_s = dephase(dephase(rho0, cu[0] * qo + cw[0] * po, sg[0]),
+σ = 0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
 
-                            cu[1] * qo + cw[1] * po, sg[1])
+scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
 
-            r['unread'] = np.abs(rho_p - rho_s)[:60, :60].max()
-
-            r['trace'] = np.trace(rho_p).real
-
-    r['dev'] = dev
-
-    res[name] = r
-
-ov, ow = res['overlap'], res['one-way']
-
-print('   (a) E = Gamma - Gamma^T: max dev %.1e (overlapping pair), %.1e (one-way pair)'
-
-      % (ov['split'], ow['split']))
-
-print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gamma_22 = %.6f'
-
-      % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
-
-print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
-
-print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
-
-print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
-
-      % tuple(ov['disc']))
-
-print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
-
-print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
-
-print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
-
-      % (ov['dev'][True], ov['dev'][False]))
-
-print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
-
-      % ov['unread'])
-
-print('       trace %.12f' % ov['trace'])
-
-print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
-
-print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
-
-      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
-
-dC = ov['C'] - ov['Cord']
-
-print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
-
-print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
-
-print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
-
-
-
-Output:
-
-
-
-C1. Random-kick form of the unread Gaussian collapse channel
-
-   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
-
-   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
-
-C2. Energy-momentum cost
+boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn

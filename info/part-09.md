@@ -1,6 +1,30 @@
 # Info
 
-Part 09 of 24 (1,800 words)
+Part 09 of 25 (1,789 words)
+
+metaphysical status and more on available causal channels—what can it affect, what can affect it,
+
+what signals can be exchanged, what logs can be produced.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+10) Put together: Reality (for agents like us) is loop ecology + causal continuity + medium constraints
+
+----------------------------------------------------------------------------------------------------
+
+
+
+If I compress the combined framework into one “interesting conclusion,” it’s this:
+
+
+
+• Agents persist as causally-maintained patterns.
+
+• Knowing is closed-loop error correction.
+
+• Civilization scales by sharing loops through explanation (compression).
 
 • Meaning/intention are inferred from use under uncertainty.
 
@@ -591,41 +615,3 @@ Code works because it preserves operational invariants across machines.
 
 
 When compression loses fidelity or interoperability, coordination can break down. That is a
-
-reasonable hypothesis that could be tested against historical and organizational cases; it is not
-
-yet an established result of network theory.
-
-
-
-5) Thought vs action: coherence vs contact
-
-
-
-This distinction is crucial:
-
-
-
-• Internal coherence = model consistency.
-
-• External contact = constraint enforcement.
-
-
-
-A fully coherent internal simulator can drift arbitrarily far from reality if it avoids adversarial
-
-feedback.
-
-
-
-So your principle implies an epistemic hygiene rule:
-
-
-
-If you want contact, you must expose your model to constraint.
-
-
-
-That applies to individuals, institutions, and digital systems alike.
-
-

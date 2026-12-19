@@ -1,6 +1,56 @@
 # Info
 
-Part 20 of 24 (1,790 words)
+Part 20 of 25 (1,789 words)
+
+while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
+
+
+
+The same distinctions show up in everyday life. Suppose a group of young friends is hanging out near
+
+snacks that someone else set down. The owner notices that one of the snacks is missing and starts
+
+questioning the group. One boy assumes that one of his friends secretly took it and, to keep
+
+suspicion off that friend, points to someone else nearby and accuses them. It then turns out that
+
+the person he pointed to did take the snack. The boy’s accusation was accurate, but he had no
+
+grounds for it: the only thing pointing anywhere, his own assumption, pointed at his friend. He was
+
+not sincere, since he did not believe what he said, and his intent was to mislead the owner in order
+
+to shield his friend.
+
+
+
+The boy did not merely attempt to deceive. An assertion presents more than its content; it also
+
+presents the speaker as believing it and, usually, as having some basis for it. If the owner took
+
+the accusation at face value, the owner came to believe that the boy believed it and knew something,
+
+and both beliefs were false and were what the boy meant the owner to hold. The owner ended up with a
+
+true belief about who took the snack and was misled only about the boy, but that was enough:
+
+succeeding at any deceptive aspect of an act accomplishes deceit, even when it is only part of the
+
+outcome. Had the owner not believed him at all, nothing deceptive would have been accomplished; the
+
+boy would still have lied and acted deceitfully, but the deception would have been only attempted.
+
+
+
+Confusing these aspects produces predictable errors of accountability: punishing a sincerely
+
+mistaken person as though they were deliberately deceitful; exonerating a deliberately deceitful
+
+person merely because their assertion happened to be accurate; punishing an innocent person on the
+
+strength of a sincere but inaccurate accusation; and treating someone’s confidence or credibility as
+
+confirmation of factual accuracy. Each error confuses distinct aspects of reality, and each results
 
 in holding people accountable for what they are not responsible for, or failing to hold them
 
@@ -303,65 +353,3 @@ that functional equivalence by itself is insufficient to establish phenomenal eq
 artificial substrates instantiate the relevant intrinsic properties remains an open question.
 
 
-
-Three questions must be kept apart: whether a system is biological, whether it has experiences, and
-
-whether it preserves the numerical identity of an existing conscious individual. A digital system is
-
-not biological, but that alone does not settle whether it has experiences; and even if a digital
-
-system had experiences, that would not show that uploading a person’s mind preserves that person’s
-
-original consciousness.
-
-
-
-A computational simulation of neural dynamics encodes structural patterns and may reproduce
-
-input–output behavior, but the simulation’s states are symbolic representations of a process rather
-
-than the process itself. Qualia depend on the actual physical instantiation of processes—physical
-
-dynamics actively unfolding in the present—rather than on the manipulation of representations. This
-
-view leaves open whether some digital or other substrates might instantiate the relevant dynamics;
-
-it cautions only that functional equivalence alone does not guarantee that the requisite physical
-
-processes are present.
-
-
-
-This criterion grounds a cautious stance on strong functionalism. While functional organization may
-
-be necessary for qualia, it may not be sufficient: the nature of the underlying physical process
-
-could matter.
-
-
-
-A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
-
-in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
-
-physics may have? The answer turns on the distinction between ontological discreteness and symbolic
-
-discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
-
-structure itself: actual causal events are transitioning sequentially, each inheriting the full
-
-intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
-
-discreteness: a finite state machine manipulates representations of structure according to rules,
-
-without thereby instantiating the intrinsic properties of the system it represents. Whether the
-
-computing hardware has experiential properties of its own is a separate question this criterion
-
-leaves open. A Planck-scale causal element in a growing causal set is a genuine event with intrinsic
-
-physical properties; a bit in a register is a representation of such an event. The distinction is
-
-not between fine-grained and coarse-grained physics but between instantiation and representation.
-
-Russellian monism makes this precise: physical processes have both structural (relational)

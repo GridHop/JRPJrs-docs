@@ -1,371 +1,471 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 67 of 70 (1,798 words)
+Part 67 of 73 (1,796 words)
 
-      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
+g = 0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
 
-      | two orders; unread channels in   |                                   |
+instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
 
-      | either order give the same state |                                   |
+clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1,
 
+φ(f_C) = p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock
 
+cutoffs of 40 and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit
 
-C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
+probabilities 1 and 0.4, cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over
 
-      | ordered by center time in two    |                                   |
+[−10, 10]. Particles are indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a
 
-      | frames                           |                                   |
+flash on the pair (i, j) centered at separation d. Analytical results are proved in the text; the
 
+script checks them numerically to double-precision tolerance.
 
 
-C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
 
-      | extension of the causal order,   |                                   |
+# Numerical checks for the Z_N three-particle QRF model with
 
-      | 300 admissible configurations    |                                   |
+# flash-type stochastic collapse (companion to Parts V–X of
 
+# "Branching Cosmic-Time Generative Presentism").
 
-
-C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
-
-      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
-
-      | configuration: target law with   |                                   |
-
-      | and without a causally separated |                                   |
-
-      | kick, collapse, or Lüders        |                                   |
-
-      | instrument; Lüders negative      |                                   |
-
-      | control                          |                                   |
-
-
-
-C4(a) | Gapless pointers: E = Γ − Γᵀ;    | exact; 0 between foliations; 9.0  | Prop. 13.31(a)
-
-      | phase of the time-ordered        | × 10⁻³ at 64 nodes per axis       |
-
-      | coupling along two foliations,   |                                   |
-
-      | and its approach to Γ            |                                   |
-
-
-
-C4(b) | Explicit pointers, overlapping   | 7.3 × 10⁻¹⁴; 2.0 × 10⁻¹³          | Prop. 13.31(b)
-
-      | pair: characteristic function vs |                                   |
-
-      | closed form, with and without    |                                   |
-
-      | the pre-chirp                    |                                   |
-
-
-
-C4(c) | Unread field channel vs two      | 1.7 × 10⁻¹⁴                       | Prop. 13.31(c)
-
-      | unread Gaussian collapses        |                                   |
-
-
-
-C4(d) | One-way pair: pointers vs        | 1.8 × 10⁻¹³; variances differ by  | Prop. 13.31(d)
-
-      | sequential collapse in causal    | 0.0011 and 0.0537                 |
-
-      | order; overlapping pair:         |                                   |
-
-      | pointers vs collapses in center- |                                   |
-
-      | time order                       |                                   |
-
-
-
-C.2   | Record keyed to A: P_{phys} =    | 12 digits                         | Prop. 14.5(c)
-
-      | P_A = P_B at late readings       |                                   |
-
-
-
-C.2   | One interaction per clock:       | 12 digits                         | Prop. 14.5(d)
-
-      | record law = mixture of the      |                                   |
-
-      | definite orders                  |                                   |
-
-
-
-C.2   | Offset-coherent observable: P(+) | 12 digits; 0.5                    | Prop. 14.5(e)
-
-      | = (1 + Re⟨W_{1ψ}, W_{2ψ}⟩)/2 in  |                                   |
-
-      | all three descriptions;          |                                   |
-
-      | incoherent mixture of offsets    |                                   |
-
-
-
-Table QC.1. Checks of §§13.8–13.11 (script C.1) and §14.5 (script C.2), with the result each
-
-instantiates.
-
-
-
-Two analytical ingredients of the scripts should be stated. First, for a quasi-free state with
-
-vanishing one-point function, the characteristic function of the outcomes of Gaussian collapses
-
-applied in a given order follows from the identity ∫ e^{isy} K_y W(g) K_y dy = exp(−E(g, h)²/(8σ²) −
-
-s²σ²/2) W(g + sh), applied from the last collapse to the first. The outcomes are then jointly
-
-Gaussian with covariance
-
-
-
-        C = Σ + diag(σ_m²) + Σ_m e_m e_mᵀ / (4σ_m²),
-
-
-
-where Σ is the covariance of the smeared fields in the state, and (e_m)_{m′} = E(h_{m′}, h_m) if
-
-collapse m′ follows collapse m in the order and 0 otherwise. When the order is a linear extension of
-
-an admissible configuration, every nonzero entry of e_m belongs to a collapse in the causal future
-
-of collapse m, so C does not depend on the linear extension; items C3(c) and C3(d) test this formula
-
-against direct computation. Second, for a massless field in 1 + 1 dimensions the causal propagator
-
-is E(t, x) = −(sgn u + sgn v)/4 in light-cone coordinates u = t − x and v = t + x, up to an overall
-
-sign convention. For smearings that are products β(u)β(v) supported in causal diamonds, E(h_i, h_j)
-
-therefore reduces to one-dimensional integrals. It equals zero exactly when the diamonds are
-
-causally separated. Third, for the gapless pointers of Proposition 13.31, the retarded part of the
-
-propagator is E_{ret}(t, x) = −θ(u)θ(v)/2, so Γ_{kl} also reduces to products of one-dimensional
-
-integrals, and in a one-mode realization the field vector exp(−i Σ_k p_k φ(h_k))|0⟩ produced from
-
-the vacuum at given pointer momenta is a coherent state. The script uses this to compute the joint
-
-state of the field and the pointers on a grid of pointer momenta. The sums of item C4(a) place the
-
-smearings on Gauss–Legendre nodes and add E over the pairs of nodes ordered by each foliation.
-
-
-
-Reproducibility. The software is that of Appendix B: Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1.
-
-Script C.1 runs in about four minutes, most of it in item C3(h), and script C.2 in about 5 seconds.
-
-Seeds are 31 and 32 for the random states of item C2, 2027 for the configurations of item C3, and 5
-
-for the system states of script C.2. Item C1 uses two oscillator modes with Fock cutoff 24 per mode,
-
-A = 0.6 q_1 − 0.3 q_2 + 0.2 p_1 + 0.5 p_2, σ = 0.8, an outcome grid of step 0.01, and 80-point
-
-Gauss–Hermite quadrature for the kicks. Item C2(a) uses m = 1.7, ω = 1.3, V(Q) = ½mω²Q² + 0.2 Q⁴, σ
-
-= 0.7, and cutoffs of 140 and 180 quanta. Item C2(b) uses the modes of C1 with the coupling matrix
-
-((1.3, −0.4), (−0.4, 0.9)). Item C2(c) uses a periodic lattice of 48 sites with mass 0.6, σ = 0.9,
-
-and a product smearing of half-widths 2.5 in time and 3 sites in space. Item C2(d) uses mass 1, σ =
-
-0.9, and a boost of rapidity 0.5. Item C3 uses causal diamonds of half-size 0.5 with smearings
-
-scaled by 4. The intensities are 6 in C3(a), 1.5 in C3(b) and C3(f), and 0.4 in C3(c), in square
-
-boxes of side 4, 1 to 2.5, 2, and 4, and the three-collapse configurations of C3(d) are drawn
-
-uniformly in a box of side 1.6. Item C3(h) uses diamonds with light-cone centers (u, v) = (0, 0),
-
-(−0.525, 1.2), (−0.225, 1.05), and (−1.05, 2.3) for j, c1, c2, and y, smearings scaled by 8, widths
-
-0.8, 0.9, and 1 for c1, c2, and y, a kick W(3 f_j), a Gaussian collapse of width 0.8, or the unsharp
-
-Lüders instrument of Example 13.10 at j, a two-mode Fock realization in which φ(h_j) and φ(h_y) act
-
-on different modes, with cutoffs of 36 and 44 quanta per mode, and, as the negative control, the
-
-same Lüders instrument at c1. Item C4 uses the overlapping pair of C3(e) and a one-way pair with
-
-centers (t, x) = (0, 0) and (1.2, 0.3), smearings scaled by 4, pointer widths 0.8 and 0.9, 81
-
-momenta per pointer with spacing 0.12, the one-mode realization with cutoff 140, the foliations by t
-
-and by cosh(0.6) t − sinh(0.6) x, and 32 and 64 Gauss–Legendre nodes per light-cone axis. The widths
-
-σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)
-
-and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins
-
-with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
-
-In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
-
-smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
-
-Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
-
-
-
-QC.1 Collapse Networks
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
-
-# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
-
-# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
-
-# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
-
-#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
-
-# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
+import itertools
 
 import numpy as np
 
-from scipy.linalg import eigh, schur, expm
-
-from scipy.special import erf
+from scipy.linalg import expm
 
 
 
-Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
+N = 5                      # sites on the ring Z_N
 
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+lam = 0.6                  # hit probability per stage
+
+s = 0.8                    # flash width (in lattice units)
+
+Jhop, g, tau = 0.7, 0.9, 0.5
+
+rng = np.random.default_rng(7)
 
 
 
-def ladder(nc):
+def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
 
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
+def ridx(x, y): return (x % N) * N + (y % N)
+
+D, d2 = N**3, N**2
 
 
 
-def modes(nc, m):
+# global translation U_g and projector onto the invariant (physical) sector
 
-    """annihilation operators of m modes, each truncated at nc quanta"""
+def U(gg):
 
-    a1, I = ladder(nc), np.eye(nc)
+    M = np.zeros((D, D))
 
-    out = []
+    for a, b, c in itertools.product(range(N), repeat=3):
 
-    for k in range(m):
+        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
 
-        A = np.array([[1.0]])
+    return M
 
-        for j in range(m):
+Pi = sum(U(gg) for gg in range(N)) / N
 
-            A = np.kron(A, a1 if j == k else I)
 
-        out.append(A)
+
+# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
+
+def J(frame):
+
+    M = np.zeros((D, d2))
+
+    for f in range(N):
+
+        for x, y in itertools.product(range(N), repeat=2):
+
+            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
+
+            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
+
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
+
+    return M
+
+JA, JB, JC = J('A'), J('B'), J('C')
+
+for M in (JA, JB, JC):
+
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+
+perm = np.zeros((d2, d2))
+
+for x, y in itertools.product(range(N), repeat=2):
+
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
+
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
+
+
+
+# invariant generators: hopping + relational potential, and relational flashes
+
+def shift(i):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        t = [a, b, c]; t2 = list(t); t2[i] += 1
+
+        M[idx(*t2), idx(*t)] = 1
+
+    return M
+
+def P(i, j, r):            # projector onto x_j - x_i = r (mod N)
+
+    M = np.zeros((D, D))
+
+    for t in itertools.product(range(N), repeat=3):
+
+        if (t[j]-t[i]) % N == r % N: M[idx(*t), idx(*t)] = 1
+
+    return M
+
+pairs = [(0, 1), (0, 2), (1, 2)]                       # (A,B), (A,C), (B,C)
+
+H = sum(-Jhop*(shift(i)+shift(i).T) for i in range(3)) \
+
+    + sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+W = expm(-1j*tau*H)
+
+def wfun(r, width):
+
+    dist = np.minimum(r % N, (-r) % N)
+
+    return np.exp(-dist**2/(2*width**2)) if width > 0 else (dist == 0)*1.0
+
+def kraus(width, lam_=lam):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    F = {'none': np.sqrt(1-lam_)*np.eye(D)}
+
+    for (i, j) in pairs:
+
+        for dd in range(N):
+
+            F[(i, j, dd)] = np.sqrt(lam_/3)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                for r in range(N))
+
+    return F
+
+F = kraus(s)
+
+comp = sum(K.conj().T @ K for K in F.values())
+
+inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
+
+print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
+
+
+
+red = lambda O, JF: JF.T @ O @ JF
+
+WA, WB = red(W, JA), red(W, JB)
+
+FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
+
+ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
+
+     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
+
+print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
+
+
+
+# exhaustive record distribution over n stages, frame A vs frame B vs neutral
+
+def record_dist(psi0, Wm, Fm, n):
+
+    out = {}
+
+    def rec(psi, hist, p):
+
+        if len(hist) == n: out[hist] = (p, psi); return
+
+        phi = Wm @ psi
+
+        for k, K in Fm.items():
+
+            v = K @ phi; q = np.vdot(v, v).real
+
+            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
+
+    rec(psi0, (), 1.0); return out
+
+phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
+
+n = 3
+
+dA = record_dist(phiA0, WA, FA, n)
+
+dB = record_dist(V_AB @ phiA0, WB, FB, n)
+
+dN = record_dist(JA @ phiA0, W, F, n)
+
+maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
+
+maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
+
+maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
+
+print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
+
+      f"max |p_A-p_neutral| = {maxdpN:.2e}")
+
+print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
+
+      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
+
+
+
+# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
+
+dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
+
+tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
+
+print(f"5. naive same-form frame-B rule: total-variation distance "
+
+      f"from correct record measure = {tv:.3f}")
+
+
+
+# non-injectivity: same present state, different histories (sharp flashes, no hopping)
+
+Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
+
+Wd = red(expm(-1j*tau*Hd), JA)
+
+Fs = {k: red(K, JA) for k, K in kraus(0).items()}
+
+def run(psi, hist):
+
+    for k in hist:
+
+        psi = Fs[k] @ (Wd @ psi); psi /= np.linalg.norm(psi)
+
+    return psi
+
+h1, h2 = [(0, 1, 1), (0, 2, 3)], [(0, 2, 3), (0, 1, 1)]
+
+s1, s2 = run(phiA0, h1), run(phiA0, h2)
+
+print("6. records", h1, "vs", h2, "-> same present ray:", np.isclose(abs(np.vdot(s1, s2)), 1.0))
+
+
+
+# frame-relative product state becomes entangled in the other frame
+
+def ket(x, y): v = np.zeros(d2); v[ridx(x, y)] = 1; return v
+
+prodA = (ket(1, 0) + ket(2, 0))/np.sqrt(2)
+
+def ent(v):
+
+    sv = np.linalg.svd(v.reshape(N, N), compute_uv=False)**2; sv = sv[sv > 1e-12]
+
+    return -(sv*np.log2(sv)).sum()
+
+print(f"7. entanglement entropy: frame A {ent(prodA):.3f} bits, "
+
+      f"frame B {ent(V_AB @ prodA):.3f} bits")
+
+
+
+# an absolute (non-invariant) collapse operator leaves the physical sector
+
+Pabs = np.zeros((D, D))
+
+for t in itertools.product(range(N), repeat=3):
+
+    if t[2] == 0: Pabs[idx(*t), idx(*t)] = 1
+
+v = Pabs @ (JA @ phiA0)
+
+leak = np.linalg.norm(v - Pi @ v)/np.linalg.norm(v)
+
+print(f"8. absolute collapse: ||(1-Pi) P_abs Psi|| / ||P_abs Psi|| = {leak:.3f}")
+
+
+
+# ---- 9. continuous-time relational jump process (GRW-type), frames A and B
+
+Lam, T = 1.2, 5.0
+
+JA_ops = {k: red(K, JA) for k, K in kraus(s, lam_=1.0).items() if k != 'none'}
+
+JB_ops = {k: V_AB @ K @ V_AB.T for k, K in JA_ops.items()}      # = frame-B forms
+
+HA, HB = red(H, JA), red(H, JB)
+
+assert np.allclose(sum(K.conj().T @ K for K in JA_ops.values()), np.eye(d2))
+
+def trajectory(psi, Hm, ops, r):
+
+    t, events = 0.0, []
+
+    while True:
+
+        dt = r.exponential(1/Lam)             # hit times: Poisson, rate Lam
+
+        if t + dt > T:
+
+            psi = expm(-1j*Hm*(T-t)) @ psi; break
+
+        t += dt; psi = expm(-1j*Hm*dt) @ psi
+
+        keys = list(ops)
+
+        p = np.array([np.linalg.norm(ops[k] @ psi)**2 for k in keys])
+
+        k = keys[r.choice(len(keys), p=p/p.sum())]
+
+        psi = ops[k] @ psi; psi /= np.linalg.norm(psi)
+
+        events.append((round(t, 12), k))
+
+    return psi, events
+
+same, worst, nev = True, 0.0, 0
+
+for trial in range(200):
+
+    pa, ea = trajectory(phiA0, HA, JA_ops, np.random.default_rng(1000+trial))
+
+    pb, eb = trajectory(V_AB @ phiA0, HB, JB_ops, np.random.default_rng(1000+trial))
+
+    same &= (ea == eb); nev += len(ea)
+
+    worst = max(worst, 1-abs(np.vdot(V_AB @ pa, pb)))
+
+print(f"9. continuous time: 200 trajectories, {nev} events; "
+
+      f"identical event records in A and B: {same}")
+
+print(f"   max(1-|<V psi_A|psi_B>|) at final time = {worst:.1e}")
+
+
+
+# ---- 10. generic parameters: do distinct histories reach the same present ray?
+
+fin = [(h, v[1]) for h, v in dA.items()]
+
+G = np.array([v for _, v in fin]); ov = np.abs(G.conj() @ G.T)
+
+np.fill_diagonal(ov, 0); best = ov.max()
+
+ncoinc = int((ov > 1 - 1e-10).sum() // 2)
+
+F2 = best**2; helstrom = 0.5*(1 - np.sqrt(1 - F2))
+
+print(f"10. generic parameters, {len(fin)} three-stage histories: "
+
+      f"exact coincidences = {ncoinc}; largest overlap = {best:.4f}")
+
+print(f"    minimum error probability for telling that pair apart (Helstrom) = {helstrom:.3f}")
+
+
+
+# ---- 11. finite-width flashes: every present state is reachable by every history
+
+Phi = rng.normal(size=d2) + 1j*rng.normal(size=d2); Phi /= np.linalg.norm(Phi)
+
+hists = [((0, 1, 1), (1, 2, 4), 'none'), ('none', (0, 2, 0), (0, 1, 3))]
+
+res = []
+
+for h in hists:
+
+    psi = Phi.copy()
+
+    for k in reversed(h):                     # back-propagate: psi_prev ~ W^-1 F_k^-1 psi
+
+        psi = WA.conj().T @ np.linalg.solve(FA[k], psi); psi /= np.linalg.norm(psi)
+
+    psi0, pr = psi.copy(), 1.0
+
+    for k in h:                               # forward run from the reconstructed start
+
+        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
+
+    res.append((abs(np.vdot(psi, Phi)), pr, psi0))
+
+print(f"11. two different 3-stage histories, same present ray: "
+
+      f"|<end|Phi>| = {res[0][0]:.12f}, {res[1][0]:.12f}")
+
+print(f"    history probabilities {res[0][1]:.2e}, {res[1][1]:.2e}; "
+
+      f"overlap of the two initial states = {abs(np.vdot(res[0][2], res[1][2])):.3f}")
+
+
+
+# ---- 12. a history-dependent (QRF-covariant) law is not a kernel on the present state
+
+# second instrument: same flashes, pair weights q = (1/2, 1/4, 1/4) instead of 1/3 each
+
+def kraus_q(width, q):
+
+    ws = np.array([wfun(r, width) for r in range(N)]); ws = ws/ws.sum()
+
+    out = {'none': np.sqrt(1-lam)*np.eye(D)}
+
+    for (i, j), qq in zip(pairs, q):
+
+        for dd in range(N):
+
+            out[(i, j, dd)] = np.sqrt(lam*qq)*sum(np.sqrt(ws[(r-dd) % N])*P(i, j, r)
+
+                                                  for r in range(N))
 
     return out
 
+def law(Fa, Fb):                    # instrument for transitions after the first
 
+    return lambda first: Fa if (first != 'none' and first[:2] == (0, 1)) else Fb
 
-def dephase(rho, A, sig):
+def run_law(psi, hist, Fa, Fb, Wm):
 
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
+    pr = 1.0
 
-    w, V = eigh(A)
+    for m, k in enumerate(hist):
 
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
+        Fm = Fa if m == 0 else law(Fa, Fb)(hist[0])
 
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
+        v = Fm[k] @ (Wm @ psi); q = np.vdot(v, v).real; pr *= q; psi = v/np.sqrt(q)
 
+    return psi, pr
 
+def next_law(psi, first, Fa, Fb, Wm):
 
-print('C1. Random-kick form of the unread Gaussian collapse channel')
+    Fm = law(Fa, Fb)(first)
 
-nc, sig = 24, 0.8
+    return np.array([np.linalg.norm(Fm[k] @ (Wm @ psi))**2 for k in Fa])
 
-a1, a2 = modes(nc, 2)
+# (a) finite width, across initial conditions: invert the two branch products
 
-q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
+FA_q = {k: red(K, JA) for k, K in kraus_q(s, (0.5, 0.25, 0.25)).items()}
 
-p = [1j * (a.T - a) / np.sqrt(2) for a in (a1, a2)]
+Phi_c = WA.conj().T @ ket(1, 3)                         # present ray; W Phi_c = |1,3>
 
-A = 0.6 * q[0] - 0.3 * q[1] + 0.2 * p[0] + 0.5 * p[1]
+br1, br2 = ((0, 1, 2), (1, 2, 0)), ('none', (1, 2, 0))
 
-w, V = eigh(A)
-
-d = w[:, None] - w[None, :]
-
-Mex = np.exp(-d**2 / (8 * sig**2))
-
-dy = 0.01
-
-ys = np.arange(w.min() - 8 * sig, w.max() + 8 * sig, dy)
-
-kap = lambda y: (2 * np.pi * sig**2)**-0.25 * np.exp(-(w - y)**2 / (4 * sig**2))
-
-Mk = sum(dy * np.outer(kap(y), kap(y)) for y in ys)
-
-tq, wq = np.polynomial.hermite.hermgauss(80)
-
-st = 1 / (2 * sig)                     # standard deviation of the kick parameter t
-
-Mru = sum(wt * np.exp(-1j * np.sqrt(2) * st * tt * d) for tt, wt in zip(tq, wq))
-
-Mru = Mru / np.sqrt(np.pi)
-
-print('   Kraus integral over y vs exact multiplier:     max dev %.1e' % np.abs(Mk - Mex).max())
-
-print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(Mru - Mex).max())
-
-
-
-print('C2. Energy-momentum cost')
-
-# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
-
-mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
-
-for nc in (140, 180):
-
-    a = ladder(nc + 8)
-
-    Q = (a + a.T) / np.sqrt(2 * mass * om)
-
-    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
-
-    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
-
-    H, Qt = H[:nc, :nc], Q[:nc, :nc]
-
-    e0, U0 = eigh(H)
-
-    rng = np.random.default_rng(31)
-
-    c = rng.normal(size=8) + 1j * rng.normal(size=8)
-
-    psi = np.zeros(nc, complex)
-
-    psi[:8] = c / np.linalg.norm(c)
-
-    dE = []
-
-    for vec in (U0[:, 0], psi):
-
-        rho = np.outer(vec, vec.conj())
-
-        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
-
-    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
-
-          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
-
-# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
-
-nc, sig = 24, 0.8
-
-Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+starts = []

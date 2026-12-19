@@ -1,6 +1,6 @@
 # Deal's Worth
 
-Part 01 of 22 (1,776 words)
+Part 01 of 22 (1,777 words)
 
 Literary Fiction Work titled "Deal's Worth"
 
@@ -58,7 +58,7 @@ The resulting universe is governed by explicit, permanent rules rather than arbi
 
 
 
-Outside the simulation, natural law permanently binds a conscious being to its biological substrate. Inside the simulation, however, consciousness can continue through different physical forms without duplication. Rather than creating copies, transitions relocate a single continuous controlling thread into new embodiments. Identity therefore persists through continuity of existence, while biological configurations serve as the system’s way of tracking that continuing individual rather than constituting identity themselves. That is the working functional stable design that Eric implemented when it comes to his created universe.
+Outside the simulation, natural law permanently binds a biological conscious being to its biological substrate. Inside the simulation, however, consciousness can continue through different physical forms without duplication. Rather than creating copies, transitions relocate a single continuous controlling thread into new embodiments. Identity therefore persists through continuity of existence, while biological configurations serve as the system’s way of tracking that continuing individual rather than constituting identity themselves. That is the working functional stable design that Eric implemented when it comes to his created universe.
 
 
 
