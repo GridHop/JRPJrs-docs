@@ -1,6 +1,32 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 67 (1,799 words)
+Part 07 of 67 (1,791 words)
+
+earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
+
+persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
+
+rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
+
+temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
+
+temporal parts: a system that is straight and was bent is straight, and the present world has the
+
+past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
+
+nothing has incompatible properties.
+
+
+
+A stage is not a setting in which systems persist: it is the whole of what exists at one value of
+
+cosmological time, persisting systems included, so no stage persists, and a later stage, however
+
+similar, is a different stage. Where successive states of a system are qualitatively identical,
+
+nothing in the system has changed; the earlier state is still a different state, because it was the
+
+system’s state at an earlier stage, and that stage is no longer present. The present world has
 
 acquired the past-tensed property of having been, at that stage, such that the system was in that
 
@@ -251,35 +277,3 @@ becomes what it next is, in accordance with physical law.
 The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
 
 universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
-
-supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
-
-
-
-        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
-
-
-
-These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
-
-
-
-        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
-
-
-
-Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
-
-gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
-
-turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
-
-every intermediate σ, State A turns into State B by passing through every state between them.
-
-Because a state includes how the universe is changing at its stage (§5.1), each state already
-
-carries the rate at which it is turning into later states: in general relativity, the extrinsic
-
-curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
-
-that rate itself changes (§7, §8). Under stochastic laws, State A fixes not a single State B but the

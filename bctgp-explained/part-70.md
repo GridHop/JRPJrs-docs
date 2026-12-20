@@ -1,6 +1,88 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 70 of 73 (1,787 words)
+Part 70 of 74 (1,796 words)
+
+      | and in a random state            |                                   |
+
+
+
+C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
+
+      | vs Fourier formula               |                                   |
+
+
+
+C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
+
+      | ΔP timelike                      |                                   |
+
+
+
+C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
+
+      | and variance both equal to λ ×   |                                   |
+
+      | area = 96                        |                                   |
+
+
+
+C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
+
+      | against the cell bound           |                                   |
+
+
+
+C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
+
+      | extensions, 300 admissible       |                                   |
+
+      | configurations                   |                                   |
+
+
+
+C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
+
+      | laws: across linear extensions;  |                                   |
+
+      | vs closed-form characteristic    |                                   |
+
+      | function                         |                                   |
+
+
+
+C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
+
+      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
+
+      | two orders; unread channels in   |                                   |
+
+      | either order give the same state |                                   |
+
+
+
+C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
+
+      | ordered by center time in two    |                                   |
+
+      | frames                           |                                   |
+
+
+
+C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
+
+      | extension of the causal order,   |                                   |
+
+      | 300 admissible configurations    |                                   |
+
+
+
+C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
+
+      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
+
+      | configuration: target law with   |                                   |
+
+      | and without a causally separated |                                   |
 
       | kick, collapse, or Lüders        |                                   |
 
@@ -293,73 +375,3 @@ print('   Gaussian mixture of kicks vs exact multiplier: max dev %.1e' % np.abs(
 
 
 print('C2. Energy-momentum cost')
-
-# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
-
-mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
-
-for nc in (140, 180):
-
-    a = ladder(nc + 8)
-
-    Q = (a + a.T) / np.sqrt(2 * mass * om)
-
-    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
-
-    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
-
-    H, Qt = H[:nc, :nc], Q[:nc, :nc]
-
-    e0, U0 = eigh(H)
-
-    rng = np.random.default_rng(31)
-
-    c = rng.normal(size=8) + 1j * rng.normal(size=8)
-
-    psi = np.zeros(nc, complex)
-
-    psi[:8] = c / np.linalg.norm(c)
-
-    dE = []
-
-    for vec in (U0[:, 0], psi):
-
-        rho = np.outer(vec, vec.conj())
-
-        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
-
-    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
-
-          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
-
-# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
-
-nc, sig = 24, 0.8
-
-Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
-
-H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
-
-H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
-
-av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
-
-A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
-
-rng = np.random.default_rng(32)
-
-psi = np.zeros(nc * nc, complex)
-
-for n1 in range(3):
-
-    for n2 in range(3):
-
-        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
-
-psi /= np.linalg.norm(psi)
-
-vac = np.zeros(nc * nc)
-
-vac[0] = 1
-
-pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)

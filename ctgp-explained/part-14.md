@@ -1,6 +1,58 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 14 of 67 (1,786 words)
+Part 14 of 67 (1,790 words)
+
+• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
+
+  applies.
+
+
+
+The transition between regimes is not a discontinuity but a crossover parameterized by the
+
+dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
+
+a density-dependent suppression factor α(ρ) on the GR Lagrangian:
+
+
+
+        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
+
+
+
+The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
+
+and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
+
+is retained at all densities, reflecting the fact that the generative ordering structure of σ is
+
+active across both regimes — it is never suppressed, because it is the structure from which the
+
+geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
+
+gives a smooth crossover centered at ρ = ρ_P.
+
+
+
+An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
+
+the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
+
+interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
+
+reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
+
+approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
+
+an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
+
+the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
+
+whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as
 
 primary (Emergent Metric Principle, §10.3), treating S_{ext}(σ) as valid only where the continuum
 
@@ -271,43 +323,3 @@ and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gra
 accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
 
 carry non-identical local times simultaneously. More generally, global time and local time are
-
-always co-present. Global time is universal cosmological time; local time is the proper time each
-
-system carries; and while a system’s local time continues, every event on its worldline lies on a
-
-level set of cosmological time and so occurs at that level set’s global time. This introduces no
-
-second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
-
-cosmological time and local time are both time and equally valid as time: neither is a lesser or
-
-conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
-
-the cosmic value is the congruence along which it is measured and the fact that its level sets
-
-foliate the spacetime, not that it is a different sort of thing.
-
-
-
-This is why the matter-frame congruence enters as a realization rather than as a criterion of
-
-membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
-
-comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
-
-Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
-
-parameter; it does not impose a shared clock on the events the parameter orders.
-
-
-
-This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
-
-change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
-
-still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Being part of the
-
-advancing present is not conditional on possessing a changing state variable: under Postulate 2, a
-
-persisting system continues through the gapless generation of its successive states. What is

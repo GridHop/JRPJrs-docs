@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 27 of 67 (1,793 words)
+Part 27 of 67 (1,800 words)
+
+distinguish physical-state identity, historical identity, and observational indistinguishability,
+
+and show that the present quantum state need not determine the complete past. The construction
+
+demonstrates the joint mathematical consistency of these commitments without deriving their
+
+ontological interpretation or establishing physical adequacy.
+
+
+
+We then formulate a compatibility program for relativistic quantum field theory, quantum clocks, and
+
+quantum gravity. For specified causally local instruments, we establish conditions for foliation-
+
+independent outcome histories and operational no-signaling. Free-field detector and Gaussian-
+
+collapse constructions identify both sufficient conditions for causal admissibility and obstructions
+
+to extending them to arbitrary local operations and to covariantly located collapses. We calculate
+
+the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
+
+guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
+
+structure.
+
+
+
+To distinguish formal collapse prescriptions from physical implementations, we compare center-time
+
+ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
+
+yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
+
+orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
+
+records even in spatially infinite universes. Interfering collapse regions, however, produce
+
+different joint outcome laws, showing that this local coupling does not in general reproduce a
+
+prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
+
+postulate, and infinite-volume generation of the physical state remains open. We also give clock-
+
+neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
+
+between alternative clock-dependent interaction orders.
+
+
+
+These results establish a concrete mathematical compatibility framework, not a completed
+
+relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
+
+from the identity of realized events, identify which features of single-outcome dynamics survive
+
+changes of reference frame and foliation, and isolate the additional physical requirements for
 
 relativistic collapse, temporal quantum reference frames, and quantum gravity.
 
@@ -279,57 +337,3 @@ history consistency theorem under which, in causally local finite models, the ch
 foliation is empirically invisible. In relativistic form, it includes networks of gapless detectors
 
 on a free field with operational no-signaling in Sorkin’s configuration, a regulated spontaneous-
-
-collapse network built from Gaussian collapses of smeared fields together with the exact energy cost
-
-of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
-
-Poisson-distributed locations, conditionally on causally orderable configurations, together with the
-
-obstructions to a fully covariant version and a candidate completion using cosmological time that is
-
-developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
-
-which the interventions are part of the constraint. Part IX also states the remaining obligations
-
-and possible obstructions precisely, so that each direction can be pursued as a sequence of
-
-mathematical results.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q2. Background
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In standard quantum mechanics, states are written relative to an external classical reference frame:
-
-positions are measured from a fixed origin. If the universe is treated as closed, there is no
-
-external frame, and only relations between subsystems are physical. The perspective-neutral
-
-framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
-
-implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
-
-The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
-
-(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
-
-These states make no reference to any external frame. Choosing a subsystem as reference frame
-
-defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
-
-subsystems relative to that frame, and changes of quantum reference frame are compositions of one
-
-reduction map with the inverse of another. This construction reproduces the frame changes of

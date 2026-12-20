@@ -1,6 +1,66 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 19 of 67 (1,789 words)
+Part 19 of 67 (1,794 words)
+
+n^μ∇_μ n_ν = −∂_ν ln√f − n_ν n^μ∂_μ ln√f = −D_ν ln√f. □
+
+
+
+Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
+
+If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
+
+flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
+
+the effective potential
+
+
+
+        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
+
+
+
+On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/(aH))², and
+
+inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
+
+therefore responds to matter density far more strongly than to gravity.
+
+
+
+11.2 Relative Tilt Between the Generation Flow and Matter
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Linearize about FLRW in longitudinal gauge, with pressureless matter and λ = 0. Write the covariant
+
+velocities of the two flows as u_i = ∂_i V, so that V_σ = −δσ/σ̄̇ for the generation flow, while
+
+matter obeys V̇_m = −Φ. The linearized norm condition gives δσ̇ = Φσ̄̇ + δf/(2σ̄̇).
+
+
+
+Proposition 11.2 (Relative tilt). The relative tilt T ≡ V_σ − V_m is gauge-invariant and obeys
+
+
+
+        Ṫ = −(ḟ/(2f̄)) T − Δ_f,  Δ_f ≡ δf/(2f̄) + (ḟ/(2f̄)) V_m,
+
+
+
+with the metric potential Φ cancelling identically. For f = f(σ), Δ_f = −(ḟ/(2f̄))T and Ṫ = 0, so
+
+the physical relative velocity v = kT/a decays as 1/a. For f = ρ_c²/ρ_*² in the matter era, the
+
+equation becomes Ṫ − 3HT = −Δ_c, where Δ_c is the comoving density contrast, with solution
+
+
+
+        T = C a³ + 2Δ_c/H,  v = C k a² + 2 (k/(aH)) Δ_c.
+
+
 
 Two conclusions follow for density weighting. A primordial tilt grows as a² during matter domination
 
@@ -289,43 +349,3 @@ Proposition 12.1 (Observational equivalence of presentist and eternalist reading
 g_{μν}, matter fields, dynamical laws, probability measure μ over admissible histories). Call a
 
 quantity *observable* if it is a function of the physical records present to an observer at the
-
-stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
-
-Then every observable has the same probability distribution under P and under E, and no experiment
-
-can discriminate between them.
-
-
-
-Proof. An observation is a physical process, and its outcome is a function of the records present at
-
-the stage where it occurs. Both readings assign the same admissible histories and the same measure
-
-μ, and hence the same distribution of present records at every stage, so each observable has the
-
-same distribution — the pushforward of μ — under both. □
-
-
-
-Remark (what is observed). Every observation available to an observer is an observation of present
-
-records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
-
-information about an earlier state, but information about another time is not the existence of that
-
-time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
-
-a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
-
-existing past state is not there to be observed; the notion of observing one is incoherent within
-
-the ontology. The same holds for the future, which a present observer can predict or represent but
-
-cannot observe, because it has not been generated. This does not break the equivalence; it is the
-
-reason the equivalence holds. Eternalism does not permit observation of another time either: its
-
-earlier events exist, but not at the observer’s location, and an observer interacts only with the
-
-records present there. Neither ontology allows an observer to observe another time as present. They

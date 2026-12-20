@@ -1,6 +1,96 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 55 of 67 (1,794 words)
+Part 55 of 67 (1,793 words)
+
+Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
+
+
+
+Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
+
+    Communications in Mathematical Physics, 243(3), 461–470.
+
+
+
+Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
+
+    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
+
+
+
+Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
+
+
+
+Bigelow, J., & Pargetter, R. (1989). Vectors and change. British Journal for the Philosophy of
+
+    Science, 40(3), 289–306.
+
+
+
+Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
+
+    Physical Review, 85, 166–179; 180–193.
+
+
+
+Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
+
+    Review Letters, 59(5), 521–524.
+
+
+
+Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
+
+    apparatus. Physical Review D, 103, 025017.
+
+
+
+Bourne, C. (2006). A Future for Presentism. Oxford University Press.
+
+
+
+Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
+
+    Press.
+
+
+
+Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
+
+    Letters, 66, 260–263.
+
+
+
+Broad, C. D. (1923). Scientific Thought. Routledge.
+
+
+
+Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
+
+    University Press.
+
+
+
+Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
+
+    gravity. Physical Review D, 51, 5600–5629.
+
+
+
+Callender, C. (2017). What Makes Time Special? Oxford University Press.
+
+
+
+Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
+
+    Wesley.
+
+
+
+Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
+
+
 
 Castro-Ruiz, E., Giacomini, F., Belenchia, A., & Brukner, Č. (2020). Quantum clocks and the temporal
 
@@ -455,95 +545,5 @@ Riess, A. G., et al. (1998). Observational evidence from supernovae for an accel
 Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
 
     relativity. Philosophy of Science, 33(4), 341–344.
-
-
-
-Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
-
-
-
-Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.
-
-
-
-Savitt, S. F. (2009). The transient nows. In W. C. Myrvold & J. Christian (Eds.), Quantum Reality,
-
-    Relativistic Causality, and Closing the Epistemic Circle. Springer.
-
-
-
-Schwinger, J. (1948). Quantum electrodynamics. I. A covariant formulation. Physical Review, 74,
-
-    1439–1461.
-
-
-
-Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford University Press.
-
-
-
-Skow, B. (2015). Objective Becoming. Oxford University Press.
-
-
-
-Smolin, L. (2013). Time Reborn. Houghton Mifflin Harcourt.
-
-
-
-Sorkin, R. D. (1993). Impossible measurements on quantum fields. In B. L. Hu & T. A. Jacobson
-
-    (Eds.), Directions in General Relativity, Vol. 2 (pp. 293–305). Cambridge University Press.
-
-
-
-Sorkin, R. D. (2003). Causal sets: Discrete gravity. In Lectures on Quantum Gravity (pp. 305–327).
-
-    Springer.
-
-
-
-Stein, H. (1991). On relativity theory and openness of the future. Philosophy of Science, 58(2),
-
-    147–167.
-
-
-
-Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous
-
-    alloys. Philosophical Transactions of the Royal Society A, 240(826), 599–642.
-
-
-
-Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
-
-
-
-Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
-
-    fields. Progress of Theoretical Physics, 1, 27–42.
-
-
-
-Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
-
-    Bulletin, 215, 216–242.
-
-
-
-Tooley, M. (1988). In defense of the existence of states of motion. Philosophical Topics, 16(1),
-
-    225–254.
-
-
-
-Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
-
-    Statistical Physics, 125, 821–840.
-
-
-
-Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
-
-    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
 
 

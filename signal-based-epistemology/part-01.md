@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 01 of 17 (1,787 words)
+Part 01 of 18 (1,795 words)
 
 A SIGNAL-BASED EPISTEMOLOGY
 
@@ -96,9 +96,9 @@ The analysis examines the constraints that logic, physics—including thermodyna
 
 quantum mechanics—and computation place on what can be known, concluding that some truths may be
 
-ontologically determinate yet epistemically inaccessible, and that the limits of knowledge are
+factual yet unknowable, and that the limits of knowledge are structural rather than merely
 
-structural rather than merely technological.
+technological.
 
 
 
@@ -378,7 +378,7 @@ This leads to an important boundary condition:
 
 
 
-> There may exist truths that are ontologically real but epistemically inaccessible.
+> Some truths may be factual yet unknowable.
 
 
 
@@ -407,3 +407,5 @@ aspects of cognition, though they rest on implicit confirmation, operate prior t
 of reflective confirmation (Section 3.6).
 
 
+
+Thus, while confirmation is required for knowledge claims, the capacity to confirm is itself

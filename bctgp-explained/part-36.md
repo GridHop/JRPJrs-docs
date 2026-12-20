@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 36 of 73 (1,797 words)
+Part 36 of 74 (1,792 words)
+
+an element of the probability space defined below. The set of admissible histories lists the
+
+alternatives the law permits. It does not represent alternative histories that exist side by side,
+
+and a probability measure on future trajectories describes possible continuations of the present,
+
+not an existing future.
+
+
+
+Within CTGP no state or event exists as future. Each state first exists as the present, and each
+
+realized transition becomes part of the actual past only after it has occurred. The actual past is
+
+therefore not a completed structure containing future events: it grows as successive presents are
+
+generated, without revision of what has occurred. What has occurred cannot later become something
+
+else (C-b), although records, memories, and evidence about it can change, which is the distinction
+
+between truth and recoverability (C-i). In each branch domain only one history is ever realized. At
+
+each stage its actual past consists exclusively of events that have already occurred, and the other
+
+admissible histories are either possibilities represented by the law or, under Postulate 6, the
+
+pasts of other branch domains; none is an additional existing history. When the text speaks of a
+
+complete history, completeness is relative to a specified finite stage, or to a trajectory used in
+
+probabilistic analysis; it never means that the future has occurred or exists tenselessly.
+
+
+
+Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state
+
+Ψ_{σ_0}. Let
+
+
+
+        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ_0}) > 0 }
+
+
 
 be the set of admissible histories of length n, the possible event sequences of nonzero probability.
 
@@ -279,59 +323,3 @@ concerns a stage σ″ < σ and was added in the transition out of σ″; no tra
 concerning any other stage. (ii) Consequently no transition, whatever event it realizes, adds or
 
 alters an entry concerning a stage before the one it leaves, and reproducing a present physical
-
-state does not reproduce a truth profile: admissible complete states with the same physical state S
-
-and different truth profiles exist.
-
-
-
-Proof. (i) By Definition 4.6, the transition σ″ → σ‴ adds exactly Had(σ″, [Ψ_{σ″}]) and
-
-Had(σ″ → σ‴, k), and L_{σ_0} = ∅; induction on the number of transitions gives the claim. (ii) The
-
-first part follows from (i). For the second, Proposition 4.12 gives, for a present ray [Φ] and two
-
-distinct event sequences ω ≠ ω*, initial states from which each sequence ends at [Φ]; the resulting
-
-complete states share S = [Φ] and have L(ω) ≠ L(ω*). □
-
-
-
-In the terms of Parts I–IV, a truth profile cannot be copied: copying is a transition, and what a
-
-transition adds to the profile concerns only the stage it leaves (Parts I–IV, §5.2.6 and Proposition
-
-17.38). Under Postulate 6 the proposition holds within each branch domain (Parts I–IV, §5.2.6).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q5. The Criteria
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q5.1 The Determinacy Criterion (Task T1)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
-
-determinate propositions fall into three tiers.
-
-
-
-    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
-
-    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴,
-
-    k) ∈ L_σ. Boolean combinations of Tier 1 propositions are determinate.
-
-
-
-    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.

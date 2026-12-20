@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 73 (1,798 words)
+Part 37 of 74 (1,792 words)
+
+state does not reproduce a truth profile: admissible complete states with the same physical state S
+
+and different truth profiles exist.
+
+
+
+Proof. (i) By Definition 4.6, the transition σ″ → σ‴ adds exactly Had(σ″, [Ψ_{σ″}]) and
+
+Had(σ″ → σ‴, k), and L_{σ_0} = ∅; induction on the number of transitions gives the claim. (ii) The
+
+first part follows from (i). For the second, Proposition 4.12 gives, for a present ray [Φ] and two
+
+distinct event sequences ω ≠ ω*, initial states from which each sequence ends at [Φ]; the resulting
+
+complete states share S = [Φ] and have L(ω) ≠ L(ω*). □
+
+
+
+In the terms of Parts I–IV, a truth profile cannot be copied: copying is a transition, and what a
+
+transition adds to the profile concerns only the stage it leaves (Parts I–IV, §5.2.6 and Proposition
+
+17.38). Under Postulate 6 the proposition holds within each branch domain (Parts I–IV, §5.2.6).
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q5. The Criteria
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q5.1 The Determinacy Criterion (Task T1)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
+
+determinate propositions fall into three tiers.
+
+
+
+    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
+
+    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴,
+
+    k) ∈ L_σ. Boolean combinations of Tier 1 propositions are determinate.
+
+
+
+    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
 
     For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
 
@@ -309,49 +365,3 @@ forms (W^A, {F^A_k}) and (W^B, {F^B_k}). Let Ψ_{σ_0} ∈ H_{phys}, ψ^A_{σ_0}
 
 
     (a) For every finite sequence ω = (k_1, …, k_n), the probability of ω is the same whether
-
-    computed in frame A, in frame B, or in the neutral description.
-
-
-
-    (b) Along every history ω of nonzero probability, the frame-propagated states satisfy
-
-    ψ^B_{σ_j} ≐ V_{A→B} ψ^A_{σ_j} for j = 0, …, n.
-
-
-
-    (c) Consequently the probability measure over histories is frame-independent, the sets ℋ_n of
-
-    admissible histories coincide in all frames, and if D^A_{σ_0} and D^B_{σ_0} correspond, then for
-
-    every realized history the descriptions D^A_{σ_n} and D^B_{σ_n} generated from them correspond.
-
-
-
-Proof. By induction on n. Suppose ψ^A_{σ_j} ≐ R_A Ψ_{σ_j} and ψ^B_{σ_j} ≐ R_B Ψ_{σ_j}. By Lemma 3.7,
-
-Pr^A(k) = ‖F^A_k W^A R_A Ψ_{σ_j}‖² = ‖R_A F_k W Ψ_{σ_j}‖² = ‖F_k W Ψ_{σ_j}‖², and likewise for frame
-
-B. The updated frame states are R_A Ψ_{σ_{j+1}} and R_B Ψ_{σ_{j+1}} after normalization, which gives
-
-(b). The probability of a sequence is the product of conditional probabilities, which gives (a) and
-
-the equality of the sets ℋ_n. For (c), the truth-profile updates in the two frames add τ_A(ΔL) and
-
-τ_B(ΔL) for the same neutral ΔL, so (C3) is preserved; (C1) is preserved because both frames advance
-
-the same stage index; and (C2) is (b). □
-
-
-
-Corollary 5.13 (Failure of same-form laws). If frame B adopts a law with the same matrices as frame
-
-A’s law but written in B’s coordinates, that is, W^B = W^A and F^B_k = F^A_k as matrices, then in
-
-general the two frames assign different probabilities to the same histories and do not describe one
-
-world.
-
-
-
-Proof. Such a pair satisfies Definition 5.11 only if W^A and every F^A_k commute with V_{A→B}, which

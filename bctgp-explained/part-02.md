@@ -1,6 +1,6 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 02 of 73 (1,788 words)
+Part 02 of 74 (1,788 words)
 
 foregrounded, is the explanatory gap between block universe ontology and the very existence of
 
@@ -290,36 +290,28 @@ that the ontology must itself contain.
 
 
 
+CTGP does not derive why generation occurs, and no ontology of time derives its own starting point:
+
+the block view takes a complete four-dimensional whole without becoming as given, just as CTGP takes
+
+generation as given. Causes explain which states generation produces, tracing back to the early
+
+universe, but every causal explanation already relies on states coming about from earlier ones, so
+
+causes cannot explain why there is becoming at all; and deriving becoming from something that does
+
+not become would only make that something the primitive instead. What CTGP owes is not a derivation
+
+but a showing that its primitive does work, and it does: generation gives the causal, record-
+
+forming, and experiential arrows of time one source, gives experienced passage something real to
+
+track, excludes closed timelike curves, grounds an open future, and exposes the ontology to
+
+refutation through its requirement that the laws be generable from the present state.
+
+
+
 CTGP takes this challenge as a positive constraint on ontology: an adequate ontology of time must
 
 not merely describe the temporal ordering of events but must contain genuine temporal becoming if
-
-experienced passage is to track something real. The generative presentist structure of CTGP is its
-
-response.
-
-
-
-2.3 What CTGP Adds to Prior Becoming-Theories
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Existing theories of becoming in the literature — notably Ellis and Rothman's 'crystallizing block
-
-universe' (Ellis & Rothman 2010), together with the presentist appeals to cosmic time defended by
-
-Craig (Craig 2001) and Zimmerman (Zimmerman 2011) — establish the basic architecture but leave open
-
-several questions that CTGP addresses explicitly. First, they do not provide a physically grounded
-
-growth parameter defined without coordinates for realistic, inhomogeneous spacetimes: cosmic-time
-
-presentists usually take the present from the homogeneous slices of idealized Friedmann models or
-
-from the rest frame of the cosmic background radiation. CTGP identifies the growth parameter with
-
-cosmological time, a geometric invariant fixed by the causal and metric structure of the spacetime
-
-(§6.1). Second, they do not engage the phenomenology of conscious experience as a constraint on the

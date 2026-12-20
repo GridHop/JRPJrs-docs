@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 71 of 73 (1,799 words)
+Part 71 of 74 (1,799 words)
+
+# (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)
+
+mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7
+
+for nc in (140, 180):
+
+    a = ladder(nc + 8)
+
+    Q = (a + a.T) / np.sqrt(2 * mass * om)
+
+    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)
+
+    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)
+
+    H, Qt = H[:nc, :nc], Q[:nc, :nc]
+
+    e0, U0 = eigh(H)
+
+    rng = np.random.default_rng(31)
+
+    c = rng.normal(size=8) + 1j * rng.normal(size=8)
+
+    psi = np.zeros(nc, complex)
+
+    psi[:8] = c / np.linalg.norm(c)
+
+    dE = []
+
+    for vec in (U0[:, 0], psi):
+
+        rho = np.outer(vec, vec.conj())
+
+        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)
+
+    print('   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f'
+
+          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))
+
+# (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)
+
+nc, sig = 24, 0.8
+
+Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])
+
+H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])
+
+H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))
+
+av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])
+
+A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]
+
+rng = np.random.default_rng(32)
+
+psi = np.zeros(nc * nc, complex)
+
+for n1 in range(3):
+
+    for n2 in range(3):
+
+        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()
+
+psi /= np.linalg.norm(psi)
+
+vac = np.zeros(nc * nc)
+
+vac[0] = 1
+
+pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)
 
 res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real
 
@@ -439,67 +509,3 @@ while found < 4:
     Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
 
     sg = np.array([0.8, 0.9, 1.0])
-
-    for s in rng.normal(size=(4, 3)):
-
-        def ms(m, w_, s=s):
-
-            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-        for o in orders:
-
-            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
-
-            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
-
-    laws = [binned_law(o, eigs, sg, 3) for o in orders]
-
-    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
-
-    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
-
-print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
-
-print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
-
-print('       64-cell binned history laws: max difference between linear extensions %.1e,'
-
-      % ord_dev)
-
-print('       normalization error %.1e' % norm_dev)
-
-pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
-
-R, E = geometry(pts, dl, scale)
-
-cu, cw = realize(E)
-
-eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
-
-sg = np.array([0.8, 0.9])
-
-rho = np.zeros((ncut, ncut), complex)
-
-rho[0, 0] = 1
-
-A2 = cu[1] * qo + cw[1] * po
-
-rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
-
-var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
-
-var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
-
-print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
-
-print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
-
-      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
-
-l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
-
-print('       binned joint laws for the two orders: total-variation distance %.4f'
-
-      % (0.5 * np.abs(l12 - l21).sum()))

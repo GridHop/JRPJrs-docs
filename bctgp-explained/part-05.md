@@ -1,6 +1,34 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 05 of 73 (1,794 words)
+Part 05 of 74 (1,795 words)
+
+B by passing through every stage between them.
+
+
+
+Postulate 2 (Causal Continuity): The present state of the universe arises as the causal continuation
+
+of immediately prior physical states. Every event in the present is linked through chains of
+
+physical interaction to earlier events within its past light cone. In the emergent-geometric regime,
+
+this causal ordering is represented by relativistic spacetime geometry; more fundamentally, causal
+
+ordering is the primitive structure from which spacetime geometry is reconstructed (Causal
+
+Reconstruction Principle, §10.3). Generative ordering is therefore prior to metric structure, not
+
+derived from it.
+
+
+
+Postulate 3 (Cosmological Temporal Parameter): The progression of the present boundary is
+
+parameterized by cosmological time. In the big-bang-origin formulation used here, this is the
+
+maximal proper time elapsed since the initial singularity (§6.1); a surface-relative generalization
+
+for bouncing spacetimes is given in §6.10.1. In the emergent geometric regime, the generation
 
 parameter σ is a monotone relabeling of this function (Appendix A.3). This provides a physically
 
@@ -160,15 +188,15 @@ involved still exist. The past as such does not exist and never did: each earlie
 
 but none existed as past. The past, then, is what the term “the past” refers to, not the term or
 
-concept itself. The term and the concept it expresses exist as abstractions that let language refer
+concept itself. The term exists in its spoken, written, and neural instances, and the concept it
 
-to what was the case; what they refer to does not exist, yet it is factual. The currently existing
+expresses is an abstraction that people use to refer to what was the case; what they refer to does
 
-universe has that past, without the earlier states themselves needing to coexist with it, and its
+not exist, yet it is factual. The currently existing universe has that past, without the earlier
 
-past-tensed properties, set out below, make truths about the past true whether or not any record of
+states themselves needing to coexist with it, and its past-tensed properties, set out below, make
 
-them remains.
+truths about the past true whether or not any record of them remains.
 
 
 
@@ -208,23 +236,23 @@ The future as such does not exist and never will: each present to be will exist 
 
 none will exist as future. The future, then, is what the term “the future” refers to, not the term
 
-or concept itself. The term and the concept it expresses exist as abstractions that let language
+or concept itself. The term exists in its spoken, written, and neural instances, and the concept it
 
-refer to what will be the case; what they refer to is not yet generated and so does not exist, and,
+expresses is an abstraction that people use to refer to what will be the case; what they refer to is
 
-unlike the past, it is not yet factual, since the currently existing universe has no future-tensed
+not yet generated and so does not exist, and, unlike the past, it is not yet factual, since the
 
-properties to make statements about later presents true or false. What is settled now is present:
+currently existing universe has no future-tensed properties to make statements about later presents
 
-the present state and the law fix which continuations are possible and how probable each is, and
+true or false. What is settled now is present: the present state and the law fix which continuations
 
-plans, predictions, and expectations are present states. Under Postulate 6, every continuation the
+are possible and how probable each is, and plans, predictions, and expectations are present states.
 
-law admits will be generated in its own branch domain, and which of them will be the main line is
+Under Postulate 6, every continuation the law admits will be generated in its own branch domain, and
 
-not merely unknown but not yet settled; no later present of any branch domain exists before it is
+which of them will be the main line is not merely unknown but not yet settled; no later present of
 
-generated.
+any branch domain exists before it is generated.
 
 
 
@@ -261,23 +289,3 @@ stage exists to ground them. Nor are they records. Records are categorical physi
 carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
 
 can be none of these (§5.2.6). Past-tensed properties belong to the present universe as a whole and,
-
-once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
-
-is a property of *having been such that*. As generation proceeds, such properties are acquired and
-
-none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
-
-measured — the universe’s Lucretian properties have accumulated without loss, and the present
-
-universe has a total Lucretian profile covering every detail of its entire past, including details
-
-of which no record survives. In a universe with no first stage, such as the bounce universe of
-
-§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
-
-profile of properties of the present universe, not a region of spacetime: the earlier stages
-
-themselves no longer exist. This is the precise sense in which the present lawfully descends from
-
-earlier stages: descent is not a relation to something that still exists but a property the present

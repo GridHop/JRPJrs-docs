@@ -1,6 +1,56 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 46 of 73 (1,784 words)
+Part 46 of 74 (1,789 words)
+
+    Proposition 13.7 does not derive a preferred cosmic-time slicing; it shows only that any
+
+    generative order of the events yields the same history measure.
+
+
+
+    (E6) *Interactions and renormalization.* The instruments must arise from an interacting,
+
+    renormalized field dynamics rather than being posited.
+
+
+
+Proposition 13.7 settles none of (E1)–(E6). It shows that the step from finitely many to countably
+
+many events, with a single history measure independent of the generative order, raises no difficulty
+
+of its own. Section 13.6 shows that a finite network of gapless detectors on a free relativistic
+
+field satisfies (E1)–(E3), and (E5) when its coupling regions are separated by level sets of
+
+cosmological time, and §13.7 extends this to spontaneous Gaussian collapses of smeared fields on a
+
+fixed family of regions. Section 13.10 extends it further to collapses at Poisson-distributed
+
+locations, conditionally on causal orderability, and §13.9 gives a sufficient condition for (E3)
+
+that does not depend on free fields. (E4) and (E6) remain open.
+
+
+
+Q13.6 A Relativistic Construction: Gapless Detectors on a Free Field
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The requirements (E1)–(E3) and (E5) can be met exactly in one relativistic setting: finite networks
+
+of gapless two-level detectors coupled linearly to a free scalar field on a fixed globally
+
+hyperbolic spacetime. In this measurement model the realized events are detector outcomes triggered
+
+by specified couplings, not spontaneous flashes; the spontaneous version is discussed in §13.7.
+
+
+
+Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (M, g), obeying a
+
+linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy
 
 [φ(f), φ(h)] = i E(f, h), where E is the causal propagator, the difference of the advanced and
 
@@ -259,43 +309,3 @@ C, Bob’s probability is 0.275038, and Alice’s detector shifts it by −0.021
 −0.046628. These values change by less than 10⁻⁷ when the Fock cutoff is raised from 40 to 50 quanta
 
 per mode. Because Theorem 13.9(b) is state-independent and uses only the commutation relations, the
-
-two-mode realization is an exact test of the algebraic mechanism, not a computation in a particular
-
-spacetime.
-
-
-
-Example 13.10 shows why (E2) and (E3) must be kept separate. Localizing the Kraus operators of each
-
-operation is not enough. Causal admissibility is a property of the actual instruments and of their
-
-composition, and it must be proved for the class of operations in use; Theorem 13.9 proves it for
-
-gapless detector networks on a free field, and Theorem 13.13 for every network of Weyl-diagonal
-
-instruments.
-
-
-
-Connection to CTGP. In a gapless detector network the realized detector outcomes are Tier 1 events,
-
-and the complete present state on an admissible hypersurface consists of the field state together
-
-with the detectors’ records. For a specified network, the law of the next outcome depends only on
-
-that present state, so the network is generable in the sense of Definition 12.1, (A2)–(A5). The
-
-truth profile records the realized outcomes and is dynamically idle. Because cosmological time is in
-
-general only locally Lipschitz (§13.1), the construction is formulated for arbitrary admissible
-
-orderings. A generic globally hyperbolic spacetime also admits smooth Cauchy temporal functions
-
-(Bernal & Sánchez 2003, 2005). Whenever the coupling regions can be separated by level sets of the
-
-cosmological time T, ordering them by T is a linear extension of ≺, because T increases strictly
-
-along future-directed causal curves. CTGP’s generative order is then one of the admissible
-
-foliations, and by Theorem 13.9(a) and Corollary 13.5 the history law is the same for it as for any

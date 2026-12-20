@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 55 of 73 (1,794 words)
+Part 55 of 74 (1,799 words)
+
+postulates readings of pointers and derives the instrument on the field. It thus relocates the
+
+collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
+
+three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
+
+labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
+
+in the dynamics and serves afterwards as the record of y, and the present physical state after the
+
+reading is the normalized conditional state of the field and the other pointers together with that
+
+record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
+
+belong to the present physical state: during its coupling a pointer is part of that state, and the
+
+law of its reading depends only on that state, so the variant is generable for finite configurations
+
+(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
+
+pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
+
+pre-chirped state, and what physical system carries its record. Without such an account, the pointer
+
+variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
+
+from the field to the pointers rather than solving it.
+
+
+
+Which properties survive. Measured against the six parts of Proposition 13.28, the three
+
+implementations compare as follows.
+
+
+
+    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
+
+    same proof. Gapless pointers: holds for every finite configuration, with a separate proof
 
     (Proposition 13.31(a)–(b)), and needs no ordering rule.
 
@@ -273,63 +313,3 @@ Q13.13 Eight Distinctions Any Extension Must Respect
     produce physically detectable preferred-frame effects. Theorem 13.4 identifies, for finite event
 
     structures, one sufficient condition under which it does not: causal locality of the realized-
-
-    event dynamics, relative to an order that must itself be shown to be the operationally relevant
-
-    causal order.
-
-
-
-    (D2) *Ensemble consistency versus realized-history consistency.* A covariant master equation
-
-    does not by itself supply a covariant stochastic ontology (Proposition 13.2).
-
-
-
-    (D3) *Clock neutrality versus absence of ontological ordering.* A constrained quantum theory can
-
-    lack a preferred clock variable while still admitting an additional generative interpretation;
-
-    whether that interpretation is consistent must be proved (§14).
-
-
-
-    (D4) *Conditional compatibility propositions versus completed existence theorems.* The
-
-    Tomonaga–Schwinger and continuum-limit results of Parts I–IV (Proposition 17.16 and Theorem
-
-    17.17) are conditional, and their operator-theoretic and stochastic assumptions require further
-
-    justification before they can count as existence theorems.
-
-
-
-    (D5) *Selective versus unread updates.* Operational no-signaling concerns the unconditioned
-
-    statistics of target outcomes, with the outcomes of all other operations summed over.
-
-    Conditioning on an intermediate outcome is a different question, and Theorem 13.17 does not
-
-    address it.
-
-
-
-    (D6) *Covariance of a law versus invariance of a realization.* A Poisson law for collapse
-
-    centers can be covariant under every isometry, although no realized configuration is invariant,
-
-    and a covariant law for locations does not by itself supply covariant extended events (Theorem
-
-    13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
-
-    experimenter are spontaneous whether or not their locations have a covariant law.
-
-
-
-    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
-
-    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
-
-    localization is an independent obligation of physical adequacy (L2).
-
-

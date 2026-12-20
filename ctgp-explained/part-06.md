@@ -2,6 +2,32 @@
 
 Part 06 of 67 (1,789 words)
 
+CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
+
+a growing block, and it does not leave past truths ungrounded. The formal semantics
+
+(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
+
+as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
+
+
+
+The cost should be stated. Past-tensed properties do not supervene on the present’s categorical
+
+physical configuration, since two present states could agree in every categorical respect while
+
+differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
+
+(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
+
+grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
+
+If past truths supervened on present categorical structure, then losing a record would change what
+
+happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
+
+argument of §3.4: the economy claimed there is unification of the arrows of time under one
+
 mechanism, not parsimony of ontology, and the primitive properties posited here count against the
 
 latter. Because past-tensed properties are acquired through generation rather than consulted by it,
@@ -265,29 +291,3 @@ cessation of an earlier state is not the cessation of what it was a state of.
 A state is not a part of the system whose state it is. A persisting system has no earlier temporal
 
 parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
-
-earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
-
-persisting system is wholly present at each stage it occupies, so persistence in CTGP is endurance
-
-rather than perdurance, the four-dimensionalist view on which a persisting object is a sum of
-
-temporal parts at different times (Sider 2001). Change is accommodated by tense rather than by
-
-temporal parts: a system that is straight and was bent is straight, and the present world has the
-
-past-tensed property of having been, at an earlier stage, such that the system was bent (§5.2.1), so
-
-nothing has incompatible properties.
-
-
-
-A stage is not a setting in which systems persist: it is the whole of what exists at one value of
-
-cosmological time, persisting systems included, so no stage persists, and a later stage, however
-
-similar, is a different stage. Where successive states of a system are qualitatively identical,
-
-nothing in the system has changed; the earlier state is still a different state, because it was the
-
-system’s state at an earlier stage, and that stage is no longer present. The present world has

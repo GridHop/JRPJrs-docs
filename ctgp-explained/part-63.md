@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 63 of 67 (1,789 words)
+Part 63 of 67 (1,800 words)
+
+    max |p - p'| = 6.9e-18, max state deviation = 4.4e-16
+
+    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16
+
+    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16
+
+    non-commuting 'spacelike' pair: total variation between orders = 0.165
+
+15. same channel: True; joint law of (first event, later X outcome):
+
+    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];
+
+    mutual information 0.000 vs 1.000 bits
+
+16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):
+
+    P(backward) = 0.104042655, P(no advance) = 0.338161965;
+
+    infinite-lattice Bessel values 0.104042655, 0.338161965
+
+    max difference = 1.1e-16; P(|displacement| >= 8) = 7.4e-09
+
+    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];
+
+    superposed counter: reading at stage n is n or n+4, each with probability 0.5
+
+17. three-region test, Bob's P(b=1) and its shift under Alice's detector / kick:
+
+    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16
+
+    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628
+
+    cutoff 40 vs 50: max change = 8.8e-08
+
+18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);
+
+    shifts under Alice's detector / kick: -3.3e-16, -5.0e-14
+
+18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);
+
+    shifts under Alice's detector / kick: -8.3e-16, -2.0e-14
+
+Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1
+
+Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix QC. Verification of the Collapse and Two-Clock Results
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of
 
 the program, so that each can be rerun and audited independently of Appendix B. As there, the checks
 
@@ -293,87 +351,3 @@ and C3(e) use a one-mode Fock realization of the commutation data with cutoff 14
 with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.
 
 In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are
-
-smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
-
-Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
-
-
-
-QC.1 Collapse Networks
-
-~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
-
-# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
-
-# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
-
-# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
-
-#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
-
-# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
-
-import numpy as np
-
-from scipy.linalg import eigh, schur, expm
-
-from scipy.special import erf
-
-
-
-Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
-
-bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
-
-
-
-def ladder(nc):
-
-    return np.diag(np.sqrt(np.arange(1, nc)), 1)
-
-
-
-def modes(nc, m):
-
-    """annihilation operators of m modes, each truncated at nc quanta"""
-
-    a1, I = ladder(nc), np.eye(nc)
-
-    out = []
-
-    for k in range(m):
-
-        A = np.array([[1.0]])
-
-        for j in range(m):
-
-            A = np.kron(A, a1 if j == k else I)
-
-        out.append(A)
-
-    return out
-
-
-
-def dephase(rho, A, sig):
-
-    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
-
-    w, V = eigh(A)
-
-    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
-
-    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
-
-
-
-print('C1. Random-kick form of the unread Gaussian collapse channel')
-
-nc, sig = 24, 0.8
-
-a1, a2 = modes(nc, 2)

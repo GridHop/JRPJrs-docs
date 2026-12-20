@@ -1,6 +1,80 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 73 of 73 (1,578 words)
+Part 73 of 74 (1,790 words)
+
+print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
+
+print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
+
+      % tuple(ov['disc']))
+
+print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
+
+print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
+
+print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
+
+      % (ov['dev'][True], ov['dev'][False]))
+
+print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
+
+      % ov['unread'])
+
+print('       trace %.12f' % ov['trace'])
+
+print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
+
+print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
+
+      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
+
+dC = ov['C'] - ov['Cord']
+
+print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
+
+print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
+
+print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
+
+
+
+Output:
+
+
+
+C1. Random-kick form of the unread Gaussian collapse channel
+
+   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
+
+   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
+
+C2. Energy-momentum cost
+
+   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
+
+   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
+
+   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
+
+   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
+
+       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
+
+C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
+
+   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
+
+   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
+
+                                              1.0   0.59905       0.79757
+
+                                              1.5   0.25833       0.60115
+
+                                              2.0   0.08060       0.40465
+
+                                              2.5   0.01510       0.24325
 
    (c) 300 orderable configurations, 1265 collapses, 1176 linear extensions:
 
@@ -345,17 +419,3 @@ Case 1: one record written by an interaction keyed to clock A
    B-time: P_B(-1.0) = 0.021295, P_B(-0.4) = 0.032189, P_B(0.2) = 0.145553, P_B(0.6) = 0.144791
 
    O is a projector on the sector: max |O^2 - O| = 4.0e-15
-
-Case 2: interaction 1 (keyed to A) rotates S; interaction 2 (keyed to B) records S
-
-   P_phys = 0.706791827009   P_A(4.0) = 0.706791827009   P_B(4.68) = 0.706791827009
-
-   definite orders: record first 0.868488 (weight 0.5000), rotation first 0.545095 (weight 0.5000)
-
-   weighted mixture of the two definite orders = 0.706791827009
-
-Case 3: the same interactions, an offset-coherent observable (H_S = 0)
-
-   P(+): clock-neutral 0.926776695297, relative to A 0.926776695297, relative to B 0.926776695297
-
-   (1 + Re<W1 psi, W2 psi>)/2 = 0.926776695297; incoherent mixture of offsets gives 0.500000000000

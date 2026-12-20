@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 15 of 73 (1,793 words)
+Part 15 of 74 (1,792 words)
+
+This freedom is narrower than it appears. Any generation law in which f carries spatial matter
+
+dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
+
+(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
+
+structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
+
+Within the local, stable classes analyzed in §11, the viable generation laws are those of the form
+
+f = f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
+
+epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
+
+constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
+
+aligned with matter.
+
+
+
+6.12 Succession of Hypersurfaces
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
+
+same region, which leaves the development, and therefore which events are co-present, unchanged
+
+(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
 
 lived flow of time tracks.
 
@@ -136,19 +182,21 @@ Predecessor and successor are never present together, so there is no stage at wh
 
 one produces the other. State A does not produce State B as one existing thing produces another;
 
-State A turns into State B, and no stage contains both. Generation is the universe as a whole
+State A turns into State B, and no stage contains both. Generation is the universe as a whole, on
 
-physically, gaplessly, lawfully, and causally transitioning, on its own, from State A into State B
+its own, generating its transitioning from State A into State B, physically, gaplessly, lawfully,
 
-while persisting throughout, a self-transition that can involve change but does not have to (§5.4).
+and causally, while persisting throughout; the transitioning is what is generated, and it can
 
-On CTGP, generation is primitive and tensed: the present has come to be from what was present. The
+involve change but does not have to (§5.4). On CTGP, generation is primitive and tensed: the present
 
-division of labor is exact. Cosmological time supplies the ordering and co-presence of stages
+has come to be from what was present. The division of labor is exact. Cosmological time supplies the
 
-(§6.1), and the initial-value formulation supplies the lawful connection between successive stages.
+ordering and co-presence of stages (§6.1), and the initial-value formulation supplies the lawful
 
-Neither supplies becoming itself, which is the posit that CTGP adds to both.
+connection between successive stages. Neither supplies becoming itself, which is the posit that CTGP
+
+adds to both.
 
 
 
@@ -311,37 +359,3 @@ The restriction of the integration domain to M(σ) is the formal expression of t
 central ontological commitment — not merely a heuristic convenience. In the standard block universe
 
 interpretation, the action is implicitly integrated over the entire four-dimensional manifold,
-
-treating all events as equally real elements of the variational principle. By explicitly limiting
-
-the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
-
-definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
-
-of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
-
-derived from this action are accordingly not constraints on a static block but rules by which each
-
-successor state is generated from the present one. The action expresses this reading; it does not
-
-establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
-
-implements the norm condition and the field equations within a domain that is already specified. It
-
-does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
-
-advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
-
-the formal representation of the history generated up to the present stage, and the field equations
-
-are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
-
-not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
-
-over which the laws are defined, not their local form. A completed block would serve as the domain
-
-for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
-
-formalized in Theorem 17.9 (§17).
-
-

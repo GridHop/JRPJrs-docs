@@ -1,6 +1,98 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 38 of 67 (1,797 words)
+Part 38 of 67 (1,791 words)
+
+Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and
+
+continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
+
+§3; (A7) is vacuous on their domain, which contains no classical spacetime.
+
+
+
+Proof. (A1): the present state is the ray [Ψ_σ] in H_{phys}. (A2): the kernels are Markov; in
+
+discrete time, composition is the product of one-step kernels; in continuous time it follows from
+
+the factorization of record densities (Proposition 9.9). (A3): Definition 4.6 and Theorem 4.8;
+
+Definition 9.5 and Theorem 9.7. (A4): §10.2, with §11 for the sense of future dependence. (A5):
+
+Corollary 4.10 and Proposition 9.9. (A6): Theorems 5.12, 5.16, and 9.10. □
+
+
+
+Q12.3 Three Levels of Compatibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+“Compatibility” is used in three distinct senses, and keeping them apart is essential to every claim
+
+in this Part.
+
+
+
+Level        | What has been established
+
+-------------+----------------------------------------------------------------------------
+
+Conceptual   | No identified logical contradiction under specified assumptions
+
+Mathematical | A well-defined model satisfies CTGP’s stated compatibility conditions
+
+Physical     | The model reproduces the required observations and survives empirical tests
+
+
+
+Table Q3. Three levels of compatibility.
+
+
+
+The finite model establishes mathematical compatibility on its own domain (Proposition 12.2). It
+
+does not establish physical compatibility, and a mathematically consistent model can be physically
+
+inadequate. The results below for the relativistic, temporal, and gravitational directions are of
+
+three kinds: finite-dimensional theorems that are analogues of the required results, conditional
+
+propositions, and open targets.
+
+
+
+Q12.4 Ontology Versus Implementation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP’s foundational ontology is what (P1)–(P6) assert. A relativistic flash model, a Bohmian field
+
+theory, or a quantum-gravitational causal structure might each satisfy Definition 12.1 by quite
+
+different physical mechanisms. They are therefore candidate realizations to be investigated, not
+
+components of CTGP itself. The same holds for the ring model of Part VII: it is one realization,
+
+chosen because every claim about it can be proved.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q13. Relativistic Quantum Fields: Realized-History Consistency
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q13.1 Background Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 The first construction should not quantize gravity. It should assume a fixed classical spacetime
 
@@ -253,59 +345,3 @@ extension that agrees with λ′ in one more position, and induction completes t
 transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows
 
 from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I
-
-extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives
-
-independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using
-
-completeness of their instruments gives ‖v_I(α_I)‖², which involves only instruments in I. (c) Apply
-
-(b) with I = ↓X, which is an order ideal containing X; the marginal on X is a marginal of the law of
-
-α_I. □
-
-
-
-Corollary 13.5 (Foliation-invisibility of the generative order in causally local finite models). In
-
-a causally local event structure, suppose CTGP’s generative order is one particular foliation λ*.
-
-Then every event proposition about any order ideal has the same probability whether computed along
-
-λ* or along any other foliation. The realized assignment α is a single object, which different
-
-foliations merely order differently; once the truth profile indexes events by slot rather than by
-
-stage number, the complete profile after the whole region has been generated is the same set of
-
-propositions whichever foliation is taken as generative.
-
-
-
-Proof. Theorem 13.4(a)–(b). □
-
-
-
-Corollary 13.5 is established for finite event structures under the stated locality assumption, not
-
-for arbitrary relativistic quantum dynamics. It is the realized-history counterpart of CTGP’s
-
-observational equivalence (Parts I–IV, §12.1): within causally local finite models, under the
-
-commutation assumption of Definition 13.3, the choice of generative foliation has no empirical
-
-signature, and a single realized history can be represented on any family of hypersurfaces without
-
-multiplying the number of histories. If each K^x_a is invariant under a symmetry group in the sense
-
-of §3, Lemma 3.7 applies slot by slot, and Theorem 13.4 holds in every frame.
-
-
-
-Foliation-independent probabilities do not by themselves establish that any foliation is
-
-ontologically privileged. What Corollary 13.5 shows is that privileging one foliation is empirically
-
-invisible under the stated assumptions. That one foliation is in fact generative is CTGP’s
-
-interpretive thesis, supplied separately, in the same way that Thesis 5.10 supplies the ontological

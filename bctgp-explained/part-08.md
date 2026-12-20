@@ -1,12 +1,34 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 73 (1,794 words)
+Part 08 of 74 (1,786 words)
+
+stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
+
+the past-tensed property of having been, on the shared stage, such that each version was that
+
+person, and every identity that holds, holds among things on one stage. The alternatives cost more.
+
+A condition excluding branching would end every person at every branching, and branching is
+
+ubiquitous; a criterion on which neither version was the original has the same result. Both conflict
+
+with Postulate 4, since no system undergoes any process at a branching. BCTGP thus takes a definite
+
+position on whether branching ends personal identity: it does not.
+
+
+
+Two clarifications fix what a version is. First, each version of a person has their own mind and
+
+their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
+
+experiences of different versions, so no mechanism of shared awareness across domains is implied;
 
 the locus of experience remains the present stage of each domain (Appendix D). Second, each version
 
-is an entity: a non-abstract existence, which in the case of a person can intentionally act within
+is an entity: a physical existence, which in the case of a person can intentionally act within their
 
-their domain. A person includes their mind, the ongoing activity of their brain, without being that
+domain. A person includes their mind, the ongoing activity of their brain, without being that
 
 activity, and after a branching each version of a person is a person with exactly one mind, their
 
@@ -253,33 +275,3 @@ its own lineage was generated through those very stages: the shared stage was a 
 successor domain’s lineage, so each domain’s present has been as those stages were, through the same
 
 generation that gives any present its past. A copy lacks exactly this. It is produced at the copying
-
-stage, by matching a configuration or by building from a representation, and its existence as that
-
-product begins there; the materials it is made from have pasts of their own, but those are the
-
-materials’ pasts, not the original’s. The difference between a branch-domain version of a system and
-
-a duplicate of it is the difference between transformation and reconstruction (§5.2.3), stated in
-
-terms of past-tensed properties.
-
-
-
-Nor can the profile of the universe as a whole be copied. The universe is everything that exists, so
-
-there is no second universe for a copy to belong to: anything assembled to match it would be
-
-assembled within it, as a part of the universe whose profile then includes the assembling.
-
-
-
-5.3 Postulate 5 and the Generative Minimality Principle
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
-
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy

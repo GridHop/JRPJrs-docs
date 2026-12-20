@@ -1,18 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 04 of 17 (1,797 words)
-
-• Thermal residues (e.g., heat left on a surface)
-
-
-
-• Chemical traces (e.g., scent trails, molecular residue)
-
-
-
-• Radiation relics (e.g., cosmic background radiation)
-
-
+Part 04 of 18 (1,791 words)
 
 • Recorded data (e.g., images, logs, measurements)
 
@@ -407,3 +395,5 @@ and unexpectedness—a mismatch with what the system predicted—all increase th
 gaining attention. On the side of the system, current goals, learned significance, matching
 
 sensitivity, bodily state, and emotional relevance weight the competition among registered signals,
+
+much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and

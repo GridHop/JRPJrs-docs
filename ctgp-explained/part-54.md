@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 54 of 67 (1,788 words)
+Part 54 of 67 (1,792 words)
+
+    in the constraint (Proposition 14.5), and a target for imperfect clocks (Conjecture 14.4). The
+
+    construction here assumes a shared stage or time index, and Proposition 10.1 preserves it
+
+    because frame changes act only on spatial relational degrees of freedom. Temporal QRFs, in which
+
+    a quantum clock is the frame (Page & Wootters 1983; Höhn, Smith & Lock 2021), can assign
+
+    superposed readings to one clock relative to another and can make the temporal localization of
+
+    events indefinite (Castro-Ruiz, Giacomini, Belenchia & Brukner 2020). Two structures must then
+
+    be distinguished: the ontological generation order, which CTGP requires to be definite, and
+
+    quantum-clock relational time, the readings of physical clock subsystems relative to one
+
+    another. CTGP does not require quantum clocks to reveal a preferred cosmic time. It requires an
+
+    account of how relational clock descriptions correspond to an underlying generative order, if
+
+    there is one. The research question is whether a temporally relational model can be constructed
+
+    with a definite underlying order of events that remains invariant under every admissible clock-
+
+    frame transformation, without that order being assumed and then merely preserved. One candidate
+
+    route is to add a quantum clock subsystem to the ring model: clock-relative descriptions would
+
+    assign superpositions of readings to events, while the order of events in the record is fixed by
+
+    generation. A second is a material reference system of the Brown–Kuchař dust type (Brown &
+
+    Kuchař 1995), whose proper time could serve as a physically instantiated cosmic time akin to
+
+    CTGP’s matter-frame cosmological time. Both are conjectures, and the result of Baumann and Lock
+
+    (2026) on causal consistency across clocks (§14.6) indicates that temporal delocalization, and
+
+    possibly indefinite causal order, must be expected in clock-relative descriptions.
+
+
 
     (O4) *Quantum gravity and indefinite causal order.* As Parts I–IV (§6.4) notes, if quantum
 
@@ -357,95 +399,5 @@ Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödin
     Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
 
     Unspeakable in Quantum Mechanics.
-
-
-
-Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
-
-
-
-Bernal, A. N., & Sánchez, M. (2003). On smooth Cauchy hypersurfaces and Geroch’s splitting theorem.
-
-    Communications in Mathematical Physics, 243(3), 461–470.
-
-
-
-Bernal, A. N., & Sánchez, M. (2005). Smoothness of time functions and the metric splitting of
-
-    globally hyperbolic spacetimes. Communications in Mathematical Physics, 257(1), 43–50.
-
-
-
-Bigelow, J. (1996). Presentism and properties. Philosophical Perspectives, 10, 35–52.
-
-
-
-Bigelow, J., & Pargetter, R. (1989). Vectors and change. British Journal for the Philosophy of
-
-    Science, 40(3), 289–306.
-
-
-
-Bohm, D. (1952). A suggested interpretation of the quantum theory in terms of 'hidden' variables.
-
-    Physical Review, 85, 166–179; 180–193.
-
-
-
-Bombelli, L., Lee, J., Meyer, D., & Sorkin, R. D. (1987). Space-time as a causal set. Physical
-
-    Review Letters, 59(5), 521–524.
-
-
-
-Bostelmann, H., Fewster, C. J., & Ruep, M. H. (2021). Impossible measurements require impossible
-
-    apparatus. Physical Review D, 103, 025017.
-
-
-
-Bourne, C. (2006). A Future for Presentism. Oxford University Press.
-
-
-
-Breuer, H.-P., & Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University
-
-    Press.
-
-
-
-Brightwell, G., & Gregory, R. (1991). Structure of random discrete spacetime. Physical Review
-
-    Letters, 66, 260–263.
-
-
-
-Broad, C. D. (1923). Scientific Thought. Routledge.
-
-
-
-Brown, H. R. (2005). Physical Relativity: Space-Time Structure from a Dynamical Perspective. Oxford
-
-    University Press.
-
-
-
-Brown, J. D., & Kuchař, K. V. (1995). Dust as a standard of space and time in canonical quantum
-
-    gravity. Physical Review D, 51, 5600–5629.
-
-
-
-Callender, C. (2017). What Makes Time Special? Oxford University Press.
-
-
-
-Carroll, S. M. (2004). Spacetime and Geometry: An Introduction to General Relativity. Addison-
-
-    Wesley.
-
-
-
-Carroll, S. M. (2010). From Eternity to Here: The Quest for the Ultimate Theory of Time. Dutton.
 
 

@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 15 of 67 (1,799 words)
+Part 15 of 67 (1,790 words)
+
+always co-present. Global time is universal cosmological time; local time is the proper time each
+
+system carries; and while a system’s local time continues, every event on its worldline lies on a
+
+level set of cosmological time and so occurs at that level set’s global time. This introduces no
+
+second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
+
+cosmological time and local time are both time and equally valid as time: neither is a lesser or
+
+conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
+
+the cosmic value is the congruence along which it is measured and the fact that its level sets
+
+foliate the spacetime, not that it is a different sort of thing.
+
+
+
+This is why the matter-frame congruence enters as a realization rather than as a criterion of
+
+membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
+
+comoving worldlines. Systems carrying peculiar velocity — essentially all systems, including the
+
+Earth — do not lie on those worldlines, and are co-present nonetheless. The construction selects the
+
+parameter; it does not impose a shared clock on the events the parameter orders.
+
+
+
+This also settles what would otherwise be an awkward case. Suppose a physical system underwent no
+
+change of any kind between two successive stages — no alteration of internal or spatial state. CTGP
+
+still distinguishes Σ_σ from Σ_{σ+dσ} as a progression in cosmological generation. Being part of the
+
+advancing present is not conditional on possessing a changing state variable: under Postulate 2, a
+
+persisting system continues through the gapless generation of its successive states. What is
 
 generated at each stage is the system’s state, not the system anew: the system is not rebuilt
 
@@ -197,45 +237,3 @@ is a way things currently are. Not a privileged coordinate system, not a univers
 not a synchronization procedure — simply that reality has a current state, which is succeeded by
 
 another. On this framework that assumption is correct and is what Σ_σ formalizes. It is worth noting
-
-which side of this dispute is the revisionary one. The block universe does not merely add a claim to
-
-ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
-
-ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
-
-assumption, not to motivate the assumption itself.
-
-
-
-The present also need not be postulated as an additional structure laid over spacetime. On this
-
-framework it is constituted. At any generative stage, every physical system in the universe is in
-
-transition from its present state to its next. This is CTGP’s ontological premise and is not
-
-established by general relativity, which describes lawful succession without asserting that later
-
-states are brought into existence; what follows here is what that premise yields, not a derivation
-
-of it. Take the totality of those transitions — one per system, across the whole universe — and that
-
-totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
-
-privileged; it is the present state of the universe as a whole, the single state currently being
-
-generated. Once the generative ontology is adopted, the universe-wide present is therefore not an
-
-additional structure appended to the physical dynamics; it is constituted by the totality of
-
-physically ongoing state transitions. The posit is the generative ontology itself, not a privileged
-
-surface added on top of it. A system undergoing no change is included on the same terms, its
-
-transition being to a qualitatively identical state (§9.4.1).
-
-
-
-Two things must be kept apart here, because the constitutive account establishes less than it may
-
-appear to. It establishes that there is a present: the totality of transitions is well defined

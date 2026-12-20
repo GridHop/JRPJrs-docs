@@ -1,6 +1,26 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 73 (1,793 words)
+Part 06 of 74 (1,797 words)
+
+once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
+
+is a property of *having been such that*. As generation proceeds, such properties are acquired and
+
+none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
+
+measured — the universe’s Lucretian properties have accumulated without loss, and the present
+
+universe has a total Lucretian profile covering every detail of its entire past, including details
+
+of which no record survives. In a universe with no first stage, such as the bounce universe of
+
+§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
+
+profile of properties of the present universe, not a region of spacetime: the earlier stages
+
+themselves no longer exist. This is the precise sense in which the present lawfully descends from
+
+earlier stages: descent is not a relation to something that still exists but a property the present
 
 has. Since past-tensed properties are properties of P_n itself, this account adds no independently
 
@@ -261,35 +281,3 @@ CTGP distinguishes four separate concepts that are often conflated:
     transformed states. CTGP identifies the loss of present existence with the cessation of the
 
     earlier state itself, which may or may not involve a change in its specific organization, not
-
-    with any lapse in physical reality.
-
-
-
-    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
-
-    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
-
-    epistemic accessibility are distinct. Something may continue to exist in transformed or
-
-    distributed form while becoming effectively unrecoverable as a coherent record.
-
-
-
-Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
-
-vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
-
-and each present state arises from immediately preceding states through lawful temporal and
-
-generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
-
-abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
-
-generation. What ceases to exist is the earlier state itself, not necessarily the physical
-
-constituents or systems that were in that state; whether those persist depends on their own
-
-conditions of persistence.
-
-

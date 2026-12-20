@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 28 of 73 (1,795 words)
+Part 28 of 74 (1,791 words)
+
+already measures, without introducing a preferred frame beyond what is already present in standard
+
+cosmology. Third, persistence of past information through physical records: CTGP’s account of causal
+
+records embedded in successive present states provides a precise mechanism for how what was the case
+
+remains knowable from the present, although the past is not, and never was, an independently
+
+existing spacetime region. Together these components provide a framework in which temporal passage,
+
+causal structure, and cosmic expansion are treated as aspects of a single underlying generative
+
+process rather than as separate explananda requiring separate theoretical treatments.
+
+
+
+CTGP is compatible with all of these, and explicitly incorporates their formal resources where
+
+appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
+
+gravity growth models describe the growth of causal relations — the addition of ordered pairs of
+
+events, the extension of the causal partial order. CTGP adds to this an account of where experience
+
+occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
+
+causal structure: within CTGP, the currently generated physical state is the ontological locus of
+
+physically instantiated conscious experience. Known biological experiences depend on physical
+
+processes, including the neural mechanisms responsible for sensation, internally generated imagery,
+
+cognition, and awareness. Dreams and mental imagery do not require ongoing external sensory
+
+stimulation, but they nevertheless involve physical neural activity. Insofar as qualia are
+
+physically instantiated, their occurrence belongs to the physical reality that exists at the
+
+corresponding generative stage, so the experiences occurring now belong to the currently generated
 
 state. Earlier conscious experiences genuinely occurred when their respective stages were present,
 
@@ -295,43 +335,3 @@ form of physical law rather than in any measurement of the ontology itself.
 
 
 CTGP’s most distinctive contributions relative to prior growing-block models are: (a) the
-
-identification of the generative present with the level sets of cosmological time, a foliation by
-
-future Cauchy surfaces that survives caustic formation and approximately coincides with the
-
-cosmological rest frame; (b) the grounding of the generation parameter in standard cosmic time, with
-
-an explicit account of its admissible relabelings; (c) the account of cosmological observables as
-
-causal records embedded in successive present states, with decoherence as the mechanism of record
-
-formation; (d) the explicit treatment of qualia as intrinsic to physically instantiated processes at
-
-Σ_σ; (e) a consistency analysis establishing which generation laws are dynamically admissible,
-
-together with a precise statement of the ontology’s empirical standing — observationally equivalent
-
-to eternalism for fixed physics, yet exposed through the requirement that physical law be generable
-
-from the present; and (f) the structural preservation of causality rather than its abandonment. CTGP
-
-rejects the claim that quantum gravity necessarily violates causality. Instead, it treats causality
-
-as a structural feature of the generated domain M(σ), compatible with standard relativistic quantum
-
-field theory at tested scales and with causal set theory as an especially natural quantum-gravity
-
-companion framework. The future remains ontologically ungenerated rather than merely epistemically
-
-inaccessible, and no retrocausal influences are required or predicted by the framework.
-
-
-
-Two results of the paper deserve emphasis because they are negative. First, the rate of generation
-
-cannot be tied to local matter density: such laws break the alignment of the present with matter
-
-within a light-crossing time of any structure, and their stable completions suppress every
-
-cosmological signature below observability. Second, no measurement can distinguish presentism from

@@ -1,6 +1,90 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 64 of 67 (1,800 words)
+Part 64 of 67 (1,790 words)
+
+smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.
+
+Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).
+
+
+
+QC.1 Collapse Networks
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+# Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).
+
+# C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).
+
+# C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).
+
+# C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions
+
+#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).
+
+# C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).
+
+import numpy as np
+
+from scipy.linalg import eigh, schur, expm
+
+from scipy.special import erf
+
+
+
+Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF
+
+bump = lambda z: np.where(np.abs(z) < 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)
+
+
+
+def ladder(nc):
+
+    return np.diag(np.sqrt(np.arange(1, nc)), 1)
+
+
+
+def modes(nc, m):
+
+    """annihilation operators of m modes, each truncated at nc quanta"""
+
+    a1, I = ladder(nc), np.eye(nc)
+
+    out = []
+
+    for k in range(m):
+
+        A = np.array([[1.0]])
+
+        for j in range(m):
+
+            A = np.kron(A, a1 if j == k else I)
+
+        out.append(A)
+
+    return out
+
+
+
+def dephase(rho, A, sig):
+
+    """unread Gaussian collapse of A: multiplier exp(-(a - a')^2/(8 sig^2)) in A's eigenbasis"""
+
+    w, V = eigh(A)
+
+    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))
+
+    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T
+
+
+
+print('C1. Random-kick form of the unread Gaussian collapse channel')
+
+nc, sig = 24, 0.8
+
+a1, a2 = modes(nc, 2)
 
 q = [(a + a.T) / np.sqrt(2) for a in (a1, a2)]
 
@@ -411,81 +495,3 @@ while nconf < 300:
     Cs = [cov_closed(list(o), E, Sig, sg) for o in orders]
 
     worst = max(worst, max(np.abs(C - Cs[0]).max() for C in Cs))
-
-    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
-
-    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
-
-print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
-
-      % (nconf, nev, next_))
-
-print('       max covariance difference between linear extensions %.1e' % worst)
-
-
-
-def realize(E):
-
-    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
-
-    T, Z = schur(E, output='real')
-
-    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
-
-    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
-
-    if b < 0:
-
-        b, uu, ww = -b, ww, uu
-
-    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
-
-    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
-
-    return cu, cw
-
-
-
-ncut = 140
-
-a = ladder(ncut)
-
-qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
-
-edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
-
-
-
-def run_order(order, eigs, mult):
-
-    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
-
-    rho = np.zeros((ncut, ncut), complex)
-
-    rho[0, 0] = 1
-
-    for m in order:
-
-        w_, V_ = eigs[m]
-
-        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
-
-    return np.trace(rho)
-
-
-
-def bin_mult(bins, sg):
-
-    def mb(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        lo, hi = edges[bins[m]], edges[bins[m] + 1]
-
-        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
-
-        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
-
-    return mb
-
-

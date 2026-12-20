@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 13 of 73 (1,800 words)
+Part 13 of 74 (1,786 words)
+
+experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
+
+primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
+
+read as the continuum description of a deeper causal ordering whose directionality is preserved even
+
+where continuum spacetime ceases to apply.
+
+
+
+CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
+
+fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
+
+known determining cause for a particular outcome does not imply the absence of prerequisite physical
+
+structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
+
+require strict determinism; it requires only that present reality emerges from prior generated
+
+reality through lawful physical processes, and that no confirmed observation presently requires the
+
+existence of causal influence entirely disconnected from the dynamics of physical states.
+
+
+
+CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
+
+determining cause while still requiring a pre-existing physical framework, lawful constraints, and
+
+generated domain within which the event occurs. No confirmed observation presently requires the
+
+existence of events that occur independently of all prerequisite physical structure.
+
+
+
+Retrocausality is a speculative interpretive option rather than a settled feature of quantum
+
+physics, and it would conflict with CTGP’s postulate that the future is ontologically absent; CTGP
 
 does not require it. Singularities — black hole interiors and the Big Bang — mark the breakdown of
 
@@ -285,39 +325,3 @@ the metric, so σ carries no initial data of its own. The action of §9.1 encode
 multiplier λ enforcing the norm condition ∇_μσ ∇^μσ = −f(σ). The multiplier sector is not inert in
 
 general: as in mimetic gravity, λ contributes a pressureless, dust-like stress-energy whose
-
-amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
-
-and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
-
-2 present is defined by cosmological time without reference to λ.
-
-
-
-This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
-
-Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
-
-vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
-
-content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
-
-they are constructed from the stress-energy tensor and thermodynamic state variables, track the
-
-causal direction of physical processes, and do not add new fields to the theory. York time in
-
-canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
-
-certain foliations — provides perhaps the closest structural analog: it is extracted from the
-
-existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
-
-without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
-
-physically calibrated member of the class of time functions that every globally hyperbolic spacetime
-
-possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
-
-and smooth wherever the maximizing geodesics of cosmological time form a single-valued congruence.
-
-

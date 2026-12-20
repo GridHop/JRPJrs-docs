@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 73 (1,795 words)
+Part 10 of 74 (1,796 words)
+
+stage turns into its main-line successor and, with no gap, into the first stage of each new branch
+
+domain, each generated from it by the same law. The shared stage is then the shared past of all of
+
+them and exists alongside none of them.
+
+
+
+Clause (i) adds no new randomness and no new law. The transition events and their probabilities are
+
+those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖². What changes is how
+
+many of the possible events become real. In single-domain CTGP one event is realized and the others
+
+are never generated. In BCTGP all are realized, each in its own branch domain. Like single-domain
+
+CTGP, BCTGP is compatible with deterministic and stochastic generative laws. Under a deterministic
+
+law every transition admits exactly one event, Postulate 6 never applies, and BCTGP coincides with
+
+single-domain CTGP under that law. Under a stochastic law, the law samples one event at each
+
+transition, as in single-domain CTGP, and Postulate 6 generates the alternatives as well.
+
+
+
+Clause (ii) gives every transition a continuation. The sampled event is the main line of the domain
+
+in which the transition occurs, and that domain continues as the same branch domain. A new branch
+
+domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),
 
 every new domain has a main line of its own and serves as the trunk for its own later branchings, so
 
@@ -245,61 +277,3 @@ Under Postulate 6, motion and movement are as described here within each branch 
 that is moving on a branching stage continues, in every successor domain, from the same place with
 
 the same momentum, and its movement can differ between domains only within the future light cones of
-
-the events at which the domains first differ (Proposition 17.29).
-
-
-
-Light is the limiting case. A light pulse has no rest frame, and no proper time elapses along its
-
-path: setting v = c in the relation dτ_{local} = N√(1 − v²/c²) dσ of §9.4.1 gives dτ_{local} = 0.
-
-That does not make its passage instantaneous. Cosmological time increases along every future-
-
-directed causal curve, light rays included (§6.1), and the pulse existed at every stage between its
-
-emission and its absorption, at a different place at each and moving at each. Appendix E.2.1 follows
-
-the light of SN1987A across the space between the Large Magellanic Cloud and the Earth.
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
-
-realization of its pre-geometric generative structure. The novelty is not in modifying field
-
-equations but in restricting ontological commitment to the present state while using M(σ) as a
-
-formal representation of generated history.
-
-
-
-6.1 The Generated Domain and the Generative Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
-
-

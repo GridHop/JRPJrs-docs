@@ -1,10 +1,10 @@
 # Info
 
-Part 23 of 25 (1,800 words)
+Part 23 of 25 (1,789 words)
 
-Symbols or abstractions don’t have to directly correspond to a physical object. The mind generating
+Symbols or abstractions don’t have to directly correspond to a physical object. The mind that forms
 
-and manipulating those abstractions developed within a particular reality and acquired its cognitive
+and reasons with those abstractions developed within a particular reality and acquired its cognitive
 
 tools through interaction with that reality.
 
@@ -355,5 +355,3 @@ Without invoking raw qualia even once:
 
 
 “Experience” has a legitimate, non-phenomenal definition - the cognitive-scientific or enactive
-
-definition. Under this definition, experience = the dynamic, situated process of engaging with,

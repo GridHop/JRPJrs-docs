@@ -1,6 +1,96 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 56 of 67 (1,794 words)
+Part 56 of 67 (1,800 words)
+
+Rovelli, C. (2004). Quantum Gravity. Cambridge University Press.
+
+
+
+Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.
+
+
+
+Savitt, S. F. (2009). The transient nows. In W. C. Myrvold & J. Christian (Eds.), Quantum Reality,
+
+    Relativistic Causality, and Closing the Epistemic Circle. Springer.
+
+
+
+Schwinger, J. (1948). Quantum electrodynamics. I. A covariant formulation. Physical Review, 74,
+
+    1439–1461.
+
+
+
+Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford University Press.
+
+
+
+Skow, B. (2015). Objective Becoming. Oxford University Press.
+
+
+
+Smolin, L. (2013). Time Reborn. Houghton Mifflin Harcourt.
+
+
+
+Sorkin, R. D. (1993). Impossible measurements on quantum fields. In B. L. Hu & T. A. Jacobson
+
+    (Eds.), Directions in General Relativity, Vol. 2 (pp. 293–305). Cambridge University Press.
+
+
+
+Sorkin, R. D. (2003). Causal sets: Discrete gravity. In Lectures on Quantum Gravity (pp. 305–327).
+
+    Springer.
+
+
+
+Stein, H. (1991). On relativity theory and openness of the future. Philosophy of Science, 58(2),
+
+    147–167.
+
+
+
+Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous
+
+    alloys. Philosophical Transactions of the Royal Society A, 240(826), 599–642.
+
+
+
+Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
+
+
+
+Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
+
+    fields. Progress of Theoretical Physics, 1, 27–42.
+
+
+
+Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
+
+    Bulletin, 215, 216–242.
+
+
+
+Tooley, M. (1988). In defense of the existence of states of motion. Philosophical Topics, 16(1),
+
+    225–254.
+
+
+
+Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
+
+    Statistical Physics, 125, 821–840.
+
+
+
+Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
+
+    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
+
+
 
 Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
 
@@ -383,53 +473,3 @@ local preferred-frame effects.
 The deep philosophical challenge that remains is whether a generative ontology is more than an
 
 interpretive preference. That question cannot be settled by formal argument or by measurement alone;
-
-it belongs to the broader debate over scientific realism, underdetermination, and inference to the
-
-best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
-
-precisely, to show which physical realizations of it are consistent, and to identify the structural
-
-commitment through which the ontology remains exposed to evidence.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix D. CTGP and Conscious Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The relationship between CTGP's temporal ontology and the philosophy of mind is among the
-
-framework's most distinctive contributions. This appendix develops the connection systematically.
-
-
-
-Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
-
-separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
-
-the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
-
-is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
-
-physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
-
-ontology into the domain of mind and experience. This extension is motivated by the core theory —
-
-the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
-
-prerequisite for accepting the core framework. Readers primarily interested in the physics case may
-
-treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
-
-formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
-
-(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
-
-of the core theory. The discussion of conscious temporal experience throughout this appendix is
-
-intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for

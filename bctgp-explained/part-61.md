@@ -1,6 +1,80 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 73 (1,796 words)
+Part 61 of 74 (1,788 words)
+
+Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
+
+    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
+
+    59, 353–389.
+
+
+
+Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
+
+    Quantum Gravity, 15, 309–322.
+
+
+
+Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
+
+    causal nonseparability. New Journal of Physics, 17, 102001.
+
+
+
+Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
+
+    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
+
+
+
+Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
+
+    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
+
+    qc/0405109)
+
+
+
+Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
+
+    Reviews in Relativity, 7, 10.
+
+
+
+Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
+
+    k-essence. Journal of High Energy Physics, 2017(08), 040.
+
+
+
+Bader, R. M. (2012). The non-transitivity of the contingent and occasional identity relations.
+
+    Philosophical Studies, 157(1), 141–152.
+
+
+
+Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
+
+    quantum information. Reviews of Modern Physics, 79, 555–609.
+
+
+
+Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
+
+    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
+
+
+
+Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
+
+    reference frames. arXiv:2603.08845.
+
+
+
+Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
+
+
 
 Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
 
@@ -459,81 +533,5 @@ Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lil
 Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
 
     Physical Review D, 104, 066001.
-
-
-
-Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
-
-
-
-Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
-
-
-
-Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
-
-    2004(02), 008.
-
-
-
-Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
-
-    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
-
-    Kluwer.
-
-
-
-Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
-
-
-
-Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
-
-    64, 024028.
-
-
-
-Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
-
-    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
-
-
-
-Josset, T., Perez, A., & Sudarsky, D. (2017). Dark energy from violation of energy conservation.
-
-    Physical Review Letters, 118, 021102.
-
-
-
-Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
-
-
-
-Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
-
-    Modern Physics, 83, 11–31.
-
-
-
-Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
-
-
-
-Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
-
-    symmetries and the paradox of the third particle. Quantum, 5, 530.
-
-
-
-Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
-
-    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
-
-    Relativistic Astrophysics (pp. 211–314). World Scientific.
-
-
-
-Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
 
 

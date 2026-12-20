@@ -1,6 +1,8 @@
 # Info
 
-Part 24 of 25 (1,772 words)
+Part 24 of 25 (1,785 words)
+
+definition. Under this definition, experience = the dynamic, situated process of engaging with,
 
 modeling, and responding to internal and external states.
 

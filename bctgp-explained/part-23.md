@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 23 of 73 (1,789 words)
+Part 23 of 74 (1,788 words)
+
+370 km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with
+
+amplitude A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration
+
+2020b), roughly 70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of
+
+∇_μσ on the present hypersurface, if such a projection existed.
+
+
+
+On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
+
+and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
+
+by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
+
+generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
+
+weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
+
+Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
+
+multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
+
+2008).
+
+
+
+CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
+
+large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
+
+framework rather than an omission: the generative present is a geometric structure, and geometry
+
+alone does not single out a spatial direction in a homogeneous, isotropic universe.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+12. Empirical Standing of the Ontology
+
+----------------------------------------------------------------------------------------------------
+
+
+
+This section states precisely what observation can and cannot establish about CTGP’s ontology. The
 
 results are general: they apply to any presentist reading of physics, not only to CTGP.
 
@@ -267,45 +315,3 @@ eternalism, not CTGP over the growing block. Second, an eternalist may regard ge
 predictive dynamics as independently natural for reasons unrelated to temporal ontology — one
 
 example is the argument that observers can arise only where the field equations are hyperbolic and
-
-the world is predictable (Tegmark 1997). To the extent that such reasons hold, the evidence has
-
-correspondingly little force. Third, the evidence is theory-relative: it bears on which laws nature
-
-has, and so on the ontology only through the constraint the ontology imposes on laws. The evidence
-
-is therefore consistent with the requirement, but its evidential force is limited: current physics
-
-does not establish generability.
-
-
-
-Future tests. The constraint is exposed to physics still to come. It would fail with the
-
-establishment of fundamental dynamics that cannot be specified by an adequate forward-generative law
-
-on the cosmological-time slices, because an independently imposed future boundary condition or a
-
-global consistency requirement is indispensable to determining the realized history. Here an
-
-adequate forward-generative account is one that satisfies the generability criterion stated above
-
-while reproducing the relevant empirical predictions of the theory, including those concerning
-
-admissible interventions. Failure of a well-posed initial-value formulation would provide one
-
-possible indication of an obstruction, but mathematical ill-posedness alone would not establish
-
-future dependence. Conversely, the existence of a forward representation of selected trajectory
-
-probabilities would not automatically establish physical generability. A fundamental final-state
-
-proposal, such as the black-hole final state of Horowitz and Maldacena (2004; for its difficulties,
-
-see Gottesman and Preskill 2004), would therefore count against CTGP only if its indispensable
-
-physical requirements could not be accommodated by an adequate forward-generative account.
-
-
-
-In classical stochastic models, conditioning on a later event of nonzero probability can yield a

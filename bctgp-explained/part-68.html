@@ -1,4 +1,43 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 68 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 68 of 73 · 1,798 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav><main class="source"><div>Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 68 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 68 of 74 · 1,796 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav><main class="source"><div>print(&quot;2. instrument complete:&quot;, np.allclose(comp, np.eye(D)), &quot;| all generators G-invariant:&quot;, inv)</div>
+<div>&nbsp;</div>
+<div>red = lambda O, JF: JF.T @ O @ JF</div>
+<div>WA, WB = red(W, JA), red(W, JB)</div>
+<div>FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}</div>
+<div>ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \</div>
+<div>     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)</div>
+<div>print(&quot;3. intertwining V K^A V^dag = K^B for W and every Kraus operator:&quot;, ok)</div>
+<div>&nbsp;</div>
+<div># exhaustive record distribution over n stages, frame A vs frame B vs neutral</div>
+<div>def record_dist(psi0, Wm, Fm, n):</div>
+<div>    out = {}</div>
+<div>    def rec(psi, hist, p):</div>
+<div>        if len(hist) == n: out[hist] = (p, psi); return</div>
+<div>        phi = Wm @ psi</div>
+<div>        for k, K in Fm.items():</div>
+<div>            v = K @ phi; q = np.vdot(v, v).real</div>
+<div>            if q &gt; 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)</div>
+<div>    rec(psi0, (), 1.0); return out</div>
+<div>phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)</div>
+<div>n = 3</div>
+<div>dA = record_dist(phiA0, WA, FA, n)</div>
+<div>dB = record_dist(V_AB @ phiA0, WB, FB, n)</div>
+<div>dN = record_dist(JA @ phiA0, W, F, n)</div>
+<div>maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)</div>
+<div>maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)</div>
+<div>maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)</div>
+<div>print(f&quot;4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, &quot;</div>
+<div>      f&quot;max |p_A-p_neutral| = {maxdpN:.2e}&quot;)</div>
+<div>print(f&quot;   max(1-|&lt;V phi_A|phi_B&gt;|) = {maxdev:.2e}, &quot;</div>
+<div>      f&quot;total prob = {sum(v[0] for v in dA.values()):.12f}&quot;)</div>
+<div>&nbsp;</div>
+<div># naive &#x27;same-form&#x27; rule in frame B (B copies A&#x27;s matrices in its own coordinates)</div>
+<div>dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)</div>
+<div>tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))</div>
+<div>print(f&quot;5. naive same-form frame-B rule: total-variation distance &quot;</div>
+<div>      f&quot;from correct record measure = {tv:.3f}&quot;)</div>
+<div>&nbsp;</div>
+<div># non-injectivity: same present state, different histories (sharp flashes, no hopping)</div>
+<div>Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))</div>
 <div>Wd = red(expm(-1j*tau*Hd), JA)</div>
 <div>Fs = {k: red(K, JA) for k, K in kraus(0).items()}</div>
 <div>def run(psi, hist):</div>
@@ -198,39 +237,4 @@
 <div>        dp = max(dp, abs(pa - pb))</div>
 <div>        if pa &gt; 1e-12: ds = max(ds, 1 - abs(np.vdot(ref[o], jj[o]))/np.sqrt(pa*pb))</div>
 <div>print(f&quot;14. causally local instruments: all {len(exts)} foliations (linear extensions), &quot;</div>
-<div>      f&quot;{len(ref)} outcome histories;&quot;)</div>
-<div>print(f&quot;    max |p - p&#x27;| = {dp:.1e}, max state deviation = {ds:.1e}&quot;)</div>
-<div># no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change</div>
-<div>X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}</div>
-<div>def marg(ins):</div>
-<div>    jj = joint(next(iter(exts)), ins); m = np.zeros(2)</div>
-<div>    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real</div>
-<div>    return m</div>
-<div>m0 = marg(instr); worst = 0.0</div>
-<div>for y in set(range(len(slots))) - past:</div>
-<div>    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())</div>
-<div>print(f&quot;    instruments changed outside the predecessor set of slot {X}: &quot;</div>
-<div>      f&quot;max change = {worst:.1e}&quot;)</div>
-<div># consistency on nested order ideals: law on I computed from instruments in I alone</div>
-<div>I_ideal = sorted(past)</div>
-<div>devI = 0.0</div>
-<div>full = joint(next(iter(exts)), instr)</div>
-<div>for oI in itertools.product((0, 1), repeat=len(I_ideal)):</div>
-<div>    v = psi_c.copy()</div>
-<div>    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v</div>
-<div>    pI = np.vdot(v, v).real</div>
-<div>    pm = sum(np.vdot(w, w).real for o, w in full.items()</div>
-<div>             if tuple(o[x] for x in I_ideal) == oI)</div>
-<div>    devI = max(devI, abs(pI - pm))</div>
-<div>print(f&quot;    order ideal {I_ideal}: law from its own instruments vs marginal of full law, &quot;</div>
-<div>      f&quot;max diff = {devI:.1e}&quot;)</div>
-<div># counterexample: two &#x27;spacelike&#x27; slots acting on overlapping qubits</div>
-<div>where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)</div>
-<div>o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)</div>
-<div>j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)</div>
-<div>tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)</div>
-<div>print(f&quot;    non-commuting &#x27;spacelike&#x27; pair: total variation between orders = {tvb:.3f}&quot;)</div>
-<div>&nbsp;</div>
-<div># ---- 15. equal ensembles, different realized-history measures (two unravellings)</div>
-<div>plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)</div>
-<div>I1 = [np.diag([1, 0]), np.diag([0, 1])]</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav></body></html>
+<div>      f&quot;{len(ref)} outcome histories;&quot;)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-68.md">Raw Markdown</a><a href="part-67.html">Previous part</a><a href="part-69.html">Next part</a></nav></body></html>

@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 38 of 73 (1,793 words)
+Part 38 of 74 (1,788 words)
+
+    computed in frame A, in frame B, or in the neutral description.
+
+
+
+    (b) Along every history ω of nonzero probability, the frame-propagated states satisfy
+
+    ψ^B_{σ_j} ≐ V_{A→B} ψ^A_{σ_j} for j = 0, …, n.
+
+
+
+    (c) Consequently the probability measure over histories is frame-independent, the sets ℋ_n of
+
+    admissible histories coincide in all frames, and if D^A_{σ_0} and D^B_{σ_0} correspond, then for
+
+    every realized history the descriptions D^A_{σ_n} and D^B_{σ_n} generated from them correspond.
+
+
+
+Proof. By induction on n. Suppose ψ^A_{σ_j} ≐ R_A Ψ_{σ_j} and ψ^B_{σ_j} ≐ R_B Ψ_{σ_j}. By Lemma 3.7,
+
+Pr^A(k) = ‖F^A_k W^A R_A Ψ_{σ_j}‖² = ‖R_A F_k W Ψ_{σ_j}‖² = ‖F_k W Ψ_{σ_j}‖², and likewise for frame
+
+B. The updated frame states are R_A Ψ_{σ_{j+1}} and R_B Ψ_{σ_{j+1}} after normalization, which gives
+
+(b). The probability of a sequence is the product of conditional probabilities, which gives (a) and
+
+the equality of the sets ℋ_n. For (c), the truth-profile updates in the two frames add τ_A(ΔL) and
+
+τ_B(ΔL) for the same neutral ΔL, so (C3) is preserved; (C1) is preserved because both frames advance
+
+the same stage index; and (C2) is (b). □
+
+
+
+Corollary 5.13 (Failure of same-form laws). If frame B adopts a law with the same matrices as frame
+
+A’s law but written in B’s coordinates, that is, W^B = W^A and F^B_k = F^A_k as matrices, then in
+
+general the two frames assign different probabilities to the same histories and do not describe one
+
+world.
+
+
+
+Proof. Such a pair satisfies Definition 5.11 only if W^A and every F^A_k commute with V_{A→B}, which
 
 fails in general. Section 8 gives an instance with total-variation distance 0.180 between the two
 
@@ -329,49 +375,3 @@ with earlier events? The mathematics cannot answer this question, and it is impo
 
 
 Proposition 5.21 (Formal equivalence). For fixed law and initial state, the map ω ↦ L(ω) is a
-
-bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
-
-
-
-Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
-
-4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
-
-states by R_A. □
-
-
-
-Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
-
-this preprint could be restated with the realized sequence of events in place of L. The difference
-
-between the two readings is not structural but concerns where the truthmakers for past-tense truths
-
-are located, and that is fixed by the background ontology of time.
-
-
-
-On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
-
-they are the truthmakers for propositions about them; nothing in the present need do that work. A
-
-growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
-
-events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
-
-truths: what is true about the past must be grounded in what exists, and on presentism only the
-
-present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
-
-unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
-
-that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
-
-make past-tense propositions true, and the options are limited.
-
-
-
-    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
-
-    rules this out within the model: the present physical state is reachable along every event

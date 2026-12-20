@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 40 of 73 (1,784 words)
+Part 40 of 74 (1,796 words)
+
+for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
+
+state lies outside the physical space, so an absolute collapse operator does not carry physical
+
+states to physical states.
+
+
+
+The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
+
+into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
+
+with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
+
+physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
+
+be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
+
+invariant, relational operator does.
+
+
+
+Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
+
+Other formulations require only that an instrument be covariant as a whole, with the symmetry
+
+permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+
+this kind. In such formulations the averaged channel can preserve the physical sector even though
+
+individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
+
+an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
+
+uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+
+densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+
+whether CSL must be so reformulated depends on the formulation and would require further argument.
 
 What the present construction establishes is sufficiency: invariant relational collapse operators
 
@@ -303,47 +343,3 @@ proportional to the identity, the effective non-Hermitian Hamiltonian H_{eff} = 
 unitary up to a uniform decay of norm, and the hit times are independent of the state. This is
 
 precisely the structure of the original GRW model, here with relational jump operators. The jumps
-
-leave the progression continuous: time remains a continuous parameter and the progression gapless,
-
-and each hit is a discontinuous change of the state at an instant, not a gap between instants.
-
-
-
-Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is
-
-a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost
-
-surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.
-
-(iii) Its ensemble average ρ(t) obeys the Lindblad equation
-
-
-
-        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,
-
-
-
-which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B
-
-processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to
-
-every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy
-
-ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.
-
-
-
-Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
-
-construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
-
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
-
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
-
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
-
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7,

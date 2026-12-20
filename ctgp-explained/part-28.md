@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 28 of 67 (1,795 words)
+Part 28 of 67 (1,789 words)
+
+collapse network built from Gaussian collapses of smeared fields together with the exact energy cost
+
+of such collapses, a no-signaling criterion that does not depend on free fields, and collapses at
+
+Poisson-distributed locations, conditionally on causally orderable configurations, together with the
+
+obstructions to a fully covariant version and a candidate completion using cosmological time that is
+
+developed but not adopted. For quantum clocks, it includes a construction with two ideal clocks in
+
+which the interventions are part of the constraint. Part IX also states the remaining obligations
+
+and possible obstructions precisely, so that each direction can be pursued as a sequence of
+
+mathematical results.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q2. Background
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q2.1 Quantum Reference Frames and the Perspective-Neutral Framework
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+In standard quantum mechanics, states are written relative to an external classical reference frame:
+
+positions are measured from a fixed origin. If the universe is treated as closed, there is no
+
+external frame, and only relations between subsystems are physical. The perspective-neutral
+
+framework (Vanrietvelde et al. 2020; de la Hamette & Galley 2020; Krumm, Höhn & Müller 2021)
+
+implements this by imposing invariance under a symmetry group G acting on all subsystems at once.
+
+The kinematical Hilbert space H_{kin} carries a unitary representation U of G, and the physical
+
+(perspective-neutral) Hilbert space H_{phys} is the subspace of states invariant under every U_g.
+
+These states make no reference to any external frame. Choosing a subsystem as reference frame
+
+defines a reduction map from H_{phys} to a frame-relative Hilbert space describing the remaining
+
+subsystems relative to that frame, and changes of quantum reference frame are compositions of one
+
+reduction map with the inverse of another. This construction reproduces the frame changes of
 
 Giacomini, Castro-Ruiz and Brukner (2019), and Krumm, Höhn and Müller (2021) show that QRF
 
@@ -341,61 +395,3 @@ V_{B→C} V_{A→B} = R_C R_B^{−1} R_B R_A^{−1} = R_C R_A^{−1}. □
 
 
 Explicit form. If A is subsystem 0 and B is subsystem 1, then frame-A coordinates are
-
-x_j = g_0^{−1} g_j and frame-B coordinates are g_1^{−1} g_j. Substituting, g_1^{−1} g_0 = x_1^{−1}
-
-and g_1^{−1} g_j = x_1^{−1} x_j, so
-
-
-
-        V_{A→B} |x_1, x_2, …, x_M⟩ = |x_1^{−1}, x_1^{−1} x_2, …, x_1^{−1} x_M⟩,
-
-
-
-where on the right the first slot is subsystem 0 (frame A) described relative to B. V_{A→B} permutes
-
-basis states, so a superposition over x_1 in frame A becomes, relative to B, a correlated state of
-
-frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
-
-frame-B entangled state (§6.3).
-
-
-
-Q3.3 Invariant Operators and Their Frame Forms
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
-
-to itself.
-
-
-
-Definition 3.6 (Frame form). The frame-A form of an invariant operator O is
-
-O^A = R_A O|_{H_{phys}} R_A^{−1}, an operator on H_A.
-
-
-
-Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
-
-Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
-
-
-
-Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
-
-The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
-
-
-
-Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
-
-is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
-
-the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
-
-the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does

@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 73 (1,800 words)
+Part 63 of 74 (1,793 words)
+
+with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity,
+
+σ = t.
+
+
+
+A.3.1 Well-Definedness, Dimensions, and Reparameterization of σ
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Three properties of the generation parameter are relied upon elsewhere and are stated explicitly
+
+here. The first is well-definedness. Cosmological time is defined as a supremum over all past-
+
+directed causal curves, not by integration along a chosen congruence, so no path-independence
+
+condition is required: τ(p) is well defined whenever it is finite. Its level sets are future Cauchy
+
+surfaces when τ is regular (Theorem 17.4). A rotating cosmology such as Gödel’s dust solution admits
+
+no regular cosmological time, consistent with the global hyperbolicity requirement of §6.1.
+
+
+
+The second is dimension. For the canonical choice σ = τ, σ carries dimensions of time; for other
+
+relabelings, its dimensions are those of F. The two are related monotonically, induce the same
+
+foliation, and differ only in normalization and units. Statements that σ “corresponds to”
+
+cosmological proper time are to be read in this sense.
+
+
+
+The third is reparameterization. Any strictly increasing F yields an equally admissible parameter,
+
+so σ is fixed only up to monotonic relabeling. This is harmless for every claim the framework makes,
+
+because those claims depend on the level sets of σ and the direction of ∇_μσ, both of which are
+
+relabeling-invariant. The magnitude |∇_μσ| = F′ is conventional and carries no physical content.
+
+
+
+For reference, the chain from geometry to foliation is as follows: g_{μν} → causal structure → τ,
+
+the maximal elapsed proper time, defined without choice → Σ_τ, future Cauchy surfaces when τ is
+
+regular → σ = F(τ), a labeling convention. The matter congruence enters only as a consequence: in
 
 cosmology, the maximizing geodesics are the comoving worldlines.
 
@@ -319,49 +371,3 @@ rules out nonphysical forms of consciousness. The key ontological theses are:
 
 
 • Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are
-
-  actively unfolding at the present edge of M(σ).
-
-• Past brain states belong to the formal history M(σ). They were fully real when present, and their
-
-  consequences persist as causal records in present neural structure, but they do not persist as
-
-  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
-
-  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
-
-  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
-
-  occurred does not depend on any record of them surviving (§5.2.1).
-
-• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
-
-  neural patterns are re-activated at the present Σ_σ, producing a current experience that
-
-  represents the past. This maps onto empirical findings about memory reconsolidation.
-
-
-
-Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
-
-state is the one being experienced rather than another or all of them at once. Posed as a request
-
-for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
-
-is experienced at its own location, and “now” is indexical. The question that remains is sharper.
-
-Assigning experiences to temporal parts establishes that each part has its experience; it is less
-
-clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
-
-going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
-
-additional ontological fact: only the generatively active state is presently real and presently
-
-undergoing physical realization. Earlier states were experienced when they were present and are not
-
-experienced now, because they no longer exist; later states are not yet experienced, because they
-
-have not been generated.
-
-

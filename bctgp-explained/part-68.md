@@ -1,6 +1,84 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 68 of 73 (1,798 words)
+Part 68 of 74 (1,796 words)
+
+print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
+
+
+
+red = lambda O, JF: JF.T @ O @ JF
+
+WA, WB = red(W, JA), red(W, JB)
+
+FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
+
+ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
+
+     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
+
+print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
+
+
+
+# exhaustive record distribution over n stages, frame A vs frame B vs neutral
+
+def record_dist(psi0, Wm, Fm, n):
+
+    out = {}
+
+    def rec(psi, hist, p):
+
+        if len(hist) == n: out[hist] = (p, psi); return
+
+        phi = Wm @ psi
+
+        for k, K in Fm.items():
+
+            v = K @ phi; q = np.vdot(v, v).real
+
+            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
+
+    rec(psi0, (), 1.0); return out
+
+phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
+
+n = 3
+
+dA = record_dist(phiA0, WA, FA, n)
+
+dB = record_dist(V_AB @ phiA0, WB, FB, n)
+
+dN = record_dist(JA @ phiA0, W, F, n)
+
+maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
+
+maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
+
+maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
+
+print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
+
+      f"max |p_A-p_neutral| = {maxdpN:.2e}")
+
+print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
+
+      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
+
+
+
+# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
+
+dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
+
+tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
+
+print(f"5. naive same-form frame-B rule: total-variation distance "
+
+      f"from correct record measure = {tv:.3f}")
+
+
+
+# non-injectivity: same present state, different histories (sharp flashes, no hopping)
 
 Hd = sum(g*np.cos(2*np.pi*r/N)*P(i, j, r) for (i, j) in pairs for r in range(N))
 
@@ -403,73 +481,3 @@ for e in exts:
 print(f"14. causally local instruments: all {len(exts)} foliations (linear extensions), "
 
       f"{len(ref)} outcome histories;")
-
-print(f"    max |p - p'| = {dp:.1e}, max state deviation = {ds:.1e}")
-
-# no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change
-
-X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}
-
-def marg(ins):
-
-    jj = joint(next(iter(exts)), ins); m = np.zeros(2)
-
-    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real
-
-    return m
-
-m0 = marg(instr); worst = 0.0
-
-for y in set(range(len(slots))) - past:
-
-    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())
-
-print(f"    instruments changed outside the predecessor set of slot {X}: "
-
-      f"max change = {worst:.1e}")
-
-# consistency on nested order ideals: law on I computed from instruments in I alone
-
-I_ideal = sorted(past)
-
-devI = 0.0
-
-full = joint(next(iter(exts)), instr)
-
-for oI in itertools.product((0, 1), repeat=len(I_ideal)):
-
-    v = psi_c.copy()
-
-    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v
-
-    pI = np.vdot(v, v).real
-
-    pm = sum(np.vdot(w, w).real for o, w in full.items()
-
-             if tuple(o[x] for x in I_ideal) == oI)
-
-    devI = max(devI, abs(pI - pm))
-
-print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
-
-      f"max diff = {devI:.1e}")
-
-# counterexample: two 'spacelike' slots acting on overlapping qubits
-
-where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
-
-o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
-
-j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
-
-tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
-
-print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
-
-
-
-# ---- 15. equal ensembles, different realized-history measures (two unravellings)
-
-plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
-
-I1 = [np.diag([1, 0]), np.diag([0, 1])]

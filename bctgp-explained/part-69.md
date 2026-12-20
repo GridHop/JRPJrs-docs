@@ -1,6 +1,76 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 69 of 73 (1,799 words)
+Part 69 of 74 (1,793 words)
+
+print(f"    max |p - p'| = {dp:.1e}, max state deviation = {ds:.1e}")
+
+# no-signaling: marginal at slot 3 is unchanged when instruments outside its causal past change
+
+X = 3; past = {y for y in range(len(slots)) if (y, X) in prec} | {X}
+
+def marg(ins):
+
+    jj = joint(next(iter(exts)), ins); m = np.zeros(2)
+
+    for o, v in jj.items(): m[o[X]] += np.vdot(v, v).real
+
+    return m
+
+m0 = marg(instr); worst = 0.0
+
+for y in set(range(len(slots))) - past:
+
+    ins2 = dict(instr); ins2[y] = rand_instr(rq); worst = max(worst, np.abs(marg(ins2) - m0).max())
+
+print(f"    instruments changed outside the predecessor set of slot {X}: "
+
+      f"max change = {worst:.1e}")
+
+# consistency on nested order ideals: law on I computed from instruments in I alone
+
+I_ideal = sorted(past)
+
+devI = 0.0
+
+full = joint(next(iter(exts)), instr)
+
+for oI in itertools.product((0, 1), repeat=len(I_ideal)):
+
+    v = psi_c.copy()
+
+    for x, ax in zip(I_ideal, oI): v = embed(instr[x][ax], slots[x][1]) @ v
+
+    pI = np.vdot(v, v).real
+
+    pm = sum(np.vdot(w, w).real for o, w in full.items()
+
+             if tuple(o[x] for x in I_ideal) == oI)
+
+    devI = max(devI, abs(pI - pm))
+
+print(f"    order ideal {I_ideal}: law from its own instruments vs marginal of full law, "
+
+      f"max diff = {devI:.1e}")
+
+# counterexample: two 'spacelike' slots acting on overlapping qubits
+
+where_bad = {x: slots[x][1] for x in range(len(slots))}; where_bad[1] = 1   # slot 1 on (1,2)
+
+o1 = (0, 1, 2, 3, 4, 5, 6, 7); o2 = (1, 0, 2, 3, 4, 5, 6, 7)
+
+j1, j2 = joint(o1, instr, where_bad), joint(o2, instr, where_bad)
+
+tvb = 0.5*sum(abs(np.vdot(j1[o], j1[o]).real - np.vdot(j2[o], j2[o]).real) for o in j1)
+
+print(f"    non-commuting 'spacelike' pair: total variation between orders = {tvb:.3f}")
+
+
+
+# ---- 15. equal ensembles, different realized-history measures (two unravellings)
+
+plus = np.array([1, 1])/np.sqrt(2); minus = np.array([1, -1])/np.sqrt(2)
+
+I1 = [np.diag([1, 0]), np.diag([0, 1])]
 
 I2 = [np.eye(2)/np.sqrt(2), np.diag([1, -1])/np.sqrt(2)]
 
@@ -359,85 +429,3 @@ C2(a) | Position collapse, anharmonic    | 12 digits, both states and        | P
 C2(b) | Two coupled modes, A linear: ΔE  | 12 digits, both states            | Prop. 13.16(b)
 
       | = −[A,[A,H]]/(8σ²) in the vacuum |                                   |
-
-      | and in a random state            |                                   |
-
-
-
-C2(c) | Lattice field: double commutator | relative diff. 5 × 10⁻¹⁶          | Prop. 13.16(c)
-
-      | vs Fourier formula               |                                   |
-
-
-
-C2(d) | ΔP(Λh) = Λ ΔP(h) under a boost;  | 1.3 × 10⁻¹⁶; timelike             | Prop. 13.16(c)
-
-      | ΔP timelike                      |                                   |
-
-
-
-C3(a) | Poisson counts in a box: mean    | 96.00 and 96.35                   | Def. 13.20
-
-      | and variance both equal to λ ×   |                                   |
-
-      | area = 96                        |                                   |
-
-
-
-C3(b) | Probability of admissibility     | below the bound; 0.599 to 0.015   | Prop. 13.22
-
-      | against the cell bound           |                                   |
-
-
-
-C3(c) | Outcome covariance across linear | max diff. 1.8 × 10⁻¹⁵             | Thm 13.21(a)
-
-      | extensions, 300 admissible       |                                   |
-
-      | configurations                   |                                   |
-
-
-
-C3(d) | Direct Hilbert-space history     | 4.8 × 10⁻¹⁶; 1.8 × 10⁻¹⁴          | Thm 13.21(a)
-
-      | laws: across linear extensions;  |                                   |
-
-      | vs closed-form characteristic    |                                   |
-
-      | function                         |                                   |
-
-
-
-C3(e) | Overlapping pair: variance shift | 10 digits; TV 0.057; states agree | Props 13.23, 13.28(e)
-
-      | E²/(4σ_1²); distance between the | to 6.8 × 10⁻¹⁵                    |
-
-      | two orders; unread channels in   |                                   |
-
-      | either order give the same state |                                   |
-
-
-
-C3(f) | Non-admissible configurations    | laws differ in 234 of 300         | Prop. 13.23
-
-      | ordered by center time in two    |                                   |
-
-      | frames                           |                                   |
-
-
-
-C3(g) | Center-time order is a linear    | 300 of 300                        | Lemma 13.26(b)
-
-      | extension of the causal order,   |                                   |
-
-      | 300 admissible configurations    |                                   |
-
-
-
-C3(h) | Time-ordered collapses, non-     | at most 1.6 × 10⁻¹⁵; Lüders shift | Prop. 13.28(c)
-
-      | admissible Sorkin-type           | 8.1 × 10⁻⁴                        |
-
-      | configuration: target law with   |                                   |
-
-      | and without a causally separated |                                   |

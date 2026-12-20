@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 50 of 73 (1,796 words)
+Part 50 of 74 (1,790 words)
+
+theorem for Poisson processes ψ(Ξ) has the law of Ξ. The free-field dynamics is covariant: the map
+
+W(f) ↦ W(f ∘ ψ^{−1}) preserves the Weyl relations, because E is invariant under isometries, and it
+
+carries the collapse at x to the collapse at ψ(x). (e) This is the complete independence property of
+
+Poisson processes. □
+
+
+
+Theorem 13.21 settles the conditional question. Two questions remain: whether admissible
+
+configurations are typical, and whether the smearing rule can be chosen covariantly. The answer to
+
+both is negative, in a precise sense.
+
+
+
+Proposition 13.22 (Orderability fails in large volume). Suppose D contains N pairwise disjoint Borel
+
+cells C_1, …, C_N, each of four-volume at least v, such that O_x ∩ O_{x′} ≠ ∅ whenever x and x′ lie
+
+in a common cell. Then
+
+
+
+        Pr(Ξ is admissible) ≤ [e^{−λv} (1 + λv)]^N.
+
+
+
+In Minkowski space, if every h_x is a translate of one test function whose support has nonempty
+
+interior, the cells can be taken as coordinate cubes of a fixed size. The probability that a
+
+configuration in a large box is admissible then decays exponentially with the box’s four-volume.
+
+
+
+Proof. Every region lies in its own causal future, so two overlapping regions each meet the causal
+
+future of the other, and the relation of Definition 13.8 has a cycle. An admissible configuration
+
+therefore has at most one center in each cell. The cell counts are independent Poisson variables
+
+with means μ_i ≥ λv, and Pr(count ≤ 1) = e^{−μ}(1 + μ) is decreasing in μ. For translates, suppose
 
 the support contains a coordinate ball of radius r about some point c. If x and x′ lie in a cube of
 
@@ -245,55 +291,3 @@ extensions, the outcome covariances agree to 1.8 × 10⁻¹⁵. In direct Hilber
 three-collapse configurations, the history laws of different linear extensions agree to 4.8 × 10⁻¹⁶,
 
 and the characteristic function matches the closed form to 1.8 × 10⁻¹⁴. For two overlapping regions,
-
-the variance shift is E(h_1, h_2)²/(4σ_1²) to ten digits, and the two orders differ in total
-
-variation by 0.057.
-
-
-
-Q13.11 A Candidate Extension: Collapse Guided by Cosmological Time
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This subsection develops route (v) of Remark 13.25 as a candidate extension of CTGP. It is not
-
-adopted. It gives cosmological time a role in the collapse law, which CTGP’s postulates do not
-
-contain, and accepting that role would be a decision about the framework (§14.6). The purpose is to
-
-state exactly what the extension would assert, what can be proved about it, what it would predict,
-
-and how far it can be realized by a physical coupling.
-
-
-
-Lemma 13.26 (Cosmological-time order and causal order). Let T be a time function, and suppose that
-
-every collapse region lies in a slab of cosmological time around its center, O_x ⊆ { p :
-
-|T(p) − T(x)| ≤ τ }.
-
-
-
-    (a) If T(x_j) − T(x_i) > 2τ, then O_i does not meet the causal future of O_j. Ordering collapses
-
-    by the cosmological time of their centers therefore agrees with causal precedence for every pair
-
-    whose centers differ in cosmological time by more than 2τ.
-
-
-
-    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
-
-    region that is symmetric under time reflection about its center. If O_j meets the causal future
-
-    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
-
-    every admissible configuration, ordering by the times of the centers is a linear extension of
-
-    the causal order.
-
-

@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 64 of 73 (1,799 words)
+Part 64 of 74 (1,799 words)
+
+  actively unfolding at the present edge of M(σ).
+
+• Past brain states belong to the formal history M(σ). They were fully real when present, and their
+
+  consequences persist as causal records in present neural structure, but they do not persist as
+
+  qualia. The qualia associated with a past experience are not still 'present' in any ontologically
+
+  loaded sense. Those experiences were genuine, not merely represented; the person who had them may
+
+  still exist, since a system can persist while its earlier states do not (§5.2.2); and that they
+
+  occurred does not depend on any record of them surviving (§5.2.1).
+
+• Memory is re-instantiation, not continuation. When one remembers a past experience, the relevant
+
+  neural patterns are re-activated at the present Σ_σ, producing a current experience that
+
+  represents the past. This maps onto empirical findings about memory reconsolidation.
+
+
+
+Which experience is occurring. One may ask, of a four-dimensional person, why one particular brain
+
+state is the one being experienced rather than another or all of them at once. Posed as a request
+
+for a selection mechanism, the question has a ready eternalist answer: nothing selects, each state
+
+is experienced at its own location, and “now” is indexical. The question that remains is sharper.
+
+Assigning experiences to temporal parts establishes that each part has its experience; it is less
+
+clear that it accounts for the diachronic fact of being an experiencer whose experience is actually
+
+going on, rather than redescribing that fact in four-dimensional terms. CTGP answers with an
+
+additional ontological fact: only the generatively active state is presently real and presently
+
+undergoing physical realization. Earlier states were experienced when they were present and are not
+
+experienced now, because they no longer exist; later states are not yet experienced, because they
+
+have not been generated.
+
+
 
 CTGP also provides a principled explanation for the apparent privacy and inaccessibility of fine-
 
@@ -307,59 +353,3 @@ instantiation.
 
 
 A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
-
-property corresponding to redness, pain, or any other qualitative character. Its significance is
-
-purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
-
-system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
-
-properties determined by the role it plays in causal interactions. These properties are not merely
-
-structural relations but include the local physical character of the event itself.
-
-
-
-This position aligns with Russellian monism, which holds that physics describes relational structure
-
-while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
-
-following ontological claim: physical events possess intrinsic properties that ground both causal
-
-powers and qualitative character. Physics describes the structural relations between these events,
-
-while the intrinsic properties provide the ontological substrate of experience.
-
-
-
-The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
-
-and the conditions for qualitative experience are not the same conditions. Intelligence is specified
-
-functionally — by what a system does — and is therefore settled by functional duplication.
-
-Qualitative character is not specified functionally, and no argument from task performance
-
-establishes it. A system may satisfy the first set of conditions completely while the second remains
-
-an open question.
-
-
-
-The argument against strong functionalism does not depend on the representation/instantiation
-
-framing and is not weakened by the scoping above. It follows from Russellian monism alone:
-
-functional equivalence is specified structurally; intrinsic character is not fixed by structure;
-
-therefore functional duplication does not settle phenomenal identity. This holds whatever the
-
-substrate of either system, and it is unaffected by any question about what a simulating machine
-
-instantiates.
-
-
-
-The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
-
-structural relations between events without thereby instantiating the intrinsic physical properties

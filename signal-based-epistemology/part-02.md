@@ -1,8 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 02 of 17 (1,791 words)
-
-Thus, while confirmation is required for knowledge claims, the capacity to confirm is itself
+Part 02 of 18 (1,793 words)
 
 limited, both by the structure of reality and by the structure of cognition.
 
@@ -467,3 +465,5 @@ results associated with it, and confirming the outcome of a series of processes 
 processes that produced it.
 
 
+
+An accurate account of what one knows therefore distinguishes what one has confirmed from what one

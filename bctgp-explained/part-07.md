@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 73 (1,788 words)
+Part 07 of 74 (1,793 words)
+
+    with any lapse in physical reality.
+
+
+
+    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
+
+    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
+
+    epistemic accessibility are distinct. Something may continue to exist in transformed or
+
+    distributed form while becoming effectively unrecoverable as a coherent record.
+
+
+
+Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
+
+vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
+
+and each present state arises from immediately preceding states through lawful temporal and
+
+generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
+
+abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
+
+generation. What ceases to exist is the earlier state itself, not necessarily the physical
+
+constituents or systems that were in that state; whether those persist depends on their own
+
+conditions of persistence.
+
+
 
 CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
 
@@ -231,25 +263,3 @@ one time and fails at another is not identity, since it is not transitive across
 Presentism removes the cross-time relation that objection concerns. The shared stage no longer
 
 exists, so identity across a branching is not a relation that links present things to an earlier
-
-stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
-
-the past-tensed property of having been, on the shared stage, such that each version was that
-
-person, and every identity that holds, holds among things on one stage. The alternatives cost more.
-
-A condition excluding branching would end every person at every branching, and branching is
-
-ubiquitous; a criterion on which neither version was the original has the same result. Both conflict
-
-with Postulate 4, since no system undergoes any process at a branching. BCTGP thus takes a definite
-
-position on whether branching ends personal identity: it does not.
-
-
-
-Two clarifications fix what a version is. First, each version of a person has their own mind and
-
-their own experience. Nothing spans domains as a single experiencer, and nothing unifies the
-
-experiences of different versions, so no mechanism of shared awareness across domains is implied;

@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 18 of 67 (1,794 words)
+Part 18 of 67 (1,793 words)
+
+on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
+
+reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
+
+scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
+
+scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
+
+becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
+
+“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
+
+exclusively within the emergent geometric regime. At the fundamental level, the correct
+
+characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
+
+representation is a smooth scalar field.
+
+
+
+Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
+
+never be conflated. The following table defines the regime-appropriate interpretation for every
+
+context in which σ is invoked:
+
+
+
+Regime             | Interpretation of σ
+
+-------------------+-------------------------------------------------------------------------
+
+Pre-geometric      | Generative ordering parameter (no manifold assumed)
+
+Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
+
+Cosmological limit | Cosmic proper time t of FLRW
+
+Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
+
+
+
+Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
+
+boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
+
+the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
+
+stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
+
+become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
+
+the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”
 
 in this paper apply in the emergent geometric regime. Three items should be kept apart. Σ_σ is a
 
@@ -287,63 +341,3 @@ where D_μ = (δ_μ^ν + n_μ n^ν)∂_ν is the derivative projected orthogonal
 
 
 Proof. Using the symmetry of ∇_μ∂_νσ and n^μ n_μ = −1, one finds n^μ∇_ν∂_μσ = ∂_ν√f, and hence
-
-n^μ∇_μ n_ν = −∂_ν ln√f − n_ν n^μ∂_μ ln√f = −D_ν ln√f. □
-
-
-
-Two cases follow. If f = f(σ), then D_μf = f′D_μσ = 0, so a_μ = 0: the generation flow is geodesic.
-
-If f carries spatial matter dependence — for example f = ρ_c²/ρ_*² — then a_μ = −D_μ ln ρ_c, and the
-
-flow is pushed down density gradients. In Newtonian terms (c = 1) the generation flow experiences
-
-the effective potential
-
-
-
-        Φ_{eff} = Φ + ln(ρ_c/ρ̄).
-
-
-
-On sub-horizon scales density contrasts exceed metric potentials by a factor of order (k/(aH))², and
-
-inside a galaxy ln ρ_c varies by order ten while Φ ∼ 10⁻⁶. A density-weighted generation flow
-
-therefore responds to matter density far more strongly than to gravity.
-
-
-
-11.2 Relative Tilt Between the Generation Flow and Matter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Linearize about FLRW in longitudinal gauge, with pressureless matter and λ = 0. Write the covariant
-
-velocities of the two flows as u_i = ∂_i V, so that V_σ = −δσ/σ̄̇ for the generation flow, while
-
-matter obeys V̇_m = −Φ. The linearized norm condition gives δσ̇ = Φσ̄̇ + δf/(2σ̄̇).
-
-
-
-Proposition 11.2 (Relative tilt). The relative tilt T ≡ V_σ − V_m is gauge-invariant and obeys
-
-
-
-        Ṫ = −(ḟ/(2f̄)) T − Δ_f,  Δ_f ≡ δf/(2f̄) + (ḟ/(2f̄)) V_m,
-
-
-
-with the metric potential Φ cancelling identically. For f = f(σ), Δ_f = −(ḟ/(2f̄))T and Ṫ = 0, so
-
-the physical relative velocity v = kT/a decays as 1/a. For f = ρ_c²/ρ_*² in the matter era, the
-
-equation becomes Ṫ − 3HT = −Δ_c, where Δ_c is the comoving density contrast, with solution
-
-
-
-        T = C a³ + 2Δ_c/H,  v = C k a² + 2 (k/(aH)) Δ_c.
-
-

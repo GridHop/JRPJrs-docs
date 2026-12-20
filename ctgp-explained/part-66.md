@@ -1,6 +1,74 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 66 of 67 (1,789 words)
+Part 66 of 67 (1,800 words)
+
+    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
+
+
+
+def chi_pointer(F, n1, n2):
+
+    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
+
+    G = F.reshape(npg, npg, -1)
+
+    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
+
+    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
+
+    return np.sum(A.conj() * B) * dp * dp
+
+
+
+def chi_sequential(order, eigs, sg, s):
+
+    def ms(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+
+    return run_order(order, eigs, ms)
+
+
+
+shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
+
+sg = np.array([0.8, 0.9])
+
+res = {}
+
+for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
+
+                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
+
+    R, E = geometry(pts, dl, scale)
+
+    M = Mret(pts, dl, scale)
+
+    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
+
+    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
+
+    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
+
+    r['fol'] = np.abs(T1 - T0[64]).max()
+
+    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
+
+    cu, cw = realize(E)
+
+    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
+
+    D = np.diag(1 / (4 * sg**2))
+
+    Mo = M - np.diag(np.diag(M))
+
+    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
+
+    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
+
+    r['Cord'] = cov_closed([0, 1], E, Sig, sg)
 
     eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
 
@@ -389,45 +457,3 @@ P_phys = sum(np.linalg.norm(E @ U[at(sstar)] @ c)**2 for U, c in zip(UD, chi)) *
 PA = sum(np.linalg.norm(E @ U[at(4.0)] @ c)**2 for U, c in zip(UD, chi)) * ds
 
 taup = sstar - Ds.min()
-
-PB = sum(np.linalg.norm(E @ U[at(taup + D)] @ c)**2 for U, D, c in zip(UD, Ds, chi)) * ds
-
-G1, G2 = expm(-1j * np.pi / 8 * V1), expm(-1j * np.pi / 2 * V2)
-
-mu = [np.sum(np.abs(chi[Ds < 0])**2) * ds, np.sum(np.abs(chi[Ds > 0])**2) * ds]
-
-p_rec_first = np.linalg.norm(E @ G1 @ G2 @ psi_neg)**2
-
-p_rot_first = np.linalg.norm(E @ G2 @ G1 @ psi_pos)**2
-
-print('   P_phys = %.12f   P_A(4.0) = %.12f   P_B(%.2f) = %.12f' % (P_phys, PA, taup, PB))
-
-print('   definite orders: record first %.6f (weight %.4f), rotation first %.6f (weight %.4f)'
-
-      % (p_rec_first, mu[0], p_rot_first, mu[1]))
-
-print('   weighted mixture of the two definite orders = %.12f'
-
-      % (mu[0] * p_rec_first + mu[1] * p_rot_first))
-
-
-
-print('Case 3: the same interactions, an offset-coherent observable (H_S = 0)')
-
-psi0 = system_state()
-
-Ds, chi = packets([-1.6, 1.6], 0.25, [psi0, psi0])
-
-UD = [propagate(lambda s, D=D: g1(s) * V1 + g2(s - D) * V2) for D in Ds]
-
-fplus = bump((Ds + 1.6) / 0.25) + bump((Ds - 1.6) / 0.25)
-
-fplus = fplus / np.sqrt(np.sum(fplus**2) * ds)                # coherent superposition of offsets
-
-amp_phys = sum(fp * (U[at(sstar)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_A = sum(fp * (U[at(4.0)] @ c) for fp, U, c in zip(fplus, UD, chi)) * ds
-
-amp_B = sum(fp * (U[at(taup + D)] @ c) for fp, U, D, c in zip(fplus, UD, Ds, chi)) * ds
-
-W1, W2 = G1 @ G2, G2 @ G1                       # offset -1.6: record first; +1.6: rotation first

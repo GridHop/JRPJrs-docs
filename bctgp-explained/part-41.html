@@ -1,4 +1,26 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 41 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 41 of 73 · 1,798 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav><main class="source"><div>‖J^A_k exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 41 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 41 of 74 · 1,797 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav><main class="source"><div>leave the progression continuous: time remains a continuous parameter and the progression gapless,</div>
+<div>and each hit is a discontinuous change of the state at an instant, not a gap between instants.</div>
+<div>&nbsp;</div>
+<div>Proposition 9.2 (Well-definedness, invariance, and covariance). (i) The process of Definition 9.1 is</div>
+<div>a well-defined piecewise-deterministic Markov process on the unit sphere of H_{phys}, with almost</div>
+<div>surely finitely many hits in any bounded time interval. (ii) Every trajectory remains in H_{phys}.</div>
+<div>(iii) Its ensemble average ρ(t) obeys the Lindblad equation</div>
+<div>&nbsp;</div>
+<div>        dρ/dt = −i [H, ρ] + Σ_k J_k ρ J_k† − Λ ρ,</div>
+<div>&nbsp;</div>
+<div>which preserves the set of density operators supported on H_{phys}. (iv) The frame-A and frame-B</div>
+<div>processes, built from the frame forms H^A, J^A_k and H^B, J^B_k, assign the same probabilities to</div>
+<div>every finite sequence of (hit time, event) pairs, and along every trajectory their states satisfy</div>
+<div>ψ^B(t) ≐ V_{A→B} ψ^A(t) for all t.</div>
+<div>&nbsp;</div>
+<div>Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the</div>
+<div>construction is explicit: a Poisson process of finite rate has almost surely finitely many points in</div>
+<div>any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k</div>
+<div>are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form</div>
+<div>follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}</div>
+<div>with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with</div>
+<div>conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7,</div>
+<div>‖J^A_k exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on</div>
 <div>the state; so the joint law of (hit time, event) sequences is the same in every frame, and induction</div>
 <div>over hits gives the state relation, as in Theorem 5.12. □</div>
 <div>&nbsp;</div>
@@ -124,27 +146,4 @@
 <div>R_B = V_{A→B} R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the</div>
 <div>unitarity of the reductions and the bijectivity of the translations, both of which hold here;</div>
 <div>preservation of correspondence follows from (a) and (b), because both frames add, at each time, the</div>
-<div>translations of the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17</div>
-<div>carry over verbatim, using (c) and the nesting in Theorem 9.7. □</div>
-<div>&nbsp;</div>
-<div>The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B</div>
-<div>with common random numbers: the 1,158 events, and their times, were identical in the two frames, and</div>
-<div>the final states were related by V_{A→B} to machine precision.</div>
-<div>&nbsp;</div>
-<div>The resulting picture matches CTGP’s description of generation: continuous generative progression of</div>
-<div>the present state, punctuated by discrete primitive events, with each moment’s state and each event</div>
-<div>becoming part of the past-tensed profile.</div>
-<div>&nbsp;</div>
-<div>Q9.4 What Is Postulated: The Identification of t With Cosmic Time</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>The continuous parameter t in Definition 9.1 is the time variable of a non-relativistic dynamics.</div>
-<div>Identifying it with CTGP’s generation parameter σ, which in the emergent geometric regime is the</div>
-<div>cosmological time function (Parts I–IV, §6), is a postulate of the application, not a result.</div>
-<div>Nothing in the model derives cosmic time. What the model shows is conditional: if the generation</div>
-<div>parameter is a global time with respect to which the present state is generated by a law of this</div>
-<div>form, then the continuous-time model has every property established in Part VI and §9.3. Deriving</div>
-<div>the identification would require at least a relativistic version of the dynamics and an account of</div>
-<div>how its time parameter is fixed by the cosmological matter distribution; these are the subjects of</div>
-<div>§13 and §14, and they remain open (§17.3, O2 and O3). The regularity of cosmological time that the</div>
-<div>identification requires is stated precisely in §13.1: the level sets are future Cauchy surfaces in</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav></body></html>
+<div>translations of the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-41.md">Raw Markdown</a><a href="part-40.html">Previous part</a><a href="part-42.html">Next part</a></nav></body></html>

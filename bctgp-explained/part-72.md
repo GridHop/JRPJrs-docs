@@ -1,6 +1,70 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 72 of 73 (1,796 words)
+Part 72 of 74 (1,793 words)
+
+    for s in rng.normal(size=(4, 3)):
+
+        def ms(m, w_, s=s):
+
+            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
+
+        for o in orders:
+
+            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)
+
+            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))
+
+    laws = [binned_law(o, eigs, sg, 3) for o in orders]
+
+    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))
+
+    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))
+
+print('   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:' % ncut)
+
+print('       characteristic function, direct vs closed form: max dev %.1e' % cf_dev)
+
+print('       64-cell binned history laws: max difference between linear extensions %.1e,'
+
+      % ord_dev)
+
+print('       normalization error %.1e' % norm_dev)
+
+pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds
+
+R, E = geometry(pts, dl, scale)
+
+cu, cw = realize(E)
+
+eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]
+
+sg = np.array([0.8, 0.9])
+
+rho = np.zeros((ncut, ncut), complex)
+
+rho[0, 0] = 1
+
+A2 = cu[1] * qo + cw[1] * po
+
+rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])
+
+var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real
+
+var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real
+
+print('   (e) overlapping pair, E(h1, h2) = %.6f:' % E[0, 1])
+
+print('       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f'
+
+      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))
+
+l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)
+
+print('       binned joint laws for the two orders: total-variation distance %.4f'
+
+      % (0.5 * np.abs(l12 - l21).sum()))
 
 A1 = cu[0] * qo + cw[0] * po
 
@@ -389,77 +453,3 @@ print('       overlapping pair: Gamma_12 = %.6f, Gamma_21 = %.6f, Gamma_11 = Gam
       % (ov['M'][0, 1], ov['M'][1, 0], ov['M'][0, 0]))
 
 print('       phase of the time-ordered product, two foliations (relative rapidity 0.6):')
-
-print('       max difference %.1e and %.1e;' % (ov['fol'], ow['fol']))
-
-print('       deviation from Gamma, 32 and 64 nodes per axis: %.1e, %.1e (overlapping),'
-
-      % tuple(ov['disc']))
-
-print('       %.1e, %.1e (one-way)' % tuple(ow['disc']))
-
-print('   (b) overlapping pair, explicit pointers, characteristic function vs closed form:')
-
-print('       pre-chirped pointers %.1e; without the pre-chirp, full Gamma, %.1e'
-
-      % (ov['dev'][True], ov['dev'][False]))
-
-print('   (c) unread field channel vs two Gaussian collapse channels: max dev %.1e;'
-
-      % ov['unread'])
-
-print('       trace %.12f' % ov['trace'])
-
-print('   (d) one-way pair: pointers vs Gaussian collapses applied in causal order, direct')
-
-print('       characteristic functions: max dev %.1e; closed-form covariances: max diff %.1e'
-
-      % (ow['seq'], np.abs(ow['C'] - ow['Cord']).max()))
-
-dC = ov['C'] - ov['Cord']
-
-print('       overlapping pair, pointer law minus the law of collapses in centre-time order:')
-
-print('       Var(y1) %+.6f, Var(y2) %+.6f, Cov(y1, y2) %+.6f;' % (dC[0, 0], dC[1, 1], dC[0, 1]))
-
-print('       direct characteristic functions differ by up to %.4f' % ov['seq'])
-
-
-
-Output:
-
-
-
-C1. Random-kick form of the unread Gaussian collapse channel
-
-   Kraus integral over y vs exact multiplier:     max dev 2.4e-14
-
-   Gaussian mixture of kicks vs exact multiplier: max dev 7.8e-16
-
-C2. Energy-momentum cost
-
-   (a) cutoff 140: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (a) cutoff 180: ground 0.150060024010, random 0.150060024010; 1/(8 m sig^2) = 0.150060024010
-
-   (b) two modes: vacuum 0.126367187500, random 0.126367187500; predicted 0.126367187500
-
-   (c) lattice: canonical 0.041729335207, Fourier formula 0.041729335207, relative diff. 5.0e-16
-
-   (d) Delta P(h) = (0.00710022, 0.00104472), squared invariant mass 0.00004932
-
-       boost of rapidity 0.5: |Delta P(Lambda h) - Lambda Delta P(h)| = 1.3e-16
-
-C3. Poisson-located Gaussian collapses, massless field in 1+1 dimensions
-
-   (a) counts, area 16, intensity 6: mean 96.00, variance 96.35 (expected 96 and 96)
-
-   (b) intensity 1.5, 40000 samples per box:  side  P(orderable)  bound of Prop. 13.22
-
-                                              1.0   0.59905       0.79757
-
-                                              1.5   0.25833       0.60115
-
-                                              2.0   0.08060       0.40465
-
-                                              2.5   0.01510       0.24325

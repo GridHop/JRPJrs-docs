@@ -380,7 +380,7 @@ mathematical or logical concepts completely detached from reality.
 
 Even if mathematics exists independently of our universe, it does not automatically follow that a
 
-human mind can access or originate mathematical concepts without any influence from the universe
+human mind can originate or understand mathematical concepts without any influence from the universe
 
 that shaped that mind.
 

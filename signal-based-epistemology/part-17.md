@@ -1,6 +1,438 @@
 # Signal-Based Epistemology — Explained
 
-Part 17 of 17 (1,597 words)
+Part 17 of 18 (1,792 words)
+
+    wanting.
+
+
+
+    What distinguishes a desire from an emotion is its direction. An emotion is a reaction to the
+
+    evaluated significance of something, whether present, remembered, or imagined. A desire is
+
+    directed toward a state that does not yet obtain, or one that the individual wants to keep, and
+
+    it can be satisfied or frustrated, which an emotion cannot. The two often occur together: a
+
+    frustrated desire can give rise to disappointment or anger, and a fulfilled one to relief or
+
+    joy, while an emotion such as fear can give rise to a desire to escape.
+
+
+
+    A desire also differs from an intention. It involves no commitment: a desire can persist without
+
+    being acted on, and desires can conflict with one another. Selecting among possibilities and
+
+    committing to a course of action is what forms an intention (Section X.4.3).
+
+
+
+    Raw urges, such as hunger or thirst, stand to desires as raw affect stands to structured
+
+    emotions. An urge can arise from bodily signals without any evaluation; a desire for some
+
+    particular thing arises when the individual evaluates it as wanted or needed.
+
+
+
+X.4.3 Intentions
+
+
+
+    Intentions are generated action-directing states arising from selection among interpreted
+
+    possibilities.
+
+
+
+    Signals and internal representations may present possible courses of action, but intention forms
+
+    when the individual:
+
+
+
+    evaluates alternatives,
+
+
+
+    selects among them, and
+
+
+
+    commits to a course of action.
+
+
+
+    Thus:
+
+
+
+    Intention is not received from input but generated as the outcome of decision-forming processes.
+
+
+
+    Nor is intention inferred by the individual who forms it. The individual does not first come to
+
+    have an intention and then work out from signals what they intend: evaluating, selecting, and
+
+    committing are the forming of the intention, and whatever awareness the individual has of their
+
+    intention comes with that forming. Inference can enter as one ingredient, as when the likely
+
+    consequences of an alternative are worked out, but what is inferred then concerns the
+
+    alternatives, not the intention itself.
+
+
+
+Prior to the full articulation of a thought, the individual may have anticipatory awareness of an
+
+intended conceptual target. This anticipatory awareness is not merely passive recognition, but an
+
+active generative state that contributes to the production of internal guiding signals, which in
+
+turn structure and direct the emergence of the fuller thought-content.
+
+
+
+Predictive and self-organizing mechanisms may explain how parts of thought are processed and
+
+formally assembled, but they may not by themselves fully explain the origin of the emergent self-
+
+generated directive component(s) that help(s) determine what is being articulated or aimed toward.
+
+Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
+
+remain incomplete; however, regarding the origin of such directive components, that incompleteness
+
+does not by itself constitute evidence of irreducible self-causation.
+
+
+
+X.4.4 Beliefs
+
+
+
+    Beliefs are generated representational states formed through interpretation and inference over
+
+    signals.
+
+
+
+    Beliefs are not directly transmitted from reality; rather, they arise when the individual
+
+    organizes interpreted information into representational commitments constrained by:
+
+
+
+    coherence with prior beliefs,
+
+
+
+    explanatory integration,
+
+
+
+    predictive reliability,
+
+
+
+    perceived evidential support.
+
+
+
+    Thus:
+
+
+
+    Belief formation is constructive rather than passively receptive.
+
+
+
+    Reaching a new conclusion requires that whatever brings the conclusion about come before it: the
+
+    evaluating or reasoning that produces a conclusion must be under way before the conclusion
+
+    exists, and a conclusion present before any evaluating or reasoning bore on it would be held,
+
+    not reached. Held conclusions have origins too, such as a statement taken in, a suggestion, or
+
+    an expectation built in from infancy; a held conclusion with no origin at all has never been
+
+    confirmed.
+
+
+
+X.4.5 Perceived Meaning and Significance
+
+
+
+    Meaning is generated through interpretive assignment, not extracted as a pre-formed property of
+
+    signals.
+
+
+
+    Signals may carry structure, but significance arises only when an individual interprets those
+
+    structures relative to:
+
+
+
+    context,
+
+
+
+    relevance,
+
+
+
+    goals,
+
+
+
+    values,
+
+
+
+    prior understanding.
+
+
+
+    Thus:
+
+
+
+    Meaning is constituted by interpretive relation rather than passively detected as an intrinsic
+
+    property of raw signals.
+
+
+
+X.4.6 Conceptualizations
+
+
+
+    Conceptualizations—the concepts, ideas, and imagined content an individual puts together—are
+
+    generated representational structures formed by organizing interpreted information and
+
+    self-generated signals.
+
+
+
+    Signals and earlier encounters supply the materials, but a conceptualization forms when the
+
+    individual:
+
+
+
+    draws on held patterns laid down by earlier encounters,
+
+
+
+    combines and recombines recognized features, kinds, and relations,
+
+
+
+    generates further signals, such as imagery and inner speech, that fill in the combination, and
+
+
+
+    compares the result with what it is meant to capture, revising it where the two do not match.
+
+
+
+    Thus:
+
+
+
+    A conceptualization is neither received from input nor inferred by the individual who has it; it
+
+    is formed as the outcome of these generative and organizing processes.
+
+
+
+The anticipatory awareness of an intended conceptual target described in Section X.4.3 can guide
+
+this forming before the fuller content has emerged. Inference can contribute, as when a
+
+conceptualization is tested against what would follow from it, but what is inferred then concerns
+
+how well the conceptualization fits, not whether the individual has it. In terms of the layered
+
+chain of Section 3.6, the held patterns and recognitions on which conceptualization draws are
+
+supplied by pattern matching and recognition, and deliberate revision of a conceptualization
+
+involves reflection. A conceptualization that is expressed reaches another individual only as
+
+signals, from which that individual forms a conceptualization of their own (Section X.6).
+
+
+
+X.5 Clarifications and Boundary Conditions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+X.5.1 External Causation vs Internal Generation
+
+
+
+    External signals/events:
+
+
+
+    constrain internal processing,
+
+
+
+    trigger generation processes,
+
+
+
+    influence possible resulting states.
+
+
+
+    However, they do not:
+
+
+
+    contain completed emotions, beliefs, intentions, or desires,
+
+
+
+    directly transfer internal states into the individual.
+
+
+
+    Thus:
+
+
+
+    Causation does not imply transmission of completed state; it implies triggering of generative
+
+    processing.
+
+
+
+X.5.2 Automatic vs Deliberative Processing
+
+
+
+    Some generated internal states arise through:
+
+
+
+    immediate automatic processing,
+
+
+
+    instinctive heuristics,
+
+
+
+    evaluation drawing on subconscious pattern matching.
+
+
+
+    Others arise through:
+
+
+
+    reflective thought,
+
+
+
+    extended deliberation,
+
+
+
+    conscious analysis.
+
+
+
+    This difference does not alter the framework's core claim.
+
+
+
+    Rather:
+
+
+
+    Both automatic and deliberative internal states are generated processes differing only in
+
+    complexity, explicitness, and timescale.
+
+
+
+    In terms of the layered chain of Section 3.6, automatic evaluation draws on pattern matching and
+
+    recognition and remains below reflection, while deliberative processing involves reflection and,
+
+    where results are checked, reflective confirmation.
+
+
+
+X.5.3 Reflexive and Pre-Interpretive Responses
+
+
+
+    Not every response constitutes a generated internal state in the relevant sense.
+
+
+
+    Some reactions may be:
+
+
+
+    purely reflexive,
+
+
+
+    mechanically automatic,
+
+
+
+    physiologically triggered without structured interpretation.
+
+
+
+    Examples include:
+
+
+
+    startle reflexes,
+
+
+
+    involuntary muscular contractions,
+
+
+
+    basic autonomic reactions.
+
+
+
+    Such cases may precede or accompany later interpretive processing but do not themselves
+
+    necessarily constitute structured emotions, beliefs, or intentions.
+
+
+
+    Laughter shows the distinction. As a motor act, laughter can be produced without mirth:
+
+    electrical stimulation of the brain has produced laughter that the patient reported had no
+
+    emotional content (Schmitt et al., 2006). Mirth, the structured emotion, involves the individual
+
+    understanding something as funny. When stimulation produced both laughter and mirth in another
+
+    patient, she each time took something present to be funny, such as a picture she was naming or
 
     the people in the room (Fried et al., 1998).
 
@@ -247,237 +679,3 @@ Flesher, S. N., Collinger, J. L., Foldes, S. T., Weiss, J. M., Downey, J. E., Ty
 Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C.,
 
 Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes
-
-tactile sensations improves robotic arm control. Science, 372(6544), 831–836.
-
-
-
-Fried, I., Wilson, C. L., MacDonald, K. A., & Behnke, E. J. (1998). Electric current stimulates
-
-    laughter. Nature, 391(6668), 650.
-
-
-
-Frith, C. D., Blakemore, S.-J., & Wolpert, D. M. (2000). Abnormalities in the awareness and control
-
-    of action. Philosophical Transactions of the Royal Society B: Biological Sciences, 355(1404),
-
-    1771–1788.
-
-
-
-Ganis, G., Rosenfeld, J. P., Meixner, J., Kievit, R. A., & Schendan, H. E. (2011). Lying in the
-
-    scanner: Covert countermeasures disrupt deception detection by functional magnetic resonance
-
-    imaging. NeuroImage, 55(1), 312–319.
-
-
-
-Graczyk, E. L., Resnik, L., Schiefer, M. A., Schmitt, M. S., & Tyler, D. J. (2018). Home use of a
-
-neural-connected sensory prosthesis provides the functional and psychosocial experience of having a
-
-hand again. Scientific Reports, 8, 9866.
-
-
-
-Guyenet, P. G., & Bayliss, D. A. (2015). Neural control of breathing and CO2 homeostasis. Neuron,
-
-    87(5), 946–961.
-
-
-
-Hochberg, L. R., Bacher, D., Jarosiewicz, B., Masse, N. Y., Simeral, J. D., Vogel, J., Haddadin, S.,
-
-    Liu, J., Cash, S. S., van der Smagt, P., & Donoghue, J. P. (2012). Reach and grasp by people
-
-    with tetraplegia using a neurally controlled robotic arm. Nature, 485(7398), 372–375.
-
-
-
-Johnson, M. H., Dziurawiec, S., Ellis, H., & Morton, J. (1991). Newborns' preferential tracking of
-
-    face-like stimuli and its subsequent decline. Cognition, 40(1–2), 1–19.
-
-
-
-Johnson, M. K., & Raye, C. L. (1981). Reality monitoring. Psychological Review, 88(1), 67–85.
-
-
-
-Koch, C., & Tsuchiya, N. (2007). Attention and consciousness: Two distinct brain processes. Trends
-
-    in Cognitive Sciences, 11(1), 16–22.
-
-
-
-Kumar, P., & Prabhakar, N. R. (2012). Peripheral chemoreceptors: Function and plasticity of the
-
-    carotid body. Comprehensive Physiology, 2(1), 141–219.
-
-
-
-Laureys, S., Pellas, F., Van Eeckhout, P., Ghorbel, S., Schnakers, C., Perrin, F., Berré, J.,
-
-    Faymonville, M.-E., Pantke, K.-H., Damas, F., Lamy, M., Moonen, G., & Goldman, S. (2005). The
-
-    locked-in syndrome: What is it like to be conscious but paralyzed and voiceless? Progress in
-
-    Brain Research, 150, 495–511.
-
-
-
-Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals,
-
-    25(12), 720–725.
-
-
-
-Moray, N. (1959). Attention in dichotic listening: Affective cues and the influence of instructions.
-
-    Quarterly Journal of Experimental Psychology, 11(1), 56–60.
-
-
-
-Nader, K., Schafe, G. E., & LeDoux, J. E. (2000). Fear memories require protein synthesis in the
-
-    amygdala for reconsolidation after retrieval. Nature, 406(6797), 722–726.
-
-
-
-Owen, A. M., Coleman, M. R., Boly, M., Davis, M. H., Laureys, S., & Pickard, J. D. (2006). Detecting
-
-    awareness in the vegetative state. Science, 313(5792), 1402.
-
-
-
-Pascual-Leone, A., Dang, N., Cohen, L. G., Brasil-Neto, J. P., Cammarota, A., & Hallett, M. (1995).
-
-Modulation of muscle responses evoked by transcranial magnetic stimulation during the acquisition of
-
-new fine motor skills. Journal of Neurophysiology, 74(3), 1037–1045.
-
-
-
-Putnam, H. (1981). Reason, truth and history. Cambridge University Press.
-
-
-
-Ramirez, S., Liu, X., Lin, P.-A., Suh, J., Pignatelli, M., Redondo, R. L., Ryan, T. J., & Tonegawa,
-
-    S. (2013). Creating a false memory in the hippocampus. Science, 341(6144), 387–391.
-
-
-
-Rao-Ruiz, P., Visser, E., Mitrić, M., Smit, A. B., & van den Oever, M. C. (2021). A synaptic
-
-    framework for the persistence of memory engrams. Frontiers in Synaptic Neuroscience, 13, 661476.
-
-
-
-Rissman, J., Greely, H. T., & Wagner, A. D. (2010). Detecting individual memories through the neural
-
-    decoding of memory states and past experience. Proceedings of the National Academy of Sciences,
-
-    107(21), 9849–9854.
-
-
-
-Rule, M. E., O'Leary, T., & Harvey, C. D. (2019). Causes and consequences of representational drift.
-
-    Current Opinion in Neurobiology, 58, 141–147.
-
-
-
-Schmitt, J. J., Janszky, J., Woermann, F., Tuxhorn, I., & Ebner, A. (2006). Laughter and the mesial
-
-    and lateral premotor cortex. Epilepsy & Behavior, 8(4), 773–775.
-
-
-
-Siddle, D. A. T., & Heron, P. A. (1975). Stimulus omission and recovery of the electrodermal and
-
-    digital vasoconstrictive components of the orienting response. Biological Psychology, 3,
-
-    277–293.
-
-
-
-Sider, T. (2001). Four-dimensionalism: An ontology of persistence and time. Clarendon Press.
-
-
-
-Sokolov, E. N. (1963). Perception and the conditioned reflex. Pergamon Press.
-
-
-
-Tang, J., LeBel, A., Jain, S., & Huth, A. G. (2023). Semantic reconstruction of continuous language
-
-    from non-invasive brain recordings. Nature Neuroscience, 26(5), 858–866.
-
-
-
-Tooley, M. (1997). Time, tense, and causation. Clarendon Press.
-
-
-
-United States v. Semrau, 693 F.3d 510 (6th Cir. 2012).
-
-
-
-Weiskrantz, L. (1986). Blindsight: A case study and implications. Oxford University Press.
-
-
-
-Xu, T., Yu, X., Perlik, A. J., Tobin, W. F., Zweig, J. A., Tennant, K., Jones, T., & Zuo, Y. (2009).
-
-Rapid formation and selective stabilization of synapses for enduring motor memories. Nature,
-
-462(7275), 915–919.
-
-
-
-Yang, G., Pan, F., & Gan, W.-B. (2009). Stably maintained dendritic spines are associated with
-
-    lifelong memories. Nature, 462(7275), 920–924.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-Can Self-agency be an emergent layer within thought formation that both arises from prior causal
-
-processes & feeds back into them as a new causal contributor? Can volition be a causally embedded
-
-selection-&-initiation process within the chain itself, volition being both effect (of prior causes)
-
-& cause (of future outcomes)?
-
-
-
-Are volition and self-agency components of omnipotence?
-
-
-
-Neutrality = one’s state of non-interference without investment. It’s "when you’re aware something
-
-exists, you’re not helping or hindering it, & you genuinely don’t have a stake in the outcome”, or
-
-“cases of no malice, no allegiance, just coexistence without engagement”, or “non-interference if
-
-due to "neutral indifference or because you doesn’t care”, but if due to respectful restraint, it’s
-
-respect instead". “You don’t have to be part of the reason why/how there is “what is simultaneously
-
-“”non-benevolent” and“non-neutral”(, and ” unnecessary harm”)” at this world"”.
-
-
-
-An adult asks two kids “what’s the best memory you have?”. One kid answers “when I went on a Cruise
-
-for family vacation”. The other kid answers “when I used my superpowers to defeat The Hulk”. Did
-
-both kids interpret “what the word "memory” refers to" properly?

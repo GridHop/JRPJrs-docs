@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 73 (1,793 words)
+Part 22 of 74 (1,795 words)
+
+Brown–Kuchař dust (Brown and Kuchař 1995), supplies σ. Experiments to test whether gravity can
+
+entangle masses (Bose et al. 2017; Marletto and Vedral 2017) remained at the proposal stage as of
+
+November 2026 (Tobar, Aspelmeyer, and Zych 2026), and a positive result would not by itself decide
+
+between unitary quantum gravity and gravitationally induced collapse.
+
+
+
+====================================================================================================
+
+PART III. Physical Realization and Empirical Standing
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+11. Admissible Generation Laws: A Consistency Analysis
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The generative present of §6 is fixed by geometry. A natural further hypothesis is that the rate at
+
+which σ advances depends on local physical conditions — in particular, that generation proceeds
+
+faster where matter is denser. Such a law would give the generation parameter physical content
+
+beyond geometry and could in principle imprint new cosmological signatures. This section shows that
+
+the hypothesis is untenable. The exact form of the law destroys the alignment of the present with
+
+matter (§§11.1–11.2); its stable soft completions force a uniform rate inside bound structures and
+
+suppress any cosmological effect far below observability (§11.3). Within the local, stable classes
+
+analyzed, the viable generation laws reduce to functions of σ alone (§6.11), and their residual
+
+caustic problem is resolved at Layer 2 by cosmological time (§11.4). Finally, no admissible law
+
+yields an intrinsic cosmological axis (§11.5). Within those classes, the results hold for general f
+
+and apply to every increasing density dependence, not only to particular choices.
+
+
+
+11.1 The Conformal Form of the Norm Condition
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Proposition 11.1 (Conformal form). If g^{μν}∂_μσ∂_νσ = −f with f > 0, then σ has unit-norm gradient
 
@@ -301,51 +357,3 @@ multistream regions.
 Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic
 
 (l, b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about
-
-370 km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with
-
-amplitude A ≈ 0.07, lies near (l, b) ≈ (220°, −20°) (Hoftuft et al. 2009; Planck Collaboration
-
-2020b), roughly 70–80° from n̂_{kin}. A third direction, n̂_σ, would be the spatial projection of
-
-∇_μσ on the present hypersurface, if such a projection existed.
-
-
-
-On a homogeneous background it does not: ∇_μσ̄ = (σ̄̇, 0, 0, 0), so the spatial projection vanishes
-
-and n̂_σ is undefined. An intrinsic axis would require a long-wavelength gradient mode of σ, which
-
-by Proposition 11.2 is a tilt of the generation foliation relative to matter. For admissible
-
-generation laws such a tilt decays as 1/a, leaving no intrinsic axis at late times; for density-
-
-weighted laws it grows by a factor of at least order 10²² and is either fine-tuned or runaway.
-
-Superhorizon modes invoked to generate hemispherical asymmetry are further constrained by the low
-
-multipoles they induce through the Grishchuk–Zel’dovich effect (Erickcek, Carroll, and Kamionkowski
-
-2008).
-
-
-
-CTGP therefore predicts no intrinsic cosmological axis and offers no explanation of the observed
-
-large-angle anomalies, which remain questions for standard cosmology. This is a consequence of the
-
-framework rather than an omission: the generative present is a geometric structure, and geometry
-
-alone does not single out a spatial direction in a homogeneous, isotropic universe.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-12. Empirical Standing of the Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-This section states precisely what observation can and cannot establish about CTGP’s ontology. The

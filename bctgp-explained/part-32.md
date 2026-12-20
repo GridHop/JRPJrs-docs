@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 32 of 73 (1,791 words)
+Part 32 of 74 (1,793 words)
+
+Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
+
+b at a transition with generative law (W, {F_k}). The transition generates one successor state for
+
+each k with Pr(k | Ψ_σ) > 0, namely Ψ^{(k)}_{σ′} = F_k W Ψ_σ / ‖F_k W Ψ_σ‖. This set of successor
+
+states is determined by Ψ_σ and the law; only the index k* of the main-line event is random, with
+
+Pr(k* = k) = ‖F_k W Ψ_σ‖².
+
+
+
+Proof. Immediate from Definition Q4.2 and Postulate 6(i)–(ii). □
+
+
+
+Proposition 17.31 (Local field equations in a branching spacetime). Let the branching spacetime be
+
+the union of the lineage spacetimes (M_b, g_b), joined along their shared pasts. If each (M_b, g_b)
+
+satisfies G_{μν} = 8πG T_{μν} away from branching events, then every point of the branching
+
+spacetime away from branching events has a neighborhood in which Einstein’s equations hold
+
+unmodified. At a branching event, the discontinuity of T_{μν} in each successor domain is one that
+
+single-domain CTGP already contains; Postulate 6 introduces none beyond it.
+
+
+
+Proof. Every point has a neighborhood contained in a single lineage, which is a Hausdorff spacetime,
+
+and the field equations are local. Each successor domain’s state at a branching event is a state
+
+that single-domain CTGP could have generated from the same predecessor, so its stress-energy
+
+discontinuity is one single-domain CTGP already contains (Proposition Q13.16). □
+
+
+
+Corollary 17.32 (Observational equivalence of branching and single-domain CTGP). For every domain b
+
+and stage σ, the conditional law of transition events and records along b’s main line after σ, given
 
 b’s stage at σ, is the single-domain CTGP law. No record in one domain depends on the state of
 
@@ -265,49 +309,3 @@ records even in spatially infinite universes. Interfering collapse regions, howe
 different joint outcome laws, showing that this local coupling does not in general reproduce a
 
 prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
-
-postulate, and infinite-volume generation of the physical state remains open. We also give clock-
-
-neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
-
-between alternative clock-dependent interaction orders.
-
-
-
-These results establish a concrete mathematical compatibility framework, not a completed
-
-relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
-
-from the identity of realized events, identify which features of single-outcome dynamics survive
-
-changes of reference frame and foliation, and isolate the additional physical requirements for
-
-relativistic collapse, temporal quantum reference frames, and quantum gravity.
-
-
-
-Every definition and theorem in Parts V–X concerns a single branch domain and holds for each.
-
-Postulate 6 enters at one place, the generative law (§4.1), where the alternatives that the
-
-instrument admits at a transition are generated as branch domains. Commitments (C-a) and (C-d),
-
-Thesis 5.10, and every statement of a single outcome or a single realized history are stated per
-
-domain, and the open future and the absence of relative facts hold across branch domains
-
-(§§10.3–10.4). Within Parts V–X, unprefixed section, result, equation, table, and appendix numbers
-
-refer to Parts V–X, and references to Parts I–IV are marked as such.
-
-
-
-Three layers of claim run through this preprint, each built on the one before it. Layer 1 is
-
-established mathematics, adopted in full and without modification: the perspective-neutral framework
-
-for quantum reference frames with a finite symmetry group, quantum instruments (Kraus operators) for
-
-stochastic single-outcome dynamics, and piecewise-deterministic quantum jump processes in continuous
-
-time. Layer 2 consists of the definitions proposed here: the complete ontological state, the space

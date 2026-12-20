@@ -1,6 +1,34 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 54 of 73 (1,800 words)
+Part 54 of 74 (1,790 words)
+
+spectral representation the field is driven, for each value of the momenta, by the classical source
+
+j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
+
+picture propagator through the support of the source is W(−j) times the phase exp(−(i/2)
+
+E_{ret}(j, j)). To see this, order the coupling by a Cauchy time function and split j into pieces
+
+j_1, …, j_N supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections
+
+that vanish as the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2)
+
+Σ_{a>b} E(j_a, j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not
+
+meet the causal future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and
+
+E(j_a, j_b) = E_{ret}(j_a, j_b). The phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs
+
+are refined, the terms with a = b vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l
+
+does not refer to the time function. Since U is unitary and the q_k commute, so do the U† q_k U. To
+
+compute them, conjugate q_k first by the phase factor, which adds Σ_l Θ_{kl} p_l with
+
+Θ = (Γ + Γ^T)/2, and then by exp(−i Σ_l p_l φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the
+
+commutator series terminating because E is a number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the
 
 coupling of pointer k has ended, the interaction density no longer contains p_k, so it commutes with
 
@@ -217,43 +245,3 @@ collapse law of Candidate extension 13.27: in each, the occurrence of a definite
 probabilities fixed by the law, is primitive. What the pointer variant changes is where the
 
 postulate acts. Candidate extension 13.27 postulates an instrument on the field; the pointer variant
-
-postulates readings of pointers and derives the instrument on the field. It thus relocates the
-
-collapse postulate from the field to the pointers; it does not remove it. For CTGP the postulate has
-
-three consequences. First, a reading event is a Tier 1 event (Definition 5.1): its occurrence,
-
-labeled by y, is primitive, and the truth profile past-tenses it. The pointer takes no further part
-
-in the dynamics and serves afterwards as the record of y, and the present physical state after the
-
-reading is the normalized conditional state of the field and the other pointers together with that
-
-record. Second, causal inheritance (C-g) and physical instantiation (C-f) require the pointers to
-
-belong to the present physical state: during its coupling a pointer is part of that state, and the
-
-law of its reading depends only on that state, so the variant is generable for finite configurations
-
-(Proposition 13.31(g)). Third, physical adequacy requires an account, not given here, of what the
-
-pointers are, why one exists at each Poisson center without an experimenter, what prepares it in the
-
-pre-chirped state, and what physical system carries its record. Without such an account, the pointer
-
-variant is a measurement construction read as a spontaneous law, and it shifts the collapse problem
-
-from the field to the pointers rather than solving it.
-
-
-
-Which properties survive. Measured against the six parts of Proposition 13.28, the three
-
-implementations compare as follows.
-
-
-
-    (a) *Completeness.* Center-time ordering: proved. Completion-time ordering: unchanged, with the
-
-    same proof. Gapless pointers: holds for every finite configuration, with a separate proof

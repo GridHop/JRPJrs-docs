@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 67 (1,799 words)
+Part 02 of 67 (1,789 words)
 
 while effective low-energy laws (GR, QFT) govern the detailed dynamics realized upon generated
 
@@ -268,6 +268,28 @@ that the ontology must itself contain.
 
 
 
+CTGP does not derive why generation occurs, and no ontology of time derives its own starting point:
+
+the block view takes a complete four-dimensional whole without becoming as given, just as CTGP takes
+
+generation as given. Causes explain which states generation produces, tracing back to the early
+
+universe, but every causal explanation already relies on states coming about from earlier ones, so
+
+causes cannot explain why there is becoming at all; and deriving becoming from something that does
+
+not become would only make that something the primitive instead. What CTGP owes is not a derivation
+
+but a showing that its primitive does work, and it does: generation gives the causal, record-
+
+forming, and experiential arrows of time one source, gives experienced passage something real to
+
+track, excludes closed timelike curves, grounds an open future, and exposes the ontology to
+
+refutation through its requirement that the laws be generable from the present state.
+
+
+
 CTGP takes this challenge as a positive constraint on ontology: an adequate ontology of time must
 
 not merely describe the temporal ordering of events but must contain genuine temporal becoming if
@@ -299,39 +321,3 @@ presentists usually take the present from the homogeneous slices of idealized Fr
 from the rest frame of the cosmic background radiation. CTGP identifies the growth parameter with
 
 cosmological time, a geometric invariant fixed by the causal and metric structure of the spacetime
-
-(§6.1). Second, they do not engage the phenomenology of conscious experience as a constraint on the
-
-ontology; CTGP treats the present edge Σ_σ as a natural locus for the ongoing physical processes
-
-associated with experience and develops the implications for philosophy of mind. Third, they do not
-
-articulate the physically instantiated criterion that distinguishes ontological generation from
-
-computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
-
-causal and metric structure already present in general relativity and introduces no new propagating
-
-degrees of freedom in the configuration λ = 0 adopted in §6.9.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-3. Phenomenology of Temporal Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-3.1 The Phenomenological Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
-
-explain, rather than explain away, the felt asymmetry between past and future — the sense that one
-
-is moving through time from a fixed past into an open future, that the present is where things are

@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 14 of 73 (1,799 words)
+Part 14 of 74 (1,790 words)
+
+amplitude is set by initial data (§6.9). With λ = 0 on an initial surface, it vanishes identically
+
+and the Einstein equations are unmodified. This is the configuration CTGP adopts, because the Layer
+
+2 present is defined by cosmological time without reference to λ.
+
+
+
+This status is precisely analogous to several well-understood scalars in GR and thermodynamics.
+
+Proper time τ along a worldline is a derived scalar fixed by the metric and the worldline’s tangent
+
+vector; it introduces no new degrees of freedom and is entirely determined by the existing dynamical
+
+content of GR. Entropy production scalars in relativistic thermodynamics are similarly secondary:
+
+they are constructed from the stress-energy tensor and thermodynamic state variables, track the
+
+causal direction of physical processes, and do not add new fields to the theory. York time in
+
+canonical gravity — the trace of the extrinsic curvature K, used as an intrinsic time variable in
+
+certain foliations — provides perhaps the closest structural analog: it is extracted from the
+
+existing ADM variables, increases monotonically in expanding cosmologies, and defines a foliation
+
+without being an independent physical degree of freedom. σ plays an exactly analogous role: it is a
+
+physically calibrated member of the class of time functions that every globally hyperbolic spacetime
+
+possesses, selected by maximal elapsed proper time rather than stipulated as an independent field,
+
+and smooth wherever the maximizing geodesics of cosmological time form a single-valued congruence.
+
+
 
 The concern that σ “secretly introduces a new field that modifies GR” therefore misreads the
 
@@ -281,49 +317,3 @@ cosmological time function, and the observed CMB rest frame. The generation law 
 that could in principle carry new physics: the function f that fixes how fast σ advances.
 
 
-
-This freedom is narrower than it appears. Any generation law in which f carries spatial matter
-
-dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
-
-(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
-
-structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
-
-Within the local, stable classes analyzed in §11, the viable generation laws are those of the form
-
-f = f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
-
-epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
-
-constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
-
-aligned with matter.
-
-
-
-6.12 Succession of Hypersurfaces
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
-
-this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
-
-understood as successive generative stages of the causal ordering:
-
-
-
-        Σ_σ → Σ_{σ+Δσ}
-
-
-
-Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
-
-data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
-
-same region, which leaves the development, and therefore which events are co-present, unchanged
-
-(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the

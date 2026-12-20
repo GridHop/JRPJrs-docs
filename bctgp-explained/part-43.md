@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 43 of 73 (1,793 words)
+Part 43 of 74 (1,796 words)
+
+VII and a width s ≥ 0, where s = 0 denotes the sharp limit. Besides the flash instrument {F_k} of
+
+§7.2, which chooses each pair with weight 1/3, let {F″_k} be the instrument with the same flashes
+
+but pair weights q_{AB} = 1/2, q_{AC} = q_{BC} = 1/4:
+
+
+
+        F″_∅ = √(1−λ) · 1,     F″_{(i,j,d)} = √(λ q_{ij}) · Σ_r √(w(r−d)) P_{ij}(r).
+
+
+
+Completeness holds because the weights sum to 1. Define a law that applies {F_k} at the first
+
+transition and, at every later transition, applies {F_k} if the first event was a flash on the pair
+
+(A, B), and {F″_k} otherwise. Both instruments are invariant and the rule consults only an invariant
+
+event label, so the law is QRF-covariant; it is single-outcome; and each history carries a well-
+
+defined truth profile.
+
+
+
+The law is not generable on H_{phys} if two histories of the same length reach the same present ray
+
+while calling for different next-event distributions. Two versions of this claim should be
+
+distinguished: one across possible initial conditions, and one for a single fixed initial condition.
+
+Both hold, and the next proposition proves each by explicit construction.
+
+
+
+Proposition 11.4 (The history-dependent law is not generable on H_{phys}). No kernel on present
+
+states in H_{phys}, even one allowed to depend on the stage index, reproduces the law of Example
+
+11.3. Specifically:
+
+
+
+    (a) *Across initial conditions (s > 0).* For every present ray of the form [Φ] with W
+
+    Φ = R_A^{−1}|x, y⟩, there are two histories of length 2, with different initial rays, that both
 
     reach [Φ] with nonzero probability and whose next-event distributions differ in total variation
 
@@ -293,65 +339,3 @@ Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-
 specified domain if it has a formulation with the following features.
 
 
-
-    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a
-
-    generative ordering.
-
-
-
-    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition
-
-    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ < σ′ < σ″, with integration over intermediate
-
-    states and concatenation of event data.
-
-
-
-    (A3) *One realized history.* A single realized sample path of events in each branch domain, with
-
-    the truth profile updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).
-
-
-
-    (A4) *No indispensable future input.* No independent future boundary condition is required, in
-
-    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically
-
-    equivalent forward formulation exists (compare §11).
-
-
-
-    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).
-
-
-
-    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations
-
-    preserve the probabilities and the identities of realized physical events.
-
-
-
-    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic
-
-    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of
-
-    regular cosmological time.
-
-
-
-Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal
-
-input absent from the complete physical state.
-
-
-
-Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-
-
-gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible
-
-with quantum physics into a list of precise mathematical obligations.
-
-
-
-Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and

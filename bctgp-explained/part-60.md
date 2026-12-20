@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 60 of 73 (1,791 words)
+Part 60 of 74 (1,785 words)
+
+    networks of gapless detectors on a free field. Theorem 13.13 with Corollary 13.14 gives a
+
+    regulated spontaneous-collapse network for Gaussian collapse of smeared fields on a fixed family
+
+    of regions, and Theorem 13.21 extends it to Poisson-distributed locations on causally orderable
+
+    configurations. Open are a covariant law for extended collapse events, for which Propositions
+
+    13.22–13.24 identify the obstructions, Remark 13.25 the available repairs, and §13.11 a
+
+    candidate completion that uses cosmological time, together with a gapless-pointer variant that
+
+    needs no ordering rule (Proposition 13.31), neither of which is adopted; a physical account of
+
+    the pointers and of their definite readings, which the variant postulates; a forward propagation
+
+    of the present state with infinitely many pointers; a local probe field in place of single-
+
+    degree-of-freedom pointers; an operational prediction for the predicted preferred-frame energy
+
+    injection; collapse of matter density rather than of linear field observables; detectors with
+
+    internal dynamics; interacting fields, for which Theorem 13.17 gives a sufficient condition and
+
+    Target 13.19 a first test; and continuously distributed events. The relativistic realized-
+
+    history consistency result (Target 13.6) is open: it requires an event-history measure for a
+
+    regulated relativistic single-outcome model, a measurement framework free of Sorkin-type
+
+    signaling, and, for CTGP, a generable representation on cosmological-time hypersurfaces that
+
+    would derive the identification postulated in §9.4. CTGP’s ensemble-level results (Parts I–IV,
+
+    Proposition 17.16 and Theorem 17.17) are conditional and do not by themselves supply a covariant
+
+    stochastic ontology (Proposition 13.2).
+
+
+
+    (O3) *Temporal QRFs.* This is the most consequential open problem; §14 sets out the
+
+    distinctions, a worked model, a proposed identification criterion for overlapping descriptions
 
     (Definition 14.3), its proof for late-record instruments with ideal clocks and the interventions
 
@@ -325,79 +369,5 @@ References
 
 
 Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
-
-
-
-Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
-
-    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
-
-    59, 353–389.
-
-
-
-Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
-
-    Quantum Gravity, 15, 309–322.
-
-
-
-Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
-
-    causal nonseparability. New Journal of Physics, 17, 102001.
-
-
-
-Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
-
-    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
-
-
-
-Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
-
-    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
-
-    qc/0405109)
-
-
-
-Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
-
-    Reviews in Relativity, 7, 10.
-
-
-
-Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
-
-    k-essence. Journal of High Energy Physics, 2017(08), 040.
-
-
-
-Bader, R. M. (2012). The non-transitivity of the contingent and occasional identity relations.
-
-    Philosophical Studies, 157(1), 141–152.
-
-
-
-Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
-
-    quantum information. Reviews of Modern Physics, 79, 555–609.
-
-
-
-Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
-
-    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
-
-
-
-Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
-
-    reference frames. arXiv:2603.08845.
-
-
-
-Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
 
 

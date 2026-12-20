@@ -1,6 +1,62 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 30 of 67 (1,796 words)
+Part 30 of 67 (1,790 words)
+
+realized transition becomes part of the actual past only after it has occurred. The actual past is
+
+therefore not a completed structure containing future events: it grows as successive presents are
+
+generated, without revision of what has occurred. What has occurred cannot later become something
+
+else (C-b), although records, memories, and evidence about it can change, which is the distinction
+
+between truth and recoverability (C-i). Only one history is ever realized. At each stage its actual
+
+past consists exclusively of events that have already occurred, and the other admissible histories
+
+are possibilities represented by the law, not additional existing histories. When the text speaks of
+
+a complete history, completeness is relative to a specified finite stage, or to a trajectory used in
+
+probabilistic analysis; it never means that the future has occurred or exists tenselessly.
+
+
+
+Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state
+
+Ψ_{σ_0}. Let
+
+
+
+        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ_0}) > 0 }
+
+
+
+be the set of admissible histories of length n, the possible event sequences of nonzero probability.
+
+For ω ∈ ℋ_n write Ψ_m(ω) for the state after the first m events (Ψ_0(ω) = Ψ_{σ_0}), and define its
+
+truth profile
+
+
+
+        L(ω) = { Had(σ_m, [Ψ_m(ω)]) : 0 ≤ m < n } ∪ { Had(σ_{m−1} → σ_m, k_m) : 1 ≤ m ≤ n }.
+
+
+
+The admissible truth profiles and admissible complete states at stage σ_n are
+
+
+
+        ℒ_n = { L(ω) : ω ∈ ℋ_n },     𝔒_n = { ([Ψ_n(ω)], L(ω)) : ω ∈ ℋ_n }.
+
+
+
+Theorem 4.8 (Characterization of admissible profiles). A set L of past-tensed propositions belongs
+
+to ℒ_n if and only if all of the following hold:
+
+
 
     (o) *Restricted language.* Every element of L is a past-tensed proposition of one of the two
 
@@ -267,67 +323,3 @@ distinct event sequences ω ≠ ω*, initial states from which each sequence end
 complete states share S = [Φ] and have L(ω) ≠ L(ω*). □
 
 
-
-In the terms of Parts I–IV, a truth profile cannot be copied: copying is a transition, and what a
-
-transition adds to the profile concerns only the stage it leaves (Parts I–IV, §5.2.3 and Proposition
-
-17.24).
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q5. The Criteria
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q5.1 The Determinacy Criterion (Task T1)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.1 (Determinate propositions). At stage σ, with complete state Ω_σ = (S_σ, L_σ), the
-
-determinate propositions fall into three tiers.
-
-
-
-    *Tier 1 (events).* For each past transition σ″ → σ‴ with σ‴ ≤ σ and each k ∈ 𝒦, the proposition
-
-    “in the generation of σ‴, event k occurred” is determinate. It is true iff Had(σ″ → σ‴,
-
-    k) ∈ L_σ. Boolean combinations of Tier 1 propositions are determinate.
-
-
-
-    *Tier 2 (states).* For each σ″ ≤ σ, the proposition “at σ″ the state was [Ψ]” is determinate.
-
-    For σ″ < σ it is true iff Had(σ″, [Ψ]) ∈ L_σ; for σ″ = σ it is true iff S_σ = [Ψ].
-
-
-
-    *Tier 3 (sharp properties).* For an invariant projector Q and σ″ ≤ σ, the proposition “Q held at
-
-    σ″” is determinately true iff Q Ψ_{σ″} = Ψ_{σ″}, determinately false iff Q Ψ_{σ″} = 0, and
-
-    otherwise has no determinate truth value.
-
-
-
-No proposition about a stage later than σ is determinate at σ. Future-directed claims have only the
-
-probabilities assigned by the kernel.
-
-
-
-Tier 1 carries single-outcome realism. In a flash ontology the macroscopic world is the pattern of
-
-events, so “the pointer pointed left” is a Tier 1 fact about which events occurred, not a Tier 3
-
-fact about the wave function. This avoids the tails problem of collapse models: collapse never
-
-produces an exact eigenstate of position, so Tier 3 would almost never make a macroscopic position

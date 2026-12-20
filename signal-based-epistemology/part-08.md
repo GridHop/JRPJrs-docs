@@ -1,6 +1,12 @@
 # Signal-Based Epistemology — Explained
 
-Part 08 of 17 (1,795 words)
+Part 08 of 18 (1,792 words)
+
+signals directly to that person's brain through a brain–computer interface, those signals are not
+
+the person's own but an other's, even though they arise in the same brain and are interpreted by the
+
+same person. Signals carry no built-in label of their source, and attribution can fail in both
 
 directions: a person's own inner speech can be experienced as another's voice (Frith, Blakemore, &
 
@@ -623,17 +629,3 @@ The extreme case is a thought experiment: suppose an artificial system were give
 and without its knowledge or consent, a complete set of records describing an origin it never had.
 
 It would experience those records as memories, and nothing in them would mark them as false. Under
-
-the definition in Section 5.4.1 they would not be memories at all, because they did not result from
-
-any actual interaction; but the system could discover this only as a human could, by comparing its
-
-records with further signals and finding that they fail to cohere.
-
-
-
-5.4.1 Constraint-Based Definition of Memory
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

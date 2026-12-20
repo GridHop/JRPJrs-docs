@@ -1,6 +1,28 @@
 # Signal-Based Epistemology — Explained
 
-Part 10 of 17 (1,790 words)
+Part 10 of 18 (1,798 words)
+
+• A simulated neuron does not exchange ions or consume energy in the way a biological neuron does
+
+
+
+• A simulated organism does not metabolize or evolve through natural selection
+
+
+
+• A simulated experience does not necessarily entail subjective experience
+
+
+
+This yields a further distinction:
+
+
+
+> Emergent properties arise from physical processes; simulated properties arise from encoded
+
+representations.
+
+
 
 The distinction concerns what is represented, not the system doing the representing. A person who
 
@@ -55,6 +77,44 @@ not merely represented. Supplied signals show the same from the other side: sign
 system generates and delivers to an interpreting system are interpreted as any others are
 
 (Section 3.6.3), and that interpreting is undergone by the receiving system, not merely represented.
+
+
+
+The same distinction applies to code. A program, the set of instructions that can be printed in a
+
+book or copied to many machines while remaining the same program, is an abstraction: it does nothing
+
+and instantiates nothing. Each encoding of it is physical: electric charges held in the cells of a
+
+memory chip, tiny magnetized regions on a hard disk, microscopic pits on an optical disc, or ink on
+
+paper; while a computer runs the program, the encoding is carried by voltages in its circuits. Even
+
+an encoding does nothing on its own; a program stored on an unpowered disk produces no activity.
+
+When a computer runs the program, the computer is what acts, changing its own physical states in the
+
+pattern the program specifies, and the physical encoding plays a causal role in that activity, much
+
+as a DNA molecule shapes what a cell's machinery does. The running computer instantiates the
+
+program; the program does not instantiate itself. Likewise, an artificial intelligence model,
+
+meaning its design together with its current numerical values, often called weights, which training
+
+sets and which can later be changed by further training, by people adjusting them, or, in systems
+
+built for it, through the system's own ongoing operation, is an abstraction, while the stored values
+
+and the running computation are physical. The physical system that carries out an AI system's
+
+processing and holds its stored data is what exists; ordinarily that is a computer or the machine it
+
+belongs to, but where several AI systems with separate internal states and independent processing
+
+run on the same hardware, each is a distinct system within it (Sections 10.2–10.3), and the hardware
+
+as a whole is not thereby any one of them.
 
 
 
@@ -551,175 +611,5 @@ These systems convert physical phenomena into data, which can then be processed 
 
 
 Advanced systems incorporate:
-
-
-
-• Signal processing techniques (e.g., frequency analysis, filtering)
-
-
-
-• Machine learning models for pattern matching
-
-
-
-• Multi-sensor integration to combine different signal types into unified representations
-
-
-
-This allows detection of phenomena that are:
-
-
-
-• Invisible to human senses
-
-
-
-• Too subtle or rapid for biological processing
-
-
-
-• Embedded within complex or noisy environments
-
-
-
-8.4 Environmental Imprints and Temporal Signatures
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Signatures of existence are not limited to real-time emissions. Entities also leave behind
-
-environmental imprints—persistent traces that encode past interactions.
-
-
-
-Examples include:
-
-
-
-• Footprints, wear patterns, and physical disturbances
-
-
-
-• Residual heat or energy signatures
-
-
-
-• Chemical residues (e.g., scent trails, molecular traces)
-
-
-
-• Recorded data (images, logs, measurements)
-
-
-
-• Large-scale structures (geological formations, cosmic background radiation)
-
-
-
-These imprints function as temporal signatures, allowing inference of past events.
-
-
-
-This reinforces a principle introduced earlier:
-
-
-
-> The past is known only through present traces.
-
-
-
-Detection of these traces allows reconstruction of prior states, though always subject to loss,
-
-distortion, and incompleteness.
-
-
-
-8.5 The Limits of Signature Detection
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Detection of signatures is constrained by several factors:
-
-
-
-• Signal strength: weak signals may fall below detection thresholds
-
-
-
-• Noise and interference: competing signals may obscure relevant information
-
-
-
-• Resolution limits: insufficient precision may prevent detailed identification
-
-
-
-• Signal degradation: traces may dissipate or decay over time
-
-
-
-• Sensor limitations: both biological and technological systems detect only specific modalities
-
-
-
-In some cases, an entity may produce no detectable signature within the observer's range, rendering
-
-it effectively invisible.
-
-
-
-This leads to a critical implication:
-
-
-
-> If a signature cannot be detected, the corresponding entity cannot be known by that observer.
-
-
-
-This does not imply non-existence, but epistemic inaccessibility.
-
-
-
-8.6 Observer-Relative Detection
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Because detection depends on available sensors and interpretive frameworks, signatures are observer-
-
-relative.
-
-
-
-Different observers may detect:
-
-
-
-• Different aspects of the same entity
-
-
-
-• Different entities entirely
-
-
-
-• Different levels of detail or accuracy
-
-
-
-For example:
-
-
-
-• A human may detect visual appearance but not chemical traces
-
-
-
-• A dog may detect scent signatures invisible to humans
 
 

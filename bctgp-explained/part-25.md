@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 25 of 73 (1,798 words)
+Part 25 of 74 (1,789 words)
+
+domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
+
+BCTGP must say why it does not govern expectation.
+
+
+
+BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
+
+sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
+
+domains present at any stage sum to one, and at every branching the weights of the successor domains
+
+sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
+
+weight, not by count:
+
+
+
+Weight Principle. A version’s credence that its domain’s lineage history has a given property,
+
+conditional on its records, equals the weight of the domains whose lineage histories are compatible
+
+with those records and have that property, divided by the weight of all domains whose lineage
+
+histories are compatible with those records.
+
+
+
+The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
+
+does for chance within a single history: it is a norm connecting chance to credence, adopted rather
+
+than derived from the dynamics. Three features favor weight over count. First, weight is defined for
+
+every admissible generative law, including instruments with countably infinite outcome sets
+
+(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
+
+weight of the domains in which a given event occurred is fixed when the event occurs and is retained
 
 at every later stage, as past-tensed truths are (Proposition 17.22); proportions by count change at
 
@@ -281,47 +321,3 @@ not of how things are. CTGP rejects this on the grounds developed in §§2.2 and
 does not amount to experience, and the felt asymmetry between past and future is a positive
 
 constraint on ontology. The worldline perspective is descriptive and cannot say why any part of a
-
-static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
-
-processes, causal continuity, classicalization — within which that question can be posed
-
-(Appendix D).
-
-
-
-Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
-
-event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
-
-a present consisting of a single point.
-
-
-
-Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
-
-invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
-
-not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
-
-accordingly does not derive the present from the symmetries of special relativity. It takes the
-
-present from the actual matter-filled solution of general relativity, whose cosmological time is
-
-regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
-
-whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
-
-model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
-
-construction selects nothing, is an idealization of those spacetimes rather than a model of the
-
-universe as a whole. That it depends on the actual solution rather than on the laws is the first of
-
-the costs acknowledged in §16.
-
-
-
-Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
-
-depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and

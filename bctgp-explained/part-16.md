@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 16 of 73 (1,793 words)
+Part 16 of 74 (1,799 words)
+
+treating all events as equally real elements of the variational principle. By explicitly limiting
+
+the action to M(σ), CTGP asserts that future spacetime regions do not contribute to the dynamical
+
+definition of the theory at stage σ. The future is not simply unknown; it is not part of the domain
+
+of the physical laws that generate the present. On CTGP's reading, the Euler–Lagrange equations
+
+derived from this action are accordingly not constraints on a static block but rules by which each
+
+successor state is generated from the present one. The action expresses this reading; it does not
+
+establish it. Because the variation holds M(σ) and its boundary fixed (Proposition 17.7), the action
+
+implements the norm condition and the field equations within a domain that is already specified. It
+
+does not select the boundary Σ_σ, which cosmological time fixes (§6.1), and it does not derive the
+
+advance of the present, which is CTGP's ontological posit (§7). The domain of the action, M(σ), is
+
+the formal representation of the history generated up to the present stage, and the field equations
+
+are defined only over that domain. Because Euler–Lagrange equations are local, this restriction does
+
+not alter the field equations at any point of M(σ); the distinction it draws concerns the domain
+
+over which the laws are defined, not their local form. A completed block would serve as the domain
+
+for an action defined over the whole of M; the CTGP action has no such domain. This distinction is
+
+formalized in Theorem 17.9 (§17).
+
+
 
 9.2 Domain of Validity and the Extended Action
 
@@ -295,39 +329,3 @@ than by any observer’s frame. The two movements are unrelated, uncoordinated, 
 What they share is the same cosmological generation parameter σ, and therefore the same generative
 
 stage — and that equality carries no implication of shared proper time, shared rate, or any
-
-coordination whatever between them.
-
-
-
-The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
-
-sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
-
-fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
-
-and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
-
-maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
-
-proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
-
-factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
-
-the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
-
-of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
-
-other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
-
-Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
-
-the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
-
-generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
-
-privileged one. It claims that the generative ordering is settled by a foliation that neither
-
-observer’s rest frame defines, even though both observers lie on its current slice.
-
-

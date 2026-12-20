@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 45 of 73 (1,794 words)
+Part 45 of 74 (1,792 words)
+
+    the conditional state on the hypersurface bounding I are the same for every foliation of I, and
+
+    they do not depend on the instruments at slots outside I.
+
+
+
+    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,
+
+    the marginal law of the outcomes in X depends only on the instruments in its predecessor set
+
+    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally
+
+    relevant relativistic causal past of X requires additional physical assumptions, discussed after
+
+    Corollary 13.5.
+
+
+
+Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of
+
+adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position
+
+j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′
+
+in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable
+
+with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear
+
+extension that agrees with λ′ in one more position, and induction completes the argument. Each such
+
+transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows
+
+from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I
+
+extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives
 
 independence of the foliation of I. Summing ‖v‖² over the outcomes of the slots after I and using
 
@@ -275,53 +311,3 @@ A relativistic extension of Theorem 13.4 must supply, in addition, at least the 
     ideals of the event structure. This requires a convention for events whose regions straddle a
 
     level set, and, for generability, a physically instantiated present state on each level set.
-
-    Proposition 13.7 does not derive a preferred cosmic-time slicing; it shows only that any
-
-    generative order of the events yields the same history measure.
-
-
-
-    (E6) *Interactions and renormalization.* The instruments must arise from an interacting,
-
-    renormalized field dynamics rather than being posited.
-
-
-
-Proposition 13.7 settles none of (E1)–(E6). It shows that the step from finitely many to countably
-
-many events, with a single history measure independent of the generative order, raises no difficulty
-
-of its own. Section 13.6 shows that a finite network of gapless detectors on a free relativistic
-
-field satisfies (E1)–(E3), and (E5) when its coupling regions are separated by level sets of
-
-cosmological time, and §13.7 extends this to spontaneous Gaussian collapses of smeared fields on a
-
-fixed family of regions. Section 13.10 extends it further to collapses at Poisson-distributed
-
-locations, conditionally on causal orderability, and §13.9 gives a sufficient condition for (E3)
-
-that does not depend on free fields. (E4) and (E6) remain open.
-
-
-
-Q13.6 A Relativistic Construction: Gapless Detectors on a Free Field
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The requirements (E1)–(E3) and (E5) can be met exactly in one relativistic setting: finite networks
-
-of gapless two-level detectors coupled linearly to a free scalar field on a fixed globally
-
-hyperbolic spacetime. In this measurement model the realized events are detector outcomes triggered
-
-by specified couplings, not spontaneous flashes; the spontaneous version is discussed in §13.7.
-
-
-
-Setting. Let φ be a free real scalar field on a globally hyperbolic spacetime (M, g), obeying a
-
-linear hyperbolic field equation. For real test functions f and h, the smeared fields satisfy

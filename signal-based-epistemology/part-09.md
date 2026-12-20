@@ -1,6 +1,20 @@
 # Signal-Based Epistemology — Explained
 
-Part 09 of 17 (1,800 words)
+Part 09 of 18 (1,794 words)
+
+the definition in Section 5.4.1 they would not be memories at all, because they did not result from
+
+any actual interaction; but the system could discover this only as a human could, by comparing its
+
+records with further signals and finding that they fail to cohere.
+
+
+
+5.4.1 Constraint-Based Definition of Memory
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
     Within this framework, not all internally generated experiences that resemble recollection
 
@@ -432,7 +446,7 @@ This leads to a key conclusion:
 
 
 
-These truths may be inaccessible because:
+These truths may be unknowable because:
 
 
 
@@ -763,27 +777,5 @@ representations:
 
 
 For instance:
-
-
-
-• A simulated neuron does not exchange ions or consume energy in the way a biological neuron does
-
-
-
-• A simulated organism does not metabolize or evolve through natural selection
-
-
-
-• A simulated experience does not necessarily entail subjective experience
-
-
-
-This yields a further distinction:
-
-
-
-> Emergent properties arise from physical processes; simulated properties arise from encoded
-
-representations.
 
 

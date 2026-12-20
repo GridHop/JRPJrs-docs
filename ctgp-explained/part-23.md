@@ -1,6 +1,64 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 23 of 67 (1,799 words)
+Part 23 of 67 (1,796 words)
+
+lawful transformation of an earlier organization that no longer exists. Coherence is lost through
+
+specific environmental mechanisms at specific rates, and records are correspondingly finite,
+
+redundant, and degradable (§14.6).
+
+
+
+14.6 Limits of the Causal Archive
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Crucially, causal propagation is selective and lossy. Record formation is governed by local physical
+
+dynamics — decoherence, amplification, thermalization — whose rates vary enormously across the
+
+universe: dense, strongly interacting regions both create and scramble records rapidly, while near-
+
+vacuum regions transmit signals over long distances with little distortion. The fidelity with which
+
+information about prior events is carried forward is therefore not uniform across spacetime.
+
+
+
+(1) Finite Encoding Capacity. The amount of information about Σ_{σ′} that the state on Σ_σ can carry
+
+is limited by the physical degrees of freedom of intervening fields and their dynamics. Processes
+
+such as thermalization, decoherence, gravitational mixing, and nonlinear interactions progressively
+
+degrade fine-grained information. CTGP therefore suggests that most microphysical details of earlier
+
+stages will not be recoverable at later stages, even in principle, because their causal imprints are
+
+dispersed below any reconstructible threshold.
+
+
+
+(2) Coarse-Graining and Record Formation. What Σ_σ carries is not a full record of prior microstates
+
+but a set of coarse-grained invariants—stable, redundantly encoded features of the dynamics.
+
+Cosmological relics such as the cosmic microwave background, large-scale structure correlations, and
+
+conserved quantities function as high-fidelity carriers of such information.
+
+
+
+(3) Local Variability of Record Preservation. Because record formation depends on local physical
+
+conditions, the efficiency of causal encoding varies across spacetime. Matter-dense regions may both
+
+generate and rapidly scramble information, while near-vacuum regions can preserve signals over long
+
+distances with minimal distortion. How much can be known of past events therefore varies from region
 
 to region, reflecting underlying physical conditions rather than any global indeterminacy.
 
@@ -277,47 +335,3 @@ CTGP articulates a generative presentist ontology: earlier stages persist only t
 consequences and records, M(σ) is the formal representation of the present’s past-tensed profile
 
 rather than an accumulating region, and the physical configuration instantiated on the present
-
-hypersurface Σ_σ is the whole of what exists. Put simply, an earlier state of the universe, State A,
-
-physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no
-
-longer existing; State B carries State A’s consequences and records, not State A itself. The
-
-framework preserves local relativistic physics while interpreting GR’s initial-value structure as
-
-genuine becoming. It begins from a phenomenological constraint — that an adequate ontology of time
-
-must sustain the conditions under which genuine temporal becoming is possible — and develops this
-
-constraint into a formal framework grounded in cosmological time and the ADM dynamics.
-
-
-
-CTGP provides a unified ontological account of three classes of phenomena that static spacetime
-
-ontologies explain through separate structures. First, experiential temporal flow: the felt
-
-asymmetry between past and future, the sense of genuine succession, and the directedness of
-
-conscious experience are grounded in the continuously advancing generative flow at Σ_σ — the smooth
-
-propagation of the present boundary along n^μ — rather than being explained away as cognitive
-
-artifacts of observer perspective within a completed block. Second, cosmological time: the natural
-
-temporal ordering provided by FLRW cosmic expansion, the matter frame, and the CMB rest frame is not
-
-merely a convenient coordinate choice but a physical expression of the generation parameter σ that
-
-parameterizes the progression of the present boundary. Third, the persistence of physical records:
-
-the cosmic microwave background, large-scale structure, gravitational wave signals, and cosmological
-
-relics function as causal records embedded in successive present states — present physical
-
-structures whose organization is a lawful transformation of earlier stages represented in M(σ).
-
-
-
-The theory reframes spacetime not as a static block in which past, present, and future co-exist as

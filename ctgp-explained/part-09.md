@@ -1,6 +1,78 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 09 of 67 (1,797 words)
+Part 09 of 67 (1,789 words)
+
+(§12.4). It has no effect on local physics.
+
+
+
+Light is the limiting case. A light pulse has no rest frame, and no proper time elapses along its
+
+path: setting v = c in the relation dτ_{local} = N√(1 − v²/c²) dσ of §9.4.1 gives dτ_{local} = 0.
+
+That does not make its passage instantaneous. Cosmological time increases along every future-
+
+directed causal curve, light rays included (§6.1), and the pulse existed at every stage between its
+
+emission and its absorption, at a different place at each and moving at each. Appendix E.2.1 follows
+
+the light of SN1987A across the space between the Large Magellanic Cloud and the Earth.
+
+
+
+====================================================================================================
+
+PART II. Formal Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+6. Mathematical Framework
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
+
+fields as an effective low-energy description valid in the regime where classical geometry has
+
+emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
+
+realization of its pre-geometric generative structure. The novelty is not in modifying field
+
+equations but in restricting ontological commitment to the present state while using M(σ) as a
+
+formal representation of generated history.
+
+
+
+6.1 The Generated Domain and the Generative Present
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
+
+
+
+        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
+
+
+
+The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
+
+the level sets of a geometric invariant, the cosmological time function.
+
+
+
+Definition (Generative present). For each event p, let the cosmological time be
+
+
 
         τ(p) = sup { L(γ) : γ a past-directed causal curve starting at p },
 
@@ -221,43 +293,3 @@ analytical cross-sections of a continuous process, not independently existing st
 against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
 
 generated history and should not be interpreted as an ontological accumulation of independently
-
-existing temporal slices; it represents a single, continuous causal-temporal process viewed through
-
-a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
-
-uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
-
-describes one continuous process of becoming, not a series of separately existing states.
-
-
-
-Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
-
-hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
-
-Because σ admits representation as a scalar field in this regime, this construction is covariant
-
-under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
-
-events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
-
-the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
-
-involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
-
-to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
-
-∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
-
-physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
-
-CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
-
-claims that cosmological time, defined from the causal and metric structure alone, supplies a
-
-physically distinguished foliation wherever it is regular, and that in our universe this foliation
-
-approximately coincides, on large scales, with the rest frame of the cosmic matter distribution. The
-
-construction does not presuppose the idealized fundamental observers of standard cosmology: the

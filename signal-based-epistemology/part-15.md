@@ -1,6 +1,474 @@
 # Signal-Based Epistemology — Explained
 
-Part 15 of 17 (1,800 words)
+Part 15 of 18 (1,798 words)
+
+logic, others by physical law, and still others by the limits of computation and detection. As a
+
+result, some truths—while possibly factual—may remain permanently unknowable.
+
+
+
+Sixth, the distinction between representation and instantiation clarifies the relationship between
+
+models, simulations, and physical systems. Representations can encode and approximate reality, but
+
+they do not constitute the systems they describe.
+
+
+
+Finally, the framework highlights that knowledge is inherently bounded, revisable, and perspectival,
+
+while still grounded in an objective reality. Observers access the same underlying world through
+
+different signals and interpretive capacities, resulting in partial and constrained understanding
+
+rather than complete transparency.
+
+
+
+Taken together, these conclusions support a coherent view:
+
+
+
+> Reality is not directly given to observers; it is accessed through signals, structured through
+
+detection, and understood through inference within systems that are themselves constrained by logic,
+
+physics, and information.
+
+
+
+The significance of this framework lies not in replacing existing scientific theories, but in
+
+providing a conceptual foundation that unifies how knowledge is formed across disciplines. It
+
+clarifies why uncertainty persists, why some questions remain unanswered, and why progress depends
+
+on improving detection, interpretation, and communication.
+
+
+
+Future work may extend this framework by:
+
+
+
+• Refining the relationship between signal-based epistemology and formal theories of information
+
+
+
+• Exploring deeper implications for artificial intelligence and cognitive systems
+
+
+
+• Examining how advances in detection technologies alter epistemic boundaries
+
+
+
+• Integrating the framework with broader philosophical theories of truth and reality
+
+
+
+In conclusion, understanding the relationship between signals, interpretation, and reality is
+
+essential for clarifying both the power and the limits of knowledge. By recognizing that all access
+
+to reality is mediated and constrained, we gain a more precise and grounded perspective on what it
+
+means to know—and what may remain forever beyond knowing.
+
+
+
+—----------------------------------------------------------------------------------------------—
+
+Appendix A. Abstractions, the Senses, and Ontological Status
+
+—----------------------------------------------------------------------------------------------—
+
+
+
+A.1 Why Abstractions Cannot Be Tasted
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Within the signal-based framework, tasting is a specific form of detection that depends on physical
+
+interaction between a substance and biological receptors.
+
+
+
+Taste operates through:
+
+
+
+• Chemical compounds dissolving in saliva
+
+
+
+• Binding to receptor proteins on taste cells
+
+
+
+• Transduction into neural signals
+
+
+
+This process requires that the object being tasted:
+
+
+
+• Possesses material composition
+
+
+
+• Engages in chemical interaction
+
+
+
+• Produces detectable molecular signals
+
+
+
+Abstractions—such as numbers, emotions (as concepts), or linguistic meanings—do not
+
+possess:
+
+
+
+• Mass
+
+
+
+• Chemical structure
+
+
+
+• Molecular composition
+
+
+
+Therefore:
+
+
+
+> Abstractions cannot be tasted: taste-related signals come only from physical substances, and
+
+abstractions have none of the physical attributes involved.
+
+
+
+This is not a limitation of human biology alone; it reflects a deeper principle:
+
+
+
+> Sensory modalities require specific types of physical interaction, and only what has
+
+corresponding physical properties can be detected through them.
+
+
+
+Thus:
+
+
+
+• You can taste sugar (physical substance)
+
+
+
+• You cannot taste "justice," "fear," or "the number three"
+
+
+
+A.2 Abstract vs Physical: Clarifying the Distinction
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+To avoid confusion, it is important to distinguish between:
+
+
+
+• Abstractions: concepts, meanings, relations, or informational structures
+
+
+
+• Physical existences: objects or processes with material or energetic properties
+
+
+
+In this framework, "entity" refers only to existences; abstractions are not existences, though
+
+truths about them are factual, and so they are not entities. Processes are not entities either, but
+
+any existence that or who can intentionally do something is an entity. An existence need not be able
+
+to do so to be an entity; a rock, for example, is one. An entity can include processes without being
+
+one; a person, for example, includes their mind, the ongoing activity of their brain.
+
+
+
+Abstractions:
+
+
+
+• Do not occupy space
+
+
+
+• Do not have mass, charge, or chemical composition
+
+
+
+• Do not interact with sensory systems, or with anything else
+
+
+
+Physical existences:
+
+
+
+• Exist within spacetime
+
+
+
+• Interact through physical forces
+
+
+
+• Produce detectable signals
+
+
+
+This yields a foundational distinction:
+
+
+
+> Abstractions produce no signals at all. Every signal comes from a physical existence: a physical
+
+system that has a given abstract structure, or a physical representation of an abstraction, such as
+
+written symbols or a brain state; and every interaction is between physical existences, never
+
+between something and an abstraction alone.
+
+
+
+A.3 Emotions: Abstract or Physical?
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Emotions require careful analysis because they appear both experiential and biological.
+
+
+
+We can distinguish two levels:
+
+
+
+(1) Physical Processes
+
+
+
+• Neural activity
+
+
+
+• Hormonal changes
+
+
+
+• Physiological responses (heart rate, facial expression, etc.)
+
+
+
+These are physical and detectable.
+
+
+
+(2) Abstract Interpretation
+
+
+
+• The classification of a state as "fear," "joy," or "anger"
+
+
+
+• The meaning assigned to internal signals
+
+
+
+• The conceptual framing of experience
+
+
+
+These are abstract constructs.
+
+
+
+Thus:
+
+
+
+> Emotions are grounded in physical processes but are understood through abstract interpretation.
+
+
+
+The feeling is real as a physical process, but the category ("fear," "love," etc.) is an abstraction
+
+applied to that process.
+
+
+
+A.4 Language: Physical Medium vs Abstract Structure
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Language also operates on two levels:
+
+
+
+Physical Level
+
+
+
+• Sound waves (speech)
+
+
+
+• Written symbols (ink, pixels)
+
+
+
+• Neural encoding of words
+
+
+
+These are physical signals.
+
+
+
+Abstract Level
+
+
+
+• Meaning
+
+
+
+• Grammar
+
+
+
+• Syntax
+
+
+
+• Semantic relationships
+
+
+
+These are non-physical structures.
+
+
+
+Thus:
+
+
+
+> Language is physically transmitted but abstractly structured.
+
+
+
+The word "tree" is:
+
+
+
+• Physically: a pattern of sound or symbols
+
+
+
+• Abstractly: a concept referring to a class of objects
+
+
+
+A.5 Memory: Physical Encoding and Abstract Content
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Memory similarly involves both physical and abstract aspects:
+
+
+
+Physical Encoding
+
+
+
+• Synaptic configurations
+
+
+
+• Neural activation patterns
+
+
+
+Abstract Content
+
+
+
+• The meaning of a remembered event
+
+
+
+• The narrative or interpretation associated with it
+
+
+
+Thus:
+
+
+
+> Memory consists of physical encodings that carry abstract content.
+
+
+
+The physical brain stores patterns, but what those patterns represent is abstract.
+
+
+
+A.6 The Ontological Status of Abstractions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This leads to a broader question:
+
+
+
+> Are abstractions real, and if so, in what sense?
+
+
+
+Within this framework, abstractions are best understood as:
+
+
+
+• Not existences in their own right
+
+
+
+• Patterns, relations, and meanings that physical existences can have or represent
+
+
 
 • Dependent on physical systems for representation and use
 
@@ -10,11 +478,11 @@ This position avoids two extremes:
 
 
 
-• It does not treat abstractions as independent physical objects
+• It does not treat abstractions as existences, physical or otherwise
 
 
 
-• It does not dismiss them as meaningless or unreal
+• It does not dismiss them as meaningless or as mere fiction
 
 
 
@@ -22,13 +490,19 @@ Instead:
 
 
 
-> Abstractions are real as informational or relational structures, but they are not physical
+> Abstractions are not existences, yet truths about them are factual: they are made true by the
 
-substances.
+structures physical existences have, by what minds, writings, and other representations represent,
+
+and by what follows from definitions. That a salt crystal has a cubic lattice is made true by the
+
+crystal's structure; that the idea of a minotaur includes a bull's head on a human body, by how that
+
+idea is represented; that 7 is prime, by what follows from the definitions involved.
 
 
 
-They exist:
+They are represented:
 
 
 
@@ -44,25 +518,37 @@ They exist:
 
 
 
+A person having an idea is that person's brain being in a state that represents the idea, or that is
+
+partway through forming a representation of it. The brain state is not the idea: the same idea can
+
+be represented by different brain states, in different people or in one person at different times.
+
+
+
 A.7 Dependence on Physical Instantiation
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
-Although abstractions are non-physical, they are:
+Although abstractions are not existences, understanding them and communicating them depend on
+
+physical existences:
 
 
 
-• Accessed through physical systems
+• They are understood only by interpreting physical states that represent them
 
 
 
-• Represented by physical states
+• They are represented by physical states, such as written symbols and brain activity
 
 
 
-• Transmitted via physical signals
+• What passes between people or systems is physical signals that represent them, never the
+
+  abstractions themselves
 
 
 
@@ -70,7 +556,7 @@ For example:
 
 
 
-• A mathematical equation exists as an abstract relation
+• A mathematical equation expresses an abstract relation
 
 
 
@@ -82,15 +568,15 @@ Thus:
 
 
 
-> Abstractions require physical instantiation for access, but are not identical to those
+> Abstractions are understood only through physical representations or instantiations, and are not
 
-physical instantiations.
+identical to any of them.
 
 
 
-A.8 Sensory Inaccessibility of Abstractions
+A.8 Why Abstractions Cannot Be Sensed
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
@@ -98,11 +584,11 @@ Because abstractions lack physical properties:
 
 
 
-• They cannot be directly detected by sensory systems
+• They cannot be detected by sensory systems at all
 
 
 
-• They cannot be seen, heard, or tasted in themselves
+• They cannot be seen, heard, or tasted
 
 
 
@@ -122,7 +608,7 @@ Thus:
 
 
 
-> We never perceive abstractions directly—we perceive physical representations and interpret them.
+> We do not perceive abstractions at all—we perceive physical representations and interpret them.
 
 
 
@@ -144,7 +630,7 @@ This section clarifies the relationship between abstraction and physical reality
 
 
 
-• Therefore, abstractions cannot be directly sensed
+• Therefore, abstractions cannot be sensed at all
 
 
 
@@ -156,7 +642,7 @@ At the same time:
 
 
 
-• Abstractions are real as informational structures, but non-physical in nature
+• Abstractions are not existences, yet truths about them are factual
 
 
 
@@ -168,9 +654,9 @@ Thus:
 
 
 
-> Abstractions are non-physical structures that become accessible only through their physical
+> Abstractions are not existences; they are understood only by interpreting physical representations
 
-representations and the interpretive processes applied to them.
+of them.
 
 
 
@@ -343,511 +829,5 @@ Memory
 
 
 Imagination
-
-
-
-• Need not be constrained by a specific past event, though it can be, as when someone remembers
-
-  yesterday's daydream and continues it to an ending
-
-
-
-• Generated through recombination, variation, or novel construction
-
-
-
-• May draw on memory but is not bound to it
-
-
-
-Despite these differences:
-
-
-
-> Both memory and imagination are present-time constructions based on internally generated signals.
-
-
-
-A.10.5 Absence of a Truth Marker
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A critical consequence of this structure is that:
-
-
-
-> There is no intrinsic marker within internally generated signals that guarantees whether they
-
-correspond to actual past events.
-
-
-
-The brain does not attach a definitive "true" or "imagined" label to experiences at the level of raw
-
-signal generation.
-
-
-
-As a result:
-
-
-
-• Memories can be mistaken for imagination
-
-
-
-• Imagined events can feel like memories
-
-
-
-• Confidence does not guarantee accuracy
-
-
-
-Distinguishing between memory and imagination often requires:
-
-
-
-• External corroboration
-
-
-
-• Consistency with other evidence
-
-
-
-• Contextual reasoning
-
-
-
-A.10.6 First-Person Awareness Reinterpreted
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-First-person awareness of memory and imagination differs from third-person inference in immediacy,
-
-but not in fundamental structure.
-
-
-
-• First-person awareness: arises within the person's own generation and interpretation of internal
-
-  signals
-
-
-
-• Third-person inference: interpretation of externally observed signals
-
-
-
-In both cases:
-
-
-
-> Knowledge arises through signal-mediated processes involving both generation and interpretation,
-
-not direct observation of a stored memory or image.
-
-
-
-Thus, the apparent directness of one's own memories and imaginings should be understood as:
-
-
-
-• Internally mediated, not unmediated
-
-
-
-• Immediate in experience, but still structured by signal processing
-
-
-
-A.10.7 Implications
-
-~~~~~~~~~~~~~~~~~~~
-
-
-
-This analysis leads to several implications:
-
-
-
-1. Awareness of one's own mental content is signal-based
-
-
-
-> Even one's own mental content arises within, and is known through, internally generated signals.
-
-
-
-2.  Memory is not re-experiencing the past
-
-
-
-> It is reconstruction based on present neural activity.
-
-
-
-3.  Imagination and memory share mechanisms
-
-
-
-> They differ in constraint, not in fundamental process.
-
-
-
-4.  Certainty is limited
-
-
-
-> Internal experience does not guarantee correspondence with what actually occurred.
-
-
-
-5.  Interpretation is unavoidable
-
-
-
-> The brain must interpret its own generated signals for the person to have the experience.
-
-
-
-A.10.8 Summary
-
-~~~~~~~~~~~~~~
-
-
-
-Remembering and imagining do not involve observing anything stored or external. Instead:
-
-
-
-• The brain generates internal signals
-
-
-
-• These signals are processed as perceptual-like experiences
-
-
-
-• The person takes these signals as memory or imagination
-
-
-
-Thus:
-
-
-
-> Even awareness of one's own mental content follows the same signal-based structure: generation,
-
-detection, and interpretation within the present.
-
-
-
-This reinforces the broader thesis of the paper:
-
-
-
-> All forms of experience—external or internal—are mediated through signals and their
-
-interpretation, rather than direct access to reality.
-
-
-
-—----------------------------------------------------------------------------------------------—
-
-X. Generated Internal States: Emotions, Intentions, Desires, and Beliefs
-
-—----------------------------------------------------------------------------------------------—
-
-
-
-X.1 The Generated-State Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    Within the signal-based framework, all access to reality is mediated by detectable signals, and
-
-    internal states are known and constituted through interpretive processes rather than direct
-
-    observation.
-
-
-
-    Signals encode physical or informational variation; they do not themselves contain fully formed
-
-    internal states such as emotions, intentions, desires, or beliefs.
-
-
-
-    Accordingly:
-
-
-
-    Within this framework, any internal state that depends upon information about the world must be
-
-    generated by the individual through processing applied to signals.
-
-
-
-    This yields the following general principle:
-
-
-
-    Generated-State Constraint:
-
-
-
-    Internal mental states—including emotions, intentions, desires, beliefs, conceptualizations, and
-
-    perceived meanings—are not externally transmitted in completed form, but are generated by the
-
-    individual through processes of interpretation, evaluation, inference, and internal organization
-
-    applied to signals.
-
-
-
-X.2 Derivation
-
-~~~~~~~~~~~~~~
-
-
-
-    The Generated-State Constraint follows from the broader principles of the framework:
-
-
-
-    Premise 1 --- Signal Mediation
-
-
-
-    All epistemic access to reality occurs via detectable signals.
-
-
-
-    Premise 2 --- No Direct Observation of Internal States
-
-
-
-    Internal states are not directly observed but are known through interpretive processes.
-
-
-
-    Premise 3 --- Signals Do Not Contain Fully Formed Mental States
-
-
-
-    Signals encode structured differences in a medium, not complete emotional, motivational, or
-
-    cognitive states.
-
-
-
-    Premise 4 --- Interpretive Processing Constructs Internal Structure
-
-
-
-    Interpretive processing transforms signals into structured internal representations through
-
-    evaluation, inference, perspective-formation, and pattern matching.
-
-
-
-    Conclusion
-
-
-
-    Internal mental states must be generated by the individual as outputs of interpretive processing
-
-    applied to signals.
-
-
-
-X.3 Clarification on Interpretive Processing
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-    Within this framework, "interpretation," "evaluation," and "inference" are not restricted to
-
-    explicit, linguistic, reflective, or deliberative reasoning.
-
-
-
-    Interpretive processing may occur:
-
-
-
-    consciously or subconsciously,
-
-
-
-    verbally or nonverbally,
-
-
-
-    slowly or rapidly,
-
-
-
-    reflectively or automatically,
-
-
-
-    analytically or instinctively.
-
-
-
-    An individual may evaluate signals through:
-
-
-
-    perceptual recognition,
-
-
-
-    instinctive appraisal,
-
-
-
-    affective assessment,
-
-
-
-    heuristic processing,
-
-
-
-    subconscious inference.
-
-
-
-    Pattern matching feeds evaluation rather than constituting it: it supplies the matches and
-
-    mismatches that an evaluation draws on, and it occurs whether or not anything is attended.
-
-
-
-    Evaluation requires attention. An individual evaluates only what attention is directed toward,
-
-    and attention need not be directed intentionally: it can be captured by sudden change, novelty,
-
-    or mismatch with prediction, and by learned significance (Section 3.6). Stimuli once associated
-
-    with reward, for example, continue to capture attention when they are irrelevant to the task at
-
-    hand and no longer rewarded (Anderson, Laurent, & Yantis, 2011). Attention can also be drawn to
-
-    signals that never reach awareness, so an evaluation, like the attention it requires, can occur
-
-    with or without awareness.
-
-
-
-    Attention captured rather than directed is one way in which an evaluation, and any emotion or
-
-    desire to which it gives rise, can occur without being intended. Even when attention is directed
-
-    on purpose, as when a person chooses to listen to a piece of music, what the person comes to
-
-    understand through evaluating it is not chosen.
-
-
-
-    Thus:
-
-
-
-    Interpretation need not involve internal narration or formal reasoning; it includes any
-
-    structured internal processing through which signals are organized into meaningful distinctions,
-
-    evaluations, or responses.
-
-
-
-    This allows the framework to account for cases such as:
-
-
-
-    "an animal observing that the coast is clear to make a fast dash from point A to point B"
-
-    without verbal thought,
-
-
-
-    "an animal recognizing danger" without verbal thought,
-
-
-
-    immediate fear responses,
-
-
-
-    instinctive environmental assessment,
-
-
-
-    subconscious social/emotional appraisal.
-
-
-
-    In terms of the layered chain of Section 3.6, such automatic evaluation draws on pattern
-
-    matching and, where it reaches awareness, on recognition, and it remains below reflection: it
-
-    organizes attended signals into distinctions and responses without the individual taking their
-
-    own states as objects. Evaluation is therefore not itself a link in the chain but something the
-
-    individual does with attended signals, drawing on the links below reflection and, when it is
-
-    deliberate, on reflection as well.
-
-
-
-X.4 Application to Specific Classes of Internal States
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-X.4.1 Emotions
-
-
-
-    Emotions are generated affective states arising from evaluative processing of signals.
-
-
-
-    External stimuli (e.g., threats, rewards, social cues, memories, imagined possibilities)
-
-    constrain emotional responses but do not contain emotions themselves.
-
-
-
-    Rather:
-
-
-
-    Emotional states arise when the individual evaluates signals under frameworks of significance,
-
-    such as danger, loss, gain, opportunity, attachment, violation, or uncertainty.
-
-
-
-    This evaluative processing may be:
-
-
-
-    conscious or subconscious,
 
 

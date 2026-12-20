@@ -1,6 +1,38 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 08 of 67 (1,792 words)
+Part 08 of 67 (1,793 words)
+
+supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
+
+
+
+        P(σ_B) = Gen(σ_B, σ_A)[P(σ_A)]
+
+
+
+These maps compose, for any stages σ_A < σ_B < σ_C, and over a zero interval nothing changes:
+
+
+
+        Gen(σ_C, σ_B) ∘ Gen(σ_B, σ_A) = Gen(σ_C, σ_A),    Gen(σ, σ) = identity
+
+
+
+Together with the continuity of P(σ) in σ, the composition law is the mathematical form of
+
+gaplessness. Any stage σ between σ_A and σ_B divides the turning of State A into State B into the
+
+turning of State A into P(σ), followed by the turning of P(σ) into State B, and since this holds for
+
+every intermediate σ, State A turns into State B by passing through every state between them.
+
+Because a state includes how the universe is changing at its stage (§5.1), each state already
+
+carries the rate at which it is turning into later states: in general relativity, the extrinsic
+
+curvature K_{ij} carries the rate of change of the spatial geometry, and the field equations fix how
+
+that rate itself changes (§7, §8). Under stochastic laws, State A fixes not a single State B but the
 
 probabilities Pr(P(σ_B) | P(σ_A)) of the possible ones; these transition probabilities compose in
 
@@ -18,27 +50,37 @@ indistinguishable from State A, yet it is the state at a later stage, and State 
 
 
 
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
+Generation is accordingly the universe as a whole, on its own, generating its transitioning from
 
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
+earlier states into later ones, physically, gaplessly, lawfully, and causally, while persisting
 
-a self-transition that can involve change but does not have to. The only change every such
+throughout (§5.2.2). What is generated is that transitioning itself, together with each later state
 
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
+it brings about and the causal relations linking that state to earlier ones; the universe does this
 
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
+in accordance with the generative law that holds in it, which is an aspect of the universe rather
 
-can occur but need not, and a system can remain physically unchanged over an interval while its
+than a separate agent. Generation is a self-transition that can involve change but does not have to,
 
-state at the later stage is still a later state. For the universe as a whole, a condition that never
+and because the universe persists throughout, it generates its own transitioning and later states,
 
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
+never itself. The only change every such transition involves is temporal: State B lies at a later
 
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
+value of cosmological time than State A. Non-temporal change, in how the universe’s constituents are
 
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
+arranged or in how they are changing, can occur but need not, and a system can remain physically
 
-other things, is a fact about its physics, not a requirement of becoming.
+unchanged over an interval while its state at the later stage is still a later state. For the
+
+universe as a whole, a condition that never changed at all would make spacetime stationary, and a
+
+stationary spacetime, such as Minkowski spacetime or Einstein’s static universe, has infinite
+
+cosmological time, which the regularity condition of §6.1 excludes. That the actual universe does
+
+change, through cosmic expansion among other things, is a fact about its physics, not a requirement
+
+of becoming.
 
 
 
@@ -243,75 +285,3 @@ and no local experiment singles out a state of absolute rest. Motion relative to
 matter frame is nonetheless a definite fact, and a measurable one: the dipole in the cosmic
 
 microwave background records the Solar System’s motion relative to that frame at about 370 km/s
-
-(§12.4). It has no effect on local physics.
-
-
-
-Light is the limiting case. A light pulse has no rest frame, and no proper time elapses along its
-
-path: setting v = c in the relation dτ_{local} = N√(1 − v²/c²) dσ of §9.4.1 gives dτ_{local} = 0.
-
-That does not make its passage instantaneous. Cosmological time increases along every future-
-
-directed causal curve, light rays included (§6.1), and the pulse existed at every stage between its
-
-emission and its absorption, at a different place at each and moving at each. Appendix E.2.1 follows
-
-the light of SN1987A across the space between the Large Magellanic Cloud and the Earth.
-
-
-
-====================================================================================================
-
-PART II. Formal Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-6. Mathematical Framework
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The continuum formalism of CTGP employs standard Lorentzian geometry (M, g_{μν}) and standard matter
-
-fields as an effective low-energy description valid in the regime where classical geometry has
-
-emerged (see §10.3). At the fundamental level, CTGP remains agnostic regarding the microscopic
-
-realization of its pre-geometric generative structure. The novelty is not in modifying field
-
-equations but in restricting ontological commitment to the present state while using M(σ) as a
-
-formal representation of generated history.
-
-
-
-6.1 The Generated Domain and the Generative Present
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Let Σ_σ denote a spacelike hypersurface in a foliation. The generated domain at stage σ is
-
-
-
-        M(σ) = ⋃_{σ′ < σ} Σ_{σ′}
-
-
-
-The stages Σ_σ are not chosen freely. In the emergent geometric regime, CTGP identifies them with
-
-the level sets of a geometric invariant, the cosmological time function.
-
-
-
-Definition (Generative present). For each event p, let the cosmological time be
-
-

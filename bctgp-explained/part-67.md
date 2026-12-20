@@ -1,6 +1,80 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 67 of 73 (1,790 words)
+Part 67 of 74 (1,799 words)
+
+few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova
+
+(Panagia 1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc
+
+(Pietrzyński et al. 2019), corresponds to about 162,000 light-years. None of the argument turns on
+
+which value is correct.
+
+
+
+The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
+
+relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
+
+subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
+
+and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
+
+which CTGP points, not a coincidence.
+
+
+
+It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
+
+terrestrial history falling well within the span of anatomically modern humans in Africa. This is
+
+co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
+
+synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
+
+generative stage.
+
+
+
+E.6 Against Retrofitting
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
+
+detection was constrained by conditions at the source stage, whose consequences propagated through
+
+an unbroken chain of lawful transformations, with no point at which the chain could have been
+
+inserted after the fact. The present inherited the causal consequences of the past; it did not
+
+author them.
+
+
+
+E.7 What SN1987A Bears On
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Claim                                        | Does SN1987A bear on it?
+
+---------------------------------------------+------------------------------------------------------
+
+“Only the local now is real”                 | Yes. A reconstructible distant event with a
+
+                                             | determinate σ-placement is incompatible with a purely
+
+                                             | local-bubble ontology.
+
+
+
+“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
+
+
 
 “Distant events do not exist until observed” | Yes, but the target is not a position seriously held;
 
@@ -333,81 +407,3 @@ F = kraus(s)
 comp = sum(K.conj().T @ K for K in F.values())
 
 inv = all(np.allclose(U(1) @ K, K @ U(1)) for K in list(F.values()) + [W])
-
-print("2. instrument complete:", np.allclose(comp, np.eye(D)), "| all generators G-invariant:", inv)
-
-
-
-red = lambda O, JF: JF.T @ O @ JF
-
-WA, WB = red(W, JA), red(W, JB)
-
-FA = {k: red(K, JA) for k, K in F.items()}; FB = {k: red(K, JB) for k, K in F.items()}
-
-ok = np.allclose(V_AB @ WA @ V_AB.T, WB) and \
-
-     all(np.allclose(V_AB @ FA[k] @ V_AB.T, FB[k]) for k in F)
-
-print("3. intertwining V K^A V^dag = K^B for W and every Kraus operator:", ok)
-
-
-
-# exhaustive record distribution over n stages, frame A vs frame B vs neutral
-
-def record_dist(psi0, Wm, Fm, n):
-
-    out = {}
-
-    def rec(psi, hist, p):
-
-        if len(hist) == n: out[hist] = (p, psi); return
-
-        phi = Wm @ psi
-
-        for k, K in Fm.items():
-
-            v = K @ phi; q = np.vdot(v, v).real
-
-            if q > 1e-14: rec(v/np.sqrt(q), hist+(k,), p*q)
-
-    rec(psi0, (), 1.0); return out
-
-phiA0 = rng.normal(size=d2) + 1j*rng.normal(size=d2); phiA0 /= np.linalg.norm(phiA0)
-
-n = 3
-
-dA = record_dist(phiA0, WA, FA, n)
-
-dB = record_dist(V_AB @ phiA0, WB, FB, n)
-
-dN = record_dist(JA @ phiA0, W, F, n)
-
-maxdp = max(abs(dA[h][0]-dB[h][0]) for h in dA)
-
-maxdpN = max(abs(dA[h][0]-dN[h][0]) for h in dA)
-
-maxdev = max(1-abs(np.vdot(V_AB @ dA[h][1], dB[h][1])) for h in dA)
-
-print(f"4. {len(dA)} histories of {n} stages; max |p_A-p_B| = {maxdp:.2e}, "
-
-      f"max |p_A-p_neutral| = {maxdpN:.2e}")
-
-print(f"   max(1-|<V phi_A|phi_B>|) = {maxdev:.2e}, "
-
-      f"total prob = {sum(v[0] for v in dA.values()):.12f}")
-
-
-
-# naive 'same-form' rule in frame B (B copies A's matrices in its own coordinates)
-
-dBnaive = record_dist(V_AB @ phiA0, WA, FA, n)
-
-tv = 0.5*sum(abs(dB.get(h, (0,))[0]-dBnaive.get(h, (0,))[0]) for h in set(dB) | set(dBnaive))
-
-print(f"5. naive same-form frame-B rule: total-variation distance "
-
-      f"from correct record measure = {tv:.3f}")
-
-
-
-# non-injectivity: same present state, different histories (sharp flashes, no hopping)

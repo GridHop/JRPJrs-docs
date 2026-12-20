@@ -1,6 +1,82 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 61 of 67 (1,800 words)
+Part 61 of 67 (1,792 words)
+
+rng = np.random.default_rng(7)
+
+
+
+def idx(a, b, c): return ((a % N) * N + (b % N)) * N + (c % N)
+
+def ridx(x, y): return (x % N) * N + (y % N)
+
+D, d2 = N**3, N**2
+
+
+
+# global translation U_g and projector onto the invariant (physical) sector
+
+def U(gg):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
+
+        M[idx(a+gg, b+gg, c+gg), idx(a, b, c)] = 1
+
+    return M
+
+Pi = sum(U(gg) for gg in range(N)) / N
+
+
+
+# embeddings J_F : reduced space of frame F -> physical sector (J_F = R_F^{-1})
+
+def J(frame):
+
+    M = np.zeros((D, d2))
+
+    for f in range(N):
+
+        for x, y in itertools.product(range(N), repeat=2):
+
+            if frame == 'A': k = idx(f, f+x, f+y)      # (x_B, x_C) rel. to A
+
+            if frame == 'B': k = idx(f+x, f, f+y)      # (x_A, x_C) rel. to B
+
+            if frame == 'C': k = idx(f+x, f+y, f)      # (x_A, x_B) rel. to C
+
+            M[k, ridx(x, y)] += 1/np.sqrt(N)
+
+    return M
+
+JA, JB, JC = J('A'), J('B'), J('C')
+
+for M in (JA, JB, JC):
+
+    assert np.allclose(M.T @ M, np.eye(d2)) and np.allclose(M @ M.T, Pi)
+
+V_AB, V_BC, V_AC = JB.T @ JA, JC.T @ JB, JC.T @ JA
+
+perm = np.zeros((d2, d2))
+
+for x, y in itertools.product(range(N), repeat=2):
+
+    perm[ridx(-x, y-x), ridx(x, y)] = 1
+
+print("1. reductions unitary; V_AB = explicit permutation:", np.allclose(V_AB, perm))
+
+print("   groupoid law V_BC V_AB = V_AC:", np.allclose(V_BC @ V_AB, V_AC))
+
+
+
+# invariant generators: hopping + relational potential, and relational flashes
+
+def shift(i):
+
+    M = np.zeros((D, D))
+
+    for a, b, c in itertools.product(range(N), repeat=3):
 
         t = [a, b, c]; t2 = list(t); t2[i] += 1
 
@@ -405,69 +481,3 @@ def h(psi, m):                                          # Pr(event E at stage nT
     tot = 0.0
 
     for k in F:
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real
-
-        if q > 1e-15: tot += q*h(v/np.sqrt(q), m+1)
-
-    return tot
-
-cond = {hh: v[0] for hh, v in dA.items() if hh[-1] == E}
-
-Z = sum(cond.values()); cond = {hh: p_/Z for hh, p_ in cond.items()}
-
-def doob(hist):
-
-    psi, p_ = phiA0.copy(), 1.0
-
-    for m, k in enumerate(hist):
-
-        v = FA[k] @ (WA @ psi); q = np.vdot(v, v).real; nxt = v/np.sqrt(q)
-
-        hn = (1.0 if k == E else 0.0) if m == nT-1 else h(nxt, m+1)
-
-        p_ *= q*hn/h(psi, m); psi = nxt
-
-    return p_
-
-dmax = max(abs(doob(hh) - pc) for hh, pc in cond.items())
-
-print(f"13. conditioned on {E} at stage {nT}: Doob forward kernel vs conditioned law, "
-
-      f"max diff = {dmax:.1e}")
-
-
-
-# ---- 14. realized-history consistency for causally local instruments (brickwork circuit)
-
-rq = np.random.default_rng(2026)
-
-nq = 6
-
-slots = [(1, 0), (1, 2), (1, 4), (2, 1), (2, 3), (3, 0), (3, 2), (3, 4)]   # (layer, first qubit)
-
-def qubits(x): return {slots[x][1], slots[x][1] + 1}
-
-direct = {(x, y) for x in range(len(slots)) for y in range(len(slots))
-
-          if slots[x][0] < slots[y][0] and qubits(x) & qubits(y)}
-
-prec = set(direct)
-
-while True:                                             # transitive closure
-
-    new = {(a, d) for (a, b) in prec for (c, d) in prec if b == c} - prec
-
-    if not new: break
-
-    prec |= new
-
-def rand_instr(r):                                      # random 2-outcome instrument, 2 qubits
-
-    Z_ = r.normal(size=(8, 4)) + 1j*r.normal(size=(8, 4)); Q, _ = np.linalg.qr(Z_)
-
-    return [Q[0:4, :], Q[4:8, :]]
-
-def embed(K, q0, n=nq): return np.kron(np.kron(np.eye(2**q0), K), np.eye(2**(n - q0 - 2)))
-
-instr = {x: rand_instr(rq) for x in range(len(slots))}

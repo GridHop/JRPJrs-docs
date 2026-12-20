@@ -1,6 +1,54 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 33 of 67 (1,800 words)
+Part 33 of 67 (1,793 words)
+
+they are the truthmakers for propositions about them; nothing in the present need do that work. A
+
+growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
+
+events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
+
+truths: what is true about the past must be grounded in what exists, and on presentism only the
+
+present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
+
+unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
+
+that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
+
+make past-tense propositions true, and the options are limited.
+
+
+
+    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
+
+    rules this out within the model: the present physical state is reachable along every event
+
+    sequence from a suitable initial state, so no function of the present physical state, and hence
+
+    no record contained in it, fixes the complete past. Grounding past truths in records would leave
+
+    many of them without truthmakers, and it would make the past revisable whenever records degrade,
+
+    contrary to No Revision (C-b) and to the distinction between truth and recoverability (C-i).
+
+
+
+    (ii) *Abstract histories.* Past-tense truths might be grounded in an abstract representation of
+
+    history, such as an ersatz time series of maximal propositions (Bourne 2006; Crisp 2007). Such a
+
+    representation is formally the event history again. It still requires a fact that selects which
+
+    abstract history is the actual one, and on presentism that fact must be a fact about the
+
+    present. Supplying it is exactly what a Lucretian property does.
+
+
+
+    (iii) *Lucretian properties.* The present world instantiates primitive properties of the form
+
+    Had(σ′, φ) (Bigelow 1996). This is CTGP’s choice. It supplies present truthmakers for every Tier
 
     1 and Tier 2 truth without positing existing past events, at the acknowledged cost that these
 
@@ -329,69 +377,5 @@ physical state, as Definition 4.1 requires and as single-outcome realism needs w
 be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
 
 invariant, relational operator does.
-
-
-
-Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
-
-Other formulations require only that an instrument be covariant as a whole, with the symmetry
-
-permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
-
-this kind. In such formulations the averaged channel can preserve the physical sector even though
-
-individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
-
-an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
-
-uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
-
-densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
-
-whether CSL must be so reformulated depends on the formulation and would require further argument.
-
-What the present construction establishes is sufficiency: invariant relational collapse operators
-
-provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
-
-proved above concerns the action of an operator on physical states; it does not show that every
-
-physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
-
-which is one realization among others.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q8. The Criteria in the Model, With Numerical Checks
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q8.1 Generative Law and Single Outcome
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
-
-‖F_k W Ψ_σ‖² and updates the state. The realized history is a single sequence of events. Unrealized
-
-sequences are not facts: they have kernel probabilities before the transition and no Had-properties
-
-afterward. This is single-outcome realism (C-d) at the level of the primitive ontology. Macroscopic
-
-outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-particle model,
-
-each flash is already an event.
-
-
-
-Q8.2 Weak Non-Supervenience in the Sharp Regime
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 

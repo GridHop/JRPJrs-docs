@@ -1,6 +1,84 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 65 of 67 (1,794 words)
+Part 65 of 67 (1,798 words)
+
+    nconf, nev, next_ = nconf + 1, nev + n, next_ + len(orders)
+
+    t_ext += all(pts[i, 0] < pts[k, 0] for i, k in zip(*np.nonzero(R)))
+
+print('   (c) %d orderable configurations, %d collapses, %d linear extensions:'
+
+      % (nconf, nev, next_))
+
+print('       max covariance difference between linear extensions %.1e' % worst)
+
+
+
+def realize(E):
+
+    """one-mode realization phi_i = cu_i q + cw_i p of a rank-2 antisymmetric E"""
+
+    T, Z = schur(E, output='real')
+
+    k = next(k for k in range(len(E) - 1) if abs(T[k, k + 1]) > 1e-12)
+
+    b, uu, ww = T[k, k + 1], Z[:, k], Z[:, k + 1]
+
+    if b < 0:
+
+        b, uu, ww = -b, ww, uu
+
+    cu, cw = np.sqrt(b) * uu, np.sqrt(b) * ww
+
+    assert np.abs(np.outer(cu, cw) - np.outer(cw, cu) - E).max() < 1e-12
+
+    return cu, cw
+
+
+
+ncut = 140
+
+a = ladder(ncut)
+
+qo, po = (a + a.T) / np.sqrt(2), 1j * (a.T - a) / np.sqrt(2)
+
+edges = [-np.inf, -0.7, 0.0, 0.7, np.inf]
+
+
+
+def run_order(order, eigs, mult):
+
+    """apply the maps rho -> V (M o V* rho V) V* in the given order to the vacuum; trace"""
+
+    rho = np.zeros((ncut, ncut), complex)
+
+    rho[0, 0] = 1
+
+    for m in order:
+
+        w_, V_ = eigs[m]
+
+        rho = V_ @ ((V_.conj().T @ rho @ V_) * mult(m, w_)) @ V_.conj().T
+
+    return np.trace(rho)
+
+
+
+def bin_mult(bins, sg):
+
+    def mb(m, w_):
+
+        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
+
+        lo, hi = edges[bins[m]], edges[bins[m] + 1]
+
+        mass_in_bin = Phi((hi - mm) / sg[m]) - Phi((lo - mm) / sg[m])
+
+        return np.exp(-dd**2 / (8 * sg[m]**2)) * mass_in_bin
+
+    return mb
+
+
 
 def bin_probability(rho, eig, b, sgy):
 
@@ -387,71 +465,3 @@ def pointer_states(cu, cw, M, sg, chirp):
     ph = -0.5 * np.einsum('gk,kl,gl->g', P, M, P) + (0.5 * P**2 @ np.diag(M) if chirp else 0)
 
     alph = (P @ cw - 1j * (P @ cu)) / np.sqrt(2)       # exp(-i p.phi)|0> is coherent
-
-    return (amp * np.exp(1j * ph))[:, None] * coherent_states(alph, ncut)
-
-
-
-def chi_pointer(F, n1, n2):
-
-    """E exp(i s.y) = sum_p <F(p), F(p - s)> for s = (n1, n2) grid steps"""
-
-    G = F.reshape(npg, npg, -1)
-
-    A = G[max(n1, 0):npg + min(n1, 0), max(n2, 0):npg + min(n2, 0)]
-
-    B = G[max(-n1, 0):npg + min(-n1, 0), max(-n2, 0):npg + min(-n2, 0)]
-
-    return np.sum(A.conj() * B) * dp * dp
-
-
-
-def chi_sequential(order, eigs, sg, s):
-
-    def ms(m, w_):
-
-        dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2
-
-        return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)
-
-    return run_order(order, eigs, ms)
-
-
-
-shifts = [(1, 0), (0, 1), (2, -1), (3, 2), (-2, 4), (5, 3), (-4, -3)]
-
-sg = np.array([0.8, 0.9])
-
-res = {}
-
-for name, pts in (('overlap', np.array([[0.3, 0.1], [0.55, 0.25]])),
-
-                  ('one-way', np.array([[0.0, 0.0], [1.2, 0.3]]))):
-
-    R, E = geometry(pts, dl, scale)
-
-    M = Mret(pts, dl, scale)
-
-    r = {'E': E, 'M': M, 'R': R, 'split': np.abs(M - M.T - E).max()}
-
-    T0 = {nn: ordered_sums(pts, dl, scale, nn, 0.0) for nn in (32, 64)}
-
-    T1 = ordered_sums(pts, dl, scale, 64, 0.6)
-
-    r['fol'] = np.abs(T1 - T0[64]).max()
-
-    r['disc'] = [np.abs(T0[nn] - M).max() for nn in (32, 64)]
-
-    cu, cw = realize(E)
-
-    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)
-
-    D = np.diag(1 / (4 * sg**2))
-
-    Mo = M - np.diag(np.diag(M))
-
-    r['C'] = Sig + np.diag(sg**2) + Mo @ D @ Mo.T
-
-    r['Cfull'] = Sig + np.diag(sg**2) + M @ D @ M.T
-
-    r['Cord'] = cov_closed([0, 1], E, Sig, sg)

@@ -1,6 +1,84 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 59 of 73 (1,795 words)
+Part 59 of 74 (1,786 words)
+
+                                |                                 | and its gapless-pointer variant
+
+                                |                                 | (§13.11), not adopted
+
+
+
+3. Temporal QRFs                | Clock reductions from a neutral | Distinctions and Prop. 14.2;
+
+                                | description; event identity     | late-record instruments with
+
+                                | across clock changes            | ideal clocks (Prop. 14.5);
+
+                                |                                 | Conjecture 14.4 open
+
+
+
+4. Interacting, curved quantum  | Interactions, regularization,   | Sufficient condition (Thm
+
+field theory                    | continuum limits, curved        | 13.17); probe test (Target
+
+                                | backgrounds                     | 13.19) open
+
+
+
+5. Quantum geometry             | Constrained or pre-geometric    | Test problems G1–G3 (§15.5);
+
+                                | model; event ontology;          | open
+
+                                | semiclassical limit             |
+
+
+
+Table Q4. A staged program, with the status of each stage.
+
+
+
+Each stage should be independently publishable if it yields a substantive result. Failure at a stage
+
+would also be informative: it would identify either a needed refinement of CTGP or a genuine
+
+incompatibility, rather than leaving the question open. CTGP does not need to abandon its continuous
+
+global generation, its rejection of density-weighted generation, or its unique factual past within
+
+each branch domain to pursue this program. It does need to keep a clear line between its
+
+foundational ontology and any particular quantum implementation.
+
+
+
+====================================================================================================
+
+PART X. Results and Outlook
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q17. Scope, Results, and Open Problems
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q17.1 What Kind of Result This Is
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The preprint establishes an existence result, conditional on the CTGP interpretation: at least one
+
+well-defined model, within an explicitly specified class, has a structure that jointly satisfies the
+
+formal counterparts of CTGP’s quantum commitments. The mathematics establishes the structure;
 
 reading that structure as one realized present grounded in primitive past-tensed properties is
 
@@ -321,47 +399,3 @@ Q17.3 Open Problems
     Proposition 13.7 are discrete analogues; the assumptions a relativistic extension must supply
 
     are listed in §13.5 as (E1)–(E6). Theorem 13.9 settles the measurement-model case for finite
-
-    networks of gapless detectors on a free field. Theorem 13.13 with Corollary 13.14 gives a
-
-    regulated spontaneous-collapse network for Gaussian collapse of smeared fields on a fixed family
-
-    of regions, and Theorem 13.21 extends it to Poisson-distributed locations on causally orderable
-
-    configurations. Open are a covariant law for extended collapse events, for which Propositions
-
-    13.22–13.24 identify the obstructions, Remark 13.25 the available repairs, and §13.11 a
-
-    candidate completion that uses cosmological time, together with a gapless-pointer variant that
-
-    needs no ordering rule (Proposition 13.31), neither of which is adopted; a physical account of
-
-    the pointers and of their definite readings, which the variant postulates; a forward propagation
-
-    of the present state with infinitely many pointers; a local probe field in place of single-
-
-    degree-of-freedom pointers; an operational prediction for the predicted preferred-frame energy
-
-    injection; collapse of matter density rather than of linear field observables; detectors with
-
-    internal dynamics; interacting fields, for which Theorem 13.17 gives a sufficient condition and
-
-    Target 13.19 a first test; and continuously distributed events. The relativistic realized-
-
-    history consistency result (Target 13.6) is open: it requires an event-history measure for a
-
-    regulated relativistic single-outcome model, a measurement framework free of Sorkin-type
-
-    signaling, and, for CTGP, a generable representation on cosmological-time hypersurfaces that
-
-    would derive the identification postulated in §9.4. CTGP’s ensemble-level results (Parts I–IV,
-
-    Proposition 17.16 and Theorem 17.17) are conditional and do not by themselves supply a covariant
-
-    stochastic ontology (Proposition 13.2).
-
-
-
-    (O3) *Temporal QRFs.* This is the most consequential open problem; §14 sets out the
-
-    distinctions, a worked model, a proposed identification criterion for overlapping descriptions

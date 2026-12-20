@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 20 of 67 (1,792 words)
+Part 20 of 67 (1,790 words)
+
+stage where the observation occurs — for the presentist, the records on the present surface Σ_σ.
+
+Then every observable has the same probability distribution under P and under E, and no experiment
+
+can discriminate between them.
+
+
+
+Proof. An observation is a physical process, and its outcome is a function of the records present at
+
+the stage where it occurs. Both readings assign the same admissible histories and the same measure
+
+μ, and hence the same distribution of present records at every stage, so each observable has the
+
+same distribution — the pushforward of μ — under both. □
+
+
+
+Remark (what is observed). Every observation available to an observer is an observation of present
+
+records. A fossil, a memory, a photograph, a detector event, or a photon from SN1987A carries
+
+information about an earlier state, but information about another time is not the existence of that
+
+time: under CTGP the earlier state has ceased to exist, and a present observer cannot observe it as
+
+a presently existing state — not as a limitation of instruments but because, under CTGP, a presently
+
+existing past state is not there to be observed; the notion of observing one is incoherent within
+
+the ontology. The same holds for the future, which a present observer can predict or represent but
+
+cannot observe, because it has not been generated. This does not break the equivalence; it is the
+
+reason the equivalence holds. Eternalism does not permit observation of another time either: its
+
+earlier events exist, but not at the observer’s location, and an observer interacts only with the
+
+records present there. Neither ontology allows an observer to observe another time as present. They
 
 differ only over whether the unobserved earlier events exist, and present records — the same under
 
@@ -263,59 +303,3 @@ earlier outcomes in unselected experiments depend on those later interventions, 
 common causes and ordinary post-selection. Such dependence, if established as a genuine physical
 
 effect rather than a selection artifact, would be the interventionist retrocausal dependence of
-
-§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
-
-across admissible interventions requires separate analysis.
-
-
-
-A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
-
-would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
-
-hole evaporation through ordinary initial-value dynamics would count as a survived risk.
-
-
-
-12.3 Refuting Observations and Preferred-Frame Tests
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Two kinds of observation would count directly against the ontology: a confirmed physically realized
-
-closed timelike curve, and a retrocausal dependence in the interventionist sense,
-
-P(O_t | do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-
-
-selection in the analysis of data, and cannot be eliminated by an empirically equivalent formulation
-
-without retrocausation. Time-symmetric descriptions and correlations with later variables do not
-
-meet this standard. Either would contradict the requirement that each present be generated from its
-
-past alone (§9.4.2; §13). No maintained physical connection between the present and a past or future
-
-moment has ever been observed; phenomena that suggest one — entanglement between photons that never
-
-coexisted, delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish
-
-correlations among present records, not persisting links across time.
-
-
-
-Other observations would change the cost of holding the ontology without deciding it. A physically
-
-preferred global foliation, whether detected as preferred-frame effects or required by an
-
-empirically successful theory of quantum gravity, would remove the principal relativistic objection
-
-to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
-
-confirmed to ever deeper levels raises the cost without refuting the view.
-
-
-
-CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on

@@ -1,6 +1,60 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 13 of 67 (1,792 words)
+Part 13 of 67 (1,786 words)
+
+dependence gives the generation flow an acceleration away from free fall, a_μ = −D_μ ln √f
+
+(Proposition 11.1). That acceleration destroys alignment with matter and, in the presence of
+
+structure, the timelike character of the foliation; stable soft completions fare no better (§11.3).
+
+Within the local, stable classes analyzed in §11, the viable generation laws are those of the form
+
+f = f(σ), equivalent to a relabeling of cosmological time: the generation rate may vary with cosmic
+
+epoch but not across space. The choice of generation law is therefore not confined to Layer 3: it is
+
+constrained by the Layer 2 requirement that the present be a well-defined future Cauchy surface
+
+aligned with matter.
+
+
+
+6.12 Succession of Hypersurfaces
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ontological dynamic is expressed by the succession relation. In the emergent geometric regime,
+
+this takes the form of successive spacelike hypersurfaces; in the pre-geometric regime, it should be
+
+understood as successive generative stages of the causal ordering:
+
+
+
+        Σ_σ → Σ_{σ+Δσ}
+
+
+
+Each transition is governed by GR's field equations applied to data on Σ_σ without reference to any
+
+data at σ′ > σ; where Σ_σ has corners, the equations are applied in a smooth foliation covering the
+
+same region, which leaves the development, and therefore which events are co-present, unchanged
+
+(§8). This succession is a real unfolding, not a representational one, and on CTGP it is what the
+
+lived flow of time tracks.
+
+
+
+[FIGURE: Figure 3]
+
+  Figure 3. Hypersurface generation: successive level sets Σ_σ → Σ_{σ+Δσ} produced from data on the
+
+  present edge by lawful dynamics. The lapse of the cosmological foliation is constant on each level
 
   set, so equal steps in σ correspond to equal proper time along the maximizing geodesics; systems
 
@@ -58,19 +112,21 @@ Predecessor and successor are never present together, so there is no stage at wh
 
 one produces the other. State A does not produce State B as one existing thing produces another;
 
-State A turns into State B, and no stage contains both. Generation is the universe as a whole
+State A turns into State B, and no stage contains both. Generation is the universe as a whole, on
 
-physically, gaplessly, lawfully, and causally transitioning, on its own, from State A into State B
+its own, generating its transitioning from State A into State B, physically, gaplessly, lawfully,
 
-while persisting throughout, a self-transition that can involve change but does not have to (§5.4).
+and causally, while persisting throughout; the transitioning is what is generated, and it can
 
-On CTGP, generation is primitive and tensed: the present has come to be from what was present. The
+involve change but does not have to (§5.4). On CTGP, generation is primitive and tensed: the present
 
-division of labor is exact. Cosmological time supplies the ordering and co-presence of stages
+has come to be from what was present. The division of labor is exact. Cosmological time supplies the
 
-(§6.1), and the initial-value formulation supplies the lawful connection between successive stages.
+ordering and co-presence of stages (§6.1), and the initial-value formulation supplies the lawful
 
-Neither supplies becoming itself, which is the posit that CTGP adds to both.
+connection between successive stages. Neither supplies becoming itself, which is the posit that CTGP
+
+adds to both.
 
 
 
@@ -291,55 +347,3 @@ principle. The two regimes and their respective formal machinery are distinguish
 • Pre-geometric regime (ρ ∼ ρ_P):  σ is primitive; no metric assumed; no continuum action defined;
 
   causal ordering is the operative structure.
-
-• Emergent geometric regime (ρ ≪ ρ_P):  σ represented by cosmological time; metric available; S(σ)
-
-  applies.
-
-
-
-The transition between regimes is not a discontinuity but a crossover parameterized by the
-
-dimensionless ratio ρ/ρ_P. This crossover can be represented in the effective action by introducing
-
-a density-dependent suppression factor α(ρ) on the GR Lagrangian:
-
-
-
-        S_{ext}(σ) = ∫_{M(σ)} √(−g) [ α(ρ) L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
-
-
-
-        α(ρ) = 1 / (1 + (ρ/ρ_P)^n),  n ≥ 1
-
-
-
-The suppression function α(ρ) satisfies: α → 1 as ρ/ρ_P → 0 (low-energy limit, GR fully restored),
-
-and α → 0 as ρ/ρ_P → ∞ (Planck regime, GR suppressed). The σ-constraint sector λ(∇_μσ ∇^μσ + f(σ))
-
-is retained at all densities, reflecting the fact that the generative ordering structure of σ is
-
-active across both regimes — it is never suppressed, because it is the structure from which the
-
-geometric regime itself emerges. The exponent n controls the sharpness of the transition; n = 2
-
-gives a smooth crossover centered at ρ = ρ_P.
-
-
-
-An important ontological clarification is required by S_{ext}(σ): the metric g_{μν} still appears in
-
-the extended action through √(−g) and the σ-constraint sector. This creates a choice between two
-
-interpretations of the metric’s status in the pre-classical regime. Under the emergent-metric
-
-reading (consistent with §10.3), g_{μν} in S_{ext}(σ) is to be understood as a continuum
-
-approximation that becomes progressively less valid near ρ_P; the action itself is correspondingly
-
-an effective field theory expression whose UV completion lies in the pre-geometric structure. Under
-
-the constrained-metric reading, g_{μν} remains a fundamental but dynamically unconstrained quantity
-
-whose constraints emerge alongside GR as α(ρ) → 1. CTGP adopts the emergent-metric reading as

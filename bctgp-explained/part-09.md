@@ -1,6 +1,36 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 09 of 73 (1,784 words)
+Part 09 of 74 (1,792 words)
+
+stage, by matching a configuration or by building from a representation, and its existence as that
+
+product begins there; the materials it is made from have pasts of their own, but those are the
+
+materials’ pasts, not the original’s. The difference between a branch-domain version of a system and
+
+a duplicate of it is the difference between transformation and reconstruction (§5.2.3), stated in
+
+terms of past-tensed properties.
+
+
+
+Nor can the profile of the universe as a whole be copied. The universe is everything that exists, so
+
+there is no second universe for a copy to belong to: anything assembled to match it would be
+
+assembled within it, as a part of the universe whose profile then includes the assembling.
+
+
+
+5.3 Postulate 5 and the Generative Minimality Principle
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+
+laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
 
 of levels of description: the primitive generative ordering is fundamental; causal ordering is a
 
@@ -128,27 +158,37 @@ indistinguishable from State A, yet it is the state at a later stage, and State 
 
 
 
-Generation is accordingly the universe as a whole physically, gaplessly, lawfully, and causally
+Generation is accordingly the universe as a whole, on its own, generating its transitioning from
 
-transitioning, on its own, from earlier states into later ones while persisting throughout (§5.2.2),
+earlier states into later ones, physically, gaplessly, lawfully, and causally, while persisting
 
-a self-transition that can involve change but does not have to. The only change every such
+throughout (§5.2.2). What is generated is that transitioning itself, together with each later state
 
-transition involves is temporal: State B lies at a later value of cosmological time than State A.
+it brings about and the causal relations linking that state to earlier ones; the universe does this
 
-Non-temporal change, in how the universe’s constituents are arranged or in how they are changing,
+in accordance with the generative law that holds in it, which is an aspect of the universe rather
 
-can occur but need not, and a system can remain physically unchanged over an interval while its
+than a separate agent. Generation is a self-transition that can involve change but does not have to,
 
-state at the later stage is still a later state. For the universe as a whole, a condition that never
+and because the universe persists throughout, it generates its own transitioning and later states,
 
-changed at all would make spacetime stationary, and a stationary spacetime, such as Minkowski
+never itself. The only change every such transition involves is temporal: State B lies at a later
 
-spacetime or Einstein’s static universe, has infinite cosmological time, which the regularity
+value of cosmological time than State A. Non-temporal change, in how the universe’s constituents are
 
-condition of §6.1 excludes. That the actual universe does change, through cosmic expansion among
+arranged or in how they are changing, can occur but need not, and a system can remain physically
 
-other things, is a fact about its physics, not a requirement of becoming.
+unchanged over an interval while its state at the later stage is still a later state. For the
+
+universe as a whole, a condition that never changed at all would make spacetime stationary, and a
+
+stationary spacetime, such as Minkowski spacetime or Einstein’s static universe, has infinite
+
+cosmological time, which the regularity condition of §6.1 excludes. That the actual universe does
+
+change, through cosmic expansion among other things, is a fact about its physics, not a requirement
+
+of becoming.
 
 
 
@@ -265,35 +305,3 @@ physically, gaplessly, lawfully, and causally turns into State B, leaving State 
 existing, where State B is the union of the stages of all branch domains at its value of
 
 cosmological time. Within a branch domain whose stage admits more than one transition event, that
-
-stage turns into its main-line successor and, with no gap, into the first stage of each new branch
-
-domain, each generated from it by the same law. The shared stage is then the shared past of all of
-
-them and exists alongside none of them.
-
-
-
-Clause (i) adds no new randomness and no new law. The transition events and their probabilities are
-
-those of the generative kernel (Definition Q4.2), Pr(k | Ψ_σ) = ‖F_k W Ψ_σ‖². What changes is how
-
-many of the possible events become real. In single-domain CTGP one event is realized and the others
-
-are never generated. In BCTGP all are realized, each in its own branch domain. Like single-domain
-
-CTGP, BCTGP is compatible with deterministic and stochastic generative laws. Under a deterministic
-
-law every transition admits exactly one event, Postulate 6 never applies, and BCTGP coincides with
-
-single-domain CTGP under that law. Under a stochastic law, the law samples one event at each
-
-transition, as in single-domain CTGP, and Postulate 6 generates the alternatives as well.
-
-
-
-Clause (ii) gives every transition a continuation. The sampled event is the main line of the domain
-
-in which the transition occurs, and that domain continues as the same branch domain. A new branch
-
-domain is a descendant, not a replacement: the parent continues when a child begins. By clause (iv),

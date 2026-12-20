@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 46 of 67 (1,794 words)
+Part 46 of 67 (1,777 words)
+
+from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
+
+shifts the target law by 8.1 × 10⁻⁴. In the tested configuration, the cosmological-time ordering
+
+rule produces no signaling for the specified interventions. The Lüders control shows that this
+
+conclusion cannot be extended to arbitrary intervening instruments. In item C3(e), the unread
+
+channels of two overlapping collapses give the same final state in either order, to 6.8 × 10⁻¹⁵,
+
+although the joint laws of their outcomes differ.
+
+
+
+Four limits of Proposition 13.28 should be stated. First, part (d) establishes computability from
+
+present Cauchy data, not physical causal locality. A smeared free-field observable can always be
+
+rewritten through the causal propagator as an observable on a single Cauchy surface, but the
+
+collapse of φ(h_x) concerns the field smeared over a region that extends to cosmological time
+
+T(x) + τ, so its physical localization is extended in time, and a fully local dynamical
+
+implementation of the center-time rule, for instance through a coupled field, has not been given;
+
+Propositions 13.29 and 13.31 below examine two alternatives. Second, part (c) covers the stated
+
+class of operations. It does not show that arbitrary physically implementable interventions can be
+
+inserted without detectable effects of the ordering rule: an intervention whose region interferes,
+
+within 2τ in cosmological time, with a law collapse is ordered relative to it by the rule, and the
+
+joint statistics can then depend on that order, as in Proposition 13.23. In the realization of
+
+Proposition 13.31, where the law’s collapses and the interventions are all realized by gapless
+
+pointers, no rule orders them, and this limit does not arise. Third, the correlation structure of
+
+part (e) is a statement about the collapse outcomes, which CTGP treats as primitive occurrences. It
 
 shows that the event statistics depend on the cosmic frame; it does not by itself show measurable
 
@@ -219,43 +261,3 @@ singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² 
 positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
 
 cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and
-
-t_0 > τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the
-
-upper bound being absent if T_{max} = ∞. For such x, let R_x be the set of points p with
-
-|T(p) − T(x)| ≤ τ and a(T(p)) d_γ(π(p), π(x)) ≤ ℓ, which lies in M and contains the support of the
-
-smearing h_x of Candidate extension 13.27(ii).
-
-
-
-    (a) For every compact set K ⊂ M, the centers x whose sets R_x meet the causal past J^−(K) lie in
-
-    a compact subset of M, which has finite four-volume.
-
-
-
-    (b) Let the centers form a Poisson process with intensity λ dVol_g on the region of centers.
-
-    Almost surely every compact set contains only finitely many centers, and then, for every finite
-
-    set S of centers, the set S^− of centers whose regions meet the causal past of the union of the
-
-    regions O_k, k ∈ S, is finite.
-
-
-
-Proof. (a) Let t_K be the largest value of T on K. The level set Σ = { T = t_0 − τ } is a Cauchy
-
-surface, because t_0 − τ > 0, and in a globally hyperbolic spacetime the intersection of the causal
-
-past of a compact set with the causal future of a Cauchy surface is compact. Hence
-
-A = J^−(K) ∩ { T ≥ t_0 − τ } is compact, and so is its projection π(A) ⊆ S. Suppose that R_x meets
-
-J^−(K) at a point p. Then T(p) ≥ T(x) − τ > t_0 − τ, so p ∈ A, and T(x) ≤ T(p) + τ ≤ t_K + τ,
-
-because T increases along future-directed causal curves. The value T(p) lies in the compact interval
-
-[t_0 − τ, t_K], on which a has a positive minimum a_*, so the condition a(T(p)) d_γ(π(p), π(x)) ≤ ℓ

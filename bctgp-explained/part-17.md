@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 73 (1,793 words)
+Part 17 of 74 (1,784 words)
+
+coordination whatever between them.
+
+
+
+The non-synchrony is quantitative and already carried by the formalism. On open regions where τ is
+
+sufficiently smooth for the lapse and normal congruence to be defined, the norm condition of §6.3
+
+fixes the lapse of the cosmological foliation: N = f(σ)^{−1/2}, which is constant on each level set
+
+and equals 1 for the canonical labeling σ = τ. The observers normal to Σ_σ are therefore the
+
+maximizing geodesics themselves, and a system moving with speed v relative to them accumulates
+
+proper time dτ_{local} = N√(1 − v²/c²) dσ. Gravitational time dilation enters through the same
+
+factor, since a clock held at rest in a gravitational well is not in free fall and moves relative to
+
+the geodesics passing through it. Systems co-present at Σ_σ therefore accumulate different amounts
+
+of proper time between Σ_σ and Σ_{σ+dσ}. Both arm-raisers are co-present; neither is a clock the
+
+other could read, and the local simultaneity surface of each is in general tilted relative to Σ_σ.
+
+Each such surface remains a valid way of labeling events. What exists of it is only its overlap with
+
+the current Σ_σ; its other parts pick out events that no longer exist or have not yet been
+
+generated. CTGP therefore does not claim that either observer’s own simultaneity surface is the
+
+privileged one. It claims that the generative ordering is settled by a foliation that neither
+
+observer’s rest frame defines, even though both observers lie on its current slice.
+
+
 
 Both facts hold at once, and neither displaces the other. The value co-present events share is
 
@@ -203,33 +239,3 @@ instant of reality as a whole, without being causally connected.
 
 
 In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
-
-outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
-
-agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
-
-to the same generative stage of reality, the same instant in the present's continuous unfolding. The
-
-dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
-
-produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
-
-Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
-
-local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
-
-tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
-
-end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
-
-time are always co-present: global time is universal cosmological time, and any local time, for as
-
-long as it exists, belongs to the same stage of the present as global time. Both are time, and
-
-equally valid as time: global time settles which events are co-present, and local time is the time
-
-each system's own physical processes run on. Time itself can be pictured as the length of a chain of
-
-events ordered by cause and effect: a clock measures the chain its own system's history follows,
-
-cosmic time measures the longest chain reaching back to the beginning, and the two always agree on

@@ -1,6 +1,40 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 53 of 73 (1,786 words)
+Part 53 of 74 (1,787 words)
+
+For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{x_k} and regions O_k, set
+
+Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the
+
+causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a
+
+pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled
+
+to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k
+
+obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the
+
+readings; whether the readings are definite events is a separate question, taken up after its proof.
+
+Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the
+
+state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to
+
+cancel the pointer’s back-reaction on its own reading.
+
+
+
+The following lemma supplies the geometric input for infinite configurations of centers.
+
+
+
+Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang
+
+singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and
+
+positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
+
+cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and
 
 t_0 > τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the
 
@@ -239,31 +273,3 @@ not, with pointers as just described.
 
 
 Proof. (a) The coupling commutes with every p_k, so the momenta are conserved, and in their joint
-
-spectral representation the field is driven, for each value of the momenta, by the classical source
-
-j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
-
-picture propagator through the support of the source is W(−j) times the phase exp(−(i/2)
-
-E_{ret}(j, j)). To see this, order the coupling by a Cauchy time function and split j into pieces
-
-j_1, …, j_N supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections
-
-that vanish as the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2)
-
-Σ_{a>b} E(j_a, j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not
-
-meet the causal future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and
-
-E(j_a, j_b) = E_{ret}(j_a, j_b). The phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs
-
-are refined, the terms with a = b vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l
-
-does not refer to the time function. Since U is unitary and the q_k commute, so do the U† q_k U. To
-
-compute them, conjugate q_k first by the phase factor, which adds Σ_l Θ_{kl} p_l with
-
-Θ = (Γ + Γ^T)/2, and then by exp(−i Σ_l p_l φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the
-
-commutator series terminating because E is a number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the

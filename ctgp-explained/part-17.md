@@ -1,6 +1,68 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 17 of 67 (1,787 words)
+Part 17 of 67 (1,790 words)
+
+These structures are emergent in the technical sense: they are not present in the Einstein equations
+
+as written, but they arise from the physical solution. The selection runs through the geometry: the
+
+matter distribution shapes the metric through the Einstein equations, and the metric fixes
+
+cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
+
+emerged, they are law-selecting: they determine which temporal framework applies and which temporal
+
+ordering is physically operative.
+
+
+
+This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
+
+a physical thesis about how the universe's matter content, through the geometry it produces, gives
+
+rise to its own temporal structure. Physicists who would be skeptical of the former are often
+
+already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
+
+structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
+
+then the cosmological matter distribution can select an effective temporal structure for the
+
+universe as a whole.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+10. Quantum Compatibility and Pre-Geometric Ontology
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
+
+causal structure and (ii) the open-future ontology at the global level. The layered structure of
+
+causality that makes this possible is stated in the Layered Causality Principle (§10.4).
+
+
+
+10.1 Interpretive Routes
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
+
+observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
+
+one. Decoherence provides an account of why interference between macroscopically distinct states
+
+becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
+
+not select an outcome, however, so this route inherits the measurement problem rather than solving
 
 it, and it secures CTGP’s unique factual past only by assumption. CTGP treats the realized
 
@@ -315,57 +377,3 @@ fundamentally a pre-geometric ordering parameter.
 
 
 Primitive Status of σ Principle. At the deepest ontological level, σ is not a scalar field defined
-
-on spacetime. It is a pre-geometric generative ordering parameter that labels lawful stages of
-
-reality’s production. Before classical geometry exists, there is no manifold, no metric, and no
-
-scalar field in the standard sense; therefore σ cannot fundamentally be a spacetime scalar. The
-
-scalar-field representation of σ arises only in the emergent continuum limit once classical geometry
-
-becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
-
-“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
-
-exclusively within the emergent geometric regime. At the fundamental level, the correct
-
-characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
-
-representation is a smooth scalar field.
-
-
-
-Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
-
-never be conflated. The following table defines the regime-appropriate interpretation for every
-
-context in which σ is invoked:
-
-
-
-Regime             | Interpretation of σ
-
--------------------+-------------------------------------------------------------------------
-
-Pre-geometric      | Generative ordering parameter (no manifold assumed)
-
-Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
-
-Cosmological limit | Cosmic proper time t of FLRW
-
-Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
-
-
-
-Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
-
-boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
-
-the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
-
-stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
-
-become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
-
-the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”

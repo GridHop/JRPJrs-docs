@@ -1,6 +1,38 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 12 of 73 (1,800 words)
+Part 12 of 74 (1,796 words)
+
+existing temporal slices; it represents a single, continuous causal-temporal process viewed through
+
+a foliation-based description, not a growing pile of spacetime sheets. Reality itself is the
+
+uninterrupted lawful progression connecting these representations — the succession of hypersurfaces
+
+describes one continuous process of becoming, not a series of separately existing states.
+
+
+
+Geometric interpretation of the growth hypersurface. In the emergent geometric regime, each
+
+hypersurface Σ_σ is defined as a level set of the scalar field σ(x): Σ_σ = {x ∈ M | σ(x) = const}.
+
+Because σ admits representation as a scalar field in this regime, this construction is covariant
+
+under diffeomorphisms. The hypersurfaces therefore represent a physical ordering of generative
+
+events rather than a coordinate-dependent slicing, and no preferred coordinate frame is introduced;
+
+the foliation is fixed by the level sets of cosmological time, of which σ is a relabeling, and
+
+involves no additional field dynamics. To ensure causal consistency, the gradient ∇_μσ is required
+
+to remain timelike: ∇_μσ ∇^μσ < 0. This condition — guaranteed wherever τ is differentiable, since
+
+∇_μτ is then a unit timelike covector — ensures that the generative ordering corresponds to a
+
+physically admissible temporal direction and that Σ_σ is spacelike wherever τ is differentiable.
+
+CTGP does not claim that general relativity singles out a unique foliation in every spacetime. It
 
 claims that cosmological time, defined from the causal and metric structure alone, supplies a
 
@@ -287,43 +319,3 @@ relativistic causal structure and with all presently available observations.
 
 
 CTGP is therefore fully compatible with standard relativistic quantum field theory in its
-
-experimentally tested domain. At the quantum-gravity level, approaches that treat causal order as
-
-primitive, such as causal set theory, are natural companions (§15.2); CTGP’s smooth σ-field may be
-
-read as the continuum description of a deeper causal ordering whose directionality is preserved even
-
-where continuum spacetime ceases to apply.
-
-
-
-CTGP also distinguishes between causal continuity and deterministic predictability. A process may be
-
-fundamentally stochastic while still occurring within a lawful causal framework. The absence of a
-
-known determining cause for a particular outcome does not imply the absence of prerequisite physical
-
-structures, lawful constraints, or causal continuity with prior generated states. CTGP does not
-
-require strict determinism; it requires only that present reality emerges from prior generated
-
-reality through lawful physical processes, and that no confirmed observation presently requires the
-
-existence of causal influence entirely disconnected from the dynamics of physical states.
-
-
-
-CTGP distinguishes between uncaused outcomes and unconditioned existence. An event may lack a prior
-
-determining cause while still requiring a pre-existing physical framework, lawful constraints, and
-
-generated domain within which the event occurs. No confirmed observation presently requires the
-
-existence of events that occur independently of all prerequisite physical structure.
-
-
-
-Retrocausality is a speculative interpretive option rather than a settled feature of quantum
-
-physics, and it would conflict with CTGP’s postulate that the future is ontologically absent; CTGP

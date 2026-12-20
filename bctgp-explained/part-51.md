@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 51 of 73 (1,793 words)
+Part 51 of 74 (1,786 words)
+
+the variance shift is E(h_1, h_2)²/(4σ_1²) to ten digits, and the two orders differ in total
+
+variation by 0.057.
+
+
+
+Q13.11 A Candidate Extension: Collapse Guided by Cosmological Time
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This subsection develops route (v) of Remark 13.25 as a candidate extension of CTGP. It is not
+
+adopted. It gives cosmological time a role in the collapse law, which CTGP’s postulates do not
+
+contain, and accepting that role would be a decision about the framework (§14.6). The purpose is to
+
+state exactly what the extension would assert, what can be proved about it, what it would predict,
+
+and how far it can be realized by a physical coupling.
+
+
+
+Lemma 13.26 (Cosmological-time order and causal order). Let T be a time function, and suppose that
+
+every collapse region lies in a slab of cosmological time around its center, O_x ⊆ { p :
+
+|T(p) − T(x)| ≤ τ }.
+
+
+
+    (a) If T(x_j) − T(x_i) > 2τ, then O_i does not meet the causal future of O_j. Ordering collapses
+
+    by the cosmological time of their centers therefore agrees with causal precedence for every pair
+
+    whose centers differ in cosmological time by more than 2τ.
+
+
+
+    (b) In Minkowski space with T = t, suppose the regions are translates of one compact convex
+
+    region that is symmetric under time reflection about its center. If O_j meets the causal future
+
+    of O_i but O_i does not meet the causal future of O_j, then t(x_i) < t(x_j). Consequently, on
+
+    every admissible configuration, ordering by the times of the centers is a linear extension of
+
+    the causal order.
+
+
 
 Proof. (a) T increases strictly along future-directed causal curves, and every point of O_i has
 
@@ -227,39 +279,3 @@ contains every observable of the field. The order dependence of the joint outcom
 13.23. (f) Since Vol_g(D_t) is finite, the Poisson count in D_t is finite almost surely, and since
 
 level sets have four-volume zero, ties in T have probability zero. Given the past, the next center
-
-is the first Poisson point above the current value of T, by the complete independence of the Poisson
-
-process, or there is no further center, an outcome of probability exp(−λ v(t′)) at the current value
-
-t′, where v(t′) is the four-volume of the part of the region of centers with T > t′; this
-
-probability is positive when v(t′) is finite. Including that terminal state, both the kernel for the
-
-next center and the Born-rule kernel for the next outcome are measurable on standard Borel spaces,
-
-and the Ionescu-Tulcea theorem gives a unique measure on histories with these kernels. Its marginal
-
-on D_t is the law of part (a) for D_t, because every collapse in D_t precedes every collapse outside
-
-it, and the later collapses, with their outcomes summed over, are trace-preserving. For an arbitrary
-
-subdomain this argument fails at its first step, since collapses outside the subdomain can precede
-
-collapses inside it. A Poisson process of infinite intensity measure on a slab has infinitely many
-
-points there almost surely. □
-
-
-
-In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
-
-is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
-
-Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
-
-law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
-
-the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
-
-unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated

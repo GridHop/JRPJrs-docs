@@ -1,8 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 06 of 17 (1,789 words)
-
-to be heard, already meaningful, rather than assembled; the assembling took place below awareness.
+Part 06 of 18 (1,788 words)
 
 This is the immediacy of first-person awareness described in Section 4.4: immediate, but not a view
 
@@ -279,3 +277,5 @@ fulfill every expectation the system generates; it could escape exposure from th
 everything the system can check, it remained indistinguishable from a stream arising in the ordinary
 
 way, including in how it responds to the system's own activity and in the ways it departs from the
+
+system's predictions. Self-generated signals make that condition very difficult to meet, since the

@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 73 (1,777 words)
+Part 52 of 74 (1,794 words)
+
+is the first Poisson point above the current value of T, by the complete independence of the Poisson
+
+process, or there is no further center, an outcome of probability exp(−λ v(t′)) at the current value
+
+t′, where v(t′) is the four-volume of the part of the region of centers with T > t′; this
+
+probability is positive when v(t′) is finite. Including that terminal state, both the kernel for the
+
+next center and the Born-rule kernel for the next outcome are measurable on standard Borel spaces,
+
+and the Ionescu-Tulcea theorem gives a unique measure on histories with these kernels. Its marginal
+
+on D_t is the law of part (a) for D_t, because every collapse in D_t precedes every collapse outside
+
+it, and the later collapses, with their outcomes summed over, are trace-preserving. For an arbitrary
+
+subdomain this argument fails at its first step, since collapses outside the subdomain can precede
+
+collapses inside it. A Poisson process of infinite intensity measure on a slab has infinitely many
+
+points there almost surely. □
+
+
+
+In the numerical checks (Appendix C.1, items C3(g) and C3(h)), ordering by the times of the centers
+
+is a linear extension of the causal order in all 300 admissible configurations of item C3(c), as
+
+Lemma 13.26(b) requires for causal diamonds. In a Sorkin-type configuration whose two intermediate
+
+law collapses overlap, so that it is not admissible, applying the collapses in order of time leaves
+
+the target’s binned law unchanged, to within 1.6 × 10⁻¹⁵, when a kick, a Gaussian collapse, or an
+
+unsharp Lüders instrument, which is not Weyl-diagonal, is applied in a region causally separated
 
 from the target. If an unsharp Lüders instrument replaces the first intermediate collapse, the kick
 
@@ -227,37 +263,3 @@ as E(f, h) = E_{ret}(f, h) − E_{ret}(h, f), where E_{ret}(f, h) = ±∫ f (G_{
 is the retarded fundamental solution of the field equation, and the sign is fixed by the convention
 
 for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.
-
-For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{x_k} and regions O_k, set
-
-Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the
-
-causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a
-
-pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled
-
-to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k
-
-obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the
-
-readings; whether the readings are definite events is a separate question, taken up after its proof.
-
-Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the
-
-state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to
-
-cancel the pointer’s back-reaction on its own reading.
-
-
-
-The following lemma supplies the geometric input for infinite configurations of centers.
-
-
-
-Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang
-
-singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and
-
-positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
-
-cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and

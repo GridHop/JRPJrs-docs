@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 57 of 73 (1,790 words)
+Part 57 of 74 (1,787 words)
+
+makes events in two descriptions correspond. Agreement of probabilities is not enough, because one
+
+physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore
+
+concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is
+
+possible: a clock-relative description may admit no globally valid ordering of the events. Section
+
+14.5 proves it for one family of instruments, late-record projective measurements, in a model with
+
+two ideal clocks. A proof for a broader class would establish a realized-history measure shared
+
+across clocks. It would not show that the events are generated in a fundamental succession, which
+
+requires an ordering compatible with the constraint and its gauge symmetries (§14.6).
+
+
+
+Q14.5 Two Ideal Clocks With the Interventions in the Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The construction of this subsection removes the external stage index of Proposition 14.2. The
+
+interventions are part of the constraint, and the events, their probabilities, and their instruments
+
+are defined on the physical Hilbert space.
+
+
+
+Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonical pair (T, P) with
+
+[T, P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
+
+Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
+
+switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock,
+
+c(k) ∈ {A, B}. The constraint is
+
+
+
+        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
+
+
+
+Proposition 14.5 (Two ideal clocks and record events).
+
+
 
     (a) *Physical states and reductions.* In the representation in which T_A and T_B act by
 
@@ -225,51 +277,3 @@ commute, so every order gives the same law, and designating one order as generat
 in the sense of §14.6. The proposition is also limited by its idealizations. Ideal clocks have
 
 Hamiltonians unbounded below, and for clocks with bounded Hamiltonians the reductions are no longer
-
-unitary (Höhn, Smith & Lock 2021). Events that occur while interactions are active, and
-
-interventions that do not single out one clock, are not covered.
-
-
-
-Q14.6 The Possible Obstruction
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A fully relational quantum theory may treat all clock choices as physically equivalent and deny that
-
-any further, objective generative ordering exists. CTGP could then still be added as an ontological
-
-interpretation, but the added structure would have to be compatible with the theory’s constraints
-
-and gauge symmetries. Two cases must be distinguished. If the added ordering has no physical
-
-effects, it is interpretive rather than a new physical variable. If it affects event probabilities,
-
-it is a physical hypothesis subject to empirical test. Section 13.10 meets the same alternative from
-
-the side of collapse dynamics: cosmological time could fix the local frame and the order of
-
-conflicting collapses covariantly, but only as a dynamical ordering (Remark 13.25).
-
-
-
-Recent work sharpens the problem. Baumann and Lock (2026) report that, of the ways of modeling
-
-interventions within relational dynamics, only one that builds the interventions into the constraint
-
-remains causally consistent across multiple clocks, that it requires some temporal delocalization,
-
-and that it naturally describes indefinite causal order. CTGP cannot simply stipulate that every
-
-clock-relative temporal ordering is the same. It must identify which physical ordering is
-
-ontologically fundamental and prove that legitimate temporal descriptions can be related to it. If
-
-indefinite causal order turned out to be fundamental, rather than a feature of clock-relative
-
-descriptions, CTGP’s primitive ordering would require generalization (C-e; Parts I–IV, §6.4).
-
-

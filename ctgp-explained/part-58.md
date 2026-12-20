@@ -1,6 +1,46 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 58 of 67 (1,788 words)
+Part 58 of 67 (1,792 words)
+
+represents. Having them would be necessary but not sufficient, and whether any artificial system has
+
+them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
+
+a genuine event with intrinsic physical properties; a bit in a register is a representation of such
+
+an event. The distinction is not between fine-grained and coarse-grained physics but between
+
+instantiation and representation. Russellian monism makes this precise: physical processes have both
+
+structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
+
+which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
+
+follows is a claim about level of description rather than about substrate: the represented structure
+
+— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
+
+not a locus of experience. This leaves entirely open what the physical system carrying out the
+
+computation may instantiate on its own account, which is a question about that system's intrinsic
+
+properties and is not settled by the fact that the system is being used to represent something else.
+
+This argument does not require physics to be continuous; it requires only that computation be
+
+representational, which is constitutive of what computation is.
+
+
+
+This distinction can be stated formally as the Representation–Instantiation Distinction.
+
+Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
+
+symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
+
+dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
+
+is that computation manipulates representations of states, while physical dynamics generate actual
 
 states. A computation is therefore a mapping between symbolic states that represents a physical
 
@@ -325,69 +365,3 @@ Within CTGP, this distinction is taken to support the view that the physical ins
 processes—rather than their abstract functional structure alone—plays a role in determining whether
 
 experience occurs. The framework does not claim that all paused systems lack experience; instead,
-
-the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
-
-nature of a process’s physical unfolding, including its causal continuity, may be relevant to
-
-whether it is associated with experience.
-
-
-
-D.9 Process Continuity vs. Experienced Continuity
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This section contrasts process continuity with experienced continuity. A thought experiment in which
-
-a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
-
-guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
-
-arise from representational mechanisms even when physical becoming is intermittent.
-
-
-
-CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
-
-present edge Σ_σ—may be required for processes to be associated with experience. This argument does
-
-not prove that paused systems lack experience; rather, it underscores the open question of how the
-
-continuity of physical processes relates to phenomenal experience.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
-
-----------------------------------------------------------------------------------------------------
-
-
-
-SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
-
-Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
-
-is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
-
-block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
-
-law be generable from the present (§12.2). The role of the supernova here is narrower and still
-
-worth filling: it shows that CTGP’s account of how the past is known — never by retrieval, only
-
-through inheritance — is concretely instantiated in a case where the reconstruction is unusually
-
-clean.
-
-
-
-E.1 Distant Is Not the Same as Spacelike
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

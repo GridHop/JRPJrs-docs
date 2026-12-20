@@ -1,6 +1,66 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 56 of 73 (1,798 words)
+Part 56 of 74 (1,800 words)
+
+    event dynamics, relative to an order that must itself be shown to be the operationally relevant
+
+    causal order.
+
+
+
+    (D2) *Ensemble consistency versus realized-history consistency.* A covariant master equation
+
+    does not by itself supply a covariant stochastic ontology (Proposition 13.2).
+
+
+
+    (D3) *Clock neutrality versus absence of ontological ordering.* A constrained quantum theory can
+
+    lack a preferred clock variable while still admitting an additional generative interpretation;
+
+    whether that interpretation is consistent must be proved (§14).
+
+
+
+    (D4) *Conditional compatibility propositions versus completed existence theorems.* The
+
+    Tomonaga–Schwinger and continuum-limit results of Parts I–IV (Proposition 17.16 and Theorem
+
+    17.17) are conditional, and their operator-theoretic and stochastic assumptions require further
+
+    justification before they can count as existence theorems.
+
+
+
+    (D5) *Selective versus unread updates.* Operational no-signaling concerns the unconditioned
+
+    statistics of target outcomes, with the outcomes of all other operations summed over.
+
+    Conditioning on an intermediate outcome is a different question, and Theorem 13.17 does not
+
+    address it.
+
+
+
+    (D6) *Covariance of a law versus invariance of a realization.* A Poisson law for collapse
+
+    centers can be covariant under every isometry, although no realized configuration is invariant,
+
+    and a covariant law for locations does not by itself supply covariant extended events (Theorem
+
+    13.21(d), Proposition 13.24). Likewise, events triggered by the law rather than by an
+
+    experimenter are spontaneous whether or not their locations have a covariant law.
+
+
+
+    (D7) *Localization of a field amplitude versus localization of matter.* A collapse that
+
+    localizes a smeared linear field observable does not thereby localize matter, and macroscopic
+
+    localization is an independent obligation of physical adequacy (L2).
+
+
 
     (D8) *Lorentz invariance, covariance with background structure, preferred-frame effects, and
 
@@ -283,55 +343,3 @@ and different orderings, to the events.
 
 
 A statement of the conjecture for a given class must specify the domains of the reductions and what
-
-makes events in two descriptions correspond. Agreement of probabilities is not enough, because one
-
-physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore
-
-concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is
-
-possible: a clock-relative description may admit no globally valid ordering of the events. Section
-
-14.5 proves it for one family of instruments, late-record projective measurements, in a model with
-
-two ideal clocks. A proof for a broader class would establish a realized-history measure shared
-
-across clocks. It would not show that the events are generated in a fundamental succession, which
-
-requires an ordering compatible with the constraint and its gauge symmetries (§14.6).
-
-
-
-Q14.5 Two Ideal Clocks With the Interventions in the Constraint
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The construction of this subsection removes the external stage index of Proposition 14.2. The
-
-interventions are part of the constraint, and the events, their probabilities, and their instruments
-
-are defined on the physical Hilbert space.
-
-
-
-Setting. Clocks A and B are ideal: each has Hilbert space L²(ℝ) and a canonical pair (T, P) with
-
-[T, P] = i (ħ = 1). The system and its records have a finite-dimensional Hilbert space K and a
-
-Hamiltonian H_S. Interactions k = 1, …, r have Hermitian operators V_k on K and bounded continuous
-
-switching functions g_k supported in [a_k, b_k], and each interaction is keyed to one clock,
-
-c(k) ∈ {A, B}. The constraint is
-
-
-
-        Ĉ = P_A + P_B + H_S + Σ_k g_k(T_{c(k)}) V_k.
-
-
-
-Proposition 14.5 (Two ideal clocks and record events).
-
-

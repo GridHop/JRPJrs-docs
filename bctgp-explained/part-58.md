@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 58 of 73 (1,796 words)
+Part 58 of 74 (1,798 words)
+
+unitary (Höhn, Smith & Lock 2021). Events that occur while interactions are active, and
+
+interventions that do not single out one clock, are not covered.
+
+
+
+Q14.6 The Possible Obstruction
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A fully relational quantum theory may treat all clock choices as physically equivalent and deny that
+
+any further, objective generative ordering exists. CTGP could then still be added as an ontological
+
+interpretation, but the added structure would have to be compatible with the theory’s constraints
+
+and gauge symmetries. Two cases must be distinguished. If the added ordering has no physical
+
+effects, it is interpretive rather than a new physical variable. If it affects event probabilities,
+
+it is a physical hypothesis subject to empirical test. Section 13.10 meets the same alternative from
+
+the side of collapse dynamics: cosmological time could fix the local frame and the order of
+
+conflicting collapses covariantly, but only as a dynamical ordering (Remark 13.25).
+
+
+
+Recent work sharpens the problem. Baumann and Lock (2026) report that, of the ways of modeling
+
+interventions within relational dynamics, only one that builds the interventions into the constraint
+
+remains causally consistent across multiple clocks, that it requires some temporal delocalization,
+
+and that it naturally describes indefinite causal order. CTGP cannot simply stipulate that every
+
+clock-relative temporal ordering is the same. It must identify which physical ordering is
+
+ontologically fundamental and prove that legitimate temporal descriptions can be related to it. If
+
+indefinite causal order turned out to be fundamental, rather than a feature of clock-relative
+
+descriptions, CTGP’s primitive ordering would require generalization (C-e; Parts I–IV, §6.4).
+
+
 
 Three claims must be kept apart in assessing this possibility. (i) Every effective quantum operation
 
@@ -355,81 +403,3 @@ Stage                           | Goal and deliverable            | Status in th
                                 |                                 | covariance (Props 13.22–13.24);
 
                                 |                                 | candidate cosmic-time completion
-
-                                |                                 | and its gapless-pointer variant
-
-                                |                                 | (§13.11), not adopted
-
-
-
-3. Temporal QRFs                | Clock reductions from a neutral | Distinctions and Prop. 14.2;
-
-                                | description; event identity     | late-record instruments with
-
-                                | across clock changes            | ideal clocks (Prop. 14.5);
-
-                                |                                 | Conjecture 14.4 open
-
-
-
-4. Interacting, curved quantum  | Interactions, regularization,   | Sufficient condition (Thm
-
-field theory                    | continuum limits, curved        | 13.17); probe test (Target
-
-                                | backgrounds                     | 13.19) open
-
-
-
-5. Quantum geometry             | Constrained or pre-geometric    | Test problems G1–G3 (§15.5);
-
-                                | model; event ontology;          | open
-
-                                | semiclassical limit             |
-
-
-
-Table Q4. A staged program, with the status of each stage.
-
-
-
-Each stage should be independently publishable if it yields a substantive result. Failure at a stage
-
-would also be informative: it would identify either a needed refinement of CTGP or a genuine
-
-incompatibility, rather than leaving the question open. CTGP does not need to abandon its continuous
-
-global generation, its rejection of density-weighted generation, or its unique factual past within
-
-each branch domain to pursue this program. It does need to keep a clear line between its
-
-foundational ontology and any particular quantum implementation.
-
-
-
-====================================================================================================
-
-PART X. Results and Outlook
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Q17. Scope, Results, and Open Problems
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Q17.1 What Kind of Result This Is
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The preprint establishes an existence result, conditional on the CTGP interpretation: at least one
-
-well-defined model, within an explicitly specified class, has a structure that jointly satisfies the
-
-formal counterparts of CTGP’s quantum commitments. The mathematics establishes the structure;

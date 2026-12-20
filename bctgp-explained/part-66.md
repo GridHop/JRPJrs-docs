@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 66 of 73 (1,793 words)
+Part 66 of 74 (1,788 words)
+
+collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
+
+hours.
+
+
+
+The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
+
+core immediately and escaped; the shock required additional hours to traverse the envelope and break
+
+out of the photosphere. Both messengers then crossed some 168,000 light-years of intervening space,
+
+taking some 168,000 years to do so, at or indistinguishably near the speed of light. Nothing outran
+
+anything. Under CTGP the correct tensed description is as follows.
+
+
+
+• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
+
+• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
+
+  field configurations, in unbroken causal continuity.
+
+• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
+
+  present-state field whose organization is a lawful transformation of the organization the source
+
+  had when the source was present.
+
+• There is no retrieval across time. There is only inheritance within the present.
+
+
+
+None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
+
+state → radiation state → later radiation state → detector state relates two adjacent stages, and at
+
+every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
+
+point does a photon carry a preserved fragment of the source stage forward as an existing past
+
+object.
+
+
+
+E.2.1 The Light in Transit
+
+
+
+The supernova’s light makes the account of motion and movement in §5.6 concrete. Let τ_c be the
+
+cosmological time of the collapse, and measure distances from the explosion site in the matter
+
+frame. Neglecting the small peculiar velocities of the Large Magellanic Cloud and the Milky Way, and
 
 the small gravitational delays of the light along its path, which together alter the timing by a
 
@@ -273,77 +329,3 @@ is frame-dependent — a boosted observer assigns a different Δt to the same nu
 asserts nothing about simultaneity. As a σ-difference it asserts which stage the collapse belonged
 
 to, and that is a claim about the foliation. The figure also carries an observational spread of a
-
-few percent: 51.4 kpc ≈ 168,000 light-years is the commonly cited value for the supernova
-
-(Panagia 1999), while the most precise distance to the Large Magellanic Cloud, 49.59 kpc
-
-(Pietrzyński et al. 2019), corresponds to about 162,000 light-years. None of the argument turns on
-
-which value is correct.
-
-
-
-The placement is also robust, which is its main operational payoff. Earth’s peculiar velocity
-
-relative to the CMB is about 370 km/s, so the CMB-frame σ-assignment and the naive light-travel-time
-
-subtraction differ by at most about 200 years out of 168,000. The everyday answer is nearly right,
-
-and it is nearly right because we are nearly comoving — itself a fact about the matter frame to
-
-which CTGP points, not a coincidence.
-
-
-
-It follows, to the extent supported, that the relevant σ-stage was co-present with a stage of
-
-terrestrial history falling well within the span of anatomically modern humans in Africa. This is
-
-co-presence — equality of σ — and carries no implication of shared proper time, shared rate,
-
-synchronization, or coordination of any kind. The two regions exchanged nothing. They shared a
-
-generative stage.
-
-
-
-E.6 Against Retrofitting
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The generated domain does not acquire earlier structure retroactively upon inspection. The 1987
-
-detection was constrained by conditions at the source stage, whose consequences propagated through
-
-an unbroken chain of lawful transformations, with no point at which the chain could have been
-
-inserted after the fact. The present inherited the causal consequences of the past; it did not
-
-author them.
-
-
-
-E.7 What SN1987A Bears On
-
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Claim                                        | Does SN1987A bear on it?
-
----------------------------------------------+------------------------------------------------------
-
-“Only the local now is real”                 | Yes. A reconstructible distant event with a
-
-                                             | determinate σ-placement is incompatible with a purely
-
-                                             | local-bubble ontology.
-
-
-
-“There was no co-present distant state”      | Yes — by entailment (§E.5.1), not by measurement.
-
-

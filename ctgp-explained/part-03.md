@@ -2,6 +2,42 @@
 
 Part 03 of 67 (1,790 words)
 
+(§6.1). Second, they do not engage the phenomenology of conscious experience as a constraint on the
+
+ontology; CTGP treats the present edge Σ_σ as a natural locus for the ongoing physical processes
+
+associated with experience and develops the implications for philosophy of mind. Third, they do not
+
+articulate the physically instantiated criterion that distinguishes ontological generation from
+
+computational simulation. CTGP fills all three gaps. In the emergent regime, σ is fixed by the
+
+causal and metric structure already present in general relativity and introduces no new propagating
+
+degrees of freedom in the configuration λ = 0 adopted in §6.9.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+3. Phenomenology of Temporal Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+3.1 The Phenomenological Constraint
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Any adequate theory of time must satisfy what we call the phenomenological constraint: it must
+
+explain, rather than explain away, the felt asymmetry between past and future — the sense that one
+
+is moving through time from a fixed past into an open future, that the present is where things are
+
 'happening,' and that the past is closed while the future is not. This is not merely an intuitive or
 
 folk-psychological datum; it is a structural feature of experience that any reductive or eliminative
@@ -289,33 +325,3 @@ like a live production than a finished recording.
 This is not merely a metaphor. The formal claim is that the GR initial-value structure, read
 
 generatively, produces Σ_{σ+Δσ} from Σ_σ by lawful dynamics without consulting any pre-existing
-
-future state. The 'next slice' is not selected from an already-complete manifold but is genuinely
-
-produced. CTGP's M(σ) formalism makes this precise: the domain formally represents the generated
-
-history leading to the present state, not a restriction over a pre-existing complete block.
-
-
-
-4.3 What CTGP Inherits from Growing-Block Models, and Where It Departs
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Ellis and Rothman (2010)'s 'crystallizing block universe' provides the closest prior art. They argue
-
-that spacetime crystallizes from an uncertain quantum future into a determinate past, using quantum
-
-indeterminacy as the mechanism for genuine becoming. CTGP shares with growing-block theories a
-
-commitment to objective temporal becoming but differs in several respects. First, CTGP does not
-
-require quantum indeterminacy as the engine of becoming; the generation parameter σ is defined by
-
-cosmological time, a classical geometric invariant, and is compatible with multiple quantum
-
-interpretations. Second, CTGP provides an explicit formal treatment of σ-reparameterization of the
-
-ADM dynamics, which grounds the growth parameter in the variational structure of the Einstein–matter

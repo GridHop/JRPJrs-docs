@@ -1,6 +1,46 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 29 of 73 (1,797 words)
+Part 29 of 74 (1,794 words)
+
+identification of the generative present with the level sets of cosmological time, a foliation by
+
+future Cauchy surfaces that survives caustic formation and approximately coincides with the
+
+cosmological rest frame; (b) the grounding of the generation parameter in standard cosmic time, with
+
+an explicit account of its admissible relabelings; (c) the account of cosmological observables as
+
+causal records embedded in successive present states, with decoherence as the mechanism of record
+
+formation; (d) the explicit treatment of qualia as intrinsic to physically instantiated processes at
+
+Σ_σ; (e) a consistency analysis establishing which generation laws are dynamically admissible,
+
+together with a precise statement of the ontology’s empirical standing — observationally equivalent
+
+to eternalism for fixed physics, yet exposed through the requirement that physical law be generable
+
+from the present; and (f) the structural preservation of causality rather than its abandonment. CTGP
+
+rejects the claim that quantum gravity necessarily violates causality. Instead, it treats causality
+
+as a structural feature of the generated domain M(σ), compatible with standard relativistic quantum
+
+field theory at tested scales and with causal set theory as an especially natural quantum-gravity
+
+companion framework. The future remains ontologically ungenerated rather than merely epistemically
+
+inaccessible, and no retrocausal influences are required or predicted by the framework.
+
+
+
+Two results of the paper deserve emphasis because they are negative. First, the rate of generation
+
+cannot be tied to local matter density: such laws break the alignment of the present with matter
+
+within a light-crossing time of any structure, and their stable completions suppress every
+
+cosmological signature below observability. Second, no measurement can distinguish presentism from
 
 eternalism when the physics is held fixed. Neither result weakens the ontology; both clarify where
 
@@ -263,45 +303,3 @@ conditions are as follows.
     This is the norm condition, established as a necessary condition for stationarity of S.
 
 
-
-    (ii) Variation with respect to σ: since ∂/∂σ of the Lagrangian is λf′(σ) and ∂/∂(∂_μσ) is
-
-    2λ∇^μσ, integrating by parts and discarding the boundary term, which vanishes for such
-
-    variations, yields the propagation equation ∇_μ(λ∇^μσ) = ½λf′(σ). It is linear and homogeneous
-
-    in λ, reduces to a conservation law for the current λ∇^μσ when f is constant, and transports λ
-
-    along the generation flow; λ = 0 on an initial surface therefore implies λ ≡ 0.
-
-
-
-    (iii) Variation with respect to g^{μν}: the L_{GR} term yields G_{μν} = 8πG T_{μν} as usual,
-
-    with the cosmological-constant term counted in T_{μν} (§9.1). With the standard convention
-
-    T_{μν} = −(2/√(−g)) δS/δg^{μν}, the constraint term contributes
-
-    T^{(σ)}_{μν} = −2λ∇_μσ∇_νσ + λg_{μν}(∇_ρσ∇^ρσ + f). On the constraint surface the second term
-
-    vanishes, leaving T^{(σ)}_{μν} = −2λ∇_μσ∇_νσ: a pressureless fluid flowing along ∇^μσ with
-
-    energy density ρ_σ = T^{(σ)}_{μν} n^μ n^ν = −2λf, positive for λ < 0 — the structure familiar
-
-    from mimetic gravity (Chamseddine and Mukhanov 2013). Because f depends only on σ, no term
-
-    couples the constraint sector to the matter equations. For λ ≡ 0, the Einstein–matter system is
-
-    exactly that of general relativity.
-
-
-
-The significance of this proposition is methodological. A Lagrange multiplier implements a chosen
-
-constraint exactly, so that the condition follows from stationarity of the action rather than being
-
-added separately; it does not by itself explain why that constraint, or that action, should be
-
-selected. The justification for the norm condition is geometric: cosmological time satisfies it
-
-(Theorem 17.4). The proposition shows that the same condition can be expressed within a standard

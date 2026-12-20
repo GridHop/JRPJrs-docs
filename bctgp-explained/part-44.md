@@ -1,6 +1,68 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 44 of 73 (1,796 words)
+Part 44 of 74 (1,793 words)
+
+    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a
+
+    generative ordering.
+
+
+
+    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition
+
+    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ < σ′ < σ″, with integration over intermediate
+
+    states and concatenation of event data.
+
+
+
+    (A3) *One realized history.* A single realized sample path of events in each branch domain, with
+
+    the truth profile updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).
+
+
+
+    (A4) *No indispensable future input.* No independent future boundary condition is required, in
+
+    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically
+
+    equivalent forward formulation exists (compare §11).
+
+
+
+    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).
+
+
+
+    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations
+
+    preserve the probabilities and the identities of realized physical events.
+
+
+
+    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic
+
+    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of
+
+    regular cosmological time.
+
+
+
+Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal
+
+input absent from the complete physical state.
+
+
+
+Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-
+
+gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible
+
+with quantum physics into a list of precise mathematical obligations.
+
+
+
+Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and
 
 continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of
 
@@ -309,39 +371,3 @@ Theorem 13.4 (Realized-history consistency). In a causally local event structure
     (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some
 
     hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and
-
-    the conditional state on the hypersurface bounding I are the same for every foliation of I, and
-
-    they do not depend on the instruments at slots outside I.
-
-
-
-    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,
-
-    the marginal law of the outcomes in X depends only on the instruments in its predecessor set
-
-    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally
-
-    relevant relativistic causal past of X requires additional physical assumptions, discussed after
-
-    Corollary 13.5.
-
-
-
-Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of
-
-adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position
-
-j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′
-
-in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable
-
-with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear
-
-extension that agrees with λ′ in one more position, and induction completes the argument. Each such
-
-transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows
-
-from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I
-
-extends to a foliation of E that lists I first, and (a) applied to the sub-order I gives

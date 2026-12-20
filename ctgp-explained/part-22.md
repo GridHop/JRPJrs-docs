@@ -1,6 +1,52 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 22 of 67 (1,793 words)
+Part 22 of 67 (1,792 words)
+
+invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
+
+not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
+
+accordingly does not derive the present from the symmetries of special relativity. It takes the
+
+present from the actual matter-filled solution of general relativity, whose cosmological time is
+
+regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
+
+whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
+
+model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
+
+construction selects nothing, is an idealization of those spacetimes rather than a model of the
+
+universe as a whole. That it depends on the actual solution rather than on the laws is the first of
+
+the costs acknowledged in §16.
+
+
+
+Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+
+depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
+
+Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
+
+earlier. The present state therefore seems insufficient without the past.
+
+
+
+Reply: The history such systems depend on is carried by present physical variables, here the
+
+ferromagnet’s present magnetization, which is a spatially extended present state. Generation
+
+requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
+
+lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
+
+present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
+
+hysteresis and other familiar memory effects are not of that kind.
+
+
 
 Objection O11 (Nothing marks the present): Cosmological time orders every stage alike. Nothing in it
 
@@ -275,61 +321,3 @@ redundant, environmentally distributed record of selected properties of it — t
 calls quantum Darwinism (Zurek 2003, 2009). This gives Postulate 4 a concrete physical basis. A
 
 causal record is a present correlation, multiply copied into the environment, whose structure is a
-
-lawful transformation of an earlier organization that no longer exists. Coherence is lost through
-
-specific environmental mechanisms at specific rates, and records are correspondingly finite,
-
-redundant, and degradable (§14.6).
-
-
-
-14.6 Limits of the Causal Archive
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Crucially, causal propagation is selective and lossy. Record formation is governed by local physical
-
-dynamics — decoherence, amplification, thermalization — whose rates vary enormously across the
-
-universe: dense, strongly interacting regions both create and scramble records rapidly, while near-
-
-vacuum regions transmit signals over long distances with little distortion. The fidelity with which
-
-information about prior events is carried forward is therefore not uniform across spacetime.
-
-
-
-(1) Finite Encoding Capacity. The amount of information about Σ_{σ′} that the state on Σ_σ can carry
-
-is limited by the physical degrees of freedom of intervening fields and their dynamics. Processes
-
-such as thermalization, decoherence, gravitational mixing, and nonlinear interactions progressively
-
-degrade fine-grained information. CTGP therefore suggests that most microphysical details of earlier
-
-stages will not be recoverable at later stages, even in principle, because their causal imprints are
-
-dispersed below any reconstructible threshold.
-
-
-
-(2) Coarse-Graining and Record Formation. What Σ_σ carries is not a full record of prior microstates
-
-but a set of coarse-grained invariants—stable, redundantly encoded features of the dynamics.
-
-Cosmological relics such as the cosmic microwave background, large-scale structure correlations, and
-
-conserved quantities function as high-fidelity carriers of such information.
-
-
-
-(3) Local Variability of Record Preservation. Because record formation depends on local physical
-
-conditions, the efficiency of causal encoding varies across spacetime. Matter-dense regions may both
-
-generate and rapidly scramble information, while near-vacuum regions can preserve signals over long
-
-distances with minimal distortion. How much can be known of past events therefore varies from region

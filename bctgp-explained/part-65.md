@@ -1,6 +1,62 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 73 (1,791 words)
+Part 65 of 74 (1,788 words)
+
+property corresponding to redness, pain, or any other qualitative character. Its significance is
+
+purely relational and interpreter-dependent. The point concerns what a symbol is, not what the
+
+system implementing it may possess. By contrast, a physical event in spacetime possesses intrinsic
+
+properties determined by the role it plays in causal interactions. These properties are not merely
+
+structural relations but include the local physical character of the event itself.
+
+
+
+This position aligns with Russellian monism, which holds that physics describes relational structure
+
+while leaving the intrinsic nature of physical properties underdetermined. CTGP therefore adopts the
+
+following ontological claim: physical events possess intrinsic properties that ground both causal
+
+powers and qualitative character. Physics describes the structural relations between these events,
+
+while the intrinsic properties provide the ontological substrate of experience.
+
+
+
+The criterion also presupposes a distinction that is easy to lose: the conditions for intelligence
+
+and the conditions for qualitative experience are not the same conditions. Intelligence is specified
+
+functionally — by what a system does — and is therefore settled by functional duplication.
+
+Qualitative character is not specified functionally, and no argument from task performance
+
+establishes it. A system may satisfy the first set of conditions completely while the second remains
+
+an open question.
+
+
+
+The argument against strong functionalism does not depend on the representation/instantiation
+
+framing and is not weakened by the scoping above. It follows from Russellian monism alone:
+
+functional equivalence is specified structurally; intrinsic character is not fixed by structure;
+
+therefore functional duplication does not settle phenomenal identity. This holds whatever the
+
+substrate of either system, and it is unaffected by any question about what a simulating machine
+
+instantiates.
+
+
+
+The physically instantiated criterion therefore asserts: a digital simulation may reproduce the
+
+structural relations between events without thereby instantiating the intrinsic physical properties
 
 of the processes it represents. This claim is metaphysical rather than empirical, but it functions
 
@@ -359,59 +415,3 @@ E.2 The Event in CTGP’s Tenses
 
 
 A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core
-
-collapse. The neutrino burst was detected on 23 February 1987; the optical signal followed within
-
-hours.
-
-
-
-The neutrino lead is a fact about emission, not propagation. Neutrinos decoupled from the collapsing
-
-core immediately and escaped; the shock required additional hours to traverse the envelope and break
-
-out of the photosphere. Both messengers then crossed some 168,000 light-years of intervening space,
-
-taking some 168,000 years to do so, at or indistinguishably near the speed of light. Nothing outran
-
-anything. Under CTGP the correct tensed description is as follows.
-
-
-
-• The collapse was generated at an earlier stage Σ_{σ′} and does not now exist.
-
-• The emitted neutrino and photon fields were generated at every intervening stage, as present-state
-
-  field configurations, in unbroken causal continuity.
-
-• The 1987 detection was not the past arriving. It was a present-state detector interacting with a
-
-  present-state field whose organization is a lawful transformation of the organization the source
-
-  had when the source was present.
-
-• There is no retrieval across time. There is only inheritance within the present.
-
-
-
-None of this is a retrieval operation dressed in tensed language. Each arrow in the chain source
-
-state → radiation state → later radiation state → detector state relates two adjacent stages, and at
-
-every stage only the current state exists. The chain is long; it is nowhere non-local, and at no
-
-point does a photon carry a preserved fragment of the source stage forward as an existing past
-
-object.
-
-
-
-E.2.1 The Light in Transit
-
-
-
-The supernova’s light makes the account of motion and movement in §5.6 concrete. Let τ_c be the
-
-cosmological time of the collapse, and measure distances from the explosion site in the matter
-
-frame. Neglecting the small peculiar velocities of the Large Magellanic Cloud and the Milky Way, and

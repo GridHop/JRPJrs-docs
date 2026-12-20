@@ -1,6 +1,48 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 24 of 73 (1,791 words)
+Part 24 of 74 (1,796 words)
+
+the world is predictable (Tegmark 1997). To the extent that such reasons hold, the evidence has
+
+correspondingly little force. Third, the evidence is theory-relative: it bears on which laws nature
+
+has, and so on the ontology only through the constraint the ontology imposes on laws. The evidence
+
+is therefore consistent with the requirement, but its evidential force is limited: current physics
+
+does not establish generability.
+
+
+
+Future tests. The constraint is exposed to physics still to come. It would fail with the
+
+establishment of fundamental dynamics that cannot be specified by an adequate forward-generative law
+
+on the cosmological-time slices, because an independently imposed future boundary condition or a
+
+global consistency requirement is indispensable to determining the realized history. Here an
+
+adequate forward-generative account is one that satisfies the generability criterion stated above
+
+while reproducing the relevant empirical predictions of the theory, including those concerning
+
+admissible interventions. Failure of a well-posed initial-value formulation would provide one
+
+possible indication of an obstruction, but mathematical ill-posedness alone would not establish
+
+future dependence. Conversely, the existence of a forward representation of selected trajectory
+
+probabilities would not automatically establish physical generability. A fundamental final-state
+
+proposal, such as the black-hole final state of Horowitz and Maldacena (2004; for its difficulties,
+
+see Gottesman and Preskill 2004), would therefore count against CTGP only if its indispensable
+
+physical requirements could not be accommodated by an adequate forward-generative account.
+
+
+
+In classical stochastic models, conditioning on a later event of nonzero probability can yield a
 
 forward law for a specified experimental arrangement. However, reproducing the predictions for each
 
@@ -277,43 +319,3 @@ outcomes have probabilities 0.9 and 0.1, nearly all domains, counted one by one,
 frequencies near one half (Proposition 17.37). Everettian quantum mechanics can set the analogous
 
 problem aside, because decoherence supplies no exact count of branches (Wallace 2012). Branch
-
-domains are sharp and have an exact count (§10.5), so the counting measure is well defined here, and
-
-BCTGP must say why it does not govern expectation.
-
-
-
-BCTGP assigns each domain a branch weight: the probability that the generative law gives to the
-
-sequence of transition events along the domain’s lineage (Definition 17.35). The weights of the
-
-domains present at any stage sum to one, and at every branching the weights of the successor domains
-
-sum to the weight of the domain that branched (Proposition 17.36). Expectation is governed by branch
-
-weight, not by count:
-
-
-
-Weight Principle. A version’s credence that its domain’s lineage history has a given property,
-
-conditional on its records, equals the weight of the domains whose lineage histories are compatible
-
-with those records and have that property, divided by the weight of all domains whose lineage
-
-histories are compatible with those records.
-
-
-
-The Weight Principle does for self-location within the tree what Lewis’s (1980) Principal Principle
-
-does for chance within a single history: it is a norm connecting chance to credence, adopted rather
-
-than derived from the dynamics. Three features favor weight over count. First, weight is defined for
-
-every admissible generative law, including instruments with countably infinite outcome sets
-
-(Definition Q4.1), for which proportions by count are undefined. Second, weight is conserved, so the
-
-weight of the domains in which a given event occurred is fixed when the event occurs and is retained

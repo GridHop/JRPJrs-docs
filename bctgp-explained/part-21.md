@@ -1,6 +1,58 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 73 (1,796 words)
+Part 21 of 74 (1,795 words)
+
+time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
+
+be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
+
+correspondence, not a definition.
+
+
+
+Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
+
+dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
+
+defined through any geometric or material quantity; it is the ontological ground from which causal
+
+structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
+
+regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
+
+generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
+
+remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
+
+representative of σ.
+
+
+
+Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
+
+fundamental in CTGP is:
+
+
+
+    Present at the pre-geometric level: generative ordering parameter σ; causal relation structure
+
+    C; minimal generative laws governing lawful succession.
+
+
+
+    Absent at the pre-geometric level: metric; manifold; coordinates; light cones; proper time;
+
+    stress-energy tensor; Einstein equations. These emerge later and belong to the emergent or
+
+    effective layers of the hierarchy.
+
+
+
+Effective Action Principle. The continuum action of CTGP —
+
+S(σ) = ∫_{M(σ)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x — is an effective low-energy action
+
+applicable only after emergent geometry has established classical spacetime as a valid continuum
 
 approximation. It is not claimed to represent the microscopic dynamics of the pre-geometric regime.
 
@@ -267,59 +319,3 @@ remain the extra structure. If quantum gravity is a causal set theory, generatio
 not physical (Proposition 17.13), branching must then be defined on label-independent events rather
 
 than on individual births. In canonical approaches, a physical clock field in each domain, such as
-
-Brown–Kuchař dust (Brown and Kuchař 1995), supplies σ. Experiments to test whether gravity can
-
-entangle masses (Bose et al. 2017; Marletto and Vedral 2017) remained at the proposal stage as of
-
-November 2026 (Tobar, Aspelmeyer, and Zych 2026), and a positive result would not by itself decide
-
-between unitary quantum gravity and gravitationally induced collapse.
-
-
-
-====================================================================================================
-
-PART III. Physical Realization and Empirical Standing
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-11. Admissible Generation Laws: A Consistency Analysis
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The generative present of §6 is fixed by geometry. A natural further hypothesis is that the rate at
-
-which σ advances depends on local physical conditions — in particular, that generation proceeds
-
-faster where matter is denser. Such a law would give the generation parameter physical content
-
-beyond geometry and could in principle imprint new cosmological signatures. This section shows that
-
-the hypothesis is untenable. The exact form of the law destroys the alignment of the present with
-
-matter (§§11.1–11.2); its stable soft completions force a uniform rate inside bound structures and
-
-suppress any cosmological effect far below observability (§11.3). Within the local, stable classes
-
-analyzed, the viable generation laws reduce to functions of σ alone (§6.11), and their residual
-
-caustic problem is resolved at Layer 2 by cosmological time (§11.4). Finally, no admissible law
-
-yields an intrinsic cosmological axis (§11.5). Within those classes, the results hold for general f
-
-and apply to every increasing density dependence, not only to particular choices.
-
-
-
-11.1 The Conformal Form of the Norm Condition
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-

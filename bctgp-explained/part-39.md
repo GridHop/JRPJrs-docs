@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 39 of 73 (1,791 words)
+Part 39 of 74 (1,779 words)
+
+bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
+
+
+
+Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
+
+4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
+
+states by R_A. □
+
+
+
+Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
+
+this preprint could be restated with the realized sequence of events in place of L. The difference
+
+between the two readings is not structural but concerns where the truthmakers for past-tense truths
+
+are located, and that is fixed by the background ontology of time.
+
+
+
+On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and
+
+they are the truthmakers for propositions about them; nothing in the present need do that work. A
+
+growing-block reading agrees that past flashes exist. CTGP denies both (C-a): past stages, and the
+
+events that occurred in them, do not exist. CTGP also accepts a truthmaker principle for past-tense
+
+truths: what is true about the past must be grounded in what exists, and on presentism only the
+
+present exists (Parts I–IV, §5.2.1). Not every presentist accepts such a principle; some reject
+
+unrestricted truthmaker requirements for past-tense truths altogether (Merricks 2007). The argument
+
+that follows is therefore conditional: given CTGP’s truthmaker principle, something present must
+
+make past-tense propositions true, and the options are limited.
+
+
+
+    (i) *Records.* Past-tense truths might be grounded in present physical traces. Proposition 4.12
+
+    rules this out within the model: the present physical state is reachable along every event
 
     sequence from a suitable initial state, so no function of the present physical state, and hence
 
@@ -335,43 +381,3 @@ contributes. Hence
         ‖(1 − Π) P_{abs} Ψ‖ / ‖P_{abs} Ψ‖ = √(1 − 1/N)
 
 
-
-for every Ψ ∈ H_{phys} with P_{abs} Ψ ≠ 0, which is about 0.894 for N = 5. Most of the collapsed
-
-state lies outside the physical space, so an absolute collapse operator does not carry physical
-
-states to physical states.
-
-
-
-The point generalizes within the perspective-neutral construction. If an operator X maps H_{phys}
-
-into itself, then for every Ψ ∈ H_{phys} we have Ψ = Π Ψ and X Ψ = Π X Ψ, so X agrees on H_{phys}
-
-with Π X Π, which is invariant. Hence, if every realized event is to carry a physical state to a
-
-physical state, as Definition 4.1 requires and as single-outcome realism needs when each event is to
-
-be a gauge-invariant fact, then each Kraus operator must act on physical states exactly as an
-
-invariant, relational operator does.
-
-
-
-Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
-
-Other formulations require only that an instrument be covariant as a whole, with the symmetry
-
-permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
-
-this kind. In such formulations the averaged channel can preserve the physical sector even though
-
-individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
-
-an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
-
-uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
-
-densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
-
-whether CSL must be so reformulated depends on the formulation and would require further argument.

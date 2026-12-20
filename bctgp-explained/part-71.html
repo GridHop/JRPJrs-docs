@@ -1,4 +1,39 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 71 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 71 of 73 · 1,799 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-71.md">Raw Markdown</a><a href="part-70.html">Previous part</a><a href="part-72.html">Next part</a></nav><main class="source"><div>res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 71 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 71 of 74 · 1,799 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-71.md">Raw Markdown</a><a href="part-70.html">Previous part</a><a href="part-72.html">Next part</a></nav><main class="source"><div># (a) one particle, position collapse, anharmonic potential; expected hbar^2/(8 m sig^2)</div>
+<div>mass, om, g4, sig = 1.7, 1.3, 0.2, 0.7</div>
+<div>for nc in (140, 180):</div>
+<div>    a = ladder(nc + 8)</div>
+<div>    Q = (a + a.T) / np.sqrt(2 * mass * om)</div>
+<div>    P = 1j * np.sqrt(mass * om / 2) * (a.T - a)</div>
+<div>    H = P @ P / (2 * mass) + 0.5 * mass * om**2 * Q @ Q + g4 * np.linalg.matrix_power(Q, 4)</div>
+<div>    H, Qt = H[:nc, :nc], Q[:nc, :nc]</div>
+<div>    e0, U0 = eigh(H)</div>
+<div>    rng = np.random.default_rng(31)</div>
+<div>    c = rng.normal(size=8) + 1j * rng.normal(size=8)</div>
+<div>    psi = np.zeros(nc, complex)</div>
+<div>    psi[:8] = c / np.linalg.norm(c)</div>
+<div>    dE = []</div>
+<div>    for vec in (U0[:, 0], psi):</div>
+<div>        rho = np.outer(vec, vec.conj())</div>
+<div>        dE.append(np.trace(dephase(rho, Qt, sig) @ H).real - np.trace(rho @ H).real)</div>
+<div>    print(&#x27;   (a) cutoff %d: ground %.12f, random %.12f; 1/(8 m sig^2) = %.12f&#x27;</div>
+<div>          % (nc, dE[0], dE[1], 1 / (8 * mass * sig**2)))</div>
+<div># (b) two coupled modes, A linear in (q, p), H quadratic: (|a|^2 + b.K.b)/(8 sig^2)</div>
+<div>nc, sig = 24, 0.8</div>
+<div>Kc = np.array([[1.3, -0.4], [-0.4, 0.9]])</div>
+<div>H2 = 0.5 * (p[0] @ p[0] + p[1] @ p[1])</div>
+<div>H2 = H2 + 0.5 * sum(Kc[i, j] * q[i] @ q[j] for i in range(2) for j in range(2))</div>
+<div>av, bv = np.array([0.6, -0.3]), np.array([0.2, 0.5])</div>
+<div>A = av[0] * q[0] + av[1] * q[1] + bv[0] * p[0] + bv[1] * p[1]</div>
+<div>rng = np.random.default_rng(32)</div>
+<div>psi = np.zeros(nc * nc, complex)</div>
+<div>for n1 in range(3):</div>
+<div>    for n2 in range(3):</div>
+<div>        psi[n1 * nc + n2] = rng.normal() + 1j * rng.normal()</div>
+<div>psi /= np.linalg.norm(psi)</div>
+<div>vac = np.zeros(nc * nc)</div>
+<div>vac[0] = 1</div>
+<div>pred = (av @ av + bv @ Kc @ bv) / (8 * sig**2)</div>
+<div>res = [np.trace(dephase(np.outer(v, v.conj()), A, sig) @ H2).real - (v.conj() @ H2 @ v).real</div>
 <div>       for v in (vac, psi)]</div>
 <div>print(&#x27;   (b) two modes: vacuum %.12f, random %.12f; predicted %.12f&#x27; % (*res, pred))</div>
 <div># (c) lattice field in 1+1 dimensions: canonical double commutator vs Fourier formula</div>
@@ -216,36 +251,4 @@
 <div>    cu, cw = realize(E)</div>
 <div>    eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(3)]</div>
 <div>    Sig = 0.5 * np.outer(cu, cu) + 0.5 * np.outer(cw, cw)</div>
-<div>    sg = np.array([0.8, 0.9, 1.0])</div>
-<div>    for s in rng.normal(size=(4, 3)):</div>
-<div>        def ms(m, w_, s=s):</div>
-<div>            dd, mm = w_[:, None] - w_[None, :], (w_[:, None] + w_[None, :]) / 2</div>
-<div>            return np.exp(-dd**2 / (8 * sg[m]**2) + 1j * s[m] * mm - s[m]**2 * sg[m]**2 / 2)</div>
-<div>        for o in orders:</div>
-<div>            closed = np.exp(-0.5 * s @ cov_closed(list(o), E, Sig, sg) @ s)</div>
-<div>            cf_dev = max(cf_dev, abs(run_order(o, eigs, ms) - closed))</div>
-<div>    laws = [binned_law(o, eigs, sg, 3) for o in orders]</div>
-<div>    norm_dev = max(norm_dev, max(abs(l.sum() - 1) for l in laws))</div>
-<div>    ord_dev = max(ord_dev, max(np.abs(l - laws[0]).max() for l in laws))</div>
-<div>print(&#x27;   (d) 4 three-collapse configurations, one-mode realization, Fock cutoff %d:&#x27; % ncut)</div>
-<div>print(&#x27;       characteristic function, direct vs closed form: max dev %.1e&#x27; % cf_dev)</div>
-<div>print(&#x27;       64-cell binned history laws: max difference between linear extensions %.1e,&#x27;</div>
-<div>      % ord_dev)</div>
-<div>print(&#x27;       normalization error %.1e&#x27; % norm_dev)</div>
-<div>pts = np.array([[0.3, 0.1], [0.55, 0.25]])               # two overlapping diamonds</div>
-<div>R, E = geometry(pts, dl, scale)</div>
-<div>cu, cw = realize(E)</div>
-<div>eigs = [eigh(cu[i] * qo + cw[i] * po) for i in range(2)]</div>
-<div>sg = np.array([0.8, 0.9])</div>
-<div>rho = np.zeros((ncut, ncut), complex)</div>
-<div>rho[0, 0] = 1</div>
-<div>A2 = cu[1] * qo + cw[1] * po</div>
-<div>rho1 = dephase(rho, cu[0] * qo + cw[0] * po, sg[0])</div>
-<div>var_after = (np.trace(rho1 @ A2 @ A2) - np.trace(rho1 @ A2)**2).real</div>
-<div>var_alone = (np.trace(rho @ A2 @ A2) - np.trace(rho @ A2)**2).real</div>
-<div>print(&#x27;   (e) overlapping pair, E(h1, h2) = %.6f:&#x27; % E[0, 1])</div>
-<div>print(&#x27;       increase of Var(y2) caused by collapse 1: %.10f; E^2/(4 sigma1^2) = %.10f&#x27;</div>
-<div>      % (var_after - var_alone, E[0, 1]**2 / (4 * sg[0]**2)))</div>
-<div>l12, l21 = binned_law((0, 1), eigs, sg, 2), binned_law((1, 0), eigs, sg, 2)</div>
-<div>print(&#x27;       binned joint laws for the two orders: total-variation distance %.4f&#x27;</div>
-<div>      % (0.5 * np.abs(l12 - l21).sum()))</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-71.md">Raw Markdown</a><a href="part-70.html">Previous part</a><a href="part-72.html">Next part</a></nav></body></html>
+<div>    sg = np.array([0.8, 0.9, 1.0])</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-71.md">Raw Markdown</a><a href="part-70.html">Previous part</a><a href="part-72.html">Next part</a></nav></body></html>

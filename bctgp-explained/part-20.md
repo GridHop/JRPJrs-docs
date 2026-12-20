@@ -1,6 +1,52 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 20 of 73 (1,798 words)
+Part 20 of 74 (1,799 words)
+
+local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
+
+emergent continuum representative of a more primitive causal growth ordering rather than as a
+
+globally valid classical scalar (Proposition 17.18).
+
+
+
+Corollary: CTGP entails a unique factual past within each branch domain. M(σ, b) contains exactly
+
+one realized causal history (Proposition 17.26). Any quantum interpretation incompatible with this
+
+consequence — including any on which the past of a single domain contains more than one realized
+
+outcome of the same measurement — falls outside CTGP’s scope regardless of its empirical status.
+
+
+
+10.2 Pre-Classical Regime and Emergent Effective Laws
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
+
+The earliest regime of the universe is governed by the minimal generative structure described in
+
+Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
+
+smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
+
+may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
+
+coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
+
+generative structure, not as a law that held unmodified from the initial singularity. This alignment
+
+places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
+
+emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
+
+without committing CTGP to any one of them.
+
+
 
 The following table formalizes the domain of validity for each ontological level and its associated
 
@@ -311,55 +357,3 @@ Proper-Time Qualification. Proper time presupposes a metric and is therefore not
 concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
 
 cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
-
-time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
-
-be inconsistent with CTGP’s pre-geometric ontology. The proper-time interpretation is an emergent
-
-correspondence, not a definition.
-
-
-
-Regime-Dependent Representation Principle. The relationship between σ and geometry is regime-
-
-dependent and must be stated precisely. In the pre-geometric regime, σ is primitive and is not
-
-defined through any geometric or material quantity; it is the ontological ground from which causal
-
-structure, geometry, and eventually matter-energy descriptions emerge. In the emergent geometric
-
-regime, σ is represented by cosmological time and its relabelings, satisfying ∇_μσ ∇^μσ = −f(σ). The
-
-generation law may depend on σ but not on local matter content (§§6.11, 11). The logical order
-
-remains: σ (primitive) → causal structure → emergent geometry → cosmological time as the continuum
-
-representative of σ.
-
-
-
-Pre-Geometric Minimal Ontology. Before classical geometry emerges, the complete inventory of what is
-
-fundamental in CTGP is:
-
-
-
-    Present at the pre-geometric level: generative ordering parameter σ; causal relation structure
-
-    C; minimal generative laws governing lawful succession.
-
-
-
-    Absent at the pre-geometric level: metric; manifold; coordinates; light cones; proper time;
-
-    stress-energy tensor; Einstein equations. These emerge later and belong to the emergent or
-
-    effective layers of the hierarchy.
-
-
-
-Effective Action Principle. The continuum action of CTGP —
-
-S(σ) = ∫_{M(σ)} √(−g) [L_{GR} + λ(∇_μσ ∇^μσ + f(σ))] d⁴x — is an effective low-energy action
-
-applicable only after emergent geometry has established classical spacetime as a valid continuum

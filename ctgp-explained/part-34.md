@@ -1,6 +1,70 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 34 of 67 (1,800 words)
+Part 34 of 67 (1,786 words)
+
+Two qualifications fix the scope of this conclusion. First, it holds within the chosen framework.
+
+Other formulations require only that an instrument be covariant as a whole, with the symmetry
+
+permuting its Kraus operators; standard GRW, whose collapse centers are absolute positions, is of
+
+this kind. In such formulations the averaged channel can preserve the physical sector even though
+
+individual updates do not, and an account is then owed of what gauge-invariant fact an outcome with
+
+an absolute label records in a closed universe. Second, the CSL equation cited by Parts I–IV (§10.1)
+
+uses smeared mass-density operators A(x) at absolute positions x. Reformulating CSL in terms of mass
+
+densities relative to material frames is a natural route for CTGP’s collapse option (Q2), but
+
+whether CSL must be so reformulated depends on the formulation and would require further argument.
+
+What the present construction establishes is sufficiency: invariant relational collapse operators
+
+provide an explicit, verified realization of QRF-compatible single-outcome dynamics. The equivalence
+
+proved above concerns the action of an operator on physical states; it does not show that every
+
+physically acceptable collapse theory must use the particular relational flash ontology of §7.2,
+
+which is one realization among others.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q8. The Criteria in the Model, With Numerical Checks
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Q8.1 Generative Law and Single Outcome
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+With the law of §7, one stage-to-stage transition samples exactly one event k ∈ 𝒦 with probability
+
+‖F_k W Ψ_σ‖² and updates the state. The realized history is a single sequence of events. Unrealized
+
+sequences are not facts: they have kernel probabilities before the transition and no Had-properties
+
+afterward. This is single-outcome realism (C-d) at the level of the primitive ontology. Macroscopic
+
+outcomes would be patterns of many flashes, as in Bell’s flash ontology; in a three-particle model,
+
+each flash is already an event.
+
+
+
+Q8.2 Weak Non-Supervenience in the Sharp Regime
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 Proposition 8.1 (Two histories, one present). Take the sharp limit s → 0 and set J = 0, so that
 
@@ -285,59 +349,3 @@ every finite sequence of (hit time, event) pairs, and along every trajectory the
 
 
 Proof. (i) In finite dimension, with bounded H and state-independent Poisson hit times, the
-
-construction is explicit: a Poisson process of finite rate has almost surely finitely many points in
-
-any bounded interval, and between them the state follows a fixed unitary flow. (ii) H and every J_k
-
-are invariant, so exp(−iHt) and the normalized jumps map H_{phys} to itself. (iii) The Lindblad form
-
-follows from averaging the jump process, which is standard; the term −Λρ is −(1/2){Σ_k J_k† J_k, ρ}
-
-with Σ_k J_k† J_k = Λ · 1. Invariance of H and J_k implies that the generator commutes with
-
-conjugation by U_h, so density operators supported on H_{phys} remain so. (iv) By Lemma 3.7,
-
-‖J^A_k exp(−iH^A t) R_A Ψ‖ = ‖J_k exp(−iHt) Ψ‖ and likewise for frame B; hit times do not depend on
-
-the state; so the joint law of (hit time, event) sequences is the same in every frame, and induction
-
-over hits gives the state relation, as in Theorem 5.12. □
-
-
-
-Q9.3 Continuous-Time Histories as Marked Point Processes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-In continuous time a history consists of event labels together with their times, and the truth
-
-profile contains a continuum of state propositions. Both must be defined explicitly.
-
-
-
-Definition 9.3 (Records and their law). Fix Ψ_0 ∈ H_{phys} and t > 0. A record on [0, t] is a finite
-
-sequence ω = ((t_1, k_1), …, (t_m, k_m)) with m ≥ 0, 0 < t_1 < ⋯ < t_m ≤ t, and k_j ∈ 𝒦. The record
-
-space Ω_t is the disjoint union over m of the sets of such sequences, equipped with the reference
-
-measure given by Lebesgue measure on ordered m-tuples of times and counting measure on labels. Along
-
-ω, the state at time s ∈ [0, t] is the normalized vector
-
-
-
-        Ψ_s(ω) ∝ e^{−iH(s − t_j)} J_{k_j} e^{−iH(t_j − t_{j−1})} ⋯ J_{k_1} e^{−iH t_1} Ψ_0
-
-
-
-        for t_j ≤ s < t_{j+1},
-
-
-
-with t_0 = 0 and t_{m+1} = ∞, so that the state is right-continuous at each jump.
-
-

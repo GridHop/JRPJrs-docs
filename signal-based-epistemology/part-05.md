@@ -1,8 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 05 of 17 (1,789 words)
-
-much of it before a given signal arrives (Desimone & Duncan, 1995). In a newborn, whose goals and
+Part 05 of 18 (1,785 words)
 
 learned significance are still minimal, this weighting comes mostly from built-in biases and bodily
 
@@ -323,3 +321,5 @@ corresponds to anything outside the system.
 Because pattern processing and pattern matching do not require awareness, what reaches awareness has
 
 usually already been interpreted, and so it seems to arrive complete. A spoken sentence seems simply
+
+to be heard, already meaningful, rather than assembled; the assembling took place below awareness.

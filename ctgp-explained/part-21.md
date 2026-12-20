@@ -1,6 +1,62 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 21 of 67 (1,798 words)
+Part 21 of 67 (1,796 words)
+
+§12.3. Whether particular quantum final-state proposals admit an adequate forward-generative account
+
+across admissible interventions requires separate analysis.
+
+
+
+A requirement that quantum gravity involve indefinite causal order at the level of spacetime itself
+
+would similarly bear on CTGP’s definite primitive ordering (§6.4). By contrast, resolution of black-
+
+hole evaporation through ordinary initial-value dynamics would count as a survived risk.
+
+
+
+12.3 Refuting Observations and Preferred-Frame Tests
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Two kinds of observation would count directly against the ontology: a confirmed physically realized
+
+closed timelike curve, and a retrocausal dependence in the interventionist sense,
+
+P(O_t | do(F_{t+Δ})) ≠ P(O_t) that cannot be reduced to correlations from common causes or to post-
+
+selection in the analysis of data, and cannot be eliminated by an empirically equivalent formulation
+
+without retrocausation. Time-symmetric descriptions and correlations with later variables do not
+
+meet this standard. Either would contradict the requirement that each present be generated from its
+
+past alone (§9.4.2; §13). No maintained physical connection between the present and a past or future
+
+moment has ever been observed; phenomena that suggest one — entanglement between photons that never
+
+coexisted, delayed-choice erasure, violations of temporal Leggett–Garg inequalities — establish
+
+correlations among present records, not persisting links across time.
+
+
+
+Other observations would change the cost of holding the ontology without deciding it. A physically
+
+preferred global foliation, whether detected as preferred-frame effects or required by an
+
+empirically successful theory of quantum gravity, would remove the principal relativistic objection
+
+to presentism, though an eternalist may accept such a foliation too. Conversely, Lorentz invariance
+
+confirmed to ever deeper levels raises the cost without refuting the view.
+
+
+
+CTGP inherits the local phenomenology of general relativity: the cosmological frame has no effect on
 
 local physics. Because the generative present is defined by cosmological time and introduces no new
 
@@ -309,49 +365,3 @@ a present consisting of a single point.
 
 
 Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
-
-invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
-
-not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
-
-accordingly does not derive the present from the symmetries of special relativity. It takes the
-
-present from the actual matter-filled solution of general relativity, whose cosmological time is
-
-regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
-
-whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
-
-model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
-
-construction selects nothing, is an idealization of those spacetimes rather than a model of the
-
-universe as a whole. That it depends on the actual solution rather than on the laws is the first of
-
-the costs acknowledged in §16.
-
-
-
-Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
-
-depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
-
-Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
-
-earlier. The present state therefore seems insufficient without the past.
-
-
-
-Reply: The history such systems depend on is carried by present physical variables, here the
-
-ferromagnet’s present magnetization, which is a spatially extended present state. Generation
-
-requires only that whatever a system’s dynamics depend on be instantiated now, not that the system
-
-lack a history. A law with irreducible dependence on earlier states, one whose past dependence no
-
-present variable could carry, would indeed conflict with CTGP as sharply as future dependence would;
-
-hysteresis and other familiar memory effects are not of that kind.
-
-

@@ -2,6 +2,30 @@
 
 Part 05 of 67 (1,788 words)
 
+geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
+
+beyond what is already present in standard cosmology.
+
+
+
+Terminology. Throughout this framework, the matter frame denotes the local rest frame of the
+
+cosmological matter distribution: u^μ is the unit timelike eigenvector of T_{μν}, and
+
+ρ_c := T_{μν} u^μ u^ν is the energy density measured in that frame. The matter-frame congruence is
+
+the family of worldlines tangent to u^μ. In FLRW and in single-stream regions it coincides with the
+
+maximizing geodesics that define cosmological time (§6.3). It is not used to define co-presence, and
+
+no postulate requires a physical system to belong to it in order to occupy a generative stage. The
+
+distinction is developed in §9.4.1. Throughout, “frame” means a reference frame: a standard relative
+
+to which events are described, such as an observer’s rest frame, the matter frame, or the CMB frame.
+
+A frame is not a slice of time, and the level sets of cosmological time are not frames in the sense
+
 of a film’s frames, separated by gaps. Where film frames are mentioned (§1, §3.2, §4.2, §4.5), it is
 
 only to contrast them with CTGP’s continuous, gapless generation.
@@ -126,15 +150,15 @@ involved still exist. The past as such does not exist and never did: each earlie
 
 but none existed as past. The past, then, is what the term “the past” refers to, not the term or
 
-concept itself. The term and the concept it expresses exist as abstractions that let language refer
+concept itself. The term exists in its spoken, written, and neural instances, and the concept it
 
-to what was the case; what they refer to does not exist, yet it is factual. The currently existing
+expresses is an abstraction that people use to refer to what was the case; what they refer to does
 
-universe has that past, without the earlier states themselves needing to coexist with it, and its
+not exist, yet it is factual. The currently existing universe has that past, without the earlier
 
-past-tensed properties, set out below, make truths about the past true whether or not any record of
+states themselves needing to coexist with it, and its past-tensed properties, set out below, make
 
-them remains.
+truths about the past true whether or not any record of them remains.
 
 
 
@@ -172,21 +196,23 @@ whether the systems involved currently exist. The future as such does not exist 
 
 present to be will exist once generated, but none will exist as future. The future, then, is what
 
-the term “the future” refers to, not the term or concept itself. The term and the concept it
+the term “the future” refers to, not the term or concept itself. The term exists in its spoken,
 
-expresses exist as abstractions that let language refer to what will be the case; what they refer to
+written, and neural instances, and the concept it expresses is an abstraction that people use to
 
-is not yet generated and so does not exist, and, unlike the past, it is not yet factual, since the
+refer to what will be the case; what they refer to is not yet generated and so does not exist, and,
 
-currently existing universe has no future-tensed properties to make statements about later presents
+unlike the past, it is not yet factual, since the currently existing universe has no future-tensed
 
-true or false. What is settled now is present: the present state and the law fix which continuations
+properties to make statements about later presents true or false. What is settled now is present:
 
-are possible and how probable each is, and plans, predictions, and expectations are present states.
+the present state and the law fix which continuations are possible and how probable each is, and
 
-Where the law admits more than one continuation, which one will be generated is not merely unknown
+plans, predictions, and expectations are present states. Where the law admits more than one
 
-but not yet settled; where it admits only one, that continuation still does not yet exist.
+continuation, which one will be generated is not merely unknown but not yet settled; where it admits
+
+only one, that continuation still does not yet exist.
 
 
 
@@ -255,29 +281,3 @@ This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the form
 the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
 
 semantics of tense can be applied. The ground is the present, and the history is its representation.
-
-CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
-
-a growing block, and it does not leave past truths ungrounded. The formal semantics
-
-(Definition 17.20) indexes earlier stages in the metalanguage; a clause such as “W_{σ′} ⊨ φ” is read
-
-as tensed — φ was the case at σ′ — and carries no commitment to existing past stages.
-
-
-
-The cost should be stated. Past-tensed properties do not supervene on the present’s categorical
-
-physical configuration, since two present states could agree in every categorical respect while
-
-differing in their pasts. This is the familiar objection that Lucretian properties “cheat”
-
-(Sider 2001). CTGP accepts this cost as the formal counterpart of a claim it makes on independent
-
-grounds: records are evidence rather than grounds, and truths about the past outrun what is encoded.
-
-If past truths supervened on present categorical structure, then losing a record would change what
-
-happened, and CTGP denies that (Proposition 17.22). This cost also bears on the explanatory-economy
-
-argument of §3.4: the economy claimed there is unification of the arrows of time under one

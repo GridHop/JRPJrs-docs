@@ -1,6 +1,50 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 67 (1,797 words)
+Part 26 of 67 (1,795 words)
+
+U ∈ C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound
+
+‖U − U^{(a)}‖_{H^{s−1}(V′_a)} ≤ C_T ‖overlap mismatch‖_{H^{s−1}(V_1 ∩ V_2)} on each subpatch V′_a ⋐
+
+V_a. Under this assumption the gluing claim reduces to a standard PDE construction: local CTGP
+
+foliations may be patched only through overlap data first reconciled at the level of the Einstein
+
+constraint equations, after which the hyperbolic dynamics apply to the corrected blended data. □
+
+
+
+Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
+
+spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
+
+ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
+
+Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
+
+(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
+
+satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
+
+on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
+
+not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. If, in
+
+addition, each ℒ_x is linear and generates completely positive, trace-preserving propagators, no
+
+superluminal signaling is introduced. CTGP requires only collapse densities built from local
+
+commuting field polynomials or smeared number/energy densities with spacelike-separated supports
+
+commuting in the AQFT sense; this admissible class satisfies the conditions above, making
+
+hypersurface-path independence a conditional theorem rather than an assumed property. □
+
+
+
+Theorem 17.17 (Continuum Limit of Local CP Dynamics). Let ℒ^{(n)} be a sequence of Lindblad
+
+generators built from bounded truncations L_α^{(n)} of a local operator family L_α with UV cutoff
 
 Λ_n → ∞. Assume: (1) L_α^{(n)} → L_α strongly on a common dense domain D; (2)
 
@@ -281,61 +325,3 @@ events and a Lucretian truth profile. We establish a frame-independent determina
 characterize when different frame descriptions identify the same complete physical state and
 
 realized history, and prove covariance of the generative law and its history probabilities. We
-
-distinguish physical-state identity, historical identity, and observational indistinguishability,
-
-and show that the present quantum state need not determine the complete past. The construction
-
-demonstrates the joint mathematical consistency of these commitments without deriving their
-
-ontological interpretation or establishing physical adequacy.
-
-
-
-We then formulate a compatibility program for relativistic quantum field theory, quantum clocks, and
-
-quantum gravity. For specified causally local instruments, we establish conditions for foliation-
-
-independent outcome histories and operational no-signaling. Free-field detector and Gaussian-
-
-collapse constructions identify both sufficient conditions for causal admissibility and obstructions
-
-to extending them to arbitrary local operations and to covariantly located collapses. We calculate
-
-the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
-
-guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
-
-structure.
-
-
-
-To distinguish formal collapse prescriptions from physical implementations, we compare center-time
-
-ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
-
-yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
-
-orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
-
-records even in spatially infinite universes. Interfering collapse regions, however, produce
-
-different joint outcome laws, showing that this local coupling does not in general reproduce a
-
-prescribed collapse ordering. Definite pointer readings require an explicit single-outcome
-
-postulate, and infinite-volume generation of the physical state remains open. We also give clock-
-
-neutral descriptions of late-record instruments for two ideal clocks and exhibit interference
-
-between alternative clock-dependent interaction orders.
-
-
-
-These results establish a concrete mathematical compatibility framework, not a completed
-
-relativistic theory or an empirical confirmation of CTGP. They separate frame-dependent descriptions
-
-from the identity of realized events, identify which features of single-outcome dynamics survive
-
-changes of reference frame and foliation, and isolate the additional physical requirements for

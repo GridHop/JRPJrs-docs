@@ -1,6 +1,42 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 19 of 73 (1,792 words)
+Part 19 of 74 (1,793 words)
+
+overlapping foliation patches can be glued consistently wherever the constraint data on the overlaps
+
+can be reconciled; patch inconsistencies are therefore diagnosable and resolvable by standard
+
+constraint-solving methods (Theorem 17.15). For Option (3), the relevant physical fact is that the
+
+spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universes — are not consistent
+
+with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
+
+black holes formed by collapse develop apparent horizons whose exterior regions remain globally
+
+hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
+
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
+
+cosmological time; later level sets do not meet them, which is why those level sets are future
+
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
+
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
+
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
+
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
+
+globally hyperbolic development of generic initial data is expected to admit no extension whose
+
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
+
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
+
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
+
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
 
 beyond the inner horizon is physically realized, although it does not by itself establish that no
 
@@ -315,49 +351,3 @@ semigroups under trace-norm convergence assumptions (Theorem 17.17). On the clas
 CTGP-induced correction terms are required to be perturbatively small relative to the
 
 Einstein–matter principal part, so that ADM constraint violation remains O(ε) in Sobolev norm on
-
-local existence intervals (Theorem 17.14). In strong-curvature regimes, CTGP treats smooth σ as an
-
-emergent continuum representative of a more primitive causal growth ordering rather than as a
-
-globally valid classical scalar (Proposition 17.18).
-
-
-
-Corollary: CTGP entails a unique factual past within each branch domain. M(σ, b) contains exactly
-
-one realized causal history (Proposition 17.26). Any quantum interpretation incompatible with this
-
-consequence — including any on which the past of a single domain contains more than one realized
-
-outcome of the same measurement — falls outside CTGP’s scope regardless of its empirical status.
-
-
-
-10.2 Pre-Classical Regime and Emergent Effective Laws
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not posit an absence of law at any stage of cosmic history, including the Planck epoch.
-
-The earliest regime of the universe is governed by the minimal generative structure described in
-
-Postulate 5: the σ-field constraint and its associated causal ordering. Classical spacetime — as a
-
-smooth Lorentzian manifold — may not yet exist during this epoch. Light cones and metric structure
-
-may be only approximate or emergent quantities, becoming valid only after sufficient decoherence and
-
-coarse-graining. GR is therefore best interpreted as the low-energy effective limit of CTGP’s deeper
-
-generative structure, not as a law that held unmodified from the initial singularity. This alignment
-
-places CTGP within the broader class of quantum-gravity programs that treat classical spacetime as
-
-emergent — including causal set theory, loop quantum gravity, and emergent spacetime approaches —
-
-without committing CTGP to any one of them.
-
-

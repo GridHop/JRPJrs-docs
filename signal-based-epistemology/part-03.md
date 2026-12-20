@@ -1,8 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 03 of 17 (1,792 words)
-
-An accurate account of what one knows therefore distinguishes what one has confirmed from what one
+Part 03 of 18 (1,800 words)
 
 has been told, what one has inferred, and what one relies on, and keeps each within the scope of the
 
@@ -711,5 +709,17 @@ These include:
 
 
 • Footprints, wear patterns, and physical deformations
+
+
+
+• Thermal residues (e.g., heat left on a surface)
+
+
+
+• Chemical traces (e.g., scent trails, molecular residue)
+
+
+
+• Radiation relics (e.g., cosmic background radiation)
 
 

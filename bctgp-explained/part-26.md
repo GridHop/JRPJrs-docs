@@ -1,6 +1,50 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 26 of 73 (1,800 words)
+Part 26 of 74 (1,791 words)
+
+static manifold is accompanied by experience; CTGP supplies the architecture — active present-edge
+
+processes, causal continuity, classicalization — within which that question can be posed
+
+(Appendix D).
+
+
+
+Objection O9 (Point presentism): In special relativity the only frame-independent candidate for an
+
+event’s present is the event itself (Stein 1991). A relativistic presentism therefore collapses into
+
+a present consisting of a single point.
+
+
+
+Reply: The objection is correct about special relativity, and CTGP does not dispute it. The
+
+invariant structure of Minkowski spacetime supplies no global present, and its cosmological time is
+
+not even regular, since every event has past-directed timelike curves of unbounded length. CTGP
+
+accordingly does not derive the present from the symmetries of special relativity. It takes the
+
+present from the actual matter-filled solution of general relativity, whose cosmological time is
+
+regular and whose level sets are spatially extended future Cauchy surfaces (§6). The present is a
+
+whole slice of the universe, not a point. This is a restriction to the relativistic spacetimes that
+
+model the actual universe, not a retreat to non-relativistic ones. Minkowski spacetime, in which the
+
+construction selects nothing, is an idealization of those spacetimes rather than a model of the
+
+universe as a whole. That it depends on the actual solution rather than on the laws is the first of
+
+the costs acknowledged in §16.
+
+
+
+Objection O10 (History-dependent dynamics): Some systems respond to present conditions in ways that
+
+depend on their history. In magnetic hysteresis, described by the Stoner–Wohlfarth model (Stoner and
 
 Wohlfarth 1948), a ferromagnet’s response to an applied field depends on how the field varied
 
@@ -261,49 +305,3 @@ configuration, one subset of which functions as a causal record. On CTGP’s rea
 physical instance of Postulate 4 rather than an analogy to it, although, as with every record in
 
 this section, the same facts are equally available on a block reading. Within the CTGP framework,
-
-this signal is therefore not merely a probe of distant structure; it is a present-day physical
-
-encoding of the universe’s own generative history, tying the framework’s ontology, its treatment of
-
-the past, and the signal-based structure of causal records together in a particularly coherent way.
-
-
-
-Temporal layering: the observed frequency of the 21 cm line is redshifted
-
-(ν_{obs} = ν_{rest}/(1 + z)). A radio telescope observing across a continuous band (for example
-
-50–200 MHz) is not observing different spatial locations but present radiation carrying information
-
-about different stages represented in M(σ): lower frequencies correspond to higher z, and hence to
-
-earlier stages Σ_σ. Whereas the CMB is a single two-dimensional surface (z ≈ 1100), 21 cm tomography
-
-can in principle reconstruct the neutral hydrogen distribution across the generated history from
-
-z ≈ 0 to z ≈ 200, providing a spatially resolved causal archive of how baryonic matter developed
-
-under gravitational collapse.
-
-
-
-14.2 Gravitational Waves as Records of Causal Events
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Gravitational waves propagate at the speed of light through spacetime curvature, carrying
-
-information about the dynamics of their source events: binary mergers, core-collapse supernovae,
-
-inflation-era phase transitions, and potentially the causal growth process of the early universe
-
-itself. Detected gravitational wave signals from binary black hole and neutron star mergers are
-
-present field configurations carrying information about events billions of years earlier. Within
-
-CTGP, a gravitational wave signal detected on the present hypersurface is the causal encoding of a
-
-merger event that occurred at an earlier stage represented in M(σ) — a record of causal activity

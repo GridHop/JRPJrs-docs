@@ -1,6 +1,72 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 59 of 67 (1,785 words)
+Part 59 of 67 (1,787 words)
+
+the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
+
+nature of a process’s physical unfolding, including its causal continuity, may be relevant to
+
+whether it is associated with experience.
+
+
+
+D.9 Process Continuity vs. Experienced Continuity
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+This section contrasts process continuity with experienced continuity. A thought experiment in which
+
+a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
+
+guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
+
+arise from representational mechanisms even when physical becoming is intermittent.
+
+
+
+CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
+
+present edge Σ_σ—may be required for processes to be associated with experience. This argument does
+
+not prove that paused systems lack experience; rather, it underscores the open question of how the
+
+continuity of physical processes relates to phenomenal experience.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
+
+----------------------------------------------------------------------------------------------------
+
+
+
+SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
+
+Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
+
+is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
+
+block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
+
+law be generable from the present (§12.2). The role of the supernova here is narrower and still
+
+worth filling: it shows that CTGP’s account of how the past is known — never by retrieval, only
+
+through inheritance — is concretely instantiated in a case where the reconstruction is unusually
+
+clean.
+
+
+
+E.1 Distant Is Not the Same as Spacelike
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 This distinction is stated first, because every confusion about the case descends from conflating
 
@@ -305,53 +371,3 @@ The concurrency claim has specific content. Earth had existed for roughly 4.54 b
 then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
 
 the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
-
-lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
-
-hominins. Earth’s own stage also left its own causal records — ice cores, sediments, and the genomes
-
-still being carried forward — so its reality is independently attested, not inferred from the
-
-supernova.
-
-
-
-This follows from Postulate 1 together with the reality of the event. It does not require the
-
-supernova’s light, and it is not something the light could have established.
-
-
-
-E.5.2 Which Earth-Stage It Was Requires the Foliation
-
-
-
-What the evidence alone underdetermines is the pairing. We reach the collapse along our past light
-
-cone; we reach Earth 168,000 years ago through terrestrial records; we never reach the two as a
-
-pair, because that pairing is spacelike and exchanges nothing. The pairing is produced by a
-
-subtraction, and the subtraction requires a slicing.
-
-
-
-The sensitivity is substantial. To first order, Δt′ ≈ vx/c², and x here is 168,000 light-years, so
-
-an observer coasting through Earth at 0.5c assigns the collapse to an Earth-moment displaced by
-
-roughly 84,000 years from ours (about 97,000 years once the Lorentz factor is included). The photons
-
-and the light cone are the same; the answer differs. Such an observer does not claim that Earth was
-
-nonexistent: the observer affirms concurrency and disputes individuation, which is exactly the
-
-division drawn above.
-
-
-
-CTGP supplies what fixes the pairing, and supplies it from §6.1 rather than from the supernova:
-
-cosmological time fixes which stages are co-present, and in our universe it approximately coincides
-
-with the CMB rest frame and is realized along the comoving matter worldlines (§9.3.1). The supernova

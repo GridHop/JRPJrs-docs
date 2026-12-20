@@ -1,6 +1,54 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 35 of 73 (1,787 words)
+Part 35 of 74 (1,789 words)
+
+frame A and all other subsystems. This is the familiar QRF effect: a frame-A product state can be a
+
+frame-B entangled state (§6.3).
+
+
+
+Q3.3 Invariant Operators and Their Frame Forms
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+An operator O on H_{kin} is invariant if U_h O = O U_h for all h. Invariant operators map H_{phys}
+
+to itself.
+
+
+
+Definition 3.6 (Frame form). The frame-A form of an invariant operator O is
+
+O^A = R_A O|_{H_{phys}} R_A^{−1}, an operator on H_A.
+
+
+
+Lemma 3.7 (Intertwining). For every invariant O and all frames A, B: V_{A→B} O^A V_{A→B}^{−1} = O^B.
+
+Moreover, for every Ψ ∈ H_{phys}, ‖O Ψ‖ = ‖O^A R_A Ψ‖ and ⟨Ψ, O Ψ⟩ = ⟨R_A Ψ, O^A R_A Ψ⟩.
+
+
+
+Proof. V_{A→B} O^A V_{A→B}^{−1} = R_B R_A^{−1} R_A O R_A^{−1} R_A R_B^{−1} = R_B O R_B^{−1} = O^B.
+
+The second statement holds because R_A is unitary and O^A R_A = R_A O on H_{phys}. □
+
+
+
+Remark 3.8 (Every frame-A operator is a frame form). Because R_A is unitary, every operator X on H_A
+
+is the frame-A form of an invariant operator, namely R_A^{−1} X R_A on H_{phys} extended by zero on
+
+the orthogonal complement of H_{phys}. (This operator commutes with every U_h because U_h acts as
+
+the identity on H_{phys} and preserves its complement.) The invariance requirement therefore does
+
+not restrict what a single frame can say. It restricts the relation between what different frames
+
+say: if frame A uses X, frame B must use V_{A→B} X V_{A→B}^{−1}, not an operator that merely looks
 
 the same in B’s coordinates. Section 5.3 turns this into the validity condition for frame-relative
 
@@ -315,47 +363,3 @@ profile. The actual history through the present, where that phrase is needed, ad
 existing state to its past; it does not mean that the present has already become past. An admissible
 
 history, by contrast, is a mathematical object: a possible sequence of events permitted by the law,
-
-an element of the probability space defined below. The set of admissible histories lists the
-
-alternatives the law permits. It does not represent alternative histories that exist side by side,
-
-and a probability measure on future trajectories describes possible continuations of the present,
-
-not an existing future.
-
-
-
-Within CTGP no state or event exists as future. Each state first exists as the present, and each
-
-realized transition becomes part of the actual past only after it has occurred. The actual past is
-
-therefore not a completed structure containing future events: it grows as successive presents are
-
-generated, without revision of what has occurred. What has occurred cannot later become something
-
-else (C-b), although records, memories, and evidence about it can change, which is the distinction
-
-between truth and recoverability (C-i). In each branch domain only one history is ever realized. At
-
-each stage its actual past consists exclusively of events that have already occurred, and the other
-
-admissible histories are either possibilities represented by the law or, under Postulate 6, the
-
-pasts of other branch domains; none is an additional existing history. When the text speaks of a
-
-complete history, completeness is relative to a specified finite stage, or to a trajectory used in
-
-probabilistic analysis; it never means that the future has occurred or exists tenselessly.
-
-
-
-Definition 4.7 (Admissible histories and complete states). Fix the law and the initial state
-
-Ψ_{σ_0}. Let
-
-
-
-        ℋ_n = { ω ∈ 𝒦^n : Pr(ω | Ψ_{σ_0}) > 0 }
-
-

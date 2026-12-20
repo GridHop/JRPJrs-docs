@@ -1,4 +1,33 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 67 · 1,789 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a><a href="part-64.html">Next part</a></nav><main class="source"><div>the program, so that each can be rerun and audited independently of Appendix B. As there, the checks</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 63 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 63 of 67 · 1,800 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a><a href="part-64.html">Next part</a></nav><main class="source"><div>    max |p - p&#x27;| = 6.9e-18, max state deviation = 4.4e-16</div>
+<div>    instruments changed outside the predecessor set of slot 3: max change = 7.8e-16</div>
+<div>    order ideal [0, 1, 3]: law from its own instruments vs marginal of full law, max diff = 1.1e-16</div>
+<div>    non-commuting &#x27;spacelike&#x27; pair: total variation between orders = 0.165</div>
+<div>15. same channel: True; joint law of (first event, later X outcome):</div>
+<div>    [[0.25, 0.25], [0.25, 0.25]] vs [[0.5, 0.0], [0.0, 0.5]];</div>
+<div>    mutual information 0.000 vs 1.000 bits</div>
+<div>16. drifting quantum clock, exact on the 32-site ring (signed displacement in -15..16):</div>
+<div>    P(backward) = 0.104042655, P(no advance) = 0.338161965;</div>
+<div>    infinite-lattice Bessel values 0.104042655, 0.338161965</div>
+<div>    max difference = 1.1e-16; P(|displacement| &gt;= 8) = 7.4e-09</div>
+<div>    period-2 counter readings at stages 0-4: [0, 1, 0, 1, 0];</div>
+<div>    superposed counter: reading at stage n is n or n+4, each with probability 0.5</div>
+<div>17. three-region test, Bob&#x27;s P(b=1) and its shift under Alice&#x27;s detector / kick:</div>
+<div>    gapless Charlie: P = 0.3665447170 (analytic 0.3665447170); shifts -2.2e-16, -6.1e-16</div>
+<div>    unsharp Lueders Charlie: P = 0.275038; shifts -0.021492, -0.046628</div>
+<div>    cutoff 40 vs 50: max change = 8.8e-08</div>
+<div>18. Gaussian collapse at C (hit probability 1.0): P = 0.3449027185 (analytic 0.3449027185);</div>
+<div>    shifts under Alice&#x27;s detector / kick: -3.3e-16, -5.0e-14</div>
+<div>18. Gaussian collapse at C (hit probability 0.4): P = 0.2541731691 (analytic 0.2541731691);</div>
+<div>    shifts under Alice&#x27;s detector / kick: -8.3e-16, -2.0e-14</div>
+<div>Environment: Python 3.13.16, NumPy 2.5.3, SciPy 1.18.1</div>
+<div>Seeds: 7 (initial state; present state of item 11); 1000-1199 (item 9); 2026 (items 14-15)</div>
+<div>&nbsp;</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>Appendix QC. Verification of the Collapse and Two-Clock Results</div>
+<div>----------------------------------------------------------------------------------------------------</div>
+<div>&nbsp;</div>
+<div>The results of §§13.8–13.11 and §14.5 are checked by two separate scripts, one for each branch of</div>
+<div>the program, so that each can be rerun and audited independently of Appendix B. As there, the checks</div>
 <div>confirm the analytical results in specific instances and guard against sign and ordering errors.</div>
 <div>They do not prove anything about all states, all configurations, or the continuum. Table C.1 lists,</div>
 <div>for each check, the quantity computed, the identity tested, the result, and the analytical argument</div>
@@ -143,46 +172,4 @@
 <div>σ are drawn uniformly from [0.5, 1.2] in C3(c) and fixed at 0.8, 0.9, and 1.0 in C3(d). Items C3(d)</div>
 <div>and C3(e) use a one-mode Fock realization of the commutation data with cutoff 140 and outcome bins</div>
 <div>with edges −0.7, 0, and 0.7. Items C3(c) and C3(f) use quasi-free states with covariance ½|E| + 0.3.</div>
-<div>In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are</div>
-<div>smooth bumps of half-width 0.25. Case 3 of script C.2 uses one system state in both offset packets.</div>
-<div>Throughout, smooth bumps are exp(−1/(1 − z²)) on (−1, 1).</div>
-<div>&nbsp;</div>
-<div>QC.1 Collapse Networks</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div># Verification of the collapse results of Sections 13.8-13.10 (Appendix C.1).</div>
-<div># C1: random-kick form of the unread Gaussian collapse channel (Proposition 13.15).</div>
-<div># C2: energy-momentum cost of Gaussian collapse (Proposition 13.16).</div>
-<div># C3: Poisson-located Gaussian collapses on a massless field in 1+1 dimensions</div>
-<div>#     (Theorem 13.21, Propositions 13.22 and 13.23, Lemma 13.26, Proposition 13.28).</div>
-<div># C4: the same collapses realized by gapless pointers coupled to the field (Proposition 13.31).</div>
-<div>import numpy as np</div>
-<div>from scipy.linalg import eigh, schur, expm</div>
-<div>from scipy.special import erf</div>
-<div>&nbsp;</div>
-<div>Phi = lambda z: 0.5 * (1 + erf(z / np.sqrt(2)))          # standard normal CDF</div>
-<div>bump = lambda z: np.where(np.abs(z) &lt; 1, np.exp(-1 / np.maximum(1 - z**2, 1e-300)), 0.0)</div>
-<div>&nbsp;</div>
-<div>def ladder(nc):</div>
-<div>    return np.diag(np.sqrt(np.arange(1, nc)), 1)</div>
-<div>&nbsp;</div>
-<div>def modes(nc, m):</div>
-<div>    &quot;&quot;&quot;annihilation operators of m modes, each truncated at nc quanta&quot;&quot;&quot;</div>
-<div>    a1, I = ladder(nc), np.eye(nc)</div>
-<div>    out = []</div>
-<div>    for k in range(m):</div>
-<div>        A = np.array([[1.0]])</div>
-<div>        for j in range(m):</div>
-<div>            A = np.kron(A, a1 if j == k else I)</div>
-<div>        out.append(A)</div>
-<div>    return out</div>
-<div>&nbsp;</div>
-<div>def dephase(rho, A, sig):</div>
-<div>    &quot;&quot;&quot;unread Gaussian collapse of A: multiplier exp(-(a - a&#x27;)^2/(8 sig^2)) in A&#x27;s eigenbasis&quot;&quot;&quot;</div>
-<div>    w, V = eigh(A)</div>
-<div>    M = np.exp(-(w[:, None] - w[None, :])**2 / (8 * sig**2))</div>
-<div>    return V @ ((V.conj().T @ rho @ V) * M) @ V.conj().T</div>
-<div>&nbsp;</div>
-<div>print(&#x27;C1. Random-kick form of the unread Gaussian collapse channel&#x27;)</div>
-<div>nc, sig = 24, 0.8</div>
-<div>a1, a2 = modes(nc, 2)</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a><a href="part-64.html">Next part</a></nav></body></html>
+<div>In script C.2 the clocks are ideal, the grid step is 0.01, and the wave packets in the offset are</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-63.md">Raw Markdown</a><a href="part-62.html">Previous part</a><a href="part-64.html">Next part</a></nav></body></html>

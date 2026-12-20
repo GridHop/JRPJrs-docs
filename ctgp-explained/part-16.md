@@ -1,6 +1,48 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 16 of 67 (1,789 words)
+Part 16 of 67 (1,790 words)
+
+which side of this dispute is the revisionary one. The block universe does not merely add a claim to
+
+ordinary understanding; it denies one, holding that “the way things currently are” picks out nothing
+
+ontologically distinguished. CTGP’s burden is to show that the formalism can carry the ordinary
+
+assumption, not to motivate the assumption itself.
+
+
+
+The present also need not be postulated as an additional structure laid over spacetime. On this
+
+framework it is constituted. At any generative stage, every physical system in the universe is in
+
+transition from its present state to its next. This is CTGP’s ontological premise and is not
+
+established by general relativity, which describes lawful succession without asserting that later
+
+states are brought into existence; what follows here is what that premise yields, not a derivation
+
+of it. Take the totality of those transitions — one per system, across the whole universe — and that
+
+totality is the cosmic present. Σ_σ is not a surface selected from among many and then declared
+
+privileged; it is the present state of the universe as a whole, the single state currently being
+
+generated. Once the generative ontology is adopted, the universe-wide present is therefore not an
+
+additional structure appended to the physical dynamics; it is constituted by the totality of
+
+physically ongoing state transitions. The posit is the generative ontology itself, not a privileged
+
+surface added on top of it. A system undergoing no change is included on the same terms, its
+
+transition being to a qualitatively identical state (§9.4.1).
+
+
+
+Two things must be kept apart here, because the constitutive account establishes less than it may
+
+appear to. It establishes that there is a present: the totality of transitions is well defined
 
 whether or not any observer selects a slicing. It does not by itself establish either that those
 
@@ -72,9 +114,9 @@ requiring a Cauchy-horizon-crossing region to be physically realized, would fals
 
 This also disposes of a question sometimes raised as though it bore on the matter: whether current
 
-physics exhibits any non-abstract existence that is absolutely unchanged from one instant to the
+physics exhibits any physical existence that is absolutely unchanged from one instant to the next,
 
-next, and whether such absolute stasis has been shown impossible. Neither has been established, and
+and whether such absolute stasis has been shown impossible. Neither has been established, and
 
 neither needs to be. An absence of known examples together with an absence of a proof of
 
@@ -281,65 +323,3 @@ may produce, through its large-scale dynamics:
    problem.
 
 
-
-These structures are emergent in the technical sense: they are not present in the Einstein equations
-
-as written, but they arise from the physical solution. The selection runs through the geometry: the
-
-matter distribution shapes the metric through the Einstein equations, and the metric fixes
-
-cosmological time (§6.3), so matter shapes the foliation without defining it. Once they have
-
-emerged, they are law-selecting: they determine which temporal framework applies and which temporal
-
-ordering is physically operative.
-
-
-
-This framing recasts the central CTGP claim from a metaphysical thesis about the nature of time into
-
-a physical thesis about how the universe's matter content, through the geometry it produces, gives
-
-rise to its own temporal structure. Physicists who would be skeptical of the former are often
-
-already committed to the latter in other contexts. CTGP asks only for consistency: if emergent
-
-structures can select effective dynamics in fluids, superconductors, and condensed matter systems,
-
-then the cosmological matter distribution can select an effective temporal structure for the
-
-universe as a whole.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-10. Quantum Compatibility and Pre-Geometric Ontology
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP is compatible with multiple quantum interpretations so long as they preserve (i) relativistic
-
-causal structure and (ii) the open-future ontology at the global level. The layered structure of
-
-causality that makes this possible is stated in the Layered Causality Principle (§10.4).
-
-
-
-10.1 Interpretive Routes
-
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-(Q1) Decoherence-based readings: Macroscopic definiteness is approached without introducing an
-
-observer-dependent ontology; CTGP interprets the realized quasiclassical history as the generated
-
-one. Decoherence provides an account of why interference between macroscopically distinct states
-
-becomes negligible due to entanglement with environmental degrees of freedom. Decoherence alone does
-
-not select an outcome, however, so this route inherits the measurement problem rather than solving

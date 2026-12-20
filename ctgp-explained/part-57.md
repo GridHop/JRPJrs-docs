@@ -1,6 +1,56 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 57 of 67 (1,789 words)
+Part 57 of 67 (1,788 words)
+
+it belongs to the broader debate over scientific realism, underdetermination, and inference to the
+
+best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
+
+precisely, to show which physical realizations of it are consistent, and to identify the structural
+
+commitment through which the ontology remains exposed to evidence.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix D. CTGP and Conscious Experience
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The relationship between CTGP's temporal ontology and the philosophy of mind is among the
+
+framework's most distinctive contributions. This appendix develops the connection systematically.
+
+
+
+Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
+
+separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
+
+the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
+
+is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
+
+physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
+
+ontology into the domain of mind and experience. This extension is motivated by the core theory —
+
+the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
+
+prerequisite for accepting the core framework. Readers primarily interested in the physics case may
+
+treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
+
+formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
+
+(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
+
+of the core theory. The discussion of conscious temporal experience throughout this appendix is
+
+intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
 
 it. This scope restriction applies to the qualia material collected here and not to the explanatory
 
@@ -313,43 +363,3 @@ such as grief, shame, or dread. Such pain is constituted by appraisal rather tha
 so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
 
 system lacking those capacities could not have psychological pain, whatever it computes or
-
-represents. Having them would be necessary but not sufficient, and whether any artificial system has
-
-them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
-
-a genuine event with intrinsic physical properties; a bit in a register is a representation of such
-
-an event. The distinction is not between fine-grained and coarse-grained physics but between
-
-instantiation and representation. Russellian monism makes this precise: physical processes have both
-
-structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
-
-which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
-
-follows is a claim about level of description rather than about substrate: the represented structure
-
-— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
-
-not a locus of experience. This leaves entirely open what the physical system carrying out the
-
-computation may instantiate on its own account, which is a question about that system's intrinsic
-
-properties and is not settled by the fact that the system is being used to represent something else.
-
-This argument does not require physics to be continuous; it requires only that computation be
-
-representational, which is constitutive of what computation is.
-
-
-
-This distinction can be stated formally as the Representation–Instantiation Distinction.
-
-Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
-
-symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
-
-dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
-
-is that computation manipulates representations of states, while physical dynamics generate actual

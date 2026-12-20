@@ -144,7 +144,7 @@ The Template and the Vocabulary
 
 * Nothing in the Simulation lets anyone do by will alone what they could not do by will alone outside it. VRC members included.
 
-* Eric's Systems and Sections describe only the simulation version of non-fiction/non-abstract existences, and everything in the simulation is referred to as though it were the actual thing it simulates.
+* Eric's Systems and Sections describe only the simulation version of actual existences, and everything in the simulation is referred to as though it were the actual thing it simulates.
 
 * "Observable" means able to be observed at some point, and/or physical, non-mental happenings or states, excluding brain activity.
 

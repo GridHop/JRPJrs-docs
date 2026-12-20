@@ -184,7 +184,7 @@ Via the AI interpreting both their brain activity data—including neural patter
 
 Eric began creating his own simulation-universe. Worldbuilding domains aren’t worlds or universes themselves—they’re parts of the VRC’s single application called the Simulation.
 
-Eric’s Systems and Sections of Information describe only the simulation version of non-fiction/non-abstract existences. Everything in this simulation is referred to as though it were the actual thing it simulates.
+Eric’s Systems and Sections of Information describe only the simulation version of actual existences. Everything in this simulation is referred to as though it were the actual thing it simulates.
 
 “Eric’s starting template: Earth from the non-digital universe running this simulation, rendered as identically as possible, but only “what does not conflict with any of “what I've already informed you of””. The VRC made many things clear, one of those things being: nothing in the Simulation enables anyone to do things via will alone that they couldn’t do via will alone outside it—VRC members included.”
 
