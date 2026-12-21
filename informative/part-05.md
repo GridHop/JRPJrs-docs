@@ -1,3 +1,155 @@
+Likewise, an outcome’s definiteness when realized does not establish that it existed before its realization.
+
+Three concepts must be distinguished:
+
+prewritten ≠ lawful ≠ predictable
+
+Lawfulness does not necessarily imply that outcomes are predetermined, and unpredictability does not imply absence of causal structure.
+
+CTGP allows lawful generation without an already existing future. Whether a particular generative law is deterministic or stochastic is a separate question.
+
+A completed causal sequence can be reconstructed retrospectively even when nothing that played a causal role in it earlier possessed a complete representation of its outcome.
+
+14. A complete causal history without a complete history book
+
+Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
+
+There is still a determinate fact about what happened, even if no observer can reconstruct it.
+
+The signal-based epistemology allows this distinction:
+
+\* Causal completeness does not entail epistemic completeness.  
+\* Intelligibility does not guarantee reconstructibility.  
+\* A lawful reality can be lossy in its physical records.
+
+Even where information survives, a further limitation arises: an observer modeling the universe is itself part of the universe.
+
+A perfectly complete internal model would face demanding requirements involving physical resources, self-reference, and representation of its own modeling activity. These create obstacles to obtaining a complete “view from nowhere,” although they do not alone prove that every conceivable form of complete knowledge is impossible.
+
+Reality can be determinate without furnishing observers with a complete recoverable account of its history.
+
+PART III. Agency and the Representation of the Future
+
+15. Agency does not require exemption from physics
+
+CTGP can accommodate conscious agency, where it exists, as a physically instantiated causal process rather than an extra-physical power that selects outcomes independently of physical laws.
+
+Thus:
+
+agency ≠ exemption from causality
+
+An agent can be physically constituted, influenced by earlier conditions, capable of deliberation, responsive to reasons, and causally effective.
+
+Reasoning, memories, values, emotions, interpretations, and decisions can play a causal role in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
+
+The signal-based framework similarly allows creative thought to develop through ongoing recombination, evaluation, feedback, and modification rather than through the revelation of a fully formed idea existing beforehand.
+
+New configurations can arise through lawful physical processes.
+
+16. Memories and plans have different causal roles
+
+Under CTGP, memories and plans are presently existing physical and mental states representing events at other times.
+
+Their causal relationships differ.
+
+A memory ordinarily arises through an appropriate causal connection with an earlier experience. Its accuracy depends on correspondence with what happened, while its status as a genuine memory also depends on the relevant connection between the experience and the present memory.
+
+A plan represents a possible future and may help bring about what it represents.
+
+Thus:
+
+\* Memory: earlier experience → present representation.  
+\* Prediction: present representation → possible later correspondence.  
+\* Intention: present representation → action → possible later outcome.
+
+A forecast succeeds by accurately describing what occurs. An intention can succeed partly because it influences what occurs.
+
+This suggests a functional description of agency:
+
+An agent is a causal system whose representations of possible future states can play a causal role in determining its subsequent behavior and outcomes.
+
+Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
+
+17. Representing alternatives does not require existing alternative futures
+
+An intelligent system can consider alternatives:
+
+“I could do A or B. If I do A, C may follow; if I do B, D may follow.”
+
+The represented alternatives exist as present informational or cognitive states. The alternative future events themselves need not exist.
+
+Therefore:
+
+possible future ≠ existing future
+
+Yet a representation of a possible future can be part of present causal reality.
+
+Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
+
+The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
+
+A photograph of a fire and a plan to start a fire may represent similar events while functioning very differently.
+
+PART IV. Personal Identity
+
+18. Identity as one’s own causal continuity
+
+One candidate account of personal identity emphasizes the continuity of an individual’s mind. A more basic account locates identity in the individual’s own causal continuity.
+
+This does not require retaining the same atoms, bodily configuration, or mental contents throughout life.
+
+Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual.
+
+The proposed criterion is:
+
+Personal identity consists in one’s own causal continuity, rather than persistence of a particular material configuration or particular psychological contents.
+
+Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate personal identity. Neither does amnesia severe enough to leave someone with an entirely new personality: the same individual continues, even though much of what shaped them and made their characteristics recognizably their own may be lost.
+
+The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
+
+Three forms of continuity are relevant, and only the last is what personal identity consists in:
+
+\* Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new personality, without stopping it.  
+\* Memory continuity: the retention of the person’s accumulated history in memory, and the person’s ability to recall it. Amnesia can affect either: some memories cannot be recalled for a time and return as the person recovers, others are lost, and some forms of amnesia prevent new memories from forming at all.  
+\* Causal continuity: the actual chain connecting the person’s earlier states to later ones, which none of these breaks.
+
+These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
+
+19. Identity under presentism
+
+Under CTGP, a person can persist while their earlier states do not: what no longer exists is the state they were in ten years ago, not necessarily the person. Saying “I am the person I was ten years ago” claims that the presently existing individual is the one who was in that earlier state.
+
+CTGP grounds the relevant past-tense truth in the present world’s primitive past-tensed properties.
+
+Present memories, neural organization, habits, dispositions, and commitments may also provide physical evidence of causal continuity.
+
+Memory does not create the historical fact of identity. Nor does remembering an event automatically establish that the rememberer personally experienced it.
+
+The proposed account emphasizes that the person’s present state is a causal continuation of their earlier states, while recognizing that causal continuation alone does not settle every question about numerical identity.
+
+20. Three kinds of persistence
+
+persistence of organization ≠ persistence of information ≠ persistence of experience
+
+An organized system may persist while its constituent materials change.
+
+Information may survive the destruction of its original encoding if another encoding exists.
+
+An experience may cease even though information describing it remains available.
+
+These distinctions become especially important in hypothetical cases involving copying, reconstruction, and consciousness.
+
+21. Duplication: information is not numerical identity
+
+Imagine producing a second human with the original person’s relevant brain structure, memories, personality, and cognitive dispositions.
+
+The duplicate sincerely believes it has lived the original person’s life. That belief is mistaken, and its sincerity does not establish its accuracy.
+
+Nevertheless, the two are physically distinct individuals after duplication.
+
+Thus:
+
 same information ≠ same causal history ≠ numerical identity
 
 The duplicate’s memories are not necessarily causally disconnected from the original experiences. Their causal ancestry may run through the original brain, scanning equipment, stored information, and reconstruction.
@@ -36,151 +188,4 @@ During sleep or anesthesia, conscious experience may be absent or altered while 
 Ordinary biological replacement involves ongoing physical organization playing a causal role in its own maintenance.
 
 Scan-and-rebuild procedures introduce a different causal pathway: a system is measured, information is encoded, and another system is constructed from that representation.
-
-Consider a city reconstructed elsewhere from detailed plans. The new city may closely resemble the original without thereby being numerically identical to it.
-
-Similarly, reconstructing someone’s physical and psychological organization does not automatically establish preservation of that person’s numerical identity.
-
-The distinction motivates a candidate criterion:
-
-Personal identity consists in uninterrupted causal inheritance of an embodied organization, rather than reconstruction from a representation.
-
-This is a philosophical proposal, not an established theorem of physics.
-
-If adopted, it suggests:
-
-\* Sleep and anesthesia with continuing physical organization: identity preserved.  
-\* Gradual biological replacement within an ongoing organism: identity preserved.  
-\* Gradual synthetic replacement integrated into that organization: plausibly preserved.  
-\* Scan, destruction, and reconstruction elsewhere: identity not preserved under this criterion.  
-\* Reconstruction while the original survives: two distinct individuals.  
-\* Division by transformation, with nothing rebuilt from a representation: each successor was the original; afterward they are two distinct individuals.  
-\* Copying from stored information: creation of another individual.  
-\* Gradual repair of the Ship of Theseus: plausibly preservation of the original ship.
-
-Difficult cases remain. Replacing neurons individually with functional equivalents could be understood as continuing an organization or as successive local reconstructions.
-
-Potentially relevant features include locality, temporal continuity, preservation of causal organization, and informational bottlenecks.
-
-The framework has not established which combination is decisive. It identifies the unresolved identity conditions.
-
-24. Is the identity criterion discovered or chosen?
-
-Some disagreements concern unknown empirical facts. Others concern which criteria should determine the application of a concept.
-
-Personal identity may involve both.
-
-Physics could describe a reconstruction procedure in extraordinary detail without independently settling whether its result counts as the same person.
-
-That depends partly on the theory of persistence being applied.
-
-This does not prove that identity is merely conventional. It leaves open whether reality determines a unique identity relation or whether competing criteria capture different legitimate concerns.
-
-The central conclusion is:
-
-Preserving information about an individual does not, by itself, establish preservation of that individual’s numerical identity.
-
-A theory of identity must explain what kind of continuity, if any, makes a later individual the same person.
-
-PART V. Human Duplication as a Future Technology
-
-25. Clones and duplicates
-
-A biological clone is primarily a genetic copy, not a copy of an existing person’s memories and personality.
-
-A cloned human, if reproductive cloning became feasible, would ordinarily develop from an embryo rather than emerge as an adult duplicate.
-
-Mammalian cloning has been demonstrated since Dolly the sheep’s birth in 1996, and cloned macaques were reported in 2018.
-
-Human reproductive cloning is not an established technology and raises substantial safety and ethical concerns.
-
-A duplicate possessing someone’s detailed physical and mental organization would be a much more demanding achievement.
-
-26. Why full duplication remains remote
-
-The human brain contains approximately 86 billion neurons and an estimated hundreds of trillions of synaptic connections, depending on counting methods.
-
-Reconstructing a person’s memories and cognitive organization would likely require much more than a simple wiring diagram, including relevant synaptic strengths, molecular states, and other physiological features.
-
-A complete adult fruit-fly brain connectome, involving roughly 140,000 neurons and about 50 million synapses, was published in 2024 after extensive collaborative work.
-
-Current high-resolution connectomic methods generally require invasive tissue preparation and are not suitable for nondestructively scanning a living human brain at comparable detail.
-
-A 2025 survey of 312 neuroscientists reported substantial support for the role of neuronal connectivity and synaptic strengths in long-term memory, alongside disagreement about which details are essential.
-
-Its median estimate for the possible arrival of human whole-brain emulation was approximately 2125. This represents surveyed expectations, not a validated technological forecast.
-
-27. Degrees of technological plausibility
-
-Different kinds of copying require different capabilities.
-
-\* Genetically similar humans: biologically plausible in principle; human reproductive cloning remains unestablished and unsafe.  
-\* Engineered biological traits: active areas of research, subject to major technical and ethical constraints.  
-\* Detailed human brain-structure copying: far beyond current capabilities.  
-\* Reproducing memories and personality in another brain: unknown feasibility.  
-\* Whole-brain emulation: an active speculative research goal, not achieved for a complete human mind.  
-\* Exact instantaneous physical-state copying: subject to severe measurement constraints, including quantum restrictions.  
-\* Preserving original numerical identity: not merely an engineering specification; it also requires philosophical analysis.
-
-Even if two individuals began with nearly identical relevant states, their experiences and physical development would ordinarily diverge as they interacted with different surroundings.
-
-Successful copying would not automatically settle whether the result was the original individual or a newly created one.
-
-28. What would need to be copied
-
-A functional duplicate would not necessarily require reproducing every photon, field fluctuation, or environmental detail associated with a person.
-
-The relevant target would be the physical organization sufficient to reproduce the intended biological, cognitive, and psychological functions.
-
-Exactly which details are necessary remains unknown.
-
-Brain–computer interfaces can already decode restricted forms of neural activity for communication or device control, but they are far from extracting and reconstructing a complete human mind.
-
-Functional equivalence, conscious experience, and numerical identity are separate questions.
-
-29. The unaware duplicate
-
-A hypothetical duplicate possessing the original’s memories might sincerely believe it personally experienced every remembered event.
-
-Its internal evidence could be indistinguishable from that of the original, depending on how completely the relevant cognitive states were reproduced.
-
-That would not independently establish the historical identity of the duplicate.
-
-External evidence about the duplication process might distinguish their causal histories.
-
-This separates two claims:
-
-“I remember X” and “I personally experienced X.”
-
-The first does not logically guarantee the second.
-
-30. Social and legal consequences
-
-Human duplication, if technologically possible, would raise difficult questions concerning identity, consent, property, relationships, contracts, citizenship, employment, and responsibility.
-
-Both individuals might sincerely claim the same autobiographical history and associated relationships. Both claims would be sincere, but sincerity does not settle which of them is accurate.
-
-A reasonable ethical starting point is to recognize each conscious duplicate as an individual deserving appropriate moral consideration, rather than treating one as less real because of its origin.
-
-The legal allocation of rights and responsibilities would require new rules.
-
-PART VI. Parts and Wholes
-
-31. Being in the universe is not being the universe
-
-The relation “is part of” must be distinguished from “is identical to.”
-
-A teapot in a kitchen occupies part of a house and interacts with its surroundings, but it is not the house.
-
-Likewise, humans are physically constituted within the universe, depend on its processes, and interact with other parts of it.
-
-That does not make any individual human numerically identical to the universe as a whole.
-
-Being part of reality does not mean being identical to all of reality.
-
-With “interaction” meaning signals being made available, received, and/or acted upon within “the universe as a whole”, can whole-universe states’ things/entities physically directly interact from distinct states, not just only be causally connected?
-
-When it comes to experimentally established physics and mathematical descriptions that successfully account for observations, no direct physical interaction between entities as instantiated in distinct whole-universe states has been demonstrated, established, and/or required by the evidence. That doesn’t mean such interaction has been proved impossible under every conceivable physical theory. There’s an important difference between what established physics describes, what a particular theory excludes by construction, and what we can conclude about the universe itself.
-
-I think the first thing to distinguish is physical interaction from causal connection. By direct physical interaction, I mean a physical coupling between specified entities, rather than merely a causal relationship established through intermediate physical carriers or processes. I’m not assuming in advance that direct coupling must occur at a single spacetime event, because that would partly settle the question by definition.
 

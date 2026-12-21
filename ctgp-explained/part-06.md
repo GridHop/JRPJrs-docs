@@ -1,6 +1,110 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 06 of 67 (1,789 words)
+Part 06 of 67 (1,793 words)
+
+to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ) is a representation,
+
+not an existing region: it represents what was the case at the stages in T, and what makes that true
+
+is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
+
+
+
+Within CTGP, “the future” refers to what will be the case — every event that will occur and every
+
+condition that will hold — at any later present (any present to be), at any span or selection of
+
+later presents (such as a particular era), or at all later presents taken together, regardless of
+
+whether the systems involved currently exist. The future as such does not exist and never will: each
+
+present to be will exist once generated, but none will exist as future. The future, then, is what
+
+the term “the future” refers to, not the term or concept itself. The term exists in its spoken,
+
+written, and neural instances, and the concept it expresses is an abstraction that people use to
+
+refer to what will be the case; what they refer to is not yet generated and so does not exist, and,
+
+unlike the past, it is not yet factual, since the currently existing universe has no future-tensed
+
+properties to make statements about later presents true or false. What is settled now is present:
+
+the present state and the law fix which continuations are possible and how probable each is, and
+
+plans, predictions, and expectations are present states. Where the law admits more than one
+
+continuation, which one will be generated is not merely unknown but not yet settled; where it admits
+
+only one, that continuation still does not yet exist.
+
+
+
+Formally, M(σ) = ⋃_{σ′ < σ} Σ_{σ′} contains no later stage. A complete solution of the field
+
+equations also has level sets Σ_{σ″} with σ″ > σ, but on CTGP these describe continuations the
+
+dynamics would generate, not anything that exists or is yet the case, and no statement about them is
+
+determinate at σ (Definition Q5.1). Terms such as “future-directed,” “causal future,” “future Cauchy
+
+surface,” and “future boundary,” like “past-directed” and “causal past,” express order relations
+
+within the formal description; they do not refer to the future or the past in the senses defined
+
+here.
+
+
+
+The grounding objection. A standard objection to presentism asks what makes past-tense statements
+
+true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
+
+past-tense truth is the present world itself (here “world” means the universe as a whole, everything
+
+that exists, not the Earth), which instantiates past-tensed properties: the present universe has the
+
+property *having been, at stage σ′, such that p*. These properties are primitive. They are not
+
+grounded in any further fact, whether a present record or an existing past stage, since no past
+
+stage exists to ground them. Nor are they records. Records are categorical physical structures that
+
+carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
+
+can be none of these (§5.2.3). Past-tensed properties belong to the present universe as a whole and,
+
+once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
+
+is a property of *having been such that*. As generation proceeds, such properties are acquired and
+
+none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
+
+measured — the universe’s Lucretian properties have accumulated without loss, and the present
+
+universe has a total Lucretian profile covering every detail of its entire past, including details
+
+of which no record survives. In a universe with no first stage, such as the bounce universe of
+
+§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
+
+profile of properties of the present universe, not a region of spacetime: the earlier stages
+
+themselves no longer exist. This is the precise sense in which the present lawfully descends from
+
+earlier stages: descent is not a relation to something that still exists but a property the present
+
+has. Since past-tensed properties are properties of P_n itself, this account adds no independently
+
+existing past object or historical stage to the present ontology.
+
+
+
+This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the formal representation of
+
+the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
+
+semantics of tense can be applied. The ground is the present, and the history is its representation.
 
 CTGP therefore faces neither horn of the usual dilemma: it does not reify M(σ), which would make it
 
@@ -155,139 +259,3 @@ Lucretian properties cannot degrade. For the same reason that they cannot be cop
 Lucretian properties cannot be degraded. Every physical process, degradation included, acts on
 
 present configurations, and a Lucretian property is not a configuration; degrading one would require
-
-changing what was the case. Definition 17.20 makes this exact. For σ′ < σ < σ″ and every non-tensed
-
-proposition φ,
-
-
-
-        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ″} instantiates Had(σ′, φ),
-
-
-
-since by Definition 17.20(b) each side holds exactly when W_{σ′} ⊨ φ. A property once acquired is
-
-retained unchanged at every later stage; none is lost, none becomes inaccurate, and the profile only
-
-grows. Being degraded, erased, copied, or made inaccurate is therefore one impossibility with one
-
-reason. It sets the profile apart from everything else that bears on what was the case. Every record
-
-degrades (§14.6). Information that is conserved is conserved in configurations, which can become
-
-effectively unrecoverable (§5.2.2), and even when the laws are unitary and invertible, the present
-
-physical state does not fix which events occurred (Proposition Q4.12). Laws and conserved quantities
-
-do not degrade either, but they are not about what was the case. Among everything that bears on what
-
-was the case, the Lucretian profile alone cannot degrade.
-
-
-
-What degrades is evidence. Since the past does not exist, knowing what was the case is not access to
-
-anything; it is inference from present records, which are evidence rather than grounds. The profile
-
-itself, although it exists, cannot be observed: it is known only through what records indicate it
-
-makes true. As records degrade, what can be known about what was the case shrinks, while what was
-
-the case does not change.
-
-
-
-5.2.2 Conservation, Organization, and Recoverability
-
-
-
-CTGP distinguishes four separate concepts that are often conflated:
-
-
-
-    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
-
-    through lawful temporal and generative progression. In general relativity this continuity is
-
-    underwritten by local conservation laws, ∇_μ T^{μν} = 0; global conserved quantities follow, by
-
-    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
-
-    that physical existence disappears when a state ceases to be present.
-
-
-
-    (ii) Conservation of information. Information may persist in transformed or distributed forms
-
-    even when no localized or practically recoverable record remains. Questions regarding the
-
-    ultimate conservation of information depend upon the relevant physical domain and remain
-
-    distinct from questions of record formation.
-
-
-
-    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
-
-    correlations may cease to exist even while the physical constituents involved continue in
-
-    transformed states. CTGP identifies the loss of present existence with the cessation of the
-
-    earlier state itself, which may or may not involve a change in its specific organization, not
-
-    with any lapse in physical reality.
-
-
-
-    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
-
-    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
-
-    epistemic accessibility are distinct. Something may continue to exist in transformed or
-
-    distributed form while becoming effectively unrecoverable as a coherent record.
-
-
-
-Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
-
-vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
-
-and each present state arises from immediately preceding states through lawful temporal and
-
-generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
-
-abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
-
-generation. What ceases to exist is the earlier state itself, not necessarily the physical
-
-constituents or systems that were in that state; whether those persist depends on their own
-
-conditions of persistence.
-
-
-
-CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
-
-ceases to exist, even when successive stages produce a qualitatively identical state; the system
-
-whose state it was persists for as long as its conditions of persistence are satisfied, that is,
-
-unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
-
-is, not by the cosmological foliation, which settles only which configurations are co-present and
-
-how stages are ordered: an organism, a hurricane, and a field have different conditions of
-
-persistence, and a system incapable of ending has no termination condition. Changes in composition,
-
-organization, or other properties therefore need not end the system that undergoes them; the
-
-cessation of an earlier state is not the cessation of what it was a state of.
-
-
-
-A state is not a part of the system whose state it is. A persisting system has no earlier temporal
-
-parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an

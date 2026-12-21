@@ -15,18 +15,18 @@
       "title": "Cosmic-Time Generative Presentism (CTGP) — Explained",
       "slug": "ctgp-explained",
       "source_filename": "CTGP_-_explained.docx",
-      "source_paragraphs": 11360,
-      "published_paragraphs": 11360,
-      "words": 118812,
+      "source_paragraphs": 11409,
+      "published_paragraphs": 11409,
+      "words": 119559,
       "parts": 67
     },
     {
       "title": "Branching Cosmic-Time Generative Presentism (BCTGP) — Explained",
       "slug": "bctgp-explained",
       "source_filename": "BCTGP_-_explained.docx",
-      "source_paragraphs": 12380,
-      "published_paragraphs": 12380,
-      "words": 130934,
+      "source_paragraphs": 12428,
+      "published_paragraphs": 12428,
+      "words": 131680,
       "parts": 74
     },
     {
@@ -69,10 +69,10 @@
       "title": "Informative",
       "slug": "informative",
       "source_filename": "Informative.docx",
-      "source_paragraphs": 1296,
-      "published_paragraphs": 1296,
-      "words": 29145,
-      "parts": 17
+      "source_paragraphs": 1304,
+      "published_paragraphs": 1304,
+      "words": 30340,
+      "parts": 18
     }
   ],
   "parts": [
@@ -242,1270 +242,1270 @@
       "work": "ctgp-explained",
       "part": 1,
       "source_paragraph_start": 0,
-      "source_paragraph_end_exclusive": 163,
-      "paragraphs": 163,
-      "words": 1798,
-      "sha256_paragraph_sequence": "356c44d79395ab22eae53c6369c0f115333eff9e5879cc7436157c4473da8b52"
+      "source_paragraph_end_exclusive": 145,
+      "paragraphs": 145,
+      "words": 1800,
+      "sha256_paragraph_sequence": "93bb6cd624282c469bf55b3232bbae3590272bf2c77df98201eeb6615af961bf"
     },
     {
       "work": "ctgp-explained",
       "part": 2,
-      "source_paragraph_start": 163,
-      "source_paragraph_end_exclusive": 323,
-      "paragraphs": 160,
-      "words": 1789,
-      "sha256_paragraph_sequence": "09174c5b842769df79e60dfa162223cb367f53413375b6d3f0b7e5a173b14e2b"
+      "source_paragraph_start": 145,
+      "source_paragraph_end_exclusive": 313,
+      "paragraphs": 168,
+      "words": 1788,
+      "sha256_paragraph_sequence": "20b117b69add51b402e054aeb1e8fe265081e9d00e9b02290ac53bf273d75d35"
     },
     {
       "work": "ctgp-explained",
       "part": 3,
-      "source_paragraph_start": 323,
-      "source_paragraph_end_exclusive": 485,
-      "paragraphs": 162,
-      "words": 1790,
-      "sha256_paragraph_sequence": "40689206f84efe3ef0af78af0975111042ce946294cdf9c2559b5e6ab13b2a0e"
+      "source_paragraph_start": 313,
+      "source_paragraph_end_exclusive": 465,
+      "paragraphs": 152,
+      "words": 1785,
+      "sha256_paragraph_sequence": "e0b6cf7952a7a42e957b98ef9316ac468eda39b697118a2226e332875bc05800"
     },
     {
       "work": "ctgp-explained",
       "part": 4,
-      "source_paragraph_start": 485,
-      "source_paragraph_end_exclusive": 637,
-      "paragraphs": 152,
+      "source_paragraph_start": 465,
+      "source_paragraph_end_exclusive": 623,
+      "paragraphs": 158,
       "words": 1792,
-      "sha256_paragraph_sequence": "3ef67f9470c23d6ab366a2db3302aa35c7d21ca8ba21860045c5e1878e0b783a"
+      "sha256_paragraph_sequence": "66e5b610e5663f93389e608dac3a3d11b10da89fc27504e376679b5043f6a5b7"
     },
     {
       "work": "ctgp-explained",
       "part": 5,
-      "source_paragraph_start": 637,
-      "source_paragraph_end_exclusive": 777,
-      "paragraphs": 140,
+      "source_paragraph_start": 623,
+      "source_paragraph_end_exclusive": 774,
+      "paragraphs": 151,
       "words": 1788,
-      "sha256_paragraph_sequence": "afe282ae3a12f9292dbf0afbe7c2717324dbf9824fe0184816a15cbfc5fc7e5c"
+      "sha256_paragraph_sequence": "8941a29405988153bf5e0056ce1ab41ef105c482a828fe9250a910c228004630"
     },
     {
       "work": "ctgp-explained",
       "part": 6,
-      "source_paragraph_start": 777,
-      "source_paragraph_end_exclusive": 922,
-      "paragraphs": 145,
-      "words": 1789,
-      "sha256_paragraph_sequence": "8a26d8a17b55484823530b17108739a6c4e330254db4ed7dbd7fc3e23e081f01"
+      "source_paragraph_start": 774,
+      "source_paragraph_end_exclusive": 903,
+      "paragraphs": 129,
+      "words": 1793,
+      "sha256_paragraph_sequence": "9754dd060445cb71393681ef7e9c3d2f9279e76cd3c3ce32f64588f028da787b"
     },
     {
       "work": "ctgp-explained",
       "part": 7,
-      "source_paragraph_start": 922,
-      "source_paragraph_end_exclusive": 1060,
-      "paragraphs": 138,
-      "words": 1791,
-      "sha256_paragraph_sequence": "6366cb9211e1447ae89e9d41c220939cdfc50bb7d1e52532c61c8bba0a49fa72"
+      "source_paragraph_start": 903,
+      "source_paragraph_end_exclusive": 1045,
+      "paragraphs": 142,
+      "words": 1795,
+      "sha256_paragraph_sequence": "92f1842b7f527241dc3fdd32a18abf97b53f8eb8c1368b4e5ce6581a2e2774db"
     },
     {
       "work": "ctgp-explained",
       "part": 8,
-      "source_paragraph_start": 1060,
-      "source_paragraph_end_exclusive": 1202,
-      "paragraphs": 142,
-      "words": 1793,
-      "sha256_paragraph_sequence": "fd3f5d0d664924db6c1775429acbfb1877910655fdf668cdc0d47223fa7b2627"
+      "source_paragraph_start": 1045,
+      "source_paragraph_end_exclusive": 1196,
+      "paragraphs": 151,
+      "words": 1789,
+      "sha256_paragraph_sequence": "700e9cce3ebf2a7de1cf82ddc1617b4793409734874610485446f247490c5843"
     },
     {
       "work": "ctgp-explained",
       "part": 9,
-      "source_paragraph_start": 1202,
-      "source_paragraph_end_exclusive": 1348,
-      "paragraphs": 146,
-      "words": 1789,
-      "sha256_paragraph_sequence": "a5d8915b2d8980fa9937a2e4d1eab84ea0d5fb8c3e63bb7f9d541397326f860b"
+      "source_paragraph_start": 1196,
+      "source_paragraph_end_exclusive": 1343,
+      "paragraphs": 147,
+      "words": 1790,
+      "sha256_paragraph_sequence": "5a5bd08dfc9f6e47a1a85bfeb24b3b09c58b22f8c2370bb27ca0a7b528d04e2c"
     },
     {
       "work": "ctgp-explained",
       "part": 10,
-      "source_paragraph_start": 1348,
-      "source_paragraph_end_exclusive": 1507,
-      "paragraphs": 159,
-      "words": 1796,
-      "sha256_paragraph_sequence": "57b4c0471366c7739edd39c04a6127bc8cfc62d9ad12ef390b6caf87b86258d4"
+      "source_paragraph_start": 1343,
+      "source_paragraph_end_exclusive": 1486,
+      "paragraphs": 143,
+      "words": 1799,
+      "sha256_paragraph_sequence": "6144d9a69f35fc84e8f50c2d66bf45ce617b5c7025fbfedaeaf151a721a420f5"
     },
     {
       "work": "ctgp-explained",
       "part": 11,
-      "source_paragraph_start": 1507,
-      "source_paragraph_end_exclusive": 1670,
-      "paragraphs": 163,
-      "words": 1800,
-      "sha256_paragraph_sequence": "be682062ac0ac74be2ca895f5a71ffac153453094479bfc3913cbfff226956d8"
+      "source_paragraph_start": 1486,
+      "source_paragraph_end_exclusive": 1652,
+      "paragraphs": 166,
+      "words": 1796,
+      "sha256_paragraph_sequence": "996c4baa3178e900d22faf3f72bed76800c5970c4fb32f8d12ea6fefa9efa460"
     },
     {
       "work": "ctgp-explained",
       "part": 12,
-      "source_paragraph_start": 1670,
-      "source_paragraph_end_exclusive": 1828,
-      "paragraphs": 158,
-      "words": 1788,
-      "sha256_paragraph_sequence": "32eada2746f9b8c7da3ba86f702091893d440818c0b5248a685faa38dce5d7c0"
+      "source_paragraph_start": 1652,
+      "source_paragraph_end_exclusive": 1815,
+      "paragraphs": 163,
+      "words": 1800,
+      "sha256_paragraph_sequence": "fd296d00cbb29d8aec8164a3c517711dfd9b27e0fe13cc334bec4aedae3c86ed"
     },
     {
       "work": "ctgp-explained",
       "part": 13,
-      "source_paragraph_start": 1828,
-      "source_paragraph_end_exclusive": 2001,
-      "paragraphs": 173,
-      "words": 1786,
-      "sha256_paragraph_sequence": "c6b1efa3bf6030d04c8abb46bb1a460ff8268b6acf2416efc306869da5bb3366"
+      "source_paragraph_start": 1815,
+      "source_paragraph_end_exclusive": 1990,
+      "paragraphs": 175,
+      "words": 1800,
+      "sha256_paragraph_sequence": "5ce876f35c0c899ad978c6da7b2c7c0bb175463fdc668837ce7e39e4912215d4"
     },
     {
       "work": "ctgp-explained",
       "part": 14,
-      "source_paragraph_start": 2001,
-      "source_paragraph_end_exclusive": 2162,
-      "paragraphs": 161,
-      "words": 1790,
-      "sha256_paragraph_sequence": "8e457fc6c508a046868b3f8a4f7b79bd6b21f3ca489723260c344e392ce1bb28"
+      "source_paragraph_start": 1990,
+      "source_paragraph_end_exclusive": 2159,
+      "paragraphs": 169,
+      "words": 1788,
+      "sha256_paragraph_sequence": "f8d14060388f782bd78a9bc91fc1b51a51fd411812a6c8196e722d621f66d496"
     },
     {
       "work": "ctgp-explained",
       "part": 15,
-      "source_paragraph_start": 2162,
-      "source_paragraph_end_exclusive": 2280,
-      "paragraphs": 118,
-      "words": 1790,
-      "sha256_paragraph_sequence": "9ccdda77e21b45989df7dd4ec6fe4f65736d058cda3c7482873c1bfe6c3b9d72"
+      "source_paragraph_start": 2159,
+      "source_paragraph_end_exclusive": 2282,
+      "paragraphs": 123,
+      "words": 1791,
+      "sha256_paragraph_sequence": "ddc7bbdec8adc9a4c8b7dda9dec02a4bfadff96ae10f191964fe9a9756e553fc"
     },
     {
       "work": "ctgp-explained",
       "part": 16,
-      "source_paragraph_start": 2280,
-      "source_paragraph_end_exclusive": 2441,
-      "paragraphs": 161,
-      "words": 1790,
-      "sha256_paragraph_sequence": "b603bd49e4f9e06b1d98d4fe3f9f5a324b84c0e4b36cda4b6110e021a837de90"
+      "source_paragraph_start": 2282,
+      "source_paragraph_end_exclusive": 2416,
+      "paragraphs": 134,
+      "words": 1784,
+      "sha256_paragraph_sequence": "b3dbdf6e9d180190ae58c38be24516d684362a9e3e8827bbacc7b4dc4c99a45e"
     },
     {
       "work": "ctgp-explained",
       "part": 17,
-      "source_paragraph_start": 2441,
-      "source_paragraph_end_exclusive": 2629,
-      "paragraphs": 188,
-      "words": 1790,
-      "sha256_paragraph_sequence": "2145eb1e02aaf05c879f998bdf42aa2900840fafdf327238c2a75d5196f4cf93"
+      "source_paragraph_start": 2416,
+      "source_paragraph_end_exclusive": 2600,
+      "paragraphs": 184,
+      "words": 1797,
+      "sha256_paragraph_sequence": "8c648f4f1fb8ba157dadb883b9807e80092587ed15c71a533517ac454c377117"
     },
     {
       "work": "ctgp-explained",
       "part": 18,
-      "source_paragraph_start": 2629,
-      "source_paragraph_end_exclusive": 2799,
-      "paragraphs": 170,
-      "words": 1793,
-      "sha256_paragraph_sequence": "c51fcaa5ac1a160221b570b293d9f69dd774147b80476419fa8957b2f0f5c92d"
+      "source_paragraph_start": 2600,
+      "source_paragraph_end_exclusive": 2777,
+      "paragraphs": 177,
+      "words": 1791,
+      "sha256_paragraph_sequence": "4dc872eecc5e7b4bd312fe253eadaaf08dd7fb1734b05e838f80f0a923e87522"
     },
     {
       "work": "ctgp-explained",
       "part": 19,
-      "source_paragraph_start": 2799,
-      "source_paragraph_end_exclusive": 2973,
-      "paragraphs": 174,
-      "words": 1794,
-      "sha256_paragraph_sequence": "e0fc5fa0e79974eafa134e42b0dc2dc611eea521817af01c7138060549f08bd7"
+      "source_paragraph_start": 2777,
+      "source_paragraph_end_exclusive": 2949,
+      "paragraphs": 172,
+      "words": 1797,
+      "sha256_paragraph_sequence": "20368d31a554213af84ec46d14a7b7fa681d05bf0ec6f036754b3380b479e88e"
     },
     {
       "work": "ctgp-explained",
       "part": 20,
-      "source_paragraph_start": 2973,
-      "source_paragraph_end_exclusive": 3124,
-      "paragraphs": 151,
-      "words": 1790,
-      "sha256_paragraph_sequence": "47a50f330b00d46f8b9e3d601b035d8e5854589a1ecfebad349694baeff8e721"
+      "source_paragraph_start": 2949,
+      "source_paragraph_end_exclusive": 3112,
+      "paragraphs": 163,
+      "words": 1797,
+      "sha256_paragraph_sequence": "d4b35bb30e6e5e33a673ef91ad48f9f6e07c7bf3ab258fa6f337e99d62a6da96"
     },
     {
       "work": "ctgp-explained",
       "part": 21,
-      "source_paragraph_start": 3124,
-      "source_paragraph_end_exclusive": 3306,
-      "paragraphs": 182,
-      "words": 1796,
-      "sha256_paragraph_sequence": "75b5826b15a1e0907340203d16f683c5327c917f862873a4aebc1a9e9d4b12fe"
+      "source_paragraph_start": 3112,
+      "source_paragraph_end_exclusive": 3284,
+      "paragraphs": 172,
+      "words": 1795,
+      "sha256_paragraph_sequence": "347d23fa803d166a5289cc03bfc1b5665b546ab56796a7735091023a967ec7c2"
     },
     {
       "work": "ctgp-explained",
       "part": 22,
-      "source_paragraph_start": 3306,
-      "source_paragraph_end_exclusive": 3466,
-      "paragraphs": 160,
-      "words": 1792,
-      "sha256_paragraph_sequence": "74350c0e87bddbfe61e594842d419e19dc4f80a2fb014f35824cb6382ada7a93"
+      "source_paragraph_start": 3284,
+      "source_paragraph_end_exclusive": 3447,
+      "paragraphs": 163,
+      "words": 1793,
+      "sha256_paragraph_sequence": "dd1a1c198c7a191e71869d2022229ed5b99d42df0141313d1a5807056892e43e"
     },
     {
       "work": "ctgp-explained",
       "part": 23,
-      "source_paragraph_start": 3466,
-      "source_paragraph_end_exclusive": 3633,
-      "paragraphs": 167,
-      "words": 1796,
-      "sha256_paragraph_sequence": "baa9590c9d4271bfc118d9426f0ca74a8054007b9349ad0dcdf92a765486737f"
+      "source_paragraph_start": 3447,
+      "source_paragraph_end_exclusive": 3623,
+      "paragraphs": 176,
+      "words": 1791,
+      "sha256_paragraph_sequence": "6581ea6b868f53d6f43b050cc306c77a91635c77476bb33223b7a8fe4dde85c6"
     },
     {
       "work": "ctgp-explained",
       "part": 24,
-      "source_paragraph_start": 3633,
-      "source_paragraph_end_exclusive": 3784,
-      "paragraphs": 151,
-      "words": 1793,
-      "sha256_paragraph_sequence": "30bc6fb0d0bcf7dd377c64fb5e526f41d66d0c36d1b11b9c889c39ccea40d522"
+      "source_paragraph_start": 3623,
+      "source_paragraph_end_exclusive": 3775,
+      "paragraphs": 152,
+      "words": 1788,
+      "sha256_paragraph_sequence": "f12513df0a0aedc366d73e243781830704a7a6803297851c0bd5d22a45989bbf"
     },
     {
       "work": "ctgp-explained",
       "part": 25,
-      "source_paragraph_start": 3784,
-      "source_paragraph_end_exclusive": 3928,
-      "paragraphs": 144,
-      "words": 1793,
-      "sha256_paragraph_sequence": "5f43512fd9b709cd4a5064cbd66684c89310499051bc87c93ea9e658117bab2e"
+      "source_paragraph_start": 3775,
+      "source_paragraph_end_exclusive": 3921,
+      "paragraphs": 146,
+      "words": 1790,
+      "sha256_paragraph_sequence": "4a1c795850644cc68b72c072b4d75674e5bddc7b3e9d98d55f84a1483c357b46"
     },
     {
       "work": "ctgp-explained",
       "part": 26,
-      "source_paragraph_start": 3928,
-      "source_paragraph_end_exclusive": 4090,
-      "paragraphs": 162,
-      "words": 1795,
-      "sha256_paragraph_sequence": "fbbbe7c5155ec227fc4963677e0aaf9d73c83e1988919ce979624f3cc28a0ea9"
+      "source_paragraph_start": 3921,
+      "source_paragraph_end_exclusive": 4069,
+      "paragraphs": 148,
+      "words": 1800,
+      "sha256_paragraph_sequence": "93f9ac832d621ff5aeef5402195572bf145e9ad85d67443a4b80188017d47f8c"
     },
     {
       "work": "ctgp-explained",
       "part": 27,
-      "source_paragraph_start": 4090,
-      "source_paragraph_end_exclusive": 4258,
-      "paragraphs": 168,
-      "words": 1800,
-      "sha256_paragraph_sequence": "4c5d5a0fe493624db1cd2e31e79de33ee0d4098c8f4b27ff0c61a349eedff50a"
+      "source_paragraph_start": 4069,
+      "source_paragraph_end_exclusive": 4245,
+      "paragraphs": 176,
+      "words": 1794,
+      "sha256_paragraph_sequence": "d52fc910ee2526dbc29afbf6916cca06bf4521911939c63c5c97a7eb76701907"
     },
     {
       "work": "ctgp-explained",
       "part": 28,
-      "source_paragraph_start": 4258,
-      "source_paragraph_end_exclusive": 4455,
-      "paragraphs": 197,
-      "words": 1789,
-      "sha256_paragraph_sequence": "415f82c28f24588fb48619f425384ddb7a032dc3faa509270a5717243ddf14a3"
+      "source_paragraph_start": 4245,
+      "source_paragraph_end_exclusive": 4417,
+      "paragraphs": 172,
+      "words": 1788,
+      "sha256_paragraph_sequence": "eb0a6803764f32d8acfe3db458c3607306d2eb5eae8f0a793e6464d9d7663307"
     },
     {
       "work": "ctgp-explained",
       "part": 29,
-      "source_paragraph_start": 4455,
-      "source_paragraph_end_exclusive": 4641,
-      "paragraphs": 186,
-      "words": 1795,
-      "sha256_paragraph_sequence": "35fd66febd4209919d582d0ae5b4cd5b205c1fd1168e4b60e284050e0a7dc7d8"
+      "source_paragraph_start": 4417,
+      "source_paragraph_end_exclusive": 4617,
+      "paragraphs": 200,
+      "words": 1783,
+      "sha256_paragraph_sequence": "bf2d36b717ae89e0a5c9c1101b932221128d3497c1d9b7b3c2a02af06345bc83"
     },
     {
       "work": "ctgp-explained",
       "part": 30,
-      "source_paragraph_start": 4641,
-      "source_paragraph_end_exclusive": 4802,
-      "paragraphs": 161,
-      "words": 1790,
-      "sha256_paragraph_sequence": "580d4093b115e790eaf31e63a556fce6d5d5859a832d0b2ce1fe57b2fb3b3f9c"
+      "source_paragraph_start": 4617,
+      "source_paragraph_end_exclusive": 4788,
+      "paragraphs": 171,
+      "words": 1788,
+      "sha256_paragraph_sequence": "22eb8c1cf4b5ad943ee967fd6763021faf7261462803e3b667d6e66737e504b0"
     },
     {
       "work": "ctgp-explained",
       "part": 31,
-      "source_paragraph_start": 4802,
-      "source_paragraph_end_exclusive": 4986,
-      "paragraphs": 184,
+      "source_paragraph_start": 4788,
+      "source_paragraph_end_exclusive": 4961,
+      "paragraphs": 173,
       "words": 1789,
-      "sha256_paragraph_sequence": "bd2455b12b0b8f1afaf11c7b41a7a55c31404824879371c22f475cc9ffda0baa"
+      "sha256_paragraph_sequence": "c1247c2c7decd8146f972a798f9fef05457c2a2e1eff8316c5af4a62e3079905"
     },
     {
       "work": "ctgp-explained",
       "part": 32,
-      "source_paragraph_start": 4986,
-      "source_paragraph_end_exclusive": 5173,
-      "paragraphs": 187,
-      "words": 1785,
-      "sha256_paragraph_sequence": "08c731ddf1b1102911d56e6dea5b3058b88ad54651c68a032591f7b8ed924003"
+      "source_paragraph_start": 4961,
+      "source_paragraph_end_exclusive": 5145,
+      "paragraphs": 184,
+      "words": 1791,
+      "sha256_paragraph_sequence": "52340389fd1cb8a130b6c8d47fdd2cde12c79afc275eff0b2bfeaf83fe3c92da"
     },
     {
       "work": "ctgp-explained",
       "part": 33,
-      "source_paragraph_start": 5173,
-      "source_paragraph_end_exclusive": 5362,
-      "paragraphs": 189,
-      "words": 1793,
-      "sha256_paragraph_sequence": "bfaa93404c1a700ac170c1f93641aae6a7df18aad5ae9151e4c4e41b0f83f647"
+      "source_paragraph_start": 5145,
+      "source_paragraph_end_exclusive": 5333,
+      "paragraphs": 188,
+      "words": 1787,
+      "sha256_paragraph_sequence": "9cf5f50e10944cc296ffa2e19116d40ebbc0f5d3e5b36c9dd1aac139410386f4"
     },
     {
       "work": "ctgp-explained",
       "part": 34,
-      "source_paragraph_start": 5362,
-      "source_paragraph_end_exclusive": 5536,
-      "paragraphs": 174,
-      "words": 1786,
-      "sha256_paragraph_sequence": "8aebc6d47061820e92d15d30ca52929b7fd0004a8dd2aa6d7bd8582d1c1c46cc"
+      "source_paragraph_start": 5333,
+      "source_paragraph_end_exclusive": 5516,
+      "paragraphs": 183,
+      "words": 1799,
+      "sha256_paragraph_sequence": "4e8ac2751ccfac3135c4812366d89e5fad9b285aaa7a851460584e4050f77440"
     },
     {
       "work": "ctgp-explained",
       "part": 35,
-      "source_paragraph_start": 5536,
-      "source_paragraph_end_exclusive": 5686,
-      "paragraphs": 150,
-      "words": 1800,
-      "sha256_paragraph_sequence": "e08888332654e322429fe40134cafe83474202a923d5f198a0b5bae87679d176"
+      "source_paragraph_start": 5516,
+      "source_paragraph_end_exclusive": 5668,
+      "paragraphs": 152,
+      "words": 1784,
+      "sha256_paragraph_sequence": "9ecd28cdd6cafe06749b6c5b207cb36bc7424842302cf3b045b774d39cf543d0"
     },
     {
       "work": "ctgp-explained",
       "part": 36,
-      "source_paragraph_start": 5686,
-      "source_paragraph_end_exclusive": 5878,
-      "paragraphs": 192,
-      "words": 1784,
-      "sha256_paragraph_sequence": "c55f4890570c3f90646242fc361799e08ebef6a67455af90f15bba66c7bcce0a"
+      "source_paragraph_start": 5668,
+      "source_paragraph_end_exclusive": 5856,
+      "paragraphs": 188,
+      "words": 1789,
+      "sha256_paragraph_sequence": "f2a805dcda17f31bd1dcf334a93037e71ad07568787dae6ba25b7f20597a54aa"
     },
     {
       "work": "ctgp-explained",
       "part": 37,
-      "source_paragraph_start": 5878,
-      "source_paragraph_end_exclusive": 6054,
-      "paragraphs": 176,
-      "words": 1789,
-      "sha256_paragraph_sequence": "8f858fe96a454d3be5d7dab1266e2f267bc1a9324137c6588f2eb4a17883bafb"
+      "source_paragraph_start": 5856,
+      "source_paragraph_end_exclusive": 6012,
+      "paragraphs": 156,
+      "words": 1794,
+      "sha256_paragraph_sequence": "8337f56ec106203738f6ab0f848e12a363c40308bb3221da6b028dfb44d5fc08"
     },
     {
       "work": "ctgp-explained",
       "part": 38,
-      "source_paragraph_start": 6054,
-      "source_paragraph_end_exclusive": 6226,
-      "paragraphs": 172,
-      "words": 1791,
-      "sha256_paragraph_sequence": "8bbea8c0691ba78a1dcd34a5b1f94633d38a2cfda32202fdef88ba0f91333dda"
+      "source_paragraph_start": 6012,
+      "source_paragraph_end_exclusive": 6214,
+      "paragraphs": 202,
+      "words": 1793,
+      "sha256_paragraph_sequence": "acc56701b05e066d80fbb1a3cfe6ef6715f3b5d7bee0ba7a370561f88d9d349f"
     },
     {
       "work": "ctgp-explained",
       "part": 39,
-      "source_paragraph_start": 6226,
-      "source_paragraph_end_exclusive": 6388,
-      "paragraphs": 162,
-      "words": 1797,
-      "sha256_paragraph_sequence": "4ab828c413ee55d8eee76e8a8b79e17aac2dea911247ebbc20e8de283e9b2961"
+      "source_paragraph_start": 6214,
+      "source_paragraph_end_exclusive": 6370,
+      "paragraphs": 156,
+      "words": 1789,
+      "sha256_paragraph_sequence": "3dcc56a85810521a1306631d7c4b70e672bf312c1effb09db9f12f50cb32cdac"
     },
     {
       "work": "ctgp-explained",
       "part": 40,
-      "source_paragraph_start": 6388,
-      "source_paragraph_end_exclusive": 6538,
-      "paragraphs": 150,
-      "words": 1799,
-      "sha256_paragraph_sequence": "5b35160e476b5a6af69338eebf0a799203df1cb5a51dbb57757e46f71d45957f"
+      "source_paragraph_start": 6370,
+      "source_paragraph_end_exclusive": 6529,
+      "paragraphs": 159,
+      "words": 1797,
+      "sha256_paragraph_sequence": "0fc46fb5a30ec80296d4e6b4dd5b5d9c5ae31930b9f7ab425d695c5e96d557f0"
     },
     {
       "work": "ctgp-explained",
       "part": 41,
-      "source_paragraph_start": 6538,
-      "source_paragraph_end_exclusive": 6697,
-      "paragraphs": 159,
-      "words": 1798,
-      "sha256_paragraph_sequence": "751150a954755e9d5122e000fbe333acbcec237bbc102befe497a79d9838808e"
+      "source_paragraph_start": 6529,
+      "source_paragraph_end_exclusive": 6676,
+      "paragraphs": 147,
+      "words": 1790,
+      "sha256_paragraph_sequence": "a24e0076891b5a329806d45286f125edd84dcbd335c335ec84d19a261c8a102b"
     },
     {
       "work": "ctgp-explained",
       "part": 42,
-      "source_paragraph_start": 6697,
-      "source_paragraph_end_exclusive": 6840,
-      "paragraphs": 143,
-      "words": 1792,
-      "sha256_paragraph_sequence": "643f980bafd821e24a3d43c078259f4d719c7a266fd4b6e17861e8ea7e577841"
+      "source_paragraph_start": 6676,
+      "source_paragraph_end_exclusive": 6826,
+      "paragraphs": 150,
+      "words": 1782,
+      "sha256_paragraph_sequence": "891c0db7f30ac3c730ec026c2f7ba138d07575e2c9d02d45f3fa385020d08f6b"
     },
     {
       "work": "ctgp-explained",
       "part": 43,
-      "source_paragraph_start": 6840,
-      "source_paragraph_end_exclusive": 6985,
+      "source_paragraph_start": 6826,
+      "source_paragraph_end_exclusive": 6971,
       "paragraphs": 145,
-      "words": 1785,
-      "sha256_paragraph_sequence": "555ff93374a946b074d91b756a6db6316f7eeb0b9d5dcb2cc883e2466c5fe76b"
+      "words": 1799,
+      "sha256_paragraph_sequence": "69744db2fdf4a9ab6f4ab1dce30c9197f4dc72c5383541862c99f52e3e573cda"
     },
     {
       "work": "ctgp-explained",
       "part": 44,
-      "source_paragraph_start": 6985,
-      "source_paragraph_end_exclusive": 7133,
-      "paragraphs": 148,
+      "source_paragraph_start": 6971,
+      "source_paragraph_end_exclusive": 7117,
+      "paragraphs": 146,
       "words": 1796,
-      "sha256_paragraph_sequence": "427e64652d8fe889822e018ee22bc783fb765d63e9a01473363aa6e95a689e62"
+      "sha256_paragraph_sequence": "082f2f3246a65e3fa6e9219795bc3793401e49d291a881364f60a2b68f32b300"
     },
     {
       "work": "ctgp-explained",
       "part": 45,
-      "source_paragraph_start": 7133,
-      "source_paragraph_end_exclusive": 7264,
-      "paragraphs": 131,
-      "words": 1793,
-      "sha256_paragraph_sequence": "26e142ac1e5bea98ce6f1fc25b21bf6b4e125539c76918360e947686332f539e"
+      "source_paragraph_start": 7117,
+      "source_paragraph_end_exclusive": 7262,
+      "paragraphs": 145,
+      "words": 1787,
+      "sha256_paragraph_sequence": "fb14d86c14ddcdc24ca9eeebac025d9ccfbc512c031699c1d377481796019aa9"
     },
     {
       "work": "ctgp-explained",
       "part": 46,
-      "source_paragraph_start": 7264,
-      "source_paragraph_end_exclusive": 7394,
+      "source_paragraph_start": 7262,
+      "source_paragraph_end_exclusive": 7392,
       "paragraphs": 130,
-      "words": 1777,
-      "sha256_paragraph_sequence": "7f8a817511430e09650cdcd6ce60389e86deb5765fecf7fbaa8ee5c8c6bba9aa"
+      "words": 1800,
+      "sha256_paragraph_sequence": "aa2a810b45e31d7674adf37b3227be3bcf5145d94d0f0f9fc21003d4a8f55740"
     },
     {
       "work": "ctgp-explained",
       "part": 47,
-      "source_paragraph_start": 7394,
+      "source_paragraph_start": 7392,
       "source_paragraph_end_exclusive": 7527,
-      "paragraphs": 133,
-      "words": 1786,
-      "sha256_paragraph_sequence": "1f35fd599367c97c25c89b2ef78291177d7187c362c32b90581c4043128c7ffb"
+      "paragraphs": 135,
+      "words": 1788,
+      "sha256_paragraph_sequence": "d7f9bf09818cf796ddc4662778abcbaedfe0f032c05f804b745cf3a81151a77c"
     },
     {
       "work": "ctgp-explained",
       "part": 48,
       "source_paragraph_start": 7527,
-      "source_paragraph_end_exclusive": 7655,
-      "paragraphs": 128,
-      "words": 1800,
-      "sha256_paragraph_sequence": "d62c9ac92b990d010769e00ea908020524823d7ba5ec7016e2fb324891f09071"
+      "source_paragraph_end_exclusive": 7641,
+      "paragraphs": 114,
+      "words": 1786,
+      "sha256_paragraph_sequence": "06084f8fb7fca12dca2090ee9c86c4f7e61563f3de9bc8c615eb6850780f7edd"
     },
     {
       "work": "ctgp-explained",
       "part": 49,
-      "source_paragraph_start": 7655,
-      "source_paragraph_end_exclusive": 7821,
-      "paragraphs": 166,
-      "words": 1794,
-      "sha256_paragraph_sequence": "c9702bd3d1fa71fe405f46eed730e7379b6424d0b5833469e47c0cd204796535"
+      "source_paragraph_start": 7641,
+      "source_paragraph_end_exclusive": 7797,
+      "paragraphs": 156,
+      "words": 1798,
+      "sha256_paragraph_sequence": "38853bb1c5e9638c3b457476077714bdd1dbbda7d65995f96d5be3aa356b24b6"
     },
     {
       "work": "ctgp-explained",
       "part": 50,
-      "source_paragraph_start": 7821,
-      "source_paragraph_end_exclusive": 7988,
-      "paragraphs": 167,
-      "words": 1798,
-      "sha256_paragraph_sequence": "d7f6fe0a98ba27e817e9e0d721b3338bc77ddd66de3038caa5488f711566a6f5"
+      "source_paragraph_start": 7797,
+      "source_paragraph_end_exclusive": 7967,
+      "paragraphs": 170,
+      "words": 1789,
+      "sha256_paragraph_sequence": "7604656ed441c891b5f9839f5b17c938c8f9bc6e358e5bde5d1ac7cc5e8590ca"
     },
     {
       "work": "ctgp-explained",
       "part": 51,
-      "source_paragraph_start": 7988,
-      "source_paragraph_end_exclusive": 8124,
-      "paragraphs": 136,
-      "words": 1790,
-      "sha256_paragraph_sequence": "4904d692593581e9811165598a262985866c744807d811cabdfb27c0a961969b"
+      "source_paragraph_start": 7967,
+      "source_paragraph_end_exclusive": 8113,
+      "paragraphs": 146,
+      "words": 1793,
+      "sha256_paragraph_sequence": "8dd6b9836120b4a048f627eddec4fb118fda93a0935ace946b8e38e3b405a303"
     },
     {
       "work": "ctgp-explained",
       "part": 52,
-      "source_paragraph_start": 8124,
-      "source_paragraph_end_exclusive": 8341,
-      "paragraphs": 217,
-      "words": 1790,
-      "sha256_paragraph_sequence": "dc2df02b07e6c47b0bf3054cef6178c19d9df3564078cc0fb95dd78c1b676cb8"
+      "source_paragraph_start": 8113,
+      "source_paragraph_end_exclusive": 8299,
+      "paragraphs": 186,
+      "words": 1800,
+      "sha256_paragraph_sequence": "02e5e380ce7de1dc9d148aeef7ae8c809265f77a3684be211f41ffebd76ae928"
     },
     {
       "work": "ctgp-explained",
       "part": 53,
-      "source_paragraph_start": 8341,
-      "source_paragraph_end_exclusive": 8523,
-      "paragraphs": 182,
-      "words": 1795,
-      "sha256_paragraph_sequence": "5b7c9495ee1fd0a04f03c4977e4ed3dcfb6e00d9cf7b8b56b1ead6dba32637f9"
+      "source_paragraph_start": 8299,
+      "source_paragraph_end_exclusive": 8508,
+      "paragraphs": 209,
+      "words": 1787,
+      "sha256_paragraph_sequence": "6b051f60a51e808b7faf09094774507d0c640c4d571fafeceef3072183f861be"
     },
     {
       "work": "ctgp-explained",
       "part": 54,
-      "source_paragraph_start": 8523,
-      "source_paragraph_end_exclusive": 8723,
-      "paragraphs": 200,
-      "words": 1792,
-      "sha256_paragraph_sequence": "267a9c8095b035289dd676cd701c8d95fb402649d662d7c1395b10b86758c3b1"
+      "source_paragraph_start": 8508,
+      "source_paragraph_end_exclusive": 8694,
+      "paragraphs": 186,
+      "words": 1797,
+      "sha256_paragraph_sequence": "ef0fbe586a8db559204bbf469957e81087f8684c972873191eefb9f8e6eae95f"
     },
     {
       "work": "ctgp-explained",
       "part": 55,
-      "source_paragraph_start": 8723,
-      "source_paragraph_end_exclusive": 8996,
-      "paragraphs": 273,
-      "words": 1793,
-      "sha256_paragraph_sequence": "9fbdff53f0dfd525e09b2d54783d627e3ba75f9a435a464b4dca8e545005ee1d"
+      "source_paragraph_start": 8694,
+      "source_paragraph_end_exclusive": 8936,
+      "paragraphs": 242,
+      "words": 1794,
+      "sha256_paragraph_sequence": "d940cda99d97e70ac42c045ebefb58e1c7ec4252fb0ce209cda5652d156afddd"
     },
     {
       "work": "ctgp-explained",
       "part": 56,
-      "source_paragraph_start": 8996,
-      "source_paragraph_end_exclusive": 9232,
-      "paragraphs": 236,
-      "words": 1800,
-      "sha256_paragraph_sequence": "4b5d3b84ebde410aa8ff6473499cd93713418059e750967712b0ee6322003291"
+      "source_paragraph_start": 8936,
+      "source_paragraph_end_exclusive": 9202,
+      "paragraphs": 266,
+      "words": 1790,
+      "sha256_paragraph_sequence": "fc8b2505fdea416faeb4c4339148faeec30afd7e9e53f93e5e035d3925202c0b"
     },
     {
       "work": "ctgp-explained",
       "part": 57,
-      "source_paragraph_start": 9232,
-      "source_paragraph_end_exclusive": 9413,
-      "paragraphs": 181,
-      "words": 1788,
-      "sha256_paragraph_sequence": "f6513affd725f4f6e4ba611462f8486ada224105360725a8a69b25de46ff2294"
+      "source_paragraph_start": 9202,
+      "source_paragraph_end_exclusive": 9382,
+      "paragraphs": 180,
+      "words": 1787,
+      "sha256_paragraph_sequence": "fd94293032571c1d6c1927cc7b4389bb723953100f647a3de75424f4844a0f12"
     },
     {
       "work": "ctgp-explained",
       "part": 58,
-      "source_paragraph_start": 9413,
-      "source_paragraph_end_exclusive": 9595,
-      "paragraphs": 182,
-      "words": 1792,
-      "sha256_paragraph_sequence": "997790531a015066200e5aaaa155956f2f3a0db106c33a8737e763705abdec30"
+      "source_paragraph_start": 9382,
+      "source_paragraph_end_exclusive": 9549,
+      "paragraphs": 167,
+      "words": 1795,
+      "sha256_paragraph_sequence": "5bd44c32ee0eae0de4df21a863d73f074ba0055cca635c67138410fcdc4dfd98"
     },
     {
       "work": "ctgp-explained",
       "part": 59,
-      "source_paragraph_start": 9595,
-      "source_paragraph_end_exclusive": 9780,
-      "paragraphs": 185,
-      "words": 1787,
-      "sha256_paragraph_sequence": "2a98d49686fdc474083c558ad83fe63a44e738a9f037a0bf3d547bb961aaa2e1"
+      "source_paragraph_start": 9549,
+      "source_paragraph_end_exclusive": 9760,
+      "paragraphs": 211,
+      "words": 1789,
+      "sha256_paragraph_sequence": "5cb0eb198879579c2f3af984fe7536fe827fb049be2c4dbe179f0e0c99b815b8"
     },
     {
       "work": "ctgp-explained",
       "part": 60,
-      "source_paragraph_start": 9780,
-      "source_paragraph_end_exclusive": 9959,
-      "paragraphs": 179,
-      "words": 1798,
-      "sha256_paragraph_sequence": "96dba517e4225daffdb4a09d3d9ae531c35b2677d9469d200a9eb441fec5eb26"
+      "source_paragraph_start": 9760,
+      "source_paragraph_end_exclusive": 9945,
+      "paragraphs": 185,
+      "words": 1793,
+      "sha256_paragraph_sequence": "b807bc8b476534e35b8b62fd8f9bbd0d1140498f9f967468fc361830fd134c8e"
     },
     {
       "work": "ctgp-explained",
       "part": 61,
-      "source_paragraph_start": 9959,
-      "source_paragraph_end_exclusive": 10199,
-      "paragraphs": 240,
-      "words": 1792,
-      "sha256_paragraph_sequence": "254ffd45aa173ec0507dcf1abfab48eb6e93f753b90e9923b80f0809da349702"
+      "source_paragraph_start": 9945,
+      "source_paragraph_end_exclusive": 10156,
+      "paragraphs": 211,
+      "words": 1800,
+      "sha256_paragraph_sequence": "02846435b796e30987eb20f21cf9603e6834ae5ccfdcaecb0dd4ba522d0aa994"
     },
     {
       "work": "ctgp-explained",
       "part": 62,
-      "source_paragraph_start": 10199,
-      "source_paragraph_end_exclusive": 10429,
+      "source_paragraph_start": 10156,
+      "source_paragraph_end_exclusive": 10386,
       "paragraphs": 230,
-      "words": 1795,
-      "sha256_paragraph_sequence": "99cc95a88012a8aa98cd14beeeb73360d309942afd3358032ef40b3852f74ae4"
+      "words": 1788,
+      "sha256_paragraph_sequence": "eb8004718f61ed35406e839372d18131457acea8e493363e8185ed16e62ba37d"
     },
     {
       "work": "ctgp-explained",
       "part": 63,
-      "source_paragraph_start": 10429,
-      "source_paragraph_end_exclusive": 10604,
-      "paragraphs": 175,
-      "words": 1800,
-      "sha256_paragraph_sequence": "eb9ed854ef2db9e7d4516fcb704ec6b8948c6975028331722f40b637ba381d75"
+      "source_paragraph_start": 10386,
+      "source_paragraph_end_exclusive": 10608,
+      "paragraphs": 222,
+      "words": 1795,
+      "sha256_paragraph_sequence": "27bc13e1875f6e1c8fb0974eb8636497d4952f5d39d73a4aec92e153442602cc"
     },
     {
       "work": "ctgp-explained",
       "part": 64,
-      "source_paragraph_start": 10604,
-      "source_paragraph_end_exclusive": 10851,
-      "paragraphs": 247,
-      "words": 1790,
-      "sha256_paragraph_sequence": "f648cd176abec16afe8e425716671f9fdb1f7ef08d1750d557054f3d35616ec2"
+      "source_paragraph_start": 10608,
+      "source_paragraph_end_exclusive": 10785,
+      "paragraphs": 177,
+      "words": 1798,
+      "sha256_paragraph_sequence": "b7d1a9c9a19a4fc050a0a4fed130ecc757c8cda59d771d1537f41800b1183b1e"
     },
     {
       "work": "ctgp-explained",
       "part": 65,
-      "source_paragraph_start": 10851,
-      "source_paragraph_end_exclusive": 11083,
-      "paragraphs": 232,
-      "words": 1798,
-      "sha256_paragraph_sequence": "3e48cefae7f11ad33a7764f0c1c87afbb4bbd941fe876bc5cbf3bd1aeab05693"
+      "source_paragraph_start": 10785,
+      "source_paragraph_end_exclusive": 11034,
+      "paragraphs": 249,
+      "words": 1796,
+      "sha256_paragraph_sequence": "ac926fcf56fd036f40ba60b2aaabd1d19de6305b67f87a87f6b39ec9fb82cd54"
     },
     {
       "work": "ctgp-explained",
       "part": 66,
-      "source_paragraph_start": 11083,
-      "source_paragraph_end_exclusive": 11311,
-      "paragraphs": 228,
-      "words": 1800,
-      "sha256_paragraph_sequence": "dcc184b2fdf19dee1ade148248df4ca4e5b37b8f5040f73e4e2c8dd9cdabc8b1"
+      "source_paragraph_start": 11034,
+      "source_paragraph_end_exclusive": 11260,
+      "paragraphs": 226,
+      "words": 1799,
+      "sha256_paragraph_sequence": "398ee7d60b5b6fa9ec0adc6b4b704c50c571cde92b817412fa27a2d706c167bd"
     },
     {
       "work": "ctgp-explained",
       "part": 67,
-      "source_paragraph_start": 11311,
-      "source_paragraph_end_exclusive": 11360,
-      "paragraphs": 49,
-      "words": 515,
-      "sha256_paragraph_sequence": "75b606376bd07ed506da61543505fe262db330aa9468664a24aaf2be728e1423"
+      "source_paragraph_start": 11260,
+      "source_paragraph_end_exclusive": 11409,
+      "paragraphs": 149,
+      "words": 1261,
+      "sha256_paragraph_sequence": "08708d34b3481af30246e43283b4f555dd4003b5c84facd5272a54ac93d08ef8"
     },
     {
       "work": "bctgp-explained",
       "part": 1,
       "source_paragraph_start": 0,
-      "source_paragraph_end_exclusive": 160,
-      "paragraphs": 160,
-      "words": 1794,
-      "sha256_paragraph_sequence": "ad7c28c70cc6f01ffca99fc000664e06c27ca6d4996e89bbf06b66b0f598e899"
+      "source_paragraph_end_exclusive": 143,
+      "paragraphs": 143,
+      "words": 1798,
+      "sha256_paragraph_sequence": "e908d06e955ab97101c0060cd3077615fe6ae1dd9799593304053e7f92f4e152"
     },
     {
       "work": "bctgp-explained",
       "part": 2,
-      "source_paragraph_start": 160,
-      "source_paragraph_end_exclusive": 317,
-      "paragraphs": 157,
-      "words": 1788,
-      "sha256_paragraph_sequence": "26050650956547e4639ed7009d64fb9585338c88eeb791e5d6118ffabbdc2f14"
+      "source_paragraph_start": 143,
+      "source_paragraph_end_exclusive": 307,
+      "paragraphs": 164,
+      "words": 1795,
+      "sha256_paragraph_sequence": "3782f69c0946dadcded980c8db98e12acb87c0b4c26f1ef1aa67311f83814657"
     },
     {
       "work": "bctgp-explained",
       "part": 3,
-      "source_paragraph_start": 317,
-      "source_paragraph_end_exclusive": 482,
-      "paragraphs": 165,
-      "words": 1792,
-      "sha256_paragraph_sequence": "8ebd761bdac57c6616ca7d64ea6cb5e54c692bef23b7952999619976c7dde2c0"
+      "source_paragraph_start": 307,
+      "source_paragraph_end_exclusive": 464,
+      "paragraphs": 157,
+      "words": 1796,
+      "sha256_paragraph_sequence": "082462139fe8f98897ffbed138d270416b69e900988dbf6e688b28876af305ab"
     },
     {
       "work": "bctgp-explained",
       "part": 4,
-      "source_paragraph_start": 482,
-      "source_paragraph_end_exclusive": 633,
-      "paragraphs": 151,
-      "words": 1800,
-      "sha256_paragraph_sequence": "57bd2147bbad0c07dc7744d614ae0893151b3eed512561ab897012d53078781e"
+      "source_paragraph_start": 464,
+      "source_paragraph_end_exclusive": 620,
+      "paragraphs": 156,
+      "words": 1794,
+      "sha256_paragraph_sequence": "07f99098a91092a686df7c674beff49c96f0e954482eb367a6fd7c61a7a3e924"
     },
     {
       "work": "bctgp-explained",
       "part": 5,
-      "source_paragraph_start": 633,
-      "source_paragraph_end_exclusive": 777,
-      "paragraphs": 144,
-      "words": 1795,
-      "sha256_paragraph_sequence": "000dddbf05cd46563f7bbd7b8d879264e546e33eb7aefa5253d852e1a757018c"
+      "source_paragraph_start": 620,
+      "source_paragraph_end_exclusive": 773,
+      "paragraphs": 153,
+      "words": 1797,
+      "sha256_paragraph_sequence": "623ecad347c4cd1ee66ddec74ef2256a53161128ac03042bbaa63f30bba1aab1"
     },
     {
       "work": "bctgp-explained",
       "part": 6,
-      "source_paragraph_start": 777,
-      "source_paragraph_end_exclusive": 917,
-      "paragraphs": 140,
-      "words": 1797,
-      "sha256_paragraph_sequence": "6c6f65fa1585cdf8e96ac2b908fca1b4257e8af4da0da3878bfefaaf91d0bbec"
+      "source_paragraph_start": 773,
+      "source_paragraph_end_exclusive": 900,
+      "paragraphs": 127,
+      "words": 1800,
+      "sha256_paragraph_sequence": "91d286e980043da28a8aab41c2c9d2aee4b9f8ff7b5be8e9f6bb74865a5c297f"
     },
     {
       "work": "bctgp-explained",
       "part": 7,
-      "source_paragraph_start": 917,
-      "source_paragraph_end_exclusive": 1048,
-      "paragraphs": 131,
-      "words": 1793,
-      "sha256_paragraph_sequence": "87b5ff260fc8976f6f23210f60bf8a64729e1156cbd97bf2fdd66eced6d04938"
+      "source_paragraph_start": 900,
+      "source_paragraph_end_exclusive": 1044,
+      "paragraphs": 144,
+      "words": 1790,
+      "sha256_paragraph_sequence": "07a0d6b2f2e313a86b93c2ca484475cf8ba9baf39dbb6441f7d81bf09bef1515"
     },
     {
       "work": "bctgp-explained",
       "part": 8,
-      "source_paragraph_start": 1048,
-      "source_paragraph_end_exclusive": 1185,
-      "paragraphs": 137,
-      "words": 1786,
-      "sha256_paragraph_sequence": "01ac7ace65561ddcbc7c06d1412c180644c5c5ad427a0d0c2fba25a52510076b"
+      "source_paragraph_start": 1044,
+      "source_paragraph_end_exclusive": 1182,
+      "paragraphs": 138,
+      "words": 1783,
+      "sha256_paragraph_sequence": "2694e5d4e37ad1d7334f4bd32d59538de3e4ed03a26adbc3dcbb63ce8059a9f3"
     },
     {
       "work": "bctgp-explained",
       "part": 9,
-      "source_paragraph_start": 1185,
-      "source_paragraph_end_exclusive": 1337,
-      "paragraphs": 152,
-      "words": 1792,
-      "sha256_paragraph_sequence": "cb2bb44be5ee3de45b54a72da3a41019652dc6fb55335e7bc31ca93037dd3b12"
+      "source_paragraph_start": 1182,
+      "source_paragraph_end_exclusive": 1321,
+      "paragraphs": 139,
+      "words": 1789,
+      "sha256_paragraph_sequence": "337b05af1fcc19829a6d34ab36ebcbd636a7d2602c856d3a95095702f3964950"
     },
     {
       "work": "bctgp-explained",
       "part": 10,
-      "source_paragraph_start": 1337,
-      "source_paragraph_end_exclusive": 1475,
-      "paragraphs": 138,
-      "words": 1796,
-      "sha256_paragraph_sequence": "03479814ba6baf0efb0ed5cb257a370964d32ce8dde81b191b7313753915ae9c"
+      "source_paragraph_start": 1321,
+      "source_paragraph_end_exclusive": 1466,
+      "paragraphs": 145,
+      "words": 1786,
+      "sha256_paragraph_sequence": "ee9a8799958f3c075ae98a07a6f912b85b4a76cf760cebaf59e72c1d5b7f10ed"
     },
     {
       "work": "bctgp-explained",
       "part": 11,
-      "source_paragraph_start": 1475,
-      "source_paragraph_end_exclusive": 1621,
-      "paragraphs": 146,
-      "words": 1791,
-      "sha256_paragraph_sequence": "913986902ec8ffbef922648af91861969a3b7b7ab3d23983dd3d47099ee75bdb"
+      "source_paragraph_start": 1466,
+      "source_paragraph_end_exclusive": 1615,
+      "paragraphs": 149,
+      "words": 1796,
+      "sha256_paragraph_sequence": "1914b9fbba70b5622f5b22672da04bafe8eaf49012a1d1f5daeeac57c20f83e9"
     },
     {
       "work": "bctgp-explained",
       "part": 12,
-      "source_paragraph_start": 1621,
-      "source_paragraph_end_exclusive": 1780,
-      "paragraphs": 159,
-      "words": 1796,
-      "sha256_paragraph_sequence": "57b4c0471366c7739edd39c04a6127bc8cfc62d9ad12ef390b6caf87b86258d4"
+      "source_paragraph_start": 1615,
+      "source_paragraph_end_exclusive": 1758,
+      "paragraphs": 143,
+      "words": 1799,
+      "sha256_paragraph_sequence": "6144d9a69f35fc84e8f50c2d66bf45ce617b5c7025fbfedaeaf151a721a420f5"
     },
     {
       "work": "bctgp-explained",
       "part": 13,
-      "source_paragraph_start": 1780,
-      "source_paragraph_end_exclusive": 1942,
-      "paragraphs": 162,
-      "words": 1786,
-      "sha256_paragraph_sequence": "c00d1565dab8f3f63464928d05316d54b66e1b3a99a0931313f40acb024eeb1e"
+      "source_paragraph_start": 1758,
+      "source_paragraph_end_exclusive": 1924,
+      "paragraphs": 166,
+      "words": 1800,
+      "sha256_paragraph_sequence": "0601e1d00fa5dab940a82d96ba94a240764bb5dff7c6d0ef4f4f58c15a6917dd"
     },
     {
       "work": "bctgp-explained",
       "part": 14,
-      "source_paragraph_start": 1942,
-      "source_paragraph_end_exclusive": 2100,
-      "paragraphs": 158,
-      "words": 1790,
-      "sha256_paragraph_sequence": "533fd6c0cf2bbc1d0a433b6a246315650f4eb3deea90d3906342644ede6ed6ae"
+      "source_paragraph_start": 1924,
+      "source_paragraph_end_exclusive": 2087,
+      "paragraphs": 163,
+      "words": 1800,
+      "sha256_paragraph_sequence": "fd296d00cbb29d8aec8164a3c517711dfd9b27e0fe13cc334bec4aedae3c86ed"
     },
     {
       "work": "bctgp-explained",
       "part": 15,
-      "source_paragraph_start": 2100,
-      "source_paragraph_end_exclusive": 2279,
-      "paragraphs": 179,
-      "words": 1792,
-      "sha256_paragraph_sequence": "029702d7d52e43185e90e24c4816d11dd9d8d4d84c1536205ec92ea6e05ad7e8"
+      "source_paragraph_start": 2087,
+      "source_paragraph_end_exclusive": 2252,
+      "paragraphs": 165,
+      "words": 1796,
+      "sha256_paragraph_sequence": "8c87039112c973590206dbb0e596efcc6b5997d5253a7870b21dd4526a22ffd6"
     },
     {
       "work": "bctgp-explained",
       "part": 16,
-      "source_paragraph_start": 2279,
-      "source_paragraph_end_exclusive": 2443,
-      "paragraphs": 164,
-      "words": 1799,
-      "sha256_paragraph_sequence": "d4f452aeaebc859e1f4688ed237b1ac355619ad0b7a6c0eef394667063c386d0"
+      "source_paragraph_start": 2252,
+      "source_paragraph_end_exclusive": 2426,
+      "paragraphs": 174,
+      "words": 1795,
+      "sha256_paragraph_sequence": "a862efa9272f53e2c71eae35fed4534b9fef0d21ce418c00eb40d6b19e3ed2f5"
     },
     {
       "work": "bctgp-explained",
       "part": 17,
-      "source_paragraph_start": 2443,
-      "source_paragraph_end_exclusive": 2562,
-      "paragraphs": 119,
-      "words": 1784,
-      "sha256_paragraph_sequence": "f73e35e0ccd803052f8ab4e2d04d92a722890d74ed7d8640c3ff181029af06ea"
+      "source_paragraph_start": 2426,
+      "source_paragraph_end_exclusive": 2566,
+      "paragraphs": 140,
+      "words": 1795,
+      "sha256_paragraph_sequence": "b50fc929a9803923a8ed6bdd626a26188afafa697484594c5c1110b44ca58323"
     },
     {
       "work": "bctgp-explained",
       "part": 18,
-      "source_paragraph_start": 2562,
-      "source_paragraph_end_exclusive": 2702,
-      "paragraphs": 140,
-      "words": 1794,
-      "sha256_paragraph_sequence": "f7ce0bf0f679699ece917a5bee5953c443c1603f51772155bc0d9ccf3619ce5b"
+      "source_paragraph_start": 2566,
+      "source_paragraph_end_exclusive": 2687,
+      "paragraphs": 121,
+      "words": 1799,
+      "sha256_paragraph_sequence": "6bb254bf19328b7beaec7f493bb6c7e5531f19b149f37f3a8609067f5cb091aa"
     },
     {
       "work": "bctgp-explained",
       "part": 19,
-      "source_paragraph_start": 2702,
-      "source_paragraph_end_exclusive": 2877,
-      "paragraphs": 175,
+      "source_paragraph_start": 2687,
+      "source_paragraph_end_exclusive": 2856,
+      "paragraphs": 169,
       "words": 1793,
-      "sha256_paragraph_sequence": "7eedad885ed4e8e099721326b039b4a5d3e2b61bea05183313d99569ebbc1c6c"
+      "sha256_paragraph_sequence": "67cd6dac846af71e9105dbfa74cefcfd64f6756dbf31a19e7834218ceb098cbc"
     },
     {
       "work": "bctgp-explained",
       "part": 20,
-      "source_paragraph_start": 2877,
-      "source_paragraph_end_exclusive": 3055,
-      "paragraphs": 178,
-      "words": 1799,
-      "sha256_paragraph_sequence": "34167896dc9619a63ef4adbf23a93956b6b66e6a6efde05d0d97a8fda754acb2"
+      "source_paragraph_start": 2856,
+      "source_paragraph_end_exclusive": 3038,
+      "paragraphs": 182,
+      "words": 1789,
+      "sha256_paragraph_sequence": "5ee5b33ad3a92360423100caf46e2398abbf90103b226373708cf2773fc0a981"
     },
     {
       "work": "bctgp-explained",
       "part": 21,
-      "source_paragraph_start": 3055,
-      "source_paragraph_end_exclusive": 3214,
-      "paragraphs": 159,
-      "words": 1795,
-      "sha256_paragraph_sequence": "a49f89b9ff3f8d718f5cc8e908ea89c918632c1ccbbbbcad93c8fc8bb232e78f"
+      "source_paragraph_start": 3038,
+      "source_paragraph_end_exclusive": 3202,
+      "paragraphs": 164,
+      "words": 1797,
+      "sha256_paragraph_sequence": "bbd7e57fcd5f1552cae4d2042af07138bb812127011e12370266d42f1dcf6a30"
     },
     {
       "work": "bctgp-explained",
       "part": 22,
-      "source_paragraph_start": 3214,
-      "source_paragraph_end_exclusive": 3392,
-      "paragraphs": 178,
-      "words": 1795,
-      "sha256_paragraph_sequence": "38365b5a6a309e68c5fb2ac1f1858df0e7cec38f043f023d90424efad7774149"
+      "source_paragraph_start": 3202,
+      "source_paragraph_end_exclusive": 3370,
+      "paragraphs": 168,
+      "words": 1797,
+      "sha256_paragraph_sequence": "68b89e16ad4cae47fd125b04aed16671557a047740e3640e6a1f50cec14ecb25"
     },
     {
       "work": "bctgp-explained",
       "part": 23,
-      "source_paragraph_start": 3392,
-      "source_paragraph_end_exclusive": 3549,
-      "paragraphs": 157,
-      "words": 1788,
-      "sha256_paragraph_sequence": "2caeaf0f017e09ec225ed76d02c8861d8768ca15a2df750a427cd48abb80565b"
+      "source_paragraph_start": 3370,
+      "source_paragraph_end_exclusive": 3538,
+      "paragraphs": 168,
+      "words": 1789,
+      "sha256_paragraph_sequence": "32a1b1dbd90a0adbcfcb5b2850ae43d1b2a5037fb3b0ccb4d48a7f2b47d5a7e0"
     },
     {
       "work": "bctgp-explained",
       "part": 24,
-      "source_paragraph_start": 3549,
-      "source_paragraph_end_exclusive": 3708,
+      "source_paragraph_start": 3538,
+      "source_paragraph_end_exclusive": 3697,
       "paragraphs": 159,
-      "words": 1796,
-      "sha256_paragraph_sequence": "5a8385b1ac87dc78266d2daf6142bb93a8577f6def92b6a809c70cdc21cccaea"
+      "words": 1797,
+      "sha256_paragraph_sequence": "9040df397ac7e9d891c84d9b425e8b01c546d60083de81fc21f2ca1dfb54289a"
     },
     {
       "work": "bctgp-explained",
       "part": 25,
-      "source_paragraph_start": 3708,
-      "source_paragraph_end_exclusive": 3868,
-      "paragraphs": 160,
-      "words": 1789,
-      "sha256_paragraph_sequence": "3b6d3c3c09ecec98179c12478c761bc6b3f921580704385230bc037cad4e05ee"
+      "source_paragraph_start": 3697,
+      "source_paragraph_end_exclusive": 3847,
+      "paragraphs": 150,
+      "words": 1791,
+      "sha256_paragraph_sequence": "6a4a3851b06e4033a1ecb200ea05522534fa509a9cdef31a8a1fad147ba63fea"
     },
     {
       "work": "bctgp-explained",
       "part": 26,
-      "source_paragraph_start": 3868,
-      "source_paragraph_end_exclusive": 4020,
-      "paragraphs": 152,
-      "words": 1791,
-      "sha256_paragraph_sequence": "5d78253f8aac1fbfccbdaadaa761a72aff7cddc59594ac3bfacee2d36f7def36"
+      "source_paragraph_start": 3847,
+      "source_paragraph_end_exclusive": 4007,
+      "paragraphs": 160,
+      "words": 1790,
+      "sha256_paragraph_sequence": "566220f8ce34f41eac53554228847b3ec62a080cd46e12cd3a11bbc898c614f7"
     },
     {
       "work": "bctgp-explained",
       "part": 27,
-      "source_paragraph_start": 4020,
-      "source_paragraph_end_exclusive": 4196,
-      "paragraphs": 176,
-      "words": 1794,
-      "sha256_paragraph_sequence": "d87cf072e3bec5af049848afe65917d8a73fd6d07b4de2414c4c15acb955bacd"
+      "source_paragraph_start": 4007,
+      "source_paragraph_end_exclusive": 4181,
+      "paragraphs": 174,
+      "words": 1798,
+      "sha256_paragraph_sequence": "324c9ef447205bc3f0223ad7e24bbd55eadeb35853790481a419592ae92b38ac"
     },
     {
       "work": "bctgp-explained",
       "part": 28,
-      "source_paragraph_start": 4196,
-      "source_paragraph_end_exclusive": 4363,
-      "paragraphs": 167,
-      "words": 1791,
-      "sha256_paragraph_sequence": "ee414594b7369098c1fa81e403788e8a82bdc9e2405b3a9c5062c82c0f81e3bf"
+      "source_paragraph_start": 4181,
+      "source_paragraph_end_exclusive": 4349,
+      "paragraphs": 168,
+      "words": 1785,
+      "sha256_paragraph_sequence": "0ee9da11cd0b2cb10042c3146e323595d75d5a8f854242d24921455dfe904cf1"
     },
     {
       "work": "bctgp-explained",
       "part": 29,
-      "source_paragraph_start": 4363,
-      "source_paragraph_end_exclusive": 4514,
-      "paragraphs": 151,
-      "words": 1794,
-      "sha256_paragraph_sequence": "5b1e85935e9e15c5b730e4a0c38fa4b3ba60b395992c92d12f5c6ac6ac6a3a65"
+      "source_paragraph_start": 4349,
+      "source_paragraph_end_exclusive": 4504,
+      "paragraphs": 155,
+      "words": 1787,
+      "sha256_paragraph_sequence": "1c3689eda77d517c2a39b5ed924dc49bb758cf5c6feceb1006e0d22f81c9dcdd"
     },
     {
       "work": "bctgp-explained",
       "part": 30,
-      "source_paragraph_start": 4514,
-      "source_paragraph_end_exclusive": 4655,
-      "paragraphs": 141,
-      "words": 1793,
-      "sha256_paragraph_sequence": "9c24747addc3a7787bc53d1c3c88f1e4121c91b6a985640afae3705b11c3f679"
+      "source_paragraph_start": 4504,
+      "source_paragraph_end_exclusive": 4649,
+      "paragraphs": 145,
+      "words": 1795,
+      "sha256_paragraph_sequence": "272f61281a53f4617ccf402f536cfe88db9427c1870e18c66efbeb3067f8aa3c"
     },
     {
       "work": "bctgp-explained",
       "part": 31,
-      "source_paragraph_start": 4655,
-      "source_paragraph_end_exclusive": 4807,
-      "paragraphs": 152,
+      "source_paragraph_start": 4649,
+      "source_paragraph_end_exclusive": 4799,
+      "paragraphs": 150,
       "words": 1800,
-      "sha256_paragraph_sequence": "f6eb7a4cf390e7180ae51e28d78de5a915780b047c233d655823cfa57680d5ed"
+      "sha256_paragraph_sequence": "7dd5c5ca97871b9a61df8c0ce84dd5638f18267f0dee59cf5e4bd45268f05bec"
     },
     {
       "work": "bctgp-explained",
       "part": 32,
-      "source_paragraph_start": 4807,
-      "source_paragraph_end_exclusive": 4961,
-      "paragraphs": 154,
+      "source_paragraph_start": 4799,
+      "source_paragraph_end_exclusive": 4940,
+      "paragraphs": 141,
       "words": 1793,
-      "sha256_paragraph_sequence": "b3f34573f31731823c855f2c3781f5e97efa3bb9e5d659b851594a9a05985d47"
+      "sha256_paragraph_sequence": "52998994e27f34dfcd904e9e9f947a273a2993eddd3b7c200ffb8c30cf67cee7"
     },
     {
       "work": "bctgp-explained",
       "part": 33,
-      "source_paragraph_start": 4961,
-      "source_paragraph_end_exclusive": 5130,
-      "paragraphs": 169,
+      "source_paragraph_start": 4940,
+      "source_paragraph_end_exclusive": 5116,
+      "paragraphs": 176,
       "words": 1800,
-      "sha256_paragraph_sequence": "9ea13f416926a130f74d1288c1de365e1d7991c50b80b93385181d3c82fca269"
+      "sha256_paragraph_sequence": "4e9ed78fd63b1c9f545b35ce842b87da89a2dfea69aa2c7e6c2266492bddde16"
     },
     {
       "work": "bctgp-explained",
       "part": 34,
-      "source_paragraph_start": 5130,
-      "source_paragraph_end_exclusive": 5321,
-      "paragraphs": 191,
-      "words": 1793,
-      "sha256_paragraph_sequence": "3e033daada3b79db8bc7b94d8a544adaef5976d0d55c4eacfb1ae982b45bc838"
+      "source_paragraph_start": 5116,
+      "source_paragraph_end_exclusive": 5284,
+      "paragraphs": 168,
+      "words": 1794,
+      "sha256_paragraph_sequence": "0793a90fd000774069e3d90a4c0929e5cb087115a0d92bc2d0b3f421db8a59b9"
     },
     {
       "work": "bctgp-explained",
       "part": 35,
-      "source_paragraph_start": 5321,
-      "source_paragraph_end_exclusive": 5502,
-      "paragraphs": 181,
-      "words": 1789,
-      "sha256_paragraph_sequence": "c6cfc7c1f2bd2106127d0f98ce4e3744559cb7f09fc2eb7b4a2f4dd942249989"
+      "source_paragraph_start": 5284,
+      "source_paragraph_end_exclusive": 5481,
+      "paragraphs": 197,
+      "words": 1784,
+      "sha256_paragraph_sequence": "aea6047b3679ea00e1f29455d2dca81a41a035198a3beaafd90951c80c495c4b"
     },
     {
       "work": "bctgp-explained",
       "part": 36,
-      "source_paragraph_start": 5502,
-      "source_paragraph_end_exclusive": 5663,
-      "paragraphs": 161,
+      "source_paragraph_start": 5481,
+      "source_paragraph_end_exclusive": 5650,
+      "paragraphs": 169,
       "words": 1792,
-      "sha256_paragraph_sequence": "8a5600b032d7d1a9b2661e9609d1583b000d002c726a8734894940bdd75e2549"
+      "sha256_paragraph_sequence": "4a515b0b163b097f08799fba699491bbd5f3f29561c3ad5bedc57645f3a81425"
     },
     {
       "work": "bctgp-explained",
       "part": 37,
-      "source_paragraph_start": 5663,
-      "source_paragraph_end_exclusive": 5845,
-      "paragraphs": 182,
-      "words": 1792,
-      "sha256_paragraph_sequence": "ca63a9130de79f69cd932df6b5694c82509c1a3af458171d8f37edc20c7c424e"
+      "source_paragraph_start": 5650,
+      "source_paragraph_end_exclusive": 5820,
+      "paragraphs": 170,
+      "words": 1784,
+      "sha256_paragraph_sequence": "576d11ceda67c1fce3f9f57e5c9fbcf780384fb071e1128d5f7ba80f2190a262"
     },
     {
       "work": "bctgp-explained",
       "part": 38,
-      "source_paragraph_start": 5845,
-      "source_paragraph_end_exclusive": 6032,
-      "paragraphs": 187,
-      "words": 1788,
-      "sha256_paragraph_sequence": "81460fbbe027c1abc0d587077e44e2c07d9741969c2949f4d6923d154f7c76d8"
+      "source_paragraph_start": 5820,
+      "source_paragraph_end_exclusive": 6008,
+      "paragraphs": 188,
+      "words": 1797,
+      "sha256_paragraph_sequence": "db737aaf9ff13d325811f74f457dd2325a3edb3a9c8580c8bb7bb134ec2340fe"
     },
     {
       "work": "bctgp-explained",
       "part": 39,
-      "source_paragraph_start": 6032,
-      "source_paragraph_end_exclusive": 6222,
-      "paragraphs": 190,
-      "words": 1779,
-      "sha256_paragraph_sequence": "a13aaf8a89341e6be7880a33de6ce5714397f04fb6e17f9d08ecfa33c8d23022"
+      "source_paragraph_start": 6008,
+      "source_paragraph_end_exclusive": 6195,
+      "paragraphs": 187,
+      "words": 1797,
+      "sha256_paragraph_sequence": "ceded02d5123e3d2ad91505b6f72a5a0e196312b5be7995393751304edbc0d6d"
     },
     {
       "work": "bctgp-explained",
       "part": 40,
-      "source_paragraph_start": 6222,
-      "source_paragraph_end_exclusive": 6393,
-      "paragraphs": 171,
-      "words": 1796,
-      "sha256_paragraph_sequence": "8d1856a8822d7756e5cdd5ddbc8628fd93434395a17d6a3c9784a2a63c1d0a3f"
+      "source_paragraph_start": 6195,
+      "source_paragraph_end_exclusive": 6379,
+      "paragraphs": 184,
+      "words": 1791,
+      "sha256_paragraph_sequence": "589a235cd16cca2049d420056993a1dfaf52b399255080973874f279b5f7e1b0"
     },
     {
       "work": "bctgp-explained",
       "part": 41,
-      "source_paragraph_start": 6393,
-      "source_paragraph_end_exclusive": 6542,
-      "paragraphs": 149,
-      "words": 1797,
-      "sha256_paragraph_sequence": "c345b4eea4472d65bb075eef95405c1a769caa6f8d0984c66a7173611362d8b3"
+      "source_paragraph_start": 6379,
+      "source_paragraph_end_exclusive": 6532,
+      "paragraphs": 153,
+      "words": 1799,
+      "sha256_paragraph_sequence": "d65a5dc197fa7e02955a4a465931cd694d6364c1737ea93963298c17f678d58a"
     },
     {
       "work": "bctgp-explained",
       "part": 42,
-      "source_paragraph_start": 6542,
-      "source_paragraph_end_exclusive": 6734,
-      "paragraphs": 192,
-      "words": 1797,
-      "sha256_paragraph_sequence": "dc15b04fab3d5103847304e222c7acb88adc6b21a43f3e429d1a740a1dbc305a"
+      "source_paragraph_start": 6532,
+      "source_paragraph_end_exclusive": 6708,
+      "paragraphs": 176,
+      "words": 1795,
+      "sha256_paragraph_sequence": "4b1d4db1ae170ae9b5387bab8b3e932bee078f2758a8fa1572cb4b692a596622"
     },
     {
       "work": "bctgp-explained",
       "part": 43,
-      "source_paragraph_start": 6734,
-      "source_paragraph_end_exclusive": 6903,
-      "paragraphs": 169,
-      "words": 1796,
-      "sha256_paragraph_sequence": "9c105a0876ab6901a7245dc374bfa97305231e46a87af30a4eaba7edad91bee5"
+      "source_paragraph_start": 6708,
+      "source_paragraph_end_exclusive": 6866,
+      "paragraphs": 158,
+      "words": 1793,
+      "sha256_paragraph_sequence": "1180c2be3605f962a74a1c615a0a0032fb3b005b9e37247ee11ca644f49ce71d"
     },
     {
       "work": "bctgp-explained",
       "part": 44,
-      "source_paragraph_start": 6903,
-      "source_paragraph_end_exclusive": 7088,
-      "paragraphs": 185,
-      "words": 1793,
-      "sha256_paragraph_sequence": "b4857a1231e75308d461af0ebdd90b04d8334726e846da0a3cd581ae6eaaaefc"
+      "source_paragraph_start": 6866,
+      "source_paragraph_end_exclusive": 7066,
+      "paragraphs": 200,
+      "words": 1789,
+      "sha256_paragraph_sequence": "3b527a06ce2b6c2406d84fa384441c5185760c8d4d49feae39efc81885c23994"
     },
     {
       "work": "bctgp-explained",
       "part": 45,
-      "source_paragraph_start": 7088,
-      "source_paragraph_end_exclusive": 7243,
-      "paragraphs": 155,
-      "words": 1792,
-      "sha256_paragraph_sequence": "c3977192d916dcf9a8149cc561a0ed97b95053d405e2f0ce0ee75ee97120bb2b"
+      "source_paragraph_start": 7066,
+      "source_paragraph_end_exclusive": 7230,
+      "paragraphs": 164,
+      "words": 1793,
+      "sha256_paragraph_sequence": "54cf5d407a49dbec6de76fe2edc34740fbb37b8a6ef9686248231ddb94a5db59"
     },
     {
       "work": "bctgp-explained",
       "part": 46,
-      "source_paragraph_start": 7243,
-      "source_paragraph_end_exclusive": 7397,
-      "paragraphs": 154,
-      "words": 1789,
-      "sha256_paragraph_sequence": "25dd74523e2b7434884f8410fd23a29951d8c9c9ee95e6d12536d8ef7dc09e4a"
+      "source_paragraph_start": 7230,
+      "source_paragraph_end_exclusive": 7391,
+      "paragraphs": 161,
+      "words": 1795,
+      "sha256_paragraph_sequence": "c92b9e6e1c78df9bd97e45589adbc2654d5bb989bd641b5c1ca05e64d466155c"
     },
     {
       "work": "bctgp-explained",
       "part": 47,
-      "source_paragraph_start": 7397,
-      "source_paragraph_end_exclusive": 7553,
-      "paragraphs": 156,
-      "words": 1790,
-      "sha256_paragraph_sequence": "0eabc767544f317e54c49e8dfbb9d3520d88039363d09249e436a814369a0c45"
+      "source_paragraph_start": 7391,
+      "source_paragraph_end_exclusive": 7537,
+      "paragraphs": 146,
+      "words": 1796,
+      "sha256_paragraph_sequence": "94cddb45bb420d4a29b02d9b3d99a86138742406c563bdb1e723aaf83a4b3306"
     },
     {
       "work": "bctgp-explained",
       "part": 48,
-      "source_paragraph_start": 7553,
-      "source_paragraph_end_exclusive": 7691,
-      "paragraphs": 138,
-      "words": 1794,
-      "sha256_paragraph_sequence": "b29fc645ee4dbdbdbfd06783db1caf60483f1f114880efb26f601b1a5144a74a"
+      "source_paragraph_start": 7537,
+      "source_paragraph_end_exclusive": 7692,
+      "paragraphs": 155,
+      "words": 1782,
+      "sha256_paragraph_sequence": "b34d8887b1b39f954c0765f5e40ad1db1e4b79ccec06dbb77c9607d8bbb1be03"
     },
     {
       "work": "bctgp-explained",
       "part": 49,
-      "source_paragraph_start": 7691,
-      "source_paragraph_end_exclusive": 7841,
-      "paragraphs": 150,
-      "words": 1790,
-      "sha256_paragraph_sequence": "f1fe100999437fb6c6e869fc0d3b57fe5122c69c2d81c90a09807870828e53cb"
+      "source_paragraph_start": 7692,
+      "source_paragraph_end_exclusive": 7833,
+      "paragraphs": 141,
+      "words": 1787,
+      "sha256_paragraph_sequence": "0bade12cf43f2e4b13fd169334f49fceed515b1dc9b6901e066d7abd16098445"
     },
     {
       "work": "bctgp-explained",
       "part": 50,
-      "source_paragraph_start": 7841,
-      "source_paragraph_end_exclusive": 7986,
-      "paragraphs": 145,
-      "words": 1790,
-      "sha256_paragraph_sequence": "d55a21ece2b245bbe9c30a1fdbc117204e42580845efa83d84fdcefca72299e5"
+      "source_paragraph_start": 7833,
+      "source_paragraph_end_exclusive": 7977,
+      "paragraphs": 144,
+      "words": 1789,
+      "sha256_paragraph_sequence": "389df1be5a84c6460d9309ccfdd1e5e04bd3a6ee3e043832a12d0dd5ff06ce73"
     },
     {
       "work": "bctgp-explained",
       "part": 51,
-      "source_paragraph_start": 7986,
-      "source_paragraph_end_exclusive": 8125,
-      "paragraphs": 139,
+      "source_paragraph_start": 7977,
+      "source_paragraph_end_exclusive": 8122,
+      "paragraphs": 145,
       "words": 1786,
-      "sha256_paragraph_sequence": "87275c8cecefcfcab28393fdb6990c2c99405400fcba8470dc24c6ebce38a521"
+      "sha256_paragraph_sequence": "9ea91d190679941604cce7abc2ac81a3726d1fc364f9233c7ea325d182e7d7a6"
     },
     {
       "work": "bctgp-explained",
       "part": 52,
-      "source_paragraph_start": 8125,
-      "source_paragraph_end_exclusive": 8256,
-      "paragraphs": 131,
-      "words": 1794,
-      "sha256_paragraph_sequence": "4f6475b4e73ce3d386546da743f9b8b3306d41f85cd7494f2dc27531c7ca8267"
+      "source_paragraph_start": 8122,
+      "source_paragraph_end_exclusive": 8249,
+      "paragraphs": 127,
+      "words": 1787,
+      "sha256_paragraph_sequence": "07129b8f1124b53674d731b0de476b4e22ca77c332afe5b499faa59fff108b7b"
     },
     {
       "work": "bctgp-explained",
       "part": 53,
-      "source_paragraph_start": 8256,
-      "source_paragraph_end_exclusive": 8392,
-      "paragraphs": 136,
-      "words": 1787,
-      "sha256_paragraph_sequence": "3173483ed7cf12e6f4a7e430c05649ebbd3a97461900713d633818d128972b81"
+      "source_paragraph_start": 8249,
+      "source_paragraph_end_exclusive": 8390,
+      "paragraphs": 141,
+      "words": 1795,
+      "sha256_paragraph_sequence": "01086e432d572f57c7578b0e7d76aef36cdad56b6aa3ed6d75afd8294641ba61"
     },
     {
       "work": "bctgp-explained",
       "part": 54,
-      "source_paragraph_start": 8392,
-      "source_paragraph_end_exclusive": 8514,
-      "paragraphs": 122,
-      "words": 1790,
-      "sha256_paragraph_sequence": "bf947967dc42ad4ea59edfb99bf83d4e9618f23b8e44a69dace1ddb147a0c14b"
+      "source_paragraph_start": 8390,
+      "source_paragraph_end_exclusive": 8502,
+      "paragraphs": 112,
+      "words": 1800,
+      "sha256_paragraph_sequence": "ab7591803283a84281be147b5bc0fe9ed7fb0c5c4f630d7d48fe73bf0d14c7bc"
     },
     {
       "work": "bctgp-explained",
       "part": 55,
-      "source_paragraph_start": 8514,
-      "source_paragraph_end_exclusive": 8670,
-      "paragraphs": 156,
-      "words": 1799,
-      "sha256_paragraph_sequence": "e9c5dff1c2f7295cd72e19527fa6955325c48d01b8b1856295fe474d6f7f29cc"
+      "source_paragraph_start": 8502,
+      "source_paragraph_end_exclusive": 8654,
+      "paragraphs": 152,
+      "words": 1795,
+      "sha256_paragraph_sequence": "8b72ad5827e328e3436fdde745c2fd361a31dfa3e69ee041410988f1b24fbc00"
     },
     {
       "work": "bctgp-explained",
       "part": 56,
-      "source_paragraph_start": 8670,
-      "source_paragraph_end_exclusive": 8841,
-      "paragraphs": 171,
-      "words": 1800,
-      "sha256_paragraph_sequence": "183761d4e9a83f08b3aaefcf51528229e17dc8ae5eb7d4cc6483e0013244f481"
+      "source_paragraph_start": 8654,
+      "source_paragraph_end_exclusive": 8831,
+      "paragraphs": 177,
+      "words": 1794,
+      "sha256_paragraph_sequence": "e6bc9f0cb013b91bc8c26d8cbc0f0c654e1b8ff237cbf12c0cf8ab09182c9e11"
     },
     {
       "work": "bctgp-explained",
       "part": 57,
-      "source_paragraph_start": 8841,
-      "source_paragraph_end_exclusive": 8979,
-      "paragraphs": 138,
+      "source_paragraph_start": 8831,
+      "source_paragraph_end_exclusive": 8978,
+      "paragraphs": 147,
       "words": 1787,
-      "sha256_paragraph_sequence": "bd7d0c13655c176b0c205e1641acb0a0777b1d99da7496ae091e11dac91699fd"
+      "sha256_paragraph_sequence": "772fb5cd7689d439ba306b3ab08cfaf20b6770aaac33b2e9558932e3b7161f8f"
     },
     {
       "work": "bctgp-explained",
       "part": 58,
-      "source_paragraph_start": 8979,
-      "source_paragraph_end_exclusive": 9180,
-      "paragraphs": 201,
-      "words": 1798,
-      "sha256_paragraph_sequence": "abfdbd5d76c27ce739737b92e08d6924c79e0949e28f9f3e5e0439e2214a01db"
+      "source_paragraph_start": 8978,
+      "source_paragraph_end_exclusive": 9138,
+      "paragraphs": 160,
+      "words": 1796,
+      "sha256_paragraph_sequence": "a5c4b4406dc9ca49b4f9cd7d115a26c64f6178792c4c221c6f7aadc09b3990ee"
     },
     {
       "work": "bctgp-explained",
       "part": 59,
-      "source_paragraph_start": 9180,
-      "source_paragraph_end_exclusive": 9379,
-      "paragraphs": 199,
-      "words": 1786,
-      "sha256_paragraph_sequence": "be3e05756c21d3450e3ed7394d1d6de3f92ac7a21b74d2f09b8ac903e38b2127"
+      "source_paragraph_start": 9138,
+      "source_paragraph_end_exclusive": 9362,
+      "paragraphs": 224,
+      "words": 1797,
+      "sha256_paragraph_sequence": "63b182e81939e4aca1d71526e8d9b893cbec3f111d6c6d92994d04dbc40437e8"
     },
     {
       "work": "bctgp-explained",
       "part": 60,
-      "source_paragraph_start": 9379,
-      "source_paragraph_end_exclusive": 9564,
-      "paragraphs": 185,
-      "words": 1785,
-      "sha256_paragraph_sequence": "c7d717fa6e41f4ca01f178e6a2ea0412cf99ba3c91a5e4bcee83b29cd08d88e5"
+      "source_paragraph_start": 9362,
+      "source_paragraph_end_exclusive": 9540,
+      "paragraphs": 178,
+      "words": 1795,
+      "sha256_paragraph_sequence": "add800f31e828a16fccb0b0e7a0e28df8dcaefddae11ff21741b9b34176c0ad5"
     },
     {
       "work": "bctgp-explained",
       "part": 61,
-      "source_paragraph_start": 9564,
-      "source_paragraph_end_exclusive": 9831,
-      "paragraphs": 267,
-      "words": 1788,
-      "sha256_paragraph_sequence": "d0959561271ac52292d3019377f3603942b8ac7998468ef5c20607b77224d822"
+      "source_paragraph_start": 9540,
+      "source_paragraph_end_exclusive": 9775,
+      "paragraphs": 235,
+      "words": 1793,
+      "sha256_paragraph_sequence": "56424eb7b3f7656e1c81ed60e1425292afdd7d4fefc4963a0e95d72eefeac34f"
     },
     {
       "work": "bctgp-explained",
       "part": 62,
-      "source_paragraph_start": 9831,
-      "source_paragraph_end_exclusive": 10108,
-      "paragraphs": 277,
-      "words": 1785,
-      "sha256_paragraph_sequence": "d7cc8fa50a55ed2ad7c84ec645b56fb2215dc7dc94a0faced862feca6cb52f34"
+      "source_paragraph_start": 9775,
+      "source_paragraph_end_exclusive": 10044,
+      "paragraphs": 269,
+      "words": 1798,
+      "sha256_paragraph_sequence": "1f0dbdb2cbe8fdba06f92d51a5b1148b6df6d4095185652a4a85210f4a6f062a"
     },
     {
       "work": "bctgp-explained",
       "part": 63,
-      "source_paragraph_start": 10108,
-      "source_paragraph_end_exclusive": 10293,
-      "paragraphs": 185,
-      "words": 1793,
-      "sha256_paragraph_sequence": "e716dc7a265b3829046854e58d79a41e6a86a71519dabc2c5b369c6c7aa0a70b"
+      "source_paragraph_start": 10044,
+      "source_paragraph_end_exclusive": 10280,
+      "paragraphs": 236,
+      "words": 1796,
+      "sha256_paragraph_sequence": "5ff56a247a1f69fba57e39963bbb2f92ca742c697cc4fcccab72e44dd585285e"
     },
     {
       "work": "bctgp-explained",
       "part": 64,
-      "source_paragraph_start": 10293,
-      "source_paragraph_end_exclusive": 10469,
-      "paragraphs": 176,
-      "words": 1799,
-      "sha256_paragraph_sequence": "2c7b6715095e2cfb762a6bc67f915f069499d7bd05f614ba4eea7d94267b7086"
+      "source_paragraph_start": 10280,
+      "source_paragraph_end_exclusive": 10462,
+      "paragraphs": 182,
+      "words": 1788,
+      "sha256_paragraph_sequence": "41529006be60b7821141a5f2d02f071d6521d293fbe6fb012a953e78c7c98494"
     },
     {
       "work": "bctgp-explained",
       "part": 65,
-      "source_paragraph_start": 10469,
-      "source_paragraph_end_exclusive": 10676,
-      "paragraphs": 207,
-      "words": 1788,
-      "sha256_paragraph_sequence": "bc1fcaa74b81c27b091d5943183143518a34e5b1b09b4a2881d6b7768c497f96"
+      "source_paragraph_start": 10462,
+      "source_paragraph_end_exclusive": 10640,
+      "paragraphs": 178,
+      "words": 1796,
+      "sha256_paragraph_sequence": "61377094cf98eb5cf51f687be65cd116c931e9479f77082d5d7c913cdebbee66"
     },
     {
       "work": "bctgp-explained",
       "part": 66,
-      "source_paragraph_start": 10676,
-      "source_paragraph_end_exclusive": 10840,
-      "paragraphs": 164,
-      "words": 1788,
-      "sha256_paragraph_sequence": "df740affdfdcef865c222007abd96921665e95999b5c7aaa6462a1b3c1dc8f7e"
+      "source_paragraph_start": 10640,
+      "source_paragraph_end_exclusive": 10823,
+      "paragraphs": 183,
+      "words": 1790,
+      "sha256_paragraph_sequence": "a9b99928a2688b15e035f2f885466206bb5f23cb7b5edaa1410591b4bfc9bba8"
     },
     {
       "work": "bctgp-explained",
       "part": 67,
-      "source_paragraph_start": 10840,
-      "source_paragraph_end_exclusive": 11043,
-      "paragraphs": 203,
-      "words": 1799,
-      "sha256_paragraph_sequence": "58e0197c93647170b615c958b64cccbf71e8deadf3cf9839dc9afc8ea5f0c1be"
+      "source_paragraph_start": 10823,
+      "source_paragraph_end_exclusive": 11006,
+      "paragraphs": 183,
+      "words": 1796,
+      "sha256_paragraph_sequence": "01788b217a3ce4ff90abac2c1c389391bbf6f54ad1357f53e4419e16812e0a08"
     },
     {
       "work": "bctgp-explained",
       "part": 68,
-      "source_paragraph_start": 11043,
-      "source_paragraph_end_exclusive": 11283,
-      "paragraphs": 240,
+      "source_paragraph_start": 11006,
+      "source_paragraph_end_exclusive": 11240,
+      "paragraphs": 234,
       "words": 1796,
-      "sha256_paragraph_sequence": "f7b5f8e1119e49d5b30005565653a59b4f958644131dc2b3cae3d78b21423bae"
+      "sha256_paragraph_sequence": "50e71766464472ff7149fd3ef204d8e1ef650b67b708b1d1bef66951c1d8a7fd"
     },
     {
       "work": "bctgp-explained",
       "part": 69,
-      "source_paragraph_start": 11283,
-      "source_paragraph_end_exclusive": 11497,
-      "paragraphs": 214,
-      "words": 1793,
-      "sha256_paragraph_sequence": "31df209ae39c8d2c8f060729e371ac5a8a9d483fca2ce8f61cbc1007e8bb61fc"
+      "source_paragraph_start": 11240,
+      "source_paragraph_end_exclusive": 11478,
+      "paragraphs": 238,
+      "words": 1791,
+      "sha256_paragraph_sequence": "b7e55eb4cf17d9c0ce95e63ebad768132444f8137fccc8380d947af70a4f9023"
     },
     {
       "work": "bctgp-explained",
       "part": 70,
-      "source_paragraph_start": 11497,
-      "source_paragraph_end_exclusive": 11684,
-      "paragraphs": 187,
-      "words": 1796,
-      "sha256_paragraph_sequence": "17e251ec02f7e93114171611792fe33fcd86c57b146bc40a09f8193ae666ccf8"
+      "source_paragraph_start": 11478,
+      "source_paragraph_end_exclusive": 11659,
+      "paragraphs": 181,
+      "words": 1795,
+      "sha256_paragraph_sequence": "a104d29c7cf280805fc323f5d4b357ec5af0169b5a7adbe781af82843fab66cf"
     },
     {
       "work": "bctgp-explained",
       "part": 71,
-      "source_paragraph_start": 11684,
-      "source_paragraph_end_exclusive": 11938,
-      "paragraphs": 254,
-      "words": 1799,
-      "sha256_paragraph_sequence": "d3f38402f16b1b20987bcb11dcbc6cceae53294c4e66ab9bac8c9f424dc77693"
+      "source_paragraph_start": 11659,
+      "source_paragraph_end_exclusive": 11882,
+      "paragraphs": 223,
+      "words": 1800,
+      "sha256_paragraph_sequence": "34ca10c249c1e5de6e9620653f86f29e42b47ae07b02b28019f49598ab7d4f62"
     },
     {
       "work": "bctgp-explained",
       "part": 72,
-      "source_paragraph_start": 11938,
-      "source_paragraph_end_exclusive": 12164,
-      "paragraphs": 226,
-      "words": 1793,
-      "sha256_paragraph_sequence": "bc51d6b7c6047871aeed572860ef8da205458f8ee8d71b6843fd367cc4b89f5d"
+      "source_paragraph_start": 11882,
+      "source_paragraph_end_exclusive": 12122,
+      "paragraphs": 240,
+      "words": 1799,
+      "sha256_paragraph_sequence": "e35967aad83f84984f33409c66fdf018893a0a9a7cf4253c628cb5cb3e04ba99"
     },
     {
       "work": "bctgp-explained",
       "part": 73,
-      "source_paragraph_start": 12164,
-      "source_paragraph_end_exclusive": 12373,
-      "paragraphs": 209,
-      "words": 1790,
-      "sha256_paragraph_sequence": "c90f37a19d6fd43b0cf661ff11f8a332fce9319de914d31da7bca797be5c1892"
+      "source_paragraph_start": 12122,
+      "source_paragraph_end_exclusive": 12358,
+      "paragraphs": 236,
+      "words": 1795,
+      "sha256_paragraph_sequence": "53c60d4df53b7a15fdb166baf1f384d41639fa1b2178e86c51256420ae70e9fc"
     },
     {
       "work": "bctgp-explained",
       "part": 74,
-      "source_paragraph_start": 12373,
-      "source_paragraph_end_exclusive": 12380,
-      "paragraphs": 7,
-      "words": 82,
-      "sha256_paragraph_sequence": "a4ef0abfbd2442674e0abc98388a8f8450500d250dfdc3ae27c049b38e3e81e7"
+      "source_paragraph_start": 12358,
+      "source_paragraph_end_exclusive": 12428,
+      "paragraphs": 70,
+      "words": 749,
+      "sha256_paragraph_sequence": "489ecb1c87460f89b33591ea1faa2483b0da8192e729616ff28fcc37b296f04e"
     },
     {
       "work": "free-will",
@@ -2015,154 +2015,163 @@
       "work": "informative",
       "part": 1,
       "source_paragraph_start": 0,
-      "source_paragraph_end_exclusive": 24,
-      "paragraphs": 24,
-      "words": 1763,
-      "sha256_paragraph_sequence": "0ea90dcaf371555a69fc44227e7e56d023e5fdfe2adebc3009c0fa4baaa4069b"
+      "source_paragraph_end_exclusive": 20,
+      "paragraphs": 20,
+      "words": 1679,
+      "sha256_paragraph_sequence": "353018c77b4bf3345e674c9f59e61f786ad7d1f2bb8dfaa05862ada9e61599ef"
     },
     {
       "work": "informative",
       "part": 2,
-      "source_paragraph_start": 24,
-      "source_paragraph_end_exclusive": 88,
-      "paragraphs": 64,
-      "words": 1779,
-      "sha256_paragraph_sequence": "5eee040ce9b4e9a91ee94623fee3cf5c077da928844b10276b6ac5ea43287010"
+      "source_paragraph_start": 20,
+      "source_paragraph_end_exclusive": 42,
+      "paragraphs": 22,
+      "words": 1750,
+      "sha256_paragraph_sequence": "a61dd46c4daa8b07f4678805c2392a11644a8609bf04634b241de6a517560b01"
     },
     {
       "work": "informative",
       "part": 3,
-      "source_paragraph_start": 88,
-      "source_paragraph_end_exclusive": 222,
-      "paragraphs": 134,
-      "words": 1789,
-      "sha256_paragraph_sequence": "49c36007837340da20233d26d8608756c73eebdfef27eb4a21238c419e5d9c11"
+      "source_paragraph_start": 42,
+      "source_paragraph_end_exclusive": 126,
+      "paragraphs": 84,
+      "words": 1786,
+      "sha256_paragraph_sequence": "f5795820465ec4e74dafd3bbe1fc2ad9cfca16b4ef63364e0ca6715c953ca573"
     },
     {
       "work": "informative",
       "part": 4,
-      "source_paragraph_start": 222,
-      "source_paragraph_end_exclusive": 428,
-      "paragraphs": 206,
-      "words": 1795,
-      "sha256_paragraph_sequence": "403ea63659d8700745ed2a86f642696a860729b3c9ce6cbec193b5a62dbc393e"
+      "source_paragraph_start": 126,
+      "source_paragraph_end_exclusive": 284,
+      "paragraphs": 158,
+      "words": 1790,
+      "sha256_paragraph_sequence": "1c56ccb077daa3657e98797239139706b0ddcc2c6317f07161885d13da042b5c"
     },
     {
       "work": "informative",
       "part": 5,
-      "source_paragraph_start": 428,
-      "source_paragraph_end_exclusive": 614,
-      "paragraphs": 186,
-      "words": 1737,
-      "sha256_paragraph_sequence": "dff62523de6aa390cda6ae95f1e87becfe9aa94cdeb520bc7108136deff1bceb"
+      "source_paragraph_start": 284,
+      "source_paragraph_end_exclusive": 475,
+      "paragraphs": 191,
+      "words": 1779,
+      "sha256_paragraph_sequence": "11a55041ee36a2fc22c629ccc05e1e402303731968312618880e134a1e9c4517"
     },
     {
       "work": "informative",
       "part": 6,
-      "source_paragraph_start": 614,
-      "source_paragraph_end_exclusive": 682,
-      "paragraphs": 68,
-      "words": 1792,
-      "sha256_paragraph_sequence": "ae48b30094533d40e3c5cee1e7461fe9af25f5809b6000a19824684a8efa114e"
+      "source_paragraph_start": 475,
+      "source_paragraph_end_exclusive": 642,
+      "paragraphs": 167,
+      "words": 1759,
+      "sha256_paragraph_sequence": "7bedbd5781e62cbe68ffd4a6feb156d79201bda42b68c5a8679625b0d4d6e22d"
     },
     {
       "work": "informative",
       "part": 7,
-      "source_paragraph_start": 682,
-      "source_paragraph_end_exclusive": 760,
-      "paragraphs": 78,
-      "words": 1798,
-      "sha256_paragraph_sequence": "f4ac9ac64db2b98081761146650f4199e490a9eda0264a6e016bb99c5d7412af"
+      "source_paragraph_start": 642,
+      "source_paragraph_end_exclusive": 706,
+      "paragraphs": 64,
+      "words": 1778,
+      "sha256_paragraph_sequence": "28c37ef0def62098f3964a8bf7df8f9bf1a77ada629d9b5119102ab886397e63"
     },
     {
       "work": "informative",
       "part": 8,
-      "source_paragraph_start": 760,
-      "source_paragraph_end_exclusive": 838,
-      "paragraphs": 78,
-      "words": 1783,
-      "sha256_paragraph_sequence": "96727188778f477a2b21514054f8e88988d4ce24f1fdf4529e554d10c3275d31"
+      "source_paragraph_start": 706,
+      "source_paragraph_end_exclusive": 793,
+      "paragraphs": 87,
+      "words": 1793,
+      "sha256_paragraph_sequence": "ba97e948c3f5e9116cdf9f586d9a918833330dec4826452c49286b44691d2aff"
     },
     {
       "work": "informative",
       "part": 9,
-      "source_paragraph_start": 838,
-      "source_paragraph_end_exclusive": 934,
-      "paragraphs": 96,
-      "words": 1780,
-      "sha256_paragraph_sequence": "d347d24572320efbb1eca851c175f5fba3b34c2837323a74ce2244cfce43e33f"
+      "source_paragraph_start": 793,
+      "source_paragraph_end_exclusive": 873,
+      "paragraphs": 80,
+      "words": 1800,
+      "sha256_paragraph_sequence": "28c042f0d4867e001a2d0b3522a4f7fe66d544f64f0ef9a0e4e6054293f964af"
     },
     {
       "work": "informative",
       "part": 10,
-      "source_paragraph_start": 934,
-      "source_paragraph_end_exclusive": 989,
-      "paragraphs": 55,
-      "words": 1770,
-      "sha256_paragraph_sequence": "a254a75aa5266933f03e19b70b53144b3043e11a764179a0a2011cf07319fdeb"
+      "source_paragraph_start": 873,
+      "source_paragraph_end_exclusive": 957,
+      "paragraphs": 84,
+      "words": 1793,
+      "sha256_paragraph_sequence": "3b8e3c5a6c9a9ce6a73157e790e41238fdb397d5a6eac4a9e02855873bc0d59e"
     },
     {
       "work": "informative",
       "part": 11,
-      "source_paragraph_start": 989,
-      "source_paragraph_end_exclusive": 1049,
-      "paragraphs": 60,
-      "words": 1726,
-      "sha256_paragraph_sequence": "86bc0fbc7a391dca6276e32dbfe5aea4e6b3f2a56c976c4a11f4b19dc8b789a4"
+      "source_paragraph_start": 957,
+      "source_paragraph_end_exclusive": 1013,
+      "paragraphs": 56,
+      "words": 1786,
+      "sha256_paragraph_sequence": "63789b5a559cb47692f8286a5369125bc578f75d12cf406331e27ad3946c9200"
     },
     {
       "work": "informative",
       "part": 12,
-      "source_paragraph_start": 1049,
-      "source_paragraph_end_exclusive": 1095,
-      "paragraphs": 46,
-      "words": 1696,
-      "sha256_paragraph_sequence": "e751de292e5dfaf98497ec15dc9f03af65c3a27aaa27fe280bc6e43522130a2e"
+      "source_paragraph_start": 1013,
+      "source_paragraph_end_exclusive": 1071,
+      "paragraphs": 58,
+      "words": 1752,
+      "sha256_paragraph_sequence": "1970a0f225771cb3746a9ba621cd2627b4853a20691bdcdae31190b615877e1b"
     },
     {
       "work": "informative",
       "part": 13,
-      "source_paragraph_start": 1095,
-      "source_paragraph_end_exclusive": 1145,
-      "paragraphs": 50,
-      "words": 1757,
-      "sha256_paragraph_sequence": "c690f8d754e07a466da0b9bf17a79630d9a4bb6ffe57aece1272fe2c4607ca98"
+      "source_paragraph_start": 1071,
+      "source_paragraph_end_exclusive": 1115,
+      "paragraphs": 44,
+      "words": 1621,
+      "sha256_paragraph_sequence": "b03686fd037bcfea011a6c65164914b4a6b344de2ff8811685b429a361acd4b9"
     },
     {
       "work": "informative",
       "part": 14,
-      "source_paragraph_start": 1145,
-      "source_paragraph_end_exclusive": 1167,
-      "paragraphs": 22,
-      "words": 1592,
-      "sha256_paragraph_sequence": "9d1241348b7148cc9b92fcceda4eaeeaf0e19a3f41e476f55cb7d9bc3c1ab1cb"
+      "source_paragraph_start": 1115,
+      "source_paragraph_end_exclusive": 1159,
+      "paragraphs": 44,
+      "words": 1787,
+      "sha256_paragraph_sequence": "70120f40c7b6af45776478077153ed14265a8e95771deb931d325fc6934c6ad2"
     },
     {
       "work": "informative",
       "part": 15,
-      "source_paragraph_start": 1167,
-      "source_paragraph_end_exclusive": 1209,
-      "paragraphs": 42,
-      "words": 1764,
-      "sha256_paragraph_sequence": "a702a1f002bd23cbffe18185116a49287aa65c8a69740d7f06274a47912dda45"
+      "source_paragraph_start": 1159,
+      "source_paragraph_end_exclusive": 1183,
+      "paragraphs": 24,
+      "words": 1699,
+      "sha256_paragraph_sequence": "fe3946aebacce5daf4417771fe2e0512b9408d278ad73c02b49fd854248d2af9"
     },
     {
       "work": "informative",
       "part": 16,
-      "source_paragraph_start": 1209,
-      "source_paragraph_end_exclusive": 1269,
-      "paragraphs": 60,
-      "words": 1754,
-      "sha256_paragraph_sequence": "b4bf34e7070b0774daf6267446c2975c78d51f2ba02f4b3abbf17e774139ada2"
+      "source_paragraph_start": 1183,
+      "source_paragraph_end_exclusive": 1241,
+      "paragraphs": 58,
+      "words": 1786,
+      "sha256_paragraph_sequence": "9567b6878aab922733cacd057d70e740c2fadc2df04fc2110917dee8ddd6051b"
     },
     {
       "work": "informative",
       "part": 17,
-      "source_paragraph_start": 1269,
-      "source_paragraph_end_exclusive": 1296,
-      "paragraphs": 27,
-      "words": 1070,
-      "sha256_paragraph_sequence": "b4a9b941c060b224de57c06a20c76f1d608dd84c863774ed1cf49451bb61b87b"
+      "source_paragraph_start": 1241,
+      "source_paragraph_end_exclusive": 1289,
+      "paragraphs": 48,
+      "words": 1790,
+      "sha256_paragraph_sequence": "5108f5916f7278a2abbf2ecd8d66c2af706b27ad1305c3a936645303172db6bd"
+    },
+    {
+      "work": "informative",
+      "part": 18,
+      "source_paragraph_start": 1289,
+      "source_paragraph_end_exclusive": 1304,
+      "paragraphs": 15,
+      "words": 412,
+      "sha256_paragraph_sequence": "11fd5b33f3bc134620f902aea214ad3fa116f41d1adfe9e15d530e675560a860"
     }
   ]
 }

@@ -1,6 +1,122 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 30 of 74 (1,793 words)
+Part 30 of 74 (1,795 words)
+
+Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
+
+past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
+
+along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
+
+a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
+
+every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
+
+(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
+
+geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
+
+is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
+
+
+
+Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
+
+nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
+
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
+
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
+
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
+
+set fix their successors is the separate dynamical requirement of generability (§12.2).
+
+
+
+Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
+
+then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
+
+surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
+
+cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
+
+alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
+
+(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
+
+of energy conditions.
+
+
+
+Proposition 17.6 (Matter-constrained foliation expansion). Let u^μ be the timelike congruence
+
+aligned with the cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. In
+
+globally hyperbolic, irrotational cosmological spacetimes satisfying the Einstein equations, the
+
+change of θ along the flow is governed by the Raychaudhuri equation:
+
+dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} + ω_{μν}ω^{μν} − R_{μν}u^μu^ν + ∇_μa^μ. In the irrotational,
+
+geodesic cosmological limit this reduces to dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} − R_{μν}u^μu^ν. Under
+
+standard energy conditions, the matter content constrains the sign and rate of change of θ, and
+
+hence constrains the geometric extension of the CTGP foliation. The expansion scalar θ = d(ln √h)/dτ
+
+provides the physically grounded local measure of how the present hypersurface is extending relative
+
+to neighboring hypersurfaces in the generated sequence.
+
+
+
+Proposition 17.7 (Variational Derivation of the Norm Condition). The norm condition
+
+∇_μσ ∇^μσ = −f(σ) is not an independent postulate. The derivation treats σ as a smooth field and
+
+therefore applies on open regions where τ is sufficiently smooth and the other fields satisfy the
+
+regularity assumptions required for the classical variational calculation. Extending it across
+
+nonsmooth regions, including corners of cosmological-time level sets, would require an appropriate
+
+weak formulation, which is not attempted here. Independently of the action, τ is locally Lipschitz
+
+(Theorem 17.4), so for smooth F with F′ > 0, ∇_μσ exists almost everywhere, and Theorem 17.4
+
+together with the chain rule gives the norm condition wherever τ is differentiable, hence almost
+
+everywhere. The two results are distinct: the variational one shows that the norm condition is
+
+required by stationarity of the action with respect to the multiplier, while the geometric one shows
+
+that cosmological time satisfies it. The generative present itself does not depend on the action,
+
+since cosmological time fixes it (§6.3). Consider the CTGP action
+
+
+
+        S[g_{μν}, σ, λ] = ∫_{M(σ)} √(−g) [ L_{GR} + λ(∇_μσ ∇^μσ + f(σ)) ] d⁴x
+
+
+
+where λ(x) is a Lagrange multiplier scalar field and f(σ) > 0 is the generation law. Because M(σ) is
+
+itself defined through σ, the variation is taken on a fixed domain: the region and its boundary are
+
+held fixed while the fields vary, and variations vanish on the boundary. The three Euler–Lagrange
+
+conditions are as follows.
+
+
+
+    (i) Variation with respect to λ: δS/δλ = 0 gives ∇_μσ ∇^μσ + f(σ) = 0, i.e., ∇_μσ ∇^μσ = −f(σ).
+
+    This is the norm condition, established as a necessary condition for stationarity of S.
+
+
 
     (ii) Variation with respect to σ: since ∂/∂σ of the Lagrangian is λf′(σ) and ∂/∂(∂_μσ) is
 
@@ -175,111 +291,3 @@ continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a
 function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
 
 directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
-
-every element in the causal set has a finite causal past at any finite stage of growth, and no
-
-future elements are present at that stage; (3) the element-by-element addition of causal elements in
-
-sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
-
-continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
-
-direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
-
-as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
-
-ontologically open future is compatible with at least one well-defined approach to quantum gravity.
-
-The claim that quantum gravity necessarily violates causality is accordingly a contingent
-
-interpretive claim, not a result established by any current quantum-gravity framework with empirical
-
-support. Remark: This result is stated as a compatibility proposition rather than a theorem because
-
-it depends on the unestablished identification of causal set theory as the correct theory of quantum
-
-gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
-
-gravity considerations in at least one well-developed approach.
-
-
-
-Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
-
-physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
-
-not the identification of a global present, which CTGP supplies separately through cosmological time
-
-(§15.2).
-
-
-
-Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
-
-denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
-
-dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector
-
-C = (ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U).
-
-Assume that this system is symmetric hyperbolic, as it is in the standard well-posed formulations of
-
-the Einstein–matter equations, and that U remains bounded in H^s on a finite interval [0, T]. For
-
-Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0,
-
-‖C(t)‖_{H^{s−1}} ≤ ε e^{Kt} ∫_0^t ‖S(U(τ))‖_{H^{s−1}} dτ for 0 ≤ t ≤ T, where K depends on that
-
-bound and on the coefficients A^i and B. Constraint violation therefore remains O(ε) in Sobolev norm
-
-on any finite interval over which the solution stays bounded. The appropriate statement is a
-
-Sobolev-norm control bound rather than a fixed numerical tolerance: CTGP-compatible perturbations
-
-preserve constraint structure to leading order. □
-
-
-
-Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
-
-Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
-
-V_1, V_2 whose initial data differ on the overlap by an amount that is small in H^{s−1}(V_1 ∩ V_2);
-
-call this difference the overlap mismatch. Let χ_1, χ_2 be a partition of unity subordinate to V_1,
-
-V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. Assume that the conformal
-
-method projects the blended data onto the constraint manifold with a correction that depends
-
-continuously on the overlap mismatch and vanishes when the mismatch vanishes. Then, provided the
-
-mismatch is sufficiently small, there exist T > 0 and a unique local solution
-
-U ∈ C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound
-
-‖U − U^{(a)}‖_{H^{s−1}(V′_a)} ≤ C_T ‖overlap mismatch‖_{H^{s−1}(V_1 ∩ V_2)} on each subpatch V′_a ⋐
-
-V_a. Under this assumption the gluing claim reduces to a standard PDE construction: local CTGP
-
-foliations may be patched only through overlap data first reconciled at the level of the Einstein
-
-constraint equations, after which the hyperbolic dynamics apply to the corrected blended data. □
-
-
-
-Proposition 17.16 (Conditional Tomonaga–Schwinger Integrability). Let {Σ} be a family of smooth
-
-spacelike Cauchy hypersurfaces in a globally hyperbolic spacetime (M,g). Let the density operator
-
-ρ[Σ] be governed by δρ[Σ]/δΣ(x) = ℒ_x(ρ[Σ]), where ℒ_x is a local generator at x ∈ Σ. Assume: (1)
-
-Microcausality — [ℒ_x, ℒ_y]ρ = 0 for spacelike-separated x, y on a common dense invariant domain D;
-
-(2) Energy-boundedness — each smeared generator ℒ(f) = ∫_Σ f(x) ℒ_x dΣ is closable on D and
-
-satisfies ‖ℒ(f)ψ‖ ≤ a‖H_0 ψ‖ + b‖ψ‖ with a < 1; (3) Strong continuity of the generated propagators
-
-on D. Then the propagator between two hypersurfaces depends only on the spacetime region swept out,
-
-not the intermediate foliation: ρ[Σ_2] = U(Σ_2, Σ_1) ρ[Σ_1] is foliation-path-independent. If, in

@@ -1,6 +1,134 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 48 of 74 (1,794 words)
+Part 48 of 74 (1,782 words)
+
+Corollary 13.14 (A regulated spontaneous-collapse network). Fix a finite, causally orderable family
+
+of bounded regions O_k, with smearings h_k supported in O_k, hit probabilities p_k, and widths σ_k.
+
+Let the law specify that at each O_k a collapse event occurs with probability p_k, independently of
+
+the state, and that its center y is drawn by the Born rule with the update of Proposition 13.12. The
+
+resulting single-outcome process is spontaneous in the sense of GRW: its events are prescribed by
+
+the law, not by an experimenter. It has foliation-independent history probabilities, its event
+
+statistics in any set of regions do not depend on operations in causally separated regions,
+
+including in Sorkin’s configuration, and it is generable from the present field state together with
+
+the realized events. By Proposition 13.7, whose Kolmogorov extension holds equally for standard
+
+Borel outcome spaces such as ℝ, the history measure extends to countable past-finite families of
+
+regions.
+
+
+
+Proof. Theorem 13.13 with Proposition 13.12, and Proposition 13.7. □
+
+
+
+In the two-mode realization of Sorkin’s configuration used in Example 13.10, replacing the
+
+intermediate operation by a Gaussian collapse with σ = 0.6 gives Bob’s probability of reading 1 as
+
+0.3449027185 when a collapse is certain and 0.2541731691 when it occurs with probability 0.4. Both
+
+values agree with the formula ½ − ½ exp(−λ_B²)(1 − p + p exp(−λ_B²/(2σ²))). Neither Alice’s detector
+
+nor her kick changes them by more than 10⁻¹³ (Appendix B, item 18).
+
+
+
+Corollary 13.14 is a first construction of spontaneous relativistic events with the properties CTGP
+
+requires, but its limitations are substantial and should be stated plainly.
+
+
+
+    (L1) *Fixed regions.* The family of collapse regions is fixed in advance. This is a
+
+    regularization and is not Lorentz-invariant. Section 13.10 lets a covariant Poisson law choose
+
+    the centers, proves what then holds exactly, and identifies the obstructions to a fully
+
+    covariant version.
+
+
+
+    (L2) *Linear field observables.* The collapse localizes the value of a smeared field, which is
+
+    linear in φ. Collapse theories that localize matter act on mass density, which is quadratic in
+
+    the fields, and functions of quadratic observables are not Weyl-diagonal in general; Theorem
+
+    13.13 does not apply to them. A mathematically consistent stochastic update need not produce the
+
+    localization that an objective-collapse ontology requires, and whether field-linear collapse can
+
+    play that role is open.
+
+
+
+    (L3) *Energy.* As in collapse models generally, the collapses do not conserve the field’s
+
+    energy, because narrowing the distribution of φ(h) broadens that of its conjugate. Proposition
+
+    13.16 gives the exact, state-independent cost of each collapse. Any physical version must
+
+    respect the experimental bounds on such effects (Bassi et al. 2013).
+
+
+
+    (L4) *Free fields and fixed background.* Interacting fields, for which commutators of smeared
+
+    fields are not multiples of the identity, and dynamical geometry are not covered.
+
+
+
+The construction also illustrates Proposition 13.2 once more. The same random-displacement channel
+
+can be unraveled by unitary kicks, which localize nothing, by the cosine and sine operators of the
+
+gapless detector, which localize φ(f) only modulo π/λ, or by Gaussian collapses, which localize it
+
+around a single value. No-signaling depends only on the channel. Localization depends on the
+
+unravelling, which is the part that a collapse ontology must justify. Proposition 13.15 shows that
+
+the unread channel of a Gaussian collapse is itself a Gaussian mixture of unitary kicks.
+
+
+
+Q13.8 The Unread Collapse Channel: Random Kicks and Energy–Momentum Cost
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Conventions for continuous outcomes. From here on, an instrument with outcome space (Ω, 𝔉), a
+
+standard Borel space such as ℝ or ℝ^n, is a map Δ ↦ I(Δ) from 𝔉 to normal completely positive maps
+
+on trace-class operators, countably additive in trace norm on every state, with I(Ω) trace-
+
+preserving. Its Heisenberg duals I*(Δ) are normal, and the dual N* = I*(Ω) of the unread channel is
+
+unital. The Gaussian collapse of Proposition 13.12 is such an instrument, with Ω = ℝ and
+
+I(Δ)(ρ) = ∫_Δ K_y ρ K_y dy, the integral converging in trace norm. All statements about continuous
+
+outcomes below are made in this sense.
+
+
+
+Proposition 13.15 (The unread Gaussian collapse is a random kick). Let A be a self-adjoint operator,
+
+possibly unbounded, σ > 0, and K_y = (2πσ²)^{−1/4} exp(−(A − y)²/(4σ²)) for y ∈ ℝ.
+
+
 
     (a) The operators K_y are bounded, y ↦ K_y is strongly continuous, and ∫ K_y² dy = 1. The
 
@@ -183,97 +311,3 @@ at t = 0 shows that −[A, [A, H]] = 2H(s). (c) For real t, e^{itφ(h)} φ(f) e^
 E(h, f), so conjugation by e^{itφ(h)} displaces the field by the classical solution −t Eh. Under a
 
 displacement by a classical solution u of finite energy, the normal-ordered generators transform as
-
-P^μ ↦ P^μ + t L^μ + t² P^μ[u], with L^μ linear in the creation and annihilation operators and P^μ[u]
-
-the classical energy–momentum of u. Because ω_k ≥ |k^i| mode by mode, −H ≤ P^i ≤ H as quadratic
-
-forms, so a state of finite energy has finite expectations of all four generators, and N(ρ) again
-
-has finite energy. The linear terms have the form L^μ = a(g_μ) + a(g_μ)*, with ω^{−1/2} g_μ square-
-
-integrable because ĥ decays rapidly on the mass shell, and the bound
-
-|Tr(ρ a(g))| ≤ ‖ω^{−1/2} g‖ Tr(ρ H)^{1/2} makes their expectations finite. Averaging over t
-
-therefore gives ΔP^μ = P^μ[Eh]/(4σ²). In the mode expansion, φ(h) = ∫ dμ_m(k) (ĥ(k)* a_k + ĥ(k)
-
-a_k†) with [a_k, a_q†] = (2π)³ 2ω_k δ³(k − q), and the same computation gives the stated integral.
-
-Translating h multiplies ĥ by a phase. Since ĥ ∘ Λ^{−1} is the transform of h ∘ Λ^{−1} and dμ_m is
-
-Lorentz-invariant, ΔP transforms as a four-vector. The Fourier transform of Eh is proportional to ĥ
-
-on the mass shell, so Eh ≠ 0 exactly when ĥ is not identically zero there. Then ΔP is an integral of
-
-future-directed causal vectors with a nonnegative weight that is not almost everywhere zero. For
-
-m > 0 these vectors are timelike. For m = 0 they are null, but ĥ is real-analytic and the future
-
-light cone in 3 + 1 dimensions, with its vertex removed, is connected, so ĥ is nonzero on an open
-
-subset of the cone containing non-parallel null directions, and their sum is timelike. (d) By
-
-Proposition 13.12, ω_N(W(f)) = exp(−E(h, f)²/(8σ²)) ω(W(f)). Differentiating ω_N(W(sf + tg)) twice
-
-at s = t = 0 shows that the symmetrized two-point function changes by E(h, f) E(h, g)/(4σ²), whose
-
-integral kernel is (Eh)(x)(Eh)(y)/(4σ²), a smooth function because Eh is a smooth solution; the
-
-antisymmetric part, iE/2, is unchanged. Adding a smooth symmetric kernel preserves the wavefront-set
-
-condition that defines Hadamard states. In Hadamard point-splitting, the renormalized stress–energy
-
-tensor is obtained by applying a fixed bidifferential operator to the two-point function minus a
-
-state-independent Hadamard parametrix, taking the coincidence limit, and adding local curvature
-
-terms that are the same for every state (Wald 1994; Hollands & Wald 2015). The difference between
-
-ω_N and ω is therefore that operator applied to (Eh ⊗ Eh)/(4σ²), whose coincidence limit is
-
-T^{cl}_{μν}[Eh]/(4σ²). □
-
-
-
-The dimension matters for the last statement of (c). In 1 + 1 dimensions the same formula holds with
-
-d³k/(2π)³ replaced by dk/(2π), and ΔP(h) is timelike if m > 0. For m = 0, however, the light cone
-
-consists of two null rays, ĥ can vanish on one of them, and ΔP(h) is then null.
-
-
-
-Three consequences follow. First, the exact cost agrees with the standard collapse-model result.
-
-With σ² = r_C²/2, K_y is the GRW localization operator of width r_C, and part (a) gives
-
-3ħ²/(4m r_C²) per hit, hence 3λħ²/(4m r_C²) per unit time at hit rate λ (compare Bassi et al. 2013).
-
-Second, part (b) is the exact case of the weak-collapse expansion N* = exp(−ad_A²/(8σ²)), with
-
-ad_A(B) = [A, B], which gives N*(H) − H = −(1/(8σ²)) [A, [A, H]] + O(σ^{−4}) whenever the series
-
-makes sense. The expansion terminates when [A, [A, H]] is a multiple of the identity. Third, the
-
-field cost grows as the collapse region shrinks. For a massless field and h_ℓ(x) = ℓ^{−4} χ(x/ℓ),
-
-substituting k → k/ℓ gives ΔP(h_ℓ) = ℓ^{−3} ΔP(χ) at fixed σ, while the vacuum variance of φ(h_ℓ)
-
-scales as ℓ^{−2}. At a fixed ratio ε of σ to the vacuum spread of φ(h_ℓ), the energy injected per
-
-collapse is therefore proportional to ħc/(ε² ℓ). Part (d) gives the corresponding local statement on
-
-a curved background.
-
-
-
-In the numerical checks (Appendix C.1, items C1 and C2), the Kraus integral and the Gaussian mixture
-
-of kicks both reproduce the multiplier exp(−(a − a′)²/(8σ²)), to 2.4 × 10⁻¹⁴ and 7.8 × 10⁻¹⁶. For a
-
-particle with an anharmonic potential, the energy increment is ħ²/(8mσ²) to twelve digits, in the
-
-ground state and in a random state alike. On a lattice field, the double-commutator and Fourier
-
-expressions agree to 5 × 10⁻¹⁶. For a massive field in 1 + 1 dimensions, under a boost of rapidity

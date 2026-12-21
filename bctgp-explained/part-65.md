@@ -1,6 +1,116 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 65 of 74 (1,788 words)
+Part 65 of 74 (1,796 words)
+
+physical framework of CTGP is therefore logically independent of the criterion; this appendix
+
+explores one philosophical extension consistent with the ontology but not required for its physical
+
+validity.
+
+
+
+A pressing objection is that quantum gravity hints at discrete physics — Planck-scale discreteness
+
+in causal sets or loop quantum gravity — so why should discrete computation lack what discrete
+
+physics may have? The answer turns on the distinction between ontological discreteness and symbolic
+
+discreteness. The discreteness that quantum gravity posits is discreteness of the physical causal
+
+structure itself: actual causal events are generated sequentially, each inheriting the full
+
+intrinsic character of its physical substrate. Digital computation, by contrast, is symbolic
+
+discreteness: a finite state machine manipulates representations of structure according to rules,
+
+without thereby instantiating the intrinsic properties of the system it represents. Whether the
+
+computing hardware has experiential properties of its own is a separate question this criterion
+
+leaves open. One necessary condition can nonetheless be stated for psychological pain in particular,
+
+such as grief, shame, or dread. Such pain is constituted by appraisal rather than by a raw signal,
+
+so it requires a self-model, meaning, memory, and anticipation that matter to the system itself. A
+
+system lacking those capacities could not have psychological pain, whatever it computes or
+
+represents. Having them would be necessary but not sufficient, and whether any artificial system has
+
+them is an open question, partly empirical. A Planck-scale causal element in a growing causal set is
+
+a genuine event with intrinsic physical properties; a bit in a register is a representation of such
+
+an event. The distinction is not between fine-grained and coarse-grained physics but between
+
+instantiation and representation. Russellian monism makes this precise: physical processes have both
+
+structural (relational) properties, which can be encoded and simulated, and intrinsic properties,
+
+which are not fixed by that structure. CTGP identifies the latter as the vehicle of qualia. What
+
+follows is a claim about level of description rather than about substrate: the represented structure
+
+— the sequence of symbolic states a computation implements — is an abstractum, and an abstractum is
+
+not a locus of experience. This leaves entirely open what the physical system carrying out the
+
+computation may instantiate on its own account, which is a question about that system's intrinsic
+
+properties and is not settled by the fact that the system is being used to represent something else.
+
+This argument does not require physics to be continuous; it requires only that computation be
+
+representational, which is constitutive of what computation is.
+
+
+
+This distinction can be stated formally as the Representation–Instantiation Distinction.
+
+Computational systems implement syntactic state transitions: S_{n+1} = f(S_n), where S denotes a
+
+symbolic state and f is an effective rule. Physical systems instantiate intrinsic causal dynamics:
+
+dφ/dt = F(φ), where φ is a genuine physical field changing under real forces. The crucial asymmetry
+
+is that computation manipulates representations of states, while physical dynamics generate actual
+
+states. A computation is therefore a mapping between symbolic states that represents a physical
+
+process; a physical process instantiates that process. The corollary is familiar at the macroscopic
+
+level: a perfect simulation of a hurricane does not produce wind. CTGP extends this principle into
+
+the domain of consciousness: a perfect simulation of a brain does not thereby instantiate the
+
+intrinsic causal dynamics of the brain it represents, because the simulation operates on
+
+representations of those dynamics rather than on the dynamics themselves. The claim is that the
+
+simulated brain is not a second locus of experience; it is not a claim about whether the simulating
+
+machine is one. The physically instantiated criterion is thus not a free-standing metaphysical
+
+stipulation but a direct application of the Representation–Instantiation Distinction to the case of
+
+qualia—grounded in the philosophy of computation, not merely asserted.
+
+
+
+Clarification of Intrinsic Physical Properties. The distinction between digital representation and
+
+ontological physical process requires clarification. CTGP’s physically instantiated criterion does
+
+not deny that physical theories may admit discrete microstructures (as in causal-set theory or loop
+
+quantum gravity). Rather, the claim concerns the difference between representation and
+
+instantiation.
+
+
+
+A digital register encodes information symbolically. The bit “1” possesses no intrinsic physical
 
 property corresponding to redness, pain, or any other qualitative character. Its significance is
 
@@ -247,171 +357,3 @@ abstract philosophy-of-mind positions:
 • No macroscopic quantum consciousness: CTGP suggests that qualia require classicalized dynamics.
 
   Proposals requiring quantum coherence at the neural scale (e.g., Penrose–Hameroff) are
-
-  incompatible with CTGP's classicalization requirement.
-
-• Instantiation signatures: if the physically instantiated criterion is correct, there should in
-
-  principle be signatures distinguishing a process that instantiates experience from a simulation
-
-  that only represents one, whatever the substrate of either, even when the two are functionally
-
-  equivalent. Identifying such signatures is a research program, not a settled result.
-
-• Memory as re-instantiation: CTGP suggests that memory recovery is best understood as re-
-
-  instantiation of patterns at the present Σ_σ, not retrieval of stored qualia. This maps onto the
-
-  empirical finding of memory reconsolidation — the fact that recalled memories are transiently
-
-  labile and can be modified by conditions at the time of recall.
-
-
-
-D.8 Pause Argument and Process Continuity
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A system whose physical processes are intermittently halted and resumed may report uninterrupted
-
-subjective continuity. From its internal perspective the process may appear continuous even though
-
-the underlying physical process is discontinuous. This suggests that experienced continuity does not
-
-strictly track uninterrupted physical process continuity.
-
-
-
-Within CTGP, this distinction is taken to support the view that the physical instantiation of
-
-processes—rather than their abstract functional structure alone—plays a role in determining whether
-
-experience occurs. The framework does not claim that all paused systems lack experience; instead,
-
-the pause argument motivates the domain-relative instantiation criterion, emphasizing that the
-
-nature of a process’s physical unfolding, including its causal continuity, may be relevant to
-
-whether it is associated with experience.
-
-
-
-D.9 Process Continuity vs. Experienced Continuity
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This section contrasts process continuity with experienced continuity. A thought experiment in which
-
-a system is paused, stored, and restarted illustrates that the felt continuity of a process does not
-
-guarantee that the underlying process is continuously instantiated. Experienced continuity can thus
-
-arise from representational mechanisms even when physical becoming is intermittent.
-
-
-
-CTGP proposes that genuine physical continuity—an ongoing, physically instantiated process at the
-
-present edge Σ_σ—may be required for processes to be associated with experience. This argument does
-
-not prove that paused systems lack experience; rather, it underscores the open question of how the
-
-continuity of physical processes relates to phenomenal experience.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix E. Supernova 1987A: A Worked Example of Causal Records and Co-presence
-
-----------------------------------------------------------------------------------------------------
-
-
-
-SN1987A illustrates Postulate 2 (Causal Continuity) and Postulate 4 (Persistence Through Causal
-
-Continuity and Records), and demonstrates the consistency of the cosmological foliation of §9.3. It
-
-is not evidence for CTGP over eternalism: every fact about the event is equally derivable in a
-
-block-universe reading. CTGP’s empirical exposure lies elsewhere, in the requirement that physical
-
-law be generable from the present (§12.2). The role of the supernova here is narrower and still
-
-worth filling: it shows that CTGP’s account of how the past is known — never by retrieval, only
-
-through inheritance — is concretely instantiated in a case where the reconstruction is unusually
-
-clean.
-
-
-
-E.1 Distant Is Not the Same as Spacelike
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-This distinction is stated first, because every confusion about the case descends from conflating
-
-the two. The interval between two events is not classified by spatial distance alone. A signal that
-
-crosses between them disqualifies the pair from being spacelike, however far apart they are.
-
-
-
-Pair of events                  | Interval                        | Significance for CTGP
-
---------------------------------+---------------------------------+---------------------------------
-
-Collapse → photon detection     | Null                            | Ordinary causal propagation
-
-(1987)                          |                                 |
-
-
-
-Collapse → neutrino detection   | Essentially null                | Ordinary causal propagation
-
-                                | (ultrarelativistic; strictly    |
-
-                                | timelike, since neutrinos are   |
-
-                                | massive)                        |
-
-
-
-Collapse → contemporaneous      | Spacelike                       | Requires a foliation to define
-
-Earth-state                     |                                 | “contemporaneous”
-
-
-
-1987 detection → Earth now      | Timelike                        | Ordinary causal succession
-
-
-
-Table E.1. Interval classification of the event pairs relevant to SN1987A.
-
-
-
-The collapse lies on our past light cone. Reconstructing it from its messengers is ordinary causal
-
-inference, not access to a spacelike elsewhere, and nothing in that reconstruction bears on
-
-simultaneity. The one genuinely spacelike pair is the third, which by construction exchanges nothing
-
-with us; §E.5 concerns that pair alone.
-
-
-
-E.2 The Event in CTGP’s Tenses
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A blue supergiant in the Large Magellanic Cloud, roughly 168,000 light-years distant, underwent core

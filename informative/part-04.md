@@ -1,3 +1,107 @@
+Deceit requires intent. Asserting what one believes false is not deceit when no one is meant to believe it, as in irony, acting, or fiction. Lying, on the classic definition found in Augustine’s De Mendacio, depends on the speaker’s belief and intent rather than on the falsity of what is said, so a person who says something true while believing it false, in order to deceive, has lied. Law draws the line differently. Perjury generally requires that the statement actually be false, and in Bronston v. United States (1973) the U.S. Supreme Court held that a literally true answer cannot support a perjury conviction even when it may have been meant to mislead.
+
+Five matters can therefore be assessed independently, and each requires its own confirmation:
+
+\* Accuracy: whether the asserted event actually occurred.
+\* Justification: whether the speaker had sufficient evidence for the assertion when making it.
+\* Sincerity: whether the speaker expressed what they actually believed.
+\* Intent: what the speaker was trying to accomplish, including whether the conduct was deliberately deceptive.
+\* Accountability: whether the conduct and its associated intent warrant responsibility.
+
+Confirming one of these does not confirm the others. Justification in particular depends on the evidence available when the assertion was made: a later confirmation that the assertion was accurate does not supply grounds the speaker lacked.
+
+In signal-based terms, accuracy lies on reality’s side, justification is a matter of confirmation, and sincerity and intent are internal states that no one else can observe directly; they are inferred from signals such as statements, records, and conduct. Sincerity operates at two levels: about content (does the speaker believe what they say?) and about status (does the speaker present a belief as knowledge?). Presenting a mere belief as knowledge is a failure of truthfulness even when the belief itself is sincerely held.
+
+Sincerity also relies on self-knowledge, though not on it alone. A sincere assertion expresses a belief, and most beliefs are formed from signals about the world, as when one observes that the moon is full. The self-knowledge involved is usually implicit: one settles whether one believes the moon is full by looking at the moon. But it can fail in two ways. A person can sincerely misreport their own beliefs: after learning how events turned out, people often sincerely recall having expected that outcome more strongly than records of their earlier predictions show (Fischhoff & Beyth, 1975). And a person can sincerely believe, and say, “I’m not biased” while their conduct shows a systematic bias; there the report of the belief is accurate, but the belief about themselves is mistaken.
+
+A person can convey a truth while attempting to deceive, just as a person can convey a falsehood without attempting to deceive:
+
+the truth of information ≠ the truthfulness of its conveyer
+
+Confirmation matters because accuracy can occur without knowledge, sincerity can occur without accuracy, and deceit can occur without inaccuracy.
+
+5. Epistemic limits do not imply ontological indeterminacy
+
+Suppose an event occurs and leaves no surviving detectable trace. “We cannot establish whether X happened” and “There is no fact about whether X happened” are different claims.
+
+The signal-based framework keeps these apart. It allows that some truths may remain permanently inaccessible. The boundary of knowledge need not be the boundary of reality.
+
+This works both ways: inability to detect X does not establish that X does not exist, while the possibility that X exists does not justify believing that it does.
+
+Three epistemic conditions are worth distinguishing:
+
+\* Known: the observer or system has confirmed the matter with sufficient evidence.  
+\* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
+\* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
+
+Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
+
+6. One reality, many information channels
+
+Observers differ in location, senses, history, computational capacity, causal access, and interpretive models. Consequently, they may possess different information about the same reality.
+
+This does not require separate realities for separate observers. Differences in perception and belief can arise from differences in evidence, processing, and interpretation.
+
+The position is neither naive realism nor the claim that everything is subjective: reality can be observer-independent while access to it remains perspectival and limited.
+
+7. Coherence versus contact
+
+A coherent model is internally consistent; an empirically successful model also makes contact with reality through observation, prediction, and testing.
+
+Coherence alone does not establish truth. A logically consistent explanation can be wrong if its claims fail to correspond to the world.
+
+Useful explanations can be understood as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
+
+Knowledge, on this approach, is not possession of a complete picture of reality. It is a sufficiently confirmed understanding developed through reliable interactions with available evidence.
+
+Science accordingly involves constructing, testing, and improving models rather than merely accumulating descriptions.
+
+8. Reality exceeds our models
+
+If reality were identical to an observer’s current model, discovery and error would lose their ordinary distinction. Reality can surprise us precisely because our representations can be incomplete or mistaken.
+
+Consider the progression:
+
+causal access → information → representation → reconstruction → identity
+
+None of these transitions is automatic.
+
+Detecting a star does not mean describing it completely. Describing something does not mean physically reproducing it. Reproducing information about a person does not, by itself, establish that the person has been reproduced as the same individual.
+
+The distinction between representation and instantiation is essential.
+
+PART II. Causation, Time, and Becoming
+
+9. The present as the place where reality is generated
+
+Cosmic-Time Generative Presentism (CTGP) proposes that only the currently generated state of the universe exists. Earlier states do not persist as independently real regions of spacetime. What ceases to exist is each earlier state itself; the systems that were in those states may persist, subject to their own conditions of persistence.
+
+The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves. Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no longer existing.
+
+The present is not merely whichever coordinate is labeled “now.” Under CTGP, it has ontological significance as the currently generated reality.
+
+A memory of yesterday exists presently; yesterday does not thereby exist again. Radiation detected from a distant event exists presently; the earlier configuration responsible for its emission does not.
+
+The past and future are asymmetric. Earlier events really occurred but no longer exist as events occurring. Future events have not yet been generated. The future is therefore not merely unknown; under CTGP, it does not yet exist.
+
+10. What makes truths about the past true
+
+Presentism faces a truthmaker problem: if earlier states no longer exist, what makes statements about them true?
+
+CTGP adopts a Lucretian approach, associated with Bigelow (1996). The presently existing world instantiates primitive past-tensed properties expressing that particular things occurred at earlier stages.
+
+These properties are attributed to the present world and, once acquired, are retained at subsequent stages.
+
+Physical records serve a different function. They provide evidence of earlier events and can be damaged, altered, or erased. They are not themselves the fundamental truthmakers.
+
+Erasing a record does not change what happened. It changes what observers can establish about what happened.
+
+CTGP accepts a metaphysical cost: primitive past-tensed properties need not supervene on the present categorical physical configuration. Two worlds could be categorically alike at a given stage yet have different histories.
+
+This invites the familiar objection that Lucretian properties are metaphysically unilluminating or “cheat,” associated with critics such as Sider.
+
+The central distinction remains:
+
 What happened is not identical to what can presently be established about what happened.
 
 11. Causal influence, surviving information, and recoverability
@@ -51,156 +155,4 @@ A neuron need not represent the decision in which it plays a causal role. A weat
 Causality is lawful dependence, not foreknowledge.
 
 Predictability and causation are distinct. A process can be causally determined yet computationally unpredictable, while a reliable prediction does not necessarily cause what it predicts.
-
-Likewise, an outcome’s definiteness when realized does not establish that it existed before its realization.
-
-Three concepts must be distinguished:
-
-prewritten ≠ lawful ≠ predictable
-
-Lawfulness does not necessarily imply that outcomes are predetermined, and unpredictability does not imply absence of causal structure.
-
-CTGP allows lawful generation without an already existing future. Whether a particular generative law is deterministic or stochastic is a separate question.
-
-A completed causal sequence can be reconstructed retrospectively even when nothing that played a causal role in it earlier possessed a complete representation of its outcome.
-
-14. A complete causal history without a complete history book
-
-Suppose a lawful sequence runs from A to E, but afterward all evidence distinguishing A from alternative antecedents disappears.
-
-There is still a determinate fact about what happened, even if no observer can reconstruct it.
-
-The signal-based epistemology allows this distinction:
-
-\* Causal completeness does not entail epistemic completeness.  
-\* Intelligibility does not guarantee reconstructibility.  
-\* A lawful reality can be lossy in its physical records.
-
-Even where information survives, a further limitation arises: an observer modeling the universe is itself part of the universe.
-
-A perfectly complete internal model would face demanding requirements involving physical resources, self-reference, and representation of its own modeling activity. These create obstacles to obtaining a complete “view from nowhere,” although they do not alone prove that every conceivable form of complete knowledge is impossible.
-
-Reality can be determinate without furnishing observers with a complete recoverable account of its history.
-
-PART III. Agency and the Representation of the Future
-
-15. Agency does not require exemption from physics
-
-CTGP can accommodate conscious agency, where it exists, as a physically instantiated causal process rather than an extra-physical power that selects outcomes independently of physical laws.
-
-Thus:
-
-agency ≠ exemption from causality
-
-An agent can be physically constituted, influenced by earlier conditions, capable of deliberation, responsive to reasons, and causally effective.
-
-Reasoning, memories, values, emotions, interpretations, and decisions can play a causal role in the processes producing behavior. Being causally influenced does not mean one’s reasoning has no causal role.
-
-The signal-based framework similarly allows creative thought to develop through ongoing recombination, evaluation, feedback, and modification rather than through the revelation of a fully formed idea existing beforehand.
-
-New configurations can arise through lawful physical processes.
-
-16. Memories and plans have different causal roles
-
-Under CTGP, memories and plans are presently existing physical and mental states representing events at other times.
-
-Their causal relationships differ.
-
-A memory ordinarily arises through an appropriate causal connection with an earlier experience. Its accuracy depends on correspondence with what happened, while its status as a genuine memory also depends on the relevant connection between the experience and the present memory.
-
-A plan represents a possible future and may help bring about what it represents.
-
-Thus:
-
-\* Memory: earlier experience → present representation.  
-\* Prediction: present representation → possible later correspondence.  
-\* Intention: present representation → action → possible later outcome.
-
-A forecast succeeds by accurately describing what occurs. An intention can succeed partly because it influences what occurs.
-
-This suggests a functional description of agency:
-
-An agent is a causal system whose representations of possible future states can play a causal role in determining its subsequent behavior and outcomes.
-
-Nothing requires future events to exist already. A presently existing representation of a possible future can have causal effects without the represented future being real.
-
-17. Representing alternatives does not require existing alternative futures
-
-An intelligent system can consider alternatives:
-
-“I could do A or B. If I do A, C may follow; if I do B, D may follow.”
-
-The represented alternatives exist as present informational or cognitive states. The alternative future events themselves need not exist.
-
-Therefore:
-
-possible future ≠ existing future
-
-Yet a representation of a possible future can be part of present causal reality.
-
-Plans, fears, forecasts, simulations, and contingency models can influence behavior. This permits agents to respond causally to possibilities without those possibilities already being actual.
-
-The same general kind of physical structure—an information-bearing representation—can have different causal roles depending on its origin and effects.
-
-A photograph of a fire and a plan to start a fire may represent similar events while functioning very differently.
-
-PART IV. Personal Identity
-
-18. Identity as one’s own causal continuity
-
-One candidate account of personal identity emphasizes the continuity of an individual’s mind. A more basic account locates identity in the individual’s own causal continuity.
-
-This does not require retaining the same atoms, bodily configuration, or mental contents throughout life.
-
-Molecules are replaced, memories change, and neural activity varies. A person can undergo substantial physical and psychological alteration while remaining the same individual.
-
-The proposed criterion is:
-
-Personal identity consists in one’s own causal continuity, rather than persistence of a particular material configuration or particular psychological contents.
-
-Sleep, anesthesia, temporary unconsciousness, and memory loss do not terminate personal identity. Neither does amnesia severe enough to leave someone with an entirely new personality: the same individual continues, even though much of what shaped them and made their characteristics recognizably their own may be lost.
-
-The mind is physically dependent on the brain: a person’s mind consists of their brain’s changing physical configurations and activities, which result in thinking, imagining, evaluating, and other mental occurrences. It is an ongoing process that belongs to the person rather than something separate from the person. When that activity is suppressed, as during anesthesia, the person persists through the brain’s organized physical structure, and later mental activity is causally continuous with earlier activity through that structure (section 23).
-
-Three forms of continuity are relevant, and only the last is what personal identity consists in:
-
-\* Mind continuity: the person’s ongoing mental activity, which dreamless sleep and general anesthesia can interrupt, and which amnesia can change, even to the point of an entirely new personality, without stopping it.  
-\* Memory continuity: the retention of the person’s accumulated history in memory, and the person’s ability to recall it. Amnesia can affect either: some memories cannot be recalled for a time and return as the person recovers, others are lost, and some forms of amnesia prevent new memories from forming at all.  
-\* Causal continuity: the actual chain connecting the person’s earlier states to later ones, which none of these breaks.
-
-These relationships are important, but their precise sufficiency for numerical identity remains philosophically contested.
-
-19. Identity under presentism
-
-Under CTGP, a person can persist while their earlier states do not: what no longer exists is the state they were in ten years ago, not necessarily the person. Saying “I am the person I was ten years ago” claims that the presently existing individual is the one who was in that earlier state.
-
-CTGP grounds the relevant past-tense truth in the present world’s primitive past-tensed properties.
-
-Present memories, neural organization, habits, dispositions, and commitments may also provide physical evidence of causal continuity.
-
-Memory does not create the historical fact of identity. Nor does remembering an event automatically establish that the rememberer personally experienced it.
-
-The proposed account emphasizes that the person’s present state is a causal continuation of their earlier states, while recognizing that causal continuation alone does not settle every question about numerical identity.
-
-20. Three kinds of persistence
-
-persistence of organization ≠ persistence of information ≠ persistence of experience
-
-An organized system may persist while its constituent materials change.
-
-Information may survive the destruction of its original encoding if another encoding exists.
-
-An experience may cease even though information describing it remains available.
-
-These distinctions become especially important in hypothetical cases involving copying, reconstruction, and consciousness.
-
-21. Duplication: information is not numerical identity
-
-Imagine producing a second human with the original person’s relevant brain structure, memories, personality, and cognitive dispositions.
-
-The duplicate sincerely believes it has lived the original person’s life. That belief is mistaken, and its sincerity does not establish its accuracy.
-
-Nevertheless, the two are physically distinct individuals after duplication.
-
-Thus:
 

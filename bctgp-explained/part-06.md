@@ -1,6 +1,110 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 06 of 74 (1,797 words)
+Part 06 of 74 (1,800 words)
+
+but none existed as past. The past, then, is what the term “the past” refers to, not the term or
+
+concept itself. The term exists in its spoken, written, and neural instances, and the concept it
+
+expresses is an abstraction that people use to refer to what was the case; what they refer to does
+
+not exist, yet it is factual. The currently existing universe has that past, without the earlier
+
+states themselves needing to coexist with it, and its past-tensed properties, set out below, make
+
+truths about the past true whether or not any record of them remains.
+
+
+
+Formally, let T be any nonempty set of earlier stages, T ⊆ {σ′ : σ′ < σ}. The part of the past that
+
+T picks out is represented by
+
+
+
+        M_T(σ) = ⋃_{σ′ ∈ T} Σ_{σ′}
+
+
+
+T = {σ′} picks out a single earlier present; an interval T = [σ_1, σ_2] with σ_2 < σ picks out a
+
+span; any other choice of T picks out a selection; and T = {σ′ : σ′ < σ} picks out all earlier
+
+presents together, for which M_T(σ) = M(σ) (§6.1). A selection leaves stages out of what is referred
+
+to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ) is a representation,
+
+not an existing region: it represents what was the case at the stages in T, and what makes that true
+
+is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
+
+
+
+Within CTGP, “the future” refers to what will be the case — every event that will occur and every
+
+condition that will hold — at any later present (any present to be), in any branch domain that will
+
+descend from the present one, at any span or selection of later presents (such as a particular era),
+
+or at all later presents taken together, regardless of whether the systems involved currently exist.
+
+The future as such does not exist and never will: each present to be will exist once generated, but
+
+none will exist as future. The future, then, is what the term “the future” refers to, not the term
+
+or concept itself. The term exists in its spoken, written, and neural instances, and the concept it
+
+expresses is an abstraction that people use to refer to what will be the case; what they refer to is
+
+not yet generated and so does not exist, and, unlike the past, it is not yet factual, since the
+
+currently existing universe has no future-tensed properties to make statements about later presents
+
+true or false. What is settled now is present: the present state and the law fix which continuations
+
+are possible and how probable each is, and plans, predictions, and expectations are present states.
+
+Under Postulate 6, every continuation the law admits will be generated in its own branch domain, and
+
+which of them will be the main line is not merely unknown but not yet settled; no later present of
+
+any branch domain exists before it is generated.
+
+
+
+Formally, M(σ) = ⋃_{σ′ < σ} Σ_{σ′} contains no later stage. A complete solution of the field
+
+equations also has level sets Σ_{σ″} with σ″ > σ, but on CTGP these describe continuations the
+
+dynamics would generate, not anything that exists or is yet the case, and no statement about them is
+
+determinate at σ (Definition Q5.1). Terms such as “future-directed,” “causal future,” “future Cauchy
+
+surface,” and “future boundary,” like “past-directed” and “causal past,” express order relations
+
+within the formal description; they do not refer to the future or the past in the senses defined
+
+here.
+
+
+
+The grounding objection. A standard objection to presentism asks what makes past-tense statements
+
+true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
+
+past-tense truth is the present world itself (here “world” means the universe as a whole, everything
+
+that exists, not the Earth), which instantiates past-tensed properties: the present universe has the
+
+property *having been, at stage σ′, such that p*. These properties are primitive. They are not
+
+grounded in any further fact, whether a present record or an existing past stage, since no past
+
+stage exists to ground them. Nor are they records. Records are categorical physical structures that
+
+carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
+
+can be none of these (§5.2.6). Past-tensed properties belong to the present universe as a whole and,
 
 once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
 
@@ -151,133 +255,3 @@ and the events they took part in, which on that view exist at earlier times, and
 been such-and-such abbreviates a relation to those parts. On a growing-block view, it is filled by
 
 the part of the block already laid down. Other presentist accounts appeal to present records or to
-
-abstract representations of history (Bourne 2006; Crisp 2007). CTGP’s distinctive claim concerns
-
-what fills the role: primitive properties of the present universe, acquired only through generation
-
-and incapable of being copied (§5.2.6), and nothing else.
-
-
-
-Not material, yet physical. Lucretian properties are not material. They are not matter, energy, or
-
-fields, nor further constituents alongside these: they have no location, carry no energy, and are
-
-not configurations of anything (§5.2.6). They are primitive aspects of the present universe, as the
-
-generative law is a primitive nomic aspect of it rather than a further existent alongside the
-
-present (§Q4.2). Time offers a comparison. In CTGP time is not something that exists alongside
-
-matter, energy, and fields: the generative progression is itself the temporal ordering of what
-
-exists, and cosmological time, which tracks it, is fixed by the geometry and matter content of
-
-spacetime (§5.2.2). Lucretian properties likewise belong to the physical world without being
-
-material. The comparison has one limit: time enters the dynamics, whereas no law refers to Lucretian
-
-properties and no measurement detects them (§Q4.6). Nor are they non-physical. What they are about
-
-is physical, they are acquired only through physical generation, and the complete state of the
-
-discrete model includes them alongside the physical state, Ω_σ = (S_σ, L_σ) (§Q4.2). They are part
-
-of the physical world without being a physical variable.
-
-
-
-Lucretian properties cannot degrade. For the same reason that they cannot be copied (§5.2.6),
-
-Lucretian properties cannot be degraded. Every physical process, degradation included, acts on
-
-present configurations, and a Lucretian property is not a configuration; degrading one would require
-
-changing what was the case. Definition 17.20 makes this exact. For σ′ < σ < σ″ and every non-tensed
-
-proposition φ,
-
-
-
-        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ″} instantiates Had(σ′, φ),
-
-
-
-since by Definition 17.20(b) each side holds exactly when W_{σ′} ⊨ φ. A property once acquired is
-
-retained unchanged at every later stage; none is lost, none becomes inaccurate, and the profile only
-
-grows. Being degraded, erased, copied, or made inaccurate is therefore one impossibility with one
-
-reason. It sets the profile apart from everything else that bears on what was the case. Every record
-
-degrades (§14.6). Information that is conserved is conserved in configurations, which can become
-
-effectively unrecoverable (§5.2.2), and even when the laws are unitary and invertible, the present
-
-physical state does not fix which events occurred (Proposition Q4.12). Laws and conserved quantities
-
-do not degrade either, but they are not about what was the case. Among everything that bears on what
-
-was the case, the Lucretian profile alone cannot degrade. Under Postulate 6 the same holds of every
-
-branch domain’s profile, and the properties that fix which successor’s first event the law sampled
-
-at a branching show it in its sharpest form: no categorical feature of any present stage carries
-
-them, so no record bears on them at all, yet they are retained exactly as every other Lucretian
-
-property is (§5.2.5).
-
-
-
-What degrades is evidence. Since the past does not exist, knowing what was the case is not access to
-
-anything; it is inference from present records, which are evidence rather than grounds. The profile
-
-itself, although it exists, cannot be observed: it is known only through what records indicate it
-
-makes true. As records degrade, what can be known about what was the case shrinks, while what was
-
-the case does not change.
-
-
-
-5.2.2 Conservation, Organization, and Recoverability
-
-
-
-CTGP distinguishes four separate concepts that are often conflated:
-
-
-
-    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
-
-    through lawful temporal and generative progression. In general relativity this continuity is
-
-    underwritten by local conservation laws, ∇_μ T^{μν} = 0; global conserved quantities follow, by
-
-    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
-
-    that physical existence disappears when a state ceases to be present.
-
-
-
-    (ii) Conservation of information. Information may persist in transformed or distributed forms
-
-    even when no localized or practically recoverable record remains. Questions regarding the
-
-    ultimate conservation of information depend upon the relevant physical domain and remain
-
-    distinct from questions of record formation.
-
-
-
-    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
-
-    correlations may cease to exist even while the physical constituents involved continue in
-
-    transformed states. CTGP identifies the loss of present existence with the cessation of the
-
-    earlier state itself, which may or may not involve a change in its specific organization, not

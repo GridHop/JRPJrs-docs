@@ -1,6 +1,126 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 22 of 74 (1,795 words)
+Part 22 of 74 (1,797 words)
+
+domain runs the same stochastic law.
+
+
+
+The quantum route BCTGP adopts. Branching generation fits the collapse route (Q2) in its instrument
+
+form: the instrument supplies sharp alternatives and a sampled continuation, and Postulate 6 adds
+
+only that the alternatives are generated too. On this route the alternatives are not remnants of a
+
+wavefunction, since collapse removes them from each domain’s state; they exist because the law
+
+generates them. A Bohmian route could ground offshoots differently, as the unoccupied branches of an
+
+uncollapsed wavefunction read as populated worlds (Brown and Wallace 2005), with the particle
+
+configuration marking the main line. An unoccupied branch contains no configuration, however, so
+
+offshoots would have no main lines of their own. BCTGP therefore adopts the instrument route.
+
+Decoherence-based and epistemic readings (Q1, Q3) supply neither sharp alternatives nor a marked
+
+continuation and are not available for Postulate 6.
+
+
+
+Local Friendliness. Bong et al. (2020) proved, and tested with photons serving as observers, that if
+
+quantum dynamics can be controlled at the scale of an observer, then the absoluteness of observed
+
+events, locality, and no-superdeterminism cannot all hold. BCTGP keeps the absoluteness of observed
+
+events within each domain. On its collapse-type law the theorem’s premise fails, since
+
+superpositions of observer-scale systems do not persist long enough to be controlled. A foliation-
+
+dependent route that preserved such control would instead have to give up the theorem’s locality
+
+assumption, which CTGP’s cosmological slicing makes available without signaling.
+
+
+
+10.6 Gravity in Branch Domains and the Quantum-Gravity Outlook
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Each branch domain’s geometry is sourced by that domain’s own matter. No branch domain gravitates in
+
+another, since no causal curve connects them (Proposition 17.28). This matches the one experiment
+
+that bears directly on the question. Page and Geilker (1981) set the positions of the masses in a
+
+Cavendish torsion balance by a radioactive decay. Had gravity been sourced by the average stress-
+
+energy over the alternatives, with no collapse, the balance would have responded to the average
+
+position; it responded to the actual one. The result excludes gravity sourced across alternatives
+
+and is consistent with each domain’s gravity following its own outcome.
+
+
+
+The closest worked model of gravity sourced by realized outcomes is the Newtonian theory of Tilloy
+
+and Diósi (2016), in which the stochastic mass density of a spontaneous-localization model sources
+
+the Newtonian potential, avoiding the faster-than-light signaling of standard semiclassical gravity.
+
+A relativistic version remains open. At a branching event the stress-energy of each successor
+
+changes discontinuously, and Einstein’s equations, which require local conservation through the
+
+Bianchi identity, cannot hold across the discontinuity itself. Part IX computes the jump for
+
+Gaussian collapse (Proposition Q13.16). The difficulty is not introduced by branching: single-domain
+
+CTGP on the collapse route faces it identically, and Postulate 6 adds no further discontinuity
+
+(Proposition 17.31). One known treatment, unimodular gravity, tolerates the small non-conservation
+
+by absorbing it into an effective cosmological constant (Josset, Perez, and Sudarsky 2017). It
+
+modifies the Einstein equations slightly and is noted here without being adopted.
+
+
+
+If gravity is quantum, branching is affected in ways that depend on the theory. Each event would
+
+then select matter and geometry together, so a domain’s geometry would come with its outcome rather
+
+than being sourced afterward, and the condition on events would become compatibility with the
+
+constraint equations of quantum gravity. Between events, a domain’s geometry could be in
+
+superposition and its cosmological time undefined. BCTGP fares better here than single-domain CTGP:
+
+after a branching event the alternative geometries lie in separate domains, each with its own τ,
+
+matched across domains by their common zero.
+
+
+
+Which theory holds matters further. If quantum gravity is strictly unitary, the stochastic law
+
+becomes the addition: the offshoots would correspond to branches the theory already contains, while
+
+the marked main line would be the extra structure. If gravity induces collapse, as in Penrose–Diósi
+
+models, collapse is physical and the stochastic law gains a physical basis, while the offshoots
+
+remain the extra structure. If quantum gravity is a causal set theory, generation fits naturally
+
+(§15.2), and sequential growth already forms a tree of possible growths; but because birth order is
+
+not physical (Proposition 17.13), branching must then be defined on label-independent events rather
+
+than on individual births. In canonical approaches, a physical clock field in each domain, such as
 
 Brown–Kuchař dust (Brown and Kuchař 1995), supplies σ. Experiments to test whether gravity can
 
@@ -217,143 +337,3 @@ configuration σ = ωt + φ(x), regular everywhere, and suppose P_X > 0 wherever
 ∇φ ≡ 0.
 
 
-
-Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
-
-make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
-
-integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
-
-integrand is non-negative, so ∇φ = 0. □
-
-
-
-Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
-
-with X = ω²/(2N²) where N is the lapse. The rate is uniform with respect to the static time t; per
-
-unit of local proper time it is ω/N, which differs from place to place only by the gravitational
-
-time dilation that every clock undergoes. A locally enhanced generation rate inside bound structure
-
-is excluded for the entire class.
-
-
-
-Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
-
-norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
-
-epoch with background norm X_1 is stable only if
-
-
-
-        P_{0}′(X_1) > κ [X⋆(ρ_{max}) − X_1].
-
-
-
-(b) Along the background, the no-ghost condition reads d(X^{1/2}P_{0}′)/dX > −κX^{1/2}. Integrating
-
-to an earlier epoch with X_2 > X_1 gives
-
-
-
-        P_{0}′(X_2) ≳ κ X⋆(ρ_{max}) (X_1/X_2)^{1/2},
-
-
-
-provided X⋆(ρ_{max}) X_1^{1/2} ≫ X_2^{3/2}. (c) The fractional modulation of the σ-sector by density
-
-perturbations δ at the earlier epoch is then bounded by
-
-
-
-        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X_2/X_1)^{1/2}.
-
-
-
-For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄_2/ρ_{max})² (ρ̄_2/ρ̄_1); the constants κ, the normalization of
-
-P_0, and ρ_* all cancel. At recombination (ρ̄_2 ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the
-
-epoch at which compact objects first exist (z ≈ 20, ρ̄_2/ρ̄_1 ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸
-
-with ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
-
-condensed matter). More generally, for X⋆ ∝ ρⁿ the same steps give
-
-ε ≲ nδ (ρ̄_2/ρ_{max})ⁿ (ρ̄_2/ρ̄_1)^{n/2}, so even a linear weighting, n = 1, gives ε ≲ 10⁻²² with
-
-ρ_{max} = 10³ kg m⁻³. □
-
-
-
-Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
-
-sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
-
-cosmological signature. □
-
-
-
-Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄_2, the bound relaxes to order
-
-δ. This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
-
-epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
-
-weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
-
-σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
-
-
-
-11.4 Caustics and the Cosmological-Time Completion
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
-
-Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
-
-pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
-
-develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
-
-density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
-
-the literature (Babichev and Ramazanov 2017).
-
-
-
-CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
-
-the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
-
-τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
-
-(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
-
-therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
-
-σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
-
-the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
-
-of pressureless matter in single-stream regions, not with pressure-supported components or within
-
-multistream regions.
-
-
-
-11.5 No Intrinsic Cosmological Axis
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic
-
-(l, b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about

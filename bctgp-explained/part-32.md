@@ -2,6 +2,118 @@
 
 Part 32 of 74 (1,793 words)
 
+domain and a parent map π defined on every non-root domain, such that each domain b has a unique
+
+lineage b_0, b_1, …, b_n = b with b_0 the root and π(b_{i+1}) = b_i. Each non-root domain b has a
+
+branching value σ_b, at which its founding event occurs on the stage of π(b); the stages of b are
+
+those with σ > σ_b, and the stage of π(b) at σ_b is shared. For a stage σ and a domain b, Σ_{σ,b}
+
+denotes the stage at σ of the member of b’s lineage that is present at σ.
+
+
+
+Definition 17.25 (Hypersurface of reality; cross-domain co-presence). Let 𝔅(σ) be the set of domains
+
+present at σ: the root together with every domain b with σ_b < σ. The hypersurface of reality at σ
+
+is ℛ_σ = ⋃_{b ∈ }_𝔅_{(σ)} Σ_{σ,b}. Let τ_b be the cosmological time function of the lineage
+
+spacetime of b. Events p in the lineage of b and q in the lineage of b′ are co-present iff
+
+τ_b(p) = τ_{b′}(q). The generation parameter is σ = F(τ), with one smooth F, F′ > 0, common to all
+
+domains.
+
+
+
+Proposition 17.26 (Per-domain tense semantics). For each domain b, Definition 17.20 holds with
+
+W_{σ,b} in place of W_σ and M(σ, b) in place of M(σ), and Corollary 17.21 and Proposition 17.22 hold
+
+for M(σ, b).
+
+
+
+Proof. The stages Σ_{σ′,b}, σ′ < σ, form a chain linearly ordered by σ′, because b’s lineage
+
+contains exactly one stage at each σ′. The proofs of Corollary 17.21 and Proposition 17.22 use only
+
+this linear order and the accuracy condition, and go through verbatim. □
+
+
+
+Proposition 17.27 (Common zero and cross-domain ordering). (i) If p lies in the shared part of the
+
+lineages of b and b′, then τ_b(p) = τ_{b′}(p). (ii) Co-presence is an equivalence relation on the
+
+events of the tree, and its restriction to any one lineage is the partition of that lineage into
+
+level sets of τ_b. (iii) Assigning each event its value of cosmological time induces a total
+
+preorder on all events of the tree that reduces on each lineage to the order by τ_b.
+
+
+
+Proof. (i) The shared part of two lineages is the past of their last common stage, which is closed
+
+under the causal past; every past-directed causal curve from p therefore remains in it, and the
+
+supremum defining τ is taken over the same curves in both lineages. (ii) and (iii) follow because
+
+co-presence is defined by equality of real numbers. □
+
+
+
+Remark. Proposition 17.27 realizes the outcome “a common ordering exists” of test problem (G3) in
+
+§Q15.5 for domains whose geometries are definite, with every relabeling the identity.
+
+
+
+Proposition 17.28 (Causal isolation of distinct domains). Let p and q lie in different domains,
+
+neither in the shared part of their lineages. Then no causal curve joins p and q.
+
+
+
+Proof. The causal past of any event lies in that event’s own lineage, because domains are joined
+
+only along their shared pasts. Since p is not in the lineage of q, p is not in the causal past of q;
+
+symmetrically, q is not in the causal past of p. □
+
+
+
+Proposition 17.29 (Qualitative agreement outside the future light cone). Let domain b′ be founded by
+
+an alternative event at a transition slot e of domain b. Suppose the generative law is a network of
+
+causally local instruments satisfying the hypotheses of Theorem Q13.4, and the classical fields obey
+
+hyperbolic equations with finite propagation speed. Then, under Postulate 6(v), there is an isometry
+
+between the complements of J^+(e) in the lineages of b and b′ that restricts to the identity on the
+
+shared past and carries the events realized in one onto the events realized in the other.
+
+
+
+Proof (sketch). The two lineages agree on the shared past and differ on the branching level set only
+
+at e. Order the transition slots outside J^+(e) by cosmological time. The causal past of each such
+
+slot excludes e, so by induction the two domains agree on it; by Theorem Q13.4(c) the law’s
+
+probabilities for the slot depend only on its predecessor set, and by Postulate 6(v) the same event
+
+is realized in both. The classical field data agree outside J^+(e) by the domain-of-dependence
+
+property of hyperbolic equations (Geroch 1970). □
+
+
+
 Proposition 17.30 (Determined domain set; chancy main line). Let Ψ_σ be the present state of domain
 
 b at a transition with generative law (W, {F_k}). The transition generates one successor state for
@@ -171,141 +283,3 @@ proposition φ,
         W_σ instantiates Had(σ′, φ)  ⟺  W_{σ′} ⊨ φ.
 
 
-
-Consequently no process occurring at σ_c adds or removes any past-tensed property of the present
-
-world concerning a stage σ′ < σ_c. In particular, if a process at σ_c produces a system y that did
-
-not exist at σ′, then W_σ instantiates no property Had(σ′, φ) with φ attributing to y a condition at
-
-σ′, however exactly the configuration of y matches that of a system x that did exist at σ′.
-
-
-
-Proof. The displayed equivalence is Definition 17.20(b). Its right-hand side concerns only the world
-
-at σ′ and makes no reference to any later stage, so nothing occurring at σ_c > σ′ bears on it. If y
-
-did not exist at σ′, then W_{σ′} ⊨ φ fails for every φ attributing to y a condition at σ′, since
-
-nothing at σ′ is y; hence Had(σ′, φ) is not instantiated. □
-
-
-
-Proposition 17.39 (Motion at a stage and movement over a span). Let a system x persist through every
-
-stage of [σ_A, σ_B], with σ_B < σ, and let x(σ′) denote its position at stage σ′ relative to a given
-
-reference frame. (i) If x exists at σ, whether it is in motion at σ is fixed by its state at σ,
-
-through its momentum p(σ) relative to the frame, which belongs to that state (§5.1); no stage other
-
-than σ enters. (ii) For x(σ_A) ≠ x(σ_B), “x moved from x(σ_A) to x(σ_B)” is true at σ iff W_σ
-
-instantiates both Had(σ_A, x is at x(σ_A)) and Had(σ_B, x is at x(σ_B)). (iii) Under dynamics with
-
-continuous solutions (§§7–8), σ′ ↦ x(σ′) is continuous on [σ_A, σ_B], and for every σ′ in that
-
-interval
-
-
-
-        W_σ instantiates Had(σ′, x is at x(σ′)).
-
-
-
-The movement therefore passed through a place at every intermediate stage and omitted none.
-
-
-
-Proof. (i) is the definition of a state (§5.1) applied to x. (ii) and (iii) follow from Definition
-
-17.20(a)–(b), applied to the propositions “x is at P”, since x was at x(σ′) at each σ′ ∈ [σ_A, σ_B];
-
-the continuity of σ′ ↦ x(σ′) is the continuity in time of solutions of the field equations and
-
-equations of motion (§7). □
-
-
-
-====================================================================================================
-
-PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics in Each Branch Domain
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Overview of Parts V–X
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
-
-raising a foundational question for single-outcome theories: how can frame-dependent descriptions
-
-represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
-
-the present exists, that physical reality is generated through successive stages, and that truths
-
-about the determinate past are grounded in primitive past-tensed properties of the present world. We
-
-develop a mathematical compatibility framework connecting these commitments to QRF covariance,
-
-stochastic quantum instruments, and relativistic measurement theory.
-
-
-
-We first construct an explicit QRF-covariant, single-outcome quantum model using relational GRW-type
-
-events and a Lucretian truth profile. We establish a frame-independent determinacy criterion,
-
-characterize when different frame descriptions identify the same complete physical state and
-
-realized history, and prove covariance of the generative law and its history probabilities. We
-
-distinguish physical-state identity, historical identity, and observational indistinguishability,
-
-and show that the present quantum state need not determine the complete past. The construction
-
-demonstrates the joint mathematical consistency of these commitments without deriving their
-
-ontological interpretation or establishing physical adequacy.
-
-
-
-We then formulate a compatibility program for relativistic quantum field theory, quantum clocks, and
-
-quantum gravity. For specified causally local instruments, we establish conditions for foliation-
-
-independent outcome histories and operational no-signaling. Free-field detector and Gaussian-
-
-collapse constructions identify both sufficient conditions for causal admissibility and obstructions
-
-to extending them to arbitrary local operations and to covariantly located collapses. We calculate
-
-the energy–momentum cost of Gaussian collapse and examine, without adopting it, a cosmological-time-
-
-guided candidate that defines normalized finite-volume dynamics but introduces preferred-frame
-
-structure.
-
-
-
-To distinguish formal collapse prescriptions from physical implementations, we compare center-time
-
-ordering, completion-time ordering, and a local field–pointer coupling. The pointer construction
-
-yields foliation-independent statistics, reproduces ordered-collapse predictions for causally
-
-orderable configurations with suitably prepared pointers, and defines a consistent law of outcome
-
-records even in spatially infinite universes. Interfering collapse regions, however, produce
-
-different joint outcome laws, showing that this local coupling does not in general reproduce a
-
-prescribed collapse ordering. Definite pointer readings require an explicit single-outcome

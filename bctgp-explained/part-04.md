@@ -1,6 +1,138 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 04 of 74 (1,800 words)
+Part 04 of 74 (1,794 words)
+
+coincidental. The causal and memory-formation arrows point in the direction of generation by
+
+construction; the thermodynamic and cosmological-expansion arrows are related to that direction but
+
+not reduced to it, since each also depends on contingent features of our universe’s initial
+
+conditions and matter content. The thermodynamic arrow — the overall increase of entropy from past
+
+to future — runs in the direction in which stages are generated, since each new hypersurface is
+
+generated from its predecessor and never the reverse. Generation supplies the orientation, not the
+
+gradient: as in standard cosmology, the increase itself requires a low-entropy initial condition,
+
+which CTGP must assume exactly as eternalism does. What the generative flow contributes is the
+
+direction relative to which the overall increase of entropy is defined; it does not require entropy
+
+to increase at every stage or in every region, and local decreases remain possible. The causal arrow
+
+— the asymmetry between cause and effect, between light-cone past and future — is the direction of
+
+generation itself; where an action formulation is used, it is represented formally by restricting
+
+the action’s domain to M(σ), which excludes ungenerated future regions. The cosmological expansion
+
+arrow — the directional growth of the universe under FLRW dynamics — provides the physical substrate
+
+for σ itself, whose gradient, in FLRW, aligns with the matter-frame congruence. And the memory
+
+formation arrow — the capacity of present systems to inherit and encode physical consequences of
+
+past events but not future ones, some of which remain sufficiently organized to function as
+
+recoverable records — is explained by causal continuity: the consequences of earlier states persist
+
+as present physical structure, while future hypersurfaces do not yet exist to leave consequences in
+
+the present.
+
+
+
+This alignment strengthens the overall explanatory power argument for CTGP. On CTGP’s assessment,
+
+the block interpretation explains these arrows through distinct structures — a low-entropy boundary
+
+condition, Lorentzian causal structure, and the architecture of cognition — rather than through a
+
+single ontological mechanism by which their convergence would follow. CTGP traces their convergence
+
+to a single underlying source: the one-directional succession of generated stages, ordered by
+
+cosmological time and formally represented by M(σ). An ontology that provides an account of several
+
+arrows of time through a single generative structure has, on this assessment, greater explanatory
+
+economy than one that accounts for them separately; whether unification of this kind is an
+
+explanatory virtue is part of the philosophical dispute. The economy at issue is explanatory
+
+unification: one ontological mechanism underwriting arrows that otherwise require separate
+
+explanations. It is not overall ontological parsimony. CTGP’s account of past truth carries its own
+
+cost in primitive past-tensed properties (§5.2.1), and the two must be weighed against each other
+
+rather than counted on the same side.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+4. Comparison with Block Universe and Growing-Block Models
+
+----------------------------------------------------------------------------------------------------
+
+
+
+4.1 The Block Universe Position
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The block universe (eternalism) holds that the complete four-dimensional Lorentzian manifold is the
+
+fundamental ontological structure. Every event — every point (x, t) in spacetime — is equally real,
+
+regardless of whether it is in the past, present, or future relative to any observer. The GR field
+
+equations and the associated mathematical formalism are naturally read on this view as describing an
+
+already-complete structure, not generating one. The block universe has significant virtues: it is
+
+mathematically parsimonious, it accommodates the relativity of simultaneity without requiring a
+
+preferred foliation, and it avoids questions about the mechanism of temporal 'passage.'
+
+
+
+Terminological note: CTGP is classed throughout as generative presentism rather than as a growing
+
+block. It shares the growing block's commitment to directed generation but not its ontology —
+
+earlier stages are represented within the formal history M(σ) as completed causal structure while
+
+possessing no ontological existence, and this is a difference in what exists, not in what is drawn.
+
+
+
+[FIGURE: Figure 1] Figure 1. Ontological structure of the block universe (eternalism) and of CTGP
+
+  (generative presentism). In the block universe all slices exist equally and “now” is an indexical
+
+  with no special ontological status. In CTGP the double line marks the active present edge Σ_σ;
+
+  single lines mark earlier stages, which belong to the formal history M(σ) but no longer exist; the
+
+  future is ungenerated. The two readings agree on every observation (§12.1); they differ in what
+
+  exists, and presentism additionally requires the laws of nature to be generable from the present
+
+  (§12.2).
+
+
+
+4.2 The Livestream vs. Recording Distinction
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 
 CTGP's central claim against the block universe is best expressed through the recording-versus-
 
@@ -10,13 +142,13 @@ sequence is revealed as playback proceeds, but every frame is already determined
 
 begins. The block universe is structurally analogous: all events are determined; their 'unfolding'
 
-for any observer is merely representational. A live production, by contrast, is actually being
+for any observer is merely representational. A live Improvisational production, by contrast, is
 
-created as it proceeds; the next scene is not pre-existing but is genuinely generated by the
+actually being created as it proceeds; the next scene is not pre-existing but is genuinely generated
 
-performers, crew, and circumstances at the moment of production. CTGP claims the universe is more
+by the performers, crew, and circumstances at the moment of production. CTGP claims the universe is
 
-like a live production than a finished recording.
+more like a live Improvisational production than a finished recording.
 
 
 
@@ -181,125 +313,3 @@ advancing generative flow at Σ_σ — the smooth propagation of the present bou
 discrete sequence of frames. CTGP therefore functions not as a competing physical model but as an
 
 interpretive completion of relativistic spacetime — an explanatory expansion that accounts at the
-
-ontological level for a datum the block universe explains through other structures, while remaining
-
-consistent with all existing physics.
-
-
-
-The Phenomenological Completeness Principle, stated more formally, runs as follows. Given two
-
-empirically equivalent formalisms, the one whose fundamental ontology provides a causal-explanatory
-
-structure for an additional, well-attested phenomenon is to be preferred, provided it does so
-
-without introducing new physical laws or contradicting existing ones. On CTGP’s assessment, it
-
-satisfies this criterion: it grounds the phenomenological arrow of time in the ontological arrow of
-
-generation, which an action formulation can represent formally by restricting its domain (§9.1). On
-
-this view, the felt direction of temporal experience is not an illusion generated by observer
-
-psychology; it is the immediate experiential correlate of the asymmetric structure of generation,
-
-which M(σ) represents formally — a profile that always includes the past and never the future. The
-
-block universe generally interprets the same phenomenology as arising from the information-
-
-processing structure of observers embedded within a static spacetime manifold. A static four-
-
-dimensional block has no interior direction; every internal relation between events is given all at
-
-once. CTGP’s succession of stages runs in one direction only, and the felt direction of experience
-
-tracks that succession. Block-universe theorists explain the arrows through distinct structures: a
-
-low-entropy boundary condition for the thermodynamic arrow, Lorentzian causal structure for the
-
-causal arrow, and the architecture of cognition for temporal experience. On CTGP’s assessment, this
-
-leaves their correlation without a single ontological source, whereas CTGP derives them from one.
-
-Whether a unified account is preferable to a distributed one is the philosophical question at issue,
-
-not a result either side can prove. The two ontologies are also economical in different respects:
-
-presentism posits fewer existing things, eternalism less structure, since it needs neither a
-
-distinguished foliation nor primitive succession. Which economy should weigh more is itself part of
-
-the dispute.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-5. The Core Postulates of CTGP
-
-----------------------------------------------------------------------------------------------------
-
-
-
-5.1 Postulates 1–3: The Present, Causal Continuity, and the Cosmological Parameter
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 1 (Ontological Primacy of the Present): At any generative stage of the universe, only the
-
-current hypersurface of reality—the present stages of all branch domains at a common value of
-
-cosmological time (Postulate 6, §5.5)—possesses ontological existence as presently real. Within each
-
-branch domain, the present state of that domain is its stage on this hypersurface. The present is
-
-not, however, an isolated instant: it exists as part of a continuous causal-temporal progression
-
-whereby each state lawfully emerges from immediately preceding states and in turn contributes to the
-
-emergence of subsequent states. Earlier states do not persist as independently existing regions of
-
-spacetime. Their physical consequences continue within later states through ongoing causal
-
-continuity, of which only a subset remains organized as information-bearing records accessible in
-
-present physical systems.
-
-
-
-Stated without formalism, the picture is as follows. Write P_n for the entirety of what exists at
-
-generative stage n. Existence at that stage is P_n and nothing besides: P_{n−1} has ceased to exist
-
-as a state and P_{n+1} has not yet been generated. Generation carries P_n to P_{n+1}, at which point
-
-existence is P_{n+1}. In the plainest terms, P_n is State A and P_{n+1} is State B: State A
-
-physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
-
-existing. The present is accordingly not a distinguished region within a larger existing whole but
-
-the whole of what exists. Three clarifications prevent the obvious misreadings. First, that P_{n−1}
-
-has ceased to exist as a state does not mean it left nothing behind: its causal consequences are
-
-incorporated into P_n, and a subset of them remain organized as records (Postulate 4, §14). Ceasing
-
-to exist and becoming irrelevant are different things. Second, the future is unrealized rather than
-
-hidden: P_{n+1} is not an existing region we are unable to observe but a set of potential
-
-successors, all of which are generated together when generation reaches the next stage: one
-
-continues each present branch domain, and the others begin new branch domains (Postulate 6, §5.5).
-
-Third, the integer index is expository only. In the continuum, stages are labeled by σ, and because
-
-cosmological time is continuous, the stages form an unbroken succession: between any two stages lie
-
-stages for every intermediate value of σ, so generation passes through no gap (§3.2, §5.4). State A
-
-and State B can accordingly be any two stages, however close together, and State A turns into State

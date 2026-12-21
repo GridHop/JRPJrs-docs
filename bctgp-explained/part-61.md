@@ -1,6 +1,150 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 61 of 74 (1,788 words)
+Part 61 of 74 (1,793 words)
+
+                                             | full covariance (Props 13.22–13.24); no-signaling by
+
+                                             | algebra preservation (Thm 13.17); a candidate cosmic-
+
+                                             | time completion and its gapless-pointer variant
+
+                                             | (§13.11, not adopted); covariant, matter-localizing,
+
+                                             | and interacting cases open.
+
+
+
+Temporal quantum reference frames?           | Generation, readings, and conditional descriptions
+
+                                             | distinguished (Def. 14.1, Prop. 14.2); criterion for
+
+                                             | overlapping descriptions (Def. 14.3), proved for
+
+                                             | late-record instruments with ideal clocks (Prop.
+
+                                             | 14.5); imperfect clocks open (Conj. 14.4).
+
+
+
+Quantum gravity?                             | Generative order distinguished from classical cosmic
+
+                                             | time; conditions Q1–Q5, obstructions R1–R4, and test
+
+                                             | problems G1–G3 (§15).
+
+
+
+Table Q5. The open questions and where they are answered.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Q19. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+The present world is represented here by a perspective-neutral quantum state together with a
+
+Lucretian truth profile drawn from an exactly specified space of admissible histories. The
+
+generative law is a relational, single-outcome instrument in discrete stages, or equivalently a
+
+relational GRW-type jump process in continuous time. Its primitive events are occurrences whose
+
+probabilities the law fixes, not sharp values of observables. Frame descriptions are unitary
+
+reductions of the neutral state, and two descriptions describe one complete state exactly when they
+
+lie in one description orbit. The interpretive thesis that such an orbit is one realized branch
+
+domain with one history is what CTGP adds, and it is stated as a thesis, not presented as a theorem.
+
+
+
+The truth profile does work that the quantum state cannot do. With finite-width collapse, any
+
+present state can be reached along any sequence of events from a suitable initial state, so nothing
+
+in the present physical state settles what happened; what settles it is what the present world has
+
+been. That is the Lucretian thesis, given an exact form. The same results separate what is true
+
+about the past from what can be recovered about it and from what still influences the future: the
+
+past is definite, it may be unrecoverable, and it acts on the future only through the present.
+
+
+
+Beyond the finite model, the same structure points to a definite program. The distinction that
+
+matters most is between agreement about states and agreement about realized histories: theories can
+
+agree on every density operator and still disagree about what happened, so single-outcome
+
+compatibility with relativity must be proved at the level of histories. For causally local
+
+instruments in finite models it holds, and the choice of generative foliation is then empirically
+
+invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
+
+a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
+
+configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
+
+of regions and to collapses at Poisson-distributed locations on every causally orderable
+
+configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
+
+large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
+
+point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
+
+structure consistently, as a candidate extension, but only by giving the generative order a
+
+dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
+
+by a gapless pointer coupled to the field removes the need to order the collapses, although
+
+cosmological time still fixes their smearings and the definite pointer readings must still be
+
+postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
+
+Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
+
+may repeat readings, temporally delocalize events, and assign different clock-relative orderings
+
+without changing the identity of the underlying realized events; and for two ideal clocks with the
+
+interventions inside the constraint, late-record events are clock-neutral even when the order of the
+
+interactions that write them is superposed, and that superposition has observable consequences for
+
+offset-coherent measurements. Deriving a definite generative order from clock-neutral data, treating
+
+realistic clocks, and carrying generation into quantum gravity remain open.
+
+
+
+The law generates the history, and the truth profile records it. Frames describe the result
+
+differently, but they never disagree about what happened.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+References
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
+
+
 
 Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
 
@@ -325,213 +469,5 @@ Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M., & Bassi, 
 Doob, J. L. (1957). Conditional Brownian motion and the boundary limits of harmonic functions.
 
     Bulletin de la Société Mathématique de France, 85, 431–458.
-
-
-
-Dowker, F. (2005). Causal sets and the deep structure of spacetime. In 100 Years of Relativity.
-
-    World Scientific.
-
-
-
-Dürr, D., Goldstein, S., Münch-Berndl, K., & Zanghì, N. (1999). Hypersurface Bohm–Dirac models.
-
-    Physical Review A, 60, 2729–2736.
-
-
-
-Dürr, D., Goldstein, S., Norsen, T., Struyve, W., & Zanghì, N. (2014). Can Bohmian mechanics be made
-
-    relativistic? Proceedings of the Royal Society A, 470, 20130699.
-
-
-
-Earman, J. (2006). Two challenges to the requirement of substantive general covariance. Synthese,
-
-    148, 443–468.
-
-
-
-Earman, J. (2008). Pruning some branches from “branching spacetimes.” In D. Dieks (Ed.), The
-
-    Ontology of Spacetime II. Elsevier.
-
-
-
-Einstein, A. (1915). Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie
-
-    der Wissenschaften.
-
-
-
-Ellis, G. F. R. (2014). The evolving block universe and the meshing together of times. Annals of the
-
-    New York Academy of Sciences, 1326, 26–41.
-
-
-
-Ellis, G. F. R., Maartens, R., & MacCallum, M. A. H. (2012). Relativistic Cosmology. Cambridge
-
-    University Press.
-
-
-
-Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe.
-
-    International Journal of Theoretical Physics, 49, 988–1003.
-
-
-
-Erickcek, A. L., Carroll, S. M., & Kamionkowski, M. (2008). Superhorizon perturbations and the
-
-    cosmic microwave background. Physical Review D, 78, 083012.
-
-
-
-Everett, H. (1957). 'Relative state' formulation of quantum mechanics. Reviews of Modern Physics,
-
-    29, 454–462.
-
-
-
-Fewster, C. J., & Verch, R. (2020). Quantum fields and local measurements. Communications in
-
-    Mathematical Physics, 378, 851–889.
-
-
-
-Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews Neuroscience,
-
-    11, 127–138.
-
-
-
-Gallois, A. (1998). Occasions of Identity: A Study in the Metaphysics of Persistence, Change, and
-
-    Sameness. Clarendon Press.
-
-
-
-Garriga, J., & Mukhanov, V. F. (1999). Perturbations in k-inflation. Physics Letters B, 458,
-
-    219–225.
-
-
-
-Gell-Mann, M., & Hartle, J. B. (1994). Equivalent sets of histories and multiple quasiclassical
-
-    realms. arXiv:gr-qc/9404013.
-
-
-
-Geroch, R. (1970). Domain of dependence. Journal of Mathematical Physics, 11(2), 437–449.
-
-
-
-Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic
-
-    systems. Physical Review D, 34(2), 470–491.
-
-
-
-Giacomini, F., Castro-Ruiz, E., & Brukner, Č. (2019). Quantum mechanics and the covariance of
-
-    physical laws in quantum reference frames. Nature Communications, 10, 494.
-
-
-
-Giustina, M., et al. (2015). Significant-loophole-free test of Bell’s theorem with entangled
-
-    photons. Physical Review Letters, 115, 250401.
-
-
-
-Gödel, K. (1949). An example of a new type of cosmological solutions of Einstein’s field equations.
-
-    Reviews of Modern Physics, 21, 447–450.
-
-
-
-Gorini, V., Kossakowski, A., & Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups
-
-    of N-level systems. Journal of Mathematical Physics, 17, 821–825.
-
-
-
-Gottesman, D., & Preskill, J. (2004). Comment on “The black hole final state.” Journal of High
-
-    Energy Physics, 2004(03), 026.
-
-
-
-Greaves, H., & Myrvold, W. C. (2010). Everett and evidence. In S. Saunders, J. Barrett, A. Kent, &
-
-    D. Wallace (Eds.), Many Worlds? Everett, Quantum Theory, and Reality. Oxford University Press.
-
-
-
-Guth, A. H., & Vanchurin, V. (2011). Eternal inflation, global time cutoff measures, and a
-
-    probability paradox. arXiv:1108.0665.
-
-
-
-Hájíček, P. (1971). Causality in non-Hausdorff space-times. Communications in Mathematical Physics,
-
-    21, 75–84.
-
-
-
-Hall, M. J. W., Deckert, D.-A., & Wiseman, H. M. (2014). Quantum phenomena modeled by interactions
-
-    between many classical worlds. Physical Review X, 4, 041013.
-
-
-
-Hartle, J. B., & Hawking, S. W. (1983). Wave function of the universe. Physical Review D, 28(12),
-
-    2960–2975.
-
-
-
-Hawking, S. W., & Ellis, G. F. R. (1973). The Large Scale Structure of Space-Time. Cambridge
-
-    University Press.
-
-
-
-Hawking, S. W., King, A. R., & McCarthy, P. J. (1976). A new topology for curved space-time which
-
-    incorporates the causal, differential, and conformal structures. Journal of Mathematical
-
-    Physics, 17(2), 174–181.
-
-
-
-Hayward, S. A. (1994). General laws of black-hole dynamics. Physical Review D, 49, 6467.
-
-
-
-Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
-
-
-
-Hensen, B., et al. (2015). Loophole-free Bell inequality violation using electron spins separated by
-
-    1.3 kilometres. Nature, 526, 682–686.
-
-
-
-Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
-
-    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
-
-    Astrophysical Journal, 699, 985–989.
-
-
-
-Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
-
-    Physical Review D, 104, 066001.
 
 

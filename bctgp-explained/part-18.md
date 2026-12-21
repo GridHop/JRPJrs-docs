@@ -1,6 +1,94 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 18 of 74 (1,794 words)
+Part 18 of 74 (1,799 words)
+
+block, the past and present ones; in CTGP and BCTGP, the present ones, with earlier events having
+
+existed and any later events yet to exist. Under CTGP and BCTGP, the present time is the length of
+
+the chains that end at present events, a past time is the length a chain had up to an event that
+
+occurred, and any future time is the length a chain will have up to an event yet to be generated.
+
+
+
+Both terms of the definition are standard. A chain is a set of events in which every pair is
+
+causally ordered. In the continuum, a causal curve is such a chain, with every event along it and
+
+none missing, so the chain is gapless, and its length is the proper time along it: for a causal
+
+curve γ(λ) with tangent ẋ^μ = dx^μ/dλ, L(γ) = ∫ √(−g_{μν} ẋ^μ ẋ^ν) dλ, in signature −+++ and units
+
+with c = 1. CTGP is formulated in the continuum, and causal-set models are possible discrete
+
+realizations of it rather than its foundation. In such a realization the same definition is read
+
+discretely: the length of a chain is its number of links, a link being, in the established usage of
+
+causal set theory, a causal relation between two elements with no element between them, and on large
+
+scales the number of links in the longest chain between two elements is proportional to the proper
+
+time between them (Brightwell and Gregory 1991). Proper time is thus the continuum counterpart of
+
+the link count, and the definition reads the same way in both settings.
+
+
+
+Local time and cosmological time are both lengths of chains in this sense, and they differ in which
+
+chain is measured, not in what is measured. A system’s local time between two events on its
+
+worldline γ is the length of the part of γ between them. The cosmological time of an event p is the
+
+length of the longest chain ending at p, τ(p) = sup{L(γ) : γ a past-directed causal curve from p}
+
+(Theorem 17.4). The amounts can differ, but the causal order they give cannot. If q lies in the
+
+causal future of p, q ∈ J^+(p) with q ≠ p, then τ(p) < τ(q), because cosmological time increases
+
+strictly along every future-directed causal curve, and on any worldline through both events the
+
+local time at p is less than the local time at q. The amounts are related by
+
+L(γ) ≤ d(p, q) ≤ τ(q) − τ(p) for every causal curve γ from p to q, where d(p, q) is the length of
+
+the longest chain from p to q. Two systems that separate at p and meet again at q, as in the twin
+
+paradox, carry chains of different lengths, yet both place p before q, and the cosmological time
+
+elapsed between p and q bounds both. Along a light ray the length is zero, yet emission precedes
+
+absorption and τ increases from one to the other, so the order holds even where the amount vanishes.
+
+Co-presence extends the ordering to every event. Every event on every worldline lies on some level
+
+set of cosmological time, so every event, including every event of local time, belongs with all
+
+other events of its level set to one universe-wide instant, whether or not any chain connects them.
+
+Spacelike-separated events, which no chain connects, are ranked neither way by the causal order;
+
+cosmological time places them at a shared instant, where they are co-present, or at different
+
+instants, and in neither case does it contradict the causal order. Local time cannot contradict it
+
+either, since a system’s clock orders only events on its own worldline. The causal order of events
+
+is therefore the same whether read from cosmological time or from local time. In BCTGP, no chain
+
+connects events in different branch domains, yet each event’s cosmological time is the length of the
+
+longest chain ending at it, and such chains, traced back far enough, run through the shared past;
+
+events in different domains can therefore share a value of cosmological time, and so belong to one
+
+instant of reality as a whole, without being causally connected.
+
+
+
+In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 
 outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 
@@ -155,129 +243,3 @@ ordering is primitive and metric geometry is reconstructed from it; generation i
 spacetime structure rather than a feature added to a spacetime already given. A solution with closed
 
 timelike curves is not a generated history whose foliation happens to fail. It is a geometry that no
-
-sequence of generative stages could produce, since producing it would require an event to be among
-
-the conditions of its own production. The exclusion of closed timelike curves is thus not a boundary
-
-drawn around the theory to protect it; it is what the theory says about which geometries can be
-
-real. The full restriction to globally hyperbolic spacetimes draws on more than becoming alone: it
-
-also uses the requirement that each stage suffice for its successors and the ordering by regular
-
-cosmological time (§6.1). A confirmed observation of closed timelike curves, or of any phenomenon
-
-requiring a Cauchy-horizon-crossing region to be physically realized, would falsify the framework
-
-(§13).
-
-
-
-This also disposes of a question sometimes raised as though it bore on the matter: whether current
-
-physics exhibits any physical existence that is absolutely unchanged from one instant to the next,
-
-and whether such absolute stasis has been shown impossible. Neither has been established, and
-
-neither needs to be. An absence of known examples together with an absence of a proof of
-
-impossibility is evidentially neutral and supports nothing. Under CTGP the question does not arise
-
-in the first place, for the reason given in §9.4.1: to persist is to continue through generation,
-
-not to be regenerated, and nothing that persists is exempt from generation. An unchanging
-
-configuration is one whose successively generated states are qualitatively identical, not one
-
-standing outside the succession. Absolute stasis is not a rival to the generative present; it is not
-
-a describable condition within it.
-
-
-
-9.5 Foliation in Strong-Curvature Regimes
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The FLRW foliation is well-defined in the cosmologically relevant regime of large-scale homogeneity
-
-and isotropy. However, a global Cauchy foliation is not guaranteed in all spacetimes. Pathological
-
-topologies, strong anisotropy, closed timelike curves (CTCs), and black hole interiors may each
-
-undermine the existence of a smooth global foliation. CTGP addresses these cases via a three-option
-
-framework:
-
-
-
-Option (1): Restrict CTGP's domain of application to globally hyperbolic spacetimes with regular
-
-cosmological time. This is the primary intended domain of the framework. It is not confined to
-
-regions where the FLRW approximation holds: the level sets of cosmological time remain future Cauchy
-
-surfaces through strong anisotropy and collapsed structure, where only their smoothness fails
-
-(§6.1; §11.4).
-
-
-
-Option (2): Use local foliation patches with gluing rules. In regions where the global foliation
-
-breaks down, define Σ_σ patchwise over overlapping open sets, with consistency conditions on patch
-
-boundaries. This extends CTGP's applicability at the cost of introducing gluing ambiguities that
-
-must be handled by additional physical data (e.g., the stress-energy distribution at the boundary).
-
-
-
-Option (3): Treat black hole interiors and CTC-permitting solutions as requiring separate analysis
-
-or as lying outside CTGP's intended domain. The interior of a black hole beyond the Cauchy horizon
-
-may be physically inaccessible and dynamically isolated from the exterior universe; CTGP's
-
-generative structure applies to the exterior region, and the interior is flagged as a domain
-
-requiring separate treatment in any future extension.
-
-
-
-CTC-permitting solutions are handled under Option (1) by restricting to globally hyperbolic sectors:
-
-CTGP treats CTC-permitting solutions as physical idealizations absent from our universe's actual
-
-global structure.
-
-
-
-Each option can be substantiated by existing results in GR. For Option (1), the empirical and
-
-theoretical case is strong: global hyperbolicity is a standard causal assumption of relativistic
-
-cosmology (Hawking and Ellis 1973); strong cosmic censorship, the still-unproven conjecture that
-
-generic physically reasonable spacetimes cannot be extended beyond their maximal globally hyperbolic
-
-development, would make it a consequence of the dynamics rather than an assumption, although the
-
-conjecture has inequivalent formulations that differ in the regularity required of an extension, and
-
-its strongest form, which rules out even extensions with a merely continuous metric, fails for
-
-perturbed rotating black holes if, as is widely expected, the Kerr exterior is stable (Dafermos and
-
-Luk 2025); and nothing in the observed large-scale structure of our universe indicates its failure;
-
-CMB isotropy to one part in 10^5 confirms the FLRW approximation at cosmological scales to high
-
-precision. CTGP’s restriction to this domain is therefore a principled constraint, not a limitation,
-
-in the same sense that thermodynamics restricts its domain to systems with well-defined state
-
-variables. For Option (2), dual foliation methods developed in mathematical GR suggest that

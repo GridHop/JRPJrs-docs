@@ -1,4 +1,62 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 42 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 42 of 74 · 1,797 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-42.md">Raw Markdown</a><a href="part-41.html">Previous part</a><a href="part-43.html">Next part</a></nav><main class="source"><div>carry over verbatim, using (c) and the nesting in Theorem 9.7. □</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 42 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 42 of 74 · 1,795 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-42.md">Raw Markdown</a><a href="part-41.html">Previous part</a><a href="part-43.html">Next part</a></nav><main class="source"><div>proposition at time s is Had(s, [Ψ_s(ω)]). The record is then unique, and profiles are nested: if</div>
+<div>t ≤ t′, ω′ ∈ 𝒜_{t′}, and ω is the restriction of ω′ to [0, t] (its events with times at most t),</div>
+<div>then ω ∈ 𝒜_t and L_t(ω) ⊆ L_{t′}(ω′).</div>
+<div>&nbsp;</div>
+<div>Proof. As for Theorem 4.8. Conditions (o) and (a) determine a unique record ω; (d) states that ω is</div>
+<div>admissible and that every state proposition is the one the law assigns along ω; (b) and (o) exclude</div>
+<div>anything else. For nesting, the factorization in the proof of Proposition 9.9 gives</div>
+<div>p_{t′}(ω′) = p_t(ω) · c with c ≥ 0, so p_{t′}(ω′) &gt; 0 implies p_t(ω) &gt; 0 and hence ω ∈ 𝒜_t.</div>
+<div>Restriction preserves the event propositions with times up to t and the states at all times before</div>
+<div>t, so every element of L_t(ω) belongs to L_{t′}(ω′); for t &lt; t′ the later profile also contains the</div>
+<div>state proposition at time t, which is why the inclusion can be strict. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 (Reconstruction from an earlier time). For 0 ≤ s &lt; t and ω ∈ 𝒜_t, the present state</div>
+<div>S_t = [Ψ_t(ω)] is fixed by the state proposition Had(s, [Ψ_s(ω)]), the event propositions with times</div>
+<div>in (s, t], and the law: it is obtained by applying to Ψ_s(ω) the unitary propagation between those</div>
+<div>events and the corresponding jump operators.</div>
+<div>&nbsp;</div>
+<div>Proof. Definition 9.3, applied from time s rather than time 0. □</div>
+<div>&nbsp;</div>
+<div>Proposition 9.8 avoids any appeal to a “latest” earlier time, which does not exist in continuous</div>
+<div>time: any earlier time s, together with the events since s, suffices.</div>
+<div>&nbsp;</div>
+<div>Proposition 9.9 (Dynamical idleness in continuous time). For t &lt; t′, the conditional law of the</div>
+<div>record on (t, t′], given the complete state (S_t, L_t), depends only on S_t. Its density is</div>
+<div>e^{−Λ(t′ − t)} ‖J_{k_r} e^{−iH(t_r − t_{r−1})} ⋯ J_{k_{m+1}} e^{−iH(t_{m+1} − t)} Ψ_t‖², where</div>
+<div>(t_{m+1}, k_{m+1}), …, (t_r, k_r) are the events in (t, t′].</div>
+<div>&nbsp;</div>
+<div>Proof. Write the unnormalized vector of Proposition 9.4 on [0, t′] as A B Ψ_0, where B carries Ψ_0</div>
+<div>to the unnormalized state at time t and A carries the state from t to t′. Then ‖A B</div>
+<div>Ψ_0‖² = ‖A Ψ_t‖² ‖B Ψ_0‖² with Ψ_t = B Ψ_0 / ‖B Ψ_0‖, and e^{−Λt′} = e^{−Λt} e^{−Λ(t′ − t)}. The</div>
+<div>density on [0, t′] therefore factorizes into the density on [0, t] and the stated factor, which</div>
+<div>depends on the past only through Ψ_t. □</div>
+<div>&nbsp;</div>
+<div>Theorem 9.10 (Continuous-time covariance, correspondence, and truth preservation). For a frame A,</div>
+<div>let the frame-A description at time t be D^A_t = (t, [R_A Ψ_t], τ_A(L_t)), where τ_A maps</div>
+<div>Had(s, [Ψ]) to Had(s, [R_A Ψ]) and Had(s, k) to Had(s, k, E^A_k). Then:</div>
+<div>&nbsp;</div>
+<div>    (a) For every record ω, the densities computed in frame A, in frame B, and in the neutral</div>
+<div>    description coincide, so the sets 𝒜_t of admissible records coincide in all frames.</div>
+<div>&nbsp;</div>
+<div>    (b) Along every ω ∈ 𝒜_t, the frame states satisfy [R_B Ψ_s(ω)] = [V_{A→B} R_A Ψ_s(ω)] for all</div>
+<div>    s ∈ [0, t].</div>
+<div>&nbsp;</div>
+<div>    (c) Criterion 5.5, with stage replaced by time, Theorem 5.6, and Proposition 5.8 hold for</div>
+<div>    continuous-time descriptions, and if the descriptions of two frames correspond at time 0, the</div>
+<div>    descriptions generated from them correspond at every later time along every admissible record.</div>
+<div>&nbsp;</div>
+<div>    (d) Truth preservation (Theorem 5.16) and no revision across frames (Proposition 5.17) hold at</div>
+<div>    every time.</div>
+<div>&nbsp;</div>
+<div>Proof. (a) By Lemma 3.7, R_A J_k = J^A_k R_A and R_A e^{−iHs} = e^{−iH^A s} R_A on H_{phys}. Hence</div>
+<div>the frame-A unnormalized vector of Proposition 9.4, applied to R_A Ψ_0, equals R_A applied to the</div>
+<div>neutral one, and its norm is the same because R_A is unitary; likewise for frame B. (b) The same</div>
+<div>identities show that the frame-A state at time s is proportional to R_A Ψ_s(ω), and</div>
+<div>R_B = V_{A→B} R_A on H_{phys}. (c) The proofs of Theorem 5.6 and Proposition 5.8 use only the</div>
+<div>unitarity of the reductions and the bijectivity of the translations, both of which hold here;</div>
+<div>preservation of correspondence follows from (a) and (b), because both frames add, at each time, the</div>
+<div>translations of the same neutral propositions. (d) The proofs of Theorem 5.16 and Proposition 5.17</div>
+<div>carry over verbatim, using (c) and the nesting in Theorem 9.7. □</div>
 <div>&nbsp;</div>
 <div>The numerical check (Table 1) simulated 200 trajectories over total time T = 5 in frames A and B</div>
 <div>with common random numbers: the 1,158 events, and their times, were identical in the two frames, and</div>
@@ -115,78 +173,4 @@
 <div>Generability (C-f)              | The law is a Markov kernel on   | Laws depending on past facts not</div>
 <div>                                | present physical states; Cor.   | carried by the present state</div>
 <div>                                | 4.10, Cor. 5.14                 | (Example 11.3)</div>
-<div>&nbsp;</div>
-<div>Single-outcome (C-d)            | Exactly one event per           | Everettian readings on which all</div>
-<div>                                | transition within each branch   | outcomes are realized in one</div>
-<div>                                | domain; Theorem 4.8(a)          | state on a single stage</div>
-<div>&nbsp;</div>
-<div>Frame-invariant determinacy     | Determinacy and truth invariant | Relational interpretations with</div>
-<div>(C-d)                           | under all frame changes; Prop.  | frame-relative facts</div>
-<div>                                | 5.2, Thm 5.16                   |</div>
-<div>&nbsp;</div>
-<div>No revision (C-b)               | Admissible profiles are nested; | Readings on which later events</div>
-<div>                                | Theorem 4.8; Prop. 5.17         | fix earlier facts</div>
-<div>&nbsp;</div>
-<div>Definite ordering (C-e)         | Events totally ordered, order   | Fundamental indefinite causal</div>
-<div>                                | invariant under frame changes;  | order at the level of stages</div>
-<div>                                | Prop. 10.1                      |</div>
-<div>&nbsp;</div>
-<div>Lucretian accuracy (C-b)        | Profiles are admissible and     | Truth profiles inconsistent with</div>
-<div>                                | accurate; Theorem 4.8, Prop.    | the law</div>
-<div>                                | 4.11                            |</div>
-<div>&nbsp;</div>
-<div>Table Q2. Constraints CTGP imposes and what each excludes, even among QRF-covariant models.</div>
-<div>&nbsp;</div>
-<div>Generability needs the most care, because a law that looks future-dependent may have an equivalent</div>
-<div>forward formulation. Parts I–IV (§12.2) builds this into the criterion: future dependence counts</div>
-<div>against generability only if no empirically equivalent generable formulation exists. Three cases</div>
-<div>must therefore be distinguished: conditioning on the future as a mathematical operation, a final-</div>
-<div>boundary requirement imposed as a fundamental input, and genuine non-generability relative to the</div>
-<div>admissible present physical states. The first two are treated by Proposition 11.1 and Example 11.2,</div>
-<div>the third by Example 11.3.</div>
-<div>&nbsp;</div>
-<div>Proposition 11.1 (Future conditioning has a forward representation). Let E be an event label and</div>
-<div>n ≥ 1 a stage with Pr(k_n = E | Ψ_{σ_0}) &gt; 0. For m &lt; n define h_m(Ψ) as the probability that</div>
-<div>k_n = E given state Ψ at stage σ_m, computed from the kernel K. The measure over histories</div>
-<div>conditioned on k_n = E is generated forward by the stage-dependent kernel</div>
-<div>&nbsp;</div>
-<div>        K^h_m(k | Ψ) = K(k | Ψ) · h_{m+1}(Ψ_k) / h_m(Ψ)        for m &lt; n−1,</div>
-<div>&nbsp;</div>
-<div>        K^h_{n−1}(k | Ψ) = K(k | Ψ) · 1[k = E] / h_{n−1}(Ψ),</div>
-<div>&nbsp;</div>
-<div>where Ψ_k = F_k W Ψ / ‖F_k W Ψ‖ and 1[k = E] is 1 if k = E and 0 otherwise. This kernel is Markov in</div>
-<div>the present state at each stage, and it is frame-covariant.</div>
-<div>&nbsp;</div>
-<div>Proof. This is the Doob h-transform. The product of the kernels K^h along a history telescopes to</div>
-<div>Π_m K(k_{m+1} | Ψ_m) · 1[k_n = E] / h_0(Ψ_{σ_0}), which is the conditioned probability of the</div>
-<div>history; the normalization of each K^h_m follows from h_m(Ψ) = Σ_k K(k | Ψ) h_{m+1}(Ψ_k). Frame</div>
-<div>covariance holds because K and the h_m are computed from frame-independent probabilities</div>
-<div>(Theorem 5.12). □</div>
-<div>&nbsp;</div>
-<div>The numerical check (Appendix B, item 13) confirms that the forward kernel reproduces the</div>
-<div>conditioned measure over all three-stage histories.</div>
-<div>&nbsp;</div>
-<div>Example 11.2 (What future conditioning does and does not violate). Take the model of Part VII and</div>
-<div>the event E = (B, C, 0) at stage σ_n.</div>
-<div>&nbsp;</div>
-<div>    (i) As a mathematical operation, conditioning on E computes probabilities given a hypothetical</div>
-<div>    later event. It imposes nothing on the world and is not excluded.</div>
-<div>&nbsp;</div>
-<div>    (ii) As a fundamental final-boundary requirement, the theory would consist of the ring dynamics</div>
-<div>    together with the stipulation that E occurs at σ_n, imposed as an independent input. The forward</div>
-<div>    kernel K^h of Proposition 11.1 exists, but its definition refers to E and n, which are data</div>
-<div>    about a later stage. A law of this kind is precisely a final condition imposed as an independent</div>
-<div>    input to fix earlier states, which Parts I–IV (§12.2) identifies as incompatible with</div>
-<div>    presentism.</div>
-<div>&nbsp;</div>
-<div>    (iii) If K^h_m is instead posited directly as a stage-dependent law, with no reference to E, it</div>
-<div>    is generable, and CTGP does not exclude it.</div>
-<div>&nbsp;</div>
-<div>Since (ii) and (iii) are empirically equivalent, CTGP’s own criterion does not count finite-stage</div>
-<div>future conditioning in this model as a genuine failure of generability: an equivalent forward</div>
-<div>formulation exists. What CTGP rejects in case (ii) is the claim that the boundary condition is a</div>
-<div>fundamental input, not the probability measure that results. Conditioning is therefore not the right</div>
-<div>test case. A genuine failure must be one for which no forward formulation on the admissible present</div>
-<div>physical states exists.</div>
-<div>&nbsp;</div>
-<div>Example 11.3 (A QRF-covariant, history-dependent law). Fix the physical state space H_{phys} of Part</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-42.md">Raw Markdown</a><a href="part-41.html">Previous part</a><a href="part-43.html">Next part</a></nav></body></html>
+<div>&nbsp;</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-42.md">Raw Markdown</a><a href="part-41.html">Previous part</a><a href="part-43.html">Next part</a></nav></body></html>

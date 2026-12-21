@@ -1,6 +1,128 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 37 of 74 (1,792 words)
+Part 37 of 74 (1,784 words)
+
+becomes actual in each branch domain, event by event, as the corresponding transitions occur; under
+
+Postulate 6, every other continuation with nonzero probability becomes actual in a branch domain of
+
+its own.
+
+
+
+Corollary 4.10 is the formal version of (C-g). It separates three things that CTGP holds apart: the
+
+past being ontologically definite (L is determinate), the past being recoverable from present
+
+physical information (a matter of what S encodes, §5.5), and the past having further causal
+
+influence (it has none beyond what S carries). The first does not entail either of the others. L is
+
+part of the complete ontology but not a dynamical variable, so generability’s restriction on
+
+enlarging the state space (C-f) is not triggered: L does not enlarge the space on which the law
+
+acts.
+
+
+
+Proposition 4.11 (Accuracy). For n ≥ 1 and ω ∈ ℋ_n, the present state is fixed by the two most
+
+recent entries of L(ω) together with the law: if Had(σ_{n−1}, [Ψ]) and Had(σ_{n−1} → σ_n, k) belong
+
+to L(ω), then S_{σ_n} = [F_k W Ψ]. At the initial stage σ_0, L is empty and S_{σ_0} is an initial
+
+condition not fixed by L.
+
+
+
+Proof. Definitions 4.2 and 4.6. □
+
+
+
+Proposition 4.11 is a consistency condition, not a dependence of the dynamics on L. Both S_{σ_n} and
+
+ΔL are outputs of the same transition, and L does not select k. Reconstructing S from L uses the
+
+law; reconstructing earlier states uses the initial-state entry Had(σ_0, [Ψ_{σ_0}]) as well.
+
+
+
+The non-supervenience thesis (C-c) says that a present state does not fix its past. Under presentism
+
+the initial stage is a past stage like any other, so the past includes the initial state. Two senses
+
+of non-supervenience should therefore be distinguished. The weak sense fixes the initial state and
+
+asks whether different event sequences can end in the same present. The strong sense asks whether
+
+the present state fixes the complete past, including the initial state.
+
+
+
+Proposition 4.12 (Strong non-supervenience for invertible laws). Suppose W is unitary and every F_k
+
+is invertible on H_{phys}. Then for every n ≥ 1, every present ray [Φ] in H_{phys}, and every
+
+sequence ω ∈ 𝒦^n, there is exactly one initial ray [Ψ_{σ_0}], depending on ω, from which ω has
+
+nonzero probability and ends at [Φ]. Consequently, across possible initial conditions, every present
+
+ray can be reached along every finite event sequence, and the complete past, including the initial
+
+condition, is not a function of the present state. The proposition does not assert that a single
+
+fixed initial state reaches a given present ray along every event sequence.
+
+
+
+Proof. Define Ψ_{σ_0} ∝ (F_{k_n} W ⋯ F_{k_1} W)^{−1} Φ, which exists because each factor is
+
+invertible. Running ω forward from this state returns a vector proportional to Φ, and each
+
+transition probability is nonzero because an invertible operator annihilates no nonzero vector. Any
+
+other initial ray reaching [Φ] along ω is mapped to the same ray by the invertible product, so it
+
+coincides with this one. □
+
+
+
+Proposition 4.13 (Weak non-supervenience in a special regime). In the model of Part VII with sharp
+
+flashes (s → 0) and no hopping (J = 0), there exist an initial state and two distinct histories
+
+ω ≠ ω* ∈ ℋ_2 that end in the same present ray.
+
+
+
+Proof. Proposition 8.1. □
+
+
+
+In the model of Part VII with finite width s > 0 and hit probability λ < 1, every Kraus operator is
+
+invertible (§7.2), so Proposition 4.12 applies: for all such parameter values, the complete past is
+
+not fixed by the present state, in the strong sense. Weak non-supervenience is established in the
+
+special regime of Proposition 4.13. Whether it holds for generic finite-width parameters is open; a
+
+numerical search over 4,096 three-stage histories at generic parameters found no exact coincidences
+
+(§8.3). Strong non-supervenience is the sense relevant to CTGP, since under presentism the initial
+
+condition is one more fact about the past.
+
+
+
+Proposition 4.14 (The truth profile grows only by realized transitions). (i) Every entry of L_σ
+
+concerns a stage σ″ < σ and was added in the transition out of σ″; no transition adds an entry
+
+concerning any other stage. (ii) Consequently no transition, whatever event it realizes, adds or
+
+alters an entry concerning a stage before the one it leaves, and reproducing a present physical
 
 state does not reproduce a truth profile: admissible complete states with the same physical state S
 
@@ -219,149 +341,3 @@ Proof. (i) is Theorem 5.6 restated in terms of orbits. (ii) Each frame descripti
 description space of exactly one frame A. If two complete states Ω and Ω* share an orbit member,
 
 that member is (σ, [R_A Ψ], τ_A(L)) = (σ, [R_A Ψ*], τ_A(L*)) for a single frame A, and injectivity
-
-of R_A and τ_A gives [Ψ] = [Ψ*] and L = L*. (iii) follows from (i) and (ii). (iv) holds by
-
-definition of the orbit. □
-
-
-
-Proposition 5.9 ((C3) is not redundant). There exist frame descriptions satisfying (C1) and (C2) but
-
-not (C3); they describe different realized histories with the same present state. More precisely:
-
-
-
-    (a) For complete histories, in which the initial condition counts as part of the past, such
-
-    pairs exist for every invertible law.
-
-
-
-    (b) Within a single space ℋ_n with a fixed initial state, such pairs exist in the special regime
-
-    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
-
-
-
-Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
-
-initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
-
-profiles, since their transition propositions differ. Take the frame-A description of one and the
-
-frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
-
-to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
-
-
-
-Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
-
-presentism the initial condition is a past fact like any other, so this is the comparison relevant
-
-to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
-
-condition held fixed.
-
-
-
-Three levels of identity can now be distinguished, and the point at which interpretation enters can
-
-be located exactly.
-
-
-
-    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
-
-    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
-
-    is a mathematical relation between representations.
-
-
-
-    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
-
-    (Definition 5.11), so their probability laws and event records transform consistently
-
-    (Theorem 5.12). This is a mathematical relation between laws.
-
-
-
-    *Ontological identity.* The two descriptions concern one realized present and one realized
-
-    history. Within the model, this is membership in one description orbit (Proposition 5.8).
-
-
-
-The first two levels are theorems. The step from orbit membership to ontological identity is not a
-
-theorem of quantum mechanics. It is the following interpretive thesis, which is what CTGP adds.
-
-
-
-Thesis 5.10 (Orbit realism). Each description orbit of an admissible complete state represents
-
-exactly one realized present together with exactly one realized history. Frame descriptions in one
-
-orbit are descriptions of the same branch domain at that stage; descriptions in different orbits
-
-describe different branch domains or merely possible ones, and no branch domain is described by more
-
-than one orbit at a stage.
-
-
-
-Thesis 5.10 gives the precise answer to the question how one can establish that two descriptions
-
-refer to the same realized history rather than assuming it. Four observations make up the answer.
-
-
-
-First, given the thesis, identity of history is not an extra posit laid over frame descriptions; it
-
-is a definite condition, (C3), that can fail. Second, it cannot be settled by the quantum state
-
-alone: Proposition 5.9 shows that state correspondence is compatible with different histories, so
-
-identity of history is carried by L, which is a direct argument for including the Lucretian profile
-
-in the complete ontology. Third, correspondence is preserved by the dynamics (Theorem 5.12(c)), so
-
-frames cannot drift into describing different histories, and correspondence is not maintained by
-
-stipulation at each stage. Fourth, whether two descriptions do in fact correspond is an ontological
-
-question, and whether anyone can verify that they do is an epistemic question; §5.5 shows that these
-
-come apart and that Criterion 5.5 is an exact criterion of identity, not in general an
-
-experimentally decidable one.
-
-
-
-Q5.3 Valid Transformations of the Law
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Definition 5.11 (Frame-relative laws describing one world). Frame-relative laws (W^A, {F^A_k}) on
-
-H_A and (W^B, {F^B_k}) on H_B describe one world iff W^B = V_{A→B} W^A V_{A→B}^{−1} and
-
-F^B_k = V_{A→B} F^A_k V_{A→B}^{−1} for every k. Equivalently, by Remark 3.8, both are frame forms of
-
-one admissible neutral law.
-
-
-
-Theorem 5.12 (Covariance of generation). Let (W, {F_k}) be an admissible neutral law, with frame
-
-forms (W^A, {F^A_k}) and (W^B, {F^B_k}). Let Ψ_{σ_0} ∈ H_{phys}, ψ^A_{σ_0} = R_A Ψ_{σ_0}, and
-
-ψ^B_{σ_0} = R_B Ψ_{σ_0}. Then:
-
-
-
-    (a) For every finite sequence ω = (k_1, …, k_n), the probability of ω is the same whether

@@ -1,6 +1,162 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 55 of 67 (1,793 words)
+Part 55 of 67 (1,794 words)
+
+present state can be reached along any sequence of events from a suitable initial state, so nothing
+
+in the present physical state settles what happened; what settles it is what the present world has
+
+been. That is the Lucretian thesis, given an exact form. The same results separate what is true
+
+about the past from what can be recovered about it and from what still influences the future: the
+
+past is definite, it may be unrecoverable, and it acts on the future only through the present.
+
+
+
+Beyond the finite model, the same structure points to a definite program. The distinction that
+
+matters most is between agreement about states and agreement about realized histories: theories can
+
+agree on every density operator and still disagree about what happened, so single-outcome
+
+compatibility with relativity must be proved at the level of histories. For causally local
+
+instruments in finite models it holds, and the choice of generative foliation is then empirically
+
+invisible, as CTGP’s observational equivalence requires. For finite networks of gapless detectors on
+
+a free relativistic field it holds as well, with operational no-signaling even in Sorkin’s
+
+configuration, and it extends to spontaneous Gaussian collapses of smeared fields on a fixed family
+
+of regions and to collapses at Poisson-distributed locations on every causally orderable
+
+configuration. Beyond that, a covariant law needs structure at each event: orderability is lost in
+
+large volumes, interfering collapses then depend on their order, and no Lorentz-invariant law for
+
+point-centered smearings of a free field exists. Within CTGP, cosmological time can supply that
+
+structure consistently, as a candidate extension, but only by giving the generative order a
+
+dynamical role, which is a decision for the framework rather than a result. Realizing each collapse
+
+by a gapless pointer coupled to the field removes the need to order the collapses, although
+
+cosmological time still fixes their smearings and the definite pointer readings must still be
+
+postulated. A covariant spontaneous-collapse theory that localizes matter remains to be established.
+
+Given an external generative order (Proposition 14.2), quantum clocks, including imperfect clocks,
+
+may repeat readings, temporally delocalize events, and assign different clock-relative orderings
+
+without changing the identity of the underlying realized events; and for two ideal clocks with the
+
+interventions inside the constraint, late-record events are clock-neutral even when the order of the
+
+interactions that write them is superposed, and that superposition has observable consequences for
+
+offset-coherent measurements. Deriving a definite generative order from clock-neutral data, treating
+
+realistic clocks, and carrying generation into quantum gravity remain open.
+
+
+
+The law generates the history, and the truth profile records it. Frames describe the result
+
+differently, but they never disagree about what happened.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+References
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Aharonov, Y., & Kaufherr, T. (1984). Quantum frames of reference. Physical Review D, 30, 368–385.
+
+
+
+Allori, V., Goldstein, S., Tumulka, R., & Zanghì, N. (2008). On the common structure of Bohmian
+
+    mechanics and the Ghirardi–Rimini–Weber theory. British Journal for the Philosophy of Science,
+
+    59, 353–389.
+
+
+
+Andersson, L., Galloway, G. J., & Howard, R. (1998). The cosmological time function. Classical and
+
+    Quantum Gravity, 15, 309–322.
+
+
+
+Araújo, M., Branciard, C., Costa, F., Feix, A., Giarmatzi, C., & Brukner, Č. (2015). Witnessing
+
+    causal nonseparability. New Journal of Physics, 17, 102001.
+
+
+
+Arkani-Hamed, N., Cheng, H.-C., Luty, M. A., & Mukohyama, S. (2004). Ghost condensation and a
+
+    consistent infrared modification of gravity. Journal of High Energy Physics, 2004(05), 074.
+
+
+
+Arnowitt, R., Deser, S., & Misner, C. W. (1962). The dynamics of general relativity. In L. Witten
+
+    (Ed.), Gravitation: An Introduction to Current Research (pp. 227–265). Wiley. (arXiv:gr-
+
+    qc/0405109)
+
+
+
+Ashtekar, A., & Krishnan, B. (2004). Isolated and dynamical horizons and their applications. Living
+
+    Reviews in Relativity, 7, 10.
+
+
+
+Babichev, E., & Ramazanov, S. (2017). Caustic free completion of pressureless perfect fluid and
+
+    k-essence. Journal of High Energy Physics, 2017(08), 040.
+
+
+
+Bartlett, S. D., Rudolph, T., & Spekkens, R. W. (2007). Reference frames, superselection rules, and
+
+    quantum information. Reviews of Modern Physics, 79, 555–609.
+
+
+
+Bassi, A., Lochan, K., Satin, S., Singh, T. P., & Ulbricht, H. (2013). Models of wave-function
+
+    collapse, underlying theories, and experimental tests. Reviews of Modern Physics, 85, 471–527.
+
+
+
+Baumann, V., & Lock, M. P. E. (2026). Time delocalization and causality across temporal quantum
+
+    reference frames. arXiv:2603.08845.
+
+
+
+Bedingham, D. J. (2011). Relativistic state reduction dynamics. Foundations of Physics, 41, 686–704.
+
+
+
+Bell, J. S. (1987). Are there quantum jumps? In C. W. Kilmister (Ed.), Schrödinger: Centenary
+
+    Celebration of a Polymath (pp. 41–52). Cambridge University Press. Reprinted in Speakable and
+
+    Unspeakable in Quantum Mechanics.
+
+
 
 Bell, J. S. (1987). Speakable and Unspeakable in Quantum Mechanics. Cambridge University Press.
 
@@ -329,221 +485,3 @@ Helstrom, C. W. (1976). Quantum Detection and Estimation Theory. Academic Press.
 
 
 Hoftuft, J., Eriksen, H. K., Banday, A. J., Górski, K. M., Hansen, F. K., & Lilje, P. B. (2009).
-
-    Increasing evidence for hemispherical power asymmetry in the five-year WMAP data. The
-
-    Astrophysical Journal, 699, 985–989.
-
-
-
-Höhn, P. A., Smith, A. R. H., & Lock, M. P. E. (2021). Trinity of relational quantum dynamics.
-
-    Physical Review D, 104, 066001.
-
-
-
-Hollands, S., & Wald, R. M. (2015). Quantum fields in curved spacetime. Physics Reports, 574, 1–35.
-
-
-
-Hořava, P. (2009). Quantum gravity at a Lifshitz point. Physical Review D, 79, 084008.
-
-
-
-Horowitz, G. T., & Maldacena, J. (2004). The black hole final state. Journal of High Energy Physics,
-
-    2004(02), 008.
-
-
-
-Isham, C. J. (1993). Canonical quantum gravity and the problem of time. In L. A. Ibort & M. A.
-
-    Rodríguez (Eds.), Integrable Systems, Quantum Groups, and Quantum Field Theories (pp. 157–287).
-
-    Kluwer.
-
-
-
-Ismael, J. (2016). How Physics Makes Us Free. Oxford University Press.
-
-
-
-Jacobson, T., & Mattingly, D. (2001). Gravity with a dynamical preferred frame. Physical Review D,
-
-    64, 024028.
-
-
-
-Joos, E., Zeh, H. D., Kiefer, C., Giulini, D., Kupsch, J., & Stamatescu, I.-O. (2003). Decoherence
-
-    and the Appearance of a Classical World in Quantum Theory (2nd ed.). Springer.
-
-
-
-Kiefer, C. (2012). Quantum Gravity (3rd ed.). Oxford University Press.
-
-
-
-Kostelecký, V. A., & Russell, N. (2011). Data tables for Lorentz and CPT violation. Reviews of
-
-    Modern Physics, 83, 11–31.
-
-
-
-Kraus, K. (1983). States, Effects, and Operations: Fundamental Notions of Quantum Theory. Springer.
-
-
-
-Krumm, M., Höhn, P. A., & Müller, M. P. (2021). Quantum reference frame transformations as
-
-    symmetries and the paradox of the third particle. Quantum, 5, 530.
-
-
-
-Kuchař, K. V. (1992). Time and interpretations of quantum gravity. In G. Kunstatter, D. Vincent, &
-
-    J. Williams (Eds.), Proceedings of the 4th Canadian Conference on General Relativity and
-
-    Relativistic Astrophysics (pp. 211–314). World Scientific.
-
-
-
-Last, G., & Penrose, M. (2017). Lectures on the Poisson Process. Cambridge University Press.
-
-
-
-Lindblad, G. (1976). On the generators of quantum dynamical semigroups. Communications in
-
-    Mathematical Physics, 48, 119–130.
-
-
-
-Loveridge, L., Miyadera, T., & Busch, P. (2018). Symmetry, reference frames, and relational
-
-    quantities in quantum mechanics. Foundations of Physics, 48, 135–198.
-
-
-
-Malament, D. B. (1977). The class of continuous timelike curves determines the topology of
-
-    spacetime. Journal of Mathematical Physics, 18(7), 1399–1404.
-
-
-
-Maudlin, T. (2012). Philosophy of Physics: Space and Time. Princeton University Press.
-
-
-
-Maudlin, T. (2019). Philosophy of Physics: Quantum Theory. Princeton University Press.
-
-
-
-Merricks, T. (2007). Truth and Ontology. Oxford University Press.
-
-
-
-Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973). Gravitation. W. H. Freeman.
-
-
-
-Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83(4), 435–450.
-
-
-
-Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: Dynamics described by stationary
-
-    observables. Physical Review D, 27(12), 2885–2892.
-
-
-
-Palin, J. R., Jr. (2026). A Signal-Based Epistemology. Preprint, PhilArchive.
-
-
-
-Panagia, N. (1999). Distance to SN 1987A and the LMC. In Y.-H. Chu et al. (Eds.), New Views of the
-
-    Magellanic Clouds (IAU Symposium 190, pp. 549–554). Astronomical Society of the Pacific.
-
-
-
-Pearle, P. (1989). Combining stochastic dynamical state-vector reduction with spontaneous
-
-    localization. Physical Review A, 39, 2277–2289.
-
-
-
-Penrose, R. (1989). The Emperor's New Mind. Oxford University Press.
-
-
-
-Pietrzyński, G., Graczyk, D., Gallenne, A., Gieren, W., Thompson, I. B., et al. (2019). A distance
-
-    to the Large Magellanic Cloud that is precise to one per cent. Nature, 567, 200–203.
-
-
-
-Planck Collaboration (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck.
-
-    Astronomy & Astrophysics, 641, A1.
-
-
-
-Planck Collaboration. (2020a). Planck 2018 results. VI. Cosmological parameters. Astronomy &
-
-    Astrophysics, 641, A6.
-
-
-
-Planck Collaboration. (2020b). Planck 2018 results. VII. Isotropy and statistics of the CMB.
-
-    Astronomy & Astrophysics, 641, A7.
-
-
-
-Polo-Gómez, J., Garay, L. J., & Martín-Martínez, E. (2022). A detector-based measurement theory for
-
-    quantum field theory. Physical Review D, 105, 065003.
-
-
-
-Pooley, O. (2013). Relativity, the open future, and the passage of time. Proceedings of the
-
-    Aristotelian Society, 113, 321–363.
-
-
-
-Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
-
-
-
-Procopio, L. M., et al. (2015). Experimental superposition of orders of quantum gates. Nature
-
-    Communications, 6, 7913.
-
-
-
-Putnam, H. (1967). Time and physical geometry. The Journal of Philosophy, 64(8), 240–247.
-
-
-
-Rickles, D. (2016). Philosophy of Physics. Polity Press.
-
-
-
-Rideout, D. P., & Sorkin, R. D. (2000). Classical sequential growth dynamics for causal sets.
-
-    Physical Review D, 61, 024002.
-
-
-
-Riess, A. G., et al. (1998). Observational evidence from supernovae for an accelerating universe.
-
-    Astronomical Journal, 116, 1009–1038.
-
-
-
-Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of
-
-    relativity. Philosophy of Science, 33(4), 341–344.
-
-

@@ -1,6 +1,110 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 08 of 74 (1,786 words)
+Part 08 of 74 (1,783 words)
+
+state does not persist, but what the state is a state of persists unless, by its own nature, it has
+
+undergone its end. Branching does not end anything by that criterion, because no system undergoes
+
+any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
+
+branch domain proceed exactly as in single-domain CTGP. What branching changes is how many systems
+
+continue from one: a system on the shared stage continues in every branch domain the branching
+
+generates.
+
+
+
+The system that a given domain contains after the branching is the original system’s version in that
+
+domain. The versions are numerically distinct: the version in the continuing domain and the version
+
+in each new domain are two, each has its own later states, and none is a part of anything that spans
+
+domains. Yet each version was the system that existed on the shared stage, by the same causal
+
+continuity that makes a system in single-domain CTGP the system it was at earlier stages. Before the
+
+branching there was one system, not several coinciding ones; the past up to the branching is shared,
+
+not duplicated. The identity facts are those of the standard case of a dividing amoeba, though here
+
+no process occurs: before the division there is one amoeba, after it there are two, and each of the
+
+two was that amoeba rather than a new one assembled from it.
+
+
+
+For persons the consequence is direct. A person who makes a decision at a branching stage continues
+
+in every branch domain the branching generates: each domain contains a version of that person, each
+
+version is a person in their own right, and each was the person who made the decision. Each
+
+version’s memories of the shared past are accurate, and they are memories of what that very version
+
+did, since it was the person who did it; no version begins with borrowed records. Persistence across
+
+branching is causal continuity, not reconstruction: each version’s configuration is the immediate
+
+lawful successor of the person’s configuration on the shared stage, and nothing is rebuilt from
+
+records. Properties that differ between domains are had by different versions, each in its own
+
+domain, so no person has incompatible properties, and no fact is relative to a domain in the sense
+
+excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
+
+
+
+The natural objection is the fission problem (Parfit 1984). If continuity sufficed for identity,
+
+each of two successors of one person would be the original, and by transitivity the two successors
+
+would be one, although they are plainly two people; a continuity view therefore needs either a
+
+condition excluding branching or a criterion that handles it. The criterion adopted here
+
+distinguishes transformation from reconstruction: personal identity consists in the uninterrupted
+
+causal inheritance of an embodied organization, not in reconstruction from a representation of it.
+
+Branching in BCTGP is transformation. No representation of the person is made and nothing is rebuilt
+
+from one, so a branching is not a duplication in which a copy is produced from stored information.
+
+
+
+Every version satisfies the criterion, so each version was the original person, and after the
+
+branching the versions are two people. BCTGP accepts both conclusions and denies the premise that
+
+joins them: that an identity which holds at one stage holds at every later stage. Identity holds at
+
+a stage. On the shared stage, the person who decided, version B, and version C were one person, and
+
+every identity among them held at once; after the branching, B is not C, and nothing on any later
+
+stage is identical to both. Transitivity therefore holds at every stage. From “B was the person and
+
+C was the person” it follows that B was C, which BCTGP accepts; it does not follow that B is C,
+
+since that would carry an identity from an earlier stage to a later one. This is the occasional
+
+identity view defended by Gallois (1998), on which identity can hold at one time and fail at
+
+another.
+
+
+
+Its cost is the denial that identity is permanent, and critics argue that a relation which holds at
+
+one time and fails at another is not identity, since it is not transitive across times (Bader 2012).
+
+Presentism removes the cross-time relation that objection concerns. The shared stage no longer
+
+exists, so identity across a branching is not a relation that links present things to an earlier
 
 stage; it is carried by the present world’s past-tensed properties (§5.2.1). The present world has
 
@@ -173,105 +277,3 @@ stages alike in every categorical respect whose pasts differ.
 
 
 Records can be copied; past-tensed properties cannot. The difference does not lie in the limits of
-
-any copying technique but in what each of them is. A record is a present physical configuration —
-
-the shape of a fossil, the grains of a photographic emulsion, the pattern of synaptic strengths that
-
-carries a memory — and a present configuration can, in principle, be reproduced: scanned, cast, or
-
-matched by a duplicate assembled for the purpose. A Lucretian property is not a configuration. It is
-
-a property of having been: having been, at stage σ′, such that φ (§5.2.1). Copying is a physical
-
-process, and like every physical process it occurs at the present stage; whatever it produces, it
-
-produces there. To copy a past-tensed property onto its product, it would have to make that product
-
-have been such that φ at an earlier stage, which would require acting at a stage that is not the
-
-present. No process does that, since only the present stage exists (Postulate 1) and generation acts
-
-on nothing but the present. A copied past-tensed property would be a property of having been such
-
-that φ, acquired without φ having been the case. That is not something hard to produce but an
-
-incoherent description, since a past-tensed property is had only if what it says was the case was
-
-the case (Definition 17.20(b)).
-
-
-
-The way past-tensed properties are acquired makes the same point. They are acquired only through
-
-generation: as each stage gives way to its successor, the universe acquires the property of having
-
-been as it was at that stage, including having undergone whatever occurred there (in the discrete
-
-model of Part VI, Definition Q4.6 states exactly which properties each transition adds). A copying
-
-process is one more such occurrence. Once it is past, the universe has the property of having been
-
-such that the copying occurred, together with the conditions under which it occurred; it acquires
-
-nothing about any earlier stage, since nothing at an earlier stage is affected. Proposition 17.38
-
-states the result, and Proposition Q4.14 states its counterpart for the discrete model.
-
-
-
-The result is the other side of non-supervenience (§5.2.1). A perfect duplicate of a system
-
-reproduces the system’s categorical configuration, records included, and with it everything that
-
-supervenes on that configuration. If truths about the past supervened on present configuration, a
-
-perfect duplicate would truly have done everything the original did: it would truly have been born
-
-when the original was born and have witnessed what the original witnessed. Non-supervenience blocks
-
-that conclusion. The duplicate’s configuration can match the original’s in every categorical respect
-
-while the present world’s past-tensed properties concerning the two differ, since the world has been
-
-such that one of them was produced by the copying and the other was not. The cost acknowledged in
-
-§5.2.1 is therefore also what keeps duplication from manufacturing pasts.
-
-
-
-Three distinctions keep the claim exact. First, a copied record is a genuine record, but of the
-
-original’s past. A duplicate of a diary, or of the memory-bearing structure of a brain, carries
-
-accurate information about what happened to the original and none about anything the duplicate did,
-
-since the duplicate has no such past for it to be about. Second, two things can each have the same
-
-kind of past-tensed property. Two stones can each have been in a river at the same stage, but only
-
-by each having actually been there: these are two instances of one kind of past-tensed truth, each
-
-acquired through generation, not one property reproduced in a second bearer. Third, the result is
-
-not the quantum no-cloning theorem (Wootters and Zurek 1982), which forbids any device from copying
-
-an arbitrary unknown quantum state, a present physical state. Past-tensed properties cannot be
-
-copied even when the present configuration of a classical system is known exactly and copied
-
-exactly: the impossibility lies in what such a property is, not in any limit on copying techniques.
-
-
-
-Branching is not copying. After a branching, the present stage of every successor domain bears past-
-
-tensed properties about the shared stages (§5.2.5), and every system on the shared stage continues
-
-in each successor domain (§5.2.3). These properties are not copies. Each domain bears them because
-
-its own lineage was generated through those very stages: the shared stage was a stage of every
-
-successor domain’s lineage, so each domain’s present has been as those stages were, through the same
-
-generation that gives any present its past. A copy lacks exactly this. It is produced at the copying

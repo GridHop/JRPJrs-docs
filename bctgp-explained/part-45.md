@@ -1,6 +1,146 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 45 of 74 (1,792 words)
+Part 45 of 74 (1,793 words)
+
+density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
+
+field theory there is in general no single preferred Fock representation, and the algebraic
+
+formulation, in which states are positive normalized functionals on a net of local observable
+
+algebras, is the more appropriate setting (Wald 1994; Hollands & Wald 2015).
+
+
+
+Q13.2 Hypersurface Dynamics and Its Limits
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+A natural starting point is the Tomonaga–Schwinger equation (Tomonaga 1946; Schwinger 1948),
+
+
+
+        i ħ δΨ_Σ / δΣ(x) = H_{int}(x) Ψ_Σ,
+
+
+
+which describes how a state changes under local deformations of a spacelike hypersurface. Its formal
+
+integrability condition is [H_{int}(x), H_{int}(y)] = 0 for spacelike-separated x and y. For
+
+interacting fields this expression requires a treatment of operator-valued distributions and their
+
+domains; it is not by itself an existence theorem. Parts I–IV propose an open-system analogue,
+
+δρ_Σ / δΣ(x) = ℒ_x(ρ_Σ), with conditional integrability (Proposition 17.16) and a conditional
+
+continuum limit (Theorem 17.17). These are valuable starting points, but they are ensemble-level
+
+results: they concern density operators. The next subsection shows why a single-outcome ontology
+
+needs more.
+
+
+
+Q13.3 Ensemble Consistency Is Not Realized-History Consistency
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose
+
+channels coincide at every stage, so that they assign the same density operator to every stage for
+
+every initial state, but whose realized-history measures differ.
+
+
+
+Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2,
+
+Z/√2 }, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±,
+
+{|+⟩⟨+|, |−⟩⟨−|}. Both first instruments implement the complete dephasing channel
+
+ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| + |1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial
+
+state |+⟩, I_1 yields outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which
+
+the X outcome is uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves
+
+|+⟩ or |−⟩, after which the X outcome is perfectly correlated with the first outcome. The joint laws
+
+of (first event, second event) are uniform in the first case and perfectly correlated in the second:
+
+the mutual information is 0 bits in one case and 1 bit in the other. □
+
+
+
+Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman
+
+& Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master
+
+equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every
+
+density operator on every hypersurface and still disagree about the probabilities of the realized
+
+histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology
+
+therefore needs a consistency theorem at the level of realized histories, not only at the level of
+
+states.
+
+
+
+Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The following theorem is a finite-dimensional analogue of the required relativistic result. Events
+
+occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;
+
+a foliation is any way of advancing through the slots consistently with that order.
+
+
+
+Definition 13.3 (Causally local event structure). A causally local event structure consists of a
+
+finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with
+
+initial state Ψ_0, and for each slot x an instrument {K^x_a : a ∈ A_x} on H, such that for every
+
+pair of incomparable (spacelike) slots x and y, every K^x_a commutes with every K^y_b. A foliation
+
+is a linear extension λ = (x_1, …, x_N) of ≺; its successive initial segments {x_1, …, x_j} are the
+
+regions to the past of its successive hypersurfaces. For an outcome assignment α = (a_x)_{x∈E}, set
+
+
+
+        v_λ(α) = K^{x_N}_{a_{x_N}} ⋯ K^{x_1}_{a_{x_1}} Ψ_0,     P_λ(α) = ‖v_λ(α)‖².
+
+
+
+Theorem 13.4 (Realized-history consistency). In a causally local event structure:
+
+
+
+    (a) *Foliation independence.* v_λ(α) does not depend on the foliation λ. Hence the probability
+
+    of every complete event history, P(α) = P_λ(α), and the corresponding final state are foliation-
+
+    independent, and Σ_α P(α) = 1.
+
+
+
+    (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some
+
+    hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and
 
     the conditional state on the hypersurface bounding I are the same for every foliation of I, and
 
@@ -189,125 +329,3 @@ Proposition 13.7 (Countable past-finite event structures). Let (E, ≺) be a cou
 ordered set in which every slot x has a finite predecessor set ↓x. Let H be a Hilbert space with
 
 initial state Ψ_0, and attach to each slot an instrument with finitely many outcomes and bounded
-
-Kraus operators, such that the Kraus operators of incomparable slots commute. Then:
-
-
-
-    (a) There is a unique probability measure P on the product σ-algebra of the space ∏_{x∈E} A_x of
-
-    complete outcome assignments (the σ-algebra generated by cylinder sets) whose marginal on every
-
-    finite order ideal I is the law P_I(α_I) = ‖v_I(α_I)‖² of Theorem 13.4.
-
-
-
-    (b) E admits generative orders, that is, enumerations x_1, x_2, … in which every initial segment
-
-    is an order ideal. Sequential generation along any generative order reproduces P, so P does not
-
-    depend on which generative order is chosen.
-
-
-
-    (c) For every finite set X ⊆ E, the marginal of P on X depends only on the instruments in the
-
-    finite predecessor set ↓X.
-
-
-
-Proof. Theorem 13.4 and its proof apply verbatim to bounded Kraus operators on an arbitrary Hilbert
-
-space, since they use only finite products of operators and the completeness relation. (a) If I ⊆ J
-
-are finite order ideals, I is an order ideal of the finite structure J, so by Theorem 13.4(b) the
-
-marginal of P_J on I is P_I. Every finite set X lies in the finite order ideal ↓X, and finite order
-
-ideals are closed under finite unions, so {P_I} is a consistent family indexed by a directed set
-
-that exhausts E. Since every A_x is finite, the Kolmogorov extension theorem yields a unique
-
-probability measure P on ∏_{x∈E} A_x with these marginals. (b) Enumerate E as e_1, e_2, …, and for
-
-k = 1, 2, … append the elements of the finite set ↓e_k that have not yet been listed, in an order
-
-compatible with ≺. Every predecessor of such an element lies in ↓e_k and is listed earlier, so every
-
-initial segment is an order ideal, and every element is eventually listed. Sequential generation
-
-along any generative order assigns the law P_I to each initial segment I (Theorem 13.4(b)), and
-
-hence, by the uniqueness in (a), the measure P. (c) The marginal of P on X is the marginal of
-
-P_{↓X}, which by Theorem 13.4(b) involves only the instruments in ↓X. □
-
-
-
-Proposition 13.7 removes the finiteness of the event set while keeping discreteness: countably many
-
-slots, finitely many outcomes per slot, and bounded operators. It constructs a probability measure
-
-over infinite histories; it does not assert that the conditional quantum state converges to a limit
-
-after infinitely many events. Past-finiteness is natural in regulated models, and it is the defining
-
-property of causal sets grown from a beginning, whose generative orders are the natural labelings of
-
-the growth process (§15.2(iii)). In the numerical check (Appendix B, item 14), the law on an order
-
-ideal computed from that ideal’s instruments alone agrees with the marginal of the full law to
-
-within 1.1 × 10⁻¹⁶, as part (a) requires.
-
-
-
-A relativistic extension of Theorem 13.4 must supply, in addition, at least the following.
-
-
-
-    (E1) *Localization.* Instruments attached to spacetime regions rather than to abstract slots,
-
-    with continuous outcome spaces handled by measure-valued instruments.
-
-
-
-    (E2) *Causal locality of operations.* The Kraus operators by which events update the state must
-
-    be localized in the corresponding regions, so that, by microcausality, those attached to
-
-    spacelike-separated regions commute. This is a requirement on the operators themselves. It does
-
-    not by itself make the instruments causally admissible (Example 13.10).
-
-
-
-    (E3) *Operational causal order.* The predecessor relation must coincide with the causal
-
-    precedence that is relevant to signaling, and the actual instruments and their compositions must
-
-    be shown not to signal outside it. Commutativity of field observables and localization of Kraus
-
-    operators are not enough for this (Example 13.10). For extended regions it requires a
-
-    measurement framework that excludes Sorkin-type signaling, such as the probe-based schemes of
-
-    Fewster and Verch (2020) and Polo-Gómez, Garay and Martín-Martínez (2022); Theorem 13.9 verifies
-
-    it for gapless detector networks on a free field.
-
-
-
-    (E4) *Continuum limit.* A limit in which the countable, past-finite slot structure is replaced
-
-    by spacetime regions, with the history measure surviving the limit as a point process or
-
-    measure-valued construction.
-
-
-
-    (E5) *Generative hypersurfaces.* The level sets of cosmological time (§13.1) must define order
-
-    ideals of the event structure. This requires a convention for events whose regions straddle a
-
-    level set, and, for generability, a physically instantiated present state on each level set.

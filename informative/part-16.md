@@ -1,3 +1,37 @@
+Finally, a block universe doesn't get out of any of this. Cosmological time is defined by the geometry of spacetime, and someone who holds that past, present and future all exist accepts that same spacetime. On the standard model, that means the same τ with the same values, the same ceiling on every clock, the same age of the universe, and the same rest frame in the microwave background. A drifting clock in a block universe gets the order wrong for exactly the same reason. The only difference is what the τ-slices are taken to be. In the block, every slice exists, so the present isn't the only existence of all duration. The order is simply there rather than something that happens, and no slice is singled out as now. Someone holding that view can refuse to treat any τ-slice as the present, but they can't refuse τ itself, any more than they can refuse the age of the universe. If they set it aside, "the state of the universe at a time" stays relative to however they choose to slice spacetime. The account of identity carries over unchanged: order plus persistence conditions. Having every stage exist doesn't settle which stages are stages of one thing. The persistence conditions still decide that.
+
+So, to the question: yes. Numerical identity across times is via the measure of time plus the persistence conditions of the kind of thing in question. The measure of time here means time's order and, where a kind's conditions require it, time's magnitude, both fixed by cosmological time as one common, definite standard in any spacetime where it's regular, the standard model of ours included. Where it isn't, the order along each worldline is still fixed by the causal structure and durations along it by proper time, but a single common standard needs a physically distinguished slice to count from. The order is necessary but not sufficient, and the persistence conditions supply what the order can't, though they only apply across an order. The act of measuring time is neither necessary nor sufficient: it presupposes the identity of the clock doing the measuring, it can be wrong, and it answers to the actual order and durations, which cosmological time fixes. It's how we come to know identity, always from the present, not what makes it so. The same holds in a block universe, where cosmological time is just as available and every stage exists.
+
+Regarding block-universe's "slice & loaf", a τ-slice is an instant of the universe as a whole in cosmological time. Is our universe's cosmological time gapless & does each τ-slice have every part of our universe co-occurring during cosmological time?
+
+Regarding the standard cosmological model, yes to both, though each "yes" needs pinning down. Cosmological time is continuous, so its slices form an unbroken succession. No cosmic time is skipped, and no worldline jumps over any slice. Whether time stays continuous at the very smallest scales is a separate and open question. And each τ-slice contains exactly one moment of every part of the universe that exists at that cosmic time, all at the same value of τ, none able to affect another, together making a state of the universe that everything later traces back through. Here's the longer version.
+
+In the block picture, spacetime is a loaf. All of it, past, present and future together, is the universe as a whole, and a slice is a three-dimensional cross-section: the whole of space at one instant. The catch relativity adds is that the loaf doesn't come pre-sliced. Observers moving relative to each other cut it at different angles, because their clocks, synchronized by light signals in their own frames, disagree about which distant events are simultaneous:
+
+t′ = γ (t − v x / c²),  γ = 1/√(1 − v²/c²)
+
+so two events with Δt = 0, a distance Δx apart, get Δt′ = −γ v Δx / c². Nothing in the laws picks one cut over another. What can pick one is the geometry of the particular loaf, and that's where cosmological time comes in.
+
+Every clock measures proper time along its own path through spacetime, its worldline. For a path λ,
+
+L(λ) = (1/c) ∫ √(−g_μν dx^μ dx^ν)
+
+where g_μν is the metric (sign convention −,+,+,+). That's local: it orders and measures events along one worldline and says nothing about anything off it. Andersson, Galloway and Howard (1998) built a global time out of it. At any event p,
+
+τ(p) = sup { L(λ) : λ a past-directed causal curve from p }
+
+which is the longest proper time that could have elapsed along any causal path reaching p from its past. When τ is finite everywhere and goes to zero along every causal curve traced back as far as it goes, they call it regular, and they proved several things about it. It's a time function, meaning it strictly increases along every future-directed causal curve:
+
+p causally before q ⟹ τ(p) < τ(q)
+
+Its level sets, the surfaces τ = constant, are future Cauchy surfaces: every worldline that continues past one crosses it exactly once, and every causal path traced back from a later event runs through it. (They're future Cauchy surfaces rather than full ones: a worldline that ends early, say at a black hole's singularity, never reaches the later slices.) And it's fixed by the geometry alone: once you adopt this definition, no coordinates or observers enter, and its values are settled. You could relabel the slices with any strictly increasing σ = F(τ), which changes the numbers but not which events share a slice. So a τ-slice is a cut of the loaf chosen by the loaf's own shape, spatially whole and temporally an instant. In that sense it really is an instant of the universe as a whole.
+
+A common objection is that spacetime has no intrinsic time at all, that time and space only appear once a coordinate system is chosen, and that the metric itself presupposes one. That runs together the metric and its components. The metric is a tensor field g: at each event it takes two directions and returns a number, with no coordinates involved, and g_μν dx^μ dx^ν is just that object written out in one particular chart. Change charts and the components change,
+
+g′_μν = (∂x^α/∂x′^μ)(∂x^β/∂x′^ν) g_αβ
+
+in exactly the way that leaves the interval unchanged. A flat sheet of paper shows the same thing. In Cartesian coordinates ds² = dx² + dy², and in polar coordinates ds² = dr² + r² dθ². The components are different, but the distance between any two marked points comes out the same either way. You need some chart to compute a number, the way you need some ruler, but which one you pick doesn't change the answer. Nature doesn't need a chart at all: a clock carried along a worldline measures its proper time without consulting any coordinates, which is why the twins' age difference is a plain fact.
+
 Nor is the metric neutral between time and space. At every event it sorts directions into three classes: timelike if g(v, v) < 0, null if g(v, v) = 0, and spacelike if g(v, v) > 0. That's the light cone, and no change of coordinates or orientation ever moves a direction from one class to another. It isn't a measurement bias either. The signature is what makes the field equations hyperbolic, which is what lets anything propagate. The wave equation
 
 −(1/c²) ∂²ψ/∂t² + ∇²ψ = 0
@@ -21,40 +55,4 @@ ds² = −c² dt² + a(t)² dΣ²
 beginning in a Big Bang (a(t) → 0 as t → 0), τ is just the cosmic time t, the proper time of observers who ride along with the expansion. That's what "the age of the universe" means, about 13.8 billion years. The cosmic microwave background is the strongest evidence that our universe is close to this picture. It has the same temperature in every direction to about one part in 100,000 once our own motion is removed, and it cools with the expansion as
 
 T(z) = T_0 (1 + z)
-
-with T_0 ≈ 2.725 K, a relation that has been checked out past redshift 1. So comoving observers anywhere who measure the same background temperature are at the same cosmic time, to good approximation, without anyone ever synchronizing anything. The dipole in that radiation, about 3.36 mK, is our own motion at roughly 370 km/s relative to the comoving frame, the frame whose clocks keep cosmological time to good approximation.
-
-Now, gapless. Andersson, Galloway and Howard showed that a regular τ is continuous (in fact locally Lipschitz). A continuous function on a connected spacetime takes all the values in between any two it takes, so the values of τ fill an unbroken interval. Since τ is positive everywhere and goes to zero toward the past without ever reaching it, that interval is
-
-0 < τ < T
-
-where T is infinite if the universe expands forever, as the standard model says ours does. So no cosmic time is skipped: between any two slices there's a slice for every value in between. The same holds along every worldline. If a future-directed worldline λ runs from τ = a to τ = b, then τ along it is continuous and strictly increasing, so for every c between a and b there's exactly one point on λ where τ = c. No worldline jumps over a slice.
-
-Notice also what the open bottom end means. There's no first slice. The beginning is a boundary of the loaf, not an instant in it, so cosmic time starts without a first moment, the way the numbers greater than zero have no smallest member.
-
-Two things can look like gaps but aren't. The first is the shape of the slices. In a lumpy universe τ stops being smooth where the longest-time paths from the past stop being unique, so the slices can pick up creases. Near a black hole, a slice can run up against the singularity, which isn't a place in spacetime but marks where spacetime stops, so the slice is left incomplete there, and a worldline that ends at the singularity simply stops crossing later slices; that's something ending, not time skipping. More generally, regularity alone doesn't guarantee that every slice is smooth or even connected. None of that is a gap in time: gaplessness is about τ's values, which still fill an unbroken interval, and about each worldline, which still passes through every value between any two it reaches. The second is an endless past. If causal paths reaching an event could have unboundedly long proper times, as in some models where the past goes on forever, τ would be infinite there rather than gappy, and you'd count instead from some physically distinguished slice, such as a bounce.
-
-The real open question is the smallest scales. Continuity is a feature of spacetime as general relativity describes it, and nobody knows whether that description holds down to the Planck time,
-
-t_P = √(ħG/c⁵) ≈ 5.39 × 10⁻⁴⁴ s.
-
-Some approaches to quantum gravity, causal sets for instance, make spacetime fundamentally discrete. It's worth separating two senses of "gapless" here. If it means continuous, that's what's open at the Planck scale. If it means that each instant follows the one immediately before it with nothing in between, that could still hold in a discrete world, as long as that world has whole-universe instants at all; there'd just be a smallest step. Some discrete approaches, causal sets among them, don't come with global instants, only a discrete web of before-and-after relations, and there the question would have to be restated.
-
-Now, co-occurrence. Read the time-function property backward: two different events with the same τ can't be causally related, so they're spacelike-separated. A τ-slice therefore holds exactly one moment of every worldline that reaches that cosmic time, and none of those moments can affect any other. That includes galaxies beyond our horizons, ones we've never exchanged a signal with and, beyond our event horizon at roughly 16 billion light-years, never will.
-
-What makes this work without any signals is that τ(p) is fixed entirely by p's own causal past, since it's a supremum over curves running back from p. τ is one function on the whole spacetime, each event gets its value from its own past, and the slices it defines span regions that have never been in contact. Regularity guarantees that τ runs down to the same limiting value, zero, along every worldline traced back, even though they needn't run back to one common point. And in a universe that's close to uniform on large scales, as the CMB shows ours is, equal τ also marks the same epoch of the large-scale expansion, with the same background temperature to about one part in 100,000, in regions that never exchanged a signal, even though local conditions, a galaxy versus a void, can differ enormously. The simultaneity τ defines doesn't depend on any observer or choice: which events share a τ-slice is fixed by the geometry.
-
-The slice is also complete in the causal sense. Every causal path traced back from a later event runs through it, so with well-posed laws, a slice regular enough for the equations in question, and suitable data on it (in general relativity, data that satisfy its constraint equations), those data determine everything later in the loaf, or its probabilities where chance is involved. The data include instantaneous rates (velocities, momenta, how fast fields are changing), so what's under way in each part is part of the slice too. "Something occurring" in every part is meant literally, not just a frozen arrangement.
-
-Co-occurring at the same cosmic time doesn't mean having the same local age, though. Along any worldline, local proper time runs at or below cosmic time. In FLRW, for a clock with peculiar velocity v relative to the local comoving observers,
-
-dτ_local = dt √(1 − v²/c²)
-
-and more generally, if S_a is the slice τ = a, then for any event q with τ(q) ≥ a,
-
-τ(q) = a + d(S_a, q)
-
-where d(S_a, q) is the longest proper time along any causal curve from S_a to q. So between slices a and b, nothing accumulates more than b − a. An astronaut back from a fast trip and her stay-at-home twin are on the same slice, co-occurring, with different ages. Our own motion through the cosmic background costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year relative to comoving clocks on the same slices, before counting gravity and our other motions.
-
-In the block, every τ-slice exists equally. The loaf is the universe as a whole, and a τ-slice is one full-width instant of it, so co-occurring just means sharing a slice. None of that needs a special now, and the standard block doesn't have one.
 

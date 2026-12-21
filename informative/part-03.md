@@ -1,3 +1,57 @@
+Global time and local time are always co-present. Global time is universal cosmological time; local time is the proper time each system carries; and while a system's local time continues, every event on its worldline lies on a level set of cosmological time and so occurs at that level set's global time.
+ 
+Cosmological time and local time are both time and equally valid as time: global time settles which events are co-present, and local time is the time each system's own physical processes run on. Clocks aren't tied to either one. A clock built anywhere can be designed to track local time, global time, or both, wherever it is located: to track global time, it sets itself from the local cosmic microwave background temperature and corrects its rate for its motion relative to that background and for local gravity, much as GPS satellite clocks are rate-adjusted.
+
+Under CTGP, the past as such doesn't exist and never did: each earlier present existed, but none existed as past. That doesn't mean nothing happened. What was the case genuinely was the case, and what makes that true now is not records, which can be lost, but the present universe's Lucretian properties. A Lucretian property is a property of having been such that, for example, a given event occurred. As generation proceeds, such properties are acquired and none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is measured — the universe's Lucretian properties have accumulated without loss, and the present universe has a total Lucretian profile covering every detail of its entire past, including details of which no record survives. If the universe instead had no beginning, as in a bounce that follows an endless contraction, the profile would likewise cover an entire past without a beginning. What accumulates is a profile of properties of the present universe, not a region of spacetime: the earlier stages themselves no longer exist.
+
+In a block universe, if all existence could be mapped, then as you progress, everything the map refers to still exists, unchanged, as the content of the instant or state it was in when it was mapped. In CTGP, what you mapped, as you progress, existed when it was present and may still exist, changed; but the state you mapped no longer exists. Put simply, the state you mapped, State A, physically, gaplessly, lawfully, and causally turned into a later state, State B, leaving State A no longer existing. What remains of that state are its consequences: present causal results, arrangements, and/or configurations, which may or may not still be recognizable or recoverable.
+
+Present representations—such as thoughts, plans, predictions, simulations, and imagined alternatives—do exist and can play a causal role in generating subsequent states. referent ≠ representation ≠ instantiation. A representation’s present existence does not establish the actual existence of its referent. This applies equally to past events, possible futures, and fictional entities or worlds. Their present conceptualization, description, or representation does not make them actual constituents of reality. Consequently, the present can contain representations of things that no longer exist, things that have not yet existed, and things that never actually existed, without those represented things themselves becoming existent.
+
+Randomness alone doesn't build order. But randomness plus lawful dynamics does, constantly. The order comes from the laws and conditions that shape random variation, not from a separate force. And quantum randomness is what those laws leave undetermined: they fix the odds, not which outcome happens.
+
+(Andersson's, Galloway's and Howard's) "Cosmological Time (represented by the symbol τ)" is "the longest proper time along any causal path" or "the supremum of proper time along past-directed causal curves", which in a big-bang universe is the maximal proper time elapsed since the initial singularity. Regarding block-universe's "slice and loaf", a τ-slice is an instant of the universe as a whole in cosmological time. Our universe's cosmological time is gapless and each τ-slice has every part of our universe co-occurring during cosmological time. τ uses only the spacetime geometry. An alternative slice's "now" comes from synchronizing clocks with light signals in its own momentary rest frame, and it changes with its speed. Both slicings can be drawn, but they aren't on a par: one depends on who's doing the slicing, and the other doesn't. The observer-dependent slicing is still a valid way of labeling events, but what exists of any such slice is only where it meets the current τ-slice. That's why τ works as a universal time standard. It isn't a clock that sets anyone's local rate, since clocks that track local time keep their own proper time, but it's the common time every one of them sits under. One can call a τ-slice "one shared tick of the cosmic clock", where "tick" means one instant of a gapless succession, not a discrete beat with gaps between beats.
+
+In accordance with the framework CTGP, I did not exist until the conditions for my formation were satisfied, and my parents' actions were among the necessary causes.
+
+Reality, Information, and Knowledge
+
+1. Reality and information about reality are different categories
+
+A record of something is not the thing itself. A photograph of yesterday is not yesterday, a memory of an event is not the event, and a spacetime diagram containing an event is not the event occurring. CTGP builds this distinction into its formalism: its generated domain M(σ) mathematically represents the present world’s history (here “world” means the universe as a whole, everything that exists, not the Earth), without implying that earlier stages continue to exist alongside the present. The signal-based epistemology makes the parallel point about knowledge: past events are inferred from present evidence rather than directly observed.
+
+A description can be structurally faithful without being ontologically identical to what it describes. A map can accurately describe a city without containing the city, and a mathematical model can represent a physical system without constituting another instance of that system. Three things must therefore be distinguished:
+
+referent ≠ representation ≠ instantiation
+
+They can correspond without being identical.
+
+2. Information is relational
+
+Consider a rock that is photographed. There is the rock; the electromagnetic interaction producing the image; the physical image; the information it encodes; the observer’s interpretation; and the resulting proposition. Calling all six “the information” obscures important distinctions.
+
+Information can be understood as involving relations between physical states and the distinctions they encode or make available. The same informational content can have different physical encodings: “HELLO” can be represented through ink, voltages, sound waves, magnetic domains, pixels, or neural activity.
+
+Destroying one representation need not eliminate that information if other encodings remain. Destroying every accessible encoding may make the information permanently unrecoverable, although the corresponding fact need not cease to be true. Truth, representation, and accessibility are separate matters.
+
+3. Knowledge depends on mediated access
+
+The signal-based epistemology replaces “thing → knowledge” with a mediated chain:
+
+built-in capacity (tuned receptors + innate biases) → signal reception → pattern processing → pattern matching → registering + awareness → focused registering + observing + recognition → reflection → reflective confirmation (a comparison) → knowledge
+
+An observer does not simply possess reality. It processes physically available information and develops an understanding through interpretation and inference. Ignorance is not necessarily an intellectual failure; physical reality can impose limits on available information.
+
+The framework identifies logical, physical, computational, and interpretive limits on knowledge. It defines knowledge as requiring sufficient confirmation while acknowledging that some truths cannot be verified.
+
+Two principles follow:
+
+\* A fact can be true without any observer being able to establish it.  
+\* A confident belief can exist without its content being true.
+
+Confirmation is not the same as correctly interpreting what was confirmed
+This is a subtle but powerful principle.
+Suppose a child sees the Moon in the sky and concludes that the Moon is flying in the sky.
 The child really did observe the Moon being in the sky. But the conclusion that the Moon is flying in the sky goes beyond what the observation itself establishes.
 Or suppose a child notices that their shadow follows them wherever they go and concludes that the shadow likes to follow them.
 Again, the observation is real. The interpretation is not thereby established.
@@ -27,108 +81,4 @@ The two principles stated in the previous section have a counterpart in communic
 \* False, believed false, and conveyed in order to deceive: inaccurate and deceitful.
 \* Asserted with indifference to whether it is true or false: neither sincere nor a lie, the condition Harry Frankfurt analyzed in On Bullshit (2005).
 \* Literally true but selected to create a false impression: accurate, believed, and still deceitful.
-
-Deceit requires intent. Asserting what one believes false is not deceit when no one is meant to believe it, as in irony, acting, or fiction. Lying, on the classic definition found in Augustine’s De Mendacio, depends on the speaker’s belief and intent rather than on the falsity of what is said, so a person who says something true while believing it false, in order to deceive, has lied. Law draws the line differently. Perjury generally requires that the statement actually be false, and in Bronston v. United States (1973) the U.S. Supreme Court held that a literally true answer cannot support a perjury conviction even when it may have been meant to mislead.
-
-Five matters can therefore be assessed independently, and each requires its own confirmation:
-
-\* Accuracy: whether the asserted event actually occurred.
-\* Justification: whether the speaker had sufficient evidence for the assertion when making it.
-\* Sincerity: whether the speaker expressed what they actually believed.
-\* Intent: what the speaker was trying to accomplish, including whether the conduct was deliberately deceptive.
-\* Accountability: whether the conduct and its associated intent warrant responsibility.
-
-Confirming one of these does not confirm the others. Justification in particular depends on the evidence available when the assertion was made: a later confirmation that the assertion was accurate does not supply grounds the speaker lacked.
-
-In signal-based terms, accuracy lies on reality’s side, justification is a matter of confirmation, and sincerity and intent are internal states that no one else can observe directly; they are inferred from signals such as statements, records, and conduct. Sincerity operates at two levels: about content (does the speaker believe what they say?) and about status (does the speaker present a belief as knowledge?). Presenting a mere belief as knowledge is a failure of truthfulness even when the belief itself is sincerely held.
-
-Sincerity also relies on self-knowledge, though not on it alone. A sincere assertion expresses a belief, and most beliefs are formed from signals about the world, as when one observes that the moon is full. The self-knowledge involved is usually implicit: one settles whether one believes the moon is full by looking at the moon. But it can fail in two ways. A person can sincerely misreport their own beliefs: after learning how events turned out, people often sincerely recall having expected that outcome more strongly than records of their earlier predictions show (Fischhoff & Beyth, 1975). And a person can sincerely believe, and say, “I’m not biased” while their conduct shows a systematic bias; there the report of the belief is accurate, but the belief about themselves is mistaken.
-
-A person can convey a truth while attempting to deceive, just as a person can convey a falsehood without attempting to deceive:
-
-the truth of information ≠ the truthfulness of its conveyer
-
-Confirmation matters because accuracy can occur without knowledge, sincerity can occur without accuracy, and deceit can occur without inaccuracy.
-
-5. Epistemic limits do not imply ontological indeterminacy
-
-Suppose an event occurs and leaves no surviving detectable trace. “We cannot establish whether X happened” and “There is no fact about whether X happened” are different claims.
-
-The signal-based framework keeps these apart. It allows that some truths may remain permanently inaccessible. The boundary of knowledge need not be the boundary of reality.
-
-This works both ways: inability to detect X does not establish that X does not exist, while the possibility that X exists does not justify believing that it does.
-
-Three epistemic conditions are worth distinguishing:
-
-\* Known: the observer or system has confirmed the matter with sufficient evidence.  
-\* Currently unknown: the matter has not been confirmed, though the evidence is or may become available.  
-\* Structurally unknowable: the information required for confirmation cannot become available to the relevant observer or system.
-
-Ignorance can therefore be temporary, permanent, or imposed by fundamental constraints.
-
-6. One reality, many information channels
-
-Observers differ in location, senses, history, computational capacity, causal access, and interpretive models. Consequently, they may possess different information about the same reality.
-
-This does not require separate realities for separate observers. Differences in perception and belief can arise from differences in evidence, processing, and interpretation.
-
-The position is neither naive realism nor the claim that everything is subjective: reality can be observer-independent while access to it remains perspectival and limited.
-
-7. Coherence versus contact
-
-A coherent model is internally consistent; an empirically successful model also makes contact with reality through observation, prediction, and testing.
-
-Coherence alone does not establish truth. A logically consistent explanation can be wrong if its claims fail to correspond to the world.
-
-Useful explanations can be understood as portable “loop-packages”: representations that other minds can apply, test, refine, and use to support prediction or intervention.
-
-Knowledge, on this approach, is not possession of a complete picture of reality. It is a sufficiently confirmed understanding developed through reliable interactions with available evidence.
-
-Science accordingly involves constructing, testing, and improving models rather than merely accumulating descriptions.
-
-8. Reality exceeds our models
-
-If reality were identical to an observer’s current model, discovery and error would lose their ordinary distinction. Reality can surprise us precisely because our representations can be incomplete or mistaken.
-
-Consider the progression:
-
-causal access → information → representation → reconstruction → identity
-
-None of these transitions is automatic.
-
-Detecting a star does not mean describing it completely. Describing something does not mean physically reproducing it. Reproducing information about a person does not, by itself, establish that the person has been reproduced as the same individual.
-
-The distinction between representation and instantiation is essential.
-
-PART II. Causation, Time, and Becoming
-
-9. The present as the place where reality is generated
-
-Cosmic-Time Generative Presentism (CTGP) proposes that only the currently generated state of the universe exists. Earlier states do not persist as independently real regions of spacetime. What ceases to exist is each earlier state itself; the systems that were in those states may persist, subject to their own conditions of persistence.
-
-The present physical state instead bears causal consequences of earlier events in its matter, fields, radiation, and other structures, some of which function as records. Present systems exhibit lawful physical continuity and may undergo transformations without preserving earlier states themselves. Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no longer existing.
-
-The present is not merely whichever coordinate is labeled “now.” Under CTGP, it has ontological significance as the currently generated reality.
-
-A memory of yesterday exists presently; yesterday does not thereby exist again. Radiation detected from a distant event exists presently; the earlier configuration responsible for its emission does not.
-
-The past and future are asymmetric. Earlier events really occurred but no longer exist as events occurring. Future events have not yet been generated. The future is therefore not merely unknown; under CTGP, it does not yet exist.
-
-10. What makes truths about the past true
-
-Presentism faces a truthmaker problem: if earlier states no longer exist, what makes statements about them true?
-
-CTGP adopts a Lucretian approach, associated with Bigelow (1996). The presently existing world instantiates primitive past-tensed properties expressing that particular things occurred at earlier stages.
-
-These properties are attributed to the present world and, once acquired, are retained at subsequent stages.
-
-Physical records serve a different function. They provide evidence of earlier events and can be damaged, altered, or erased. They are not themselves the fundamental truthmakers.
-
-Erasing a record does not change what happened. It changes what observers can establish about what happened.
-
-CTGP accepts a metaphysical cost: primitive past-tensed properties need not supervene on the present categorical physical configuration. Two worlds could be categorically alike at a given stage yet have different histories.
-
-This invites the familiar objection that Lucretian properties are metaphysically unilluminating or “cheat,” associated with critics such as Sider.
-
-The central distinction remains:
 

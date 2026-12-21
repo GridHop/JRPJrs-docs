@@ -1,6 +1,134 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 10 of 74 (1,796 words)
+Part 10 of 74 (1,786 words)
+
+unchanged over an interval while its state at the later stage is still a later state. For the
+
+universe as a whole, a condition that never changed at all would make spacetime stationary, and a
+
+stationary spacetime, such as Minkowski spacetime or Einstein’s static universe, has infinite
+
+cosmological time, which the regularity condition of §6.1 excludes. That the actual universe does
+
+change, through cosmic expansion among other things, is a fact about its physics, not a requirement
+
+of becoming.
+
+
+
+Present physical records are instantiated in finite substrates and are therefore constrained by
+
+entropy production, decoherence, noise, and storage limitations. Record formation depends on
+
+amplification and stabilization of correlations; record persistence depends on resistance to
+
+thermodynamic degradation; and record erasure, when it occurs via logically irreversible operations,
+
+incurs a minimum thermodynamic cost as described by Landauer’s principle. CTGP therefore entails
+
+that the universe’s accessible causal archive is finite and continually changing, without implying
+
+that all past truths are stored or that failure of record formation carries a Landauer cost.
+
+
+
+CTGP’s conception of continuous causal-temporal progression is consistent with, and clarified by,
+
+the geometric understanding of conservation laws expressed through Noether’s theorem. A natural
+
+question for any presentist framework is what grounds physical continuity if earlier states do not
+
+persist. The structure of modern physics provides part of the answer. Conserved quantities arise
+
+from symmetries of physical law rather than from the persistence of particular physical
+
+configurations: time-translation symmetry yields energy conservation, spatial-translation symmetry
+
+momentum conservation, and rotational symmetry angular-momentum conservation. In general relativity,
+
+however, these global conservation laws hold only where the spacetime possesses the corresponding
+
+symmetries; an expanding universe, for example, conserves no global energy in general. What holds
+
+generally is local conservation, ∇_μ T^{μν} = 0, and that local lawful continuity is what CTGP
+
+requires. Matter distributions, field configurations, and organizational structures may change, or
+
+cease to exist in their earlier form, while still undergoing lawful transformations constrained by
+
+local conservation. On this reading, continuous causal progression within M(σ) is not arbitrary
+
+succession but lawful progression constrained by invariant structures inherited from spacetime and
+
+dynamical symmetries; CTGP does not invoke Noether’s theorem as a proof of its ontology, but as
+
+independent physical support for its continuity claims.
+
+
+
+Conservation laws govern physical quantities, not particular arrangements. The continued
+
+conservation of energy, momentum, angular momentum, and other invariant quantities does not imply
+
+persistence of earlier physical organizations; conserved quantities remain embedded within
+
+continuously changing physical processes whose specific configurations change through time. CTGP
+
+therefore interprets conservation as evidence of lawful continuity across temporal and generative
+
+progression rather than as evidence that earlier states remain ontologically present. This refines
+
+item (i) of the conservation/organization/recoverability distinction above: physical existence
+
+continues through temporal and generative progression under symmetry-constrained laws, while what
+
+does not persist is the earlier state itself, whose specific organization (item (iii)) may cease or
+
+may recur in later states. Conservation, continuity, and presentism are accordingly not in tension:
+
+the persistence of causal influence reflects lawful causal continuity governed by conserved
+
+structure, not the continued existence of earlier states.
+
+
+
+5.5 Postulate 6: Branching Generation, and the Scope Rule
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP generates one successor stage at each transition. BCTGP generates every successor the law
+
+admits. The difference lies in one clause of the generative law, stated as a sixth postulate.
+
+
+
+Postulate 6 (Branching Generation): (i) Whenever the generative law, applied to the present stage of
+
+a branch domain, admits more than one transition event with nonzero probability, generation produces
+
+a successor stage for each such event. (ii) The event sampled by the law continues the branch
+
+domain; each other event begins a new branch domain. (iii) A new branch domain begins on the entire
+
+level set of cosmological time through the branching event, immediately succeeding the shared stage
+
+with no gap, and its stages are numerically distinct from those of every other branch domain. (iv)
+
+Every branch domain is governed by the same generative law. (v) Where two branch domains agree on
+
+the causal past of a transition, the law realizes the same main-line event in both.
+
+
+
+In the terms of §5.1, the picture holds unchanged at the level of the universe as a whole: State A
+
+physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
+
+existing, where State B is the union of the stages of all branch domains at its value of
+
+cosmological time. Within a branch domain whose stage admits more than one transition event, that
 
 stage turns into its main-line successor and, with no gap, into the first stage of each new branch
 
@@ -163,117 +291,3 @@ a moving body is at exactly one place. Zeno’s arrow argument turns this into a
 instant the flying arrow occupies a space equal to itself, and so is not moving at that instant; the
 
 time of its flight consists of instants; so it is never moving. The standard reply is Russell’s
-
-“at-at” theory, on which motion “consists merely in the occupation of different places at different
-
-times” (Russell 1903, §447), so that there is no state of motion at an instant, only positions
-
-distributed over times. On a block universe that reply is complete, since the other times exist and
-
-the body is at its other places at them. Under CTGP it cannot be complete. Earlier stages have
-
-ceased to exist and later ones have not yet been generated, so if motion consisted only in positions
-
-at other times, nothing would be moving now, and nothing would ever have been moving at any present.
-
-
-
-CTGP’s answer is contained in its definition of a state (§5.1): a state is a system’s configuration
-
-together with how it is changing at that time. How fast and in which direction a body is moving is
-
-therefore part of its present state, not a summary of where it is at other times; that there are
-
-such states of motion has been defended on independent grounds (Tooley 1988; Bigelow and Pargetter
-
-1989). Physics already treats motion in this way. The state of a classical particle is a point
-
-(x, p) of phase space, in which momentum is an independent variable alongside position, and the laws
-
-relate the two through the generation of later states:
-
-
-
-        dx/dt = ∂H/∂p,    dp/dt = −∂H/∂x.
-
-
-
-The first equation does not define momentum in terms of positions at other times. It is a law,
-
-connecting the momentum a particle has now with the change of position that generation produces.
-
-Field theories are alike. The state of the electromagnetic field on a stage consists of its electric
-
-and magnetic fields there, which fix, through Maxwell’s equations, how both are changing and in
-
-which direction the field’s energy flows. In general relativity the Cauchy data on Σ_σ include the
-
-extrinsic curvature K_{ij}, the rate of change of the spatial geometry (§8). In each case the
-
-present state fixes both where things are and how they are changing, and the laws generate the next
-
-state from both.
-
-
-
-Truths about motion and movement then divide by tense, as truths in general do:
-
-
-
-    (i) Motion now. “x is moving” is made true by the present state of x, through its momentum
-
-    relative to a reference frame, which is part of how x is changing now. It requires no stage but
-
-    the present.
-
-
-
-    (ii) Movement over a span. “x has moved from A to B” is made true by the present world’s past-
-
-    tensed properties: the world has been such that x was at A at one stage and at B at a later one
-
-    and, since the progression is gapless, such that x was at an intermediate place at every stage
-
-    between them (Proposition 17.39). These are the at-at facts. CTGP accepts every one of them,
-
-    grounded in the present world rather than in existing earlier times.
-
-
-
-    (iii) Arrival. “x will reach C” is not yet a fact. It is what the laws generate from the present
-
-    state of x: under deterministic dynamics the present state and the laws fix it, and under
-
-    stochastic laws it can remain open until it is generated (§10.1).
-
-
-
-Movement is accordingly a persisting system’s change of place across the gapless progression. The
-
-moving body is wholly present at each stage it occupies (§5.2), at one place at each and moving at
-
-each. It does not jump from place to place between stages, because there is nothing between stages
-
-to jump across: between any two stages there are others, and at each of them the body was somewhere.
-
-Its path is a continuous curve σ ↦ x(σ) whose points are not existing places-at-times but the places
-
-it was at successive presents, laid out together in M(σ) as the formal history of its movement
-
-(§6.1). The speed and direction of motion are relative to a reference frame, as relativity requires,
-
-and no local experiment singles out a state of absolute rest. Motion relative to the cosmological
-
-matter frame is nonetheless a definite fact, and a measurable one: the dipole in the cosmic
-
-microwave background records the Solar System’s motion relative to that frame at about 370 km/s
-
-(§12.4). It has no effect on local physics.
-
-
-
-Under Postulate 6, motion and movement are as described here within each branch domain. A system
-
-that is moving on a branching stage continues, in every successor domain, from the same place with
-
-the same momentum, and its movement can differ between domains only within the future light cones of

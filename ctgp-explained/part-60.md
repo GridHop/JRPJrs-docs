@@ -1,6 +1,144 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 60 of 67 (1,798 words)
+Part 60 of 67 (1,793 words)
+
+        r(τ_{1987}) = D  ⟹  τ_{1987} − τ_c = D/c ≈ 1.68 × 10⁵ yr,
+
+
+
+for D ≈ 51.4 kpc ≈ 1.68 × 10⁵ light-years (§E.5.3). At every stage of the crossing the light was co-
+
+present with the Earth’s stage at the same value of cosmological time (§E.5): as the shell moved
+
+outward, the Earth moved too, along its orbit and with the rotation of the Galaxy, in the same
+
+succession of presents.
+
+
+
+None of the stages of the crossing exists now, and neither does the light that the detectors of 1987
+
+absorbed: its energy went into the detectors, and what remains of it is the records it formed. Light
+
+from the supernova that met no detector and no other absorber still exists, and it is still moving.
+
+The part of the shell that passed the Earth is now beyond it, on the side facing away from the Large
+
+Magellanic Cloud, about one light-year farther from the Earth for every year since February 1987.
+
+That the light crossed the intervening space is a truth about the past, made true by the present
+
+world’s past-tensed properties: for every τ in [τ_c, τ_{1987}], the world has been such that the
+
+light was at radius r(τ) at τ (Proposition 17.25). That some of the light is moving now is a truth
+
+about the present, made true by the present state of the radiation field.
+
+
+
+Two further points complete the picture. First, the crossing took some 168,000 years of cosmological
+
+time although no proper time elapsed along it (§5.5). Light has no rest frame, so there is no
+
+standpoint from which its journey was instantaneous; what elapsed was the universe’s time, and the
+
+light existed at every stage of it. Second, the neutrinos crossed in the same way. Their lead of a
+
+few hours was fixed at emission (§E.2), so at every stage of the crossing the neutrino shell was a
+
+few light-hours ahead of the light, both moving outward at, or indistinguishably near, c.
+
+
+
+E.3 The Event’s Reality Did Not Depend on Being Observed
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The independence of the event from its observation is CTGP-consistent: the collapse was a generative
+
+stage of M(σ), not a fact constituted at detection. The messenger structure is the reason. Two
+
+channels, emitted under different source conditions, arrived in the order and with the separation
+
+that source physics dictates. An observation-constituted event would owe no such debt to stellar-
+
+interior physics that had, on that view, never occurred.
+
+
+
+The claim that distant events are not real until observed is not a position any serious
+
+interpretation holds, and refuting it carries little weight. The live alternatives to CTGP are
+
+eternalism and the growing block, neither of which this argument touches.
+
+
+
+E.4 What “Cosmic Receipts” May and May Not Mean
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The ledger metaphor is useful and requires care. Read loosely, it implies a stored past — a
+
+repository holding earlier states in reserve — which is exactly the eternalist picture CTGP rejects.
+
+
+
+Under Postulate 4, a record is not a preserved earlier state. It is a presently existing physical
+
+organization whose structure is a lawful transformation of an earlier organization that no longer
+
+exists. Some consequences stay organized as records; others become distributed and effectively
+
+unrecoverable. SN1987A is a case in which several stayed organized and mutually cross-validating.
+
+
+
+Stated carefully, the metaphor says this: the present carries forward organized consequences from
+
+which earlier stages can be reconstructed, because the transformations were lawful and partially
+
+information-preserving. The universe does not keep books. The universe is the current page, written
+
+by the previous page, with the previous page gone.
+
+
+
+E.5 Co-presence: What Is Entailed and What Is Selected
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The claim that SN1987A demonstrates nonlocal temporal comparability divides into two claims, only
+
+one of which is contested.
+
+
+
+E.5.1 That There Was a Co-present Earth-Stage Is Entailed, Not Evidenced
+
+
+
+If the collapse was generated at all, the stage it belonged to was generated — and generation is not
+
+selective about where it happens. Our region was in that stage. Denying this would require the LMC’s
+
+collapse to have been real while our own concurrent existence was somehow in abeyance, which is
+
+incoherent rather than merely unsupported.
+
+
+
+The concurrency claim has specific content. Earth had existed for roughly 4.54 billion years by
+
+then; the progenitor, Sanduleak −69° 202, was a massive star whose whole lifetime spanned only on
+
+the order of ten million years, so it was born, lived, and died entirely within Earth’s existing
 
 lifetime. The co-present Earth-stage was an Earth with oceans, an atmosphere, a biosphere, and
 
@@ -233,129 +371,3 @@ Appendix QA. Frame-Relative Forms in the Ring Model
 ----------------------------------------------------------------------------------------------------
 
 
-
-Frame coordinates: frame A uses (x, y) = (b−a, c−a); frame B uses (u, v) = (a−b, c−b); frame C uses
-
-(p, q) = (a−c, b−c).
-
-
-
-Invariant operator   | Frame A form        | Frame B form        | Frame C form
-
----------------------+---------------------+---------------------+--------------------
-
-P_{AB}(r): b − a = r | x = r               | u = −r              | q − p = r
-
-P_{AC}(r): c − a = r | y = r               | v − u = r           | p = −r
-
-P_{BC}(r): c − b = r | y − x = r           | v = r               | q = −r
-
-S_A (shift A by +1)  | (x, y) → (x−1, y−1) | u → u+1             | p → p+1
-
-S_B (shift B by +1)  | x → x+1             | (u, v) → (u−1, v−1) | q → q+1
-
-S_C (shift C by +1)  | y → y+1             | v → v+1             | (p, q) → (p−1, q−1)
-
-
-
-Table QA.1. Frame-relative forms of the invariant operators used in the model. Each row is a single
-
-invariant operator; the three entries are its conjugates under the frame changes of §6.2.
-
-
-
-Frame changes: V_{A→B}|x, y⟩ = |−x, y−x⟩; V_{B→C}|u, v⟩ = |u−v, −v⟩; V_{A→C}|x, y⟩ = |−y, x−y⟩; and
-
-V_{B→A} = V_{A→B}^{−1} maps |u, v⟩ to |−u, v−u⟩.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix QB. Verification Script and Output
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The following Python script builds the model of Part VII in the kinematical space, constructs the
-
-reduction maps for all three frames, and performs the checks of Table 1. Each frame reduction is
-
-represented by its inverse embedding J_F = R_F^{−1}, so that R_F = J_F† on H_{phys}. Items 1–8
-
-concern the discrete-stage model, item 9 the continuous-time model of §9, item 10 generic-parameter
-
-non-injectivity (§8.3), item 11 strong non-supervenience (Proposition 4.12), item 12 the two
-
-constructions of Proposition 11.4 for the history-dependent law of Example 11.3, item 13 the forward
-
-representation of future conditioning (Proposition 11.1), item 14 realized-history consistency for
-
-causally local instruments (Theorem 13.4) and consistency of the laws on nested order ideals
-
-(Proposition 13.7), item 15 the equal-ensemble, different-history example (Proposition 13.2), item
-
-16 the imperfect clocks of Proposition 14.2, with the clock probabilities computed exactly from the
-
-32-site propagator and compared with the infinite-lattice Bessel expressions, item 17 the three-
-
-region test of Theorem 13.9 and Example 13.10, and item 18 the same test with a Gaussian field
-
-collapse at C (Proposition 13.12, Corollary 13.14).
-
-
-
-Reproducibility. The script requires Python 3 with NumPy and SciPy; the output below was produced
-
-with Python 3.13.16, NumPy 2.5.3, and SciPy 1.18.1. Random numbers come from NumPy’s default
-
-generator, with seed 7 for the initial state and for the present state used in item 11, seeds
-
-1000–1199 for the 200 trajectories of item 9, and seed 2026 for the random instruments, initial
-
-state, and density operator of items 14 and 15. Parameters: N = 5, λ = 0.6, s = 0.8 (s = 0 and J = 0
-
-in items 6 and 12b), pair weights (1/2, 1/4, 1/4) for the second instrument of item 12, J = 0.7,
-
-g = 0.9, τ = 0.5, Λ = 1.2, T = 5, with ħ = 1. Item 14 uses six qubits and eight random two-outcome
-
-instruments arranged as a three-layer brickwork of nearest-neighbor slots; item 16 uses a ring of 32
-
-clock sites with θ = 0.9; item 17 uses two oscillator modes in the vacuum, φ(f_A) = q_1,
-
-φ(f_C) = p_1 + q_2, φ(f_B) = p_2, with λ_A = 0.9, λ_C = 0.8, λ_B = 0.7, kick α = 1.5, and Fock
-
-cutoffs of 40 and 50 quanta per mode; item 18 uses the same realization with σ = 0.6, hit
-
-probabilities 1 and 0.4, cutoff 40, and the outcome integral evaluated on a grid of step 0.02 over
-
-[−10, 10]. Particles are indexed 0, 1, 2 for A, B, C, and an event (i, j, d) in the output is a
-
-flash on the pair (i, j) centered at separation d. Analytical results are proved in the text; the
-
-script checks them numerically to double-precision tolerance.
-
-
-
-# Numerical checks for the Z_N three-particle QRF model with
-
-# flash-type stochastic collapse (companion to Parts V–X of
-
-# "Cosmic-Time Generative Presentism").
-
-import itertools
-
-import numpy as np
-
-from scipy.linalg import expm
-
-
-
-N = 5                      # sites on the ring Z_N
-
-lam = 0.6                  # hit probability per stage
-
-s = 0.8                    # flash width (in lattice units)
-
-Jhop, g, tau = 0.7, 0.9, 0.5

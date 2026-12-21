@@ -1,6 +1,120 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 11 of 74 (1,791 words)
+Part 11 of 74 (1,796 words)
+
+“at-at” theory, on which motion “consists merely in the occupation of different places at different
+
+times” (Russell 1903, §447), so that there is no state of motion at an instant, only positions
+
+distributed over times. On a block universe that reply is complete, since the other times exist and
+
+the body is at its other places at them. Under CTGP it cannot be complete. Earlier stages have
+
+ceased to exist and later ones have not yet been generated, so if motion consisted only in positions
+
+at other times, nothing would be moving now, and nothing would ever have been moving at any present.
+
+
+
+CTGP’s answer is contained in its definition of a state (§5.1): a state is a system’s configuration
+
+together with how it is changing at that time. How fast and in which direction a body is moving is
+
+therefore part of its present state, not a summary of where it is at other times; that there are
+
+such states of motion has been defended on independent grounds (Tooley 1988; Bigelow and Pargetter
+
+1989). Physics already treats motion in this way. The state of a classical particle is a point
+
+(x, p) of phase space, in which momentum is an independent variable alongside position, and the laws
+
+relate the two through the generation of later states:
+
+
+
+        dx/dt = ∂H/∂p,    dp/dt = −∂H/∂x.
+
+
+
+The first equation does not define momentum in terms of positions at other times. It is a law,
+
+connecting the momentum a particle has now with the change of position that generation produces.
+
+Field theories are alike. The state of the electromagnetic field on a stage consists of its electric
+
+and magnetic fields there, which fix, through Maxwell’s equations, how both are changing and in
+
+which direction the field’s energy flows. In general relativity the Cauchy data on Σ_σ include the
+
+extrinsic curvature K_{ij}, the rate of change of the spatial geometry (§8). In each case the
+
+present state fixes both where things are and how they are changing, and the laws generate the next
+
+state from both.
+
+
+
+Truths about motion and movement then divide by tense, as truths in general do:
+
+
+
+    (i) Motion now. “x is moving” is made true by the present state of x, through its momentum
+
+    relative to a reference frame, which is part of how x is changing now. It requires no stage but
+
+    the present.
+
+
+
+    (ii) Movement over a span. “x has moved from A to B” is made true by the present world’s past-
+
+    tensed properties: the world has been such that x was at A at one stage and at B at a later one
+
+    and, since the progression is gapless, such that x was at an intermediate place at every stage
+
+    between them (Proposition 17.39). These are the at-at facts. CTGP accepts every one of them,
+
+    grounded in the present world rather than in existing earlier times.
+
+
+
+    (iii) Arrival. “x will reach C” is not yet a fact. It is what the laws generate from the present
+
+    state of x: under deterministic dynamics the present state and the laws fix it, and under
+
+    stochastic laws it can remain open until it is generated (§10.1).
+
+
+
+Movement is accordingly a persisting system’s change of place across the gapless progression. The
+
+moving body is wholly present at each stage it occupies (§5.2), at one place at each and moving at
+
+each. It does not jump from place to place between stages, because there is nothing between stages
+
+to jump across: between any two stages there are others, and at each of them the body was somewhere.
+
+Its path is a continuous curve σ ↦ x(σ) whose points are not existing places-at-times but the places
+
+it was at successive presents, laid out together in M(σ) as the formal history of its movement
+
+(§6.1). The speed and direction of motion are relative to a reference frame, as relativity requires,
+
+and no local experiment singles out a state of absolute rest. Motion relative to the cosmological
+
+matter frame is nonetheless a definite fact, and a measurable one: the dipole in the cosmic
+
+microwave background records the Solar System’s motion relative to that frame at about 370 km/s
+
+(§12.4). It has no effect on local physics.
+
+
+
+Under Postulate 6, motion and movement are as described here within each branch domain. A system
+
+that is moving on a branching stage continues, in every successor domain, from the same place with
+
+the same momentum, and its movement can differ between domains only within the future light cones of
 
 the events at which the domains first differ (Proposition 17.29).
 
@@ -185,111 +299,3 @@ must be supplied at its timelike boundary at every stage. Such spacetimes are ex
 stronger requirement that each stage suffice for its successors, with no input from a boundary, a
 
 naked singularity, or a region beyond a Cauchy horizon. Once the ordering is given by regular
-
-cosmological time (Postulate 3), global hyperbolicity follows as a theorem (Theorem 17.4). Given
-
-these postulates, CTGP entails that physically realized spacetime is globally hyperbolic, and
-
-classifies Cauchy-horizon and closed-timelike-curve solutions as unrealized idealizations; it does
-
-not claim that global hyperbolicity follows from the bare concept of becoming. The entailment
-
-carries falsifiable content through what it excludes: a confirmed observation of closed timelike
-
-curves, or of any phenomenon requiring a Cauchy-horizon-crossing region to be physically realized,
-
-would refute the framework (§9.4.2; §13). Eternalism, by contrast, permits spacetimes containing
-
-closed timelike curves and laws that allow them. The two views therefore do not make the same claim
-
-about global hyperbolicity, even though both are consistent with the observations to date: CTGP
-
-takes a risk that eternalism does not, which is the same asymmetry that underlies the generability
-
-constraint (§12.2).
-
-
-
-Locating the present without the future. Cosmological time is defined on a spacetime (M, g), and the
-
-theorem that its level sets are future Cauchy surfaces concerns the whole manifold. It might
-
-therefore seem that CTGP needs the completed block to say which surface is present. It does not. By
-
-definition, τ(p) is the supremum of the lengths of past-directed causal curves from p, so its value
-
-at p depends only on the causal past J^−(p); the regularity conditions are likewise past-directed.
-
-Whether an event lies on Σ_σ is therefore fixed by its past alone, and no future region enters. What
-
-makes the lengths of those past curves well defined, although the past does not exist, is what
-
-grounds every past truth (§5.2): τ is itself a past-tensed magnitude of the present, fixed by the
-
-present’s having been preceded by causal histories of those lengths. Global statements about the
-
-full manifold belong to the mathematical representation of spacetime as it would be generated; they
-
-show that the construction is well behaved, and they do not ground which slice is present. Nor does
-
-locating later stages require anything past-tensed beyond a label. For an event q with τ(q) ≥ a,
-
-every past-inextendible causal curve from q meets S_a, and τ(q) = a + d(S_a, q), where d(S_a, q) is
-
-the supremum of the lengths of causal curves from S_a to q. Splitting each past-directed causal
-
-curve from q where it crosses S_a gives one inequality; joining a nearly maximal curve from S_a to q
-
-with nearly maximal past-directed curves from its starting point gives the other. The successor
-
-level sets are therefore the surfaces of constant maximal proper-time separation from the present
-
-level set, fixed by the geometry of its future domain of dependence. The past enters only through
-
-the value a, and since only the level sets are physical, that value is a labeling convention
-
-(Appendix A.3.1).
-
-
-
-Among such global statements is the event horizon of a black hole. General relativity defines it as
-
-the boundary of the causal past of future null infinity (Hawking and Ellis 1973; Wald 1984), so
-
-where it lies on a given slice depends on all that is generated after that slice. The event horizon
-
-therefore belongs to the mathematical representation of spacetime as it would be generated, not to
-
-what presently exists. The boundary a black hole presently has is characterized quasi-locally. The
-
-apparent horizon on Σ_σ, the boundary of the region of Σ_σ through which trapped surfaces pass, is
-
-fixed by the data on Σ_σ alone, and the trapping and dynamical horizons built from such surfaces
-
-carry the physics of black-hole growth, including the increase of horizon area and its balance
-
-against the energy flowing across the horizon, without reference to later stages (Hayward 1994;
-
-Ashtekar and Krishnan 2004). An apparent horizon depends on the slicing; under CTGP the slices are
-
-the level sets of cosmological time, and where these are smooth, the apparent horizon on Σ_σ is the
-
-black-hole boundary that exists when that stage is present.
-
-
-
-Clarification on process and representation. Neither Σ_σ nor the union M(σ) should be read as
-
-implying that reality consists of a sequence of discrete, ontologically fundamental temporal slices.
-
-Σ_σ is a mathematical representation of a physical reality in continuous temporal and generative
-
-progression, not something freestanding that reality simply “is.” The hypersurfaces function
-
-analogously to the instantaneous configurations used in classical mechanics or field theory: useful
-
-analytical cross-sections of a continuous process, not independently existing states stacked one
-
-against the next. Correspondingly, M(σ) = ⋃_{σ′<σ} Σ_{σ′} is a mathematical reconstruction of
-
-generated history and should not be interpreted as an ontological accumulation of independently

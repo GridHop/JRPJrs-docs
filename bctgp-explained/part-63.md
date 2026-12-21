@@ -1,6 +1,230 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 63 of 74 (1,793 words)
+Part 63 of 74 (1,796 words)
+
+    (Eds.), Directions in General Relativity, Vol. 2 (pp. 293–305). Cambridge University Press.
+
+
+
+Sorkin, R. D. (2003). Causal sets: Discrete gravity. In Lectures on Quantum Gravity (pp. 305–327).
+
+    Springer.
+
+
+
+Stein, H. (1991). On relativity theory and openness of the future. Philosophy of Science, 58(2),
+
+    147–167.
+
+
+
+Stoner, E. C., & Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous
+
+    alloys. Philosophical Transactions of the Royal Society A, 240(826), 599–642.
+
+
+
+Tegmark, M. (1997). On the dimensionality of spacetime. Classical and Quantum Gravity, 14, L69–L75.
+
+
+
+Tilloy, A., & Diósi, L. (2016). Sourcing semiclassical gravity from spontaneously localized quantum
+
+    matter. Physical Review D, 93, 024026.
+
+
+
+Tobar, G., Aspelmeyer, M., & Zych, M. (2026). Testing gravitationally-induced-entanglement with
+
+    massive particles and quantum clocks. arXiv:2611.08313.
+
+
+
+Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave
+
+    fields. Progress of Theoretical Physics, 1, 27–42.
+
+
+
+Tononi, G. (2008). Consciousness as integrated information: A provisional manifesto. Biological
+
+    Bulletin, 215, 216–242.
+
+
+
+Tooley, M. (1988). In defense of the existence of states of motion. Philosophical Topics, 16(1),
+
+    225–254.
+
+
+
+Tumulka, R. (2006). A relativistic version of the Ghirardi–Rimini–Weber model. Journal of
+
+    Statistical Physics, 125, 821–840.
+
+
+
+Vaidman, L. (1998). On schizophrenic experiences of the neutron or why we should believe in the
+
+    many-worlds interpretation of quantum theory. International Studies in the Philosophy of
+
+    Science, 12(3), 245–261.
+
+
+
+Vanrietvelde, A., Höhn, P. A., Giacomini, F., & Castro-Ruiz, E. (2020). A change of perspective:
+
+    switching quantum reference frames via a perspective-neutral framework. Quantum, 4, 225.
+
+
+
+Vilasini, V., & Renner, R. (2024). Fundamental limits for realising quantum processes in spacetime.
+
+    Physical Review Letters, 133, 080201.
+
+
+
+Wald, R. M. (1984). General Relativity. University of Chicago Press.
+
+
+
+Wald, R. M. (1994). Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics.
+
+    University of Chicago Press.
+
+
+
+Wallace, D. (2012). The Emergent Multiverse. Oxford University Press.
+
+
+
+Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in
+
+    Relativity, 17, 4.
+
+
+
+Wilson, A. (2020). The Nature of Contingency: Quantum Physics as Modal Realism. Oxford University
+
+    Press.
+
+
+
+Wiseman, H. M., & Milburn, G. J. (2010). Quantum Measurement and Control. Cambridge University
+
+    Press.
+
+
+
+Wootters, W. K., & Zurek, W. H. (1982). A single quantum cannot be cloned. Nature, 299, 802–803.
+
+
+
+Wu, J., & Weatherall, J. O. (forthcoming). Between a stone and a Hausdorff space. British Journal
+
+    for the Philosophy of Science. arXiv:2305.03871.
+
+
+
+XENON Collaboration. (2026). Challenging spontaneous quantum collapse with the XENONnT dark matter
+
+    detector. Physical Review Letters, 136, 120201.
+
+
+
+Zhu, H., Liu, J., Zhang, T., Luo, Q., Hu, Z., & Zhou, M. (2026). A high-contrast Bragg atom
+
+    interferometer for testing continuous spontaneous localization. arXiv:2605.26860.
+
+
+
+Zimmerman, D. W. (2011). Presentism and the space-time manifold. In C. Callender (Ed.), The Oxford
+
+    Handbook of Philosophy of Time (pp. 163–244). Oxford University Press.
+
+
+
+Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. Reviews of
+
+    Modern Physics, 75, 715–775.
+
+
+
+Zurek, W. H. (2009). Quantum Darwinism. Nature Physics, 5, 181–188.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Appendix A. ADM Dynamics and σ-Reparameterization (Derivations)
+
+----------------------------------------------------------------------------------------------------
+
+
+
+This appendix collects standard ADM equations and shows how CTGP's growth parameter σ can be used to
+
+reparameterize the dynamics. The presentation follows standard canonical GR notation and then adds
+
+CTGP's σ-change of variables.
+
+
+
+A.1 ADM Variables and Constraints
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        g_{μν} → (h_{ij}, N, N^i); K_{ij} = −(1/(2N))(∂_t h_{ij} − ∇_i N_j − ∇_j N_i)
+
+
+
+Hamiltonian constraint:
+
+
+
+        H = R^{(3)} + K² − K_{ij}K^{ij} − 16πG ρ = 0
+
+
+
+Momentum constraint:
+
+
+
+        H_i = ∇_j (K^j_i − δ^j_i K) − 8πG j_i = 0
+
+
+
+A.2 Dynamical Equations
+
+~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+        ∂_t h_{ij} = −2N K_{ij} + ∇_i N_j + ∇_j N_i
+
+
+
+        ∂_t K_{ij} = −∇_i ∇_j N + N( R^{(3)}_{ij} + K K_{ij} − 2K_{ik}K^k_j ) + (shift and matter terms)
+
+
+
+A.3 Cosmological Time and Its Relabelings
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The discussion in §6.7 establishes that the present hypersurfaces are future Cauchy surfaces whose
+
+induced data satisfy the ADM constraints and fix their successors under the Einstein equations. This
+
+appendix records the explicit form of the generation parameter in cosmological settings.
+
+
+
+In FLRW with a big-bang singularity, cosmological time is cosmic time: τ = t. A relabeling σ = F(t)
 
 with F′ > 0 converts time derivatives by ∂_σ = (1/F′) ∂_t; for the canonical choice F = identity,
 
@@ -249,125 +473,3 @@ bounces covered by §6.10.1. The underdetermination criticism is correct and is 
 precise form: the ontology is observationally equivalent to eternalism for fixed physics, and its
 
 empirical exposure is structural rather than observational (§12). The preferred-frame criticism is
-
-answered in its usual form, since cosmology already employs the same frame and CTGP predicts no
-
-local preferred-frame effects.
-
-
-
-The deep philosophical challenge that remains is whether a generative ontology is more than an
-
-interpretive preference. That question cannot be settled by formal argument or by measurement alone;
-
-it belongs to the broader debate over scientific realism, underdetermination, and inference to the
-
-best explanation. CTGP’s contribution is to make the debate concrete: to specify the present
-
-precisely, to show which physical realizations of it are consistent, and to identify the structural
-
-commitment through which the ontology remains exposed to evidence.
-
-
-
-Branching adds two vulnerabilities and inherits the rest. The first is that Postulate 6 is
-
-empirically idle: neither the alternative branch domains nor which successor continues each domain
-
-makes any difference to any record within any domain (Corollary 17.32; §12.6), so the branching
-
-thesis cannot be confirmed or refuted by observation at fixed physics and stands or falls on
-
-explanatory grounds, as the presentist thesis does. The second is that BCTGP’s expectations for
-
-records rest on the Weight Principle (§12.6), a norm connecting branch weight to credence that is
-
-adopted rather than derived; proportions of domains by count would contradict observed Born
-
-frequencies (Proposition 17.37). BCTGP inherits the exposure of the collapse-type generative law to
-
-experiment (§12.6) and the open coupling of gravity to collapse (§10.6). Its distinctive structural
-
-requirements, slice-wide branching on regular level sets of cosmological time and the sharing
-
-condition of Postulate 6(v), are stated for the instrument networks of Part IX but have no complete
-
-relativistic realization.
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Appendix D. CTGP and Conscious Experience
-
-----------------------------------------------------------------------------------------------------
-
-
-
-The relationship between CTGP's temporal ontology and the philosophy of mind is among the
-
-framework's most distinctive contributions. This appendix develops the connection systematically.
-
-
-
-Structural note on scope. CTGP operates at two analytically distinct levels that should be kept
-
-separate when evaluating the framework’s physics credentials. The core theory — comprising §§1–12,
-
-the σ formalism, ADM dynamics, cosmological foliation, and the empirical standing set out in §12 —
-
-is a standalone spacetime ontology that can be evaluated entirely on physics and philosophy-of-
-
-physics merits, independent of the consciousness discussion. Appendix D extends CTGP’s temporal
-
-ontology into the domain of mind and experience. This extension is motivated by the core theory —
-
-the present-edge structure of M(σ) provides a natural locus for qualia — but it is not a
-
-prerequisite for accepting the core framework. Readers primarily interested in the physics case may
-
-treat Appendix D as an optional philosophical appendix. Its conclusions do not feed back into the
-
-formal theorems of §17 or the empirical analysis of §§11–12. The physically instantiated criterion
-
-(§D.4) and the mapping problem (§§D.5–D.6) are philosophical elaborations, not physical postulates
-
-of the core theory. The discussion of conscious temporal experience throughout this appendix is
-
-intended as phenomenological motivation for the CTGP framework rather than as empirical evidence for
-
-it. This scope restriction applies to the qualia material collected here and not to the explanatory
-
-arguments of the main text. In particular, the explanatory challenge to the block universe in §2.2
-
-and the convergence of the thermodynamic, causal, cosmological, and memory-formation arrows in §3.4
-
-are main-body arguments from explanatory economy, not claims about phenomenal consciousness, and
-
-they stand or fall independently of anything in this appendix.
-
-
-
-D.1 Qualia Ontology: Locus on Σσ
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP locates qualia — the intrinsic, subjective character of experience — on the present
-
-hypersurface Σ_σ. The claim is not that qualia are identical to physical processes on Σ_σ (that
-
-would presuppose a solution to the hard problem that CTGP does not claim to provide), but that
-
-qualia are intrinsic to ongoing, physically instantiated processes at the present edge. The
-
-localization is conditional in the sense of §15.4: it concerns experiences insofar as they are
-
-physically instantiated, as all known biological experiences are, and it neither presupposes nor
-
-rules out nonphysical forms of consciousness. The key ontological theses are:
-
-
-
-• Qualia are features of the present moment Σ_σ. They exist only as properties of processes that are

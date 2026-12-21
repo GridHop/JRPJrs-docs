@@ -1,6 +1,140 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 02 of 67 (1,789 words)
+Part 02 of 67 (1,788 words)
+
+formulation of general relativity, global hyperbolicity where applicable, cosmological proper time,
+
+relativistic causal structure, conservation laws, and the observed matter-frame and CMB structure.
+
+Layer 2 is CTGP’s ontological interpretation of that physics, which is the framework’s distinctive
+
+philosophical claim: only the current generative state exists; each earlier state existed when it
+
+was present and does not persist, though its causal consequences persist within the present state;
+
+and the future is genuinely ungenerated. Layer 3 comprises physical hypotheses about how the
+
+generation parameter is realized in the continuum: the form of the generation law, any coupling it
+
+has to matter, and any observable consequences. Layer 1 is not at issue. Layer 2 is argued on
+
+grounds of explanatory economy and carries one structural empirical commitment, that physical law be
+
+generable from the present. Layer 3 is where physical hypotheses can fail, and §11 shows that one
+
+natural family of them does. An objection to a Layer 3 hypothesis leaves Layers 1 and 2 untouched,
+
+and an objection to the ontological reading of Layer 2 leaves the established physics of Layer 1
+
+untouched.
+
+
+
+The preprint is organized in ten parts. Part I (Interpretive Framework, §§1–5) sets out the
+
+philosophical case: the motivation, the position of CTGP among presentism, eternalism, and the
+
+growing block, the phenomenological constraint, the comparison with block-universe and growing-block
+
+models, and the five core postulates, together with what they imply for past-tensed properties,
+
+which cannot be copied, and for motion and movement. Part II (Formal Framework, §§6–10) develops the
+
+mathematics: the generative present as the level sets of cosmological time, the generation parameter
+
+and its admissible forms, general relativity as initial-value generation, the ADM decomposition, the
+
+action principle and cosmological foliation, and compatibility with quantum theory and with a pre-
+
+geometric ontology. Part III (Physical Realization and Empirical Standing, §§11–12) determines which
+
+generation laws are dynamically admissible and states precisely what observation can and cannot
+
+establish about the ontology. Part IV (Evaluation, §§13–17) addresses objections, treats
+
+cosmological observables as causal records, situates CTGP relative to causal set theory and growing-
+
+block models, and collects the formal results. Parts V–X (§§Q1–Q19) develop quantum reference frames
+
+and single-outcome dynamics for the framework: the problem (Part V), the general formalism
+
+(Part VI), a concrete model (Part VII), what CTGP adds beyond QRF covariance (Part VIII), a
+
+compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity
+
+(Part IX), and the scope of the results and open problems (Part X). Appendices A–E contain ADM
+
+derivations, causal-structure theorems, a vulnerability assessment, the extension of CTGP to
+
+conscious experience, and a worked example (Supernova 1987A); Appendices QA–QC contain frame-
+
+relative forms and verification scripts for Parts V–X.
+
+
+
+Numbering convention. Section, result, equation, table, and appendix numbers in Parts V–X carry the
+
+prefix Q in headings, captions, and references to them from elsewhere, for example §Q4.1 or
+
+Proposition Q13.16. Within Parts V–X the prefix is omitted, so that an unprefixed number there
+
+refers to Parts V–X, and references from Parts V–X to Parts I–IV are marked “Parts I–IV.”
+
+
+
+Readers primarily interested in the physics case may proceed directly to §6, §9, §11, and §12, and
+
+readers interested in the quantum framework may begin with the overview of Parts V–X. The discussion
+
+of conscious experience is confined to Appendix D and is not presupposed by any argument in the main
+
+text.
+
+
+
+====================================================================================================
+
+PART I. Interpretive Framework
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+1. Introduction
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP begins from two distinct sources of friction. The first is the well-known tension between (i)
+
+the mathematical convenience of four-dimensional spacetime descriptions and (ii) the phenomenology
+
+of temporal passage and the asymmetry between past and future. The second, and less often
+
+foregrounded, is the explanatory gap between block universe ontology and the very existence of
+
+dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
+
+how or why any part of that structure would constitute or generate the felt succession of 'nows'
+
+that characterizes conscious experience.
+
+
+
+CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
+
+‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
+
+generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
+
+lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
+
+hypersurface descriptions in the emergent-geometric limit. More precisely, minimal generative laws
+
+govern the continuous propagation of the present boundary Σ_σ along the generation flow vector n^μ,
 
 while effective low-energy laws (GR, QFT) govern the detailed dynamics realized upon generated
 
@@ -203,121 +337,3 @@ it is one.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
-The block universe faces a philosophical challenge that is not merely intuitive but structural. In a
-
-four-dimensional block in which nothing comes into being, every event — including every purported
-
-moment of 'experiencing the present' — is simply a fixed point in the manifold. The block does not
-
-change or generate; it simply is. The verbs standardly used to describe temporal experience —
-
-'moving through,' 'arriving at,' 'leaving behind,' 'anticipating' — all presuppose change occurring
-
-over time. The block universe accepts change only as variation of properties from one time to
-
-another; what it denies at the ontological level is objective becoming: nothing comes into
-
-existence, and no moment is the one now occurring.
-
-
-
-One standard response is the worldline perspective: from any point along a worldline, past events
-
-are causally connected and future events are not yet accessible. This gives a local asymmetry, but
-
-it is a descriptive asymmetry, not an ontological one. The worldline runs through a pre-existing
-
-structure; nothing is generated. The worldline perspective provides an account of why an observer
-
-would represent things as temporally ordered, but it supplies nothing for the felt succession of
-
-'nows' to be an experience of: in the block, no succession actually occurs. Why there is subjective
-
-experience at all is a separate question, which neither the block universe nor CTGP answers (§15.4;
-
-Appendix D). CTGP's claim is narrower: it supplies an ontological correlate of experienced passage,
-
-namely succession that actually occurs, which the block lacks.
-
-
-
-The point can be stated without assuming its conclusion. A complete description of a succession is
-
-not necessarily a succession that is actually occurring. A four-dimensional block can contain every
-
-state of a process and every relation among those states — that B follows A, that the organism at B
-
-remembers A — and the eternalist rightly holds that this is what a temporally extended process is,
-
-with no moving spotlight required. CTGP concedes all of that. What it disputes is that temporal
-
-relations, however complete, amount to temporal becoming: a score is not a performance, and a
-
-trajectory drawn on a spacetime diagram does not move through the diagram. CTGP therefore treats
-
-succession as a primitive feature of reality rather than as a relation within a completed structure.
-
-The present state is generated from its causal predecessor; the predecessor ceases to be the present
-
-state; the successor does not yet exist. The disagreement is thus precise: whether a complete
-
-temporal structure suffices for becoming, or whether becoming is an additional ontological feature
-
-that the ontology must itself contain.
-
-
-
-CTGP does not derive why generation occurs, and no ontology of time derives its own starting point:
-
-the block view takes a complete four-dimensional whole without becoming as given, just as CTGP takes
-
-generation as given. Causes explain which states generation produces, tracing back to the early
-
-universe, but every causal explanation already relies on states coming about from earlier ones, so
-
-causes cannot explain why there is becoming at all; and deriving becoming from something that does
-
-not become would only make that something the primitive instead. What CTGP owes is not a derivation
-
-but a showing that its primitive does work, and it does: generation gives the causal, record-
-
-forming, and experiential arrows of time one source, gives experienced passage something real to
-
-track, excludes closed timelike curves, grounds an open future, and exposes the ontology to
-
-refutation through its requirement that the laws be generable from the present state.
-
-
-
-CTGP takes this challenge as a positive constraint on ontology: an adequate ontology of time must
-
-not merely describe the temporal ordering of events but must contain genuine temporal becoming if
-
-experienced passage is to track something real. The generative presentist structure of CTGP is its
-
-response.
-
-
-
-2.3 What CTGP Adds to Prior Becoming-Theories
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Existing theories of becoming in the literature — notably Ellis and Rothman's 'crystallizing block
-
-universe' (Ellis & Rothman 2010), together with the presentist appeals to cosmic time defended by
-
-Craig (Craig 2001) and Zimmerman (Zimmerman 2011) — establish the basic architecture but leave open
-
-several questions that CTGP addresses explicitly. First, they do not provide a physically grounded
-
-growth parameter defined without coordinates for realistic, inhomogeneous spacetimes: cosmic-time
-
-presentists usually take the present from the homogeneous slices of idealized Friedmann models or
-
-from the rest frame of the cosmic background radiation. CTGP identifies the growth parameter with
-
-cosmological time, a geometric invariant fixed by the causal and metric structure of the spacetime

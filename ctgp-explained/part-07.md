@@ -1,6 +1,142 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 07 of 67 (1,791 words)
+Part 07 of 67 (1,795 words)
+
+changing what was the case. Definition 17.20 makes this exact. For σ′ < σ < σ″ and every non-tensed
+
+proposition φ,
+
+
+
+        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ″} instantiates Had(σ′, φ),
+
+
+
+since by Definition 17.20(b) each side holds exactly when W_{σ′} ⊨ φ. A property once acquired is
+
+retained unchanged at every later stage; none is lost, none becomes inaccurate, and the profile only
+
+grows. Being degraded, erased, copied, or made inaccurate is therefore one impossibility with one
+
+reason. It sets the profile apart from everything else that bears on what was the case. Every record
+
+degrades (§14.6). Information that is conserved is conserved in configurations, which can become
+
+effectively unrecoverable (§5.2.2), and even when the laws are unitary and invertible, the present
+
+physical state does not fix which events occurred (Proposition Q4.12). Laws and conserved quantities
+
+do not degrade either, but they are not about what was the case. Among everything that bears on what
+
+was the case, the Lucretian profile alone cannot degrade.
+
+
+
+What degrades is evidence. Since the past does not exist, knowing what was the case is not access to
+
+anything; it is inference from present records, which are evidence rather than grounds. The profile
+
+itself, although it exists, cannot be observed: it is known only through what records indicate it
+
+makes true. As records degrade, what can be known about what was the case shrinks, while what was
+
+the case does not change.
+
+
+
+5.2.2 Conservation, Organization, and Recoverability
+
+
+
+CTGP distinguishes four separate concepts that are often conflated:
+
+
+
+    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
+
+    through lawful temporal and generative progression. In general relativity this continuity is
+
+    underwritten by local conservation laws, ∇_μ T^{μν} = 0; global conserved quantities follow, by
+
+    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
+
+    that physical existence disappears when a state ceases to be present.
+
+
+
+    (ii) Conservation of information. Information may persist in transformed or distributed forms
+
+    even when no localized or practically recoverable record remains. Questions regarding the
+
+    ultimate conservation of information depend upon the relevant physical domain and remain
+
+    distinct from questions of record formation.
+
+
+
+    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
+
+    correlations may cease to exist even while the physical constituents involved continue in
+
+    transformed states. CTGP identifies the loss of present existence with the cessation of the
+
+    earlier state itself, which may or may not involve a change in its specific organization, not
+
+    with any lapse in physical reality.
+
+
+
+    (iv) Recoverability of knowledge. The existence of physical consequences does not imply that
+
+    those consequences remain sufficient to reconstruct prior states. Ontological persistence and
+
+    epistemic accessibility are distinct. Something may continue to exist in transformed or
+
+    distributed form while becoming effectively unrecoverable as a coherent record.
+
+
+
+Accordingly, CTGP’s claim that earlier states no longer exist does not mean that physical reality
+
+vanishes and is recreated from one state to the next. Generation is gapless: reality never lapses,
+
+and each present state arises from immediately preceding states through lawful temporal and
+
+generative progression (§5.4). Gapless does not require every physical quantity to change smoothly;
+
+abrupt changes, including quantum jumps in models that contain them, are compatible with gapless
+
+generation. What ceases to exist is the earlier state itself, not necessarily the physical
+
+constituents or systems that were in that state; whether those persist depends on their own
+
+conditions of persistence.
+
+
+
+CTGP distinguishes a state from what it is a state of. An earlier state, as the state at its stage,
+
+ceases to exist, even when successive stages produce a qualitatively identical state; the system
+
+whose state it was persists for as long as its conditions of persistence are satisfied, that is,
+
+unless it has undergone its end. Whether and how a system can end is fixed by the kind of system it
+
+is, not by the cosmological foliation, which settles only which configurations are co-present and
+
+how stages are ordered: an organism, a hurricane, and a field have different conditions of
+
+persistence, and a system incapable of ending has no termination condition. Changes in composition,
+
+organization, or other properties therefore need not end the system that undergoes them; the
+
+cessation of an earlier state is not the cessation of what it was a state of.
+
+
+
+A state is not a part of the system whose state it is. A persisting system has no earlier temporal
+
+parts that drop away as generation proceeds, since a part must exist to be a part and nothing at an
 
 earlier stage exists; the cessation of an earlier state therefore removes no part of anything. A
 
@@ -149,131 +285,3 @@ supervenes on that configuration. If truths about the past supervened on present
 perfect duplicate would truly have done everything the original did: it would truly have been born
 
 when the original was born and have witnessed what the original witnessed. Non-supervenience blocks
-
-that conclusion. The duplicate’s configuration can match the original’s in every categorical respect
-
-while the present world’s past-tensed properties concerning the two differ, since the world has been
-
-such that one of them was produced by the copying and the other was not. The cost acknowledged in
-
-§5.2.1 is therefore also what keeps duplication from manufacturing pasts.
-
-
-
-Three distinctions keep the claim exact. First, a copied record is a genuine record, but of the
-
-original’s past. A duplicate of a diary, or of the memory-bearing structure of a brain, carries
-
-accurate information about what happened to the original and none about anything the duplicate did,
-
-since the duplicate has no such past for it to be about. Second, two things can each have the same
-
-kind of past-tensed property. Two stones can each have been in a river at the same stage, but only
-
-by each having actually been there: these are two instances of one kind of past-tensed truth, each
-
-acquired through generation, not one property reproduced in a second bearer. Third, the result is
-
-not the quantum no-cloning theorem (Wootters and Zurek 1982), which forbids any device from copying
-
-an arbitrary unknown quantum state, a present physical state. Past-tensed properties cannot be
-
-copied even when the present configuration of a classical system is known exactly and copied
-
-exactly: the impossibility lies in what such a property is, not in any limit on copying techniques.
-
-
-
-Nor can the profile of the universe as a whole be copied. The universe is everything that exists, so
-
-there is no second universe for a copy to belong to: anything assembled to match it would be
-
-assembled within it, as a part of the universe whose profile then includes the assembling.
-
-
-
-5.3 Postulate 5 and the Generative Minimality Principle
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
-
-laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
-
-of levels of description: the primitive generative ordering is fundamental; causal ordering is a
-
-fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
-
-are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
-
-Within the emergent geometric regime, the generative ordering is represented by cosmological time
-
-and adds no dynamics to general relativity, which is used without modification; the “σ-generation
-
-law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
-
-of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
-
-effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
-
-energy field behavior — emerge progressively as physical conditions permit their stable realization.
-
-CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
-
-governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
-
-as a continuum approximation.
-
-
-
-Together these postulates define a model in which spacetime is not a static four-dimensional block
-
-but a dynamically generated causal structure whose present boundary advances through cosmological
-
-time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
-
-structure required for the existence of physical succession is the primitive generative ordering
-
-that σ indexes, together with its causal relations and the minimal generative laws that connect its
-
-stages. In the emergent geometric regime, the σ field and its constraint equations represent this
-
-ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
-
-physical laws are effective or emergent within this hierarchy.
-
-
-
-5.4 Continuous Causal Becoming and Conservation
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
-
-disappearing independently. Rather, each present state emerges from immediately preceding states in
-
-unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
-
-of physical becoming, in which later states arise from prior states and inherit their consequences
-
-through lawful causal continuity.
-
-
-
-Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
-
-replacement but the gapless temporal and generative progression of physical reality itself.
-
-Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
-
-becomes what it next is, in accordance with physical law.
-
-
-
-The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
-
-universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation

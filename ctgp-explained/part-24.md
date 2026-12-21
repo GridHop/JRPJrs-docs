@@ -1,6 +1,124 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 24 of 67 (1,793 words)
+Part 24 of 67 (1,788 words)
+
+records embedded in successive present states provides a precise mechanism for how what was the case
+
+remains knowable from the present, although the past is not, and never was, an independently
+
+existing spacetime region. Together these components provide a framework in which temporal passage,
+
+causal structure, and cosmic expansion are treated as aspects of a single underlying generative
+
+process rather than as separate explananda requiring separate theoretical treatments.
+
+
+
+CTGP is compatible with all of these, and explicitly incorporates their formal resources where
+
+appropriate. Its distinctive contribution, however, is something none of them provides: most quantum
+
+gravity growth models describe the growth of causal relations — the addition of ordered pairs of
+
+events, the extension of the causal partial order. CTGP adds to this an account of where experience
+
+occurs. The present hypersurface Σ_σ is not merely the most recently added stratum of a growing
+
+causal structure: within CTGP, the currently generated physical state is the ontological locus of
+
+physically instantiated conscious experience. Known biological experiences depend on physical
+
+processes, including the neural mechanisms responsible for sensation, internally generated imagery,
+
+cognition, and awareness. Dreams and mental imagery do not require ongoing external sensory
+
+stimulation, but they nevertheless involve physical neural activity. Insofar as qualia are
+
+physically instantiated, their occurrence belongs to the physical reality that exists at the
+
+corresponding generative stage, so the experiences occurring now belong to the currently generated
+
+state. Earlier conscious experiences genuinely occurred when their respective stages were present,
+
+but those earlier experiential states no longer exist as currently occurring experiences. The
+
+systems that underwent them may still exist, since a system can persist while its earlier states do
+
+not (§5.2.2), and present conscious systems may bear physical records and other consequences of
+
+earlier experiences without those earlier experiences themselves remaining instantiated. The past is
+
+therefore what actually occurred during earlier stages, not a collection of experiences that must
+
+still exist for their occurrence to remain true, and that an experience occurred does not depend on
+
+whether any record of it survives (§5.2.1). This conclusion follows conditionally from CTGP's
+
+temporal ontology together with the physical instantiation of the experiences concerned. It does not
+
+depend on settling whether nonphysical forms of consciousness are possible, and it does not by
+
+itself establish that every possible experience is physical. This connects physics and phenomenology
+
+in a way that causal set theory, temporal naturalism, and process cosmology do not attempt: those
+
+frameworks describe how causal structure grows, while CTGP also specifies where, within that
+
+structure, physically instantiated experience occurs. It does not explain why physically
+
+instantiated becoming is accompanied by experience at all; Appendix D states plainly that the
+
+framework solves neither the hard problem nor the mapping problem, and the core ontology does not
+
+depend on it.
+
+
+
+The connection between the growth edge and the experiential edge is not a separate postulate layered
+
+onto the physics but a consequence of what the growth edge is. In CTGP, the present hypersurface Σ_σ
+
+is distinguished from all past hypersurfaces by a single structural fact: it is the only stratum at
+
+which causal dynamics are actively instantiated rather than recorded. Past hypersurfaces are
+
+represented within M(σ) as completed causal structure — fixed, encoded, no longer undergoing lawful
+
+change. Σ_σ alone is where the dynamical equations are being applied, where fields are being
+
+propagated, where the Cauchy problem is being solved. If qualia require anything at all, they
+
+require a physical process that is occurring, not one that has occurred. The experiential edge
+
+coincides with the growth edge not because CTGP stipulates it but because only the growth edge
+
+satisfies the necessary condition of being an active, non-completed physical process. Past slices,
+
+which no longer exist and appear only in the formal representation M(σ), are inert with respect to
+
+ongoing dynamics; Σ_σ is not. The localization of experience at the present edge is therefore not an
+
+additional postulate but a consequence of applying the Representation–Instantiation Distinction
+
+(§D.4) to the temporal structure of M(σ) itself: past hypersurfaces represent completed structure,
+
+while the physical configuration on the present hypersurface instantiates ongoing becoming.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+16. Conclusion
+
+----------------------------------------------------------------------------------------------------
+
+
+
+CTGP articulates a generative presentist ontology: earlier stages persist only through their
+
+consequences and records, M(σ) is the formal representation of the present’s past-tensed profile
+
+rather than an accumulating region, and the physical configuration instantiated on the present
 
 hypersurface Σ_σ is the whole of what exists. Put simply, an earlier state of the universe, State A,
 
@@ -187,119 +305,3 @@ initial data (h_{ij}, K_{ij}, matter data) that satisfy the Hamiltonian and mome
 are of sufficient regularity (smooth data, or data of the finite Sobolev regularity required by the
 
 local existence theorems), and let the matter fields obey equations for which the coupled
-
-Einstein–matter system has a well-posed Cauchy problem, as minimally coupled scalar and Maxwell
-
-fields do. Then the Einstein–matter equations determine a development of the data in a neighborhood
-
-of Σ, unique up to diffeomorphism, and a maximal globally hyperbolic development in which Σ is a
-
-Cauchy surface, unique up to isometry (Choquet-Bruhat and Geroch 1969). Where τ is differentiable
-
-and its maximizing geodesics form a single-valued congruence, the level sets Σ_σ are smooth
-
-spacelike hypersurfaces and the proposition applies to them directly. A level set with corners
-
-(§6.1) does not satisfy the smoothness hypothesis, and the proposition does not apply to it as it
-
-stands. The development can still be computed in a smooth foliation (§8), but the stronger statement
-
-that the data on a cornered level set by themselves determine its future domain of dependence would
-
-require an initial-value formulation for nonsmooth hypersurfaces, which is not established here. The
-
-temporal ordering implicit in this initial-value structure is inherited from the causal structure of
-
-spacetime itself.
-
-
-
-Corollary 17.3 (No future boundary dependence). The development depends on initial data and
-
-dynamical equations, not on boundary conditions at σ′ > σ. CTGP interprets this as supporting non-
-
-teleological generation: the future is not consulted.
-
-
-
-Theorem 17.4 (Cosmological time; Andersson, Galloway, and Howard 1998). Let τ(p) = sup{L(γ) : γ a
-
-past-directed causal curve from p}, and suppose τ is regular: finite everywhere and tending to zero
-
-along every past-inextendible causal curve. Then (i) the spacetime is globally hyperbolic; (ii) τ is
-
-a time function, continuous and strictly increasing along every future-directed causal curve; (iii)
-
-every nonempty level set of τ is a future Cauchy surface, though not necessarily a Cauchy surface
-
-(their Corollary 2.6); (iv) τ is locally Lipschitz; and (v) every event p lies on a timelike
-
-geodesic from the initial singularity whose length equals τ(p). Wherever τ is differentiable, −∇^μτ
-
-is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ντ = −1.
-
-
-
-Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
-
-nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
-
-causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
-
-singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
-
-On the geometric side, generation needs only the future Cauchy property; that the data on a level
-
-set fix their successors is the separate dynamical requirement of generability (§12.2).
-
-
-
-Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
-
-then σ = F(τ), with F smooth and F′ > 0, is a time function whose level sets are future Cauchy
-
-surfaces, and ∇_μσ is timelike wherever τ is differentiable. (2) Matter alignment: in FLRW, τ is
-
-cosmic time and the level sets of σ are orthogonal to the comoving matter congruence; beyond FLRW,
-
-alignment holds with the free fall of pressureless matter in single-stream regions at linear order.
-
-(3) Monotonicity: σ is strictly increasing along every future-directed causal curve, independently
-
-of energy conditions.
-
-
-
-Proposition 17.6 (Matter-constrained foliation expansion). Let u^μ be the timelike congruence
-
-aligned with the cosmological matter flow, and let θ = ∇_μu^μ denote its expansion scalar. In
-
-globally hyperbolic, irrotational cosmological spacetimes satisfying the Einstein equations, the
-
-change of θ along the flow is governed by the Raychaudhuri equation:
-
-dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} + ω_{μν}ω^{μν} − R_{μν}u^μu^ν + ∇_μa^μ. In the irrotational,
-
-geodesic cosmological limit this reduces to dθ/dτ = −(1/3)θ² − σ_{μν}σ^{μν} − R_{μν}u^μu^ν. Under
-
-standard energy conditions, the matter content constrains the sign and rate of change of θ, and
-
-hence constrains the geometric extension of the CTGP foliation. The expansion scalar θ = d(ln √h)/dτ
-
-provides the physically grounded local measure of how the present hypersurface is extending relative
-
-to neighboring hypersurfaces in the generated sequence.
-
-
-
-Proposition 17.7 (Variational Derivation of the Norm Condition). The norm condition
-
-∇_μσ ∇^μσ = −f(σ) is not an independent postulate. The derivation treats σ as a smooth field and
-
-therefore applies on open regions where τ is sufficiently smooth and the other fields satisfy the
-
-regularity assumptions required for the classical variational calculation. Extending it across
-
-nonsmooth regions, including corners of cosmological-time level sets, would require an appropriate
-
-weak formulation, which is not attempted here. Independently of the action, τ is locally Lipschitz

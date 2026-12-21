@@ -1,6 +1,108 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 47 of 67 (1,786 words)
+Part 47 of 67 (1,788 words)
+
+    completion-time rule, with the same proofs.
+
+
+
+    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support
+
+    lies in the region T ≤ T(x) + τ, which has already been generated, and φ(h_x) is a function of
+
+    the Cauchy data of the field on the level set T = T(x) + τ within the compact set in which that
+
+    level set meets the causal future of O_x.
+
+
+
+    (d) *Varying half-widths.* If the half-width varied from center to center, the two rules would
+
+    order some configurations differently. Lemma 13.26(b), which concerns translates of a single
+
+    region, would then apply to neither rule, and part (b) of Proposition 13.28 would need a
+
+    separate proof for whichever rule was used.
+
+
+
+Proof. (a) T(x) + τ < T(x′) + τ exactly when T(x) < T(x′), so the two rules apply the same
+
+instruments in the same order. (b) This follows from (a). (c) Every point of O_x has T ≤ T(x) + τ.
+
+Let Σ be the level set T = T(x) + τ. Since T increases strictly along future-directed causal curves,
+
+a point of Σ in the causal past of O_x lies in O_x. The solution Eh_x vanishes outside the union of
+
+the causal past and the causal future of O_x, so on Σ it vanishes outside the intersection of Σ with
+
+the causal future of O_x, which is compact because Σ is a Cauchy surface and O_x is compact. The
+
+formula for φ(h_x) in the proof of Proposition 13.28(d) then involves only the Cauchy data in that
+
+set. (d) With half-widths τ_x that depend on the center, the order of the values T(x) + τ_x differs
+
+in general from the order of the values T(x). □
+
+
+
+Completion-time ordering thus changes when, in the generative succession, each collapse is applied,
+
+and it changes no probability. It removes the feature that a collapse is applied before part of its
+
+region has been generated. It does not supply a mechanism: the collapse is still an instantaneous
+
+update of the state on one level set by a function of field data in a region whose size is set by ℓ
+
+and τ, and its outcome refers to a field configuration that by then lies in the generated past.
+
+
+
+Gapless pointers. Section 13.6 derives a two-outcome instrument from a gapless two-level detector.
+
+The Gaussian collapse is obtained in the same way from a pointer with a continuous reading, in the
+
+manner of von Neumann’s measurement model (see Wiseman & Milburn 2010). Write the causal propagator
+
+as E(f, h) = E_{ret}(f, h) − E_{ret}(h, f), where E_{ret}(f, h) = ±∫ f (G_{ret} h) dVol_g, G_{ret}
+
+is the retarded fundamental solution of the field equation, and the sign is fixed by the convention
+
+for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.
+
+For a finite configuration of centers x_1, …, x_n with smearings h_k = h_{x_k} and regions O_k, set
+
+Γ_{kl} = E_{ret}(h_k, h_l). Thus E(h_k, h_l) = Γ_{kl} − Γ_{lk}, and Γ_{kl} = 0 unless O_k meets the
+
+causal future of O_l; the diagonal entries Γ_{kk} are in general nonzero. Attach to center k a
+
+pointer, one canonical degree of freedom with [q_k, p_k] = i and no Hamiltonian of its own, coupled
+
+to the field through the interaction density p_k h_k(x) φ(x), and let its reading be a value of q_k
+
+obtained after its coupling has ended. Proposition 13.31 gives the Born-rule statistics of the
+
+readings; whether the readings are definite events is a separate question, taken up after its proof.
+
+Let η_k(q) = (2πσ_k²)^{−1/4} exp(−q²/(4σ_k²)). The pointer is pre-chirped if it is prepared in the
+
+state exp(iΓ_{kk} p_k²/2) η_k, a Gaussian state whose position and momentum are correlated so as to
+
+cancel the pointer’s back-reaction on its own reading.
+
+
+
+The following lemma supplies the geometric input for infinite configurations of centers.
+
+
+
+Lemma 13.30 (Finitely many causal antecedents). Let (M, g) be an FLRW spacetime with a big-bang
+
+singularity, M = (0, T_{max}) × S with T_{max} ≤ ∞ and g = dT² − a(T)² γ, where a is smooth and
+
+positive and (S, γ) is a complete Riemannian three-manifold of constant curvature, so that T is the
+
+cosmological time. Write π(p) ∈ S for the comoving position of a point p. Fix τ > 0, ℓ > 0, and
 
 t_0 > τ, and let the region of centers be the set of points x with t_0 < T(x) < T_{max} − τ, the
 
@@ -169,101 +271,3 @@ not, with pointers as just described.
     source, which acts as a kick, provided that its region does not meet the causal past of any O_k
 
     with k ∈ S, in particular when that region is causally separated from all of them. This holds
-
-    for every configuration, admissible or not, including Sorkin’s. Part (e) concerns the modeled
-
-    operations, namely gapless pointers and classical sources. It is not a statement about arbitrary
-
-    interventions, such as operations involving interacting matter, probes with internal dynamics,
-
-    or measurements that such pointers do not realize.
-
-
-
-    (f) *A law of records for infinite configurations.* Let the centers form the Poisson process of
-
-    Candidate extension 13.27, with the smearings of its item (ii) and pre-chirped pointers of width
-
-    σ, on any FLRW spacetime of that class, whether its spatial sections are closed, flat, or open,
-
-    and let ω be quasi-free. Almost surely S^− is finite for every finite set S of centers, and
-
-    there is a unique probability law on the readings of all centers whose marginal on every finite
-
-    set S is the law of part (b) for the configuration S ∪ S^−. Averaged over the Poisson process,
-
-    it gives a law of marked centers. Neither an enumeration of the centers in order of T nor
-
-    finiteness of the past regions is needed. This is a probability law for the readings, which are
-
-    the outcome records. It is not a present quantum state containing infinitely many pointers, and
-
-    no such state is constructed here. The law is compatible with a single-outcome reading, in which
-
-    each record is one definite event, but it does not establish the physical generation of
-
-    infinitely many actual events, one present after another, in an infinite volume; that infinite-
-
-    volume generability is open.
-
-
-
-    (g) *Forward generation for finite configurations.* For a finite configuration, let each pointer
-
-    be prepared when the generative present reaches the smallest value of T on its region and read
-
-    when it reaches the largest, which are T(x) − τ and T(x) + τ for the smearings of Candidate
-
-    extension 13.27. Between successive presents, the field then propagates by its field equation
-
-    with the local source Σ_k p_k h_k, each pointer interacts only within its region, and each
-
-    reading concerns a single pointer whose coupling has ended. The present state at each value of
-
-    T, consisting of the field and the pointers whose couplings have begun, conditioned on the
-
-    readings already made, is a density operator, and the law of the next increment depends only on
-
-    it. The readings and conditional states are those of parts (a)–(d). For the Poisson centers of
-
-    Candidate extension 13.27 on a spatially closed FLRW spacetime, only finitely many pointers
-
-    begin before any given value of T, almost surely, so the construction applies at every present.
-
-    On spatially flat or open FLRW spacetimes, infinitely many pointers begin in every slab of
-
-    cosmological time, and a complete stochastic dynamics for a present state containing them is not
-
-    constructed here; for these spacetimes part (f) supplies the law of the records only.
-
-
-
-Proof. (a) The coupling commutes with every p_k, so the momenta are conserved, and in their joint
-
-spectral representation the field is driven, for each value of the momenta, by the classical source
-
-j = Σ_k p_k h_k. For a free field driven by a classical source of compact support, the interaction-
-
-picture propagator through the support of the source is W(−j) times the phase exp(−(i/2)
-
-E_{ret}(j, j)). To see this, order the coupling by a Cauchy time function and split j into pieces
-
-j_1, …, j_N supported in successive thin slabs. The slab unitaries are W(−j_a) up to corrections
-
-that vanish as the slabs are refined, and by the first Weyl relation W(−j_N) ⋯ W(−j_1) = exp(−(i/2)
-
-Σ_{a>b} E(j_a, j_b)) W(−j). For a > b and slabs that do not overlap, the support of j_b does not
-
-meet the causal future of the support of j_a, so E_{ret}(j_b, j_a) = 0 and
-
-E(j_a, j_b) = E_{ret}(j_a, j_b). The phase therefore tends to exp(−(i/2) E_{ret}(j, j)) as the slabs
-
-are refined, the terms with a = b vanishing in the limit, and E_{ret}(j, j) = Σ_{k,l} Γ_{kl} p_k p_l
-
-does not refer to the time function. Since U is unitary and the q_k commute, so do the U† q_k U. To
-
-compute them, conjugate q_k first by the phase factor, which adds Σ_l Θ_{kl} p_l with
-
-Θ = (Γ + Γ^T)/2, and then by exp(−i Σ_l p_l φ(h_l)), which adds φ(h_k) + ½ Σ_l E(h_k, h_l) p_l, the
-
-commutator series terminating because E is a number; and Θ_{kl} + ½ E(h_k, h_l) = Γ_{kl}. After the

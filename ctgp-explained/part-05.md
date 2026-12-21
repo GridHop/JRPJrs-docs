@@ -2,6 +2,132 @@
 
 Part 05 of 67 (1,788 words)
 
+processing structure of observers embedded within a static spacetime manifold. A static four-
+
+dimensional block has no interior direction; every internal relation between events is given all at
+
+once. CTGP’s succession of stages runs in one direction only, and the felt direction of experience
+
+tracks that succession. Block-universe theorists explain the arrows through distinct structures: a
+
+low-entropy boundary condition for the thermodynamic arrow, Lorentzian causal structure for the
+
+causal arrow, and the architecture of cognition for temporal experience. On CTGP’s assessment, this
+
+leaves their correlation without a single ontological source, whereas CTGP derives them from one.
+
+Whether a unified account is preferable to a distributed one is the philosophical question at issue,
+
+not a result either side can prove. The two ontologies are also economical in different respects:
+
+presentism posits fewer existing things, eternalism less structure, since it needs neither a
+
+distinguished foliation nor primitive succession. Which economy should weigh more is itself part of
+
+the dispute.
+
+
+
+----------------------------------------------------------------------------------------------------
+
+5. The Core Postulates of CTGP
+
+----------------------------------------------------------------------------------------------------
+
+
+
+5.1 Postulates 1–3: The Present, Causal Continuity, and the Cosmological Parameter
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 1 (Ontological Primacy of the Present): At any generative stage of the universe, only the
+
+current hypersurface of reality—the present state of the universe—possesses ontological existence as
+
+presently real. The present is not, however, an isolated instant: it exists as part of a continuous
+
+causal-temporal progression whereby each state lawfully emerges from immediately preceding states
+
+and in turn contributes to the emergence of subsequent states. Earlier states do not persist as
+
+independently existing regions of spacetime. Their physical consequences continue within later
+
+states through ongoing causal continuity, of which only a subset remains organized as information-
+
+bearing records accessible in present physical systems.
+
+
+
+Stated without formalism, the picture is as follows. Write P_n for the entirety of what exists at
+
+generative stage n. Existence at that stage is P_n and nothing besides: P_{n−1} has ceased to exist
+
+as a state and P_{n+1} has not yet been generated. Generation carries P_n to P_{n+1}, at which point
+
+existence is P_{n+1}. In the plainest terms, P_n is State A and P_{n+1} is State B: State A
+
+physically, gaplessly, lawfully, and causally turns into State B, leaving State A no longer
+
+existing. The present is accordingly not a distinguished region within a larger existing whole but
+
+the whole of what exists. Three clarifications prevent the obvious misreadings. First, that P_{n−1}
+
+has ceased to exist as a state does not mean it left nothing behind: its causal consequences are
+
+incorporated into P_n, and a subset of them remain organized as records (Postulate 4, §14). Ceasing
+
+to exist and becoming irrelevant are different things. Second, the future is unrealized rather than
+
+hidden: P_{n+1} is not an existing region we are unable to observe but a set of potential successors
+
+of which one is generated. Third, the integer index is expository only. In the continuum, stages are
+
+labeled by σ, and because cosmological time is continuous, the stages form an unbroken succession:
+
+between any two stages lie stages for every intermediate value of σ, so generation passes through no
+
+gap (§3.2, §5.4). State A and State B can accordingly be any two stages, however close together, and
+
+State A turns into State B by passing through every stage between them.
+
+
+
+Postulate 2 (Causal Continuity): The present state of the universe arises as the causal continuation
+
+of immediately prior physical states. Every event in the present is linked through chains of
+
+physical interaction to earlier events within its past light cone. In the emergent-geometric regime,
+
+this causal ordering is represented by relativistic spacetime geometry; more fundamentally, causal
+
+ordering is the primitive structure from which spacetime geometry is reconstructed (Causal
+
+Reconstruction Principle, §10.3). Generative ordering is therefore prior to metric structure, not
+
+derived from it.
+
+
+
+Postulate 3 (Cosmological Temporal Parameter): The progression of the present boundary is
+
+parameterized by cosmological time. In the big-bang-origin formulation used here, this is the
+
+maximal proper time elapsed since the initial singularity (§6.1); a surface-relative generalization
+
+for bouncing spacetimes is given in §6.10.1. In the emergent geometric regime, the generation
+
+parameter σ is a monotone relabeling of this function (Appendix A.3). This provides a physically
+
+grounded temporal ordering of successive states of reality and resolves objections based on the
+
+relativity of simultaneity. In FLRW solutions, cosmological time is the familiar cosmic time t,
+
+equal to the proper time along the comoving matter congruence. That is how the parameter is realized
+
+and measured, not what defines it (§6.3). Prior to geometric emergence, σ functions as a pre-
+
 geometric ordering parameter without presupposing proper time. Its use introduces no preferred frame
 
 beyond what is already present in standard cosmology.
@@ -177,107 +303,3 @@ T = {σ′} picks out a single earlier present; an interval T = [σ_1, σ_2] wit
 span; any other choice of T picks out a selection; and T = {σ′ : σ′ < σ} picks out all earlier
 
 presents together, for which M_T(σ) = M(σ) (§6.1). A selection leaves stages out of what is referred
-
-to, not out of the progression itself, which is gapless. Like M(σ), each M_T(σ) is a representation,
-
-not an existing region: it represents what was the case at the stages in T, and what makes that true
-
-is the present universe’s past-tensed properties (Definition 17.20), not M_T(σ).
-
-
-
-Within CTGP, “the future” refers to what will be the case — every event that will occur and every
-
-condition that will hold — at any later present (any present to be), at any span or selection of
-
-later presents (such as a particular era), or at all later presents taken together, regardless of
-
-whether the systems involved currently exist. The future as such does not exist and never will: each
-
-present to be will exist once generated, but none will exist as future. The future, then, is what
-
-the term “the future” refers to, not the term or concept itself. The term exists in its spoken,
-
-written, and neural instances, and the concept it expresses is an abstraction that people use to
-
-refer to what will be the case; what they refer to is not yet generated and so does not exist, and,
-
-unlike the past, it is not yet factual, since the currently existing universe has no future-tensed
-
-properties to make statements about later presents true or false. What is settled now is present:
-
-the present state and the law fix which continuations are possible and how probable each is, and
-
-plans, predictions, and expectations are present states. Where the law admits more than one
-
-continuation, which one will be generated is not merely unknown but not yet settled; where it admits
-
-only one, that continuation still does not yet exist.
-
-
-
-Formally, M(σ) = ⋃_{σ′ < σ} Σ_{σ′} contains no later stage. A complete solution of the field
-
-equations also has level sets Σ_{σ″} with σ″ > σ, but on CTGP these describe continuations the
-
-dynamics would generate, not anything that exists or is yet the case, and no statement about them is
-
-determinate at σ (Definition Q5.1). Terms such as “future-directed,” “causal future,” “future Cauchy
-
-surface,” and “future boundary,” like “past-directed” and “causal past,” express order relations
-
-within the formal description; they do not refer to the future or the past in the senses defined
-
-here.
-
-
-
-The grounding objection. A standard objection to presentism asks what makes past-tense statements
-
-true if the past does not exist. CTGP adopts a Lucretian answer (Bigelow 1996). The truthmaker for a
-
-past-tense truth is the present world itself (here “world” means the universe as a whole, everything
-
-that exists, not the Earth), which instantiates past-tensed properties: the present universe has the
-
-property *having been, at stage σ′, such that p*. These properties are primitive. They are not
-
-grounded in any further fact, whether a present record or an existing past stage, since no past
-
-stage exists to ground them. Nor are they records. Records are categorical physical structures that
-
-carry evidence about the past and can be degraded, erased, or copied (§14.6); past-tensed properties
-
-can be none of these (§5.2.3). Past-tensed properties belong to the present universe as a whole and,
-
-once acquired, are retained at every later stage (Definition 17.20). A Lucretian property, in short,
-
-is a property of *having been such that*. As generation proceeds, such properties are acquired and
-
-none is ever lost, so since the Big Bang — the initial singularity from which cosmological time is
-
-measured — the universe’s Lucretian properties have accumulated without loss, and the present
-
-universe has a total Lucretian profile covering every detail of its entire past, including details
-
-of which no record survives. In a universe with no first stage, such as the bounce universe of
-
-§6.10.1, the profile likewise covers an entire past that has no beginning. What accumulates is a
-
-profile of properties of the present universe, not a region of spacetime: the earlier stages
-
-themselves no longer exist. This is the precise sense in which the present lawfully descends from
-
-earlier stages: descent is not a relation to something that still exists but a property the present
-
-has. Since past-tensed properties are properties of P_n itself, this account adds no independently
-
-existing past object or historical stage to the present ontology.
-
-
-
-This also fixes the status of M(σ). M(σ) is not the truthmaker. It is the formal representation of
-
-the present world’s past-tensed profile, laid out as if its stages co-existed so that the ordinary
-
-semantics of tense can be applied. The ground is the present, and the history is its representation.

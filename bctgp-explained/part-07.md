@@ -1,6 +1,136 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 07 of 74 (1,793 words)
+Part 07 of 74 (1,790 words)
+
+abstract representations of history (Bourne 2006; Crisp 2007). CTGP’s distinctive claim concerns
+
+what fills the role: primitive properties of the present universe, acquired only through generation
+
+and incapable of being copied (§5.2.6), and nothing else.
+
+
+
+Not material, yet physical. Lucretian properties are not material. They are not matter, energy, or
+
+fields, nor further constituents alongside these: they have no location, carry no energy, and are
+
+not configurations of anything (§5.2.6). They are primitive aspects of the present universe, as the
+
+generative law is a primitive nomic aspect of it rather than a further existent alongside the
+
+present (§Q4.2). Time offers a comparison. In CTGP time is not something that exists alongside
+
+matter, energy, and fields: the generative progression is itself the temporal ordering of what
+
+exists, and cosmological time, which tracks it, is fixed by the geometry and matter content of
+
+spacetime (§5.2.2). Lucretian properties likewise belong to the physical world without being
+
+material. The comparison has one limit: time enters the dynamics, whereas no law refers to Lucretian
+
+properties and no measurement detects them (§Q4.6). Nor are they non-physical. What they are about
+
+is physical, they are acquired only through physical generation, and the complete state of the
+
+discrete model includes them alongside the physical state, Ω_σ = (S_σ, L_σ) (§Q4.2). They are part
+
+of the physical world without being a physical variable.
+
+
+
+Lucretian properties cannot degrade. For the same reason that they cannot be copied (§5.2.6),
+
+Lucretian properties cannot be degraded. Every physical process, degradation included, acts on
+
+present configurations, and a Lucretian property is not a configuration; degrading one would require
+
+changing what was the case. Definition 17.20 makes this exact. For σ′ < σ < σ″ and every non-tensed
+
+proposition φ,
+
+
+
+        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ″} instantiates Had(σ′, φ),
+
+
+
+since by Definition 17.20(b) each side holds exactly when W_{σ′} ⊨ φ. A property once acquired is
+
+retained unchanged at every later stage; none is lost, none becomes inaccurate, and the profile only
+
+grows. Being degraded, erased, copied, or made inaccurate is therefore one impossibility with one
+
+reason. It sets the profile apart from everything else that bears on what was the case. Every record
+
+degrades (§14.6). Information that is conserved is conserved in configurations, which can become
+
+effectively unrecoverable (§5.2.2), and even when the laws are unitary and invertible, the present
+
+physical state does not fix which events occurred (Proposition Q4.12). Laws and conserved quantities
+
+do not degrade either, but they are not about what was the case. Among everything that bears on what
+
+was the case, the Lucretian profile alone cannot degrade. Under Postulate 6 the same holds of every
+
+branch domain’s profile, and the properties that fix which successor’s first event the law sampled
+
+at a branching show it in its sharpest form: no categorical feature of any present stage carries
+
+them, so no record bears on them at all, yet they are retained exactly as every other Lucretian
+
+property is (§5.2.5).
+
+
+
+What degrades is evidence. Since the past does not exist, knowing what was the case is not access to
+
+anything; it is inference from present records, which are evidence rather than grounds. The profile
+
+itself, although it exists, cannot be observed: it is known only through what records indicate it
+
+makes true. As records degrade, what can be known about what was the case shrinks, while what was
+
+the case does not change.
+
+
+
+5.2.2 Conservation, Organization, and Recoverability
+
+
+
+CTGP distinguishes four separate concepts that are often conflated:
+
+
+
+    (i) Conservation of physical existence. Matter, energy, fields, and physical processes continue
+
+    through lawful temporal and generative progression. In general relativity this continuity is
+
+    underwritten by local conservation laws, ∇_μ T^{μν} = 0; global conserved quantities follow, by
+
+    Noether’s theorem, only where the spacetime has corresponding symmetries. CTGP does not claim
+
+    that physical existence disappears when a state ceases to be present.
+
+
+
+    (ii) Conservation of information. Information may persist in transformed or distributed forms
+
+    even when no localized or practically recoverable record remains. Questions regarding the
+
+    ultimate conservation of information depend upon the relevant physical domain and remain
+
+    distinct from questions of record formation.
+
+
+
+    (iii) Conservation of organization. Particular arrangements, structures, configurations, and
+
+    correlations may cease to exist even while the physical constituents involved continue in
+
+    transformed states. CTGP identifies the loss of present existence with the cessation of the
+
+    earlier state itself, which may or may not involve a change in its specific organization, not
 
     with any lapse in physical reality.
 
@@ -159,107 +289,3 @@ the analogy applies within each branch domain.
 
 
 Postulate 4 says that a system persists through causal continuity, not that its states persist: a
-
-state does not persist, but what the state is a state of persists unless, by its own nature, it has
-
-undergone its end. Branching does not end anything by that criterion, because no system undergoes
-
-any process at a branching. No matter is moved, assembled, or copied, and the dynamics within each
-
-branch domain proceed exactly as in single-domain CTGP. What branching changes is how many systems
-
-continue from one: a system on the shared stage continues in every branch domain the branching
-
-generates.
-
-
-
-The system that a given domain contains after the branching is the original system’s version in that
-
-domain. The versions are numerically distinct: the version in the continuing domain and the version
-
-in each new domain are two, each has its own later states, and none is a part of anything that spans
-
-domains. Yet each version was the system that existed on the shared stage, by the same causal
-
-continuity that makes a system in single-domain CTGP the system it was at earlier stages. Before the
-
-branching there was one system, not several coinciding ones; the past up to the branching is shared,
-
-not duplicated. The identity facts are those of the standard case of a dividing amoeba, though here
-
-no process occurs: before the division there is one amoeba, after it there are two, and each of the
-
-two was that amoeba rather than a new one assembled from it.
-
-
-
-For persons the consequence is direct. A person who makes a decision at a branching stage continues
-
-in every branch domain the branching generates: each domain contains a version of that person, each
-
-version is a person in their own right, and each was the person who made the decision. Each
-
-version’s memories of the shared past are accurate, and they are memories of what that very version
-
-did, since it was the person who did it; no version begins with borrowed records. Persistence across
-
-branching is causal continuity, not reconstruction: each version’s configuration is the immediate
-
-lawful successor of the person’s configuration on the shared stage, and nothing is rebuilt from
-
-records. Properties that differ between domains are had by different versions, each in its own
-
-domain, so no person has incompatible properties, and no fact is relative to a domain in the sense
-
-excluded by (C-d) (§10.5). Definition 17.33 states the notion formally.
-
-
-
-The natural objection is the fission problem (Parfit 1984). If continuity sufficed for identity,
-
-each of two successors of one person would be the original, and by transitivity the two successors
-
-would be one, although they are plainly two people; a continuity view therefore needs either a
-
-condition excluding branching or a criterion that handles it. The criterion adopted here
-
-distinguishes transformation from reconstruction: personal identity consists in the uninterrupted
-
-causal inheritance of an embodied organization, not in reconstruction from a representation of it.
-
-Branching in BCTGP is transformation. No representation of the person is made and nothing is rebuilt
-
-from one, so a branching is not a duplication in which a copy is produced from stored information.
-
-
-
-Every version satisfies the criterion, so each version was the original person, and after the
-
-branching the versions are two people. BCTGP accepts both conclusions and denies the premise that
-
-joins them: that an identity which holds at one stage holds at every later stage. Identity holds at
-
-a stage. On the shared stage, the person who decided, version B, and version C were one person, and
-
-every identity among them held at once; after the branching, B is not C, and nothing on any later
-
-stage is identical to both. Transitivity therefore holds at every stage. From “B was the person and
-
-C was the person” it follows that B was C, which BCTGP accepts; it does not follow that B is C,
-
-since that would carry an identity from an earlier stage to a later one. This is the occasional
-
-identity view defended by Gallois (1998), on which identity can hold at one time and fail at
-
-another.
-
-
-
-Its cost is the denial that identity is permanent, and critics argue that a relation which holds at
-
-one time and fails at another is not identity, since it is not transitive across times (Bader 2012).
-
-Presentism removes the cross-time relation that objection concerns. The shared stage no longer
-
-exists, so identity across a branching is not a relation that links present things to an earlier

@@ -1,6 +1,146 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 23 of 74 (1,788 words)
+Part 23 of 74 (1,789 words)
+
+Proof. The spatial equation is ∂_i(√(−g) P_X g^{ij}∂_jφ) = 0. Regularity and the divergence theorem
+
+make the flux through every closed surface vanish, so φ − φ_∞ = O(r⁻²). Multiplying by φ − φ_∞ and
+
+integrating by parts gives ∫√(−g) P_X g^{ij}∂_iφ∂_jφ d³x = lim_{r→∞} ∮(φ − φ_∞)P_X ∇φ · dS = 0. The
+
+integrand is non-negative, so ∇φ = 0. □
+
+
+
+Every stable static structure therefore has the same generation rate as its surroundings: σ = ωt,
+
+with X = ω²/(2N²) where N is the lapse. The rate is uniform with respect to the static time t; per
+
+unit of local proper time it is ω/N, which differs from place to place only by the gravitational
+
+time dilation that every clock undergoes. A locally enhanced generation rate inside bound structure
+
+is excluded for the entire class.
+
+
+
+Proposition 11.5 (Stability transport bound). Suppose the background remains near the preferred
+
+norm, X̄ ≈ X⋆(ρ̄). (a) By Theorem 11.4, a static structure containing densities up to ρ_{max} at an
+
+epoch with background norm X_1 is stable only if
+
+
+
+        P_{0}′(X_1) > κ [X⋆(ρ_{max}) − X_1].
+
+
+
+(b) Along the background, the no-ghost condition reads d(X^{1/2}P_{0}′)/dX > −κX^{1/2}. Integrating
+
+to an earlier epoch with X_2 > X_1 gives
+
+
+
+        P_{0}′(X_2) ≳ κ X⋆(ρ_{max}) (X_1/X_2)^{1/2},
+
+
+
+provided X⋆(ρ_{max}) X_1^{1/2} ≫ X_2^{3/2}. (c) The fractional modulation of the σ-sector by density
+
+perturbations δ at the earlier epoch is then bounded by
+
+
+
+        ε ≡ κ ρ̄ X⋆′(ρ̄) δ / P̄_X ≲ δ · [ρ̄ X⋆′(ρ̄) / X⋆(ρ_{max})] · (X_2/X_1)^{1/2}.
+
+
+
+For X⋆ ∝ ρ² this becomes ε ≲ 2δ (ρ̄_2/ρ_{max})² (ρ̄_2/ρ̄_1); the constants κ, the normalization of
+
+P_0, and ρ_* all cancel. At recombination (ρ̄_2 ≈ 4 × 10⁻¹⁸ kg m⁻³, δ ≈ 10⁻⁵), measured against the
+
+epoch at which compact objects first exist (z ≈ 20, ρ̄_2/ρ̄_1 ≈ 1.4 × 10⁵), the bound is ε ≲ 10⁻⁶⁸
+
+with ρ_{max} ≈ 10¹⁷ kg m⁻³ (neutron stars) and ε ≲ 10⁻⁴⁰ even with ρ_{max} = 10³ kg m⁻³ (ordinary
+
+condensed matter). More generally, for X⋆ ∝ ρⁿ the same steps give
+
+ε ≲ nδ (ρ̄_2/ρ_{max})ⁿ (ρ̄_2/ρ̄_1)^{n/2}, so even a linear weighting, n = 1, gives ε ≲ 10⁻²² with
+
+ρ_{max} = 10³ kg m⁻³. □
+
+
+
+Corollary 11.6 (Exclusion of density weighting). Within the class of local, shift-symmetric, stable-
+
+sign completions, no unsaturated increasing X⋆(ρ) produces an observable density-weighted
+
+cosmological signature. □
+
+
+
+Remark (saturation). If X⋆ stops growing above some density ρ_s ≲ ρ̄_2, the bound relaxes to order
+
+δ. This is a distinct, screened model class: it introduces a new density scale tuned to the relevant
+
+epoch, equalizes the generation rate in everything denser than ρ_s — the opposite of density-
+
+weighted generation — and supplies no preferred axis. Its residual effect is proportional to the
+
+σ-sector’s share of the energy budget, which is bounded by constraints on early dark energy.
+
+
+
+11.4 Caustics and the Cosmological-Time Completion
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+The admissible generation laws f = f(σ) make the generation flow geodesic (Proposition 11.1).
+
+Initialized on the comoving congruence, it coincides with the free fall of pressureless matter, and
+
+pressureless free fall shell-crosses inside every collapsed halo. A smooth scalar σ therefore
+
+develops caustics wherever structure has formed, and any nonzero λ-dust would acquire a divergent
+
+density there. Caustic-free completions of pressureless fluids and k-essence have been studied in
+
+the literature (Babichev and Ramazanov 2017).
+
+
+
+CTGP does not need such a completion. The Layer 2 present is defined by cosmological time, which is
+
+the maximal single-valued continuation of the unit-norm solution: where maximizing geodesics cross,
+
+τ loses differentiability, its level sets acquire corners, and they remain future Cauchy surfaces
+
+(Theorem 17.4). With λ = 0 (§6.9) no divergent stress-energy arises. The generative present is
+
+therefore globally well defined in a universe with nonlinear structure, while the smooth continuum
+
+σ-field is a valid description only where the maximizing congruence is single-valued. Alignment of
+
+the present with matter is correspondingly narrowed: it holds exactly in FLRW and with the free fall
+
+of pressureless matter in single-stream regions, not with pressure-supported components or within
+
+multistream regions.
+
+
+
+11.5 No Intrinsic Cosmological Axis
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Three directions on the sky must be distinguished. The kinematic dipole n̂_{kin}, near Galactic
+
+(l, b) ≈ (264°, 48°), records the motion of the Solar System relative to the CMB rest frame at about
 
 370 km s⁻¹. The axis n̂_{mod} of the observed large-angle hemispherical power modulation, with
 
@@ -197,121 +337,3 @@ if they are defined by reference to later data; without that restriction, any hi
 generable by encoding its future in the present state. A choice of formulation cannot refute CTGP; a
 
 law with no legitimate generative formulation can. Conditioning a stochastic process on a later
-
-event of nonzero probability can, under suitable assumptions, yield a forward transition law through
-
-a Doob h-transform (Doob 1957). Consequently, the appearance of a future condition in one
-
-mathematical representation does not establish that the corresponding physical dynamics requires a
-
-future boundary condition as an independent input. Equally, the existence of a forward
-
-representation of the resulting probabilities does not, by itself, establish the physical adequacy
-
-of that representation as a fundamental generative law. In particular, equivalence of conditional
-
-trajectory probabilities need not establish equivalence under all admissible interventions or
-
-compatibility with the constraints of relativistic quantum dynamics. CTGP therefore distinguishes
-
-mathematical forward representability from physical generability. Neither, in turn, establishes
-
-ontological generation: generability is necessary for CTGP, but an eternalist model can contain
-
-generable laws. Where alternative formulations are operationally equivalent, their different
-
-ontological interpretations cannot be distinguished by those operational predictions alone. Global
-
-formulations do not count against generability when they are equivalent to a well-posed initial-
-
-value problem: general relativity can be derived from an action over spacetime, but its classical
-
-content is captured by the Cauchy problem of §7.
-
-
-
-Laws and the present. The phrase “from the current one alone” should be read ontologically. Since
-
-only the present exists, the laws that govern generation are not an additional resource standing
-
-alongside the present; they hold in it. The initial-value formalism separates a mathematical
-
-specification of the state from the equations applied to it, but that separation is a feature of the
-
-formalism, not a second ontological ingredient. What generability excludes is dependence on an
-
-independently existing future, not indeterminacy. The reading carries a commitment: laws must be
-
-grounded in the present rather than supervening on the whole spacetime mosaic, as Humean accounts of
-
-laws hold. A presentist must therefore take laws to govern rather than merely summarize. Stated
-
-precisely, the present world comprises its categorical physical state S_σ, its primitive past-tensed
-
-properties (§5.2.1), and the primitive generative laws that hold in it (Postulate 5; §10.4). Those
-
-laws are neither further existents alongside the present nor derivable from S_σ alone; they are a
-
-primitive nomic aspect of the present world, distinct from its categorical configuration. Effective
-
-laws likewise hold in the present insofar as its physical structure supports their stable
-
-realization (§10.2). Every law that holds, holds in the present: the present world includes the
-
-laws, although the present categorical state does not by itself entail them. The phrase should also
-
-be read as concerning the categorical physical state. The state S_σ in the criterion above is the
-
-configuration of fields and matter on Σ_σ, including any physically instantiated variables the
-
-dynamics require, such as definite measurement outcomes or a Bohmian configuration. The past-tensed
-
-properties of §5.2.1 are acquired through generation but are not inputs to it: two presents alike in
-
-every categorical respect have the same successors, or the same transition probabilities to their
-
-successors, whatever their pasts. A law that consulted past-tensed properties not carried by present
-
-categorical variables would involve the irreducible dependence on earlier states that generability
-
-excludes (§13, Objection O10). Past-tensed properties therefore do grounding work for truths about
-
-the past and no dynamical work.
-
-
-
-No particular probability is assigned here to generable laws on the eternalist view; the point is
-
-only that presentism is exposed to this evidence where eternalism is not.
-
-
-
-This does not conflict with Proposition 12.1: the discrimination occurs across candidate physical
-
-theories, not within a fixed one.
-
-
-
-The evidence. The successful physical theories considered here admit well-posed initial-value
-
-formulations: general relativity on globally hyperbolic spacetimes and relativistic field theories
-
-with hyperbolic equations of motion. No confirmed fundamental dynamics has required future-dependent
-
-input, and physics has survived increasingly stringent tests without it. The accurate summary is
-
-that the empirical physics examined so far has not revealed a confirmed violation of the
-
-generability requirement.
-
-
-
-The limits of the evidence. Three qualifications apply. First, the support is shared: the growing
-
-block entails generability as well, so the evidence favors dynamic ontologies as a class over
-
-eternalism, not CTGP over the growing block. Second, an eternalist may regard generable, locally
-
-predictive dynamics as independently natural for reasons unrelated to temporal ontology — one
-
-example is the argument that observers can arise only where the field equations are hyperbolic and

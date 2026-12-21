@@ -1,6 +1,136 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 21 of 74 (1,795 words)
+Part 21 of 74 (1,797 words)
+
+becomes applicable. Passages in this paper that describe σ as “a scalar field,” “a spacetime field,”
+
+“a function of cosmological time,” or “a physically measurable scalar” are to be read as applying
+
+exclusively within the emergent geometric regime. At the fundamental level, the correct
+
+characterization is: σ is a primitive generative ordering parameter whose emergent geometric regime
+
+representation is a smooth scalar field.
+
+
+
+Two-Regime Representation Principle. The pre-geometric and emergent-geometric descriptions of σ must
+
+never be conflated. The following table defines the regime-appropriate interpretation for every
+
+context in which σ is invoked:
+
+
+
+Regime             | Interpretation of σ
+
+-------------------+-------------------------------------------------------------------------
+
+Pre-geometric      | Generative ordering parameter (no manifold assumed)
+
+Emergent geometry  | Cosmological time τ and its monotone relabelings σ = F(τ)
+
+Cosmological limit | Cosmic proper time t of FLRW
+
+Operational        | Locatable by any observer through the CMB temperature and dipole (§12.4)
+
+
+
+Dual Interpretation of Σ_σ. Because hypersurfaces require pre-existing geometry, the present
+
+boundary Σ_σ admits two regime-dependent definitions. In the pre-geometric regime, Σ_σ is defined as
+
+the set of events sharing equal generation stage in the causal ordering induced by σ — a “generation
+
+stage” rather than a hypersurface. In the emergent geometric regime, after classical geometry has
+
+become available, Σ_σ admits representation as the smooth spacelike hypersurface corresponding to
+
+the continuum representation of that generation stage. References to “the present hypersurface Σ_σ”
+
+in this paper apply in the emergent geometric regime. Three items should be kept apart. Σ_σ is a
+
+region: an achronal three-dimensional hypersurface, spacelike wherever τ is differentiable, that
+
+cuts across every system at once, not the region occupied by any particular one. The state at a
+
+generation stage is represented by a mathematical object: the Cauchy data on Σ_σ (the induced
+
+metric, the extrinsic curvature, and the matter fields with their conjugate data, subject to the
+
+constraints), a point in the constrained phase space of the Einstein–matter system. What exists is
+
+the physical state that these data describe: the configuration of fields and matter, together with
+
+how they are changing. In pre-geometric contexts, the phrase should be read as “the present
+
+generation stage Σ_σ.”
+
+
+
+Generative Stages Language Principle. Throughout this paper, the phrase “successive hypersurfaces
+
+are generated” is to be interpreted as shorthand for “the present boundary advances continuously
+
+along the generation flow vector n^μ; foliation into spacelike hypersurfaces Σ_σ is a mathematical
+
+representation of this continuous flow, available only in the emergent geometric regime.” The
+
+fundamental process is the continuous propagation of generative flow; the hypersurface description
+
+is a representation that becomes available after geometry emerges. This reading applies globally and
+
+does not require case-by-case annotation at each occurrence.
+
+
+
+Layered Causality Principle. CTGP operates with two distinct layers of causality that must not be
+
+conflated. Fundamental causality consists of σ-ordering and causal relations: the primitive
+
+directional structure from which reality’s generative sequence is constituted. Classical causality
+
+consists of light cones and relativistic propagation: an effective representation that becomes valid
+
+only after spacetime geometry has emerged. Classical causal structure therefore emerges from deeper
+
+generative ordering encoded by σ and its induced causal relations. References to “causality” in
+
+discussions of the pre-geometric regime concern the fundamental layer; references to “causal
+
+structure” in the context of GR, FLRW cosmology, or observational predictions concern the classical
+
+layer.
+
+
+
+Effective-Regime Restriction Principle. All reconstruction theorems (HKM, Malament), temporal-
+
+function theorems (Geroch), Cauchy-foliation results (Bernal–Sánchez), and ADM formulations
+
+discussed in CTGP apply only within the emergent geometric regime where classical spacetime is a
+
+valid continuum approximation (ρ ≪ ρ_P). None of these constructions are claimed to be fundamental.
+
+Their role within CTGP is to establish that, once geometry has emerged, a well-defined foliation
+
+structure is guaranteed by causal geometry alone — not to assert that geometry is prior to
+
+causality. This restriction applies universally to §§6, 7, 8, 9, and their subsections. The pre-
+
+geometric regime is governed by the minimal generative structure (σ, C) specified by the Fundamental
+
+Ontological Hierarchy (§10.3) and the Pre-Geometric Minimal Ontology below; the geometric machinery
+
+enters only after the transition described in §9.2.
+
+
+
+Proper-Time Qualification. Proper time presupposes a metric and is therefore not available as a
+
+concept in the pre-geometric regime. Any statement in this paper of the form “σ corresponds to
+
+cosmological proper time” is to be read as: “In the emergent geometric regime, σ is cosmological
 
 time up to monotone relabeling.” The claim that σ fundamentally is proper time is not made and would
 
@@ -199,123 +329,3 @@ alternative with nonzero probability founds exactly one domain.
 The main line. Decoherence treats all components alike, so nothing in Everettian dynamics marks one
 
 branch as the continuation. In BCTGP the sampled event marks it in every domain, because every
-
-domain runs the same stochastic law.
-
-
-
-The quantum route BCTGP adopts. Branching generation fits the collapse route (Q2) in its instrument
-
-form: the instrument supplies sharp alternatives and a sampled continuation, and Postulate 6 adds
-
-only that the alternatives are generated too. On this route the alternatives are not remnants of a
-
-wavefunction, since collapse removes them from each domain’s state; they exist because the law
-
-generates them. A Bohmian route could ground offshoots differently, as the unoccupied branches of an
-
-uncollapsed wavefunction read as populated worlds (Brown and Wallace 2005), with the particle
-
-configuration marking the main line. An unoccupied branch contains no configuration, however, so
-
-offshoots would have no main lines of their own. BCTGP therefore adopts the instrument route.
-
-Decoherence-based and epistemic readings (Q1, Q3) supply neither sharp alternatives nor a marked
-
-continuation and are not available for Postulate 6.
-
-
-
-Local Friendliness. Bong et al. (2020) proved, and tested with photons serving as observers, that if
-
-quantum dynamics can be controlled at the scale of an observer, then the absoluteness of observed
-
-events, locality, and no-superdeterminism cannot all hold. BCTGP keeps the absoluteness of observed
-
-events within each domain. On its collapse-type law the theorem’s premise fails, since
-
-superpositions of observer-scale systems do not persist long enough to be controlled. A foliation-
-
-dependent route that preserved such control would instead have to give up the theorem’s locality
-
-assumption, which CTGP’s cosmological slicing makes available without signaling.
-
-
-
-10.6 Gravity in Branch Domains and the Quantum-Gravity Outlook
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-Each branch domain’s geometry is sourced by that domain’s own matter. No branch domain gravitates in
-
-another, since no causal curve connects them (Proposition 17.28). This matches the one experiment
-
-that bears directly on the question. Page and Geilker (1981) set the positions of the masses in a
-
-Cavendish torsion balance by a radioactive decay. Had gravity been sourced by the average stress-
-
-energy over the alternatives, with no collapse, the balance would have responded to the average
-
-position; it responded to the actual one. The result excludes gravity sourced across alternatives
-
-and is consistent with each domain’s gravity following its own outcome.
-
-
-
-The closest worked model of gravity sourced by realized outcomes is the Newtonian theory of Tilloy
-
-and Diósi (2016), in which the stochastic mass density of a spontaneous-localization model sources
-
-the Newtonian potential, avoiding the faster-than-light signaling of standard semiclassical gravity.
-
-A relativistic version remains open. At a branching event the stress-energy of each successor
-
-changes discontinuously, and Einstein’s equations, which require local conservation through the
-
-Bianchi identity, cannot hold across the discontinuity itself. Part IX computes the jump for
-
-Gaussian collapse (Proposition Q13.16). The difficulty is not introduced by branching: single-domain
-
-CTGP on the collapse route faces it identically, and Postulate 6 adds no further discontinuity
-
-(Proposition 17.31). One known treatment, unimodular gravity, tolerates the small non-conservation
-
-by absorbing it into an effective cosmological constant (Josset, Perez, and Sudarsky 2017). It
-
-modifies the Einstein equations slightly and is noted here without being adopted.
-
-
-
-If gravity is quantum, branching is affected in ways that depend on the theory. Each event would
-
-then select matter and geometry together, so a domain’s geometry would come with its outcome rather
-
-than being sourced afterward, and the condition on events would become compatibility with the
-
-constraint equations of quantum gravity. Between events, a domain’s geometry could be in
-
-superposition and its cosmological time undefined. BCTGP fares better here than single-domain CTGP:
-
-after a branching event the alternative geometries lie in separate domains, each with its own τ,
-
-matched across domains by their common zero.
-
-
-
-Which theory holds matters further. If quantum gravity is strictly unitary, the stochastic law
-
-becomes the addition: the offshoots would correspond to branches the theory already contains, while
-
-the marked main line would be the extra structure. If gravity induces collapse, as in Penrose–Diósi
-
-models, collapse is physical and the stochastic law gains a physical basis, while the offshoots
-
-remain the extra structure. If quantum gravity is a causal set theory, generation fits naturally
-
-(§15.2), and sequential growth already forms a tree of possible growths; but because birth order is
-
-not physical (Proposition 17.13), branching must then be defined on label-independent events rather
-
-than on individual births. In canonical approaches, a physical clock field in each domain, such as

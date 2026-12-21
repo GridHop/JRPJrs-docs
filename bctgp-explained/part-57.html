@@ -1,4 +1,62 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 57 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 57 of 74 · 1,787 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav><main class="source"><div>makes events in two descriptions correspond. Agreement of probabilities is not enough, because one</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained — Part 57 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Branching Cosmic-Time Generative Presentism (BCTGP) — Explained</h1><p class="muted">Part 57 of 74 · 1,787 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav><main class="source"><div>    have total probability below 10⁻⁸, so any comparison convention that agrees with this one on</div>
+<div>    displacements of fewer than eight sites gives the same values to that accuracy. The values do</div>
+<div>    depend on the preparation and recording procedure: a clock not recorded at the first event, an</div>
+<div>    unsharp recording, or a comparison across more than one transition gives different values.</div>
+<div>&nbsp;</div>
+<div>Proof. (a) Clock subsystems are part of the physical state, and the law takes the complete present</div>
+<div>state as input; the choice of a subsystem as clock for purposes of description is not an input to</div>
+<div>the law. If a clock interacts with the system, event probabilities depend on the clock’s physical</div>
+<div>state, but that is a dependence on the present physical state, not on the choice of description. (b)</div>
+<div>and (c) follow from the definitions. (d) The first recording projects the clock onto a position</div>
+<div>eigenstate |r⟩. During the single intervening transition the clock is advanced by the stated</div>
+<div>propagator. By the Jacobi–Anger expansion, exp(−i θ (S + S†)) = Σ_{k∈ℤ} (−i)^k J_k(2θ) S^k, so on</div>
+<div>the infinite lattice the amplitude to move from r to r + m is, up to a phase, J_{m−1}(2θ). On the</div>
+<div>ring S^{32} = 1, and the amplitude for displacement m is the sum of the lattice amplitudes for all</div>
+<div>displacements congruent to m modulo 32. For m ∈ {−15, …, 16} the additional terms involve J_k(1.8)</div>
+<div>with |k| ≥ 16, each of magnitude below 10⁻¹⁴, so the ring probabilities differ from the lattice</div>
+<div>values J_{m−1}(1.8)² by less than 10⁻¹² in total. Summing the lattice values over m ≤ −1 gives</div>
+<div>Σ_{k≥2} J_k(2θ)² = (1 − J_0(2θ)² − 2 J_1(2θ)²)/2, using Σ_k J_k² = 1 and J_{−k}² = J_k², and m = 0</div>
+<div>gives J_{−1}(2θ)² = J_1(2θ)². The exact ring values were computed directly from the 32-site</div>
+<div>propagator. The computation is item 16 of Appendix B. □</div>
+<div>&nbsp;</div>
+<div>Proposition 14.2 has an external generative order built in: the stage index is a parameter of the</div>
+<div>model. It therefore shows that the three-way distinction of Definition 14.1 is consistent, and that</div>
+<div>clock-relative localization and ordering can differ from generative order without contradiction. It</div>
+<div>does not derive a definite generative order from clock-neutral data. That is the task of</div>
+<div>§§14.4–14.6.</div>
+<div>&nbsp;</div>
+<div>Q14.4 A Proposed Temporal Identification Criterion</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>Definition 14.3 (Temporal cross-frame identification; a proposal). A clock-relative description</div>
+<div>consists of a valid clock reduction, which may be partial, state-dependent, or defined only on a</div>
+<div>subspace, together with its domain of physical states. Two clock-relative descriptions identify the</div>
+<div>same CTGP history when (i) the physical state lies in both domains, (ii) they arise from the same</div>
+<div>realized event history, and (iii) they agree on every clock-neutral event proposition, that is,</div>
+<div>every Tier 1 proposition stated without reference to clock readings, that can be evaluated in both.</div>
+<div>A family of clock-relative descriptions is consistent when every pair satisfies (i)–(iii) on the</div>
+<div>intersection of their domains, and when, wherever three descriptions share a domain, the</div>
+<div>correspondences between events that they induce compose.</div>
+<div>&nbsp;</div>
+<div>The criterion deliberately does not require that two clocks assign the same time coordinates to</div>
+<div>events, nor that their conditional state vectors coincide. It is the temporal counterpart of</div>
+<div>Criterion 5.5, with clock-neutral event propositions in place of the translated truth profile.</div>
+<div>Criterion 5.5 identifies descriptions through a single global orbit, which presupposes globally</div>
+<div>defined unitary reductions. Definition 14.3 replaces that orbit by a family of overlapping</div>
+<div>admissible descriptions with consistency conditions on their common domains, which is what is needed</div>
+<div>when temporal reductions are partial, state-dependent, or available only locally (§14.1).</div>
+<div>&nbsp;</div>
+<div>Conjecture 14.4 (Clock-neutral realized-history equivalence). For a specified class of constrained</div>
+<div>systems with two admissible quantum clocks, possibly imperfect, and a clock-neutral normalized event</div>
+<div>instrument whose interventions are represented within the constraint, all valid clock reductions</div>
+<div>assign the same probabilities to corresponding finite realized-event histories. Moreover, on the</div>
+<div>domains of the reductions, the clock-neutral instrument intertwines with clock-relative instruments,</div>
+<div>R_A ∘ ℐ^{phys} = ℐ^A ∘ R_A and R_B ∘ ℐ^{phys} = ℐ^B ∘ R_B, for compositions of events as well as</div>
+<div>single events. This holds although the two descriptions can assign different temporal localizations,</div>
+<div>and different orderings, to the events.</div>
+<div>&nbsp;</div>
+<div>A statement of the conjecture for a given class must specify the domains of the reductions and what</div>
+<div>makes events in two descriptions correspond. Agreement of probabilities is not enough, because one</div>
 <div>physical state supports many instrument decompositions (Proposition 13.2). The conjecture therefore</div>
 <div>concerns a clock-neutral instrument, not merely a clock-neutral effect. A counterexample is</div>
 <div>possible: a clock-relative description may admit no globally valid ordering of the events. Section</div>
@@ -86,53 +144,4 @@
 <div>every ψ is attained, with χ(Δ) = U_Δ(τ)^{−1} ψ(τ − Δ). The argument for B, with</div>
 <div>ψ_B(τ′)(t_A) = U_{tA − τ′}(t_A) χ(t_A − τ′), is the same. (b) This follows from the form of H_Δ,</div>
 <div>read along the lines t_A = τ (relative to A) or t_B = τ′ (relative to B). (c) For Δ ∈ I and s ≥ s*,</div>
-<div>no interaction is active, so U_Δ(s) = e^{−iH_S(s − s*)} U_Δ(s*), and E_j commutes with the first</div>
-<div>factor. For τ ≥ s* this gives U_Δ(τ) O_j(Δ) = E_j U_Δ(τ), pointwise in t_B = τ − Δ, which is the</div>
-<div>first identity. For τ′ ≥ s* − δ_−, every point t_A = τ′ + Δ with Δ ∈ I satisfies t_A ≥ s*, and the</div>
-<div>same computation gives the second. The O_j are projections that commute because the E_j do, and they</div>
-<div>preserve H_{phys}^I because they act pointwise in Δ. Probabilities agree because the reductions are</div>
-<div>unitary. (d) Each O_j acts pointwise in Δ, so</div>
-<div>‖Π_j O_j^{(α_j)} Ψ‖² = ∫ ‖Π_j O_j^{(α_j)}(Δ) χ(Δ)‖² dΔ. (e) The probability is ⟨χ, 𝒰*† F_+ 𝒰*</div>
-<div>χ⟩ = ‖F_+ 𝒰* χ‖², in which the propagator 𝒰* is applied once, to the initial data χ = f_+ ⊗ ψ. By</div>
-<div>construction 𝒰*χ = (f(· − δ_1) W_1 ψ + f(· − δ_2) W_2 ψ)/√2, so F_+ 𝒰*χ = f_+ ⊗ (W_1 ψ + W_2 ψ)/2,</div>
-<div>whose squared norm is ½(1 + Re⟨W_1 ψ, W_2 ψ⟩). Since H_S = 0, U_Δ(s) = U_Δ(s*) for s ≥ s*, so at</div>
-<div>late readings R_A(τ) and R_B(τ′) differ from 𝒰* only by relabeling the offset as a reading of the</div>
-<div>other clock, which gives the stated forms. For a mixture, each branch has overlap ½ with f_+. □</div>
-<div>&nbsp;</div>
-<div>Proposition 14.5 proves clock-neutral equivalence for a specified family of instruments, late-record</div>
-<div>projective measurements built from commuting projections, together with the offset-coherent</div>
-<div>projection of part (e), in an ideal two-clock constrained model. It is the ideal-clock case of</div>
-<div>Conjecture 14.4 for this family only. It does not establish equivalence for arbitrary clock-neutral</div>
-<div>instruments, for events that occur while interactions are active, or for an indefinitely extended</div>
-<div>succession of physically generated records, and it is not a general solution of temporal-QRF</div>
-<div>compatibility. In the numerical check (Appendix C.2), a record written by an interaction keyed to A,</div>
-<div>with the offset spread over [0.06, 1.64], has probability 0.139627690767 in the clock-neutral</div>
-<div>description and in both reductions at late readings. Relative to A, the record probability is</div>
-<div>exactly zero before A-time 0, the start of the interaction. Relative to B, it is already 0.021 at</div>
-<div>B-time −1.0, because in part of the offset distribution the interaction has begun. For these</div>
-<div>instruments, the event, its probability, and its instrument are the same in both descriptions; only</div>
-<div>its temporal localization differs. With one interaction keyed to each clock and the offset in an</div>
-<div>equal superposition of two wave packets centered at −1.6 and +1.6, the record law is 0.706791827009</div>
-<div>in all three descriptions. This equals the equal-weight mixture of the two definite-order values,</div>
-<div>0.868488 and 0.545095.</div>
-<div>&nbsp;</div>
-<div>Part (e) answers the question that part (d) leaves open: whether the superposition of orders has</div>
-<div>operational consequences. It does, for an observable that measures the clocks’ relative offset in a</div>
-<div>coherent basis. In the numerical check, this probability is 0.926776695297 in the clock-neutral</div>
-<div>description and in both reductions, equal to ½(1 + Re⟨W_1 ψ, W_2 ψ⟩), whereas an incoherent mixture</div>
-<div>of the two offsets gives exactly ½. The statistic depends jointly on both orders. It is reproduced</div>
-<div>neither by one definite order common to both offsets, which would give 1, nor by an order correlated</div>
-<div>classically with the offset, which would give ½. This is a calculation within the model, not a</div>
-<div>device-independent certification of indefinite causal order, which would require a causal witness in</div>
-<div>the sense of Araújo et al. (2015).</div>
-<div>&nbsp;</div>
-<div>For CTGP, parts (d) and (e) have a specific lesson. The order of unitary interactions keyed to</div>
-<div>different clocks can be indefinite, with operational consequences, as in the analyses of Castro-Ruiz</div>
-<div>et al. (2020) and Baumann and Lock (2026). The realized events, the record outcomes and the outcome</div>
-<div>of an offset-coherent measurement, nevertheless have clock-neutral identities, probabilities, and</div>
-<div>instruments. CTGP’s definite-ordering commitment (C-e) concerns stages and the realized events</div>
-<div>located in them, not unitary couplings, so parts (d) and (e) do not conflict with it. What</div>
-<div>Proposition 14.5 does not supply is a generative order of the record events. Their instruments</div>
-<div>commute, so every order gives the same law, and designating one order as generative is interpretive</div>
-<div>in the sense of §14.6. The proposition is also limited by its idealizations. Ideal clocks have</div>
-<div>Hamiltonians unbounded below, and for clocks with bounded Hamiltonians the reductions are no longer</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav></body></html>
+<div>no interaction is active, so U_Δ(s) = e^{−iH_S(s − s*)} U_Δ(s*), and E_j commutes with the first</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-57.md">Raw Markdown</a><a href="part-56.html">Previous part</a><a href="part-58.html">Next part</a></nav></body></html>

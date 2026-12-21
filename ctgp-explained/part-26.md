@@ -1,6 +1,118 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 26 of 67 (1,795 words)
+Part 26 of 67 (1,800 words)
+
+physically meaningful local measure of geometric growth: it equals d(ln √h)/dτ and thus measures the
+
+fractional rate of change of local hypersurface volume along the matter congruence. Rather than
+
+defining ontological growth as dM/dσ — which treats the generated domain as if it were a scalar
+
+quantity — CTGP uses the foliation expansion to characterize growth. The change of θ is governed by
+
+Proposition 17.6; it is constrained directly by matter content through the Einstein equations.
+
+Cosmologically, this yields a physically meaningful picture: in the early dense universe, θ is large
+
+(rapid geometric expansion); in the matter-dominated and late universe, the Raychaudhuri equation
+
+predicts the observed deceleration and re-acceleration through the curvature and energy-condition
+
+terms, without requiring the parameter dM/dσ to be interpreted as a rate of literal spacetime
+
+production.
+
+
+
+Proposition 17.13 (Compatibility with Causal-Set Quantum Gravity). Let a discrete causal set (C, ≺)
+
+be generated via sequential growth dynamics in the sense of Rideout and Sorkin (2000). Assume the
+
+continuum limit of (C, ≺) yields a globally hyperbolic spacetime (M, g) with a smooth temporal
+
+function σ whose level sets are spacelike Cauchy hypersurfaces (Bernal–Sánchez). Then: (1) the
+
+directional causal structure — past ⊂ M(σ), future ∉ M(σ) — is preserved in the continuum limit; (2)
+
+every element in the causal set has a finite causal past at any finite stage of growth, and no
+
+future elements are present at that stage; (3) the element-by-element addition of causal elements in
+
+sequential growth dynamics represents one possible discrete realization of CTGP’s fundamentally
+
+continuous generative flow, whose large-N limit may correspond to the continuum σ (§6.2). The
+
+direction of compatibility runs from CTGP’s continuous generative-flow ontology to causal-set models
+
+as discrete instantiations, not the reverse. Therefore, CTGP’s commitment to causality and the
+
+ontologically open future is compatible with at least one well-defined approach to quantum gravity.
+
+The claim that quantum gravity necessarily violates causality is accordingly a contingent
+
+interpretive claim, not a result established by any current quantum-gravity framework with empirical
+
+support. Remark: This result is stated as a compatibility proposition rather than a theorem because
+
+it depends on the unestablished identification of causal set theory as the correct theory of quantum
+
+gravity. Its purpose is to demonstrate that CTGP’s causal commitments are not undermined by quantum-
+
+gravity considerations in at least one well-developed approach.
+
+
+
+Because sequential growth dynamics is label-invariant, the birth order of elements is not itself
+
+physical; the compatibility asserted here concerns the directional causal structure of (1) and (2),
+
+not the identification of a global present, which CTGP supplies separately through cosmological time
+
+(§15.2).
+
+
+
+Theorem 17.14 (Constraint Stability under CTGP Perturbations). Let U = (h_{ij}, K_{ij}, matter)
+
+denote ADM variables governed by ∂_t U = ℰ(U) + ε 𝔻(U), where ℰ is the standard Einstein–matter
+
+dynamics and ε 𝔻 represents CTGP-induced perturbative corrections. Define the constraint vector
+
+C = (ℋ, ℋ_i). Then the constraint propagation system satisfies ∂_t C = A^i(U)∂_i C + B(U)C + ε S(U).
+
+Assume that this system is symmetric hyperbolic, as it is in the standard well-posed formulations of
+
+the Einstein–matter equations, and that U remains bounded in H^s on a finite interval [0, T]. For
+
+Sobolev index s > 5/2 and vanishing initial constraints C(0) = 0,
+
+‖C(t)‖_{H^{s−1}} ≤ ε e^{Kt} ∫_0^t ‖S(U(τ))‖_{H^{s−1}} dτ for 0 ≤ t ≤ T, where K depends on that
+
+bound and on the coefficients A^i and B. Constraint violation therefore remains O(ε) in Sobolev norm
+
+on any finite interval over which the solution stays bounded. The appropriate statement is a
+
+Sobolev-norm control bound rather than a fixed numerical tolerance: CTGP-compatible perturbations
+
+preserve constraint structure to leading order. □
+
+
+
+Theorem 17.15 (Constraint-Compatible Foliation Gluing). Let U^{(1)} and U^{(2)} be solutions of the
+
+Einstein–matter system in Sobolev class H^s (s > 5/2 + 1) on overlapping globally hyperbolic charts
+
+V_1, V_2 whose initial data differ on the overlap by an amount that is small in H^{s−1}(V_1 ∩ V_2);
+
+call this difference the overlap mismatch. Let χ_1, χ_2 be a partition of unity subordinate to V_1,
+
+V_2 and define blended initial data U_0 = χ_1 U_0^{(1)} + χ_2 U_0^{(2)}. Assume that the conformal
+
+method projects the blended data onto the constraint manifold with a correction that depends
+
+continuously on the overlap mismatch and vanishes when the mismatch vanishes. Then, provided the
+
+mismatch is sufficiently small, there exist T > 0 and a unique local solution
 
 U ∈ C([0,T], H^s) ∩ C^1([0,T], H^{s-1}) with stability bound
 
@@ -185,143 +297,3 @@ formal content of the statement in §5.2.1 that the present universe’s Lucreti
 accumulated without loss and covers every detail of its past: condition (b) makes the profile
 
 complete and correct at each stage, and Proposition 17.22 keeps what it represents about every
-
-earlier stage unchanged as generation proceeds.
-
-
-
-Proposition 17.23 (Surface-Relative Cosmological Time). Let (M, g) be globally hyperbolic and S a
-
-spacelike Cauchy surface, and let τ_S be the signed Lorentzian distance from S (§6.10.1). Then on
-
-each side of S, τ_S is the cosmological time of that region with S as its past (respectively future)
-
-boundary; it is finite, tends to zero on approach to S, and its level sets are future
-
-(respectively past) Cauchy surfaces. Consequently σ = F(τ_S), with F strictly increasing, is an
-
-admissible generation parameter through S. In an exact FLRW universe with a single bounce, taking S
-
-to be the surface of zero mean curvature at the bounce makes τ_S cosmic time measured from the
-
-bounce.
-
-
-
-Proof sketch. Restrict to the open region I^+(S), itself globally hyperbolic. Every past-
-
-inextendible causal curve in it approaches S, and J^−(p) ∩ J^+(S) is compact for each p, so the
-
-supremum defining τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of
-
-I^+(S) is regular. Theorem 17.4 then applies to that region, and the same argument with time
-
-reversed applies to I^−(S). □
-
-
-
-Proposition 17.24 (Past-tensed properties cannot be copied). Let σ′ < σ_c ≤ σ. For every non-tensed
-
-proposition φ,
-
-
-
-        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ′} ⊨ φ.
-
-
-
-Consequently no process occurring at σ_c adds or removes any past-tensed property of the present
-
-world concerning a stage σ′ < σ_c. In particular, if a process at σ_c produces a system y that did
-
-not exist at σ′, then W_σ instantiates no property Had(σ′, φ) with φ attributing to y a condition at
-
-σ′, however exactly the configuration of y matches that of a system x that did exist at σ′.
-
-
-
-Proof. The displayed equivalence is Definition 17.20(b). Its right-hand side concerns only the world
-
-at σ′ and makes no reference to any later stage, so nothing occurring at σ_c > σ′ bears on it. If y
-
-did not exist at σ′, then W_{σ′} ⊨ φ fails for every φ attributing to y a condition at σ′, since
-
-nothing at σ′ is y; hence Had(σ′, φ) is not instantiated. □
-
-
-
-Proposition 17.25 (Motion at a stage and movement over a span). Let a system x persist through every
-
-stage of [σ_A, σ_B], with σ_B < σ, and let x(σ′) denote its position at stage σ′ relative to a given
-
-reference frame. (i) If x exists at σ, whether it is in motion at σ is fixed by its state at σ,
-
-through its momentum p(σ) relative to the frame, which belongs to that state (§5.1); no stage other
-
-than σ enters. (ii) For x(σ_A) ≠ x(σ_B), “x moved from x(σ_A) to x(σ_B)” is true at σ iff W_σ
-
-instantiates both Had(σ_A, x is at x(σ_A)) and Had(σ_B, x is at x(σ_B)). (iii) Under dynamics with
-
-continuous solutions (§§7–8), σ′ ↦ x(σ′) is continuous on [σ_A, σ_B], and for every σ′ in that
-
-interval
-
-
-
-        W_σ instantiates Had(σ′, x is at x(σ′)).
-
-
-
-The movement therefore passed through a place at every intermediate stage and omitted none.
-
-
-
-Proof. (i) is the definition of a state (§5.1) applied to x. (ii) and (iii) follow from Definition
-
-17.20(a)–(b), applied to the propositions “x is at P”, since x was at x(σ′) at each σ′ ∈ [σ_A, σ_B];
-
-the continuity of σ′ ↦ x(σ′) is the continuity in time of solutions of the field equations and
-
-equations of motion (§7). □
-
-
-
-====================================================================================================
-
-PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-Overview of Parts V–X
-
-----------------------------------------------------------------------------------------------------
-
-
-
-Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
-
-raising a foundational question for single-outcome theories: how can frame-dependent descriptions
-
-represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
-
-the present exists, that physical reality is generated through successive stages, and that truths
-
-about the determinate past are grounded in primitive past-tensed properties of the present world. We
-
-develop a mathematical compatibility framework connecting these commitments to QRF covariance,
-
-stochastic quantum instruments, and relativistic measurement theory.
-
-
-
-We first construct an explicit QRF-covariant, single-outcome quantum model using relational GRW-type
-
-events and a Lucretian truth profile. We establish a frame-independent determinacy criterion,
-
-characterize when different frame descriptions identify the same complete physical state and
-
-realized history, and prove covariance of the generative law and its history probabilities. We

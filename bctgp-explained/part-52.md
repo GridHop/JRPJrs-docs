@@ -1,6 +1,108 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 52 of 74 (1,794 words)
+Part 52 of 74 (1,787 words)
+
+    φ(h_x), which equals the symplectic product of Eh_x with the Cauchy data of the field on the
+
+    level set T = T(x). It can therefore be applied when the generative present reaches T(x), and
+
+    the centers in each successive slab of cosmological time are drawn from that slab alone. The
+
+    process is generated forward along cosmological time from the present field state and the
+
+    realized events, with no future input. This is forward generation of the mathematical
+
+    description; it is not a fully local dynamical implementation, because the support of h_x
+
+    extends to T(x) + τ.
+
+
+
+    (e) *Preferred-frame structure.* Each collapse changes the expected renormalized stress–energy
+
+    tensor by T^{cl}[Eh_x]/(4σ²) (Proposition 13.16(d)), which is invariant under the rotations
+
+    about the comoving worldline through x. In the flat local model with rotation-invariant
+
+    smearings, the mean four-momentum injected per unit four-volume is λ ΔP(h), a fixed timelike
+
+    vector at rest in the cosmic frame. This is a property of field expectation values and a
+
+    theoretical prediction of the free-field model, not by itself a measurable signature (see the
+
+    discussion of measurable signatures below). The order that the rule assigns to law collapses
+
+    among themselves, by contrast, affects only the joint law of their outcomes: their unread
+
+    channels commute, so reordering law collapses among themselves, without changing their positions
+
+    relative to other operations, leaves every unconditioned statistic of those other operations
+
+    unchanged. For two collapses with E(h_i, h_j) ≠ 0 whose centers differ in cosmological time by
+
+    at most 2τ, the joint law of the outcomes depends on which center is earlier in cosmological
+
+    time (Proposition 13.23). When such centers are spacelike-separated, different inertial frames
+
+    would order them differently, so the ordering rule produces cosmic-frame-dependent correlations
+
+    among collapse outcomes.
+
+
+
+    (f) *Infinite histories when past regions are finite.* Suppose that every past region D_t = { p
+
+    : t_0 < T(p) ≤ t } has finite four-volume, as in spatially closed FLRW spacetimes; every level
+
+    set of T has four-volume zero. Then almost surely only finitely many centers lie in each D_t and
+
+    no two share a value of T, so the centers form a sequence x_1, x_2, … ordered by T, which is
+
+    finite if the region of centers has finite four-volume and infinite otherwise. There is a unique
+
+    probability measure on the corresponding histories of marked centers, finite or infinite, whose
+
+    marginal on the centers and outcomes in each D_t is the law of part (a) for the domain D_t. This
+
+    projective consistency holds for the nested past regions D_t. It does not hold for an arbitrary
+
+    subdomain D of finite four-volume: collapses outside D that precede some of those in D change
+
+    the state before them, so the marginal of the global law on D differs in general from the law of
+
+    part (a) for D, which applies only the collapses in D. If these regions have infinite four-
+
+    volume, as in spatially infinite FLRW spacetimes, every slab of cosmological time contains
+
+    infinitely many centers almost surely, so its collapses cannot be applied one after another in
+
+    order of T, and the existence of a global process is open.
+
+
+
+Proof. (a) A finite sequence of normalized instruments composes to a normalized instrument. (b)
+
+Lemma 13.26 and Theorem 13.21(a). (c) Theorem 13.17 with Corollary 13.18; the conditions of the
+
+theorem do not depend on how the order of the operations was chosen. (d) For a free field on a
+
+globally hyperbolic spacetime, φ(h) = ∫_Σ ((Eh) ∇_{nφ} − φ ∇_n(Eh)) dΣ for every Cauchy surface Σ,
+
+up to a sign fixed by the convention for E (Wald 1994), and the level sets of T are Cauchy surfaces
+
+by assumption. The statement about the centers is Theorem 13.21(e). (e) Proposition 13.16(c) and
+
+(d), the rotational symmetry of h_x, and Campbell’s formula give the energy–momentum. The unread
+
+channels commute because each multiplies every Weyl operator by a number, so their duals commute on
+
+the Weyl operators and, being normal, on the von Neumann algebra those operators generate, which
+
+contains every observable of the field. The order dependence of the joint outcome law is Proposition
+
+13.23. (f) Since Vol_g(D_t) is finite, the Poisson count in D_t is finite almost surely, and since
+
+level sets have four-volume zero, ties in T have probability zero. Given the past, the next center
 
 is the first Poisson point above the current value of T, by the complete independence of the Poisson
 
@@ -153,113 +255,3 @@ such effect depends on λ, σ, τ, ℓ, and c, which are not fixed. Fourth, any 
 compared with the experimental bounds on collapse-induced heating (Bassi et al. 2013) and on
 
 preferred-frame effects (Kostelecký & Russell 2011). Until these are supplied, the energy–momentum
-
-injection is a stated prediction of the candidate, not an established observable consequence, and
-
-the same holds for the other effects named in the third limit.
-
-
-
-Timing and physical realization. The first limit raises the question whether the collapses can be
-
-timed or realized differently. Three implementations can be compared. Center-time ordering, rule
-
-(iii) of Candidate extension 13.27, applies each collapse when the generative present reaches the
-
-center of its region. Completion-time ordering applies it only when the whole region lies in the
-
-generated past. A physical realization replaces each postulated instrument by the reading of a probe
-
-coupled locally to the field and derives the instrument from the coupled dynamics. Propositions
-
-13.29 and 13.31 state what holds for the second and the third.
-
-
-
-Proposition 13.29 (Completion-time ordering). In Candidate extension 13.27, replace rule (iii) by
-
-the rule that the collapse at x is applied when the generative present reaches T(x) + τ, the largest
-
-value of T on its support, collapses being applied in order of increasing T(x) + τ.
-
-
-
-    (a) *Same law.* Because every smearing has the same half-width τ, the completion-time order of
-
-    every configuration is its center-time order. The two rules therefore define the same joint law
-
-    of centers and outcomes on every domain of finite four-volume, and the same measure on infinite
-
-    histories in the setting of Proposition 13.28(f).
-
-
-
-    (b) *Surviving properties.* Parts (a), (b), (c), (e), and (f) of Proposition 13.28 hold for the
-
-    completion-time rule, with the same proofs.
-
-
-
-    (c) *Forward generation from the generated past.* When the collapse at x is applied, its support
-
-    lies in the region T ≤ T(x) + τ, which has already been generated, and φ(h_x) is a function of
-
-    the Cauchy data of the field on the level set T = T(x) + τ within the compact set in which that
-
-    level set meets the causal future of O_x.
-
-
-
-    (d) *Varying half-widths.* If the half-width varied from center to center, the two rules would
-
-    order some configurations differently. Lemma 13.26(b), which concerns translates of a single
-
-    region, would then apply to neither rule, and part (b) of Proposition 13.28 would need a
-
-    separate proof for whichever rule was used.
-
-
-
-Proof. (a) T(x) + τ < T(x′) + τ exactly when T(x) < T(x′), so the two rules apply the same
-
-instruments in the same order. (b) This follows from (a). (c) Every point of O_x has T ≤ T(x) + τ.
-
-Let Σ be the level set T = T(x) + τ. Since T increases strictly along future-directed causal curves,
-
-a point of Σ in the causal past of O_x lies in O_x. The solution Eh_x vanishes outside the union of
-
-the causal past and the causal future of O_x, so on Σ it vanishes outside the intersection of Σ with
-
-the causal future of O_x, which is compact because Σ is a Cauchy surface and O_x is compact. The
-
-formula for φ(h_x) in the proof of Proposition 13.28(d) then involves only the Cauchy data in that
-
-set. (d) With half-widths τ_x that depend on the center, the order of the values T(x) + τ_x differs
-
-in general from the order of the values T(x). □
-
-
-
-Completion-time ordering thus changes when, in the generative succession, each collapse is applied,
-
-and it changes no probability. It removes the feature that a collapse is applied before part of its
-
-region has been generated. It does not supply a mechanism: the collapse is still an instantaneous
-
-update of the state on one level set by a function of field data in a region whose size is set by ℓ
-
-and τ, and its outcome refers to a field configuration that by then lies in the generated past.
-
-
-
-Gapless pointers. Section 13.6 derives a two-outcome instrument from a gapless two-level detector.
-
-The Gaussian collapse is obtained in the same way from a pointer with a continuous reading, in the
-
-manner of von Neumann’s measurement model (see Wiseman & Milburn 2010). Write the causal propagator
-
-as E(f, h) = E_{ret}(f, h) − E_{ret}(h, f), where E_{ret}(f, h) = ±∫ f (G_{ret} h) dVol_g, G_{ret}
-
-is the retarded fundamental solution of the field equation, and the sign is fixed by the convention
-
-for E. Then E_{ret}(f, h) = 0 unless the support of f meets the causal future of the support of h.

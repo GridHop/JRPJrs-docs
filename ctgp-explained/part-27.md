@@ -1,6 +1,146 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 27 of 67 (1,800 words)
+Part 27 of 67 (1,794 words)
+
+earlier stage unchanged as generation proceeds.
+
+
+
+Proposition 17.23 (Surface-Relative Cosmological Time). Let (M, g) be globally hyperbolic and S a
+
+spacelike Cauchy surface, and let τ_S be the signed Lorentzian distance from S (§6.10.1). Then on
+
+each side of S, τ_S is the cosmological time of that region with S as its past (respectively future)
+
+boundary; it is finite, tends to zero on approach to S, and its level sets are future
+
+(respectively past) Cauchy surfaces. Consequently σ = F(τ_S), with F strictly increasing, is an
+
+admissible generation parameter through S. In an exact FLRW universe with a single bounce, taking S
+
+to be the surface of zero mean curvature at the bounce makes τ_S cosmic time measured from the
+
+bounce.
+
+
+
+Proof sketch. Restrict to the open region I^+(S), itself globally hyperbolic. Every past-
+
+inextendible causal curve in it approaches S, and J^−(p) ∩ J^+(S) is compact for each p, so the
+
+supremum defining τ_S(p) is finite and τ_S → 0 along curves approaching S: the cosmological time of
+
+I^+(S) is regular. Theorem 17.4 then applies to that region, and the same argument with time
+
+reversed applies to I^−(S). □
+
+
+
+Proposition 17.24 (Past-tensed properties cannot be copied). Let σ′ < σ_c ≤ σ. For every non-tensed
+
+proposition φ,
+
+
+
+        W_σ instantiates Had(σ′, φ)  ⟺  W_{σ′} ⊨ φ.
+
+
+
+Consequently no process occurring at σ_c adds or removes any past-tensed property of the present
+
+world concerning a stage σ′ < σ_c. In particular, if a process at σ_c produces a system y that did
+
+not exist at σ′, then W_σ instantiates no property Had(σ′, φ) with φ attributing to y a condition at
+
+σ′, however exactly the configuration of y matches that of a system x that did exist at σ′.
+
+
+
+Proof. The displayed equivalence is Definition 17.20(b). Its right-hand side concerns only the world
+
+at σ′ and makes no reference to any later stage, so nothing occurring at σ_c > σ′ bears on it. If y
+
+did not exist at σ′, then W_{σ′} ⊨ φ fails for every φ attributing to y a condition at σ′, since
+
+nothing at σ′ is y; hence Had(σ′, φ) is not instantiated. □
+
+
+
+Proposition 17.25 (Motion at a stage and movement over a span). Let a system x persist through every
+
+stage of [σ_A, σ_B], with σ_B < σ, and let x(σ′) denote its position at stage σ′ relative to a given
+
+reference frame. (i) If x exists at σ, whether it is in motion at σ is fixed by its state at σ,
+
+through its momentum p(σ) relative to the frame, which belongs to that state (§5.1); no stage other
+
+than σ enters. (ii) For x(σ_A) ≠ x(σ_B), “x moved from x(σ_A) to x(σ_B)” is true at σ iff W_σ
+
+instantiates both Had(σ_A, x is at x(σ_A)) and Had(σ_B, x is at x(σ_B)). (iii) Under dynamics with
+
+continuous solutions (§§7–8), σ′ ↦ x(σ′) is continuous on [σ_A, σ_B], and for every σ′ in that
+
+interval
+
+
+
+        W_σ instantiates Had(σ′, x is at x(σ′)).
+
+
+
+The movement therefore passed through a place at every intermediate stage and omitted none.
+
+
+
+Proof. (i) is the definition of a state (§5.1) applied to x. (ii) and (iii) follow from Definition
+
+17.20(a)–(b), applied to the propositions “x is at P”, since x was at x(σ′) at each σ′ ∈ [σ_A, σ_B];
+
+the continuity of σ′ ↦ x(σ′) is the continuity in time of solutions of the field equations and
+
+equations of motion (§7). □
+
+
+
+====================================================================================================
+
+PARTS V–X. Quantum Reference Frames and Single-Outcome Dynamics
+
+====================================================================================================
+
+
+
+----------------------------------------------------------------------------------------------------
+
+Overview of Parts V–X
+
+----------------------------------------------------------------------------------------------------
+
+
+
+Quantum reference frames (QRFs) permit different quantum systems to serve as reference frames,
+
+raising a foundational question for single-outcome theories: how can frame-dependent descriptions
+
+represent one objectively realized history? Cosmic-Time Generative Presentism (CTGP) holds that only
+
+the present exists, that physical reality is generated through successive stages, and that truths
+
+about the determinate past are grounded in primitive past-tensed properties of the present world. We
+
+develop a mathematical compatibility framework connecting these commitments to QRF covariance,
+
+stochastic quantum instruments, and relativistic measurement theory.
+
+
+
+We first construct an explicit QRF-covariant, single-outcome quantum model using relational GRW-type
+
+events and a Lucretian truth profile. We establish a frame-independent determinacy criterion,
+
+characterize when different frame descriptions identify the same complete physical state and
+
+realized history, and prove covariance of the generative law and its history probabilities. We
 
 distinguish physical-state identity, historical identity, and observational indistinguishability,
 
@@ -213,127 +353,3 @@ A prior analysis of these questions proposed the schematic representation
         Ω_σ = (S_σ, L_σ),   S_{σ′} ∼ K(S_{σ′} | S_σ),   L_{σ′} = L_σ ∪ ΔL_{σ→σ′},
 
 
-
-in which S_σ is the present physical state governing successor-state generation, L_σ is the present
-
-world’s Lucretian past-tensed truth profile, K is a stochastic generative law, and ΔL_{σ→σ′}
-
-represents the truths newly acquired about what occurred during the transition. It drew a key
-
-distinction: CTGP’s unique factual history must be grounded in the chosen single-outcome quantum
-
-ontology, and L represents truths about the history actually generated rather than serving as an
-
-independent mechanism that determines which history occurs. It identified four tasks:
-
-
-
-    (T1) Which propositions are determinate under the chosen quantum ontology.
-
-
-
-    (T2) How corresponding physical facts are identified across quantum reference frames.
-
-
-
-    (T3) Whether valid QRF transformations preserve the truth of those corresponding propositions.
-
-
-
-    (T4) How Lucretian past-tensed properties relate to the physical quantum state without
-
-    introducing unjustified dynamical assumptions.
-
-
-
-It added a fifth requirement: a QRF-compatible single-outcome model must also satisfy CTGP’s
-
-requirements of definite generative ordering and generability (T5). It also posed the question at
-
-the heart of T2: how can one establish that two frame descriptions refer to the same realized
-
-history, rather than simply assuming that they do?
-
-
-
-This preprint addresses all five tasks by construction. It specifies a class of QRF-covariant,
-
-single-outcome stochastic quantum dynamics, shows that every member of the class admits a CTGP
-
-interpretation, and proves what that interpretation implies. The strategy has three parts. First,
-
-the underlying present state lives in the perspective-neutral (gauge-invariant) Hilbert space of the
-
-QRF framework, and frame descriptions are obtained from it by unitary reduction maps. Second, the
-
-single-outcome dynamics is a stochastic quantum instrument whose operators are invariant under the
-
-symmetry group, so that each outcome is a frame-independent event; this is a relational version of
-
-the flash ontology of the Ghirardi–Rimini–Weber (GRW) collapse model (Ghirardi, Rimini & Weber 1986;
-
-Bell 1987; Tumulka 2006). Third, the truth profile L is defined as the past-tensing of the realized
-
-states and events, so that it is generated by the dynamics rather than feeding into it, and the
-
-space of admissible profiles is specified exactly.
-
-
-
-Two clarifications fix the status of the results. First, QRF covariance is not discovered here;
-
-within the perspective-neutral framework it is automatic for any law defined on physical states
-
-(Remark 3.9). What is shown is that a CTGP interpretation can be placed on such dynamics
-
-consistently, and what follows when it is. Second, the question whether CTGP contributes anything
-
-beyond “a QRF-covariant single-outcome model with an attached historical truth profile” has a
-
-definite answer, given in §11: CTGP’s generability, single-outcome, frame-invariant determinacy, no-
-
-revision, and definite-ordering requirements each exclude models that are QRF-covariant, and, within
-
-the perspective-neutral construction, the requirement that every realized event carry physical
-
-states to physical states makes the collapse operators act as relational operators.
-
-
-
-In brief, the answers are as follows. Determinacy is not frame-relative (§5.1). Two frame
-
-descriptions describe the same present and the same history exactly when they belong to one orbit of
-
-frame descriptions of a single complete state, which is equivalent to an explicit criterion on
-
-stage, state, and truth profile (§5.2). Matching states is not sufficient, because a present state
-
-does not fix its past; what settles identity of history is the truth profile (§5.2, §5.5). Valid
-
-frame changes intertwine the generative law, so the probability measure over histories, the
-
-conditional independence of the future from the past, and the truth of every determinate proposition
-
-are the same in every frame (§5.3–5.4). And L sits beside the quantum state without driving it: it
-
-is not a function of the present state, the law never takes it as input, and given the law it is
-
-accurate to the state it accompanies (§4.6, §5.6). Part VII shows that an explicit dynamics, in
-
-discrete-stage and continuous-time form, has all of these properties.
-
-
-
-Part IX looks beyond the finite model. Relativistic quantum field theory, temporal quantum reference
-
-frames, and quantum gravity each put CTGP’s commitments under new pressure, and none of them can be
-
-settled by the constructions of Parts VI–VIII. Part IX therefore turns the commitments into an
-
-admissibility criterion and proves what can be proved now. In finite form, this includes a realized-
-
-history consistency theorem under which, in causally local finite models, the choice of generative
-
-foliation is empirically invisible. In relativistic form, it includes networks of gapless detectors
-
-on a free field with operational no-signaling in Sorkin’s configuration, a regulated spontaneous-

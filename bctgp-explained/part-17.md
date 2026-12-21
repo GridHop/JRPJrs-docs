@@ -1,6 +1,136 @@
 # Branching Cosmic-Time Generative Presentism (BCTGP) — Explained
 
-Part 17 of 74 (1,784 words)
+Part 17 of 74 (1,795 words)
+
+analogous: the Einstein equations are foliation-neutral, but the physical solution — a universe
+
+filled with matter in a particular configuration — fixes a metric whose cosmological time is, on
+
+large scales, the CMB rest frame.
+
+
+
+9.4 Cosmological Simultaneity and Relativistic Locality
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP distinguishes three senses of “present” that are often conflated in objections to the
+
+framework.
+
+
+
+    Local physical present: what an observer experiences at their worldline. This is the
+
+    phenomenological present, dependent on local physical processes and subject to the usual
+
+    relativistic effects of time dilation and gravitational redshift. The local present is the
+
+    observer’s own portion of the ontological present, not a separate present.
+
+
+
+    Cosmological present: the current level set of cosmological time τ. The foliation by these level
+
+    sets is fixed by the spacetime geometry; the large-scale matter distribution of the universe
+
+    shapes that geometry through the Einstein equations, and so shapes the foliation without
+
+    defining it (§6.3). Observationally, the foliation is approximated by the CMB rest frame. This
+
+    is a physically grounded quantity, not an observer-dependent one: any observer can in principle
+
+    determine the CMB frame and locate themselves within it.
+
+
+
+    Ontological present: the boundary between the generated domain M(σ) and the ungenerated future.
+
+    This is the active edge at which new hypersurfaces are produced, parameterized by σ.
+
+
+
+CTGP’s present edge Σ_σ is identified with the cosmological present rather than with Newtonian
+
+absolute simultaneity or with any particular observer’s local present. Consequently, CTGP preserves
+
+local Lorentz invariance while maintaining a physically motivated global generation parameter. The
+
+resulting “universal tick” is therefore not a universal clock visible identically to every observer
+
+but a cosmologically grounded ordering relation associated with the generation of new hypersurfaces.
+
+Nor does “tick” imply discreteness: the ordering is continuous, and no gap separates the level sets
+
+it orders (§3.2). Much confusion disappears once these three senses of present are kept distinct:
+
+local simultaneity is observer-dependent and Lorentz-relative; cosmological simultaneity is fixed by
+
+the geometry that the matter distribution shapes; ontological simultaneity concerns what has been
+
+generated and what has not.
+
+
+
+9.4.1 Co-presence, Cosmic Time, and Synchronization
+
+
+
+Co-presence is not a relation added to existence but a consequence of it. Since only the present
+
+exists — earlier stages have ceased to exist and later ones are ungenerated — everything that exists
+
+belongs to a single generative stage of reality: the present stages of all branch domains at one
+
+value of cosmological time. This is why CTGP requires a global foliation: existence cannot be frame-
+
+relative, so there must be one fact about which events constitute the present. Cosmological time
+
+specifies which surfaces these are (§6.1).
+
+
+
+Membership in Σ_σ is co-presence, and because Σ_σ is a level set of the generation parameter, co-
+
+presence is equality of σ: two co-present events occur at the same cosmological generation stage
+
+because they carry the same value of σ. This is not a correlation between two facts but a single
+
+fact stated twice. In the emergent geometric regime, where σ is a monotone relabeling of
+
+cosmological time (Postulate 3), this is what “same cosmic time” refers to; prior to geometric
+
+emergence σ remains an ordering parameter and the equality still holds, without presupposing proper
+
+time. What does not follow from equality of σ is equality of proper time, which differs between
+
+worldlines under relative motion and differing gravitational conditions; synchronization in any
+
+operational sense, since co-present events may exchange no timing signals and need not be in causal
+
+contact; or sameness of rate, since systems undergoing radically different physical processes are
+
+generated within the same Σ_σ.
+
+
+
+The point is clearest for spacelike-separated events. Consider a person on Earth raising an arm and,
+
+billions of light years away, another person raising an arm. Neither event lies in the other’s past
+
+light cone; neither can influence the other, and in an expanding universe the two may never enter
+
+causal contact at all. CTGP nonetheless holds that there is a fact of the matter as to whether the
+
+two events belong to the same Σ_σ, and that this fact is fixed by the cosmological foliation rather
+
+than by any observer’s frame. The two movements are unrelated, uncoordinated, and unsynchronized.
+
+What they share is the same cosmological generation parameter σ, and therefore the same generative
+
+stage — and that equality carries no implication of shared proper time, shared rate, or any
 
 coordination whatever between them.
 
@@ -151,91 +281,3 @@ chain has its own length; this is why different chains between the same two even
 different times. The definition applies alike to past, present, and future times, and these readings
 
 differ only over which events of a chain exist: in the block universe, all of them; in the growing
-
-block, the past and present ones; in CTGP and BCTGP, the present ones, with earlier events having
-
-existed and any later events yet to exist. Under CTGP and BCTGP, the present time is the length of
-
-the chains that end at present events, a past time is the length a chain had up to an event that
-
-occurred, and any future time is the length a chain will have up to an event yet to be generated.
-
-
-
-Both terms of the definition are standard. A chain is a set of events in which every pair is
-
-causally ordered. In the continuum, a causal curve is such a chain, with every event along it and
-
-none missing, so the chain is gapless, and its length is the proper time along it: for a causal
-
-curve γ(λ) with tangent ẋ^μ = dx^μ/dλ, L(γ) = ∫ √(−g_{μν} ẋ^μ ẋ^ν) dλ, in signature −+++ and units
-
-with c = 1. CTGP is formulated in the continuum, and causal-set models are possible discrete
-
-realizations of it rather than its foundation. In such a realization the same definition is read
-
-discretely: the length of a chain is its number of links, a link being, in the established usage of
-
-causal set theory, a causal relation between two elements with no element between them, and on large
-
-scales the number of links in the longest chain between two elements is proportional to the proper
-
-time between them (Brightwell and Gregory 1991). Proper time is thus the continuum counterpart of
-
-the link count, and the definition reads the same way in both settings.
-
-
-
-Local time and cosmological time are both lengths of chains in this sense, and they differ in which
-
-chain is measured, not in what is measured. A system’s local time between two events on its
-
-worldline γ is the length of the part of γ between them. The cosmological time of an event p is the
-
-length of the longest chain ending at p, τ(p) = sup{L(γ) : γ a past-directed causal curve from p}
-
-(Theorem 17.4). The amounts can differ, but the causal order they give cannot. If q lies in the
-
-causal future of p, q ∈ J^+(p) with q ≠ p, then τ(p) < τ(q), because cosmological time increases
-
-strictly along every future-directed causal curve, and on any worldline through both events the
-
-local time at p is less than the local time at q. The amounts are related by
-
-L(γ) ≤ d(p, q) ≤ τ(q) − τ(p) for every causal curve γ from p to q, where d(p, q) is the length of
-
-the longest chain from p to q. Two systems that separate at p and meet again at q, as in the twin
-
-paradox, carry chains of different lengths, yet both place p before q, and the cosmological time
-
-elapsed between p and q bounds both. Along a light ray the length is zero, yet emission precedes
-
-absorption and τ increases from one to the other, so the order holds even where the amount vanishes.
-
-Co-presence extends the ordering to every event. Every event on every worldline lies on some level
-
-set of cosmological time, so every event, including every event of local time, belongs with all
-
-other events of its level set to one universe-wide instant, whether or not any chain connects them.
-
-Spacelike-separated events, which no chain connects, are ranked neither way by the causal order;
-
-cosmological time places them at a shared instant, where they are co-present, or at different
-
-instants, and in neither case does it contradict the causal order. Local time cannot contradict it
-
-either, since a system’s clock orders only events on its own worldline. The causal order of events
-
-is therefore the same whether read from cosmological time or from local time. In BCTGP, no chain
-
-connects events in different branch domains, yet each event’s cosmological time is the length of the
-
-longest chain ending at it, and such chains, traced back far enough, run through the shared past;
-
-events in different domains can therefore share a value of cosmological time, and so belong to one
-
-instant of reality as a whole, without being causally connected.
-
-
-
-In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from

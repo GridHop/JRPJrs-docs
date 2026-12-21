@@ -1,6 +1,6 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 01 of 67 (1,798 words)
+Part 01 of 67 (1,800 words)
 
 COSMIC-TIME GENERATIVE PRESENTISM (CTGP)
 
@@ -20,21 +20,47 @@ ABSTRACT
 
 
 
-Cosmic-Time Generative Presentism (CTGP) is a presentist ontology of spacetime compatible with
+Einstein's field equations are local relations between geometry and matter: wherever there is
 
-special and general relativity, whose laws and predictions it leaves unchanged. Only the present
+spacetime, they constrain how its curvature is related to its matter content. They do not say which
 
-exists: reality is an advancing present boundary, generated through gapless causal-temporal
+regions of spacetime exist, nor when any region exists. Because physical interaction is local,
 
-progression in which each present state lawfully arises from immediately preceding states. Earlier
+nothing interacts directly with an earlier or later event, and what occurred earlier is known only
 
-states no longer exist as regions of spacetime; their causal consequences persist as present matter,
+through present records and signals; but the equations do not say whether that is because earlier
 
-fields, and records. Put simply, an earlier state of the universe, State A, physically, gaplessly,
+and later events lie elsewhere in an existing spacetime or because they do not exist. A block
 
-lawfully, and causally turns into a later state, State B, leaving State A no longer existing. A
+reading answers both questions one way: every region exists tenselessly, so earlier and later events
 
-persisting system is wholly present at each stage and has no earlier temporal parts.
+exist elsewhere in time. Cosmic-Time Generative Presentism (CTGP) answers them another way: only the
+
+present stage exists, earlier stages have ceased to exist, and later stages come into existence as
+
+they are generated. Either answer is added to the equations rather than read off from them, which is
+
+why the choice between them is interpretive and why CTGP can adopt the equations without
+
+modification.
+
+
+
+CTGP is a presentist ontology of spacetime compatible with special and general relativity, whose
+
+laws and predictions it leaves unchanged. Only the present exists: reality is an advancing present
+
+boundary, generated through gapless causal-temporal progression in which each present state lawfully
+
+arises from immediately preceding states. Earlier states no longer exist as regions of spacetime;
+
+their causal consequences persist as present matter, fields, and records. Put simply, an earlier
+
+state of the universe, State A, physically, gaplessly, lawfully, and causally turns into a later
+
+state, State B, leaving State A no longer existing. A persisting system is wholly present at each
+
+stage and has no earlier temporal parts.
 
 
 
@@ -64,25 +90,97 @@ law and effect, including the relativity of simultaneity for clocks and frames, 
 
 
 
+Generation is accordingly the universe as a whole, on its own, generating its transitioning from
+
+earlier states into later ones, physically, gaplessly, lawfully, and causally, while persisting
+
+throughout (§5.2.2). What is generated is that transitioning itself, together with each later state
+
+it brings about and the causal relations linking that state to earlier ones; the universe does this
+
+in accordance with the generative law that holds in it, which is an aspect of the universe rather
+
+than a separate agent. Generation is a self-transition that can involve change but does not have to,
+
+and because the universe persists throughout, it generates its own transitioning and later states,
+
+never itself. The only change every such transition involves is temporal: State B lies at a later
+
+value of cosmological time than State A. Non-temporal change, in how the universe’s constituents are
+
+arranged or in how they are changing, can occur but need not, and a system can remain physically
+
+unchanged over an interval while its state at the later stage is still a later state. For the
+
+universe as a whole, a condition that never changed at all would make spacetime stationary, and a
+
+stationary spacetime, such as Minkowski spacetime or Einstein’s static universe, has infinite
+
+cosmological time, which the regularity condition of §6.1 excludes. That the actual universe does
+
+change, through cosmic expansion among other things, is a fact about its physics, not a requirement
+
+of becoming.
+
+
+
+A way to picture CTGP: imagine the universe as a whole (picturing planet Earth may be easier) as one
+
+lump of clay. The clay goes on gaplessly from state to state, at times changing shape and at times
+
+not. Each instant of time is when the clay is in a particular state: the state it is in now, a state
+
+it was in, or a state it will be in. Only the clay in its current state exists. The past and the
+
+future don't exist; the concepts "the past" and "the future" do, but only abstractly, the way the
+
+concept of a minotaur exists although no minotaur does. The difference is that what "the past"
+
+refers to genuinely was the case. An earlier state of the universe, State A, physically, gaplessly,
+
+lawfully, and causally turns into a later state, State B, leaving State A no longer existing. An
+
+everyday example: A cup of coffee at 80 °C (State A) cools to 60 °C (State B), passing through every
+
+temperature in between with no jumps. Once it is at 60 °C, there is no 80 °C coffee still existing
+
+anywhere: the coffee that was at 80 °C is now at 60 °C, and the heat it gave off, now warming the
+
+surrounding air, is among the physical consequences of State A that remain. The earlier state is
+
+gone; the coffee, and what State A led to, are not. CTGP says the same of the universe as a whole. A
+
+state is the condition of something at a time, not an entity: it does not persist, though what it is
+
+a state of may. This fixes what it means for State A to turn into State B: the universe, which was
+
+in State A, is now in State B. State A, being only the universe’s condition at an earlier stage,
+
+does not survive inside State B in altered form; what continues is the universe whose state it was.
+
+
+
 Truths about the past are made true not by records but by the present universe’s past-tensed
 
-(Lucretian) properties. Records are present configurations that can be degraded, erased, copied, or
+(Lucretian) properties. A Lucretian property, in short, is a property of "having been such that".
 
-inaccurate; Lucretian properties can be none of these. They are primitive, non-material aspects of
+Records are present configurations that can be degraded, erased, copied, or inaccurate; Lucretian
 
-the present universe, physical in content and acquired only through generation, and each is retained
+properties can be none of these. They are primitive, non-material aspects of the present universe,
 
-unchanged at every later stage, so losing a record never changes what happened. The future, by
+physical in content and acquired only through generation, and each is retained unchanged at every
 
-contrast, is not yet generated: the present universe has no future-tensed properties, so statements
+later stage, so losing a record never changes what happened. The future, by contrast, is not yet
 
-about later presents are not yet true or false, and the present state and the law fix only which
+generated: the present universe has no future-tensed properties, so statements about later presents
 
-continuations are possible and how probable each is. A system’s motion belongs to its present state,
+are not yet true or false, and the present state and the law fix only which continuations are
 
-while its movement over a span of time is a matter of those past-tensed properties: the light of
+possible and how probable each is. A system’s motion belongs to its present state, while its
 
-Supernova 1987A crossed some 168,000 light-years at a different place at each stage, moving at each.
+movement over a span of time is a matter of those past-tensed properties: the light of Supernova
+
+1987A crossed some 168,000 light-years at a different place at each stage, moving at each.
 
 
 
@@ -193,137 +291,3 @@ Three layers of claim run through this preprint, each built on the one before it
 is clearest when each is weighed on its own terms. Layer 1 is established physics that CTGP adopts
 
 in full and without modification, and on which the other two layers are built: the initial-value
-
-formulation of general relativity, global hyperbolicity where applicable, cosmological proper time,
-
-relativistic causal structure, conservation laws, and the observed matter-frame and CMB structure.
-
-Layer 2 is CTGP’s ontological interpretation of that physics, which is the framework’s distinctive
-
-philosophical claim: only the current generative state exists; each earlier state existed when it
-
-was present and does not persist, though its causal consequences persist within the present state;
-
-and the future is genuinely ungenerated. Layer 3 comprises physical hypotheses about how the
-
-generation parameter is realized in the continuum: the form of the generation law, any coupling it
-
-has to matter, and any observable consequences. Layer 1 is not at issue. Layer 2 is argued on
-
-grounds of explanatory economy and carries one structural empirical commitment, that physical law be
-
-generable from the present. Layer 3 is where physical hypotheses can fail, and §11 shows that one
-
-natural family of them does. An objection to a Layer 3 hypothesis leaves Layers 1 and 2 untouched,
-
-and an objection to the ontological reading of Layer 2 leaves the established physics of Layer 1
-
-untouched.
-
-
-
-The preprint is organized in ten parts. Part I (Interpretive Framework, §§1–5) sets out the
-
-philosophical case: the motivation, the position of CTGP among presentism, eternalism, and the
-
-growing block, the phenomenological constraint, the comparison with block-universe and growing-block
-
-models, and the five core postulates, together with what they imply for past-tensed properties,
-
-which cannot be copied, and for motion and movement. Part II (Formal Framework, §§6–10) develops the
-
-mathematics: the generative present as the level sets of cosmological time, the generation parameter
-
-and its admissible forms, general relativity as initial-value generation, the ADM decomposition, the
-
-action principle and cosmological foliation, and compatibility with quantum theory and with a pre-
-
-geometric ontology. Part III (Physical Realization and Empirical Standing, §§11–12) determines which
-
-generation laws are dynamically admissible and states precisely what observation can and cannot
-
-establish about the ontology. Part IV (Evaluation, §§13–17) addresses objections, treats
-
-cosmological observables as causal records, situates CTGP relative to causal set theory and growing-
-
-block models, and collects the formal results. Parts V–X (§§Q1–Q19) develop quantum reference frames
-
-and single-outcome dynamics for the framework: the problem (Part V), the general formalism
-
-(Part VI), a concrete model (Part VII), what CTGP adds beyond QRF covariance (Part VIII), a
-
-compatibility program for relativistic quantum fields, quantum clocks, and quantum gravity
-
-(Part IX), and the scope of the results and open problems (Part X). Appendices A–E contain ADM
-
-derivations, causal-structure theorems, a vulnerability assessment, the extension of CTGP to
-
-conscious experience, and a worked example (Supernova 1987A); Appendices QA–QC contain frame-
-
-relative forms and verification scripts for Parts V–X.
-
-
-
-Numbering convention. Section, result, equation, table, and appendix numbers in Parts V–X carry the
-
-prefix Q in headings, captions, and references to them from elsewhere, for example §Q4.1 or
-
-Proposition Q13.16. Within Parts V–X the prefix is omitted, so that an unprefixed number there
-
-refers to Parts V–X, and references from Parts V–X to Parts I–IV are marked “Parts I–IV.”
-
-
-
-Readers primarily interested in the physics case may proceed directly to §6, §9, §11, and §12, and
-
-readers interested in the quantum framework may begin with the overview of Parts V–X. The discussion
-
-of conscious experience is confined to Appendix D and is not presupposed by any argument in the main
-
-text.
-
-
-
-====================================================================================================
-
-PART I. Interpretive Framework
-
-====================================================================================================
-
-
-
-----------------------------------------------------------------------------------------------------
-
-1. Introduction
-
-----------------------------------------------------------------------------------------------------
-
-
-
-CTGP begins from two distinct sources of friction. The first is the well-known tension between (i)
-
-the mathematical convenience of four-dimensional spacetime descriptions and (ii) the phenomenology
-
-of temporal passage and the asymmetry between past and future. The second, and less often
-
-foregrounded, is the explanatory gap between block universe ontology and the very existence of
-
-dynamic experience: if the universe is simply a completed four-dimensional structure, it is unclear
-
-how or why any part of that structure would constitute or generate the felt succession of 'nows'
-
-that characterizes conscious experience.
-
-
-
-CTGP’s core claim is not that relativity is false, but that the ontology suggested by a static
-
-‘block’ is not forced by the formalism. GR’s initial-value structure is entirely compatible with a
-
-generative reading: its dynamical equations are not merely descriptive of a pre-existing block, but
-
-lawlike rules governing a continuously advancing generative flow, whose state at any moment admits
-
-hypersurface descriptions in the emergent-geometric limit. More precisely, minimal generative laws
-
-govern the continuous propagation of the present boundary Σ_σ along the generation flow vector n^μ,

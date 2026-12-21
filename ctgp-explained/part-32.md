@@ -1,6 +1,154 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 32 of 67 (1,785 words)
+Part 32 of 67 (1,791 words)
+
+    of Proposition 4.13. Whether they exist for generic finite-width parameters is open (§8.3).
+
+
+
+Proof. (a) By Proposition 4.12, for any present ray [Φ] and two distinct event sequences there are
+
+initial rays from which each sequence ends at [Φ]. The two complete histories have different truth
+
+profiles, since their transition propositions differ. Take the frame-A description of one and the
+
+frame-B description of the other: (C1) and (C2) hold, and (C3) fails. (b) The same argument applies
+
+to the two histories of Proposition 4.13 (Proposition 8.1), which share an initial state. □
+
+
+
+Case (a) compares descriptions drawn from admissible spaces with different initial conditions. Under
+
+presentism the initial condition is a past fact like any other, so this is the comparison relevant
+
+to CTGP; case (b) shows that the phenomenon also occurs, in a special regime, with the initial
+
+condition held fixed.
+
+
+
+Three levels of identity can now be distinguished, and the point at which interpretation enters can
+
+be located exactly.
+
+
+
+    *Representational equivalence.* Two descriptions are related by a valid QRF transformation: (C1)
+
+    and (C2) hold, so the two quantum states are reductions of one perspective-neutral state. This
+
+    is a mathematical relation between representations.
+
+
+
+    *Dynamical equivalence.* The two frames’ laws are related by the frame-change unitary
+
+    (Definition 5.11), so their probability laws and event records transform consistently
+
+    (Theorem 5.12). This is a mathematical relation between laws.
+
+
+
+    *Ontological identity.* The two descriptions concern one realized present and one realized
+
+    history. Within the model, this is membership in one description orbit (Proposition 5.8).
+
+
+
+The first two levels are theorems. The step from orbit membership to ontological identity is not a
+
+theorem of quantum mechanics. It is the following interpretive thesis, which is what CTGP adds.
+
+
+
+Thesis 5.10 (Orbit realism). Each description orbit of an admissible complete state represents
+
+exactly one realized present together with exactly one realized history. Frame descriptions in one
+
+orbit are descriptions of the same world; descriptions in different orbits are descriptions of
+
+different possible worlds, at most one of which is actual.
+
+
+
+Thesis 5.10 gives the precise answer to the question how one can establish that two descriptions
+
+refer to the same realized history rather than assuming it. Four observations make up the answer.
+
+
+
+First, given the thesis, identity of history is not an extra posit laid over frame descriptions; it
+
+is a definite condition, (C3), that can fail. Second, it cannot be settled by the quantum state
+
+alone: Proposition 5.9 shows that state correspondence is compatible with different histories, so
+
+identity of history is carried by L, which is a direct argument for including the Lucretian profile
+
+in the complete ontology. Third, correspondence is preserved by the dynamics (Theorem 5.12(c)), so
+
+frames cannot drift into describing different histories, and correspondence is not maintained by
+
+stipulation at each stage. Fourth, whether two descriptions do in fact correspond is an ontological
+
+question, and whether anyone can verify that they do is an epistemic question; §5.5 shows that these
+
+come apart and that Criterion 5.5 is an exact criterion of identity, not in general an
+
+experimentally decidable one.
+
+
+
+Q5.3 Valid Transformations of the Law
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Definition 5.11 (Frame-relative laws describing one world). Frame-relative laws (W^A, {F^A_k}) on
+
+H_A and (W^B, {F^B_k}) on H_B describe one world iff W^B = V_{A→B} W^A V_{A→B}^{−1} and
+
+F^B_k = V_{A→B} F^A_k V_{A→B}^{−1} for every k. Equivalently, by Remark 3.8, both are frame forms of
+
+one admissible neutral law.
+
+
+
+Theorem 5.12 (Covariance of generation). Let (W, {F_k}) be an admissible neutral law, with frame
+
+forms (W^A, {F^A_k}) and (W^B, {F^B_k}). Let Ψ_{σ_0} ∈ H_{phys}, ψ^A_{σ_0} = R_A Ψ_{σ_0}, and
+
+ψ^B_{σ_0} = R_B Ψ_{σ_0}. Then:
+
+
+
+    (a) For every finite sequence ω = (k_1, …, k_n), the probability of ω is the same whether
+
+    computed in frame A, in frame B, or in the neutral description.
+
+
+
+    (b) Along every history ω of nonzero probability, the frame-propagated states satisfy
+
+    ψ^B_{σ_j} ≐ V_{A→B} ψ^A_{σ_j} for j = 0, …, n.
+
+
+
+    (c) Consequently the probability measure over histories is frame-independent, the sets ℋ_n of
+
+    admissible histories coincide in all frames, and if D^A_{σ_0} and D^B_{σ_0} correspond, then for
+
+    every realized history the descriptions D^A_{σ_n} and D^B_{σ_n} generated from them correspond.
+
+
+
+Proof. By induction on n. Suppose ψ^A_{σ_j} ≐ R_A Ψ_{σ_j} and ψ^B_{σ_j} ≐ R_B Ψ_{σ_j}. By Lemma 3.7,
+
+Pr^A(k) = ‖F^A_k W^A R_A Ψ_{σ_j}‖² = ‖R_A F_k W Ψ_{σ_j}‖² = ‖F_k W Ψ_{σ_j}‖², and likewise for frame
+
+B. The updated frame states are R_A Ψ_{σ_{j+1}} and R_B Ψ_{σ_{j+1}} after normalization, which gives
 
 (b). The probability of a sequence is the product of conditional probabilities, which gives (a) and
 
@@ -221,157 +369,3 @@ observers every fact in L beyond what S encodes is structurally unknowable, sinc
 record could establish it (Parts I–IV, §14.6). The numerical search in §8.3 found two distinct
 
 histories whose present states have overlap 0.985, for which the Helstrom bound gives a minimum
-
-error probability of 0.414: the histories are nearly indistinguishable by any present measurement,
-
-though they are different histories.
-
-
-
-This is CTGP’s distinction between truth and recoverability (C-i), stated as a theorem about the
-
-model. It also answers the objection that Criterion 5.5 is not operationally checkable when L is
-
-inaccessible. The reply is that Criterion 5.5 is an exact criterion of ontological identity, not a
-
-decision procedure. Agents in different frames check correspondence through records: present
-
-physical structures that carry evidence about which events occurred. Agreement of records,
-
-translated by τ_{A→B}, is evidence that (C3) holds; disagreement is evidence that it fails. Where
-
-records are erased or never formed, the question has an answer that no one may be able to learn.
-
-This limitation belongs to CTGP itself, not to the criterion: the boundary of knowledge is not the
-
-boundary of fact (Parts I–IV, §5.2.1).
-
-
-
-Q5.6 Where L Sits Relative to the Quantum State (Task T4)
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-The preceding results can be collected into a single statement.
-
-
-
-Theorem 5.20 (Location of the Lucretian profile). In any model satisfying Definitions 4.1–4.7:
-
-
-
-    (i) L is generated, not generating. L_σ is a function of the actual past history, which the
-
-    mathematics represents as an initial segment of a sample path of the kernel K, realized only up
-
-    to the present stage, and K takes only S_σ as input (Proposition 4.9, Corollary 4.10).
-
-
-
-    (ii) L ranges over an exactly specified space. The admissible profiles are characterized by
-
-    Theorem 4.8.
-
-
-
-    (iii) L is not reducible to S. For invertible laws, every present ray is reachable along every
-
-    finite event sequence from a suitably chosen initial ray, so the complete past is not a function
-
-    of S (Proposition 4.12).
-
-
-
-    (iv) L is accurate. Together with the law, L fixes S at every stage after the first
-
-    (Proposition 4.11), and Had(σ″, φ) ∈ L_σ iff φ was the case at σ″.
-
-
-
-    (v) L is frame-covariant. Its frame-relative forms are related by the translations τ_{A→B}, and
-
-    identity of history across frames is exactly agreement of L modulo translation
-
-    (Proposition 5.8).
-
-
-
-    (vi) L carries no extra dynamical assumptions. No law refers to L, so including L in the
-
-    complete ontology adds no variable that affects successor generation, and it does not require
-
-    any past-tensed property to correspond to a measurable quantum observable.
-
-
-
-Point (vi) answers the concern that including past-tensed properties in the complete ontology might
-
-require treating them as additional variables that influence the dynamics, or might require every
-
-ontologically real property to have an independently measurable observable. Neither follows. Tier 1
-
-truths about which events occurred are not eigenvalues of any present observable: by Proposition
-
-4.12, no present measurement can distinguish the complete histories that end in a given state. They
-
-are nonetheless facts, and they are the facts that distinguish those histories.
-
-
-
-Schematically, the order of determination at one transition is:
-
-
-
-        S_σ  ──K──▶  k  ──▶  S_{σ′} = [F_k W Ψ_σ]   and   ΔL_{σ→σ′} = { Had(σ, S_σ), Had(σ→σ′, k) }.
-
-
-
-The kernel produces the event. The event, together with the law, produces the next state and the
-
-next past-tensed truths. Nothing flows from L back into K.
-
-
-
-Q5.7 Why a Primitive Lucretian Profile Rather Than an Encoding of the Event History
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-A natural question remains. Why should the truth profile be regarded as a primitive ontological
-
-feature of the present world, rather than as a formal encoding of the realized event history, as it
-
-would be in an ordinary single-outcome flash ontology that simply associates historical propositions
-
-with earlier events? The mathematics cannot answer this question, and it is important to see why.
-
-
-
-Proposition 5.21 (Formal equivalence). For fixed law and initial state, the map ω ↦ L(ω) is a
-
-bijection from ℋ_n onto ℒ_n, and it commutes with the frame translations τ_A.
-
-
-
-Proof. Surjectivity holds by definition of ℒ_n, and injectivity by the uniqueness clause of Theorem
-
-4.8. Commutation with τ_A holds because τ_A leaves stage indices and event labels unchanged and maps
-
-states by R_A. □
-
-
-
-Mathematically, then, the truth profile is interchangeable with the event history: every theorem of
-
-this preprint could be restated with the realized sequence of events in place of L. The difference
-
-between the two readings is not structural but concerns where the truthmakers for past-tense truths
-
-are located, and that is fixed by the background ontology of time.
-
-
-
-On an eternalist reading of the flash ontology, past flashes exist, located at earlier times, and

@@ -1,4 +1,95 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 38 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 38 of 67 · 1,791 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav><main class="source"><div>Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic-Time Generative Presentism (CTGP) — Explained — Part 38 | JRPJr&#x27;s docs</title><link rel="stylesheet" href="../style.css"></head><body><h1>Cosmic-Time Generative Presentism (CTGP) — Explained</h1><p class="muted">Part 38 of 67 · 1,793 words</p><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav><main class="source"><div>field theory (RQFT), temporal quantum reference frames, and quantum gravity. It does not redesign</div>
+<div>CTGP. It states the commitments to be preserved, turns them into a single admissibility criterion,</div>
+<div>proves the results that can be proved now in finite form, and identifies precisely what would have</div>
+<div>to be established, and what would count as an obstruction, in each of the three directions. Results</div>
+<div>in this Part are labeled by status: theorems and propositions are proved; definitions marked as</div>
+<div>proposals are offered for adoption rather than derived; conjectures and target results are open.</div>
+<div>&nbsp;</div>
+<div>Q12.1 The Central Principle and the Commitments to Preserve</div>
+<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>The organizing principle of the program is this:</div>
+<div>&nbsp;</div>
+<div>    CTGP requires one objectively generated physical history. It does not require every observer,</div>
+<div>    clock, quantum representation, or mathematical formulation to describe that history in the same</div>
+<div>    way.</div>
+<div>&nbsp;</div>
+<div>The principle is already at work in Parts VI–VIII: frame descriptions differ, sometimes as product</div>
+<div>versus entangled states (§6.3), while determinacy, truth, and the history measure are frame-</div>
+<div>independent (Proposition 5.2, Theorems 5.12 and 5.16). It leaves room for relativistic covariance,</div>
+<div>for quantum clocks, and potentially for quantum geometry, without abandoning the central ontology.</div>
+<div>It does not guarantee success: some quantum-gravity proposals could be fundamentally incompatible</div>
+<div>with CTGP, and no rigorous relativistic single-outcome model with CTGP’s structure yet exists.</div>
+<div>&nbsp;</div>
+<div>The commitments to be preserved are those of §2.3, grouped as follows.</div>
+<div>&nbsp;</div>
+<div>    (P1) *Presentism (C-a):* only the currently generated physical configuration exists.</div>
+<div>&nbsp;</div>
+<div>    (P2) *A single realized history (C-d):* there is one factual sequence of physical outcomes.</div>
+<div>&nbsp;</div>
+<div>    (P3) *Generability (C-f):* under the laws, which hold in the present, the complete present</div>
+<div>    physical state fixes the probability distribution of successors, without indispensable</div>
+<div>    independent future boundary inputs.</div>
+<div>&nbsp;</div>
+<div>    (P4) *Causal inheritance (C-g):* whatever part of history can still affect future physics is</div>
+<div>    instantiated in present physical variables.</div>
+<div>&nbsp;</div>
+<div>    (P5) *Relational descriptive freedom (C-j):* different valid reference frames may describe the</div>
+<div>    same physical history differently.</div>
+<div>&nbsp;</div>
+<div>    (P6) *Emergent classical cosmic time (C-k):* in the general-relativistic regime where the</div>
+<div>    required structure exists, the objective present corresponds to the level sets of a regular</div>
+<div>    cosmological time function.</div>
+<div>&nbsp;</div>
+<div>Commitment (P6) is conditional on the classical spacetime admitting the required structure, and it</div>
+<div>should not be imposed unchanged on a quantum regime in which classical geometry is undefined (§15).</div>
+<div>CTGP’s negative result on density-weighted generation (C-l) constrains every realization: the</div>
+<div>extension must not make different regions become real at rates set by local matter density. Local</div>
+<div>matter, fields, clocks, and stochastic events may behave differently while belonging to one</div>
+<div>underlying generative ordering.</div>
+<div>&nbsp;</div>
+<div>Q12.2 The Criterion</div>
+<div>~~~~~~~~~~~~~~~~~~~</div>
+<div>&nbsp;</div>
+<div>Write the ontological state at a generative stage σ as Ω_σ = (S_σ, L_σ), with S_σ the complete</div>
+<div>physically instantiated state and L_σ its primitive past-tensed truth profile. A physical extension</div>
+<div>must supply a forward transition law K_{σ,σ′}(S_σ, dS′ de) for σ′ &gt; σ, where e denotes the realized</div>
+<div>event data of the transition.</div>
+<div>&nbsp;</div>
+<div>Definition 12.1 (CTGP-admissible theory; a proposal). A physical theory is CTGP-admissible on a</div>
+<div>specified domain if it has a formulation with the following features.</div>
+<div>&nbsp;</div>
+<div>    (A1) *Present state.* A complete, physically instantiated present state S_σ on each stage of a</div>
+<div>    generative ordering.</div>
+<div>&nbsp;</div>
+<div>    (A2) *Forward law.* Transition kernels K_{σ,σ′} that are normalized and satisfy the composition</div>
+<div>    relation K_{σ,σ″} = K_{σ′,σ″} ∘ K_{σ,σ′} for σ &lt; σ′ &lt; σ″, with integration over intermediate</div>
+<div>    states and concatenation of event data.</div>
+<div>&nbsp;</div>
+<div>    (A3) *One realized history.* A single realized sample path of events, with the truth profile</div>
+<div>    updated from it, L_{σ′} = Update(L_σ, S_σ, e, S_{σ′}).</div>
+<div>&nbsp;</div>
+<div>    (A4) *No indispensable future input.* No independent future boundary condition is required, in</div>
+<div>    the sense of Parts I–IV (§12.2): future dependence disqualifies only if no empirically</div>
+<div>    equivalent forward formulation exists (compare §11).</div>
+<div>&nbsp;</div>
+<div>    (A5) *Causal idleness of the past.* Pr(S_{σ′}, e | S_σ, L_σ) = Pr(S_{σ′}, e | S_σ).</div>
+<div>&nbsp;</div>
+<div>    (A6) *Frame and gauge consistency.* Admissible reference-frame and gauge transformations</div>
+<div>    preserve the probabilities and the identities of realized physical events.</div>
+<div>&nbsp;</div>
+<div>    (A7) *Classical realization.* Wherever the domain includes the classical general-relativistic</div>
+<div>    regime in which CTGP claims (P6), the generative ordering is realized by the level sets of</div>
+<div>    regular cosmological time.</div>
+<div>&nbsp;</div>
+<div>Primitive past-tensed truths may be included in the ontology, but by (A5) they supply no causal</div>
+<div>input absent from the complete physical state.</div>
+<div>&nbsp;</div>
+<div>Definition 12.1 is a proposal, not a theorem about any interacting relativistic or quantum-</div>
+<div>gravitational theory. Its value is that it turns the broad question whether CTGP can be compatible</div>
+<div>with quantum physics into a list of precise mathematical obligations.</div>
+<div>&nbsp;</div>
+<div>Proposition 12.2 (The finite model is CTGP-admissible on its domain). The discrete-stage and</div>
 <div>continuous-time models of Part VII satisfy (A1)–(A6), with (A6) restricted to the spatial QRFs of</div>
 <div>§3; (A7) is vacuous on their domain, which contains no classical spacetime.</div>
 <div>&nbsp;</div>
@@ -108,65 +199,4 @@
 <div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
 <div>&nbsp;</div>
 <div>Proposition 13.2 (Equal ensembles, different histories). There exist two instrument sequences whose</div>
-<div>channels coincide at every stage, so that they assign the same density operator to every stage for</div>
-<div>every initial state, but whose realized-history measures differ.</div>
-<div>&nbsp;</div>
-<div>Proof. On a qubit, let the first instrument be either I_1 = { |0⟩⟨0|, |1⟩⟨1| } or I_2 = { 1/√2,</div>
-<div>Z/√2 }, where Z = |0⟩⟨0| − |1⟩⟨1|, and let the second be the measurement of X with outcomes ±,</div>
-<div>{|+⟩⟨+|, |−⟩⟨−|}. Both first instruments implement the complete dephasing channel</div>
-<div>ρ ↦ |0⟩⟨0|ρ|0⟩⟨0| + |1⟩⟨1|ρ|1⟩⟨1|, so the averaged states agree at every stage. For the initial</div>
-<div>state |+⟩, I_1 yields outcomes 0 and 1 with probability 1/2 each and leaves |0⟩ or |1⟩, after which</div>
-<div>the X outcome is uniformly random. I_2 yields its two outcomes with probability 1/2 each and leaves</div>
-<div>|+⟩ or |−⟩, after which the X outcome is perfectly correlated with the first outcome. The joint laws</div>
-<div>of (first event, second event) are uniform in the first case and perfectly correlated in the second:</div>
-<div>the mutual information is 0 bits in one case and 1 bit in the other. □</div>
-<div>&nbsp;</div>
-<div>Proposition 13.2 is an instance of the non-uniqueness of unravellings of a quantum channel (Wiseman</div>
-<div>&amp; Milburn 2010). Its consequence for CTGP is direct: a covariant or hypersurface-consistent master</div>
-<div>equation does not by itself supply a covariant stochastic ontology. Two theories can agree on every</div>
-<div>density operator on every hypersurface and still disagree about the probabilities of the realized</div>
-<div>histories that, on CTGP, are what actually happened. Compatibility with a single-outcome ontology</div>
-<div>therefore needs a consistency theorem at the level of realized histories, not only at the level of</div>
-<div>states.</div>
-<div>&nbsp;</div>
-<div>Q13.4 A Realized-History Consistency Theorem for Causally Local Instruments</div>
-<div>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</div>
-<div>&nbsp;</div>
-<div>The following theorem is a finite-dimensional analogue of the required relativistic result. Events</div>
-<div>occur at a finite set of slots, ordered by a partial order intended to represent causal precedence;</div>
-<div>a foliation is any way of advancing through the slots consistently with that order.</div>
-<div>&nbsp;</div>
-<div>Definition 13.3 (Causally local event structure). A causally local event structure consists of a</div>
-<div>finite partially ordered set (E, ≺) of event slots, a finite-dimensional Hilbert space H with</div>
-<div>initial state Ψ_0, and for each slot x an instrument {K^x_a : a ∈ A_x} on H, such that for every</div>
-<div>pair of incomparable (spacelike) slots x and y, every K^x_a commutes with every K^y_b. A foliation</div>
-<div>is a linear extension λ = (x_1, …, x_N) of ≺; its successive initial segments {x_1, …, x_j} are the</div>
-<div>regions to the past of its successive hypersurfaces. For an outcome assignment α = (a_x)_{x∈E}, set</div>
-<div>&nbsp;</div>
-<div>        v_λ(α) = K^{x_N}_{a_{x_N}} ⋯ K^{x_1}_{a_{x_1}} Ψ_0,     P_λ(α) = ‖v_λ(α)‖².</div>
-<div>&nbsp;</div>
-<div>Theorem 13.4 (Realized-history consistency). In a causally local event structure:</div>
-<div>&nbsp;</div>
-<div>    (a) *Foliation independence.* v_λ(α) does not depend on the foliation λ. Hence the probability</div>
-<div>    of every complete event history, P(α) = P_λ(α), and the corresponding final state are foliation-</div>
-<div>    independent, and Σ_α P(α) = 1.</div>
-<div>&nbsp;</div>
-<div>    (b) *Consistency on every hypersurface.* For every order ideal I ⊆ E (the past of some</div>
-<div>    hypersurface) and every assignment α_I of outcomes to the slots in I, the probability of α_I and</div>
-<div>    the conditional state on the hypersurface bounding I are the same for every foliation of I, and</div>
-<div>    they do not depend on the instruments at slots outside I.</div>
-<div>&nbsp;</div>
-<div>    (c) *No dependence on instruments outside the designated predecessor set.* For every set X ⊆ E,</div>
-<div>    the marginal law of the outcomes in X depends only on the instruments in its predecessor set</div>
-<div>    with respect to ≺, ↓X = { y : y ⪯ x for some x ∈ X }. Identifying ↓X with the operationally</div>
-<div>    relevant relativistic causal past of X requires additional physical assumptions, discussed after</div>
-<div>    Corollary 13.5.</div>
-<div>&nbsp;</div>
-<div>Proof. (a) Any two linear extensions of a finite partial order are connected by a sequence of</div>
-<div>adjacent transpositions of incomparable elements. To see this, let λ and λ′ first differ at position</div>
-<div>j, where λ′ has x′. In λ, x′ occurs later; every element between position j and x′ in λ precedes x′</div>
-<div>in λ, so it is not above x′, and follows x′ in λ′, so it is not below x′; hence it is incomparable</div>
-<div>with x′. Moving x′ leftward in λ by adjacent transpositions with these elements yields a linear</div>
-<div>extension that agrees with λ′ in one more position, and induction completes the argument. Each such</div>
-<div>transposition exchanges two commuting operators and leaves v_λ(α) unchanged. Normalization follows</div>
-<div>from Σ_a (K^x_a)† K^x_a = 1 applied slot by slot. (b) Because I is a down-set, any foliation of I</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav></body></html>
+<div>channels coincide at every stage, so that they assign the same density operator to every stage for</div></main><nav><a href="../index.html">Library home</a><a href="index.html">Document contents</a><a href="part-38.md">Raw Markdown</a><a href="part-37.html">Previous part</a><a href="part-39.html">Next part</a></nav></body></html>

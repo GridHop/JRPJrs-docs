@@ -1,6 +1,134 @@
 # Cosmic-Time Generative Presentism (CTGP) — Explained
 
-Part 08 of 67 (1,793 words)
+Part 08 of 67 (1,789 words)
+
+that conclusion. The duplicate’s configuration can match the original’s in every categorical respect
+
+while the present world’s past-tensed properties concerning the two differ, since the world has been
+
+such that one of them was produced by the copying and the other was not. The cost acknowledged in
+
+§5.2.1 is therefore also what keeps duplication from manufacturing pasts.
+
+
+
+Three distinctions keep the claim exact. First, a copied record is a genuine record, but of the
+
+original’s past. A duplicate of a diary, or of the memory-bearing structure of a brain, carries
+
+accurate information about what happened to the original and none about anything the duplicate did,
+
+since the duplicate has no such past for it to be about. Second, two things can each have the same
+
+kind of past-tensed property. Two stones can each have been in a river at the same stage, but only
+
+by each having actually been there: these are two instances of one kind of past-tensed truth, each
+
+acquired through generation, not one property reproduced in a second bearer. Third, the result is
+
+not the quantum no-cloning theorem (Wootters and Zurek 1982), which forbids any device from copying
+
+an arbitrary unknown quantum state, a present physical state. Past-tensed properties cannot be
+
+copied even when the present configuration of a classical system is known exactly and copied
+
+exactly: the impossibility lies in what such a property is, not in any limit on copying techniques.
+
+
+
+Nor can the profile of the universe as a whole be copied. The universe is everything that exists, so
+
+there is no second universe for a copy to belong to: anything assembled to match it would be
+
+assembled within it, as a part of the universe whose profile then includes the assembling.
+
+
+
+5.3 Postulate 5 and the Generative Minimality Principle
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Postulate 5 (Hierarchical Law Emergence): Reality is governed at all stages by minimal generative
+
+laws sufficient for the lawful progression of the present boundary Σ_σ. These laws admit a hierarchy
+
+of levels of description: the primitive generative ordering is fundamental; causal ordering is a
+
+fundamental-emergent hybrid; classical spacetime dynamics (GR) and relativistic quantum field theory
+
+are effective descriptions valid in their domains; and thermodynamic regularities are emergent.
+
+Within the emergent geometric regime, the generative ordering is represented by cosmological time
+
+and adds no dynamics to general relativity, which is used without modification; the “σ-generation
+
+law” names whatever pre-geometric physics realizes the ordering that σ indexes, not a modification
+
+of GR; σ labels the stages this physics connects and is not itself what produces them. Higher-level
+
+effective laws — including classical spacetime dynamics, relativistic causal structure, and low-
+
+energy field behavior — emerge progressively as physical conditions permit their stable realization.
+
+CTGP is therefore never lawless at any generative stage of the universe; the Planck epoch is
+
+governed by minimal generative structure even when the smooth Lorentzian manifold does not yet exist
+
+as a continuum approximation.
+
+
+
+Together these postulates define a model in which spacetime is not a static four-dimensional block
+
+but a dynamically generated causal structure whose present boundary advances through cosmological
+
+time. The five postulates jointly entail the Generative Minimality Principle: the minimal lawful
+
+structure required for the existence of physical succession is the primitive generative ordering
+
+that σ indexes, together with its causal relations and the minimal generative laws that connect its
+
+stages. In the emergent geometric regime, the σ field and its constraint equations represent this
+
+ordering; σ is fixed by the geometry and carries no initial data of its own (§6.8). All additional
+
+physical laws are effective or emergent within this hierarchy.
+
+
+
+5.4 Continuous Causal Becoming and Conservation
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+CTGP does not interpret temporal succession as a sequence of disconnected states appearing and
+
+disappearing independently. Rather, each present state emerges from immediately preceding states in
+
+unbroken causal continuity. Temporal progression is therefore understood as an uninterrupted process
+
+of physical becoming, in which later states arise from prior states and inherit their consequences
+
+through lawful causal continuity.
+
+
+
+Earlier states cease to exist, yet the transition from one state to the next is not a discontinuous
+
+replacement but the gapless temporal and generative progression of physical reality itself.
+
+Accordingly, CTGP views time as an ongoing causal-temporal progression in which reality continuously
+
+becomes what it next is, in accordance with physical law.
+
+
+
+The turning of State A into State B (§5.1) can be written out. Let P(σ) denote the state of the
+
+universe at stage σ, the continuum counterpart of P_n. Under deterministic laws, generation
 
 supplies, for any two stages σ_A < σ_B, a lawful map Gen(σ_B, σ_A) that turns State A into State B:
 
@@ -175,113 +303,3 @@ past-tensed property.
 
 
 The distinction answers a question that every presentist account of time has to face. At any instant
-
-a moving body is at exactly one place. Zeno’s arrow argument turns this into a paradox: at each
-
-instant the flying arrow occupies a space equal to itself, and so is not moving at that instant; the
-
-time of its flight consists of instants; so it is never moving. The standard reply is Russell’s
-
-“at-at” theory, on which motion “consists merely in the occupation of different places at different
-
-times” (Russell 1903, §447), so that there is no state of motion at an instant, only positions
-
-distributed over times. On a block universe that reply is complete, since the other times exist and
-
-the body is at its other places at them. Under CTGP it cannot be complete. Earlier stages have
-
-ceased to exist and later ones have not yet been generated, so if motion consisted only in positions
-
-at other times, nothing would be moving now, and nothing would ever have been moving at any present.
-
-
-
-CTGP’s answer is contained in its definition of a state (§5.1): a state is a system’s configuration
-
-together with how it is changing at that time. How fast and in which direction a body is moving is
-
-therefore part of its present state, not a summary of where it is at other times; that there are
-
-such states of motion has been defended on independent grounds (Tooley 1988; Bigelow and Pargetter
-
-1989). Physics already treats motion in this way. The state of a classical particle is a point
-
-(x, p) of phase space, in which momentum is an independent variable alongside position, and the laws
-
-relate the two through the generation of later states:
-
-
-
-        dx/dt = ∂H/∂p,    dp/dt = −∂H/∂x.
-
-
-
-The first equation does not define momentum in terms of positions at other times. It is a law,
-
-connecting the momentum a particle has now with the change of position that generation produces.
-
-Field theories are alike. The state of the electromagnetic field on a stage consists of its electric
-
-and magnetic fields there, which fix, through Maxwell’s equations, how both are changing and in
-
-which direction the field’s energy flows. In general relativity the Cauchy data on Σ_σ include the
-
-extrinsic curvature K_{ij}, the rate of change of the spatial geometry (§8). In each case the
-
-present state fixes both where things are and how they are changing, and the laws generate the next
-
-state from both.
-
-
-
-Truths about motion and movement then divide by tense, as truths in general do:
-
-
-
-    (i) Motion now. “x is moving” is made true by the present state of x, through its momentum
-
-    relative to a reference frame, which is part of how x is changing now. It requires no stage but
-
-    the present.
-
-
-
-    (ii) Movement over a span. “x has moved from A to B” is made true by the present world’s past-
-
-    tensed properties: the world has been such that x was at A at one stage and at B at a later one
-
-    and, since the progression is gapless, such that x was at an intermediate place at every stage
-
-    between them (Proposition 17.25). These are the at-at facts. CTGP accepts every one of them,
-
-    grounded in the present world rather than in existing earlier times.
-
-
-
-    (iii) Arrival. “x will reach C” is not yet a fact. It is what the laws generate from the present
-
-    state of x: under deterministic dynamics the present state and the laws fix it, and under
-
-    stochastic laws it can remain open until it is generated (§10.1).
-
-
-
-Movement is accordingly a persisting system’s change of place across the gapless progression. The
-
-moving body is wholly present at each stage it occupies (§5.2), at one place at each and moving at
-
-each. It does not jump from place to place between stages, because there is nothing between stages
-
-to jump across: between any two stages there are others, and at each of them the body was somewhere.
-
-Its path is a continuous curve σ ↦ x(σ) whose points are not existing places-at-times but the places
-
-it was at successive presents, laid out together in M(σ) as the formal history of its movement
-
-(§6.1). The speed and direction of motion are relative to a reference frame, as relativity requires,
-
-and no local experiment singles out a state of absolute rest. Motion relative to the cosmological
-
-matter frame is nonetheless a definite fact, and a measurable one: the dipole in the cosmic
-
-microwave background records the Solar System’s motion relative to that frame at about 370 km/s

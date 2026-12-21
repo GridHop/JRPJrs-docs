@@ -1,3 +1,72 @@
+If the two offset states are orthogonal and we measure the clock in the superposition basis
+|f_±⟩ = (|f_{δ_1}⟩ ± |f_{δ_2}⟩)/√2,
+then the corresponding probabilities are
+P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
+Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
+For example, if the real part of the overlap is 0.854, then
+P(+) = ½(1 + 0.854) = 0.927.
+That numerical result is just an illustration of the formula, not a universal prediction about quantum clocks.
+There are several qualifications here. The clock states have to be defined consistently, the intervention model matters, and one must distinguish a genuine coherent measurement from merely reading out a classical clock value. The formula is an idealized two-branch model, not a general theorem covering every quantum-clock construction.
+This is relevant to quantum reference frames because different physical clocks need not supply identical descriptions of when an interaction occurs. Baumann and Lock investigated temporal localization and causality across quantum reference frames in 2026. Their analysis shows that consistent modeling of interventions across multiple clocks can require temporal delocalization, and that certain cases naturally lead to indefinite operational causal order.
+That still doesn’t mean different clocks literally create different objective histories. Nor does it prove that there’s one unique fundamental history. Those are further interpretive questions.
+It means that assuming every quantum-clock description can be reduced to one ordinary classical timeline may be too restrictive.
+Gravity makes the issue even more interesting.
+General relativity says that clocks tick at rates influenced by gravitational potential and spacetime geometry. If the source of the gravitational field is itself in a quantum superposition, one can investigate whether the relative timing of operations becomes correlated with different gravitational configurations.
+In a weak, approximately static gravitational field, the fractional proper-time difference associated with a gravitational-potential difference is approximately
+Δτ/τ ≈ ΔΦ/c².
+For a point mass M, the magnitude of the potential difference between distances r_1 and r_2 is
+|ΔΦ| = GM|1/r_1 − 1/r_2|.
+Therefore,
+|Δτ|/τ ≈ (GM/c²)|1/r_1 − 1/r_2|.
+To get an idea of the scale, imagine a 1 kg mass in a hypothetical superposition of configurations placing it 1 cm and 2 cm from a clock.
+Using
+G ≈ 6.67 × 10⁻¹¹ m³ kg⁻¹ s⁻²,
+we get
+|ΔΦ| ≈ (6.67 × 10⁻¹¹)(100 − 50)
+≈ 3.34 × 10⁻⁹ m²/s².
+Dividing by
+c² ≈ 9 × 10¹⁶ m²/s²
+gives
+|Δτ|/τ ≈ 3.7 × 10⁻²⁶.
+Over one second, the proper-time difference is therefore approximately
+|Δτ| ≈ 3.7 × 10⁻²⁶ s.
+That’s an extraordinarily small difference.
+If two operations are arranged so that their relative order depends on this gravitationally induced timing difference, the relevant timing must be controlled on a correspondingly demanding scale in this example.
+Of course, this isn’t a realistic experimental proposal. Maintaining a kilogram-scale object in the required spatial quantum superposition would be an enormous challenge, and the gravitational interaction, coherence, and clock dynamics would all have to be treated consistently.
+The calculation illustrates the difficulty of producing a gravitationally controlled change of operation order. It does not establish that nature cannot produce such effects or that every gravitational quantum-switch proposal requires exactly this timing precision.
+Environmental decoherence is one major obstacle.
+Joos and other researchers have studied how scattering by environmental particles and radiation can suppress coherence between spatially separated states. In simplified models, the off-diagonal coherence can decay approximately as
+ρ(x, x′; t) ≈ ρ(x, x′; 0)e^(−Λ(x − x′)²t),
+where Λ is a decoherence coefficient appropriate to the model and environment.
+Writing Δx = |x − x′|, the corresponding characteristic time is
+τ_dec ≈ 1/(ΛΔx²).
+To put numbers on it, Joos and Zeh estimated Λ for objects scattering the cosmic microwave background, which fills even the emptiest intergalactic space. For a dust grain about 10 micrometers across (a = 10⁻³ cm) they get roughly
+Λ ≈ 10⁶ cm⁻² s⁻¹,
+so for a separation equal to its size, Δx = 10⁻³ cm,
+τ_dec ≈ 1/[10⁶ × (10⁻³)²] s = 1 s.
+Λ isn't a universal constant, though. It depends on the object's size and on the radiation, and for this kind of long-wavelength scattering it falls off steeply as the object shrinks. For a large molecule about 10 nanometers across (a = 10⁻⁶ cm), the estimate is Λ ≈ 10⁻¹² cm⁻² s⁻¹, so with Δx = 10⁻⁶ cm,
+τ_dec ≈ 1/[10⁻¹² × (10⁻⁶)²] s = 10²⁴ s,
+far longer than the age of the universe, about 4 × 10¹⁷ s. But a molecule like that is far too light to shift any clock's timing appreciably. The contrast illustrates the difficulty. Larger objects can produce more substantial gravitational effects, but they also tend to become entangled with their environments more readily. Smaller systems may preserve spatial coherence much longer, but their gravitational effects are correspondingly weaker. These particular estimates don’t establish a universal limit, and they don’t rule out more sophisticated gravitational quantum experiments or naturally occurring coherent processes. These are order-of-magnitude estimates, valid when Δx is much smaller than the radiation's wavelength (about a millimeter for the microwave background), which holds in both cases.
+There’s also research showing that decoherence isn’t confined to ordinary laboratory environments. Danielson, Satishchandran and Wald investigated decoherence associated with Killing horizons, including effects relevant to black holes and certain other spacetime settings.
+These results show that maintaining quantum coherence in gravitational settings can be difficult for reasons extending beyond familiar laboratory noise.
+But none of this proves that spontaneous indefinite causal order cannot occur in nature.
+It would be a mistake to argue that because the laboratory arrangements are delicate, the universe must never produce anything analogous. Nature is not limited to the apparatuses we know how to construct. At the same time, one cannot infer natural ICO simply because quantum gravity might permit it.
+As far as established observations go, we have laboratory evidence for operational indefinite causal order, but no confirmed observation of its spontaneous occurrence in nature, whether since the Solar System formed or earlier.
+The deeper possibility involves quantum superpositions of spacetime geometry.
+Suppose the gravitational field can occupy a coherent superposition of configurations represented schematically by
+|Ψ⟩ = α|g_1⟩ + β|g_2⟩.
+If the two geometries produce different causal relationships between relevant interventions, the combined process might not admit a single definite causal order of those interventions.
+The proposal sometimes called a gravitational quantum switch investigates this possibility. Zych, Costa, Pikovski and Brukner studied a gravitational approach to testing temporal order, and Castro-Ruiz and colleagues examined quantum clocks and the temporal localization of events in the presence of gravitating quantum systems.
+The idea is that the gravitational field itself could play a causal role in coherently controlling which operation precedes another.
+Unlike an ordinary photonic switch built in a fixed classical spacetime, such a proposal raises the possibility that the relevant causal structure is associated with quantum geometry rather than merely the paths of a target system through a fixed apparatus.
+But the gravitational quantum switch remains a proposal, not an experimentally established demonstration of fundamentally indefinite spacetime causal order.
+Even a successful future experiment would need careful interpretation. One would have to establish what class of definite-order descriptions its results actually exclude.
+And the mathematical expression
+α|g_1⟩ + β|g_2⟩
+is only schematic. In a full quantum-gravity theory, identifying physical geometries, defining observables, and comparing events across different geometrical configurations are themselves nontrivial problems.
+This brings us back to the question about time itself.
+One possibility is that indefinite operational causal order reflects something genuinely fundamental. Perhaps there is no deeper fact specifying which of two operations came first, because the physical theory simply does not contain such a fact.
+If that turned out to be correct at the level of fundamental spacetime structure, it would challenge the idea that every physical event belongs to one universally definite causal ordering.
 But it wouldn’t necessarily mean that time doesn’t exist, that ordinary causality is an illusion, or that every event in the universe lacks a definite temporal relationship. A theory could have indefinite order in some circumstances while retaining well-defined causal relations in others.
 Another possibility is that operationally indefinite order emerges from a deeper physical description with definite ordering. That ordering might be expressed through finer-grained spacetime events, additional physical variables, or some structure not directly represented by the operational process.
 Such a theory would have to reproduce the observed interference and causal-correlation statistics. It couldn’t simply replace the quantum switch with an ordinary random choice between A-before-B and B-before-A.
@@ -13,43 +82,3 @@ The experiments tell us something definite about which operational descriptions 
 So my answer would be that the two alternatives in the question are not necessarily exhaustive, and they aren’t always mutually exclusive.
 For the effective operations in a quantum switch, the process can be causally nonseparable. An ordinary classical mixture of definite operation orders is not an adequate explanation of its statistics.
 For the finer-grained interactions in the laboratory, a definite spacetime causal ordering can still exist.
-For a proposed deeper ordering of reality, the answer depends on the theory. Some possible underlying descriptions may preserve definite facts about trajectories or events; others may not. Whether those descriptions make distinct empirical predictions is a separate question.
-And for genuinely quantum spacetime, we don’t yet have the experimental evidence needed to decide whether fundamental causal order must be indefinite.
-What I wouldn’t conclude is that the absence of an operationally definite order proves there is no objective fact about any deeper ordering. Nor would I conclude that a definite underlying order must exist simply because ordinary experience presents events as happening successively.
-The strongest conclusion currently justified is narrower but still remarkable: quantum theory permits experimentally supported processes whose effective causal ordering cannot be reduced to an ordinary classical choice between two definite orders, even though known laboratory realizations can be understood within a finer-grained, definitely ordered spacetime description.
-Whether nature ever produces fundamentally indefinite spacetime causal order, and what that would mean for the ontology of time, remains open.
-
-Does "experiencing backwards (T1→T0)"="one's experiences reverse-propagate, one is 'passenger of experience' "observing 'already present-in-own-brain info'" via the 'outcome' arrives before the 'prediction', making authorship/evaluation impossible"?
-
-If "experiencing backwards (T1→T0)" means that conscious experience itself traverses an already-existing sequence of brain states in reverse order, then outcomes would indeed be encountered before predictions, conclusions before inferences, and answers before questions. In that sense, the experiencer would not be generating those outcomes within their experienced direction of time. They would encounter informational states that are already present in the brain state being traversed.
-
-However, saying that the experiencer is "observing already-present-in-own-brain information" may be too strong. Observation, evaluation, interpretation, deduction, and judgment are themselves cognitive processes. Under a strict reversal, those processes would not be experienced as constructive activities. The subject would not first receive information and then actively work on it. Rather, each instant would simply contain whatever conscious (if the "experiencing backwards (T1→T0)" setup even enables being conscious) content belongs to that instant's brain state.
-
-Likewise, saying that the outcome arrives before the prediction is broadly correct, but the reverse experiencer may not even experience these as an "outcome" and a "prediction." Those labels arise from relating multiple states across time. The reverse experiencer may lack access to the temporal organization needed to identify one state as the result of another.
-
-For the same reason, authorship would not merely become difficult; the ordinary experience of authorship could disappear altogether. Authorship normally involves experiencing oneself as contributing to the production of later states. In a reversed experiential sequence, later states are encountered first. The subject would not experience themselves as bringing them about.
-
-The same applies to evaluation. Evaluation is not simply hidden behind the outcome; evaluation itself is one of the states being traversed. The reverse experiencer would not necessarily experience evaluation as an activity occurring. They would merely pass through states that, from a forward-time description, correspond to stages of an evaluation process.
-
-Thus, a strict T1→T0 experiential stream would not merely make authorship and evaluation impossible in the ordinary sense. It would undermine the very appearance of cognitive activity as activity. The experiencer would not primarily be a thinker who receives outcomes before predictions. Rather, they would be a conscious (if the "experiencing backwards (T1→T0)" setup even enables being conscious) succession of already-formed experiential states, lacking the temporal structure required for learning, inference, evaluation, authorship, or even the recognition that such processes are absent. The notions of "outcome," "prediction," "knowledge gain," "knowledge loss," "evaluation," and "authorship" would largely belong to an external description of the sequence rather than to what the experiencer could identify from within it.
-
-Is there an alternative concept to the block universe that can account for the principle of simultaneity?
-
-Yes. The block universe isn’t required to account for simultaneity. I think the important distinction is between what relativity establishes about simultaneous events, whether the universe admits a geometrically distinguished global time, and whether past, present, and future all physically exist. Those are different questions, and answering the first doesn’t automatically settle the others.
-I’m interpreting the question as referring to the relativity of simultaneity: observers in relative motion can disagree about which spatially separated events occur at the same time.
-In special relativity, the Lorentz transformation gives:
-Δt′ = γ(Δt − vΔx/c²)
-where γ = 1/√(1 − v²/c²).
-If two spatially separated events are simultaneous in one inertial frame, Δt = 0, then another inertial frame moving relative to it generally assigns them different times:
-Δt′ = −γvΔx/c²
-That is an experimentally supported feature of relativistic spacetime. But it doesn’t mean simultaneity is meaningless, nor does it allow observers to disagree about the causal order of timelike- or lightlike-related events. It means distant simultaneity depends on the reference frame.
-The argument that this favors the block universe is more interesting than simply saying that different observers disagree about “now.”
-In the Rietdijk–Putnam argument, associated with Rietdijk (1966), Putnam (1967), and Penrose’s Andromeda example, the concern is that if every event simultaneous with me is equally real, and every inertial observer’s simultaneity relation has equal authority in determining what exists, then the differing simultaneity relations can be used to argue that events ordinarily classified as past or future must also be real.
-Imagine two people walking past one another. Their relative motion gives them slightly different planes of distant simultaneity. At the distance of the Andromeda galaxy, even a small relative velocity can produce a substantial difference between which distant events each observer assigns to the same time as their encounter.
-The disagreement is physical in the sense that the coordinate assignments follow from the Lorentz transformations. But the further claim that everything simultaneous with an observer must exist in the same ontological sense is not itself a Lorentz transformation or an experimentally established law.
-The argument for eternalism therefore requires additional assumptions connecting simultaneity with existence. Those assumptions deserve consideration, but they aren’t automatically established by relativity.
-There are several alternatives, although they don’t all preserve the same notion of a global present.
-Howard Stein’s work on becoming in Minkowski spacetime offers one approach. Instead of requiring a universal simultaneity plane, becoming can be understood relative to individual spacetime events and their causal pasts. What has already become relative to an event is associated with its past light cone, including the event itself. This avoids requiring a global present shared by spatially separated events, although it also gives up the ordinary idea of a universal “now.”
-Growing-block theories take another approach. They hold that past and present events exist while future events do not yet exist. C. D. Broad developed an influential version, while later proposals, including work by George Ellis and Tony Rothman, explore forms of relativistic or crystallizing becoming. Such approaches still need to explain how the boundary between what exists and what has not yet become is defined consistently with relativity.
-Causal-set theory offers a different possibility. In the classical sequential-growth models developed by Rideout and Sorkin, a causal set grows by acquiring new elements. The auxiliary order in which causally unrelated elements are introduced has no independent physical significance; the causal structure is what matters. This provides a mathematical model of growth without requiring a physically preferred simultaneity slicing of continuous spacetime. It remains a research framework rather than an experimentally established account of fundamental spacetime.
-Neo-Lorentzian approaches instead allow an underlying preferred frame or foliation while preserving the observable predictions of special relativity. Such a structure is not required by the established experiments, but the relativity of simultaneity alone doesn’t logically exclude every interpretation containing an empirically hidden preferred frame.
