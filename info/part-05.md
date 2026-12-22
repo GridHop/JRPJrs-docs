@@ -1,6 +1,20 @@
 # Info
 
-Part 05 of 25 (1,790 words)
+Part 05 of 25 (1,791 words)
+
+️ Technological ways — how machines track non-written signatures
+
+
+
+1. Physical sensors
+
+
+
+• Cameras: detect reflected light (visual signatures).
+
+• Microphones: detect sound and vibration.
+
+• Infrared sensors: detect heat and body motion.
 
 • Radar / lidar / sonar: detect distance, speed, and shape via wave reflection.
 
@@ -539,13 +553,5 @@ break it down.”
 
 
 1. Is explanation practical and required for life/survival?
-
-
-
-Bare survival: Technically, a person could survive short-term without ever explaining anything, as
-
-long as they can meet their own needs (eat, drink, avoid danger). Instinct and imitation can carry a
-
-lot.
 
 

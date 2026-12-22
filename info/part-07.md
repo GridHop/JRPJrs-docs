@@ -1,6 +1,16 @@
 # Info
 
-Part 07 of 25 (1,790 words)
+Part 07 of 25 (1,799 words)
+
+let’s lock it down precisely, then see whether “conscious thinking individuals” actually qualify—no
+
+fog, no hand-waving.
+
+
+
+I’ll do this in three passes: definition → criteria → application.
+
+
 
 1. A precise, non-ambiguous definition of “system”
 
@@ -715,17 +725,5 @@ The credibility point, stated plainly:
 
 
 Trust is necessary
-
-
-
-Trust is not proof
-
-
-
-Society survives by pretending the gap isn’t there—until it matters
-
-
-
-That avoids both extremes:
 
 

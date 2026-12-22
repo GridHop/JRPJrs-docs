@@ -1,6 +1,12 @@
 # Info
 
-Part 23 of 25 (1,789 words)
+Part 23 of 25 (1,796 words)
+
+human mind can originate or understand mathematical concepts without any influence from the universe
+
+that shaped that mind.
+
+
 
 Symbols or abstractions don’t have to directly correspond to a physical object. The mind that forms
 
@@ -353,5 +359,3 @@ it-is-likeness” but with “deliberative evaluation” capabilities intact, th
 Without invoking raw qualia even once:
 
 
-
-“Experience” has a legitimate, non-phenomenal definition - the cognitive-scientific or enactive

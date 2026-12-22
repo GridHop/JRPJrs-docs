@@ -1,6 +1,18 @@
 # Info
 
-Part 08 of 25 (1,787 words)
+Part 08 of 25 (1,790 words)
+
+Trust is not proof
+
+
+
+Society survives by pretending the gap isn’t there—until it matters
+
+
+
+That avoids both extremes:
+
+
 
 naïve scientism (“I’ll only believe what I personally verify” — impossible)
 
@@ -617,5 +629,3 @@ Combine that with “digital can’t exist outside digital except via configured
   interaction; without interaction, you can’t get verification loops.
 
 
-
-Interesting consequence: whether a digital entity is “real” in any actionable sense depends less on

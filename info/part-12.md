@@ -1,6 +1,8 @@
 # Info
 
-Part 12 of 25 (1,799 words)
+Part 12 of 25 (1,785 words)
+
+If the “music” never stops playing while you swap players, the experience stays anchored. Many of
 
 your cells are replaced over time, and even long-lived cells, such as most of your neurons,
 
@@ -645,11 +647,3 @@ In other words:
 • become entangled with the environment
 
 • stop interfering with one another, each behaving like a robust classical macro-state
-
-• whichever is realized sticks long enough to matter (decoherence itself does not select which one
-
-  is realized; that requires a single-outcome account, such as objective collapse or Bohmian
-
-  dynamics)
-
-

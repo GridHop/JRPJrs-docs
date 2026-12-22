@@ -1,6 +1,14 @@
 # Info
 
-Part 06 of 25 (1,795 words)
+Part 06 of 25 (1,800 words)
+
+Bare survival: Technically, a person could survive short-term without ever explaining anything, as
+
+long as they can meet their own needs (eat, drink, avoid danger). Instinct and imitation can carry a
+
+lot.
+
+
 
 Social survival: Humans are social animals. To live in groups (families, tribes, societies),
 
@@ -559,13 +567,3 @@ ambiguous and not well defined”
 So that would need to be made more precise before it could be addressed, fair request. The word/term
 
 “System” gets waved around like its meaning/implications are obvious, when they very much aren’t. So
-
-let’s lock it down precisely, then see whether “conscious thinking individuals” actually qualify—no
-
-fog, no hand-waving.
-
-
-
-I’ll do this in three passes: definition → criteria → application.
-
-

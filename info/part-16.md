@@ -1,6 +1,10 @@
 # Info
 
-Part 16 of 25 (1,792 words)
+Part 16 of 25 (1,796 words)
+
+terms, we’re autonomous agents shaped by biology, society, and causality, yet our agency isn’t
+
+“subsumed” by others—we’re not just parts of a larger mind. This resolves apparent contradictions:
 
 you can be deeply interconnected (e.g., in a family or ecosystem) while remaining independently
 
@@ -555,7 +559,3 @@ Which... it hasn’t
 Assuming no reality interpretations/models/worldviews are “trying to claim that a part of their
 
 reality interpretation/model/worldview entails adding a new law/governance to any part of physics,
-
-and/or trying to claim that an existence is able to influence a non-local other instantaneously” via
-
-“what their interpretation/model/worldview entails”, how many valid reality

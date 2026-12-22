@@ -1,6 +1,8 @@
 # Info
 
-Part 11 of 25 (1,796 words)
+Part 11 of 25 (1,793 words)
+
+empirical weight depends on whether its predictions about sleep, anesthesia, brain injury, and
 
 dissociation hold up against cases it did not already have in view.”
 
@@ -751,5 +753,3 @@ first bar every time. Whether either amounts to one continuing concert is exactl
 and none of this establishes that such systems, or any nonbiological system, lack experience.
 
 
-
-If the “music” never stops playing while you swap players, the experience stays anchored. Many of

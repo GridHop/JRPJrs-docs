@@ -1,6 +1,10 @@
 # Info
 
-Part 04 of 25 (1,799 words)
+Part 04 of 25 (1,794 words)
+
+Instead, these avatars serve as vessels, each controlled by a distinct ai program with dedicated
+
+“machine learning, deep learning, and etc.” implementations. These ai programs interface with the
 
 simulation-universe exclusively through API interactions, which constitute both their sole
 
@@ -781,17 +785,3 @@ patterns associated with specific individuals, places, or events:
 This is biological pattern-learning — essentially the organic equivalent of signal classification.
 
 
-
-️ Technological ways — how machines track non-written signatures
-
-
-
-1. Physical sensors
-
-
-
-• Cameras: detect reflected light (visual signatures).
-
-• Microphones: detect sound and vibration.
-
-• Infrared sensors: detect heat and body motion.

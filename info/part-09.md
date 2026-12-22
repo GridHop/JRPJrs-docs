@@ -1,6 +1,8 @@
 # Info
 
-Part 09 of 25 (1,789 words)
+Part 09 of 25 (1,791 words)
+
+Interesting consequence: whether a digital entity is “real” in any actionable sense depends less on
 
 metaphysical status and more on available causal channels—what can it affect, what can affect it,
 
@@ -613,5 +615,3 @@ Scientific methods work because they’re reproducible loop templates.
 Code works because it preserves operational invariants across machines.
 
 
-
-When compression loses fidelity or interoperability, coordination can break down. That is a

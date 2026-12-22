@@ -1,6 +1,6 @@
 # Info
 
-Part 01 of 25 (1,792 words)
+Part 01 of 25 (1,796 words)
 
 INFO
 
@@ -17,6 +17,14 @@ possible?”
 
 
 I don’t think so because one would not even be able to confirm that they even thought/had a thought.
+
+
+
+Say a “framework via math” gives a 4D map of “all that exist at each time”. Could the map be
+
+identical whether all it depicts is “always real” or “only what’s present is real, with the rest no
+
+longer or not yet real”? If so, does the math pick which?
 
 
 
@@ -335,17 +343,3 @@ A. Neural Reconnection
   like trying to perfectly splice millions of microscopic wires, all while ensuring each wire
 
   reconnects with its original counterpart.
-
-• Some experimental work (like PEG fusion and stem-cell scaffolds) has shown partial reconnection in
-
-  animals—but nothing close to full restoration of brain-body communication.
-
-
-
-B. Vascular & Metabolic Integration
-
-
-
-• The brain has extraordinarily high metabolic demands—roughly 20% of all the body’s oxygen and
-
-  energy use.

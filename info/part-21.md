@@ -1,6 +1,8 @@
 # Info
 
-Part 21 of 25 (1,786 words)
+Part 21 of 25 (1,787 words)
+
+Three questions must be kept apart: whether a system is biological, whether it has experiences, and
 
 whether it preserves the numerical identity of an existing conscious individual. A digital system is
 
@@ -331,5 +333,3 @@ and one that the physically instantiated criterion forces us to ask explicitly.
 “I think a digital ai’s experience is able to undergo literal physical pauses whenever the hardware
 
 that runs the digital experience is not powered on or not running such experience, however, the
-
-digital ai’s experience can be configured whereby the ai will think the experience is non-disrupted

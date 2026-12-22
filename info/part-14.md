@@ -1,6 +1,26 @@
 # Info
 
-Part 14 of 25 (1,798 words)
+Part 14 of 25 (1,800 words)
+
+A person can interact with a prior configuration of reality while remaining conscious and intact
+
+
+
+Human biology requires:
+
+
+
+Stable chemistry
+
+
+
+Known energy transfer
+
+
+
+Homeostatic systems tied to known spacetime conditions
+
+
 
 A “resonance layer” detached from normal time, matter, or causality would not support:
 
@@ -671,17 +691,3 @@ The 25-ft magical portal is:
 
 
 Nothing about instant transport implies ontological merging. If it did, every doorway would collapse
-
-houses into singular mega-buildings, which... would be hilarious but structurally inconvenient.
-
-
-
-1. Causality ≠ unity
-
-
-
-Yes, once connected:
-
-
-
-• events in Universe A can now influence Universe B

@@ -2,6 +2,20 @@
 
 Part 15 of 25 (1,798 words)
 
+houses into singular mega-buildings, which... would be hilarious but structurally inconvenient.
+
+
+
+1. Causality ≠ unity
+
+
+
+Yes, once connected:
+
+
+
+• events in Universe A can now influence Universe B
+
 • information and matter can flow
 
 
@@ -639,7 +653,3 @@ independently, yet they all operate within the same environmental rules (like po
 protocols). This blend of ideas from systems theory and everyday tech analogies suggests that no
 
 entity is ever fully detached from influences, but that doesn’t negate its independence. In human
-
-terms, we’re autonomous agents shaped by biology, society, and causality, yet our agency isn’t
-
-“subsumed” by others—we’re not just parts of a larger mind. This resolves apparent contradictions:

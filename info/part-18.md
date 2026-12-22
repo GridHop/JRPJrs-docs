@@ -1,6 +1,10 @@
 # Info
 
-Part 18 of 25 (1,793 words)
+Part 18 of 25 (1,798 words)
+
+generated directive component(s) that help(s) determine what is being articulated or aimed toward.
+
+Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts
 
 remain incomplete; however, regarding the origin of such directive components, that incompleteness
 
@@ -531,19 +535,5 @@ Regarding consciousness specifically, it’s interesting that humanity currently
 complete theory of consciousness, yet accountability is widely regarded as justifiedly applying to
 
 humans.
-
-
-
-That suggests an important principle:
-
-
-
-Complete understanding of consciousness is not necessary for accountability to be justifiedly
-
-applied.
-
-
-
-The question then becomes:
 
 

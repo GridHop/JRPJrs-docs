@@ -1,6 +1,10 @@
 # Info
 
-Part 17 of 25 (1,795 words)
+Part 17 of 25 (1,792 words)
+
+and/or trying to claim that an existence is able to influence a non-local other instantaneously” via
+
+“what their interpretation/model/worldview entails”, how many valid reality
 
 interpretations/models/worldviews are able to be compatible with physics and relativity?
 
@@ -431,7 +435,3 @@ in turn structure and direct the emergence of the fuller thought-content.
 Predictive and self-organizing mechanisms may explain how parts of thought are processed and
 
 formally assembled, but they may not by themselves fully explain the origin of the emergent self-
-
-generated directive component(s) that help(s) determine what is being articulated or aimed toward.
-
-Strong emergence is not ruled out, but it is not experimentally established. Mechanistic accounts

@@ -1,6 +1,20 @@
 # Info
 
-Part 02 of 25 (1,789 words)
+Part 02 of 25 (1,800 words)
+
+• Some experimental work (like PEG fusion and stem-cell scaffolds) has shown partial reconnection in
+
+  animals—but nothing close to full restoration of brain-body communication.
+
+
+
+B. Vascular & Metabolic Integration
+
+
+
+• The brain has extraordinarily high metabolic demands—roughly 20% of all the body’s oxygen and
+
+  energy use.
 
 • To keep it alive, surgeons would need to reconnect all major arteries and veins seamlessly in
 
@@ -585,15 +599,3 @@ However, even the first encoding is filtered through perception and attention:
 something captured it.
 
 • Your expectations shape what you think you saw or heard.
-
-• Stress or high emotion can distort or narrow focus (“tunnel memory”).
-
-
-
-So even at creation, memory isn’t a perfect copy of reality — it’s your interpretation of it.
-
-
-
-Do they stay accurate over time?
-
-

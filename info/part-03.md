@@ -1,6 +1,18 @@
 # Info
 
-Part 03 of 25 (1,793 words)
+Part 03 of 25 (1,800 words)
+
+• Stress or high emotion can distort or narrow focus (“tunnel memory”).
+
+
+
+So even at creation, memory isn’t a perfect copy of reality — it’s your interpretation of it.
+
+
+
+Do they stay accurate over time?
+
+
 
 Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
 
@@ -429,7 +441,3 @@ universe operates as a computer program that also contains pre-built avatars rep
 “inhabitants or etc.”, it is not an ai and it has no machine learning nor deep learning capabilities
 
 integrated in its model, despite AI being able to interface with that simulation-universe program.
-
-Instead, these avatars serve as vessels, each controlled by a distinct ai program with dedicated
-
-“machine learning, deep learning, and etc.” implementations. These ai programs interface with the

@@ -2,6 +2,14 @@
 
 Part 13 of 25 (1,789 words)
 
+• whichever is realized sticks long enough to matter (decoherence itself does not select which one
+
+  is realized; that requires a single-outcome account, such as objective collapse or Bohmian
+
+  dynamics)
+
+
+
 Consciousness needs stickiness.
 
 
@@ -591,25 +599,5 @@ There is no evidence that:
 
 
 Past states of complex systems can persist independently
-
-
-
-A person can interact with a prior configuration of reality while remaining conscious and intact
-
-
-
-Human biology requires:
-
-
-
-Stable chemistry
-
-
-
-Known energy transfer
-
-
-
-Homeostatic systems tied to known spacetime conditions
 
 

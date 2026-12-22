@@ -2,6 +2,8 @@
 
 Part 10 of 25 (1,790 words)
 
+When compression loses fidelity or interoperability, coordination can break down. That is a
+
 reasonable hypothesis that could be tested against historical and organizational cases; it is not
 
 yet an established result of network theory.
@@ -611,5 +613,3 @@ alone is not equivalent to “unconscious”.
 Overall, this is a structural, functional model of consciousness that avoids metaphysical
 
 assumptions. It holds together, but holding together is a consistency check, not evidence; its
-
-empirical weight depends on whether its predictions about sleep, anesthesia, brain injury, and
