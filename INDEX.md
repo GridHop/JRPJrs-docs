@@ -23,8 +23,8 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 - [Part 14 HTML](signal-based-epistemology/part-14.html) · [Markdown](signal-based-epistemology/part-14.md) — 1,799 words
 - [Part 15 HTML](signal-based-epistemology/part-15.html) · [Markdown](signal-based-epistemology/part-15.md) — 1,798 words
 - [Part 16 HTML](signal-based-epistemology/part-16.html) · [Markdown](signal-based-epistemology/part-16.md) — 1,800 words
-- [Part 17 HTML](signal-based-epistemology/part-17.html) · [Markdown](signal-based-epistemology/part-17.md) — 1,792 words
-- [Part 18 HTML](signal-based-epistemology/part-18.html) · [Markdown](signal-based-epistemology/part-18.md) — 950 words
+- [Part 17 HTML](signal-based-epistemology/part-17.html) · [Markdown](signal-based-epistemology/part-17.md) — 1,787 words
+- [Part 18 HTML](signal-based-epistemology/part-18.html) · [Markdown](signal-based-epistemology/part-18.md) — 1,050 words
 
 ## Cosmic-Time Generative Presentism (CTGP) — Explained
 - [Contents](ctgp-explained/index.html) — 67 parts
@@ -178,9 +178,9 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 ## Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 - [Contents](free-will/index.html) — 3 parts
 
-- [Part 01 HTML](free-will/part-01.html) · [Markdown](free-will/part-01.md) — 1,799 words
-- [Part 02 HTML](free-will/part-02.html) · [Markdown](free-will/part-02.md) — 1,794 words
-- [Part 03 HTML](free-will/part-03.html) · [Markdown](free-will/part-03.md) — 1,496 words
+- [Part 01 HTML](free-will/part-01.html) · [Markdown](free-will/part-01.md) — 1,793 words
+- [Part 02 HTML](free-will/part-02.html) · [Markdown](free-will/part-02.md) — 1,783 words
+- [Part 03 HTML](free-will/part-03.html) · [Markdown](free-will/part-03.md) — 1,744 words
 
 ## Info
 - [Contents](info/index.html) — 25 parts
@@ -197,19 +197,19 @@ Eight works. Each reading page has an HTML and a Markdown version. Part boundari
 - [Part 10 HTML](info/part-10.html) · [Markdown](info/part-10.md) — 1,790 words
 - [Part 11 HTML](info/part-11.html) · [Markdown](info/part-11.md) — 1,793 words
 - [Part 12 HTML](info/part-12.html) · [Markdown](info/part-12.md) — 1,785 words
-- [Part 13 HTML](info/part-13.html) · [Markdown](info/part-13.md) — 1,789 words
-- [Part 14 HTML](info/part-14.html) · [Markdown](info/part-14.md) — 1,800 words
-- [Part 15 HTML](info/part-15.html) · [Markdown](info/part-15.md) — 1,798 words
-- [Part 16 HTML](info/part-16.html) · [Markdown](info/part-16.md) — 1,796 words
-- [Part 17 HTML](info/part-17.html) · [Markdown](info/part-17.md) — 1,792 words
-- [Part 18 HTML](info/part-18.html) · [Markdown](info/part-18.md) — 1,798 words
-- [Part 19 HTML](info/part-19.html) · [Markdown](info/part-19.md) — 1,790 words
-- [Part 20 HTML](info/part-20.html) · [Markdown](info/part-20.md) — 1,789 words
-- [Part 21 HTML](info/part-21.html) · [Markdown](info/part-21.md) — 1,787 words
-- [Part 22 HTML](info/part-22.html) · [Markdown](info/part-22.md) — 1,790 words
-- [Part 23 HTML](info/part-23.html) · [Markdown](info/part-23.md) — 1,796 words
-- [Part 24 HTML](info/part-24.html) · [Markdown](info/part-24.md) — 1,796 words
-- [Part 25 HTML](info/part-25.html) · [Markdown](info/part-25.md) — 73 words
+- [Part 13 HTML](info/part-13.html) · [Markdown](info/part-13.md) — 1,796 words
+- [Part 14 HTML](info/part-14.html) · [Markdown](info/part-14.md) — 1,794 words
+- [Part 15 HTML](info/part-15.html) · [Markdown](info/part-15.md) — 1,797 words
+- [Part 16 HTML](info/part-16.html) · [Markdown](info/part-16.md) — 1,799 words
+- [Part 17 HTML](info/part-17.html) · [Markdown](info/part-17.md) — 1,789 words
+- [Part 18 HTML](info/part-18.html) · [Markdown](info/part-18.md) — 1,795 words
+- [Part 19 HTML](info/part-19.html) · [Markdown](info/part-19.md) — 1,800 words
+- [Part 20 HTML](info/part-20.html) · [Markdown](info/part-20.md) — 1,793 words
+- [Part 21 HTML](info/part-21.html) · [Markdown](info/part-21.md) — 1,795 words
+- [Part 22 HTML](info/part-22.html) · [Markdown](info/part-22.md) — 1,797 words
+- [Part 23 HTML](info/part-23.html) · [Markdown](info/part-23.md) — 1,789 words
+- [Part 24 HTML](info/part-24.html) · [Markdown](info/part-24.md) — 1,794 words
+- [Part 25 HTML](info/part-25.html) · [Markdown](info/part-25.md) — 240 words
 
 ## More Info
 - [Contents](more-info/index.html) — 6 parts

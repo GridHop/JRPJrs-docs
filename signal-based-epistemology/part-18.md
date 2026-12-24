@@ -1,6 +1,26 @@
 # Signal-Based Epistemology — Explained
 
-Part 18 of 18 (950 words)
+Part 18 of 18 (1,050 words)
+
+Dijkstra, N., von Rein, T., Kok, P., & Fleming, S. M. (2025). A neural basis for distinguishing
+
+    imagination from reality. Neuron, 113(15), 2536–2542.
+
+
+
+Flesher, S. N., Collinger, J. L., Foldes, S. T., Weiss, J. M., Downey, J. E., Tyler-Kabara, E. C.,
+
+    Bensmaia, S. J., Schwartz, A. B., Boninger, M. L., & Gaunt, R. A. (2016). Intracortical
+
+    microstimulation of human somatosensory cortex. Science Translational Medicine, 8(361),
+
+    361ra141.
+
+
+
+Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C.,
+
+Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes
 
 tactile sensations improves robotic arm control. Science, 372(6544), 831–836.
 

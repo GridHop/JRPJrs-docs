@@ -1,6 +1,32 @@
 # Info
 
-Part 20 of 25 (1,789 words)
+Part 20 of 25 (1,793 words)
+
+since lying depends on belief and intent rather than on falsity. Legally, it is generally not
+
+perjury, which requires a false statement; but where impossibility is no defense to attempt, as in
+
+New York, it may be chargeable as attempted perjury.
+
+
+
+The case shows that four aspects of an assertion can be assessed independently, and that each
+
+requires its own confirmation: its accuracy (whether it corresponds to reality), its justification
+
+(whether the speaker had sufficient grounds for it when making it), its sincerity (whether the
+
+speaker conveyed what they actually believed), and its intent (what the speaker was attempting to
+
+accomplish by conveying it, including whether they meant to deceive). Confirming one does not
+
+confirm the others. The later finding confirmed the accusation’s accuracy, but it did not supply the
+
+accuser with grounds they lacked when making the accusation, and it did nothing to establish their
+
+sincerity. The truth of information is independent of the sincerity of its conveyer, but the
+
+truthfulness of one’s conduct is not independent of one’s sincerity. A person can convey a truth
 
 while attempting to deceive, just as a person can convey a falsehood without attempting to deceive.
 
@@ -315,41 +341,3 @@ vehicle of qualia:
 2. Organized integration: the process must integrate information across multiple degrees of freedom
 
    in an organized, non-random way. (This condition is related to but not identical to IIT’s phi)
-
-3. Causal continuity: the process must be embedded in a continuous causal chain connecting it to
-
-   past states within M(σ). Isolated, causally disconnected events are not qualia-capable on this
-
-   account.
-
-4. Physical instantiation: the vehicle of qualia must be an actual, physically instantiated process,
-
-   not the structure that a description or simulation represents. This condition excludes
-
-   represented structure as a locus of experience; it does not by itself exclude any physical
-
-   system, including the physical system carrying out a simulation.
-
-
-
-D.4 Domain-Relative Instantiation Criterion
-
-
-
-Domain-relative instantiation criterion. It claims that representing a process is not the same as
-
-instantiating it, and that this distinction matters for qualia.
-
-
-
-The criterion is not a presently established empirical discriminator between conscious and non-
-
-conscious systems; it is a research hypothesis about how phenomenal experience relates to physical
-
-realization. It does not claim that digital simulations are known to lack qualia. It claims only
-
-that functional equivalence by itself is insufficient to establish phenomenal equivalence; whether
-
-artificial substrates instantiate the relevant intrinsic properties remains an open question.
-
-

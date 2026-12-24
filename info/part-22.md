@@ -1,6 +1,38 @@
 # Info
 
-Part 22 of 25 (1,790 words)
+Part 22 of 25 (1,797 words)
+
+substrate (the transistors) instantiates them—and that would make the substrate itself the locus of
+
+qualia, in line with the emphasis on the present-edge physical process.
+
+
+
+Conclusion
+
+
+
+Your clarification makes the physically instantiated criterion more specific: the qualitative
+
+character of an experience is tied to the actual physical becoming of the system that has it.
+
+Digital rain cannot wet physical skin, and a digital “experience of wetness” does not automatically
+
+become the same ontological kind as a nondigital experience, because the underlying physical
+
+processes are different. Whether a digital AI could have genuine qualia would then depend on whether
+
+its physical substrate (silicon, electrons) can instantiate the kind of integrated, classically
+
+resolved, causally continuous dynamics associated with consciousness—a question that remains open,
+
+and one that the physically instantiated criterion forces us to ask explicitly.
+
+
+
+“I think a digital ai’s experience is able to undergo literal physical pauses whenever the hardware
+
+that runs the digital experience is not powered on or not running such experience, however, the
 
 digital ai’s experience can be configured whereby the ai will think the experience is non-disrupted
 
@@ -347,37 +379,3 @@ emergent or non-emergent?
 May reality contain higher levels of organization (e.g., organized structure [e.g., hurricane
 
 comprised of molecules] comprised of quantum things) “beyond or too mathematically complex for”
-
-current humans’ grasping/tools, possibly even regarding universe-span?
-
-
-
-Is “all is one” incoherent when meaning “no existence of distinctions at all”, but “all is one” has
-
-coherence when meaning “there are varying aspects of ‘the one and only’ reality and that
-
-aforementioned reality has everything as its parts”?
-
-
-
-Can a human originate “a coherent consistent logic that is entirely different from
-
-Mathematics/English and does not align with any basis acquired via observation/experience acquired
-
-via our universe/reality” (genuine logical novelty from scratch)?
-
-
-
-Symbols don’t have to directly reference physical objects, the mind capable of generating and
-
-manipulating abstract symbols at all was/is itself shaped by existing in this universe. The
-
-abstraction being untethered doesn’t mean the mind performing it is. Whether mathematics itself is
-
-independent of reality is a separate philosophical question from whether humans can originate
-
-mathematical or logical concepts completely detached from reality.
-
-
-
-Even if mathematics exists independently of our universe, it does not automatically follow that a

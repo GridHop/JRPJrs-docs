@@ -1,6 +1,6 @@
 # Signal-Based Epistemology — Explained
 
-Part 17 of 18 (1,792 words)
+Part 17 of 18 (1,787 words)
 
     wanting.
 
@@ -10,9 +10,9 @@ Part 17 of 18 (1,792 words)
 
     evaluated significance of something, whether present, remembered, or imagined. A desire is
 
-    directed toward a state that does not yet obtain, or one that the individual wants to keep, and
+    directed toward a state that has not yet come about, or one that the individual wants to keep,
 
-    it can be satisfied or frustrated, which an emotion cannot. The two often occur together: a
+    and it can be satisfied or frustrated, which an emotion cannot. The two often occur together: a
 
     frustrated desire can give rise to disappointment or anger, and a fulfilled one to relief or
 
@@ -83,6 +83,20 @@ X.4.3 Intentions
     consequences of an alternative are worked out, but what is inferred then concerns the
 
     alternatives, not the intention itself.
+
+
+
+    Desires and beliefs play a causal role in this forming. Wanting water, and believing that a
+
+    glass of it is on the table, can give rise to the intention to reach for it. The two do not
+
+    settle the matter by themselves, since desires can conflict and a desire can persist without
+
+    being acted on (Section X.4.2); the intention forms as the individual evaluates, selects, and
+
+    commits. No separate intention to intend is needed: if forming an intention required a prior
+
+    intention to form it, that one would require another before it, without end.
 
 
 
@@ -659,23 +673,3 @@ Dijkstra, N., & Fleming, S. M. (2023). Subjective signal strength distinguishes 
     imagination. Nature Communications, 14, 1627.
 
 
-
-Dijkstra, N., von Rein, T., Kok, P., & Fleming, S. M. (2025). A neural basis for distinguishing
-
-    imagination from reality. Neuron, 113(15), 2536–2542.
-
-
-
-Flesher, S. N., Collinger, J. L., Foldes, S. T., Weiss, J. M., Downey, J. E., Tyler-Kabara, E. C.,
-
-    Bensmaia, S. J., Schwartz, A. B., Boninger, M. L., & Gaunt, R. A. (2016). Intracortical
-
-    microstimulation of human somatosensory cortex. Science Translational Medicine, 8(361),
-
-    361ra141.
-
-
-
-Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C.,
-
-Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes

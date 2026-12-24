@@ -1,6 +1,6 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 01 of 3 (1,799 words)
+Part 01 of 3 (1,793 words)
 
 FREE WILL, VOLITION, AND SELF-AGENCY AS EMERGENT CONTROL PROCESSES:
 
@@ -24,55 +24,57 @@ predictive processing, and higher-level causal structure. Free will is understoo
 
 choice or exemption from physical law, but as the capacity of a sufficiently organized physical
 
-system to form intentions, evaluate options, select actions, and initiate behavior through its own
+system to form intentions, evaluate options, select among them, and carry out what it intends, in
 
-internally integrated and self-referential processes; will, volition, and self-agency are
+thought or in outward action, through its own internally integrated and self-referential processes;
 
-distinguishable aspects of one distributed control architecture rather than separate faculties. On
+will, volition, and self-agency are distinguishable aspects of one distributed control architecture
 
-an interventionist understanding of causation, the higher-level states of such an architecture—
+rather than separate faculties. On an interventionist understanding of causation, the higher-level
 
-intentions, goals, evaluations, and anticipatory models—are genuine causes while being fully
+states of such an architecture—intentions, goals, evaluations, and anticipatory models—are genuine
 
-physically instantiated. The account rejects both libertarian appeals to uncaused agency and
+causes while being fully physically instantiated. The account rejects both libertarian appeals to
 
-eliminativist claims that agency is illusory, and it grounds agency in functional authorship rather
+uncaused agency and eliminativist claims that agency is illusory, and it grounds agency in
 
-than in the felt sense of authorship, which can misfire in either direction. Against source
+functional authorship rather than in the felt sense of authorship, which can misfire in either
 
-incompatibilism, it argues that authorship is online rather than original: what matters is that the
+direction. Against source incompatibilism, it argues that authorship is online rather than original:
 
-agent's present architecture performs the evaluation, not that the agent created that architecture.
+what matters is that the agent's present architecture performs the evaluation, not that the agent
 
-No one could have done that: a person who already exists cannot create that same person, and one who
+created that architecture. No one could have done that: a person who already exists cannot create
 
-does not yet exist is not there to create anything. A person can, however, develop the architecture
+that same person, and one who does not yet exist is not there to create anything. A person can,
 
-they have, so later choices increasingly flow from structure their own earlier evaluating and
+however, develop the architecture they have, so later choices increasingly flow from structure their
 
-choosing helped shape. It grants the conclusion of the consequence argument without giving up free
+own earlier evaluating and choosing helped shape. It grants the conclusion of the consequence
 
-will, locating free will in guidance control rather than in the ability to do otherwise, and it
+argument without giving up free will, locating free will in guidance control rather than in the
 
-explains why quantum indeterminacy alone adds no authorship or control. Reasons-responsive control
+ability to do otherwise, and it explains why quantum indeterminacy alone adds no authorship or
 
-is argued to ground moral responsibility in the form of accountability, without requiring basic
+control. Reasons-responsive control is argued to ground moral responsibility in the form of
 
-desert. Manipulation arguments, including the four-case argument, are answered by distinguishing
+accountability, without requiring basic desert. Manipulation arguments, including the four-case
 
-manipulation that bypasses an agent's evaluative architecture, manipulation that controls what that
+argument, are answered by distinguishing manipulation that bypasses an agent's evaluative
 
-architecture receives, manipulation that installs its values, and manipulation that impairs it; the
+architecture, manipulation that controls what that architecture receives, manipulation that installs
 
-capacity to detect and revise one's own states, not the origin of those states, is what separates an
+its values, and manipulation that impairs it; the capacity to detect and revise one's own states,
 
-agent from a puppet. Coercion by threat works through the agent's evaluation rather than overriding
+not the origin of those states, is what separates an agent from a puppet. Coercion by threat works
 
-it, so the agent who complies remains accountable for the choice; deception bears on accountability
+through the agent's evaluation rather than overriding it, so the agent who complies remains
 
-through what the agent could reasonably have been expected to check; and conditions that impair
+accountable for the choice; deception bears on accountability through what the agent could
 
-evaluation reduce accountability to the extent of the impairment.
+reasonably have been expected to check; and conditions that impair evaluation reduce accountability
+
+to the extent of the impairment.
 
 
 
@@ -86,9 +88,9 @@ In the compatibilist framework developed here, free will is not defined as absol
 
 from causation or physics. Rather, free will refers to the capacity of a sufficiently organized
 
-physical system to form intentions, evaluate possibilities, select among options, and initiate
+physical system to form intentions, evaluate possibilities, select among options, and carry out what
 
-actions through its own internally integrated processes.
+it intends, in thought or in outward action, through its own internally integrated processes.
 
 
 
@@ -100,15 +102,21 @@ Under this view:
 
 
 
-• Volition refers to the evaluative and action-initiating processes through which intentions become
+• Volition refers to the evaluative and initiating processes through which intentions are carried
 
-  behavior.
+  out in what one does, whether the doing is mental (such as deliberately thinking something
+
+  through, imagining, recalling, or directing attention) or bodily (such as speaking or moving). Not
+
+  all thinking is volitional, since thoughts can also arise without being intended. Forming an
+
+  intention, likewise, does not require a prior intention to form it.
 
 
 
-• Self-agency refers to the functional and experiential authorship that emerges when predictive and
+• Self-agency refers to the functional and experiential authorship that emerges when predictive
 
-  behavioral processes align through feedback and self-modeling.
+  processes align with what one does, mentally or bodily, through feedback and self-modeling.
 
 
 
@@ -117,6 +125,24 @@ These are not separate metaphysical substances or distinct immaterial faculties.
 conceptually distinguishable aspects of an ongoing distributed control architecture instantiated by
 
 the brain.
+
+
+
+An intention can form when a desire combines with a belief about how to satisfy it: wanting water,
+
+and believing that a glass of it is on the table, can give rise to the intention to reach for it.
+
+Desires can conflict, and a desire can go unacted on, so the two do not settle the matter by
+
+themselves; the intention forms as the person evaluates, selects, and commits. That evaluating,
+
+selecting, and committing is the forming of the intention, so no separate intention to intend is
+
+needed. This is closely related to Davidson's (1963) view that the reason for which a person acts
+
+pairs a favorable attitude toward actions of some kind with a belief that the action is of that
+
+kind, and that such a reason is a cause of the action.
 
 
 
@@ -254,23 +280,23 @@ what it notices in the first place.
 
 
 
-Self-agency emerges when the organism's predictive processes, evaluative systems, and behavioral
+Self-agency emerges when the organism's predictive processes and evaluative systems align with what
 
-outputs align in ways that produce coherent control and self-modeling.
+it does, mentally or bodily, in ways that produce coherent control and self-modeling.
 
 
 
-Even if all mental processes ultimately arise from prior causes, actions can still meaningfully
+Even if all mental processes ultimately arise from prior causes, thoughts and actions can still
 
-count as the organism's own when they emerge from the organism's integrated evaluative architecture
+meaningfully count as the organism's own when they emerge from the organism's integrated evaluative
 
-rather than from external override that bypasses that architecture. This distinction matters because
+architecture rather than from external override that bypasses that architecture. This distinction
 
-a puppet is not merely "something caused." Everything physical is caused. A puppet is a system whose
+matters because a puppet is not merely "something caused." Everything physical is caused. A puppet
 
-behavior is directly overridden without meaningful internal evaluation, self-modeling, or autonomous
+is a system whose behavior is directly overridden without meaningful internal evaluation, self-
 
-control architecture.
+modeling, or autonomous control architecture.
 
 
 
@@ -339,39 +365,3 @@ since whatever was created would be a separate copy, and a person who does not y
 there to do any creating. Physically instantiated systems face a further obstacle as well: any
 
 causal system embedded within reality necessarily depends on prior conditions. If ultimate
-
-origination were required for agency, then agency would be impossible for any being whatsoever.
-
-
-
-What a person can do is develop themselves. A person who already exists, and who has the capacities
-
-development requires, can bring about new skills, knowledge, and strength in themselves through
-
-their own activity, by strengthening some existing connections, weakening others, forming new ones,
-
-and removing old ones (Xu et al., 2009). Self-generated activity such as mental rehearsal can by
-
-itself reshape the motor cortex (Pascual-Leone et al., 1995). Development need not stay within the
-
-body a person started with: someone who has lost limbs can build or obtain artificial ones, even
-
-with features they never had, and learn to control them through their own signals, as people already
-
-do through brain–computer interfaces (Flesher et al., 2021). Each such change can extend the
-
-capacities available for the next, so although no one creates the makeup they start with, a person's
-
-later decisions increasingly flow from structure their own earlier evaluating and choosing helped
-
-shape.
-
-
-
-The more relevant question is therefore not whether the organism is the ultimate uncaused source of
-
-itself, but whether actions emerge from the organism's current evaluative, predictive, and self-
-
-regulating processes. Authorship in this framework is online — occurring within the organism's
-
-ongoing real-time evaluative and control processes — rather than original. What matters is that the

@@ -1,6 +1,42 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 03 of 3 (1,496 words)
+Part 03 of 3 (1,744 words)
+
+first case does not deserve to suffer for what he did is one the account can accept, since it
+
+nowhere claims that anyone does. What it claims is that Plum can be asked for his reasons,
+
+criticized, and corrected, and that others may need protection from his conduct; none of that is
+
+unfair to an agent whose architecture can respond to such treatment. Second, the account holds that
+
+authorship is online rather than original (Section 5). That an agent's standards came from
+
+elsewhere, whether from manipulators, an upbringing, or the ordinary causes of the fourth case, does
+
+not settle whether the agent's present architecture performs the evaluation, and that is what
+
+authorship consists in here.
+
+
+
+The hard line has a boundary. Manipulation that continuously overrides the agent's evaluation, so
+
+that any revision the agent began would be reversed before it could take effect, no longer works
+
+through the architecture: it is bypass, and the agent is not accountable for what it produces. The
+
+forged-memory case shows where the line falls. An agent who eventually detects that their memories
+
+were forged, by finding that they fail to cohere with further evidence, and who revises their
+
+beliefs and conduct accordingly, shows that the architecture operating on the forged material was
+
+their own all along. The capacity to detect and revise what was installed, not the origin of what
+
+was installed, is what distinguishes an agent from a puppet.
+
+
 
 Impairment. Suppose, finally, that a captor keeps a person from sleeping for days and holds them
 
@@ -193,6 +229,10 @@ tickle sensation. Nature Neuroscience, 1(7), 635–640.
 Clark, A. (2016). Surfing uncertainty: Prediction, action, and the embodied mind. Oxford University
 
 Press.
+
+
+
+Davidson, D. (1963). Actions, reasons, and causes. Journal of Philosophy, 60(23), 685–700.
 
 
 

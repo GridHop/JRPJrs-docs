@@ -1,6 +1,10 @@
 # Info
 
-Part 14 of 25 (1,800 words)
+Part 14 of 25 (1,794 words)
+
+Past states of complex systems can persist independently
+
+
 
 A person can interact with a prior configuration of reality while remaining conscious and intact
 
@@ -689,5 +693,3 @@ The 25-ft magical portal is:
 • a mapping between locations, not a rewrite of cosmology
 
 
-
-Nothing about instant transport implies ontological merging. If it did, every doorway would collapse

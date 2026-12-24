@@ -1,6 +1,8 @@
 # Info
 
-Part 16 of 25 (1,796 words)
+Part 16 of 25 (1,799 words)
+
+entity is ever fully detached from influences, but that doesn’t negate its independence. In human
 
 terms, we’re autonomous agents shaped by biology, society, and causality, yet our agency isn’t
 
@@ -557,5 +559,3 @@ Which... it hasn’t
 
 
 Assuming no reality interpretations/models/worldviews are “trying to claim that a part of their
-
-reality interpretation/model/worldview entails adding a new law/governance to any part of physics,

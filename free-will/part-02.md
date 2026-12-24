@@ -1,6 +1,42 @@
 # Free Will — Humans Might Actually Have Will, Volition, and Self-Agency
 
-Part 02 of 3 (1,794 words)
+Part 02 of 3 (1,783 words)
+
+origination were required for agency, then agency would be impossible for any being whatsoever.
+
+
+
+What a person can do is develop themselves. A person who already exists, and who has the capacities
+
+development requires, can bring about new skills, knowledge, and strength in themselves through
+
+their own activity, by strengthening some existing connections, weakening others, forming new ones,
+
+and removing old ones (Xu et al., 2009). Self-generated activity such as mental rehearsal can by
+
+itself reshape the motor cortex (Pascual-Leone et al., 1995). Development need not stay within the
+
+body a person started with: someone who has lost limbs can build or obtain artificial ones, even
+
+with features they never had, and learn to control them through their own signals, as people already
+
+do through brain–computer interfaces (Flesher et al., 2021). Each such change can extend the
+
+capacities available for the next, so although no one creates the makeup they start with, a person's
+
+later decisions increasingly flow from structure their own earlier evaluating and choosing helped
+
+shape.
+
+
+
+The more relevant question is therefore not whether the organism is the ultimate uncaused source of
+
+itself, but whether actions emerge from the organism's current evaluative, predictive, and self-
+
+regulating processes. Authorship in this framework is online — occurring within the organism's
+
+ongoing real-time evaluative and control processes — rather than original. What matters is that the
 
 organism itself performs the relevant computation, evaluation, prediction, and behavioral
 
@@ -281,39 +317,3 @@ disposed to act as Plum did.
 Two features of the account make this conclusion less costly than it may first appear. First, the
 
 account claims accountability, not basic desert (Section 8). The strong intuition that Plum in the
-
-first case does not deserve to suffer for what he did is one the account can accept, since it
-
-nowhere claims that anyone does. What it claims is that Plum can be asked for his reasons,
-
-criticized, and corrected, and that others may need protection from his conduct; none of that is
-
-unfair to an agent whose architecture can respond to such treatment. Second, the account holds that
-
-authorship is online rather than original (Section 5). That an agent's standards came from
-
-elsewhere, whether from manipulators, an upbringing, or the ordinary causes of the fourth case, does
-
-not settle whether the agent's present architecture performs the evaluation, and that is what
-
-authorship consists in here.
-
-
-
-The hard line has a boundary. Manipulation that continuously overrides the agent's evaluation, so
-
-that any revision the agent began would be reversed before it could take effect, no longer works
-
-through the architecture: it is bypass, and the agent is not accountable for what it produces. The
-
-forged-memory case shows where the line falls. An agent who eventually detects that their memories
-
-were forged, by finding that they fail to cohere with further evidence, and who revises their
-
-beliefs and conduct accordingly, shows that the architecture operating on the forged material was
-
-their own all along. The capacity to detect and revise what was installed, not the origin of what
-
-was installed, is what distinguishes an agent from a puppet.
-
-

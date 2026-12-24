@@ -1,6 +1,6 @@
 # Info
 
-Part 13 of 25 (1,789 words)
+Part 13 of 25 (1,796 words)
 
 • whichever is realized sticks long enough to matter (decoherence itself does not select which one
 
@@ -450,19 +450,21 @@ The Emergent Role of Volition and Self-Agency in Origination
 
 
 
-Here’s where volition (the willful direction of mental effort) and self-agency (the functional and
+Here’s where volition (the evaluating and initiating through which you carry out what you intend,
 
-felt authorship of your own processes) come into play—not as the ultimate source of all internal
+which here means the willful direction of mental effort) and self-agency (the functional and felt
 
-signals, especially not the very first ones rooted in your past (like basic sensory responses or
+authorship of your own processes) come into play—not as the ultimate source of all internal signals,
 
-instinctive urges, which stem purely from causal biology). Instead, they act as sources for
+especially not the very first ones rooted in your past (like basic sensory responses or instinctive
 
-specific, emergent types of signals, particularly those involved in reasoning, problem-solving, and
+urges, which stem purely from causal biology). Instead, they act as sources for specific, emergent
 
-creative invention. This isn’t about omnipotent control but about guiding and amplifying causal
+types of signals, particularly those involved in reasoning, problem-solving, and creative invention.
 
-processes to produce novelty.
+This isn’t about omnipotent control but about guiding and amplifying causal processes to produce
+
+novelty.
 
 
 
@@ -595,9 +597,5 @@ Time in physics is not layered like recorded video you can step into.
 
 
 There is no evidence that:
-
-
-
-Past states of complex systems can persist independently
 
 

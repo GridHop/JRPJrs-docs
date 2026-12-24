@@ -1,6 +1,8 @@
 # Info
 
-Part 15 of 25 (1,798 words)
+Part 15 of 25 (1,797 words)
+
+Nothing about instant transport implies ontological merging. If it did, every doorway would collapse
 
 houses into singular mega-buildings, which... would be hilarious but structurally inconvenient.
 
@@ -651,5 +653,3 @@ on a single network: each runs its own processes, maintains its internal state, 
 independently, yet they all operate within the same environmental rules (like power supply or data
 
 protocols). This blend of ideas from systems theory and everyday tech analogies suggests that no
-
-entity is ever fully detached from influences, but that doesn’t negate its independence. In human

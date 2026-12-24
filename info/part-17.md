@@ -1,6 +1,8 @@
 # Info
 
-Part 17 of 25 (1,792 words)
+Part 17 of 25 (1,789 words)
+
+reality interpretation/model/worldview entails adding a new law/governance to any part of physics,
 
 and/or trying to claim that an existence is able to influence a non-local other instantaneously” via
 
@@ -328,39 +330,59 @@ Humans may possibly have will, volition, and self-agency as emergent, physically
 
 processes arising from brain activity that integrates information, evaluates possibilities, and
 
-generates actions. This can be understood in several distinct but connected ways. Will is a person’s
+generates thoughts and actions. This can be understood in several distinct but connected ways. Will
 
-forming, through the brain’s processes, of intentions that are not the result of direct, immediate
+is a person’s forming, through the brain’s processes, of intentions that are not the result of
 
-external compulsion. The brain continuously processes sensory input, memories, goals, and emotional
+direct, immediate external compulsion. The brain continuously processes sensory input, memories,
 
-states, generating candidate actions such as speaking, moving, or waiting. A selection process
+goals, desires, beliefs, and emotional states, generating candidate doings such as thinking
 
-within neural networks—especially involving the prefrontal cortex and basal ganglia—then results in
+something through, speaking, moving, or waiting. A selection process within neural
 
-an internally produced commitment to a specific action. This internally generated commitment may be
+networks—especially involving the prefrontal cortex and basal ganglia—then results in an internally
 
-what we experience as will.
+produced commitment to a specific doing. This internally generated commitment may be what we
+
+experience as will.
 
 
 
-Volition is the process that turns intention into action. It involves evaluating available options,
+An intention can form when a desire combines with a belief about how to satisfy it: wanting water,
 
-selecting one over others, and initiating execution through motor systems such as the motor cortex
+and believing that a glass of it is on the table, can give rise to the intention to reach for it.
 
-and its downstream pathways. In this sense, will concerns the formation of an intention, while
+Desires can conflict, and a desire can go unacted on, so the two do not settle the matter by
 
-volition concerns the realization of that intention in behavior. Self-agency is both the experience
+themselves; the intention forms as the person evaluates, selects, and commits. No separate intention
 
-and the functional reality of being the author of one’s actions. It may arise when the brain’s
+to intend is needed.
 
-predictive models of its own actions align with the actual outcomes, allowing the system to register
 
-that the action originated internally and unfolded in accordance with its own generated intention.
 
-This produces both the subjective sense of control and a functional feedback-and-correction loop
+Volition is the process through which an intention is carried out in what one does, mentally or
 
-that supports ongoing behavior.
+bodily. It involves evaluating available options, selecting one over others, and initiating it. A
+
+bodily doing, such as speaking or moving, is executed through motor systems such as the motor cortex
+
+and its downstream pathways, while a mental doing, such as deliberately thinking something through,
+
+imagining, recalling, or directing attention, need not involve any outward movement. Not all
+
+thinking is volitional, since thoughts can also arise without being intended. In short, will
+
+concerns the formation of an intention, while volition concerns the carrying out of that intention.
+
+Self-agency is both the experience and the functional reality of being the author of one’s thoughts
+
+and actions. It may arise when the brain’s predictive models of its own activity align with the
+
+actual outcomes, allowing the system to register that what was done originated internally and
+
+unfolded in accordance with its own generated intention. This produces both the subjective sense of
+
+control and a functional feedback-and-correction loop that supports ongoing behavior.
 
 
 
@@ -409,29 +431,3 @@ From a perspective that entails “accessing reality/etc. is via signal-based ac
 intentions through one’s own decision processes, and internal signals and action outcomes then show
 
 how those intentions are being carried out. From a Presentism perspective, decisions occur only
-
-during the present, such that agency plays a causal role in the ongoing generation of reality rather
-
-than selecting from a pre-existing future. In condensed form, will, volition, and self-agency may be
-
-understood as the person’s capacity, through the brain’s activity, to internally generate
-
-intentions, select among possible actions, and causally produce behavior in a way that is
-
-integrated, self-referential, and responsive to both internal states and external inputs.
-
-
-
-Prior to the full articulation of a thought, cognition may possess anticipatory awareness of an
-
-intended conceptual target. If so, this anticipatory awareness is not merely passive recognition,
-
-but an active generative state that contributes to the production of internal guiding signals, which
-
-in turn structure and direct the emergence of the fuller thought-content.
-
-
-
-Predictive and self-organizing mechanisms may explain how parts of thought are processed and
-
-formally assembled, but they may not by themselves fully explain the origin of the emergent self-

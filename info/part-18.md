@@ -1,6 +1,32 @@
 # Info
 
-Part 18 of 25 (1,798 words)
+Part 18 of 25 (1,795 words)
+
+during the present, such that agency plays a causal role in the ongoing generation of reality rather
+
+than selecting from a pre-existing future. In condensed form, will, volition, and self-agency may be
+
+understood as the person’s capacity, through the brain’s activity, to internally generate
+
+intentions, select among possible doings, mental or bodily, and causally carry them out in a way
+
+that is integrated, self-referential, and responsive to both internal states and external inputs.
+
+
+
+Prior to the full articulation of a thought, cognition may possess anticipatory awareness of an
+
+intended conceptual target. If so, this anticipatory awareness is not merely passive recognition,
+
+but an active generative state that contributes to the production of internal guiding signals, which
+
+in turn structure and direct the emergence of the fuller thought-content.
+
+
+
+Predictive and self-organizing mechanisms may explain how parts of thought are processed and
+
+formally assembled, but they may not by themselves fully explain the origin of the emergent self-
 
 generated directive component(s) that help(s) determine what is being articulated or aimed toward.
 
@@ -26,17 +52,19 @@ This is how I define free will: in my compatibilist view, free will isn’t abso
 
 or “breaking physics”. It’s the capacity of a person, through the brain’s activity, to form
 
-intentions, evaluate options, select actions, and initiate behavior through their own internally
+intentions, evaluate options, select among them, and carry out what they intend, in thought or in
 
-integrated, self-referential processes rather than through immediate external override.
+outward action, through their own internally integrated, self-referential processes rather than
+
+through immediate external override.
 
 
 
-Will = forming an internal commitment or goal. Volition = selecting and initiating an action. Self-
+Will = forming an internal commitment or goal. Volition = selecting and initiating a doing, mental
 
-agency = the functional + felt authorship that emerges when the brain’s predictions and outcomes
+or bodily. Self-agency = the functional + felt authorship that emerges when the brain’s predictions
 
-align in its feedback loops.
+and outcomes align in its feedback loops.
 
 
 
@@ -78,19 +106,21 @@ processes that emerge from brain activity. These are conceptually distinguishabl
 
 ongoing, distributed control process rather than separate stages: The brain integrates sensory info,
 
-memories, emotions, and goals to form intentions (that’s will - the internal commitment to do
+memories, emotions, desires, beliefs, and goals to form intentions (that’s will - the internal
 
-something without immediate outside force pushing it). Volition involves evaluating options, picking
+commitment to do something without immediate outside force pushing it). Volition involves evaluating
 
-one, and turning that intention into actual movement or speech through areas like the prefrontal
+options, picking one, and carrying out that intention, either mentally (like deliberately thinking
 
-cortex and motor pathways (with selection/execution outcomes looping back to inform ongoing
+something through or directing attention) or as actual movement or speech, through areas like the
 
-computation/evaluation). Self-agency is the feeling and function of being the author of your
+prefrontal cortex and motor pathways (with selection/execution outcomes looping back to inform
 
-actions, happening when your brain’s predictions about what you’ll do match the outcomes, creating a
+ongoing computation/evaluation). Self-agency is the feeling and function of being the author of your
 
-sense of control and a feedback loop for adjusting on the fly.
+thoughts and actions, happening when your brain’s predictions about what you’ll do match the
+
+outcomes, creating a sense of control and a feedback loop for adjusting on the fly.
 
 
 
@@ -417,123 +447,5 @@ Because under your view:
 people are genuine causal agents, reasoning matters, intentions matter, choices affect future
 
 outcomes, and behavioral systems can respond to incentives and norms.
-
-
-
-So punishment/reward can make sense as:
-
-
-
-feedback, constraint, protection, incentive shaping, and moral communication.
-
-
-
-Where things become morally dangerous
-
-
-
-The biggest danger is when:
-
-
-
-“justice”
-
-
-
-quietly mutates into:
-
-
-
-“inflicting suffering because it feels emotionally satisfying.”
-
-
-
-That’s where many critics of desert-based punishment push back.
-
-
-
-They ask:
-
-
-
-Does punishment improve future outcomes?
-
-
-
-Protect society?
-
-
-
-Encourage rehabilitation?
-
-
-
-Respect proportionality?
-
-
-
-Preserve rights?
-
-
-
-Or is it just:
-
-
-
-socially legitimized vengeance wearing a necktie?
-
-
-
-That’s the pressure point.
-
-
-
-Your framework naturally leans toward a middle position
-
-
-
-From everything you’ve written, your view seems closest to:
-
-
-
-humans are real agents, agency is emergent and meaningful, accountability matters, intentional harm
-
-matters, consequences are justified, society must defend itself, but punishment should still remain
-
-tied to:
-
-
-
-proportionality, future outcomes, fairness, and recognition that nobody self-created their entire
-
-causal structure.
-
-
-
-That produces a justice philosophy that is neither:
-
-
-
-“nobody is responsible for anything,”
-
-
-
-nor:
-
-
-
-“people are metaphysically self-created evil generators deserving infinite suffering.”
-
-
-
-Which is probably healthier than either extreme.
-
-
-
-Regarding consciousness specifically, it’s interesting that humanity currently does not possess a
-
-complete theory of consciousness, yet accountability is widely regarded as justifiedly applying to
-
-humans.
 
 

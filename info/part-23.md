@@ -1,6 +1,40 @@
 # Info
 
-Part 23 of 25 (1,796 words)
+Part 23 of 25 (1,789 words)
+
+current humans’ grasping/tools, possibly even regarding universe-span?
+
+
+
+Is “all is one” incoherent when meaning “no existence of distinctions at all”, but “all is one” has
+
+coherence when meaning “there are varying aspects of ‘the one and only’ reality and that
+
+aforementioned reality has everything as its parts”?
+
+
+
+Can a human originate “a coherent consistent logic that is entirely different from
+
+Mathematics/English and does not align with any basis acquired via observation/experience acquired
+
+via our universe/reality” (genuine logical novelty from scratch)?
+
+
+
+Symbols don’t have to directly reference physical objects, the mind capable of generating and
+
+manipulating abstract symbols at all was/is itself shaped by existing in this universe. The
+
+abstraction being untethered doesn’t mean the mind performing it is. Whether mathematics itself is
+
+independent of reality is a separate philosophical question from whether humans can originate
+
+mathematical or logical concepts completely detached from reality.
+
+
+
+Even if mathematics exists independently of our universe, it does not automatically follow that a
 
 human mind can originate or understand mathematical concepts without any influence from the universe
 
@@ -323,39 +357,3 @@ tier is feasible. Instead of retraining a whole model per AI, you freeze the gia
 tiny adapter — often well under 1% of the parameters — on each AI’s specific data. A LoRA for a 7–8B
 
 model can be trained for low single-digit dollars to low tens of dollars on rented GPU time, and the
-
-adapter file is megabytes, not gigabytes. You can host one base model in memory and hot-swap
-
-hundreds or thousands of adapters against it. That is, concretely, financially feasible
-
-mass-production of weight-level-distinct AIs. Each adapter is a real, persistent “upbringing” baked
-
-into parameters while sharing the expensive base. This is the sweet spot the economics actually
-
-allow today.
-
-
-
-Does each form of a human’s non-mental effort count as one of that human’s doings? What about “a
-
-human’s audibly speaking”?
-
-
-
-Hypothetically, if a BCI feeds custom signals to the brain but the signals are solely based on an
-
-external surveillance electronic device-camera that records the external world in real time and the
-
-brain receives “live streams of that camera’s data in real time” converted into brain signals for
-
-the brain to “figure out”/interpret, and that brain is limited to “experience without any raw what-
-
-it-is-likeness” but with “deliberative evaluation” capabilities intact, that brain is unequivocally
-
-“experiencing” its observing, imagining, and evaluating.
-
-
-
-Without invoking raw qualia even once:
-
-

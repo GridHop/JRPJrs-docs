@@ -1,6 +1,42 @@
 # Info
 
-Part 24 of 25 (1,796 words)
+Part 24 of 25 (1,794 words)
+
+adapter file is megabytes, not gigabytes. You can host one base model in memory and hot-swap
+
+hundreds or thousands of adapters against it. That is, concretely, financially feasible
+
+mass-production of weight-level-distinct AIs. Each adapter is a real, persistent “upbringing” baked
+
+into parameters while sharing the expensive base. This is the sweet spot the economics actually
+
+allow today.
+
+
+
+Does each form of a human’s non-mental effort count as one of that human’s doings? What about “a
+
+human’s audibly speaking”?
+
+
+
+Hypothetically, if a BCI feeds custom signals to the brain but the signals are solely based on an
+
+external surveillance electronic device-camera that records the external world in real time and the
+
+brain receives “live streams of that camera’s data in real time” converted into brain signals for
+
+the brain to “figure out”/interpret, and that brain is limited to “experience without any raw what-
+
+it-is-likeness” but with “deliberative evaluation” capabilities intact, that brain is unequivocally
+
+“experiencing” its observing, imagining, and evaluating.
+
+
+
+Without invoking raw qualia even once:
+
+
 
 “Experience” has a legitimate, non-phenomenal definition - the cognitive-scientific or enactive
 
@@ -293,36 +329,6 @@ Babies are very innocent because they don't know any better whenever they do a w
 
 
 Even if it becomes possible in the future to "'reveal all info that solely brain waves can be used to reveal' via analyzing solely brain waves", would brain waves alone be able to be used to "'reveal mental imagery and/or speech' via analyzing solely brain waves"?
-
-
-
-
-
-How many times do science experiment results need to be repeated for it to suffice for being the scientific method? Is two times ever able to be sufficient for becoming established science?
-
-
-
-
-
-Is energy a requirement for thought? Can thinking exist without energy? Is energy a requirement for consciousness? Can consciousness exist without energy?
-
-
-
-
-
-"To observe (other than its meaning in Physics) something is not limited to watching/eyesight; things like noticing a noise, an itch, a prick on one's own skin, and/or etc. are able to count as observations", correct?
-
-
-
-
-
-"In physics, 'observe' = any interaction that entangles a quantum system with something else in a way that depends on which state the system was in (e.g., a rock sitting in sunlight is constantly being observed by photons bouncing off it)", correct?
-
-
-
-
-
-Are "BCI that have 'AI and/or auditory neurofeedback system'" the only confirmed ways that "'sentence-level communication' via solely 'thought'" was accomplished by a severely paralyzed person? Did that first happen in 2021 or in 2022?
 
 
 
